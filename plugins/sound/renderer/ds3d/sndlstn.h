@@ -21,11 +21,11 @@
 #ifndef __CSSOUNDLISTENERDS3D_H__
 #define __CSSOUNDLISTENERDS3D_H__
 
-#include "isound/listener.h"
+#include "../common/slstn.h"
 
 class csSoundRenderDS3D;
 
-class csSoundListenerDS3D  : public iSoundListener
+class csSoundListenerDS3D  : public csSoundListener
 {
 friend class csSoundRenderDS3D;
 public:
@@ -33,22 +33,14 @@ public:
   csSoundListenerDS3D(iBase *piBase);
   virtual ~csSoundListenerDS3D();
 	
-  virtual void SetDirection (csVector3 Front, csVector3 Top);
-  virtual void SetPosition (csVector3 pos);
-  virtual void SetVelocity (csVector3 v);
+  virtual void SetDirection (const csVector3 &Front, const csVector3 &Top);
+  virtual void SetPosition (const csVector3 &pos);
+  virtual void SetVelocity (const csVector3 &v);
   virtual void SetDistanceFactor (float factor);
   virtual void SetRollOffFactor (float factor);
   virtual void SetDopplerFactor (float factor);
   virtual void SetHeadSize (float size);
-  virtual void SetEnvironment (SoundEnvironment env);
-  virtual void GetDirection (csVector3 &Front, csVector3 &Top);
-  virtual csVector3 GetPosition ();
-  virtual csVector3 GetVelocity ();
-  virtual float GetDistanceFactor ();
-  virtual float GetRollOffFactor ();
-  virtual float GetDopplerFactor ();
-  virtual float GetHeadSize ();
-  virtual SoundEnvironment GetEnvironment ();
+  virtual void SetEnvironment (csSoundEnvironment env);
 
   bool Initialize(csSoundRenderDS3D *srdr);
   void Prepare();
@@ -57,16 +49,7 @@ private:
   csSoundRenderDS3D *Renderer;
   LPDIRECTSOUNDBUFFER PrimaryBuffer;
   LPDIRECTSOUND3DLISTENER Listener;
-
-  // we have to store these values outside the ds3d object. This assures that
-  // correct values are returned in the Get*() functions for deferred setup,
-  // which may not have applied the changes yet.
   bool Dirty;
-  csVector3 Position;
-  csVector3 Velocity;
-  csVector3 Front, Top;
-  float DistanceFactor, RollOff, Doppler, HeadSize;
-  SoundEnvironment Environment;
 };
 
 #endif

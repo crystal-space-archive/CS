@@ -28,7 +28,7 @@ SCF_VERSION (iSoundLoader, 1, 0, 0);
 
 /**
  * The sound loader plugin is used to load sound files from the VFS and
- * create sound data objects or sound streams from it.
+ * create sound data objects from it.
  */
 struct iSoundLoader : public iPlugIn
 {
@@ -36,8 +36,7 @@ struct iSoundLoader : public iPlugIn
   virtual bool Initialize (iSystem *sys) = 0;
 
   /// Load a sound file from the VFS.
-  virtual iSoundData *LoadSound(void *Data, unsigned long Size,
-    const csSoundFormat *Format) = 0;
+  virtual iSoundData *LoadSound(void *Data, unsigned long Size) = 0;
 };
 
-#endif
+#endif // __ISOUND_LOADER_H__
