@@ -1,4 +1,0 @@
-@c -*-texinfo-*-
-@set UPDATED 30 May 2001
-@set EDITION 19.dev.8
-@set VERSION 19.dev

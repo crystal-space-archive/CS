@@ -1,3 +1,0 @@
-@c -*-texinfo-*-
-@imports{appendix,faq.txi}
-@imports{appendix,apimod.txi}
