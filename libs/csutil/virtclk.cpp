@@ -21,7 +21,7 @@
 #include <stdlib.h>
 
 #include "cssysdef.h"
-#include "cssys/sysfunc.h"
+#include "csutil/sysfunc.h"
 #include "csutil/virtclk.h"
 #include "iutil/virtclk.h"
 
