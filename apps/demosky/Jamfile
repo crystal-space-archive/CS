@@ -1,9 +1,0 @@
-SubDir TOP apps demosky ;
-
-Application demosky
-	: [ Wildcard *.cpp *.h ]
-;
-LinkWith demosky : csgeom csgfx cstool csutil ;
-
-Help demosky : "Crystal Space sky demo" ;
-

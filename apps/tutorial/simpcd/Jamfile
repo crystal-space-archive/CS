@@ -1,9 +1,0 @@
-SubDir TOP apps tutorial simpcd ;
-
-Application simpcd
-	: [ Wildcard *.cpp *.h ]
-;
-LinkWith simpcd : csgeom csgfx cstool csutil ;
-
-Help simpcd : "Crystal Space CD tutorial" ;
-
