@@ -147,8 +147,6 @@ struct iConfigIterator : public iBase
 
   /// Rewind the iterator (points to nowhere after this)
   virtual void Rewind () = 0;
-  /// Move to previous item and return true if the position is valid
-  virtual bool Prev () = 0;
   /// Move to the next valid key. Returns false if no more keys exist.
   virtual bool Next() = 0;
 
