@@ -1,3 +1,5 @@
+  /** Initialize <a href="%Name:url%">%Name%</a> extension. 
+   * Check presence with csGLExtensionFlags::CS_%Name%. */
   void Init%Name% ()
   {
     if (tested_CS_%Name%) return;
