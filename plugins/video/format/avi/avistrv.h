@@ -20,6 +20,11 @@
 #define _AVI_VIDEOSTREAM_H_
 
 #include "ividecod.h"
+#include "csavi.h"
+#include "csutil/csrect.h"
+#include "imater.h"
+#include "igraph3d.h"
+#include "csgfxldr/memimage.h"
 
 class csAVIStreamVideo : public iVideoStream
 {
@@ -29,23 +34,32 @@ class csAVIStreamVideo : public iVideoStream
   bool bTimeSynced;
   G3DPolygonDPFX polyfx;
   csImageMemory memimage;
-  DataChunk *pChunk;
+  csAVIFormat::AVIDataChunk *pChunk;
+  UShort nStream;
+  csVideoStreamDescription strdesc;
+  csAVIFormat *pAVI;
 
   iMaterialHandle *pMaterial;
   iGraphics3D *pG3D;
   iSystem *pSystem;
-  iVideoCodec *pCodec;
+  iCodec *pCodec;
+  csCodecDescription cdesc;
 
   void yuv_channel_2_rgba_interleave (char *data[3]);
   void rgb_channel_2_rgba_interleave (char *data[3]);
   void rgba_channel_2_rgba_interleave (char *data[4]);
 
+  bool LoadCodec ();
+  void makeMaterial ();
+
  public:
   DECLARE_IBASE;
 
   csAVIStreamVideo (iBase *pBase);
-  bool Initialize (const csVideoStreamDescription &desc, csAVIStreamFormat *pTheAVI, 
-		   iSystem *pTheSystem);
+  bool Initialize (const csAVIFormat::AVIHeader *ph, 
+		   const csAVIFormat::StreamHeader *psh, 
+		   const csAVIFormat::VideoStreamFormat *pf, 
+		   UShort nStreamNumber, iSystem *pTheSystem);
   virtual ~csAVIStreamVideo ();
 
   // iStream
