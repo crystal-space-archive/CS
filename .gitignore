@@ -15,11 +15,23 @@
 .*.swp
 .DS_store
 # Simulated Subversion default ignores end here
-/out
+/.cvsignore
+
+/*.cfg
 
 /*.dll
 
-/config.mak
+/*.exe
 
-/cache.mak
+/*.zip
+
+/*.txt
+
+/config.mak*
+
+/cache.mak*
+
+/coord*
+
+/out
 
