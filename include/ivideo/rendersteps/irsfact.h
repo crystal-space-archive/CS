@@ -40,7 +40,7 @@ SCF_VERSION (iRenderStepFactory, 0, 0, 1);
 struct iRenderStepFactory : public iBase
 {
   /**
-   * Generate a new texture with the selected parameters.
+   * Create a new render step with the selected parameters.
    */
   virtual csPtr<iRenderStep> Create () = 0;
 };
@@ -48,13 +48,13 @@ struct iRenderStepFactory : public iBase
 SCF_VERSION (iRenderStepType, 0, 0, 1);
 
 /**
- * Texture type.
- * Interface used to create instances of iTextureFactory.
+ * Render step type.
+ * Interface used to create instances of iRenderStepFactory.
  */
 struct iRenderStepType : public iBase
 {
   /**
-   * Create a new instance of a texture factory.
+   * Create a new instance of a render step factory.
    */
   virtual csPtr<iRenderStepFactory> NewFactory() = 0;
 };

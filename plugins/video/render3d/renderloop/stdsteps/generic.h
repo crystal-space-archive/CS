@@ -21,20 +21,37 @@
 #define __CS_GENERIC_H__
 
 #include "csutil/scf.h"
+#include "csutil/csstring.h"
+#include "iengine/light.h"
 #include "iengine/renderloop.h"
+#include "ivideo/rendersteps/irenderstep.h"
 #include "ivideo/rendersteps/igeneric.h"
+#include "ivideo/rendersteps/ilightiter.h"
+#include "ivideo/shader/shader.h"
 
 #include "../common/basesteptype.h"
 #include "../common/basesteploader.h"
 
-class csGenericRenderStep : public iRenderStep, iGenericRenderStep
+class csGenericRSType : public csBaseRenderStepType
 {
 public:
-  SCF_DECLARE_IBASE;
+  csGenericRSType (iBase* p);
 
-  csGenericRenderStep (iObjectRegistry* object_reg);
+  virtual csPtr<iRenderStepFactory> NewFactory();
+};
 
-  virtual void Perform (csRenderView* rview, iSector* sector);
+class csGenericRSLoader : public csBaseRenderStepLoader
+{
+  csStringHash tokens;
+#define CS_TOKEN_ITEM_FILE "video/render3d/renderloop/stdsteps/generic.tok"
+#include "cstool/tokenlist.h"
+
+public:
+  csGenericRSLoader (iBase* p);
+
+  virtual csPtr<iBase> Parse (iDocumentNode* node, 
+    iLoaderContext* ldr_context, 	
+    iBase* context);
 };
 
 class csGenericRenderStepFactory : public iRenderStepFactory
@@ -48,22 +65,37 @@ public:
   virtual csPtr<iRenderStep> Create ();
 };
 
-class csGenericRSType : public csBaseRenderStepType
+class csGenericRenderStep : public iRenderStep, 
+			    public iGenericRenderStep,
+			    public iLightRenderStep
 {
-public:
-  csGenericRSType (iBase* p);
+private:
+//  csRenderLoop* rl;
+  csStringID shadertype;
+  bool zOffset;
+  csZBufMode zmode;
+  csRef<iStringSet> strings;
 
-  virtual csPtr<iRenderStepFactory> NewFactory();
+  inline void RenderMeshes (iRender3D* r3d, iShader* shader, 
+    csRenderMesh** meshes, int num);
+public:
+  SCF_DECLARE_IBASE;
+
+  csGenericRenderStep (iObjectRegistry* object_reg);
+
+  virtual void Perform (iRenderView* rview, iSector* sector);
+  virtual void Perform (iRenderView* rview, iSector* sector,
+    iLight* light);
+
+  virtual void SetShaderType (const char* type);
+  virtual const char* GetShaderType ();
+
+  virtual void SetZOffset (bool zOffset);
+  virtual bool GetZOffset ();
+
+  virtual void SetZBufMode (csZBufMode zmode);
+  virtual csZBufMode GetZBufMode ();
 };
 
-class csGenericRSLoader : public csBaseRenderStepLoader
-{
-public:
-  csGenericRSLoader (iBase* p);
-
-  virtual csPtr<iBase> Parse (iDocumentNode* node, 
-    iLoaderContext* ldr_context, 	
-    iBase* context);
-};
 
 #endif
