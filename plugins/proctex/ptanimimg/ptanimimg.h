@@ -27,6 +27,7 @@
 #include "igraphic/image.h"
 #include "igraphic/animimg.h"
 #include "cstool/proctex.h"
+#include "cstool/proctxtanim.h"
 
 class csProcTexture;
 
@@ -47,22 +48,6 @@ public:
   virtual csPtr<iBase> Parse (iDocumentNode* node, iLoaderContext* ldr_context,
   	iBase* context);
 };  
-
-class csProcAnimated : public csProcTexture
-{
-private:
-  csRef<iImage> image;
-  csRef<iAnimatedImage> animation;
-
-  csTicks last_time;
-public:
-  csProcAnimated (iImage* img);
-  virtual ~csProcAnimated ();
-
-  virtual bool PrepareAnim ();
-
-  virtual void Animate (csTicks current_time);
-};
 
 #endif
 
