@@ -39,7 +39,7 @@ public:
   csGraphics3DOpenGL (iBase*);
   virtual ~csGraphics3DOpenGL ();
   virtual bool Initialize (iSystem*);
-  virtual bool Open(const char* title);
+  virtual bool Open();
 };
 
 #endif
