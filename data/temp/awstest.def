@@ -41,74 +41,6 @@ skin "Normal Windows"
   ScrollBarLt:		"/aws/sblt.png"
 }
 
-
-window "Splash"
-{
-  Frame: (100,200)-(400,300)
-  Style: wfsNormal
-  Options: wfoBeveledBorder
-
-  component "TestLabel" is "Label"
-  {
-    Frame: (20, 5) - (250, 20)
-    Align: lblAlignCenter
-    Caption: "Login to AWSTEST"
-  }
-
-  component "User" is "Label"
-  {
-    Frame: (10, 50) - (75, 70)
-    Align: lblAlignRight
-    Caption: "Username:"
-  }
-
-  component "Pass" is "Label"
-  {
-    Frame: (10, 75) - (75, 95)
-    Align: lblAlignRight
-    Caption: "Password:"
-  }
-
-  component "UserName" is "Text Box"
-  {
-    Frame: (80, 50) - (250, 70)
-    Style: tbfsNormal
-    Text: "Newuser"
-    Disallow: "0123456789 "
-
-    connect 
-    {
-      signalTextBoxLostFocus -> testButtonSink::SetUserName
-    }
-  }
-
-  component "Password" is "Text Box"
-  {
-    Frame: (80, 75) - (250, 95)
-    Style: tbfsNormal
-    Masked: Yes
-    MaskChar: "*"
-	
-    connect 
-    {
-      signalTextBoxLostFocus -> testButtonSink::SetPassword
-    }
-  }
-
-  component "Login" is "Command Button"
-  {
-    Frame: (252, 75) - (295, 95)
-    Style: bfsNormal
-    Caption: "Login"
-
-    connect 
-    {
-      signalCmdButtonClicked -> testButtonSink::Login
-    }
-  }
-
-}
-
 window "Another"
 {
   Frame: (100,100)-(600,440)
@@ -119,7 +51,7 @@ window "Another"
   {
     Frame: (20, 30) - (90, 50)
     Style: bfsNormal
-    Caption: "Red"
+    Caption: "Normal"
 
     connect 
     {
@@ -130,8 +62,8 @@ window "Another"
   component "Green" is "Command Button"
   {
     Frame: (20, 60) - (90, 80)
-    Style: bfsNormal
-    Caption: "Green"
+    Style: bfsToolbar
+    Caption: "Toolbar"
 	
     connect 
     {
@@ -143,8 +75,8 @@ window "Another"
   {
     Frame: (20, 90) - (90, 110)
     Style: bfsNormal
-    Toggle: Yes
-    Caption: "Blue"
+    Toggle: No
+    Caption: "Normal-Toggle"
 
     connect 
     {
@@ -155,8 +87,9 @@ window "Another"
   component "HideWindow" is "Command Button"
   {
     Frame: (100, 30) - (170, 50)
-    Style: bfsNormal
-    Caption: "Close"
+    Style: bfsToolbar
+    Toggle: Yes
+    Caption: "Toolbar-Toggle"
 
     connect 
     {
@@ -260,6 +193,11 @@ window "Engine View"
 {
   Frame: (10, 10) - (138, 138)
   Style: wfsNormal
+  
+  component "Engine View" is "Engine View"
+  {
+    Frame: (0,0) - (138, 138)
+  }
 }
 
 window "Layout Test 2"
@@ -358,16 +296,14 @@ window "Layout Test"
 
 	component "North" is "Command Button"
 	{
-		Caption: "North"
+		Caption: "Child Window"
 		Anchor:  blNorth
-	
 	}
 	
 	component "South" is "Command Button"
 	{
 		Caption: "South"
 		Anchor:  blSouth
-	
 	}
 
 	component "East" is "Command Button"
@@ -388,7 +324,6 @@ window "Layout Test"
 	{
 		Caption: "Center"
 		Anchor:  blCenter
-	
 	}
   }
  
@@ -428,7 +363,6 @@ window "Form1"
   Options: wfoGrip+wfoTitle+wfoClose+wfoMin+wfoZoom+wfoControl
   Frame: (0,0) - (460,252)
   Title: "Form1"
-
 
   component "Notebook" is "Notebook"
   {
