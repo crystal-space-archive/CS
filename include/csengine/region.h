@@ -20,13 +20,15 @@
 #define __CS_REGION_H__
 
 #include "csobject/csobject.h"
+#include "iregion.h"
+
 class csWorld;
 
 /**
  * A region. A region is basically a collection of objects in the
  * 3D engine that can be treated as a unit.
  */
-class csRegion : public csObjectNoDel
+class csRegion : public csObjectNoDel, public iRegion
 {
   friend class Dumper;
 
@@ -46,23 +48,36 @@ public:
   virtual ~csRegion ();
 
   /**
+   * Add an object to this region.
+   */
+  void AddToRegion (csObject* obj);
+
+  /**
+   * Release an object from this region.
+   */
+  void ReleaseFromRegion (csObject* obj);
+
+  CSOBJTYPE;
+
+  //--------------------- iRegion implementation ---------------------
+  DECLARE_IBASE;
+
+  /**
    * Clear this region without removing the entities in it. The entities
    * will simply get unconnected from this region.
    */
-  void Clear ();
+  virtual void Clear ();
 
   /**
    * Delete all entities in this region.
    */
-  void DeleteAll ();
+  virtual void DeleteAll ();
 
   /**
    * Prepare all objects in this region. This has to be called
    * directly after loading new objects.
    */
-  bool Prepare ();
-
-  CSOBJTYPE;
+  virtual bool Prepare ();
 };
 
 #endif // __CS_REGION_H__
