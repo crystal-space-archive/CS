@@ -21,24 +21,24 @@
 #include "csengine/material.h"
 #include "csengine/texture.h"
 
-csMaterial :: csMaterial() 
+csMaterial::csMaterial ()
 {
   // set defaults
   // black flat shaded.
   flat_color.Set(0.f,0.f,0.f);
-  texture = 0;
+  texture = NULL;
   diffuse = 0.7;
   ambient = 0.0;
   reflection = 0.0;
 }
 
-csMaterial :: csMaterial(csTextureHandle *txt) 
+csMaterial::csMaterial (csTextureHandle *txt)
 {
-  csMaterial();
+  csMaterial ();
   texture = txt;
 }
 
-csMaterial :: ~csMaterial() 
+csMaterial::~csMaterial () 
 {
   delete texture;
 }
