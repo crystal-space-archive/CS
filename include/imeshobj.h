@@ -24,8 +24,9 @@
 #include "iplugin.h"
 
 struct iRenderView;
+struct iMovable;
 
-SCF_VERSION (iMeshObject, 0, 0, 1);
+SCF_VERSION (iMeshObject, 0, 0, 2);
 
 /**
  * This is a general mesh object that the engine can interact with.
@@ -38,7 +39,7 @@ struct iMeshObject : public iBase
    * is invisible. It just means that this MeshObject thinks that the
    * object was probably visible.
    */
-  virtual bool Draw (iRenderView* rview) = 0;
+  virtual bool Draw (iRenderView* rview, iMovable* movable) = 0;
 };
 
 SCF_VERSION (iMeshObjectFactory, 0, 0, 1);
