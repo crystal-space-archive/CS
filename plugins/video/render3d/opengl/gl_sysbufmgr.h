@@ -39,6 +39,7 @@ private:
   int size;
   CS_RENDERBUFFER_TYPE type;
   bool locked;
+  bool discarded;
 public:
   SCF_DECLARE_IBASE;
 
@@ -51,6 +52,7 @@ public:
     csSysRenderBuffer::size = size;
     csSysRenderBuffer::type = type;
     locked = false;
+    discarded = true;
   }
 
   virtual ~csSysRenderBuffer ()
@@ -70,9 +72,9 @@ public:
   }
 
   /// Releases the buffer. After this all writing to the buffer is illegal
-  virtual void Release() { locked = false; }
+  virtual void Release() { locked = false; discarded = false; }
 
-  virtual bool IsDiscarded() { return false; }
+  virtual bool IsDiscarded() { return discarded; }
 
   virtual void CanDiscard(bool value) {}
 
