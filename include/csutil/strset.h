@@ -19,20 +19,11 @@
 #ifndef __CS_STRSET_H__
 #define __CS_STRSET_H__
 
-#include "csutil/hashmap.h"
+#include "csutil/strhash.h"
 
 /**\file
  */
  
-/**
- * An identifier for a string. This identifier is equivalent to the contents
- * of a string: If two strings have the same content, they have get the same
- * identifier. If they have different content, they get different identifiers.
- */
-typedef uint32 csStringID;
-/// this ID is the 'invalid' value
-csStringID const csInvalidStringID = ~0;
-
 /**
  * The string set is a list of strings, all with different content. Each
  * string has an ID number. The most important operation is to request a
@@ -41,7 +32,7 @@ csStringID const csInvalidStringID = ~0;
  */
 class csStringSet
 {
-  csHashMap Registry;
+  csStringHash Registry;
   csStringID IDCounter;
 public:
   /// Constructor
