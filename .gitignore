@@ -25,6 +25,10 @@
 
 /*.txt
 
+/*.pyd
+
+/*.csplugin
+
 /config.mak*
 
 /cache.mak*
