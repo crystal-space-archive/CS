@@ -138,12 +138,20 @@ SOURCE="$(InputPath)"
 # PROP Default_Filter ""
 # Begin Source File
 
+SOURCE=..\..\plugins\culling\pvsvis\pvstree.cpp
+# End Source File
+# Begin Source File
+
 SOURCE=..\..\plugins\culling\pvsvis\pvsvis.cpp
 # End Source File
 # End Group
 # Begin Group "Header Files"
 
 # PROP Default_Filter ""
+# Begin Source File
+
+SOURCE=..\..\plugins\culling\pvsvis\pvstree.h
+# End Source File
 # Begin Source File
 
 SOURCE=..\..\plugins\culling\pvsvis\pvsvis.h
