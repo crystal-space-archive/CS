@@ -40,7 +40,6 @@
 #ifdef __cplusplus
 
 #include <stdlib.h>
-#include <unistd.h>
 
 /* Use prototypes in function declarations. */
 #define YY_USE_PROTOS
@@ -444,7 +443,7 @@ char *yytext;
  
 #include "cssysdef.h"
 #include "csgeom/csrect.h"
-#include "aws/awsprefs.h"
+#include "awsprefs.h"
 
 #include "iutil/vfs.h"
 
@@ -1318,7 +1317,7 @@ YY_BUFFER_STATE b;
 
 #ifndef YY_ALWAYS_INTERACTIVE
 #ifndef YY_NEVER_INTERACTIVE
-#include<unistd.h>
+extern int isatty YY_PROTO(( int ));
 #endif
 #endif
 
