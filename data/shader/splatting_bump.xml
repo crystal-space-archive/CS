@@ -1,7 +1,7 @@
 <shader name="splatting_bump">
   <technique priority="50">
     <pass>
-      <mixmode><add/></mixmode>
+      <mixmode><srcalphaadd/></mixmode>
       <streammapping stream="vertices" destination="attribute 0" />
       <streammapping stream="normals" destination="attribute 2" />
       <streammapping stream="texture coordinates" destination="attribute 3" />
@@ -30,9 +30,10 @@
           </layer>
           <layer>
             <colorsource num="0" source="previous layer" modifier="color"/>
-            <colorsource num="1" source="texture" modifier="color"/>
-	    <colorsource num="2" source="primary color" modifier="color"/>
+	    <colorsource num="1" source="primary color" modifier="color"/>
             <coloroperation operation="modulate"/>
+            <alphasource num="0" source="texture" modifier="alpha"/>
+	    <alphaoperation operation="replace"/>
           </layer>
         </fixedfp>
       </fp>
