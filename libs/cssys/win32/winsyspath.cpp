@@ -35,18 +35,30 @@ char* csExpandPath (const char* path)
   return (csStrNew (fullName));
 }
 
-char* csGetAppPath (const char*)
-{
-  char appPath[MAX_PATH];
-  GetModuleFileName (0, appPath, sizeof (appPath) - 1);
-  char* slash = strrchr (appPath, PATH_SEPARATOR);
-  if (slash) *slash = 0;
-
-  return (csStrNew (appPath));
-}
-
 bool csPathsIdentical (const char* path1, const char* path2)
 {
   return (strcasecmp (path1, path2) == 0);
 }
 
+char* csGetAppPath (const char*)
+{
+  char appPath[MAX_PATH];
+  GetModuleFileName (0, appPath, sizeof (appPath) - 1);
+  return (csStrNew (appPath));
+}
+
+char* csGetAppDir (const char* argv0)
+{
+  char* apppath = csGetAppPath(argv0);
+  char* slash = strrchr (apppath, PATH_SEPARATOR);
+  if (slash)
+    *slash = 0;
+  char* appdir = csStrNew(apppath);
+  delete[] apppath;
+  return appdir;
+}
+
+char* csGetResourcePath (const char* argv0)
+{
+  return csGetAppDir(argv0);
+}
