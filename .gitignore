@@ -29,15 +29,13 @@
 
 /*.csplugin
 
-/cache.mak*
-
 /config.*
-
-/config.mak*
 
 /autom4te.cache
 
 /Jamconfig
+
+/Jamconfig.msvcgen
 
 /Jamfile
 
@@ -49,13 +47,7 @@
 
 /awstut
 
-/blocks
-
-/bumptest
-
 /cs-config
-
-/cs2xml
 
 /csdemo
 
@@ -71,19 +63,11 @@
 
 /cswstest
 
-/demosky
-
-/demosky2
-
 /docconv
-
-/eventtest
 
 /g2dtest
 
 /gfxtest
-
-/isomap
 
 /isotest
 
@@ -93,25 +77,13 @@
 
 /lghtngtest
 
-/makedep
-
 /map2cs
 
 /maya2spr
 
+/md22spr
+
 /md32spr
-
-/mdl2spr
-
-/mdltest
-
-/milk2spr
-
-/mottest
-
-/netmantest
-
-/nettut
 
 /out
 
@@ -121,10 +93,6 @@
 
 /perftest
 
-/perl5test
-
-/pgtest
-
 /phystut
 
 /picview
@@ -133,15 +101,11 @@
 
 /python.cex
 
-/r3dtest
-
 /simpcd
 
 /simple1
 
 /simple2
-
-/simplecloth
 
 /simplept
 
@@ -150,12 +114,6 @@
 /simpmap
 
 /simpvs
-
-/tbconvert
-
-/tbtut
-
-/uninst
 
 /unittest
 
