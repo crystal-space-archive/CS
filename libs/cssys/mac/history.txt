@@ -2,11 +2,19 @@ Things to Do:
 
 Add InputSprocket support.
 Add SoundSprocket support.
-Add Hardware Accelleration. (RAVE, OpenGL)
+Add Hardware Accelleration. (RAVE)
 Add Network support.
 Optimize everything.
 
 History:
+18-May-99
+	- Changing all of the projects to end in .mcp instead of .prj so MacCVS Pro will know that
+	  they are MetroWerks CodeWarrior Projects.
+	- Renamed CrystLib.prj to CSpace.mcp and CSWSLib.prj to CSWS.mcp for consistancy.
+17-May-99
+	- Adding support for OpenGL.
+14-May-99
+	- Updating to source in CVS.
 5-May-99
 	- Updated to v13r010.
 	- Move zlib, libjpeg and libpng into the cryst folder to be the same as other platforms.

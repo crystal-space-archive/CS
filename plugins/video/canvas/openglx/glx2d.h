@@ -22,6 +22,9 @@
 #include "cscom/com.h"
 #include "cs2d/common/graph2d.h"
 #include "cssys/unix/iunix.h"
+#include "cs2d/openglx/gl2d_font.h"
+#include "cs3d/opengl/ogl_txtmgr.h"
+#include "cs3d/opengl/ogl_txtcache.h"
 
 #include <GL/glx.h>
 
@@ -38,6 +41,7 @@
 #endif /* DO_SHM */
 
 interface ITextureHandle;
+class OpenGLTextureCache;
 
 // The CLSID to create csGraphics2DGLX instances
 extern const CLSID CLSID_GLXGraphics2D;
@@ -71,6 +75,9 @@ class csGraphics2DGLX : public csGraphics2D
   // Window colormap
   Colormap cmap;
 
+  // my own private texture cache--for sprites!
+  static OpenGLTextureCache *texture_cache; 
+
   // Use SHM or not?
   bool do_shm;
 #ifdef DO_SHM
@@ -92,6 +99,8 @@ class csGraphics2DGLX : public csGraphics2D
   /// Pointer to DOS-specific interface
   IUnixSystemDriver* UnixSystem;
 
+  static csGraphics2DOpenGLFontServer *LocalFontServer;
+
 public:
   csGraphics2DGLX (ISystem* piSystem);
   virtual ~csGraphics2DGLX ();
@@ -102,6 +111,7 @@ public:
 
   virtual bool BeginDraw () { return (Memory != NULL); }
 
+  virtual void Clear(int color);
   virtual void Print (csRect *area = NULL);
   virtual void SetRGB (int i, int r, int g, int b);
 
@@ -116,6 +126,9 @@ public:
   /// Draw a 2D sprite
   static void DrawSpriteGL (ITextureHandle *hTex, int sx, int sy,
     int sw, int sh, int tx, int ty, int tw, int th);
+  /// Figure out GL RGB color from a packed color format
+  static void setGLColorfromint(int color);
+
   /**
    * Get address of video RAM at given x,y coordinates.
    * The OpenGL version of this function just returns NULL.
