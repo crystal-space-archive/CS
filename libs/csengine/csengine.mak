@@ -25,7 +25,7 @@ ifeq ($(MAKESECTION),postdefines)
 
 vpath %.cpp libs/csengine libs/csengine/2d libs/csengine/basic \
   libs/csengine/colldet libs/csengine/light libs/csengine/objects \
-  libs/csengine/polygon libs/csengine/scripts
+  libs/csengine/polygon
 
 CSENGINE.LIB = $(OUT)$(LIB_PREFIX)csengine$(LIB)
 SRC.CSENGINE = $(wildcard libs/csengine/*.cpp libs/csengine/*/*.cpp)
