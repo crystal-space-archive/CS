@@ -26,7 +26,6 @@
 #include "csengine/cssprite.h"
 #include "iparticl.h"
 
-class csSprite2D;
 class csMaterialWrapper;
 class csEngine;
 class csSector;
@@ -69,6 +68,8 @@ protected:
 
   /// Pointer to a mesh object factory for 2D sprites.
   iMeshObjectFactory* spr_factory;
+  /// Previous time.
+  cs_time prev_time;
 
 protected:
   /// Update this sprite in the polygon trees.
@@ -107,14 +108,14 @@ public:
   {particles.Push(part); part->IncRef();}
   
   /** 
-   * Add an rectangle shaped csSprite2d particle. Pass along half w and h.
+   * Add an rectangle shaped sprite2d particle. Pass along half w and h.
    * adds sprite to engine list.
    */
   void AppendRectSprite (float width, float height, csMaterialWrapper* mat,
     bool lighted);
 
   /** 
-   * Add a csSprite2d n-gon with material, and given radius.
+   * Add a sprite2d n-gon with material, and given radius.
    * adds sprite to engine list.
    */
   void AppendRegularSprite (int n, float radius, csMaterialWrapper* mat,
@@ -189,6 +190,15 @@ public:
   virtual void SetMixmode (UInt mode);
   /// Rotate all particles
   virtual void Rotate(float angle);
+
+  /// Go the next animation frame.
+  virtual void NextFrame (cs_time current_time)
+  {
+    cs_time elaps = 0;
+    if (prev_time != 0) elaps = current_time-prev_time;
+    prev_time = current_time;
+    Update (elaps);
+  }
 
   /**
    * Update the state of the particles as time has passed.

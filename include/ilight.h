@@ -24,8 +24,9 @@
 
 class csLight;
 class csColor;
+struct iSector;
 
-SCF_VERSION (iLight, 0, 0, 3);
+SCF_VERSION (iLight, 0, 0, 4);
 
 /**
  * The iLight interface is the SCF interface for the csLight class. 
@@ -40,6 +41,10 @@ struct iLight : public iBase
   virtual float GetSquaredRadius () const = 0;
   /// Get the color of this light.
   virtual csColor& GetColor () = 0;
+  /// Set the color of this light.
+  virtual void SetColor (const csColor& col) = 0;
+  /// Set the sector for this light.
+  virtual void SetSector (iSector* sector) = 0;
   /// Get the brightness of a light at a given distance.
   virtual float GetBrightnessAtDistance (float d) = 0;
 };
