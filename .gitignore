@@ -15,4 +15,21 @@
 .*.swp
 .DS_store
 # Simulated Subversion default ignores end here
+/.cvsignore
+
+/out
+
+/*.cfg
+
+/debug.txt
+
+/config.*
+
+/coord*
+
+/*.zip
+
+/*.exe
+
+/*.dll
 
