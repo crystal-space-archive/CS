@@ -170,54 +170,84 @@ bool csCovcube::InsertPolygon (csVector3* verts, int num_verts)
 {
   csVector3 cam[40];	// @@@ HARDCODED! BAD!
   int i;
+  bool rc1, rc2, rc3, rc4, rc5, rc6;
 
   // -> Z
-  bool rc1 = trees[0]->InsertPolygon (verts, num_verts);
+  if (!trees[0]->IsFull ())
+    rc1 = trees[0]->InsertPolygon (verts, num_verts);
+  else
+    rc1 = false;
 
   // -> -Z
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[1]->IsFull ())
   {
-    cam[i].x = -verts[i].x;
-    cam[i].y = verts[i].y;
-    cam[i].z = -verts[i].z;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = -verts[i].x;
+      cam[i].y = verts[i].y;
+      cam[i].z = -verts[i].z;
+    }
+    rc2 = trees[1]->InsertPolygon (cam, num_verts);
   }
-  bool rc2 = trees[1]->InsertPolygon (cam, num_verts);
+  else
+    rc2 = false;
 
   // -> X
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[2]->IsFull ())
   {
-    cam[i].x = verts[i].z;
-    cam[i].y = verts[i].y;
-    cam[i].z = -verts[i].x;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = verts[i].z;
+      cam[i].y = verts[i].y;
+      cam[i].z = -verts[i].x;
+    }
+    rc3 = trees[2]->InsertPolygon (cam, num_verts);
   }
-  bool rc3 = trees[2]->InsertPolygon (cam, num_verts);
+  else
+    rc3 = false;
 
   // -> -X
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[3]->IsFull ())
   {
-    cam[i].x = -verts[i].z;
-    cam[i].y = verts[i].y;
-    cam[i].z = verts[i].x;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = -verts[i].z;
+      cam[i].y = verts[i].y;
+      cam[i].z = verts[i].x;
+    }
+    rc4 = trees[3]->InsertPolygon (cam, num_verts);
   }
-  bool rc4 = trees[3]->InsertPolygon (cam, num_verts);
+  else
+    rc4 = false;
 
   // -> Y
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[4]->IsFull ())
   {
-    cam[i].x = verts[i].x;
-    cam[i].y = verts[i].z;
-    cam[i].z = -verts[i].y;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = verts[i].x;
+      cam[i].y = verts[i].z;
+      cam[i].z = -verts[i].y;
+    }
+    rc5 = trees[4]->InsertPolygon (cam, num_verts);
   }
-  bool rc5 = trees[4]->InsertPolygon (cam, num_verts);
+  else
+    rc5 = false;
 
   // -> -Y
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[5]->IsFull ())
   {
-    cam[i].x = verts[i].x;
-    cam[i].y = -verts[i].z;
-    cam[i].z = verts[i].y;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = verts[i].x;
+      cam[i].y = -verts[i].z;
+      cam[i].z = verts[i].y;
+    }
+    rc6 = trees[5]->InsertPolygon (cam, num_verts);
   }
-  bool rc6 = trees[5]->InsertPolygon (cam, num_verts);
+  else
+    rc6 = false;
+
   return rc1 || rc2 || rc3 || rc4 || rc5 || rc6;
 }
 
@@ -227,52 +257,68 @@ bool csCovcube::TestPolygon (csVector3* verts, int num_verts)
   int i;
 
   // -> Z
-  if (trees[0]->TestPolygon (verts, num_verts)) return true;
+  if (!trees[0]->IsFull ())
+    if (trees[0]->TestPolygon (verts, num_verts)) return true;
 
   // -> -Z
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[1]->IsFull ())
   {
-    cam[i].x = -verts[i].x;
-    cam[i].y = verts[i].y;
-    cam[i].z = -verts[i].z;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = -verts[i].x;
+      cam[i].y = verts[i].y;
+      cam[i].z = -verts[i].z;
+    }
+    if (trees[1]->TestPolygon (cam, num_verts)) return true;
   }
-  if (trees[1]->TestPolygon (cam, num_verts)) return true;
 
   // -> X
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[2]->IsFull ())
   {
-    cam[i].x = verts[i].z;
-    cam[i].y = verts[i].y;
-    cam[i].z = -verts[i].x;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = verts[i].z;
+      cam[i].y = verts[i].y;
+      cam[i].z = -verts[i].x;
+    }
+    if (trees[2]->TestPolygon (cam, num_verts)) return true;
   }
-  if (trees[2]->TestPolygon (cam, num_verts)) return true;
 
   // -> -X
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[3]->IsFull ())
   {
-    cam[i].x = -verts[i].z;
-    cam[i].y = verts[i].y;
-    cam[i].z = verts[i].x;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = -verts[i].z;
+      cam[i].y = verts[i].y;
+      cam[i].z = verts[i].x;
+    }
+    if (trees[3]->TestPolygon (cam, num_verts)) return true;
   }
-  if (trees[3]->TestPolygon (cam, num_verts)) return true;
 
   // -> Y
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[4]->IsFull ())
   {
-    cam[i].x = verts[i].x;
-    cam[i].y = verts[i].z;
-    cam[i].z = -verts[i].y;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = verts[i].x;
+      cam[i].y = verts[i].z;
+      cam[i].z = -verts[i].y;
+    }
+    if (trees[4]->TestPolygon (cam, num_verts)) return true;
   }
-  if (trees[4]->TestPolygon (cam, num_verts)) return true;
 
   // -> -Y
-  for (i = 0 ; i < num_verts ; i++)
+  if (!trees[5]->IsFull ())
   {
-    cam[i].x = verts[i].x;
-    cam[i].y = -verts[i].z;
-    cam[i].z = verts[i].y;
+    for (i = 0 ; i < num_verts ; i++)
+    {
+      cam[i].x = verts[i].x;
+      cam[i].y = -verts[i].z;
+      cam[i].z = verts[i].y;
+    }
+    if (trees[5]->TestPolygon (cam, num_verts)) return true;
   }
-  if (trees[5]->TestPolygon (cam, num_verts)) return true;
 
   return false;
 }
