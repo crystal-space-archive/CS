@@ -24,8 +24,8 @@
  * @{ 
  */
 
-#ifndef __CS_XORPAT_H__
-#define __CS_XORPAT_H__
+#ifndef __CS_CSGFX_XORPAT_H__
+#define __CS_CSGFX_XORPAT_H__
 
 #include "csextern.h"
 
@@ -45,5 +45,5 @@ extern CS_CSGFX_EXPORT csPtr<iImage> csCreateXORPatternImage(int width,
 
 /** @} */
 
-#endif // __CS_XORPAT_H__
+#endif // __CS_CSGFX_XORPAT_H__
 
