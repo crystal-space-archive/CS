@@ -21,33 +21,23 @@
 #if !defined(__ISOUNDSOURCE_H__)
 #define __ISOUNDSOURCE_H__
 
-#include "isndrdr.h"
-
 extern const GUID IID_ISoundSource;
-
-typedef struct
-{
-  /// Position of sound object
-  float fPosX, fPosY, fPosZ;
-  /// Velocity of sound object
-  float fVelX, fVelY, fVelZ;
-} csSoundSourceInfo;
+interface ISoundBuffer;
 
 interface ISoundSource : public IUnknown
 {
 public:
-  /// Play a source
-  STDMETHOD (PlaySource) (bool inLoop = false) PURE;
-  /// Stop to play a source
-  STDMETHOD (StopSource) () PURE;
-
   /// Set position of sound object
   STDMETHOD (SetPosition) (float x, float y, float z) PURE;
   /// Set velocity of sound object
   STDMETHOD (SetVelocity) (float x, float y, float z) PURE;
+  /// Get position of sound object
+  STDMETHOD (GetPosition) (float &x, float &y, float &z) PURE;
+  /// Get velocity of sound object
+  STDMETHOD (GetVelocity) (float &x, float &y, float &z) PURE;
 
-  /// Get all proprieties of sound object
-  STDMETHOD (GetInfoSource) (csSoundSourceInfo *info) PURE;
+  /// Get sound buffer
+  STDMETHOD (GetSoundBuffer) (ISoundBuffer **sound) PURE;
 };
 
 #endif // __ISOUNDSOURCE_H__
