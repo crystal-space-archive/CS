@@ -9,12 +9,31 @@
 # copyright notice is retained.  Send comments to <sunshine@sunshineco.com>.
 #
 #==============================================================================
+#-------------------------------------------------------------------------------
+# openstep.mak
+#
+#	Build-time configuration options for the OpenStep platform.
+#
+# *NOTE*
+#	The OpenStep 4.2 Objective-C++ compiler has a register allocation
+#	bug which causes it to corrupt the virtual-table pointer of classes
+#	whose parent class (and sometimes parent's parent class) have very
+#	small inline constructors.  This bug only manifests itself when the
+#	constructors are *not* inlined, such as when compiling for debug.
+#	When inlined, they work correctly.  To work around this problem, we
+#	must force use of inline functions even when compiling for debug.
+#	Consequently, NEXT.CFLAGS.DEBUG includes the -finline-functions
+#	directive.
+#
+#-------------------------------------------------------------------------------
 NEXT.FLAVOR=OPENSTEP
 NEXT.DESCRIPTION=OpenStep
 NEXT.ARCHS=m68k i386 sparc
 NEXT.SOURCE_DIRS=openstep
 NEXT.INCLUDE_DIRS=-FAppKit -FFoundation
-NEXT.CFLAGS=-Wmost -D_POSIX_SOURCE -D__STRICT_ANSI__
-NEXT.LIBS=-framework AppKit -framework Foundation
+NEXT.CFLAGS.GENERAL=-Wmost -D_POSIX_SOURCE -D__STRICT_ANSI__
+NEXT.CFLAGS.DEBUG=-finline-functions
+NEXT.LIBS=
+NEXT.LFLAGS.GENERAL=-framework AppKit -framework Foundation
 
 include mk/system/next.mak
