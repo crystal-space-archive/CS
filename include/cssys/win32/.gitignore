@@ -22,6 +22,8 @@
 
 /lualib.h
 
+/mikmod.h
+
 /png.h
 
 /pngconf.h
@@ -30,7 +32,15 @@
 
 /zlib.h
 
+/cal3d
+
 /divx
 
+/freetype
+
 /lib3ds
+
+/ogg
+
+/vorbis
 
