@@ -16,35 +16,27 @@
     Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
-#ifndef __SYSDRIV_H__
-#define __SYSDRIV_H__
+#ifndef __CS_SYSDRIV_H__
+#define __CS_SYSDRIV_H__
 
+// Include the platform-specific driver classes.
 
-// Include the system dependent driver classes.
-
-#if defined(OS_NEXT)
-#  include "cssys/next/shared/NeXTSystemDriver.h"
-#elif defined(OS_UNIX) && !defined(OS_BE)
-#  include "cssys/unix/unix.h"
-#endif
-
-#if defined(OS_WIN32)
-#  include "cssys/win32/win32.h"
-#endif
-
-#if defined(COMP_GCC) && defined(OS_DOS)
-#  include "cssys/djgpp/djgpp.h"
-#endif
-
-#if defined(OS_MACOS)
-#  include "cssys/mac/MacSystem.h"
-#endif
-
-#if defined(OS_OS2)
-#  include "cssys/os2/csos2.h"
-#endif
-
-#if defined(OS_BE)
+#if defined(OS_NEXT)		/* Must appear before OS_UNIX */
+#  include "cssys/next/NeXTSystemDriver.h"
+#elif defined(OS_BE)		/* Must appear before OS_UNIX */
 #  include "cssys/be/csbe.h"
+#elif defined(OS_UNIX)
+#  include "cssys/unix/unix.h"
+#elif defined(OS_WIN32)
+#  include "cssys/win32/win32.h"
+#elif defined(OS_MACOS)
+#  include "cssys/mac/MacSystem.h"
+#elif defined(OS_OS2)
+#  include "cssys/os2/csos2.h"
+#elif defined(OS_DOS) && defined(COMP_GCC)
+#  include "cssys/djgpp/djgpp.h"
+#else
+#  error Unable to locate platform-specific driver interface.
 #endif
-#endif //SYSDRIV_H
+
+#endif // __CS_SYSDRIV_H__
