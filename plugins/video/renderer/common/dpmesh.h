@@ -25,9 +25,10 @@ class csClipper;
 void DefaultDrawPolygonMesh (
   G3DPolygonMesh& mesh,
   iGraphics3D* g3d,
-  csTransform& o2c,
+  csReversibleTransform& o2c,
   csClipper* clipper,
   float aspect,
+  float inv_aspect,
   int width2,
   int height2);
 
