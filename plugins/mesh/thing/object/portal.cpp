@@ -28,35 +28,35 @@
 #include "iengine/camera.h"
 #include "iengine/shadows.h"
 
-SCF_IMPLEMENT_IBASE_EXT(csPortal)
+SCF_IMPLEMENT_IBASE_EXT(csPortalObsolete)
   SCF_IMPLEMENTS_EMBEDDED_INTERFACE(iPortal)
 SCF_IMPLEMENT_IBASE_EXT_END
 
-SCF_IMPLEMENT_EMBEDDED_IBASE (csPortal::Portal)
+SCF_IMPLEMENT_EMBEDDED_IBASE (csPortalObsolete::Portal)
   SCF_IMPLEMENTS_INTERFACE(iPortal)
 SCF_IMPLEMENT_EMBEDDED_IBASE_END
 
-csPortal::csPortal (csPolygon3DStatic* parent)
+csPortalObsolete::csPortalObsolete (csPolygon3DStatic* parent)
 {
   SCF_CONSTRUCT_EMBEDDED_IBASE (scfiPortal);
-  DG_TYPE (this, "csPortal");
+  DG_TYPE (this, "csPortalObsolete");
   filter_texture = 0;
   filter_r = 1;
   filter_g = 1;
   filter_b = 1;
   sector = 0;
   max_sector_visit = 5;
-  csPortal::parent = parent;
+  csPortalObsolete::parent = parent;
 }
 
-csPortal::~csPortal ()
+csPortalObsolete::~csPortalObsolete ()
 {
   if (filter_texture) filter_texture->DecRef ();
 }
 
-csPortal* csPortal::Clone ()
+csPortalObsolete* csPortalObsolete::Clone ()
 {
-  csPortal* clone = new csPortal (0);
+  csPortalObsolete* clone = new csPortalObsolete (0);
   clone->SetSector (sector);
   clone->flags.SetAll (flags.Get ());
   clone->warp_obj = warp_obj;
@@ -73,37 +73,37 @@ csPortal* csPortal::Clone ()
   return clone;
 }
 
-iSector *csPortal::GetSector () const
+iSector *csPortalObsolete::GetSector () const
 {
   return sector;
 }
 
-void csPortal::SetSector (iSector *s)
+void csPortalObsolete::SetSector (iSector *s)
 {
   sector = s;
 }
 
-csFlags &csPortal::GetFlags ()
+csFlags &csPortalObsolete::GetFlags ()
 {
   return flags;
 }
 
-const csVector3* csPortal::GetVertices () const
+const csVector3* csPortalObsolete::GetVertices () const
 {
   return parent->GetParent ()->GetVertices ();
 }
 
-int* csPortal::GetVertexIndices () const
+int* csPortalObsolete::GetVertexIndices () const
 {
   return parent->GetVertexIndices ();
 }
 
-int csPortal::GetVertexIndicesCount () const
+int csPortalObsolete::GetVertexIndicesCount () const
 {
   return parent->GetVertexCount ();
 }
 
-bool csPortal::CompleteSector (iBase *context)
+bool csPortalObsolete::CompleteSector (iBase *context)
 {
   if (sector)
   {
@@ -140,7 +140,7 @@ bool csPortal::CompleteSector (iBase *context)
   return false;
 }
 
-void csPortal::ObjectToWorld (const csReversibleTransform &t,
+void csPortalObsolete::ObjectToWorld (const csReversibleTransform &t,
   csReversibleTransform& warp_wor) const
 {
   if (flags.Check (CS_PORTAL_STATICDEST))
@@ -149,13 +149,13 @@ void csPortal::ObjectToWorld (const csReversibleTransform &t,
     warp_wor = t.GetInverse () * warp_obj * t;
 }
 
-void csPortal::HardTransform (const csReversibleTransform &t)
+void csPortalObsolete::HardTransform (const csReversibleTransform &t)
 {
   if (flags.Check (CS_PORTAL_WARP))
     ObjectToWorld (t, warp_obj);
 }
 
-void csPortal::SetWarp (const csTransform &t)
+void csPortalObsolete::SetWarp (const csTransform &t)
 {
   flags.Set (CS_PORTAL_WARP);
   warp_obj = t;
@@ -166,7 +166,7 @@ void csPortal::SetWarp (const csTransform &t)
       (((m.Col1 () % m.Col2 ()) * m.Col3 ()) < 0));
 }
 
-void csPortal::SetWarp (
+void csPortalObsolete::SetWarp (
   const csMatrix3 &m_w,
   const csVector3 &v_w_before,
   const csVector3 &v_w_after)
@@ -187,24 +187,24 @@ void csPortal::SetWarp (
       (((m.Col1 () % m.Col2 ()) * m.Col3 ()) < 0));
 }
 
-const csReversibleTransform &csPortal::GetWarp () const
+const csReversibleTransform &csPortalObsolete::GetWarp () const
 {
   return warp_obj;
 }
 
-void csPortal::SetFilter (iTextureHandle *ft)
+void csPortalObsolete::SetFilter (iTextureHandle *ft)
 {
   if (ft) ft->IncRef ();
   if (filter_texture) filter_texture->DecRef ();
   filter_texture = ft;
 }
 
-iTextureHandle *csPortal::GetTextureFilter () const
+iTextureHandle *csPortalObsolete::GetTextureFilter () const
 {
   return filter_texture;
 }
 
-void csPortal::SetFilter (float r, float g, float b)
+void csPortalObsolete::SetFilter (float r, float g, float b)
 {
   filter_r = r;
   filter_g = g;
@@ -216,14 +216,14 @@ void csPortal::SetFilter (float r, float g, float b)
   }
 }
 
-void csPortal::GetColorFilter (float &r, float &g, float &b) const
+void csPortalObsolete::GetColorFilter (float &r, float &g, float &b) const
 {
   r = filter_r;
   g = filter_g;
   b = filter_b;
 }
 
-csVector3 csPortal::Warp (const csReversibleTransform& t,
+csVector3 csPortalObsolete::Warp (const csReversibleTransform& t,
     const csVector3 &pos) const
 {
   if (flags.Check (CS_PORTAL_WARP))
@@ -240,7 +240,7 @@ csVector3 csPortal::Warp (const csReversibleTransform& t,
   }
 }
 
-void csPortal::WarpSpace (const csReversibleTransform& warp_wor,
+void csPortalObsolete::WarpSpace (const csReversibleTransform& warp_wor,
     csReversibleTransform &t, bool &mirror) const
 {
   // warp_wor is a world -> warp space transformation.
@@ -251,7 +251,7 @@ void csPortal::WarpSpace (const csReversibleTransform& warp_wor,
   if (flags.Check (CS_PORTAL_MIRROR)) mirror = !mirror;
 }
 
-bool csPortal::Draw (
+bool csPortalObsolete::Draw (
   csPolygon2D *new_clipper,
   iPolygon3D *portal_polygon,
   const csReversibleTransform& t,
@@ -328,7 +328,7 @@ bool csPortal::Draw (
   return true;
 }
 
-iPolygon3D *csPortal::HitBeam (
+iPolygon3D *csPortalObsolete::HitBeam (
   const csReversibleTransform& t,
   const csVector3 &start,
   const csVector3 &end,
@@ -359,7 +359,7 @@ iPolygon3D *csPortal::HitBeam (
 }
 
 #if 0
-iMeshWrapper *csPortal::HitBeam (
+iMeshWrapper *csPortalObsolete::HitBeam (
   const csVector3 &start,
   const csVector3 &end,
   csVector3 &isect,
@@ -386,7 +386,7 @@ iMeshWrapper *csPortal::HitBeam (
 }
 #endif
 
-void csPortal::CheckFrustum (iFrustumView *lview,
+void csPortalObsolete::CheckFrustum (iFrustumView *lview,
     const csReversibleTransform& t, int alpha)
 {
   if (!CompleteSector (lview)) return ;
@@ -516,27 +516,27 @@ stop:
   }
 }
 
-void csPortal::SetMirror (const csPlane3& plane)
+void csPortalObsolete::SetMirror (const csPlane3& plane)
 {
   SetWarp (csTransform::GetReflect (plane));
 }
 
-void csPortal::SetPortalCallback (iPortalCallback *cb)
+void csPortalObsolete::SetPortalCallback (iPortalCallback *cb)
 {
   portal_cb_vector.Push (cb);
 }
 
-iPortalCallback *csPortal::GetPortalCallback (int idx) const
+iPortalCallback *csPortalObsolete::GetPortalCallback (int idx) const
 {
   return portal_cb_vector[idx];
 }
 
-void csPortal::SetMissingSectorCallback (iPortalCallback *cb)
+void csPortalObsolete::SetMissingSectorCallback (iPortalCallback *cb)
 {
   sector_cb_vector.Push (cb);
 }
 
-iPortalCallback *csPortal::GetMissingSectorCallback (int idx) const
+iPortalCallback *csPortalObsolete::GetMissingSectorCallback (int idx) const
 {
   return sector_cb_vector[idx];
 }
