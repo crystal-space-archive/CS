@@ -29,11 +29,22 @@ class ctQuaternion : public csQuaternion {
  public:
   ctQuaternion(real r, real x, real y, real z) : csQuaternion(r, x, y, z) {}
   ctQuaternion(ctVector3 x) : csQuaternion(csVector3(x[0], x[1], x[2])) {}
+  ctQuaternion(csQuaternion q) : csQuaternion(q.r, q.x, q.y, q.z) {}
   ctQuaternion() {}
   ~ctQuaternion() {}
 
   ctMatrix3 to_matrix();
-  void from_matrix(ctMatrix3& M);
+  void      from_matrix(ctMatrix3& M);
+
+  // Just like the other Rotate, but with ctVector3, not csVector3
+  ctVector3 Rotate(ctVector3 pt) {
+    ctQuaternion p(pt);
+    ctQuaternion qConj(r, -x, -y, -z);
+
+    p = ctQuaternion(*this * p);
+    p *= qConj;
+    return ctVector3(p.x, p.y, p.z);
+  }
 };
 
 #endif // CTQUATERNION_H
