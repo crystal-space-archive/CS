@@ -19,6 +19,8 @@
 
 /*.exe
 
+/*.ilk
+
 /*.log
 
 /*.zip
@@ -28,6 +30,8 @@
 /*.pyd
 
 /*.csplugin
+
+/*.manifest
 
 /config.*
 
