@@ -47,7 +47,7 @@ public:
   /**
    * Make a new empty polygon.
    */
-  csPoly2D ();
+  csPoly2D (int start_size = 10);
 
   /// Copy constructor.
   csPoly2D (csPoly2D& copy);

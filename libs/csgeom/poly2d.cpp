@@ -28,10 +28,10 @@ csPoly2DFactory* csPoly2DFactory::SharedFactory()
   return p;
 }
 
-csPoly2D::csPoly2D ()
+csPoly2D::csPoly2D (int start_size)
 {
-  max_vertices = 10;
-  CHK (vertices = new csVector2 [10]);
+  max_vertices = start_size;
+  CHK (vertices = new csVector2 [max_vertices]);
   MakeEmpty ();
 }
 
