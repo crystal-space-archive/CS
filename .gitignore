@@ -35,6 +35,8 @@
 
 /config.mak*
 
+/autom4te.cache
+
 /Jamconfig
 
 /Jamfile
