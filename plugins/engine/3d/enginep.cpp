@@ -17,7 +17,7 @@
 */
 
 #include "cssysdef.h"
-#include "csengine/engine.h"
+#include "plugins/engine/3d/engine.h"
 
 CS_IMPLEMENT_PLUGIN
 
