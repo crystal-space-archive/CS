@@ -1,4 +1,0 @@
-@c -*-texinfo-*-
-@set UPDATED 4 November 2002
-@set EDITION 95.dev.6
-@set VERSION 95.dev
