@@ -517,7 +517,7 @@ struct iGraphics3D : public iPlugIn
   virtual void GetClipper (csVector2* vertices, int& num_vertices) = 0;
 
   /// Debugging only: get a pointer to Z-buffer at some location
-  virtual unsigned long *GetZBuffAt (int x, int y) = 0;
+  virtual uint32 *GetZBuffAt (int x, int y) = 0;
 
   /// Get Z-buffer value at given X,Y position
   virtual float GetZBuffValue (int x, int y) = 0;

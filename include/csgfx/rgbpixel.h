@@ -93,11 +93,11 @@ struct csRGBpixel
   unsigned char red, green, blue, alpha;
   /// Constructor (initialize to zero, alpha to 255)
   csRGBpixel () /* : red(0), green(0), blue(0), alpha(255) {} */
-  { *(ULong *)this = (ULong)~RGB_MASK; }
+  { *(uint32 *)this = (uint32)~RGB_MASK; }
   /// Copy constructor
   csRGBpixel (const csRGBpixel& p)
   /* : red (p.red), green (p.green), blue (p.blue), alpha (p.alpha) {} */
-  { *(ULong *)this = *(ULong *)&p; }
+  { *(uint32 *)this = *(uint32 *)&p; }
   /// Yet another copy constructor
   csRGBpixel (const csRGBcolor& c) :
     red (c.red), green (c.green), blue (c.blue), alpha (255) {}
@@ -110,7 +110,7 @@ struct csRGBpixel
   /// Compare with an csRGBpixel (including alpha value)
   bool operator == (const csRGBpixel& p) const
   /* { return (p.red == red) && (p.green == green) && (p.blue == blue); } */
-  { return *(ULong *)this == *(ULong *)&p; }
+  { return *(uint32 *)this == *(uint32 *)&p; }
   /// Check if the csRGBpixel is not equal to an csRGBcolor
   bool operator != (const csRGBcolor& c) const
   { return !operator == (c); }
@@ -122,7 +122,7 @@ struct csRGBpixel
   { return csRGBcolor (red, green, blue); }
   /// Compare with another csRGBpixel, but don't take alpha into account
   bool eq (const csRGBpixel& p) const
-  { return ((*(ULong *)this) & RGB_MASK) == ((*(ULong *)&p) & RGB_MASK); }
+  { return ((*(uint32 *)this) & RGB_MASK) == ((*(uint32 *)&p) & RGB_MASK); }
   /// Get the pixel intensity
   int Intensity ()
   { return (red + green + blue) / 3; }
@@ -134,7 +134,7 @@ struct csRGBpixel
   { red = r; green = g; blue = b; alpha = a; }
   void Set (const csRGBpixel& p)
   /* : red (p.red), green (p.green), blue (p.blue), alpha (p.alpha) {} */
-  { *(ULong *)this = *(ULong *)&p; }
+  { *(uint32 *)this = *(uint32 *)&p; }
 };
 
 // We don't need RGB_MASK anymore
