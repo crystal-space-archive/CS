@@ -19,6 +19,7 @@
 
 #include "cssysdef.h"
 #include "cstypes.h"
+#include "csutil/ref.h"
 #include "csutil/csvector.h"
 #include "csutil/scf.h"
 #include "csutil/hashmap.h"
@@ -29,12 +30,22 @@
 #include "ivideo/effects/eflayer.h"
 #include "eflayer.h"
 
+csEffectPass::csEffectPass()
+{
+  SCF_CONSTRUCT_IBASE( NULL );
+}
+
+csEffectPass::~csEffectPass ()
+{
+}
+
 iEffectLayer* csEffectPass::CreateLayer()
 {
-  csEffectLayer* layerobj = new csEffectLayer();
-  csRef<iEffectLayer> layer (SCF_QUERY_INTERFACE( layerobj, iEffectLayer ));
+  csRef<iEffectLayer> layer = 
+    csPtr<iEffectLayer> (new csEffectLayer());
+  
   layers.Push( layer );
-  layer->IncRef ();	// To avoid smart pointer release.
+  
   return layer;
 }
 
@@ -45,5 +56,19 @@ int csEffectPass::GetLayerCount()
 
 iEffectLayer* csEffectPass::GetLayer( int layer )
 {
-  return (iEffectLayer*)(layers.Get( layer ));
+  return layers.Get (layer);
 }
+
+iBase* csEffectPass::GetRendererData ()
+{
+  return rendererData;
+}
+
+void csEffectPass::SetRendererData (iBase* data)
+{
+  rendererData = data;
+}
+
+SCF_IMPLEMENT_IBASE( csEffectPass )
+  SCF_IMPLEMENTS_INTERFACE (iEffectPass)
+SCF_IMPLEMENT_IBASE_END
