@@ -38,13 +38,11 @@ SCF_VERSION (iThing, 0, 0, 2);
  */
 struct iThing : public iBase
 {
-  /// Used by the engine to retrieve internal sector object (ugly)
+  /// Used by the engine to retrieve internal thing object (ugly)
   virtual csThing *GetPrivateObject () = 0;
 
   /// Get the movable for this thing.
   virtual iMovable* GetMovable () = 0;
-  /// Update the thing after doing a move.
-  virtual void UpdateMove () = 0;
 };
 
 #endif
