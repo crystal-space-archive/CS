@@ -21,47 +21,6 @@
 #include "cachedll.h"
 #include "csutil/win32/DbgHelpAPI.h"
 
-cswinCacheDLL* DbgHelp::dll = 0;
-bool DbgHelp::dllLoaded = false;
-int DbgHelp::refCount = false;
-#define FUNC_GROUP_BEGIN(name)	    \
-  bool DbgHelp::name ## _avail = false;
-#define FUNC_GROUP_END
-#define FUNC(ret, name, args)		    \
-  DbgHelp::PFN ## name DbgHelp::name = 0;
-#include "csutil/win32/DbgHelpAPI.fun"
+#define CS_API_DLL		"dbghelp.dll"
 
-void DbgHelp::IncRef()
-{
-  refCount++;
-}
-
-void DbgHelp::DecRef()
-{
-  refCount--;
-  if (refCount == 0)
-  {
-    delete dll; 
-    dll = 0;
-    dllLoaded = false;
-  }
-}
-
-bool DbgHelp::Available ()
-{
-  if (!dllLoaded)
-  {
-    dllLoaded = true;
-    dll = new cswinCacheDLL ("dbghelp.dll");
-    if ((dll != 0) && (*dll != 0))
-    {
-      #define FUNC_GROUP_BEGIN(name)	    \
-	name ## _avail = true
-      #define FUNC_GROUP_END		    ;
-      #define FUNC(ret, name, args)		    \
-	&& (name = (PFN ## name)GetProcAddress (*dll, #name))
-      #include "csutil/win32/DbgHelpAPI.fun"
-    }
-  }
-  return dll != 0;
-}
+#include "APIdefine.inc"
