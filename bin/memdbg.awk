@@ -2,10 +2,9 @@
 #
 # This script is intended to extract all useful information from output of
 #
-# nm --numeric-sort -f sysv --debug-syms --demangle
+# nm -f sysv --numeric-sort --debug-syms
 #
-# command. The information is redirected to a file that is used by memdbg
-# memory debugger. Memory debugger expects this file to be called memdbg.map
+# command. This is known to work with a.out format.
 
 # Function that converts from hexadecimal to decimal
 function hexval (str)
@@ -42,8 +41,6 @@ function stripspc (str)
 # The startup function that performs initialization
 BEGIN {
   FS = "|";
-  print "O", (OPTIONS == "") ? "aslb" : OPTIONS;
-
   modname = ""; modaddr = -1;
   funname = ""; funaddr = -1;
   labname = ""; labaddr = -1;
@@ -91,18 +88,4 @@ BEGIN {
   addr = hexval($2)
   line = hexval($5)
   printf "L %x %d\n", addr, line
-}
-
-# Demangled function names comes with their class equal to "t" or "T" and
-# they always contain an opening and an closing bracket.
-{
-  class = tolower($3)
-  gsub(" ", "", class)
-  if (class == "t" && index ($1, "(") && index ($1, ")"))
-  {
-    labaddr = hexval($2)
-    labname = striplastspc($1)
-    if (labaddr == funaddr)
-      funname = labname
-  }
 }
