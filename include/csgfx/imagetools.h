@@ -38,7 +38,7 @@ class CS_CSGFX_EXPORT csImageTools
 {
 public:
   /// Compute the size of an image data, in bytes.
-  static inline size_t ComputeDataSize (const iImage* img) 
+  static inline size_t ComputeDataSize (iImage* img) 
   {
     return img->GetWidth() * img->GetHeight() * 
       (((img->GetFormat() & CS_IMGFMT_MASK) == CS_IMGFMT_PALETTED8) ? 1 : 
