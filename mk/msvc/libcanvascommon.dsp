@@ -240,6 +240,10 @@ SOURCE="$(InputPath)"
 # PROP Default_Filter ""
 # Begin Source File
 
+SOURCE=..\..\plugins\video\canvas\common\cursorconvert.cpp
+# End Source File
+# Begin Source File
+
 SOURCE=..\..\plugins\video\canvas\common\fontcache.cpp
 # End Source File
 # Begin Source File
@@ -262,6 +266,10 @@ SOURCE=..\..\plugins\video\canvas\common\x11-keys.cpp
 # Begin Group "Header Files"
 
 # PROP Default_Filter ""
+# Begin Source File
+
+SOURCE=..\..\plugins\video\canvas\common\cursorconvert.h
+# End Source File
 # Begin Source File
 
 SOURCE=..\..\plugins\video\canvas\common\fontcache.h
