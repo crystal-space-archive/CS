@@ -40,9 +40,9 @@ public:
   csObjectRegistry ();
   /// Client must explicitly call Clear().
   virtual ~csObjectRegistry () {}
-  void Clear ();
 
   SCF_DECLARE_IBASE;
+  virtual void Clear ();
   virtual bool Register (iBase* obj, char const* tag = NULL);
   virtual void Unregister (iBase* obj, char const* tag = NULL);
   virtual iBase* Get (char const* tag);
