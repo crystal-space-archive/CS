@@ -1,8 +1,4 @@
-/freetype.h
-
-/fterrid.h
-
-/ftnameid.h
+/iconv.h
 
 /ioapi.h
 
@@ -60,12 +56,6 @@
 
 /libmng_zlib.h
 
-/lua.h
-
-/luadebug.h
-
-/lualib.h
-
 /mikmod.h
 
 /png.h
@@ -80,17 +70,15 @@
 
 /zip.h
 
+/AL
+
 /cal3d
-
-/divx
-
-/divx4
-
-/freetype
 
 /freetype2
 
 /lib3ds
+
+/libxml
 
 /ogg
 
