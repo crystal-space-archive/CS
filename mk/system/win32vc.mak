@@ -174,6 +174,9 @@ O=.obj
 # We don't need separate directories for dynamic libraries
 OUTSUFX.yes=
 
+# Use makedep to build dependencies
+DEPEND_TOOL=mkdep
+
 endif # ifeq ($(MAKESECTION),defines)
 
 #-------------------------------------------------------------- postdefines ---#
@@ -188,11 +191,6 @@ ifeq ($(USE_DLL),no)
 DO.LINK.CONSOLE.EXE+=$(CR)$(DO.BIND.RES)
 DO.LINK.EXE+=$(CR)$(DO.BIND.RES)
 endif
-
-# Can someone find a better way to generate dependencies and such?
-# Maybe somebody has ported makedepend or makedep or something like it?
-DO.DEP = gcc -MM $(filter-out $(CFLAGS.GENERAL) $(CFLAGS.optimize) $(CFLAGS.debug),\
-  $(subst -d,-D,$(CFLAGS))) $(CFLAGS.INCLUDE) $^ | sed $(SED_DEPEND) >$(subst /,\,$@)
 
 endif # ifeq ($(MAKESECTION),postdefines)
 
