@@ -1,5 +1,5 @@
 #ifndef __AWS_COMMAND_BUTTON_H__
-# define __AWS_COMMAND_BUTTON_H__
+#define __AWS_COMMAND_BUTTON_H__
 
 /**************************************************************************
     Copyright (C) 2000-2001 by Christopher Nelson
