@@ -19,7 +19,7 @@
 
 class cswinCacheDLL;
 
-class CS_API_NAME
+class CS_CSUTIL_EXPORT CS_API_NAME
 {
 private:
   static cswinCacheDLL* dll;
