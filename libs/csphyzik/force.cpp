@@ -20,8 +20,9 @@
 
 #include "sysdef.h"
 #include "csphyzik/force.h"
-#include "csphyzik/refframe.h"
 #include "csphyzik/phyzent.h"
+#include "csphyzik/bodyforce.h"
+#include "csphyzik/refframe.h"
 
 ctForce::ctForce() :
   direction(0), origin(0), RF( ctReferenceFrame::universe() )
