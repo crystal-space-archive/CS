@@ -37,6 +37,7 @@ static int const SIZEOF_MD2LONG = 4;
 static int const SIZEOF_MD2FLOAT = 4;
 static int const SIZEOF_MD2SKINNAME = 64;
 static int const SIZEOF_MD2FRAMENAME = 16;
+static int const SIZEOF_MD2HEADER = 15*SIZEOF_MD2LONG;
 
 CS_DECLARE_TYPED_VECTOR (csStringVector, csString);
 CS_DECLARE_OBJECT_VECTOR (csVertexFrameVector, iModelDataVertices);
@@ -182,6 +183,33 @@ static bool CheckMD2Version (csDataStream &in)
   return true;
 }
 
+#define CS_MD2_READ(num,name)						\
+  hdr->name = get_le_long (buf + num * SIZEOF_MD2LONG);
+
+static void ReadMD2Header (csMD2Header *hdr, csDataStream *in)
+{
+  char buf [SIZEOF_MD2HEADER];
+  in->Read (buf, SIZEOF_MD2HEADER);
+
+  CS_MD2_READ (0, SkinWidth);
+  CS_MD2_READ (1, SkinHeight);
+  CS_MD2_READ (2, FrameSize);
+  CS_MD2_READ (3, SkinCount);
+  CS_MD2_READ (4, VertexCount);
+  CS_MD2_READ (5, TexelCount);
+  CS_MD2_READ (6, TriangleCount);
+  CS_MD2_READ (7, glcmds);
+  CS_MD2_READ (8, FrameCount);
+  CS_MD2_READ (9, SkinOffset);
+  CS_MD2_READ (10, TexelOffset);
+  CS_MD2_READ (11, TriangleOffset);
+  CS_MD2_READ (12, FramesOffset);
+  CS_MD2_READ (13, GLCommandsOffset);
+  CS_MD2_READ (14, FileSize);
+}
+
+#undef CS_MD2_READ
+
 iModelData *csModelConverterMD2::Load (UByte *Buffer, ULong Size)
 {
   // prepare input buffer
@@ -200,7 +228,7 @@ iModelData *csModelConverterMD2::Load (UByte *Buffer, ULong Size)
 
   // read MD2 header
   csMD2Header Header;
-  in.Read (&Header, sizeof (Header));
+  ReadMD2Header (&Header, &in);
 
   // read in texmap (skin) names - skin names are 64 bytes long
   csStringVector SkinNames;
