@@ -55,8 +55,8 @@ public:
 
   static VOS::MetaObject* new_csMetaObject3D(VOS::VobjectBase* superobject, const std::string& type);
 
-  virtual void setup(csVosA3DL* vosa3dl, csVosSector* sect);
-  csRef<csVosObject3D> getCSinterface();
+  virtual void Setup(csVosA3DL* vosa3dl, csVosSector* sect);
+  csRef<csVosObject3D> GetCSinterface();
 };
 
 #endif
