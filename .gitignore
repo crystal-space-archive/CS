@@ -27,6 +27,8 @@
 
 /*.txt
 
+/csconfig.tmp
+
 /config.mak*
 
 /cache.mak*
