@@ -21,7 +21,6 @@
 #include <stdarg.h>
 #include "cssysdef.h"
 #include "cssys/os2/csos2.h"
-#include "csutil/inifile.h"
 #include "isystem.h"
 
 #undef SEVERITY_ERROR
