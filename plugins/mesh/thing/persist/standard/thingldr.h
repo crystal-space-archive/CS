@@ -30,6 +30,10 @@ struct iPluginManager;
 struct iObjectRegistry;
 struct iSyntaxService;
 struct iReporter;
+struct iThingState;
+struct iThingFactoryState;
+struct iMeshObject;
+struct iMeshObjectType;
 
 /**
  * Private information during the loading process of a thing.
@@ -37,10 +41,16 @@ struct iReporter;
 class ThingLoadInfo
 {
 public:
+  csRef<iMeshObjectType> type;
+  csRef<iMeshObject> obj;
+  csRef<iThingState> thing_state;
+  csRef<iThingFactoryState> thing_fact_state;
   iMaterialWrapper* default_material;
   float default_texlen;
   bool use_mat_set;
   char* mat_set_name;
+  bool load_factory;	// If true we are loading a factory.
+  bool global_factory;	// We are using a global factory ('factory' or 'clone').
 
   ThingLoadInfo () : default_material (NULL),
     default_texlen (1),
@@ -60,21 +70,18 @@ public:
  */
 class csThingLoader : public iLoaderPlugin
 {
-private:
+public:
   iObjectRegistry* object_reg;
   csRef<iSyntaxService> synldr;
   csRef<iReporter> reporter;
+  
   csStringHash xmltokens;
 
-  bool ParseCurve (iCurve* curve, iLoaderContext* ldr_context,
-  	iDocumentNode* node);
   bool LoadThingPart (iThingEnvironment* te,
   	iDocumentNode* node, iLoaderContext* ldr_context,
 	iObjectRegistry* object_reg, iReporter* reporter,
 	iSyntaxService *synldr, ThingLoadInfo& info,
-	iEngine* engine, iThingState* thing_state,
-	iThingFactoryState* thing_fact_state,
-	int vt_offset, bool isParent);
+	iEngine* engine, int vt_offset, bool isParent);
 
 public:
   SCF_DECLARE_IBASE;
@@ -97,6 +104,22 @@ public:
     { return scfParent->Initialize (p); }
   } scfiComponent;
   friend struct eiComponent;
+};
+
+/**
+ * Thing factory loader.
+ */
+class csThingFactoryLoader : public csThingLoader
+{
+public:
+  /// Constructor.
+  csThingFactoryLoader (iBase* parent) : csThingLoader (parent) { }
+  /// Destructor.
+  virtual ~csThingFactoryLoader () { }
+
+  /// Parse a given node and return a new object for it.
+  virtual csPtr<iBase> Parse (iDocumentNode* node,
+    iLoaderContext* ldr_context, iBase* context);
 };
 
 /**

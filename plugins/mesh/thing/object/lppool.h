@@ -23,7 +23,6 @@
 
 class csLightPatchPool;
 class csPolygon3D;
-class csCurve;
 struct iDynLight;
 struct iShadowBlock;
 
@@ -52,8 +51,6 @@ private:
 
   /// Polygon that this light patch is for.
   csPolygon3D* polygon;
-  /// Curve that this light patch is for
-  csCurve* curve;
 
   /// Light that this light patch originates from.
   iDynLight* light;
@@ -93,11 +90,6 @@ public:
   csPolygon3D* GetPolygon () { return polygon; }
 
   /**
-   * Get the curve that this light patch belongs too.
-   */
-  csCurve* GetCurve () { return curve; }
-
-  /**
    * Get the light that this light patch belongs too.
    */
   iDynLight* GetLight () { return light; }
@@ -126,9 +118,7 @@ public:
   csLightPatch* GetNext () { return next; }
 
   /// Set polygon.
-  void SetPolyCurve (csPolygon3D* pol) { polygon = pol; curve = NULL; }
-  /// Set curve.
-  void SetPolyCurve (csCurve* c) { curve = c; polygon = NULL; }
+  void SetPolyCurve (csPolygon3D* pol) { polygon = pol; }
   /// Set light.
   void SetLight (iDynLight* l) { light = l; }
   /// Add to list.
@@ -148,7 +138,6 @@ public:
     else first = next;
     prev= next= NULL;
     polygon = NULL;
-    curve = NULL;
   }
 
   /// Set the light frustum.

@@ -20,7 +20,6 @@
 #include "csgeom/frustum.h"
 #include "lppool.h"
 #include "polygon.h"
-#include "curve.h"
 #include "iengine/shadows.h"
 
 csLightPatch::csLightPatch ()
@@ -44,7 +43,6 @@ csLightPatch::~csLightPatch ()
 void csLightPatch::RemovePatch ()
 {
   if (polygon) polygon->UnlinkLightpatch (this);
-  if (curve) curve->UnlinkLightPatch (this);
   shadows->DeleteShadows ();
   if (light_frustum)
   {

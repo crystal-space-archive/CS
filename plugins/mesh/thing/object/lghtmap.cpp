@@ -20,7 +20,6 @@
 #include "lghtmap.h"
 #include "polygon.h"
 #include "thing.h"
-#include "curve.h"
 #include "csutil/util.h"
 #include "csutil/debug.h"
 #include "csutil/memfile.h"
@@ -35,13 +34,10 @@ csShadowMap::csShadowMap ()
 {
   Light = NULL;
   max_shadow = 255;  // use worst case until calc'd
-  DG_ADD (this, NULL);
-  DG_TYPE (this, "csShadowMap");
 }
 
 csShadowMap::~csShadowMap ()
 {
-  DG_REM (this);
 }
 
 void csShadowMap::Alloc (iLight *l, int w, int h)
@@ -82,8 +78,6 @@ SCF_IMPLEMENT_IBASE_END
 csLightMap::csLightMap ()
 {
   SCF_CONSTRUCT_IBASE (NULL);
-  DG_ADDI (this, NULL);
-  DG_TYPE (this, "csLightMap");
   first_smap = NULL;
   cachedata = NULL;
   delayed_light_info = NULL;
@@ -97,14 +91,12 @@ csLightMap::~csLightMap ()
   while (first_smap)
   {
     csShadowMap *smap = first_smap->next;
-    DG_UNLINK (this, first_smap);
     delete first_smap;
     first_smap = smap;
   }
 
   static_lm.Clear ();
   real_lm.Clear ();
-  DG_REM (this);
 }
 
 void csLightMap::SetLightCellSize (int size)
@@ -116,7 +108,6 @@ void csLightMap::SetLightCellSize (int size)
 void csLightMap::DelShadowMap (csShadowMap *smap)
 {
   first_smap = smap->next;
-  DG_UNLINK (this, smap);
   delete smap;
 }
 
@@ -126,7 +117,6 @@ csShadowMap *csLightMap::NewShadowMap (iLight *light, int w, int h)
   smap->Light = light;
   smap->next = first_smap;
   first_smap = smap;
-  DG_LINK (this, smap);
 
   smap->Alloc (light, w, h);
 
@@ -171,38 +161,6 @@ void csLightMap::Alloc (int w, int h, int r, int g, int b)
   for (i = 0; i < lm_size; i++) map[i] = def;
 }
 
-void csLightMap::CopyLightMap (csLightMap *source)
-{
-  lm_size = source->lm_size;
-  static_lm.Copy (&source->static_lm);
-  real_lm.Copy (&source->real_lm);
-  lwidth = source->lwidth;
-  lheight = source->lheight;
-  rwidth = source->rwidth;
-  rheight = source->rheight;
-
-  csShadowMap *smap, *smap2;
-  while (first_smap)
-  {
-    smap = first_smap->next;
-    DG_UNLINK (this, first_smap);
-    delete first_smap;
-    first_smap = smap;
-  }
-
-  smap = source->first_smap;
-  while (smap)
-  {
-    smap2 = new csShadowMap ();
-    smap2->next = first_smap;
-    first_smap = smap2;
-    DG_LINK (this, smap2);
-    smap2->Copy (smap);
-    smap = smap->next;
-  }
-  max_static_color_values = source->max_static_color_values;
-}
-
 struct PolySave
 {
   char header[4];
@@ -228,7 +186,6 @@ const char* csLightMap::ReadFromCache (
   int w,
   int h,
   csPolygon3D* poly,
-  csCurve* curve,
   iEngine *engine)
 {
   PolySave ps, pswanted;
@@ -237,16 +194,7 @@ const char* csLightMap::ReadFromCache (
   iLight *light;
   int i;
 
-  csThing* parent;
-
-  if (poly)
-  {
-    parent = poly->GetParent ();
-  }
-  else
-  {
-    parent = curve->GetParentThing ();
-  }
+  csThing* parent = poly->GetParent ();
 
   SetSize (w, h);
 
@@ -442,7 +390,6 @@ stop:
 void csLightMap::Cache (
   iFile* file,
   csPolygon3D *poly,
-  csCurve *curve,
   iEngine *engine)
 {
   (void)engine;

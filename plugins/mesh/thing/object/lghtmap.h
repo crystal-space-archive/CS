@@ -27,7 +27,6 @@
 class csPolyTexture;
 class csThing;
 class csPolygon3D;
-class csCurve;
 class csDelayedLightingInfo;
 class csObject;
 struct iLight;
@@ -113,20 +112,6 @@ private:
   /// Calculate and save max_static_color_values after static_lm is loaded.
   void CalcMaxStatic ();
 
-#if 0
-  /**
-   * Convert three lightmap tables to the right mixing mode.
-   * This function assumes that mixing mode is one of FAST_Wxx
-   * and will not function correctly if called with NOCOLOR, TRUE_RGB
-   * or FAST_RGB.<br>
-   * This function correctly recognizes a dynamic lightmap which only
-   * contains shadow information and does not do the conversion in that
-   * case.
-   */
-  void ConvertToMixingMode (unsigned char* mr, unsigned char* mg,
-			    unsigned char* mb, int sz);
-#endif
-
   /**
    * Calculate the sizes of this lightmap.
    */
@@ -179,9 +164,6 @@ public:
    */
   void Alloc (int w, int h, int r, int g, int b);
 
-  /// Copy a lightmap.
-  void CopyLightMap (csLightMap* source);
-
   /**
    * Create a ShadowMap for this LightMap.
    */
@@ -210,13 +192,12 @@ public:
    * otherwise a description of the error.
    */
   const char* ReadFromCache (iFile* file, int w, int h,
-    csPolygon3D* poly, csCurve* curve, iEngine*);
+    csPolygon3D* poly, iEngine*);
 
   /**
    * Write lightmap to a file.
    */
-  void Cache (iFile* file, csPolygon3D* poly,
-  	csCurve* curve, iEngine*);
+  void Cache (iFile* file, csPolygon3D* poly, iEngine*);
 
   /**
    * Convert the lightmaps to the correct mixing mode.

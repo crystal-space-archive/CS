@@ -29,6 +29,7 @@
 #include "csutil/csvector.h"
 #include "csutil/array.h"
 #include "csutil/refarr.h"
+#include "csutil/blockallocator.h"
 #include "igeom/polymesh.h"
 #include "igeom/objmodel.h"
 #include "iengine/mesh.h"
@@ -44,11 +45,13 @@
 #include "lghtmap.h"
 
 class csThing;
+class csThingStatic;
 class csThingObjectType;
 class csPolygon3D;
 class csPolygon2D;
 class csPoly2DPool;
 class csLightPatchPool;
+class csPolyTexLightMap;
 struct iShadowBlockList;
 struct csVisObjInfo;
 struct iGraphics3D;
@@ -57,27 +60,6 @@ struct iMovable;
 struct iFrustumView;
 struct iMaterialWrapper;
 struct iPolygonBuffer;
-
-/**
- * This structure keeps the indices of the vertices which
- * define the bounding box of a csThing. It is calculated
- * by CreateBoundingBox() and stored with the csThing.<p>
- *
- * The following are six polygons which describe the faces
- * of the bounding box (clock-wise vertex order):<br>
- * <ul>
- *   <li>i2,i1,i3,i4
- *   <li>i6,i2,i4,i8
- *   <li>i5,i6,i8,i7
- *   <li>i1,i5,i7,i3
- *   <li>i1,i2,i6,i5
- *   <li>i7,i8,i4,i3
- * </ul>
- */
-struct csThingBBox
-{
-  int i1, i2, i3, i4, i5, i6, i7, i8;
-};
 
 /**
  * A helper class for iPolygonMesh implementations used by csThing.
@@ -95,7 +77,7 @@ public:
   virtual ~PolyMeshHelper () { Cleanup (); }
 
   void Setup ();
-  void SetThing (csThing* thing) { PolyMeshHelper::thing = thing; }
+  void SetThing (csThingStatic* thing) { PolyMeshHelper::thing = thing; }
 
   virtual int GetVertexCount ()
   {
@@ -123,7 +105,7 @@ public:
   virtual uint32 GetChangeNumber() const { return 0; }
 
 private:
-  csThing* thing;
+  csThingStatic* thing;
   csMeshedPolygon* polygons;	// Array of polygons.
   csVector3* vertices;		// Array of vertices (points to alloc_vertices
   				// or else obj_verts of scfParent).
@@ -131,51 +113,29 @@ private:
     				// This copy is used if there are curve
 				// vertices.
   int num_poly;			// Total number of polygons.
-  int curve_poly_start;		// Index of first polygon from curves.
-    				// Polygons after this index need to be
-				// deleted individually.
   int num_verts;		// Total number of vertices.
   uint32 poly_flag;		// Polygons must match with this flag.
 };
 
 /**
- * A Thing is a set of polygons. A thing can be used for the
- * outside of a sector or else to augment the sector with
- * features that are difficult to describe with convex sectors alone.<p>
- *
- * Every polygon in the set has a visible and an invisible face;
- * if the vertices of the polygon are ordered clockwise then the
- * polygon is visible. Using this feature it is possible to define
- * two kinds of things: in one kind the polygons are oriented
- * such that they are visible from within the hull. In other words,
- * the polygons form a sort of container or room where the camera
- * can be located. This kind of thing can be used for the outside
- * walls of a sector. In another kind the polygons are
- * oriented such that they are visible from the outside.<p>
- *
- * Things can also be used for volumetric fog. In that case
- * the Thing must be convex.
+ * The static data for a thing.
  */
-class csThing : public iBase
+class csThingStatic : public iThingFactoryState, public iMeshObjectFactory
 {
-  friend class PolyMeshHelper;
-
 public:
-  csThingObjectType* thing_type;
+  csRef<csThingObjectType> thing_type;
+  /// Pointer to logical parent.
+  iBase* logparent;
 
-private:
-  //-------------------------------------------------------------------------
-  // Static factory like information.
-  //-------------------------------------------------------------------------
+  /// Set of flags
+  csFlags flags;
 
   /// Number of vertices
   int num_vertices;
   /// Maximal number of vertices
   int max_vertices;
-
   /// Vertices in object space.
   csVector3* obj_verts;  
-
   /// Normals in object space
   csVector3* obj_normals;
 
@@ -193,28 +153,219 @@ private:
   /// Full radius of object in object space.
   float max_obj_radius;
 
+  /// The array of static polygon data (csPolygon3DStatic).
+  csPolygonStaticArray static_polygons;
+
   /**
-   * Tesselation parameter:
-   * Center of thing to determine distance from
+   * Polygon indices to polygons that contain portals (optimization).
+   * csPolygon3DStatic will make sure to call AddPortalPolygon() and
+   * RemovePortalPolygon() when appropriate.
    */
-  csVector3 curves_center;
+  csArray<int> portal_polygons;
+
+  /// If true then this thing has been prepared (Prepare() function).
+  bool prepared;
   /**
-   * Scale param (the larger this param it, the more the curves are
-   * tesselated).
+   * Static data identifier. Mesh instances can compare their copy of this
+   * number to see if they need to update local data when the static
+   * data has changed.
    */
-  float curves_scale;
+  uint32 static_data_nr;
 
-  /// Curve vertices.
-  csVector3* curve_vertices;
-  /// Texture coords of curve vertices
-  csVector2* curve_texels;
+  /**
+   * This field describes how the light hitting polygons of this thing is
+   * affected by the angle by which the beam hits the polygon. If this value is
+   * equal to -1 (default) then the global csPolyTexture::cfg_cosinus_factor
+   * will be used.
+   */
+  float cosinus_factor;
 
-  /// Number of vertices.
-  int num_curve_vertices;
-  /// Maximum number of vertices.
-  int max_curve_vertices;
 
-  //-------------------------------------------------------------------------
+public:
+  csThingStatic (iBase* parent, csThingObjectType* thing_type);
+  virtual ~csThingStatic ();
+
+  /**
+   * When a portal is added/removed the portal list must be updated.
+   * Prepare() does this automatically But this function is useful in
+   * cases where you don't want the overhead of a full prepare.
+   */
+  void UpdatePortalList ();
+
+  /**
+   * Prepare the thing for use. This function MUST be called
+   * AFTER the texture manager has been prepared. This function
+   * is normally called by csEngine::Prepare() so you only need
+   * to worry about this function when you add sectors or things
+   * later.
+   */
+  void Prepare ();
+
+  /// Calculates the interpolated normals of all vertices
+  void CalculateNormals ();
+
+  /**
+   * Called if static data in some polygon has changed.
+   */
+  void StaticDataChanged () { static_data_nr++; }
+
+  /**
+   * Get the static data number.
+   */
+  uint32 GetStaticDataNumber () const { return static_data_nr; }
+
+  /// Get the specified polygon from this set.
+  csPolygon3DStatic *GetPolygon3DStatic (int idx)
+  { return static_polygons.Get (idx); }
+
+  /// Clone this static data in a seperate instance.
+  csPtr<csThingStatic> Clone ();
+
+  //----------------------------------------------------------------------
+  // Vertex handling functions
+  //----------------------------------------------------------------------
+
+  /// Just add a new vertex to the thing.
+  int AddVertex (const csVector3& v) { return AddVertex (v.x, v.y, v.z); }
+
+  /// Just add a new vertex to the thing.
+  int AddVertex (float x, float y, float z);
+
+  virtual int CreateVertex (const csVector3 &iVertex)
+  { return AddVertex (iVertex.x, iVertex.y, iVertex.z); }
+
+  /**
+   * Compress the vertex table so that all nearly identical vertices
+   * are compressed. The polygons in the set are automatically adapted.
+   * This function can be called at any time in the creation of the object
+   * and it can be called multiple time but it normally only makes sense
+   * to call this function after you have finished adding all polygons
+   * and all vertices.<p>
+   * Note that calling this function will make the camera vertex array
+   * invalid.
+   */
+  virtual void CompressVertices ();
+
+  /**
+   * Optimize the vertex table so that all unused vertices are deleted.
+   * Note that calling this function will make the camera vertex array
+   * invalid.
+   */
+  void RemoveUnusedVertices ();
+
+  /// Change a vertex.
+  virtual void SetVertex (int idx, const csVector3& vt);
+
+  /// Delete a vertex.
+  virtual void DeleteVertex (int idx);
+
+  /// Delete a range of vertices.
+  virtual void DeleteVertices (int from, int to);
+
+  /// Return the object space vector for the vertex.
+  const csVector3& Vobj (int idx) const { return obj_verts[idx]; }
+
+  /// Return the number of vertices.
+  virtual int GetVertexCount () const { return num_vertices; }
+
+  virtual const csVector3 &GetVertex (int i) const
+  { return obj_verts[i]; }
+  virtual const csVector3* GetVertices () const
+  { return obj_verts; }
+
+  /// Add a polygon to this thing.
+  void AddPolygon (csPolygon3DStatic* spoly);
+
+  /**
+   * Intersect object-space segment with polygons of this set. Return
+   * polygon index it intersects with (or -1) and the intersection point
+   * in object coordinates.<p>
+   *
+   * If 'pr' != NULL it will also return a value between 0 and 1
+   * indicating where on the 'start'-'end' vector the intersection
+   * happened.<p>
+   *
+   * If only_portals == true then only portals are checked.
+   */
+  int IntersectSegmentIndex (
+    const csVector3 &start, const csVector3 &end,
+    csVector3 &isect,
+    float *pr,
+    bool only_portals);
+
+  SCF_DECLARE_IBASE;
+
+  virtual void* GetPrivateObject () { return (void*)this; }
+  virtual int GetPolygonCount () { return static_polygons.Length (); }
+  virtual iPolygon3DStatic *GetPolygon (int idx);
+  virtual iPolygon3DStatic *GetPolygon (const char* name);
+  virtual iPolygon3DStatic *CreatePolygon (const char *iName);
+  virtual int FindPolygonIndex (iPolygon3DStatic* polygon) const;
+  virtual void RemovePolygon (int idx);
+  virtual void RemovePolygons ();
+
+  virtual int GetPortalCount () const { return portal_polygons.Length (); }
+  virtual iPortal* GetPortal (int idx) const;
+  virtual iPolygon3DStatic* GetPortalPolygon (int idx) const;
+
+  virtual csFlags& GetFlags () { return flags; }
+
+  virtual void MergeTemplate (iThingFactoryState* tpl,
+  	iMaterialWrapper* default_material = NULL,
+	csVector3* shift = NULL, csMatrix3* transform = NULL);
+  virtual void ReplaceMaterials (iMaterialList* materials,
+    	const char* prefix);
+
+  virtual iPolygon3DStatic* IntersectSegment (const csVector3& start,
+	const csVector3& end, csVector3& isect,
+	float* pr = NULL, bool only_portals = false);
+
+  virtual void SetSmoothingFlag (bool smoothing) { smoothed = smoothing; }
+  virtual bool GetSmoothingFlag () { return smoothed; }
+  virtual csVector3* GetNormals () { return obj_normals; }
+    
+  virtual float GetCosinusFactor () const { return cosinus_factor; }
+  virtual void SetCosinusFactor (float c) { cosinus_factor = c; }
+
+
+  //-------------------- iMeshObjectFactory interface implementation ---------
+
+  virtual csPtr<iMeshObject> NewInstance ();
+  /**
+   * Do a hard transform of the object vertices.
+   * This transformation and the original coordinates are not
+   * remembered but the object space coordinates are directly
+   * computed.
+   */
+  virtual void HardTransform (const csReversibleTransform& t);
+  virtual bool SupportsHardTransform () const { return true; }
+  virtual void SetLogicalParent (iBase* lp) { logparent = lp; }
+  virtual iBase* GetLogicalParent () const { return logparent; }
+};
+
+
+/**
+ * A Thing is a set of polygons. A thing can be used for the
+ * outside of a sector or else to augment the sector with
+ * features that are difficult to describe with convex sectors alone.<p>
+ *
+ * Every polygon in the set has a visible and an invisible face;
+ * if the vertices of the polygon are ordered clockwise then the
+ * polygon is visible. Using this feature it is possible to define
+ * two kinds of things: in one kind the polygons are oriented
+ * such that they are visible from within the hull. In other words,
+ * the polygons form a sort of container or room where the camera
+ * can be located. This kind of thing can be used for the outside
+ * walls of a sector. In another kind the polygons are
+ * oriented such that they are visible from the outside.
+ */
+class csThing : public iBase
+{
+  friend class PolyMeshHelper;
+
+private:
+  /// Static data for this thing.
+  csRef<csThingStatic> static_data;
 
   /// ID for this thing (will be >0).
   unsigned int thing_id;
@@ -233,14 +384,6 @@ private:
   csVector3* cam_verts;
   /// Number of vertices for cam_verts.
   int num_cam_verts;
-
-  /**
-   * This field describes how the light hitting polygons of this thing is
-   * affected by the angle by which the beam hits the polygon. If this value is
-   * equal to -1 (default) then the global csPolyTexture::cfg_cosinus_factor
-   * will be used.
-   */
-  float cosinus_factor;
 
   /// Camera number for which the above camera vertices are valid.
   long cameranr;
@@ -266,16 +409,8 @@ private:
    */
   int cfg_moving;
 
-  /// The array of static polygon data (csPolygon3DStatic).
-  csPolygonStaticArray static_polygons;
   /// The array of dynamic polygon data (csPolygon3D).
   csPolygonArray polygons;
-  /**
-   * Polygon indices to polygons that contain portals (optimization).
-   * csPolygon3DStatic will make sure to call AddPortalPolygon() and
-   * RemovePortalPolygon() when appropriate.
-   */
-  csArray<int> portal_polygons;
 
 #ifndef CS_USE_NEW_RENDERER
   /**
@@ -289,17 +424,6 @@ private:
    */
   iMaterialWrapper** polybuf_materials;
   int polybuf_material_count;
-
-  /// The array of curves forming the outside of the set
-  csCurvesArray curves;
-  /**
-   * If true the transforms of the curves are set up (in case
-   * CS_THING_MOVE_NEVER is used).
-   */
-  bool curves_transf_ok;
-
-  /// Optional oriented bounding box.
-  csThingBBox* bbox;
 
   /**
    * Bounding box in world space.
@@ -325,16 +449,18 @@ private:
 
   /// If true then this thing has been prepared (Prepare() function).
   bool prepared;
-  /// If true then dynamic polygon data has to be refreshed.
-  bool static_data_changed;
+
+  /**
+   * This number is compared with the static_data_nr in the static data to
+   * see if static data has changed and this thing needs to updated local
+   * data
+   */
+  uint32 static_data_nr;
 
   float current_lod;
   uint32 current_features;
 
 public:
-  /// Set of flags
-  csFlags flags;
-
   /**
    * How many times are we busy drawing this thing (recursive).
    * This is an important variable as it indicates to
@@ -344,10 +470,6 @@ public:
   int draw_busy;
 
 private:
-  
-  /// Calculates the interpolated normals of all vertices
-  void CalculateNormals();
-
   /**
    * Prepare the polygon buffer for use by DrawPolygonMesh.
    * If the polygon buffer is already made then this function will do
@@ -387,19 +509,6 @@ private:
 	const csReversibleTransform& t,
 	iRenderView* d, csZBufMode zMode, const csPlane3& camera_plane);
 
-  /**
-   * Utility function to be called whenever movable changes so the
-   * object to world transforms in all the curves have to be updated.
-   */
-  void UpdateCurveTransform (const csReversibleTransform& movtrans);
-
-  /**
-   * Utility function to call when the thing never moves but the
-   * curve transform has to be updated. The identity transformation
-   * is used.
-   */
-  void UpdateCurveTransform ();
-
   /// Generate a cachename based on geometry.
   char* GenerateCacheName ();  
 
@@ -407,65 +516,17 @@ public:
   /**
    * Create an empty thing.
    */
-  csThing (iBase* parent, csThingObjectType* thing_type);
+  csThing (iBase* parent, csThingStatic* static_data);
 
   /// Destructor.
   virtual ~csThing ();
 
+  /// Get the pointer to the static data.
+  csThingStatic* GetStaticData () { return static_data; }
+
   //----------------------------------------------------------------------
   // Vertex handling functions
   //----------------------------------------------------------------------
-
-  /// Just add a new vertex to the thing.
-  int AddVertex (const csVector3& v) { return AddVertex (v.x, v.y, v.z); }
-
-  /// Just add a new vertex to the thing.
-  int AddVertex (float x, float y, float z);
-
-  /**
-   * Add a vertex but first check if there is already
-   * a vertex close to the wanted position. In that case
-   * don't add a new vertex but return the index of the old one.
-   * Note that this function is not very efficient. If you plan
-   * to add a lot of vertices you should just use AddVertex()
-   * and call CompressVertices() later.
-   */
-  int AddVertexSmart (const csVector3& v)
-  {
-    return AddVertexSmart (v.x, v.y, v.z);
-  }
-
-  /**
-   * Add a vertex but first check if there is already
-   * a vertex close to the wanted position. In that case
-   * don't add a new vertex but return the index of the old one.
-   * Note that this function is not very efficient. If you plan
-   * to add a lot of vertices you should just use AddVertex()
-   * and call CompressVertices() later.
-   */
-  int AddVertexSmart (float x, float y, float z);
-
-  /**
-   * Compress the vertex table so that all nearly identical vertices
-   * are compressed. The polygons in the set are automatically adapted.
-   * This function can be called at any time in the creation of the object
-   * and it can be called multiple time but it normally only makes sense
-   * to call this function after you have finished adding all polygons
-   * and all vertices.<p>
-   * Note that calling this function will make the camera vertex array
-   * invalid.
-   */
-  void CompressVertices ();
-
-  /**
-   * Optimize the vertex table so that all unused vertices are deleted.
-   * Note that calling this function will make the camera vertex array
-   * invalid.
-   */
-  void RemoveUnusedVertices ();
-
-  /// Return the object space vector for the vertex.
-  const csVector3& Vobj (int idx) const { return obj_verts[idx]; }
 
   /**
    * Return the world space vector for the vertex.
@@ -481,27 +542,9 @@ public:
    */
   const csVector3& Vcam (int idx) const { return cam_verts[idx]; }
 
-  /// Return the number of vertices.
-  int GetVertexCount () const { return num_vertices; }
-
-  /// Change a vertex.
-  void SetVertex (int idx, const csVector3& vt);
-
-  /// Delete a vertex.
-  void DeleteVertex (int idx);
-
-  /// Delete a range of vertices.
-  void DeleteVertices (int from, int to);
-
   //----------------------------------------------------------------------
   // Polygon handling functions
   //----------------------------------------------------------------------
-
-  /// Add a polygon to this thing.
-  void AddPolygon (csPolygon3DStatic* spoly, csPolygon3D* poly);
-
-  /// Create a new polygon in this thing and add it.
-  csPolygon3D* NewPolygon (iMaterialWrapper* material);
 
   /// Get the number of polygons in this thing.
   int GetPolygonCount ()
@@ -509,7 +552,7 @@ public:
 
   /// Get the specified polygon from this set.
   csPolygon3DStatic *GetPolygon3DStatic (int idx)
-  { return static_polygons.Get (idx); }
+  { return static_data->GetPolygon3DStatic (idx); }
 
   /// Get the specified polygon from this set.
   csPolygon3D *GetPolygon3D (int idx)
@@ -533,83 +576,6 @@ public:
   /// Remove all polygons.
   void RemovePolygons ();
 
-  // Smoothing handling Functions
-
-  /// Returns the smothing flag.
-  bool GetSmoothingFlag () { return smoothed; }
-
-  /// Sets the smoothing flag.
-  void SetSmoothingFlag (bool smooth);
-
-  /// Returns the normals array.
-  csVector3* GetNormals () { return obj_normals; }
-
-  //----------------------------------------------------------------------
-  // Curve handling functions
-  //----------------------------------------------------------------------
-
-  /// Add a curve to this thing.
-  void AddCurve (csCurve* curve);
-
-  /// Get the number of curves in this thing.
-  int GetCurveCount () const
-  { return curves.Length (); }
-
-  /// Get the specified curve from this set.
-  csCurve* GetCurve (int idx) const
-  { return curves.Get (idx); }
-
-  /// Create a curve from a template.
-  iCurve* CreateCurve ();
-
-  /// Find a curve index.
-  int FindCurveIndex (iCurve* curve) const;
-
-  /// Delete a curve given an index.
-  void RemoveCurve (int idx);
-
-  /// Delete all curves.
-  void RemoveCurves ();
-
-  /// Get the named curve from this set.
-  csCurve* GetCurve (char* name) const;
-
-  /// Get the number of curve vertices.
-  int GetCurveVertexCount () const { return num_curve_vertices; }
-
-  /// Get the specified curve vertex.
-  csVector3& GetCurveVertex (int i) const { return curve_vertices[i]; }
-
-  /// Get the curve vertices.
-  csVector3* GetCurveVertices () const { return curve_vertices; }
-
-  /// Get the specified curve texture coordinate (texel).
-  csVector2& GetCurveTexel (int i) const { return curve_texels[i]; }
-
-  /// Get the specified curve coordinate.
-  void SetCurveVertex (int idx, const csVector3& vt);
-
-  /// Set the specified curve texture coordinate (texel).
-  void SetCurveTexel (int idx, const csVector2& vt);
-
-  /// Clear the curve vertices.
-  void ClearCurveVertices ();
-
-  /// Add a curve vertex and return the index of the vertex.
-  int AddCurveVertex (const csVector3& v, const csVector2& t);
-
-  /// Get the curve scale.
-  float GetCurvesScale () const { return curves_scale; }
-
-  /// Set the curve scale.
-  void SetCurvesScale (float f) { curves_scale = f; }
-
-  /// Get the curves center.
-  const csVector3& GetCurvesCenter () const { return curves_center; }
-
-  /// Set the curves center.
-  void SetCurvesCenter (csVector3& v) { curves_center = v; }
-
   //----------------------------------------------------------------------
   // Setup
   //----------------------------------------------------------------------
@@ -624,33 +590,12 @@ public:
   void Prepare ();
 
   /**
-   * Called if static data in some polygon has changed.
-   */
-  void StaticDataChanged () { static_data_changed = true; }
-
-  /**
    * Merge the given Thing into this one. The other polygons and
    * curves are removed from the other thing so that it is ready to
    * be removed. Warning! All Things are merged in world space
    * coordinates and not in object space as one could expect!
    */
   void Merge (csThing* other);
-
-  /**
-   * Add polygons and vertices from the specified thing (seen as template).
-   */
-  void MergeTemplate (iThingFactoryState* tpl,
-  	iMaterialWrapper* default_material = NULL,
-	csVector3* shift = NULL, csMatrix3* transform = NULL);
-
-  /**
-   * Replace the materials in this thing with new materials that are
-   * prefixed by some name. For example, if a polygon in this thing uses
-   * a material 'blabla' and the prefix is 'pref' then the new material
-   * that will be used is called 'pref_blabla'. If that material cannot
-   * be found then the original material will be used.
-   */
-  void ReplaceMaterials (iMaterialList* matList, const char* prefix);
 
   /// Set parent template.
   void SetTemplate (csThing *t)
@@ -669,37 +614,6 @@ public:
   //----------------------------------------------------------------------
 
   /**
-   * Create an oriented bounding box (currently not oriented yet@@@)
-   * for this polygon set. This function will add the vertices for the
-   * bounding box to the set itself so that they will get translated
-   * together with the other vertices. The indices of the vertices
-   * are added to the csThingBBox structure which is returned here.
-   * Note that this creation is done in object space. The newly added
-   * vertices will not have been translated to world/camera space yet.<p>
-   */
-  void CreateBoundingBox ();
-
-  /// Get the oriented bounding box created by CreateBoundingBox().
-  csThingBBox* GetBoundingBox ()
-  {
-    if (!bbox) CreateBoundingBox ();
-    return bbox;
-  }
-
-  /**
-   * Get bounding box given some transformation.
-   */
-  void GetTransformedBoundingBox (
-	const csReversibleTransform& trans, csBox3& cbox);
-
-  /**
-   * Get bounding box in screen space.
-   */
-  float GetScreenBoundingBox (
-	float fov, float sx, float sy,
-	const csReversibleTransform& trans, csBox2& sbox, csBox3& cbox);
-
-  /**
    * Get the bounding box in object space for this polygon set.
    * This is calculated based on the oriented bounding box.
    */
@@ -714,13 +628,6 @@ public:
    * Get the radius in object space for this polygon set.
    */
   void GetRadius (csVector3& rad, csVector3& cent);
-
-  /**
-   * When a portal is added/removed the portal list must be updated.
-   * Prepare() does this automatically But this function is useful in
-   * cases where you don't want the overhead of a full prepare.
-   */
-  void UpdatePortalList ();
 
   /**
    * Get a write object for a vis culling system.
@@ -740,11 +647,6 @@ public:
    * Draw this thing given a view and transformation.
    */
   bool Draw (iRenderView* rview, iMovable* movable, csZBufMode zMode);
-
-  /**
-   * Draw all curves in this thing given a view and transformation.
-   */
-  bool DrawCurves (iRenderView* rview, iMovable* movable, csZBufMode zMode);
 
   //----------------------------------------------------------------------
   // Lighting
@@ -774,58 +676,9 @@ public:
   /// Marks the whole object as it is affected by any light.
   void MarkLightmapsDirty ();
 
-  /// Get cosinus setting.
-  float GetCosinusFactor () const { return cosinus_factor; }
-  /// Set cosinus factor.
-  void SetCosinusFactor (float c) { cosinus_factor = c; }
-
   //----------------------------------------------------------------------
   // Utility functions
   //----------------------------------------------------------------------
-
-  /**
-   * Intersects object-space sphere with polygons of this set. Return
-   * polygon it hits with (or NULL) and the intersection point
-   * in object coordinates. It will also return the polygon with the
-   * closest hit (the most nearby polygon).
-   * If 'pr' != NULL it will also return the distance where the
-   * intersection happened.
-   */
-  csPolygon3DStatic* IntersectSphere (csVector3& center, float radius,
-  	float* pr = NULL);
-
-  /**
-   * Intersect object-space segment with polygons of this set. Return
-   * polygon it intersects with (or NULL) and the intersection point
-   * in object coordinates.<p>
-   *
-   * If 'pr' != NULL it will also return a value between 0 and 1
-   * indicating where on the 'start'-'end' vector the intersection
-   * happened.<p>
-   *
-   * If only_portals == true then only portals are checked.
-   */
-  csPolygon3D* IntersectSegment (const csVector3& start,
-	const csVector3& end, csVector3& isect,
-	float* pr = NULL, bool only_portals = false);
-
-  /**
-   * Intersect object-space segment with polygons of this set. Return
-   * polygon it intersects with (or NULL) and the intersection point
-   * in object coordinates.<p>
-   *
-   * If 'pr' != NULL it will also return a value between 0 and 1
-   * indicating where on the 'start'-'end' vector the intersection
-   * happened.<p>
-   *
-   * This version is similar to IntersectSegment() but it will also test
-   * polygons of all objects which are registered to the visibility culler
-   * of this thing (if there is any). It also returns the mesh wrapper
-   * that was hit. If this is NULL then this mesh was hit.
-   */
-  csPolygon3DStatic* IntersectSegmentFull (const csVector3& start,
-	const csVector3& end, csVector3& isect,
-	float* pr = NULL, csMeshWrapper** p_mesh = NULL);
 
   /**
    * Check frustum visibility on this thing.
@@ -865,15 +718,6 @@ public:
   /// Make sure the world vertices are up-to-date.
   void WorUpdate ();
 
-  /**
-   * Do a hard transform of the object vertices.
-   * This transformation and the original coordinates are not
-   * remembered but the object space coordinates are directly
-   * computed (world space coordinates are set to the object space
-   * coordinates by this routine).
-   */
-  void HardTransform (const csReversibleTransform& t);
-
   /// Get the array of camera vertices.
   csVector3* GetCameraVertices (const csTransform& c, long cam_cameranr)
   {
@@ -884,6 +728,12 @@ public:
   //----------------------------------------------------------------------
   // Various
   //----------------------------------------------------------------------
+
+  /**
+   * Do a hardtransform. This will make a clone of the factory
+   * to avoid other meshes using this factory to be hard transformed too.
+   */
+  void HardTransform (const csReversibleTransform& t);
 
   /**
    * Control how this thing will be moved.
@@ -918,129 +768,6 @@ public:
 
   SCF_DECLARE_IBASE;
 
-  //--------------------- iThingFactoryState interface -----------------------
-  struct ThingFactoryState : public iThingFactoryState
-  {
-    SCF_DECLARE_EMBEDDED_IBASE (csThing);
-    virtual void* GetPrivateObject () { return (void*)scfParent; }
-    virtual void CompressVertices () { scfParent->CompressVertices(); }
-
-    virtual int GetPolygonCount () { return scfParent->polygons.Length (); }
-    virtual iPolygon3DStatic *GetPolygon (int idx);
-    virtual iPolygon3DStatic *GetPolygon (const char* name);
-    virtual iPolygon3DStatic *CreatePolygon (const char *iName);
-    virtual int FindPolygonIndex (iPolygon3DStatic* polygon) const
-    { return scfParent->FindPolygonIndex (polygon); }
-    virtual void RemovePolygon (int idx)
-    { scfParent->RemovePolygon (idx); }
-    virtual void RemovePolygons ()
-    { scfParent->RemovePolygons (); }
-
-    virtual int GetPortalCount () const;
-    virtual iPortal* GetPortal (int idx) const;
-    virtual iPolygon3DStatic* GetPortalPolygon (int idx) const;
-
-    virtual int GetVertexCount () const { return scfParent->num_vertices; }
-    virtual const csVector3 &GetVertex (int i) const
-    { return scfParent->obj_verts[i]; }
-    virtual const csVector3* GetVertices () const
-    { return scfParent->obj_verts; }
-    virtual int CreateVertex (const csVector3 &iVertex)
-    { return scfParent->AddVertex (iVertex.x, iVertex.y, iVertex.z); }
-    virtual void SetVertex (int idx, const csVector3& vt)
-    { scfParent->SetVertex (idx, vt); }
-    virtual void DeleteVertex (int idx)
-    { scfParent->DeleteVertex (idx); }
-    virtual void DeleteVertices (int from, int to)
-    { scfParent->DeleteVertices (from, to); }
-
-    virtual csFlags& GetFlags () { return scfParent->flags; }
-
-    virtual const csVector3& GetCurvesCenter () const
-    { return scfParent->curves_center; }
-    virtual void SetCurvesCenter (const csVector3& cen)
-    { scfParent->curves_center = cen; }
-    virtual float GetCurvesScale () const
-    { return scfParent->curves_scale; }
-    virtual void SetCurvesScale (float scale)
-    { scfParent->curves_scale = scale; }
-    virtual int GetCurveCount () const
-    { return scfParent->GetCurveCount (); }
-    virtual int GetCurveVertexCount () const
-    { return scfParent->GetCurveVertexCount (); }
-    virtual csVector3& GetCurveVertex (int i) const
-    { return scfParent->GetCurveVertex (i); }
-    virtual csVector3* GetCurveVertices () const
-    { return scfParent->GetCurveVertices (); }
-    virtual csVector2& GetCurveTexel (int i) const
-    { return scfParent->GetCurveTexel (i); }
-    virtual void SetCurveVertex (int idx, const csVector3& vt)
-    { scfParent->SetCurveVertex (idx, vt); }
-    virtual void SetCurveTexel (int idx, const csVector2& vt)
-    { scfParent->SetCurveTexel (idx, vt); }
-    virtual void ClearCurveVertices ()
-    { scfParent->ClearCurveVertices (); }
-    virtual iCurve* GetCurve (int idx) const;
-    virtual iCurve* CreateCurve ()
-    { return scfParent->CreateCurve (); }
-    virtual int FindCurveIndex (iCurve* curve) const
-    { return scfParent->FindCurveIndex (curve); }
-    virtual void RemoveCurve (int idx)
-    { scfParent->RemoveCurve (idx); }
-    virtual void RemoveCurves ()
-    { scfParent->RemoveCurves (); }
-
-    virtual void MergeTemplate (iThingFactoryState* tpl,
-  	iMaterialWrapper* default_material = NULL,
-	csVector3* shift = NULL, csMatrix3* transform = NULL)
-    {
-      scfParent->MergeTemplate (tpl, default_material, shift, transform);
-    }
-    virtual void ReplaceMaterials (iMaterialList* materials,
-    	const char* prefix)
-    {
-      scfParent->ReplaceMaterials (materials, prefix);
-    }
-    virtual void AddCurveVertex (const csVector3& v, const csVector2& uv)
-    {
-      scfParent->AddCurveVertex (v, uv);
-    }
-
-    virtual iPolygon3DStatic* IntersectSegment (const csVector3& start,
-	const csVector3& end, csVector3& isect,
-	float* pr = NULL, bool only_portals = false);
-
-    // Normals Handling functions
-
-    /// Sets the smoothing flag
-    virtual void SetSmoothingFlag (bool smoothing)
-    { 
-      scfParent->SetSmoothingFlag (smoothing);
-    }
-
-    /// Sets the smoothing flag
-    virtual bool GetSmoothingFlag ()
-    { 
-      return scfParent->GetSmoothingFlag ();
-    }
-  
-    /// Sets the smoothing flag
-    virtual csVector3* GetNormals ()
-    {
-      return scfParent->GetNormals ();
-    }
-    
-    virtual float GetCosinusFactor () const
-    {
-      return scfParent->GetCosinusFactor ();
-    }
-    virtual void SetCosinusFactor (float cosfact)
-    {
-      scfParent->SetCosinusFactor (cosfact);
-    }
-  } scfiThingFactoryState;
-  friend struct ThingFactoryState;
-
   //------------------------- iThingState interface -------------------------
   struct ThingState : public iThingState
   {
@@ -1048,7 +775,7 @@ public:
     virtual void* GetPrivateObject () { return (void*)scfParent; }
     virtual iThingFactoryState* GetFactory ()
     {
-      return &(scfParent->scfiThingFactoryState);
+      return (iThingFactoryState*)(scfParent->static_data);
     }
 
     virtual iPolygon3D *GetPolygon (int idx);
@@ -1080,7 +807,7 @@ public:
     virtual void Prepare ()
     {
       scfParent->Prepare ();
-      if (scfParent->flags.Check (CS_THING_FASTMESH))
+      if (scfParent->static_data->flags.Check (CS_THING_FASTMESH))
         scfParent->PreparePolygonBuffer ();
     }
   } scfiThingState;
@@ -1140,7 +867,8 @@ public:
   struct ShadowCaster : public iShadowCaster
   {
     SCF_DECLARE_EMBEDDED_IBASE (csThing);
-    virtual void AppendShadows (iMovable* movable, iShadowBlockList* shadows, const csVector3& origin)
+    virtual void AppendShadows (iMovable* movable, iShadowBlockList* shadows,
+    	const csVector3& origin)
     {
       scfParent->AppendShadows (movable, shadows, origin);
     }
@@ -1260,21 +988,6 @@ public:
     virtual iMaterialWrapper* GetMaterialWrapper () const { return NULL; }
   } scfiMeshObject;
   friend struct MeshObject;
-
-  //-------------------- iMeshObjectFactory interface implementation ---------
-  struct MeshObjectFactory : public iMeshObjectFactory
-  {
-    SCF_DECLARE_EMBEDDED_IBASE (csThing);
-    virtual csPtr<iMeshObject> NewInstance ();
-    virtual void HardTransform (const csReversibleTransform& t)
-    {
-      scfParent->HardTransform (t);
-    }
-    virtual bool SupportsHardTransform () const { return true; }
-    virtual void SetLogicalParent (iBase* lp) { scfParent->logparent = lp; }
-    virtual iBase* GetLogicalParent () const { return scfParent->logparent; }
-  } scfiMeshObjectFactory;
-  friend struct MeshObjectFactory;
 };
 
 /**
@@ -1296,6 +1009,15 @@ public:
   csPoly2DPool* render_pol2d_pool;
   /// An object pool for lightpatches.
   csLightPatchPool* lightpatch_pool;
+
+  /**
+   * Block allocators for various types of objects in thing.
+   */
+  csBlockAllocator<csPolygon3D> blk_polygon3d;
+  csBlockAllocator<csPolygon3DStatic> blk_polygon3dstatic;
+  csBlockAllocator<csLightMapMapping> blk_lightmapmapping;
+  csBlockAllocator<csPolyTexture> blk_polytex;
+  csBlockAllocator<csLightMap> blk_lightmap;
 
 public:
   SCF_DECLARE_IBASE;
