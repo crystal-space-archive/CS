@@ -21,45 +21,23 @@
 #include "csutil/csstring.h"
 #include "video/canvas/ddraw/g2d.h"
 #include "cssys/win32/directdetection.h"
+#include "cssys/csevent.h"
+#include "csutil/csrect.h"
+#include "csutil/util.h"
 #include "isystem.h"
+#include "ievent.h"
+
+#ifndef DD_FALSE 
+  // This is normally being done in the ddraw.h file
+  #define DD_FALSE S_FALSE
+#endif
+
+#define WINDOW_STYLE (WS_CAPTION | WS_MINIMIZEBOX | WS_POPUP | WS_SYSMENU)
 
 DirectDetection DDetection;
-DirectDetectionDevice * DirectDevice;
+DirectDetectionDevice *DirectDevice;
 
-void sys_fatalerror(char *str, HRESULT hRes = S_OK)
-{
-  LPVOID lpMsgBuf;
-  char* szMsg;
-  char szStdMessage[] = "Last Error: ";
-  if (FAILED(hRes))
-  {
-    DWORD dwResult;
-    dwResult = FormatMessage(FORMAT_MESSAGE_ALLOCATE_BUFFER | FORMAT_MESSAGE_FROM_SYSTEM, NULL,
-                 hRes,  MAKELANGID(LANG_NEUTRAL, SUBLANG_DEFAULT), 
-                   (LPTSTR) &lpMsgBuf, 0, NULL );
-  
-    if (dwResult != 0)
-    {
-      szMsg = new char[strlen((const char*)lpMsgBuf) + strlen(str) + strlen(szStdMessage) + 1];
-      strcpy( szMsg, str );
-      strcat( szMsg, szStdMessage );
-      strcat( szMsg, (const char*)lpMsgBuf );
-      
-      LocalFree( lpMsgBuf );
-      
-      MessageBox (NULL, szMsg, "Fatal Error in DirectDraw2DDX61.dll", MB_OK|MB_TOPMOST);
-      delete szMsg;
-
-      exit(1);
-    }
-  }
-
-  MessageBox(NULL, str, "Fatal Error in DirectDraw2DDX61.dll", MB_OK|MB_TOPMOST);
-  
-  exit(1);
-}
-
-/////The 2D Graphics Driver//////////////
+//--//--//--//--//--//--//--//--//--//--//--//--//-- csGraphics2DDDraw3 --//--//
 
 IMPLEMENT_FACTORY (csGraphics2DDDraw3)
 
@@ -71,376 +49,314 @@ EXPORT_CLASS_TABLE_END
 IMPLEMENT_IBASE (csGraphics2DDDraw3)
   IMPLEMENTS_INTERFACE (iPlugIn)
   IMPLEMENTS_INTERFACE (iGraphics2D)
-  IMPLEMENTS_INTERFACE (iGraphics2DDDraw3)
 IMPLEMENT_IBASE_END
-
-///// Windowed-mode palette stuff //////
-
-struct {
-  WORD Version;
-  WORD NumberOfEntries;
-  PALETTEENTRY aEntries[256];
-} SysPalette = 
-{
-  0x300,
-    256
-};
-
-HPALETTE hWndPalette=NULL;
-
-void ClearSystemPalette()
-{
-  struct 
-  {
-    WORD Version;
-    WORD nEntries;
-    PALETTEENTRY aEntries[256];
-  } Palette =
-  {
-    0x300,
-      256
-  };
-  
-  HPALETTE BlackPal, OldPal;
-  HDC hdc;
-  
-  int c;
-  
-  for(c=0; c<256; c++)
-  {
-    Palette.aEntries[c].peRed = 0;
-    Palette.aEntries[c].peGreen = 0;
-    Palette.aEntries[c].peBlue = 0;
-    Palette.aEntries[c].peFlags = PC_NOCOLLAPSE;
-  }
-  
-  hdc = GetDC(NULL);
-  
-  BlackPal = CreatePalette((LOGPALETTE *)&Palette);
-  
-  OldPal = SelectPalette(hdc,BlackPal,FALSE);
-  RealizePalette(hdc);
-  SelectPalette(hdc, OldPal, FALSE);
-  DeleteObject(BlackPal);
-  
-  ReleaseDC(NULL, hdc);
-}
-
-
-bool CreateIdentityPalette(RGBPixel *p)
-{
-  int i;
-  struct {
-    WORD Version;
-    WORD nEntries;
-    PALETTEENTRY aEntries[256];
-  } Palette = 
-  {
-    0x300,
-      256
-  };
-  
-  if(hWndPalette)
-    DeleteObject(hWndPalette);
-  
-  Palette.aEntries[0].peFlags = 0;
-  Palette.aEntries[0].peFlags = 0;
-  
-  for(i=1; i<255; i++)
-  {
-    Palette.aEntries[i].peRed = p[i].red;
-    Palette.aEntries[i].peGreen = p[i].green;
-    Palette.aEntries[i].peBlue = p[i].blue;
-    Palette.aEntries[i].peFlags = PC_RESERVED;
-  }
-  
-  hWndPalette = CreatePalette((LOGPALETTE *)&Palette);
-  
-  if(!hWndPalette) 
-    return false;
-  return true;
-
-}
-
-extern DirectDetection DDetection;
-extern DirectDetectionDevice * DirectDevice;
 
 csGraphics2DDDraw3::csGraphics2DDDraw3(iBase *iParent) :
   csGraphics2D (),
-  m_hWnd(NULL),
-  m_bPaletteChanged(false),
-  m_bPalettized(false),
-  m_lpDD(NULL),
-  m_lpddPal(NULL),
-  m_lpddsBack(NULL),
-  m_lpddsPrimary(NULL),
-  m_nActivePage(0),
-  m_nGraphicsReady(true),
-  m_bLocked(false),
-  m_piWin32System(NULL),
-  m_bUses3D(false),
-  m_bWindowed(true),
-  m_bReady(false)
+  m_lpDD (NULL),
+  m_lpddsPrimary (NULL),
+  m_lpddsBack (NULL),
+  m_lpddPal (NULL),
+  m_hWnd (NULL),
+  m_hWndPalette (NULL),
+  m_bPalettized (false),
+  m_bPaletteChanged (false),
+  m_nActivePage (0),
+  m_bLocked (false),
+  m_bDoubleBuffer (false),
+  m_bAllowWindowed (false)
 {
   CONSTRUCT_IBASE (iParent);
+  m_hInstance = GetModuleHandle (NULL);
 }
 
-csGraphics2DDDraw3::~csGraphics2DDDraw3(void)
+csGraphics2DDDraw3::~csGraphics2DDDraw3 ()
 {
-  m_piWin32System->DecRef ();
-  Close();
-  m_nGraphicsReady=0;
+  Close ();
 }
 
 bool csGraphics2DDDraw3::Initialize (iSystem *pSystem)
 {
-  if (!csGraphics2D::Initialize(pSystem))
+  if (!csGraphics2D::Initialize (pSystem))
     return false;
-
-  // QI for iWin32SystemDriver //
-  m_piWin32System = QUERY_INTERFACE (System, iWin32SystemDriver);
-  ASSERT(m_piWin32System);
-
-  // Get the creation parameters //
-  m_hInstance = m_piWin32System->GetInstance();
-  m_nCmdShow  = m_piWin32System->GetCmdShow();
-
-  System->GetSettings(Width, Height, Depth, FullScreen);
 
   return true;
 }
 
-bool csGraphics2DDDraw3::Open(const char *Title)
+bool csGraphics2DDDraw3::Open (const char *Title)
 {
-  HRESULT ddrval;
-  LPGUID pGuid = NULL;
-
   if (!csGraphics2D::Open (Title))
     return false;
-  
-  /*ASSERT(Title);
-  if (*Title == '\x01')
+
+  // Compute window size/position on desktop
+  int wwidth, wheight;
+  wwidth = Width + 2 * GetSystemMetrics (SM_CXFIXEDFRAME);
+  wheight = Height + 2 * GetSystemMetrics (SM_CYFIXEDFRAME) +
+    GetSystemMetrics (SM_CYCAPTION);
+
+  // Save the window size/pos for switching modes
+  m_rcWindow.left = (GetSystemMetrics (SM_CXSCREEN) - wwidth) / 2;
+  m_rcWindow.top = (GetSystemMetrics (SM_CYSCREEN) - wheight) / 2;
+  m_rcWindow.right = m_rcWindow.left + wwidth;
+  m_rcWindow.bottom = m_rcWindow.top + wheight;
+
+  // create the window.
+  m_hWnd = CreateWindow (WINDOWCLASSNAME, Title, 0,
+    m_rcWindow.left, m_rcWindow.top, m_rcWindow.right - m_rcWindow.left,
+    m_rcWindow.bottom - m_rcWindow.top, NULL, NULL, m_hInstance, NULL);
+  ASSERT (m_hWnd);
+
+  // Subclass the window
+  m_OldWndProc = (WNDPROC)GetWindowLong (m_hWnd, GWL_WNDPROC);
+  SetWindowLong (m_hWnd, GWL_WNDPROC, (LONG)&WindowProc);
+  SetWindowLong (m_hWnd, GWL_USERDATA, (LONG)this);
+
+  // Decide whenever we allow windowed mode at all
+  HDC hdc = GetDC (m_hWnd);
+  m_bAllowWindowed = (GetDeviceCaps (hdc, BITSPIXEL) == Depth);
+  ReleaseDC (m_hWnd, hdc);
+  if (!m_bAllowWindowed)
+    FullScreen = true;
+
+  // Get ahold of the main DirectDraw object...
+  DDetection.checkDevices2D ();
+  DirectDevice = DDetection.findBestDevice2D ();
+
+  if (DirectDevice == NULL)
   {
-    //Having a title, that starts with '\x01' hast a special meaning. It means, we 
-    //will attach to an existing window, rather than creating an own window.
-    m_hWnd     = (HWND)(atol(Title+1));
-    FullScreen = FALSE;
+    InitFail (DD_FALSE, "Error creating DirectDevice\n");
+    return false;
   }
-  else
+
+  LPGUID pGuid = NULL;
+  if (!DirectDevice->IsPrimary2D)
+    pGuid = &DirectDevice->Guid2D;
+
+  System->Printf (MSG_INITIALIZATION, "Using DirectDraw %s (%s)\n",
+    DirectDevice->DeviceDescription2D, DirectDevice->DeviceName2D);
+
+  // Create a DD object for either the primary device or the secondary.
+  HRESULT ddrval;
+  if ((ddrval = DirectDrawCreate (pGuid, &m_lpDD, NULL)) != DD_OK)
   {
-  */
-    // create the window.
-    DWORD exStyle = 0;
-    DWORD style = WS_POPUP;
-    if (!FullScreen)
-      style |= WS_CAPTION;
-  
-    int wwidth,wheight;
-    wwidth=Width+2*GetSystemMetrics(SM_CXSIZEFRAME);
-    wheight=Height+2*GetSystemMetrics(SM_CYSIZEFRAME)+GetSystemMetrics(SM_CYCAPTION);
-  
-    m_hWnd = CreateWindowEx(exStyle, WINDOWCLASSNAME/*"CrystalWindow"*/, Title, style,
-                          (GetSystemMetrics(SM_CXSCREEN)-wwidth)/2,
-                            (GetSystemMetrics(SM_CYSCREEN)-wheight)/2,
-                            wwidth, wheight, NULL, NULL, m_hInstance, NULL );
-    ASSERT(m_hWnd);
-  
-    ShowWindow( m_hWnd, m_nCmdShow );
-    UpdateWindow( m_hWnd );
-    SetFocus( m_hWnd );
+    InitFail (ddrval, "DirectDrawCreate FAILED (Code: %08lx)\n");
+    return false;
+  }
 
-    // Save the window size/pos for switching modes
-    GetWindowRect(m_hWnd, &m_rcWindow);
+  Memory = NULL;
+  m_hWndPalette = NULL;
+  // Default to no double buffering since usually this is SLOW
+  m_bDoubleBuffer = false;
 
-    //Get ahold of the main DirectDraw object...
-    if (!m_bUses3D)
-    {
-        DDetection.checkDevices2D();
-        DirectDevice = DDetection.findBestDevice2D();
-    }
-    else
-    {
-        DDetection.checkDevices3D();
-        DirectDevice = DDetection.findBestDevice3D(FullScreen);
-    }
-  
-    if (DirectDevice == NULL)
-    {
-      InitFail(m_hWnd, false, "csGraphics2DDDraw3::Open(DirectDevice) -- Error creating DirectDevice.");
-      return false;
-    }
-
-    if (!DirectDevice->IsPrimary2D)
-      pGuid = &DirectDevice->Guid2D;
-  
-    // create a DD object for either the primary device or the secondary. //
-    if(!pGuid)
-      System->Printf(MSG_INITIALIZATION, "Use the primary DirectDraw device\n");
-    else 
-      System->Printf(MSG_INITIALIZATION, "Use a secondary DirectDraw device : %s (%s)\n", DirectDevice->DeviceName2D, DirectDevice->DeviceDescription2D);
-
-    // Create DD Object 
-    ddrval = DirectDrawCreate (pGuid, &m_lpDD, NULL);
-    if (ddrval != DD_OK)
-    {
-      InitFail(m_hWnd, ddrval, "DirectDrawCreateEx FAILED");
-      return false;
-    }
-  //}
-  
-  Memory=NULL;
-
-  ddrval = InitSurfaces(m_hWnd);
-  if (ddrval != DD_OK)
+  if (InitSurfaces () != DD_OK)
     return false;
   
-  m_bReady = TRUE;
   return true;
 }
 
-void csGraphics2DDDraw3::Close(void)
+void csGraphics2DDDraw3::Close ()
 {
-  if(m_lpddPal)
+  ReleaseAllObjects ();
+
+  if (m_lpDD)
   {
-    m_lpddPal->Release();
-    m_lpddPal=NULL;
-  }
-  
-  if( m_lpDD != NULL )
-  {
-    if( m_lpddsPrimary != NULL )
+    m_lpDD->RestoreDisplayMode ();
+    if (m_lpddPal)
     {
-      m_lpddsPrimary->Release();
-      m_lpddsPrimary = NULL;
+      m_lpddPal->Release ();
+      m_lpddPal = NULL;
     }
-    
-    m_lpDD->Release();
+    m_lpDD->Release ();
     m_lpDD = NULL;
   }
-  
-  if(!FullScreen)
+
+  if (!FullScreen)
   {
     // restore the original system palette.
-    HDC dc = GetDC(NULL);
-    SetSystemPaletteUse(dc, SYSPAL_STATIC);
-    PostMessage(HWND_BROADCAST, WM_SYSCOLORCHANGE, 0, 0);
-    ReleaseDC(NULL, dc);
+    HDC dc = GetDC (NULL);
+    SetSystemPaletteUse (dc, SYSPAL_STATIC);
+    PostMessage (HWND_BROADCAST, WM_SYSCOLORCHANGE, 0, 0);
+    ReleaseDC (NULL, dc);
   }
+
   csGraphics2D::Close ();
 }
 
 int csGraphics2DDDraw3::GetPage ()
 {
-  return m_nActivePage;
+  return m_bDoubleBuffer ? m_nActivePage : 0;
 }
 
 bool csGraphics2DDDraw3::DoubleBuffer (bool Enable)
 {
-  Enable;
-  return true;
+  if (FullScreen)
+  {
+    m_bDoubleBuffer = Enable;
+    ChangeCoopLevel ();
+    return true;
+  }
+
+  return !Enable;
 }
 
 bool csGraphics2DDDraw3::GetDoubleBufferState ()
 {
-  return true;
+  return (FullScreen && m_bDoubleBuffer);
 }
 
-void csGraphics2DDDraw3::Print (csRect* /*area*/)
+void csGraphics2DDDraw3::Print (csRect *area)
 {
-  HRESULT hRet;
-  /*
-  TODO:
-    Use csRect for our Viewport in the blt operation????
-  */
-
-  if (m_bReady)
+  bool loop = true;
+  while (loop)
   {
-    while( 1 )
+    HRESULT hRet;
+
+    if (FullScreen && m_bDoubleBuffer)
     {
-
+      // We are in fullscreen mode, so perform a flip.
+      hRet = m_lpddsPrimary->Flip (NULL, DDFLIP_WAIT);
+      m_nActivePage ^= 1;
+    }
+    else
+    {
       // If we are in windowed mode, perform a blt.
-      if (m_bWindowed)
+      RECT rcScreen, rcSource;
+      if (area)
       {
-        if(m_bPalettized)
-        {
-          HDC      hdc;
-          HPALETTE oldPal;
-
-          hdc = GetDC(m_hWnd);
-        
-          oldPal = SelectPalette(hdc, hWndPalette, FALSE);
-          RealizePalette(hdc);
-
-          hRet = m_lpddsPrimary->Blt(&m_rcScreen, m_lpddsBack, 
-                                     NULL/*&m_rcViewport*/, DDBLT_WAIT, NULL);
-
-          SelectPalette(hdc, oldPal, FALSE);
-        }
-        else
-        {
-
-          hRet = m_lpddsPrimary->Blt(&m_rcScreen, m_lpddsBack, 
-                                     NULL/*&m_rcViewport*/, DDBLT_WAIT, NULL);
-        }
+        rcScreen.left = rcSource.left = area->xmin;
+        rcScreen.top = rcSource.top = area->ymin;
+        rcScreen.right = rcSource.right = area->xmax;
+        rcScreen.bottom = rcSource.bottom = area->ymax;
       }
       else
+        GetClientRect (m_hWnd, &rcScreen);
+
+      if (!FullScreen)
       {
-          // Else we are in fullscreen mode, so perform a flip.
-          hRet = m_lpddsPrimary->Flip( NULL, 0L );
+        ClientToScreen (m_hWnd, (POINT *)&rcScreen.left);
+        ClientToScreen (m_hWnd, (POINT *)&rcScreen.right);
       }
+
+      HDC hdc = 0;
+      HPALETTE oldPal = 0;
+      if (m_bPalettized)
+      {
+        hdc = GetDC (m_hWnd);
+        oldPal = SelectPalette (hdc, m_hWndPalette, FALSE);
+        RealizePalette (hdc);
+      }
+
+      hRet = m_lpddsPrimary->Blt (&rcScreen, m_lpddsBack,
+        area ? &rcSource : NULL, DDBLT_WAIT, NULL);
+
+      if (m_bPalettized)
+        SelectPalette (hdc, oldPal, FALSE);
+    }
       
-      if (hRet == DD_OK )
-          break;
-      if (hRet == DDERR_SURFACELOST )
-      {
-          hRet = m_lpddsPrimary->Restore();
-          if (hRet != DD_OK )
-            break;
-      }
-      if (hRet != DDERR_WASSTILLDRAWING )
-          break;
+    switch (hRet)
+    {
+      case DDERR_SURFACELOST:
+        if (m_lpddsPrimary->Restore () != DD_OK)
+          loop = false;
+        if (m_lpddsBack 
+         && m_lpddsBack->IsLost () != DD_OK
+         && m_lpddsBack->Restore () != DD_OK)
+          loop = false;
+        break;
+      case DDERR_WASSTILLDRAWING:
+        break;
+      case DD_OK:
+      default:
+        loop = false;
+        break;
     }
   }
 }
-/*
-HRESULT csGraphics2DDDraw3::RestoreAll()
+
+void csGraphics2DDDraw3::Refresh (RECT &rect)
 {
-  HRESULT ddrval;
-  
-  ddrval = m_lpddsPrimary->Restore();
-  return ddrval;
+  if ((FullScreen && m_bDoubleBuffer)
+   || (rect.right <= rect.left) || (rect.bottom <= rect.top))
+    return;
+
+  bool loop = true;
+  while (loop)
+  {
+    HRESULT hRet;
+
+    RECT rcScreen, rcSource;
+    rcScreen.left = rcSource.left = rect.left;
+    rcScreen.top = rcSource.top = rect.top;
+    rcScreen.right = rcSource.right = rect.right;
+    rcScreen.bottom = rcSource.bottom = rect.bottom;
+
+    if (!FullScreen)
+    {
+      ClientToScreen (m_hWnd, (POINT *)&rcScreen.left);
+      ClientToScreen (m_hWnd, (POINT *)&rcScreen.right);
+    }
+
+    HDC hdc = 0;
+    HPALETTE oldPal = 0;
+    if (m_bPalettized)
+    {
+      hdc = GetDC (m_hWnd);
+      oldPal = SelectPalette (hdc, m_hWndPalette, FALSE);
+      RealizePalette (hdc);
+    }
+
+    hRet = m_lpddsPrimary->Blt (&rcScreen, m_lpddsBack,
+      &rcSource, DDBLT_WAIT, NULL);
+
+    if (m_bPalettized)
+      SelectPalette (hdc, oldPal, FALSE);
+
+    switch (hRet)
+    {
+      case DDERR_SURFACELOST:
+        if (m_lpddsPrimary->Restore () != DD_OK)
+          loop = false;
+        if (m_lpddsBack 
+         && m_lpddsBack->IsLost () != DD_OK
+         && m_lpddsBack->Restore () != DD_OK)
+          loop = false;
+        break;
+      case DDERR_WASSTILLDRAWING:
+        break;
+      case DD_OK:
+      default:
+        loop = false;
+        break;
+    }
+  }
 }
-*/
 
-unsigned char *csGraphics2DDDraw3::LockBackBuf()
+bool csGraphics2DDDraw3::BeginDraw ()
 {
+  csGraphics2D::BeginDraw ();
+  if (FrameBufferLocked != 1)
+    return true;
+
+  SetColorPalette ();
+
   DDSURFACEDESC ddsd;
-  HRESULT ret=DDERR_WASSTILLDRAWING;
+  ddsd.dwSize = sizeof (ddsd);
+  ddsd.lpSurface = NULL;
 
-  if (m_bLocked)
-  {
-    m_lpddsBack->Unlock(NULL);
-    m_bLocked = false;
-  }
-  
-  ddsd.dwSize = sizeof(ddsd);
-
-  do
-  {
-    ret=m_lpddsBack->Lock(NULL, &ddsd, DDLOCK_SURFACEMEMORYPTR, NULL);
-  }
-  while (ret==DDERR_WASSTILLDRAWING);
+  HRESULT ret = DDERR_WASSTILLDRAWING;
+  while (ret == DDERR_WASSTILLDRAWING)
+    ret = m_lpddsBack->Lock (NULL, &ddsd, DDLOCK_SURFACEMEMORYPTR, NULL);
 
   if (ret != DD_OK)
   {
-    InitFail (m_hWnd, ret, "There was an error locking the DirectDraw surface.");
-    System->GetSystemEventOutlet ()->Broadcast (cscmdContextClose, (iGraphics2D *)this);
-    System->GetSystemEventOutlet ()->Broadcast (cscmdQuit);
+    FinishDraw ();
+    return false;
   }
 
+  Memory = (unsigned char *)ddsd.lpSurface;
   m_bLocked = true;
 
-  return ret==DD_OK ? (unsigned char *)ddsd.lpSurface : NULL;
+  return true;
 }
 
 void csGraphics2DDDraw3::FinishDraw ()
@@ -449,24 +365,19 @@ void csGraphics2DDDraw3::FinishDraw ()
   if (FrameBufferLocked)
     return;
 
-  m_lpddsBack->Unlock(NULL);
-  m_bLocked = false;
-  Memory = NULL;
-  if (m_nActivePage == 0) m_nActivePage = 1;
-  else m_nActivePage = 0;
+  if (m_bLocked)
+  {
+    m_lpddsBack->Unlock (NULL);
+    m_bLocked = false;
+    Memory = NULL;
+  }
 }
 
-HRESULT csGraphics2DDDraw3::SetColorPalette()
+void csGraphics2DDDraw3::SetColorPalette ()
 {
   HRESULT ret;
-  
-#ifndef DD_FALSE 
-  //This is normally being done in the ddraw.h file
-  #define DD_FALSE S_FALSE
-#endif
-  
 
-  if ((Depth==8) && m_bPaletteChanged)
+  if ((Depth == 8) && m_bPaletteChanged)
   {
     m_bPaletteChanged = false;
 
@@ -476,49 +387,35 @@ HRESULT csGraphics2DDDraw3::SetColorPalette()
       m_lpddPal = NULL;
     }
     
-    ret=m_lpDD->CreatePalette(DDPCAPS_8BIT, (PALETTEENTRY *)Palette, &m_lpddPal, NULL);
-    if(ret==DD_OK) m_lpddsPrimary->SetPalette(m_lpddPal);
+    ret = m_lpDD->CreatePalette (DDPCAPS_8BIT, (PALETTEENTRY *)Palette, &m_lpddPal, NULL);
+    if (ret == DD_OK) m_lpddsPrimary->SetPalette (m_lpddPal);
     
-    if(!FullScreen)
+    if (!FullScreen)
     {
       HPALETTE oldPal;
-      HDC dc = GetDC(NULL);
+      HDC dc = GetDC (NULL);
       
-      SetSystemPaletteUse(dc, SYSPAL_NOSTATIC);
-      PostMessage(HWND_BROADCAST, WM_SYSCOLORCHANGE, 0, 0);
+      SetSystemPaletteUse (dc, SYSPAL_NOSTATIC);
+      PostMessage (HWND_BROADCAST, WM_SYSCOLORCHANGE, 0, 0);
       
-      if (!CreateIdentityPalette(Palette))
+      if (!CreateIdentityPalette (Palette))
       {
-        InitFail(m_hWnd, DD_FALSE, "Error creating Identity Palette.");
-        return DD_FALSE;
+        InitFail (DD_FALSE, "Error creating Identity Palette.\n");
+        return;
       }
 
-      ClearSystemPalette();
+      ClearSystemPalette ();
       
-      oldPal = SelectPalette(dc, hWndPalette, FALSE);
-      
-      RealizePalette(dc);
-      SelectPalette(dc, oldPal, FALSE);
-      ReleaseDC(NULL, dc);
+      oldPal = SelectPalette (dc, m_hWndPalette, FALSE);
+
+      RealizePalette (dc);
+      SelectPalette (dc, oldPal, FALSE);
+      ReleaseDC (NULL, dc);
     }
-
-    return ret;
   }
-  
-  return DD_OK;
 }
 
-bool csGraphics2DDDraw3::BeginDraw()
-{
-  csGraphics2D::BeginDraw ();
-  if (FrameBufferLocked != 1)
-    return true;
-
-  Memory = LockBackBuf();
-  return (Memory != NULL);
-}
-
-void csGraphics2DDDraw3::SetRGB(int i, int r, int g, int b)
+void csGraphics2DDDraw3::SetRGB (int i, int r, int g, int b)
 {
   csGraphics2D::SetRGB (i, r, g, b);
   m_bPaletteChanged = true;
@@ -526,270 +423,178 @@ void csGraphics2DDDraw3::SetRGB(int i, int r, int g, int b)
 
 bool csGraphics2DDDraw3::SetMouseCursor (csMouseCursorID iShape)
 {
-  HCURSOR hCursor;
-  
-  switch(iShape)
-  {
-    case csmcNone:     hCursor = NULL; break;
-    case csmcArrow:    hCursor = LoadCursor (NULL, IDC_ARROW);    break;
-    case csmcMove:     hCursor = LoadCursor (NULL, IDC_SIZEALL);  break;
-    case csmcSizeNWSE: hCursor = LoadCursor (NULL, IDC_SIZENWSE); break;
-    case csmcSizeNESW: hCursor = LoadCursor (NULL, IDC_SIZENESW); break;
-    case csmcSizeNS:   hCursor = LoadCursor (NULL, IDC_SIZENS);   break;
-    case csmcSizeEW:   hCursor = LoadCursor (NULL, IDC_SIZEWE);   break;
-    case csmcStop:     hCursor = LoadCursor (NULL, IDC_NO);       break;
-    case csmcWait:     hCursor = LoadCursor (NULL, IDC_WAIT);     break;
-    default: hCursor = NULL;    //return false;
-  }
-  
-  if (hCursor)
-  {
-    SetCursor(hCursor);
-    return true;
-  }
-  else
-  {
-    SetCursor(NULL);
+  bool success;
+  if (!System->SystemExtension ("SetCursor", iShape, &success))
     return false;
-  }
+
+  return success;
 }
 
 bool csGraphics2DDDraw3::SetMousePosition (int x, int y)
 {
   POINT p;
-  
+
   p.x = x;
   p.y = y;
 
-  ClientToScreen(m_hWnd, &p);
-
-  ::SetCursorPos(p.x, p.y);
+  ClientToScreen (m_hWnd, &p);
+  SetCursorPos (p.x, p.y);
 
   return true;
-}
-
-void csGraphics2DDDraw3::GetDirectDrawDriver (LPDIRECTDRAW* lplpDirectDraw)
-{
-  *lplpDirectDraw = m_lpDD;
-}
-
-void csGraphics2DDDraw3::GetDirectDrawPrimary (LPDIRECTDRAWSURFACE* lplpDirectDrawPrimary)
-{
-  *lplpDirectDrawPrimary = m_lpddsPrimary;
-}
-
-void csGraphics2DDDraw3::GetDirectDrawBackBuffer (LPDIRECTDRAWSURFACE* lplpDirectDrawBackBuffer)
-{
-  *lplpDirectDrawBackBuffer = m_lpddsBack;
-}
-
-extern DirectDetectionDevice* DirectDevice;
-void csGraphics2DDDraw3::GetDirectDetection (IDirectDetectionInternal** lplpDDetection)
-{
-  *lplpDDetection = static_cast<IDirectDetectionInternal*>(DirectDevice);
-}
-
-void csGraphics2DDDraw3::SetFor3D(bool For3D)
-{
-  m_bUses3D = For3D;
 }
 
 bool csGraphics2DDDraw3::PerformExtension (const char *iCommand, ...)
 {
-  if (!strcasecmp (iCommand, "fullscreen"))
+  va_list args;
+  va_start (args, iCommand);
+
+  bool rc = true;
+  if (!strcmp (iCommand, "FullScreen"))
   {
-    if (m_bReady)
+    bool fs = va_arg (args, bool);
+    if (fs != FullScreen
+     && (m_bAllowWindowed || fs))
     {
-      System->Printf(MSG_INITIALIZATION,"Fullscreen toggle.");
-      m_bReady = FALSE;
-      if (m_bWindowed)
-          GetWindowRect(m_hWnd, &m_rcWindow);
-      m_bWindowed = !m_bWindowed;
-      ChangeCoopLevel(m_hWnd);
-      m_bReady = TRUE;  
+      // Save window position
+      if (!FullScreen)
+        GetWindowRect (m_hWnd, &m_rcWindow);
+      FullScreen = fs;
+      ChangeCoopLevel ();
     }
   }
-  
-  return true;
+  else
+    rc = false;
+
+  va_end (args);
+  return rc;
 }
 
-
 //-----------------------------------------------------------------------------
-// Name: ReleaseAllObjects()
+// Name: ReleaseAllObjects ()
 // Desc: Release all DDraw objects we use
 //-----------------------------------------------------------------------------
-HRESULT csGraphics2DDDraw3::ReleaseAllObjects(HWND hWnd)
+HRESULT csGraphics2DDDraw3::ReleaseAllObjects ()
 {
-  if (m_lpDD != NULL)
+  if (m_lpDD)
   {
-    m_lpDD->SetCooperativeLevel(hWnd, DDSCL_NORMAL);
-    m_lpDD->RestoreDisplayMode();
-    if (m_lpddsBack != NULL)
+    if (m_lpddsBack)
     {
-      m_lpddsBack->Release();
+      m_lpddsBack->Release ();
       m_lpddsBack = NULL;
     }
-    if (m_lpddsPrimary != NULL)
+    if (m_lpddsPrimary)
     {
-      m_lpddsPrimary->Release();
+      m_lpddsPrimary->Release ();
       m_lpddsPrimary = NULL;
     }
+    m_lpDD->SetCooperativeLevel (m_hWnd, DDSCL_NORMAL);
   }
   return DD_OK;
 }
-
-
 
 //-----------------------------------------------------------------------------
 // Name: InitSurfaces()
 // Desc: Create all the needed DDraw surfaces and set the coop level
 //-----------------------------------------------------------------------------
-HRESULT csGraphics2DDDraw3::InitSurfaces(HWND hWnd)
+HRESULT csGraphics2DDDraw3::InitSurfaces ()
 {
-  HRESULT           hRet;
-  DDSURFACEDESC      ddsd;
-  DDSCAPS            ddscaps;
-  LPDIRECTDRAWCLIPPER pClipper;
-
+  HRESULT hRet;
+  DDSURFACEDESC ddsd;
+  DDSCAPS ddscaps;
   DDPIXELFORMAT ddpf;
 
-  int RedMask   = 0x00FF0000;
-  int GreenMask = 0x0000FF00;
-  int BlueMask  = 0x000000FF;
+  hRet = m_lpDD->SetCooperativeLevel (m_hWnd, FullScreen ?
+    (DDSCL_EXCLUSIVE | DDSCL_FULLSCREEN) : DDSCL_NORMAL);
+  if (hRet != DD_OK)
+    return InitFail (hRet, "SetCooperativeLevel FAILED (Code: %08lx)\n");
 
-  if (m_bWindowed)
+  // Set window style bits
+  SetWindowLong (m_hWnd, GWL_STYLE, FullScreen ? 0 : WINDOW_STYLE);
+  // Call SetWindowPos so that the change takes effect
+  SetWindowPos (m_hWnd, HWND_TOP, 0, 0, 0, 0,
+    SWP_FRAMECHANGED | SWP_NOMOVE | SWP_NOSIZE | SWP_SHOWWINDOW);
+
+  if (FullScreen)
   {
-    // Get normal windowed mode
-    hRet = m_lpDD->SetCooperativeLevel(hWnd, DDSCL_NORMAL);
+    // Set FS video mode
+    hRet = m_lpDD->SetDisplayMode (Width, Height, Depth);
     if (hRet != DD_OK)
-        return InitFail(hWnd, hRet, "SetCooperativeLevel FAILED");
+      return InitFail (hRet, "SetDisplayMode FAILED (Code: %08lx)\n");
+  }
 
-    // Get the dimensions of the viewport and screen bounds
-    GetClientRect(hWnd, &m_rcViewport);
-    GetClientRect(hWnd, &m_rcScreen);
-    ClientToScreen(hWnd, (POINT*)&m_rcScreen.left);
-    ClientToScreen(hWnd, (POINT*)&m_rcScreen.right);
-
+  if (!FullScreen || !m_bDoubleBuffer)
+  {
     // Create the primary surface
-    ZeroMemory(&ddsd,sizeof(ddsd));
-    ddsd.dwSize = sizeof(ddsd);
+    ZeroMemory (&ddsd,sizeof(ddsd));
+    ddsd.dwSize = sizeof (ddsd);
     ddsd.dwFlags = DDSD_CAPS;
     ddsd.ddsCaps.dwCaps = DDSCAPS_PRIMARYSURFACE;
-    hRet = m_lpDD->CreateSurface(&ddsd, &m_lpddsPrimary, NULL);
-    if (hRet != DD_OK)
-        return InitFail(hWnd, hRet, "CreateSurface FAILED");
+    if ((hRet = m_lpDD->CreateSurface (&ddsd, &m_lpddsPrimary, NULL)) != DD_OK)
+      return InitFail (hRet, "Cannot create primary surface for DirectDraw (Code: %08lx)\n");
 
-    // Create a clipper object since this is for a Windowed render
-    hRet = m_lpDD->CreateClipper(0, &pClipper, NULL);
-    if (hRet != DD_OK)
-        return InitFail(hWnd, hRet, "CreateClipper FAILED");
-
-    // Associate the clipper with the window
-    pClipper->SetHWnd(0, hWnd);
-    m_lpddsPrimary->SetClipper(pClipper);
-    pClipper->Release();
-    pClipper = NULL;
-
-    // Get the backbuffer. For fullscreen mode, the backbuffer was created
-    // along with the primary, but windowed mode still needs to create one.
-    ddsd.dwFlags        = DDSD_WIDTH | DDSD_HEIGHT | DDSD_CAPS;
-    ddsd.dwWidth        = Width;
-    ddsd.dwHeight       = Height;
-    ddsd.ddsCaps.dwCaps = DDSCAPS_OFFSCREENPLAIN;
-
-    if(!DirectDevice->Only2D)
-      ddsd.ddsCaps.dwCaps |= DDSCAPS_3DDEVICE | DDSCAPS_VIDEOMEMORY;
-    else 
-      ddsd.ddsCaps.dwCaps |= DDSCAPS_SYSTEMMEMORY;
-
-    hRet = m_lpDD->CreateSurface(&ddsd, &m_lpddsBack, NULL);
-    if (hRet != DD_OK)
-        return InitFail(hWnd, hRet, "CreateSurface2 FAILED");
-
-    // get the pixel format
-    memset(&ddpf, 0, sizeof(ddpf));
-    ddpf.dwSize = sizeof(ddpf);
-    hRet = m_lpddsPrimary->GetPixelFormat(&ddpf);
-    if (hRet != DD_OK)
-      return InitFail(hWnd, hRet, "Can't get pixel format descriptor FAILED");
-
-    RedMask = ddpf.dwRBitMask;
-    GreenMask = ddpf.dwGBitMask;
-    BlueMask = ddpf.dwBBitMask;
-
-    // automatically determine bit-depth for windowed mode
-    if(ddpf.dwFlags & DDPF_PALETTEINDEXED8)
-      Depth=8;
-    else if(ddpf.dwRGBBitCount == 16)
-      Depth=16;
-    else if(ddpf.dwRGBBitCount == 32)
-      Depth=32;
-    else
+    // Create the backbuffer. In fullscreen mode by default we don't
+    // use the backbuffer, but we use it in single-buffered modes.
+    ddsd.dwFlags = DDSD_WIDTH | DDSD_HEIGHT | DDSD_CAPS;
+    ddsd.dwWidth = Width;
+    ddsd.dwHeight = Height;
+    ddsd.ddsCaps.dwCaps = DDSCAPS_OFFSCREENPLAIN | DDSCAPS_SYSTEMMEMORY;
+    if ((hRet = m_lpDD->CreateSurface (&ddsd, &m_lpddsBack, NULL)) != DD_OK)
     {
-      return InitFail(hWnd, hRet, "Crystal Space requires desktop to be in either 8-bit, 16-bit or 32-bit mode, or to use full screen mode.");
+      InitFail (hRet, "CreateSurface for backbuffer FAILED (Code: %08lx)\n");
+      return false;
+    }
+
+    if (!FullScreen)
+    {
+      // Create a clipper object since this is for a Windowed render
+      LPDIRECTDRAWCLIPPER pClipper;
+      if ((hRet = m_lpDD->CreateClipper (0, &pClipper, NULL)) != DD_OK)
+        return InitFail (hRet, "CreateClipper FAILED (Code: %08lx)\n");
+
+      // Associate the clipper with the window
+      pClipper->SetHWnd (0, m_hWnd);
+      m_lpddsPrimary->SetClipper (pClipper);
+      pClipper->Release ();
     }
   }
   else
   {
-    // Get exclusive mode
-    hRet = m_lpDD->SetCooperativeLevel(hWnd, DDSCL_EXCLUSIVE |
-                                            DDSCL_FULLSCREEN);
-    if (hRet != DD_OK)
-        return InitFail(hWnd, hRet, "SetCooperativeLevel FAILED");
-
-    //Set FS video mode
-    hRet = m_lpDD->SetDisplayMode( Width, Height, Depth);
-    if (hRet != DD_OK)
-        return InitFail(hWnd, hRet, "SetDisplayMode FAILED");
-
-    // Get the dimensions of the viewport and screen bounds
-    // Store the rectangle which contains the renderer
-    SetRect(&m_rcViewport, 0, 0, Width, Height );
-    memcpy(&m_rcScreen, &m_rcViewport, sizeof(RECT) );
-
     // Create the primary surface with 1 back buffer
-    ZeroMemory(&ddsd,sizeof(ddsd));
-    ddsd.dwSize = sizeof(ddsd);
-    ddsd.dwFlags = DDSD_CAPS |
-                   DDSD_BACKBUFFERCOUNT;
-    ddsd.ddsCaps.dwCaps = DDSCAPS_PRIMARYSURFACE |
-                    DDSCAPS_FLIP |
-                    DDSCAPS_COMPLEX;
+    ZeroMemory (&ddsd, sizeof (ddsd));
+    ddsd.dwSize = sizeof (ddsd);
+    ddsd.dwFlags = DDSD_CAPS | DDSD_BACKBUFFERCOUNT;
+    ddsd.ddsCaps.dwCaps = DDSCAPS_PRIMARYSURFACE | DDSCAPS_FLIP | DDSCAPS_COMPLEX;
     ddsd.dwBackBufferCount = 1;
 
-    // set flags if this is a 3d device
-    if(!DirectDevice->Only2D)
-      ddsd.ddsCaps.dwCaps |= DDSCAPS_3DDEVICE | DDSCAPS_VIDEOMEMORY;
-
-    hRet = m_lpDD->CreateSurface( &ddsd, &m_lpddsPrimary, NULL);
+    hRet = m_lpDD->CreateSurface (&ddsd, &m_lpddsPrimary, NULL);
     if (hRet != DD_OK)
-        return InitFail(hWnd, hRet, "CreateSurface FAILED");
+      return InitFail (hRet, "Cannot create primary surface for DirectDraw FAILED (Code: %08lx)\n");
 
-    ZeroMemory(&ddscaps, sizeof(ddscaps));
+    ZeroMemory (&ddscaps, sizeof (ddscaps));
     ddscaps.dwCaps = DDSCAPS_BACKBUFFER;
-    hRet = m_lpddsPrimary->GetAttachedSurface(&ddscaps, &m_lpddsBack);
+    hRet = m_lpddsPrimary->GetAttachedSurface (&ddscaps, &m_lpddsBack);
     if (hRet != DD_OK)
-        return InitFail(hWnd, hRet, "GetAttachedSurface FAILED");
-
-    if(Depth == 16)
-    {
-      RedMask   = 0x1f << 11;
-      GreenMask = 0x3f << 5;
-      BlueMask  = 0x1f;
-    }
-    else if (Depth == 32)
-    {
-      RedMask   = 0xff << 16;
-      GreenMask = 0xff << 8;
-      BlueMask  = 0xff;
-    }
-
+      return InitFail (hRet, "GetAttachedSurface FAILED (Code: %08lx)\n");
   }
 
+  // get the pixel format
+  memset (&ddpf, 0, sizeof (ddpf));
+  ddpf.dwSize = sizeof (ddpf);
+  hRet = m_lpddsPrimary->GetPixelFormat (&ddpf);
+  if (hRet != DD_OK)
+    return InitFail (hRet, "Can't get pixel format (Code: %08lx)\n");
 
-  // set xx bpp mode up //
+  pfmt.RedMask = ddpf.dwRBitMask;
+  pfmt.GreenMask = ddpf.dwGBitMask;
+  pfmt.BlueMask = ddpf.dwBBitMask;
+  Depth = ddpf.dwRGBBitCount;
 
-  if (Depth == 16)
+  if (Depth == 8)
+  {
+    pfmt.PalEntries = 256;
+    pfmt.PixelBytes = 1;
+  }
+  else if (Depth == 16)
   {
     _DrawPixel = DrawPixel16;
     _WriteChar = WriteChar16;
@@ -798,11 +603,6 @@ HRESULT csGraphics2DDDraw3::InitSurfaces(HWND hWnd)
     // Set pixel format
     pfmt.PixelBytes = 2;
     pfmt.PalEntries = 0;
-    pfmt.RedMask = RedMask;
-    pfmt.GreenMask = GreenMask;
-    pfmt.BlueMask = BlueMask;
-
-    pfmt.complete ();
   }
   else if (Depth == 32)
   {
@@ -813,71 +613,172 @@ HRESULT csGraphics2DDDraw3::InitSurfaces(HWND hWnd)
     // calculate CS's pixel format structure.
     pfmt.PixelBytes = 4;
     pfmt.PalEntries = 0;
- 
-    pfmt.RedMask = RedMask;
-    pfmt.GreenMask = GreenMask;
-    pfmt.BlueMask = BlueMask;
-  
-    pfmt.complete ();
   }
+  pfmt.complete ();
 
   m_lpddsBack->GetSurfaceDesc (&ddsd);
-
-  for(int i = 0; i < Height; i++)
+  for (int i = 0; i < Height; i++)
     LineAddress [i] = i * ddsd.lPitch;
 
-  if(Depth==8) m_bPalettized = true;
-  else m_bPalettized = false;
-
+  m_bPalettized = (Depth == 8);
   m_bPaletteChanged = false;
 
   return DD_OK;
 }
 
-
 //-----------------------------------------------------------------------------
 // Name: ChangeCoopLevel()
 // Desc: Called when the user wants to toggle between Full-Screen & Windowed
 //-----------------------------------------------------------------------------
-HRESULT csGraphics2DDDraw3::ChangeCoopLevel(HWND hWnd )
+HRESULT csGraphics2DDDraw3::ChangeCoopLevel ()
 {
   HRESULT hRet;
 
+  // First of all save the contents of backbuffer since it will be cleared
+  char *oldBuffer = NULL;
+  if (BeginDraw ())
+  {
+    size_t BytesPerLine = Width * ((Depth + 7) / 8);
+    oldBuffer = new char [Height * BytesPerLine];
+    for (int i = 0; i < Height; i++)
+      memcpy (oldBuffer + i * BytesPerLine, Memory + LineAddress [i], BytesPerLine);
+    FinishDraw ();
+  }
+
   // Release all objects that need to be re-created for the new device
-  if (FAILED(hRet = ReleaseAllObjects(hWnd)))
-      return InitFail(hWnd, hRet, "ReleaseAllObjects FAILED");
+  if (FAILED (hRet = ReleaseAllObjects ()))
+    return InitFail (hRet, "ReleaseAllObjects FAILED (Code: %08lx)\n");
 
   // In case we're coming from a fullscreen mode, restore the window size
-  if (m_bWindowed)
+  if (!FullScreen)
   {
-      m_lpDD->RestoreDisplayMode();
-      SetWindowPos(hWnd, HWND_NOTOPMOST, m_rcWindow.left, m_rcWindow.top,
-                   (m_rcWindow.right - m_rcWindow.left), 
-                   (m_rcWindow.bottom - m_rcWindow.top), SWP_SHOWWINDOW );
+    m_lpDD->RestoreDisplayMode ();
+    SetWindowPos (m_hWnd, HWND_NOTOPMOST, m_rcWindow.left, m_rcWindow.top,
+      (m_rcWindow.right - m_rcWindow.left),
+      (m_rcWindow.bottom - m_rcWindow.top), SWP_SHOWWINDOW);
   }
 
   // Re-create the surfaces
-  hRet = InitSurfaces(hWnd);
+  hRet = InitSurfaces ();
+
+  // Now restore the contents of backbuffer
+  for (int times = (m_bDoubleBuffer && FullScreen) ? 2 : 1; times; times--)
+    if (BeginDraw ())
+    {
+      size_t BytesPerLine = Width * ((Depth + 7) / 8);
+      for (int i = 0; i < Height; i++)
+        memcpy (Memory + LineAddress [i], oldBuffer + i * BytesPerLine, BytesPerLine);
+      FinishDraw ();
+      Print (NULL);
+    }
+  delete [] oldBuffer;
+
   return hRet;
 }
-
 
 //-----------------------------------------------------------------------------
 // Name: InitFail()
 // Desc: This function is called if an initialization function fails
 //-----------------------------------------------------------------------------
-HRESULT csGraphics2DDDraw3::InitFail(HWND hWnd, HRESULT hRet, LPCTSTR szError, ...)
+HRESULT csGraphics2DDDraw3::InitFail (HRESULT hRet, LPCTSTR szError)
 {
-  char            szBuff[128];
-  va_list         vl;
-
-  va_start(vl, szError);
-  vsprintf(szBuff, szError, vl);
-  ReleaseAllObjects(hWnd);
-  System->Printf(MSG_STDOUT, szBuff);
-  MessageBox(hWnd, szBuff, "csDirectDraw", MB_OK);
-  DestroyWindow(hWnd);
-  va_end(vl);
+  ReleaseAllObjects ();
+  if (m_lpDD)
+    m_lpDD->RestoreDisplayMode ();
+  System->Printf (MSG_FATAL_ERROR, szError, hRet);
+  DestroyWindow (m_hWnd);
   return hRet;
 }
 
+void csGraphics2DDDraw3::ClearSystemPalette ()
+{
+  LOGPALETTE Palette = { 0x300,256 };
+  HPALETTE BlackPal, OldPal;
+  HDC hdc;
+
+  Palette.palPalEntry [0].peFlags = 0;
+  Palette.palPalEntry [255].peFlags = 0;
+
+  for (int c = 0; c < 256; c++)
+  {
+    Palette.palPalEntry [c].peRed = 0;
+    Palette.palPalEntry [c].peGreen = 0;
+    Palette.palPalEntry [c].peBlue = 0;
+    Palette.palPalEntry [c].peFlags = PC_NOCOLLAPSE;
+  }
+
+  hdc = GetDC (NULL);
+
+  BlackPal = CreatePalette (&Palette);
+
+  OldPal = SelectPalette (hdc, BlackPal, FALSE);
+  RealizePalette (hdc);
+  SelectPalette (hdc, OldPal, FALSE);
+  DeleteObject (BlackPal);
+
+  ReleaseDC (NULL, hdc);
+}
+
+bool csGraphics2DDDraw3::CreateIdentityPalette (RGBPixel *p)
+{
+  int i;
+  LOGPALETTE Palette = { 0x300, 256 };
+
+  if (m_hWndPalette)
+    DeleteObject (m_hWndPalette);
+
+  Palette.palPalEntry [0].peFlags = 0;
+  Palette.palPalEntry [255].peFlags = 0;
+
+  for (i = 1; i < 255; i++)
+  {
+    Palette.palPalEntry [i].peRed = p [i].red;
+    Palette.palPalEntry [i].peGreen = p [i].green;
+    Palette.palPalEntry [i].peBlue = p [i].blue;
+    Palette.palPalEntry [i].peFlags = PC_RESERVED;
+  }
+
+  m_hWndPalette = CreatePalette (&Palette);
+
+  if (!m_hWndPalette)
+    return false;
+  return true;
+}
+
+long FAR PASCAL csGraphics2DDDraw3::WindowProc (HWND hWnd, UINT message,
+  WPARAM wParam, LPARAM lParam)
+{
+  csGraphics2DDDraw3 *This = (csGraphics2DDDraw3 *)GetWindowLong (hWnd, GWL_USERDATA);
+  switch (message)
+  {
+    case WM_PAINT:
+      if (!This->FullScreen || !This->m_bDoubleBuffer)
+      {
+        RECT rect;
+        if (GetUpdateRect (hWnd, &rect, FALSE))
+        {
+          PAINTSTRUCT ps;
+          BeginPaint (hWnd, &ps);
+          This->Refresh (rect);
+          EndPaint (hWnd, &ps);
+          return TRUE;
+        }
+      }
+      break;
+    case WM_SYSKEYDOWN:
+      // Catch Alt+Enter
+      if ((TCHAR)wParam == VK_RETURN)
+      {
+        This->PerformExtension ("FullScreen", !This->FullScreen);
+        return TRUE;
+      }
+      break;
+    case WM_SYSCOMMAND:
+      // For some strange reason if we don't intercept this message
+      // the system produces an ugly beep when switching from fullscreen
+      if (wParam == SC_KEYMENU)
+        return TRUE;
+      break;
+  }
+  return This->m_OldWndProc (hWnd, message, wParam, lParam);
+}
