@@ -27,13 +27,9 @@
 
 /*.txt
 
-/csconfig.tmp
-
 /config.mak*
 
 /cache.mak*
-
-/coord*
 
 /out
 
