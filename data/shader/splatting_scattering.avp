@@ -25,7 +25,7 @@
       PARAM lightSpecular 	= program.local[3];
       PARAM lightAttenuation 	= program.local[4];
       PARAM eyePos	 	= { 0, 0, 0, 1};
-      PARAM lightIntensity	= { 80, 80, 80, 0 };
+      PARAM lightIntensity	= { 100, 100, 100, 0 };
       PARAM log_2_e		= { 1.4427, 1.4427, 1.4427, 1.4427 };
       PARAM terrain_reflectance = { 0.0138, 0.0113, 0.008, 0 };
 
@@ -103,8 +103,8 @@
       RSQ objEye.w, objEye.w;
       MUL lodblend, objEye.w, loddist;
       RCP lodblend.x, lodblend.x;
+      MIN lodblend.x, lodblend.x, eyePos.w;
       ADD lodblend.x, eyePos.w, -lodblend.x;
-      MAX lodblend.x, lodblend.x, eyePos.x;
       RCP theta.z, objEye.w;
 
       ###

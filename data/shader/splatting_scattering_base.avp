@@ -19,7 +19,7 @@
 PARAM mvp[4]		= { state.matrix.mvp };
 PARAM mvi[4]		= { state.matrix.modelview.inverse };
 PARAM eyePos    	= { 0.0, 0.0, 0.0, 1};
-PARAM lightIntensity	= { 80, 80, 80, 0 };
+PARAM lightIntensity	= { 100, 100, 100, 0 };
 PARAM log_2_e		= { 1.4427, 1.4427, 1.4427, 1.4427 };
 PARAM terrain_reflectance = { 0.0138, 0.0113, 0.008, 0 };
 PARAM lightAmbient	= program.local[0];
