@@ -103,17 +103,19 @@
 
 /mottest
 
-/netmtst
+/netmantest
 
 /nettut
 
 /out
 
+/partedit
+
 /pathtut
 
 /perftest
 
-/perl5tst
+/perl5test
 
 /pgtest
 
@@ -146,6 +148,8 @@
 /tbconvert
 
 /tbtut
+
+/uninst
 
 /unittest
 
