@@ -17,8 +17,6 @@
 # Simulated Subversion default ignores end here
 /.cvsignore
 
-/*.cfg
-
 /*.dll
 
 /*.exe
