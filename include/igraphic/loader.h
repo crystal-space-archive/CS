@@ -23,13 +23,13 @@
 struct iImage;
 
 
-SCF_VERSION (iImageLoader, 0, 0, 1);
+SCF_VERSION (iImageIO, 0, 0, 1);
 
 /**
  * The image loader is used to load graphic files. Several file formats are
  * supported. 
  */
-struct iImageLoader : public iPlugIn
+struct iImageIO : public iPlugIn
 {
   /**
    * Load an image from a buffer.<p>
