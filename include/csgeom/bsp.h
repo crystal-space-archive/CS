@@ -20,9 +20,8 @@
 #define BSP_H
 
 #include "csgeom/math3d.h"
+#include "csgeom/polytree.h"
 
-class csPolygonInt;
-class csPolygonParentInt;
 class csBspTree;
 class Dumper;
 
@@ -37,7 +36,7 @@ class Dumper;
 /**
  * A BSP node.
  */
-class csBspNode
+class csBspNode : public csPolygonTreeNode
 {
   friend class csBspTree;
   friend class Dumper;
@@ -73,7 +72,7 @@ private:
    * Destroy this BSP node. The list of polygons
    * will be deleted but not the polygons themselves.
    */
-  ~csBspNode ();
+  virtual ~csBspNode ();
 
   /**
    * Add a polygon to this BSP node.
@@ -86,76 +85,70 @@ private:
    * Remove all dynamic polygons.
    */
   void RemoveDynamicPolygons ();
-};
 
-/**
- * Visit a node in the BSP tree. If this function returns non-NULL
- * the scanning will stop and the pointer will be returned.
- */
-typedef void* (csBspVisitFunc)(csPolygonParentInt*, csPolygonInt**,
-	int num, void*);
+  /// Return true if node is empty.
+  bool IsEmpty ()
+  {
+    return num == 0 &&
+    	(!front || front->IsEmpty ()) &&
+	(!back || back->IsEmpty ()); }
+};
 
 /**
  * The BSP tree.
  */
-class csBspTree
+class csBspTree : public csPolygonTree
 {
   friend class Dumper;
 
 private:
-  /// The root of the tree.
-  csBspNode* root;
+  /// The mode.
+  int mode;
 
-  /// The parent that this tree is made for.
-  csPolygonParentInt* pset;
-
+private:
   /// Build the tree from the given node and number of polygons.
-  void Build (csBspNode* node, csPolygonInt** polygons, int num, int mode);
+  void Build (csBspNode* node, csPolygonInt** polygons, int num);
 
   /**
    * Build the tree from the given node and number of polygons.
    * This is a dynamic version. It will add the polygons to an already built
    * BSP tree and add the polygons so that they can easily be removed later.
    */
-  void BuildDynamic (csBspNode* node, csPolygonInt** polygons, int num,
-  	int mode);
-
-  /**
-   * Remove all dynamically added polygons from the node.
-   */
-  void RemoveDynamicPolygons (csBspNode* node);
+  void BuildDynamic (csBspNode* node, csPolygonInt** polygons, int num);
 
   /**
    * Select a splitter from a list of polygons and return the index.
    */
-  int SelectSplitter (csPolygonInt** polygons, int num, int mode);
-
-  /// Clear the node.
-  void Clear (csBspNode* node);
+  int SelectSplitter (csPolygonInt** polygons, int num);
 
   /// Traverse the tree from back to front starting at 'node' and 'pos'.
   void* Back2Front (csBspNode* node, const csVector3& pos,
-  	csBspVisitFunc* func, void* data);
+  	csTreeVisitFunc* func, void* data);
   /// Traverse the tree from front to back starting at 'node' and 'pos'.
   void* Front2Back (csBspNode* node, const csVector3& pos,
-  	csBspVisitFunc* func, void* data);
+  	csTreeVisitFunc* func, void* data);
 
 public:
   /**
-   * Create the tree for the given parent. The polygons are fetched
-   * from the parent.
+   * Create an empty tree for a parent container.
    */
   csBspTree (csPolygonParentInt* pset, int mode = BSP_MINIMIZE_SPLITS);
-
-  /// Create the tree with a given set of polygons.
-  csBspTree (csPolygonParentInt* pset, csPolygonInt** polygons, int num,
-  	int mode = BSP_MINIMIZE_SPLITS);
 
   /**
    * Destroy the whole BSP tree (but not the actual polygons and parent
    * objects).
    */
-  ~csBspTree ();
+  virtual ~csBspTree ();
+
+  /**
+   * Create the tree for the default parent set.
+   */
+  void Build ();
+
+  /**
+   * Create the tree with a given set of polygons.
+   */
+  void Build (csPolygonInt** polygons, int num);
 
   /**
    * Add a bunch of polygons to the BSP tree. They will be marked
@@ -164,8 +157,7 @@ public:
    * will not modify the existing tree and splits but instead continue
    * splitting in the leaves where the new polygons arrive.
    */
-  void AddDynamicPolygons (csPolygonInt** polygons, int num,
-  	int mode = BSP_MINIMIZE_SPLITS);
+  void AddDynamicPolygons (csPolygonInt** polygons, int num);
 
   /**
    * Remove all dynamically added polygons from the node. Note that
@@ -175,12 +167,9 @@ public:
   void RemoveDynamicPolygons ();
 
   /// Traverse the tree from back to front starting at the root and 'pos'.
-  void* Back2Front (const csVector3& pos, csBspVisitFunc* func, void* data);
+  void* Back2Front (const csVector3& pos, csTreeVisitFunc* func, void* data);
   /// Traverse the tree from front to back starting at the root and 'pos'.
-  void* Front2Back (const csVector3& pos, csBspVisitFunc* func, void* data);
-
-  /// Get the polygonset for this BSP tree.
-  csPolygonParentInt* GetParent () { return pset; }
+  void* Front2Back (const csVector3& pos, csTreeVisitFunc* func, void* data);
 };
 
 #endif /*BSP_H*/
