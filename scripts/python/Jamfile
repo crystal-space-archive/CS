@@ -1,3 +1,0 @@
-SubDir TOP scripts python ;
-
-InstallData [ Filter [ Wildcard *.py ] : glextgen.py ] : python ;
