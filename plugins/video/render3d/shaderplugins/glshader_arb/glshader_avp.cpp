@@ -94,8 +94,15 @@ void csShaderGLAVP::ResetState ()
 
 bool csShaderGLAVP::LoadProgramStringToGL (const char* programstring)
 {
+  if(!ext)
+    return false;
+
+  if(!ext->CS_GL_ARB_vertex_program)
+    return false;
+
   if(!programstring)
     return false;
+
   //step to first !!
   int stringlen = strlen(programstring);
   int i=0;
@@ -104,12 +111,6 @@ bool csShaderGLAVP::LoadProgramStringToGL (const char* programstring)
     ++programstring;
     ++i;
   }
-
-  if(!ext)
-    return false;
-
-  if(!ext->CS_GL_ARB_vertex_program)
-    return false;
 
   ext->glGenProgramsARB(1, &program_num);
   ext->glBindProgramARB(GL_VERTEX_PROGRAM_ARB, program_num);
@@ -191,7 +192,7 @@ bool csShaderGLAVP::Load(iDataBuffer* program)
   return Load(doc->GetRoot());
 }
 
-bool csShaderGLAVP::Load(iDocumentNode* program)
+bool csShaderGLAVP::Load (iDocumentNode* program)
 {
   if(!program)
     return false;
@@ -278,15 +279,22 @@ bool csShaderGLAVP::Load(iDocumentNode* program)
 }
 
   
-bool csShaderGLAVP::Prepare()
+bool csShaderGLAVP::Prepare ()
 {
   return LoadProgramStringToGL(programstring);
 }
 
-csPtr<iString> csShaderGLAVP::GetProgramID()
+csPtr<iString> csShaderGLAVP::GetProgramID ()
 {
-  csMD5::Digest d = csMD5::Encode(programstring);
+  csMD5::Digest digest = csMD5::Encode (programstring);
   scfString* str = new scfString();
-  str->Append((char const*)&d.data, sizeof(d.data));
-  return csPtr<iString>(str);
+  str->Format (
+    "%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x",
+    digest.data[0], digest.data[1], digest.data[2], digest.data[3],
+    digest.data[4], digest.data[5], digest.data[6], digest.data[7],
+    digest.data[8], digest.data[9], digest.data[10], digest.data[11],
+    digest.data[12], digest.data[13], digest.data[14], digest.data[15]);
+
+  //str->Append((const char*)d.data, 16);
+  return csPtr<iString> (str);
 }
