@@ -16,8 +16,8 @@
     Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
-#ifndef __IVARIA_MDLCONV_H__
-#define __IVARIA_MDLCONV_H__
+#ifndef __IMESH_MDLCONV_H__
+#define __IMESH_MDLCONV_H__
 
 #include "csutil/scf.h"
 
@@ -42,4 +42,4 @@ struct iModelConverter
   virtual iDataBuffer* Save (iModelData*, const char *Format) = 0;
 };
 
-#endif // __IVARIA_MDLCONV_H__
+#endif // __IMESH_MDLCONV_H__
