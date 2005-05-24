@@ -138,7 +138,15 @@ SOURCE="$(InputPath)"
 # PROP Default_Filter ""
 # Begin Source File
 
+SOURCE=..\..\apps\tools\lighter\kdtree.cpp
+# End Source File
+# Begin Source File
+
 SOURCE=..\..\apps\tools\lighter\lighter.cpp
+# End Source File
+# Begin Source File
+
+SOURCE=..\..\apps\tools\lighter\lightmesh.cpp
 # End Source File
 # Begin Source File
 
@@ -162,7 +170,15 @@ SOURCE=..\..\apps\tools\lighter\lmmapper.cpp
 # PROP Default_Filter ""
 # Begin Source File
 
+SOURCE=..\..\apps\tools\lighter\kdtree.h
+# End Source File
+# Begin Source File
+
 SOURCE=..\..\apps\tools\lighter\lighter.h
+# End Source File
+# Begin Source File
+
+SOURCE=..\..\apps\tools\lighter\lightmesh.h
 # End Source File
 # Begin Source File
 
