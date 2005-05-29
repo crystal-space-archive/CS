@@ -1,4 +1,24 @@
+/AL
+
 /caca.h
+
+/cal3d
+
+/Cg
+
+/d3d.h
+
+/d3dcaps.h
+
+/d3dtypes.h
+
+/ddraw.h
+
+/dinput.h
+
+/dsound.h
+
+/freetype
 
 /ft2build.h
 
@@ -17,6 +37,8 @@
 /jpeglib.h
 
 /lauxlib.h
+
+/lib3ds
 
 /libmng.h
 
@@ -62,7 +84,15 @@
 
 /libmng_zlib.h
 
+/libxml
+
 /mikmod.h
+
+/ode
+
+/ogg
+
+/perl5
 
 /png.h
 
@@ -70,29 +100,11 @@
 
 /unzip.h
 
-/zconf.h
+/vorbis
 
-/zlib.h
+/zconf.h
 
 /zip.h
 
-/AL
-
-/cal3d
-
-/Cg
-
-/freetype
-
-/lib3ds
-
-/libxml
-
-/ogg
-
-/perl5
-
-/vorbis
-
-/ode
+/zlib.h
 
