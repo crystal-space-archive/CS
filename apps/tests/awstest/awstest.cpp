@@ -17,6 +17,11 @@
 */
 
 #include "cssysdef.h"
+
+#include "awstest_config.h"
+
+#ifndef TEST_AWS2
+
 #include "csutil/sysfunc.h"
 #include "csutil/cscolor.h"
 #include "csutil/csevent.h"
@@ -425,3 +430,4 @@ awsTest::Report (int severity, const char* msg, ...)
 }
 
 
+#endif // end only compile if NOT testing aws2.
