@@ -20,18 +20,37 @@
 #ifndef __CSUTIL_ALGORITHMS_H__
 #define __CSUTIL_ALGORITHMS_H__
 
-/**
- * Iterate over all elements in the iterator and perform operation
- * given by Func.
- */
-template <class T, class Fn>
-inline Fn csForEach (T it, Fn Func)
+namespace CrystalSpace
 {
-  while (it.HasNext ())
+  /**
+   * Iterate over all elements in the iterator and perform operation
+   * given by Func.
+   */
+  template <class T, class Fn>
+  inline Fn& ForEach (T it, Fn& Func)
   {
-    Func (it.Next ());
+    while (it.HasNext ())
+    {
+      Func (it.Next ());
+    }
+    return Func;
   }
-  return Func;
+
+  template <class T1, class T2>
+  struct ConditionAdd
+  {
+    ConditionAdd (T1 op1, T2 op2)
+    { }
+
+    template<class T>
+    bool operator () (T obj)
+    {
+      return (op1 (obj) && op2 (obj));
+    }
+  private:
+    T1 op1;
+    T2 op2;
+  };
 }
 
 #endif
