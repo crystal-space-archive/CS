@@ -56,4 +56,4 @@ FILEFLAGS 0x0
   "</dependency>\r\n",
   "</assembly>\r\n"
 }
-1 ICON "../../apps/tools/lighter/lighter.ico"
+1 ICON "../../apps/tools/lighter2/lighter.ico"
