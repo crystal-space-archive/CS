@@ -17,8 +17,8 @@
     Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */	
 
-#ifndef __CS_LIBS_UTIL_WIN32_CALLSTACK_H__
-#define __CS_LIBS_UTIL_WIN32_CALLSTACK_H__
+#ifndef __CS_LIBS_UTIL_WIN32_CALLSTACK_DBGHELP_H__
+#define __CS_LIBS_UTIL_WIN32_CALLSTACK_DBGHELP_H__
 
 #include "csextern.h"
 #include "csutil/array.h"
@@ -28,15 +28,18 @@
 
 #include "../callstack.h"
 
-#include "csutil/win32/DbgHelpAPI.h"
+namespace CrystalSpace
+{
+namespace Debug
+{
 
-class csCallStackCreatorDbgHelp : public iCallStackCreator
+class CallStackCreatorDbgHelp : public iCallStackCreator
 {
   virtual bool CreateCallStack (csDirtyAccessArray<CallStackEntry>& entries,
     csDirtyAccessArray<uintptr_t>& params, bool fast);
 };
 
-class csCallStackNameResolverDbgHelp : public iCallStackNameResolver
+class CallStackNameResolverDbgHelp : public iCallStackNameResolver
 {
   virtual bool GetAddressSymbol (void* addr, csString& sym);
   virtual void* OpenParamSymbols (void* addr);
@@ -45,4 +48,7 @@ class csCallStackNameResolverDbgHelp : public iCallStackNameResolver
   virtual bool GetLineNumber (void* addr, csString& lineAndFile);
 };
 
-#endif // __CS_LIBS_UTIL_WIN32_CALLSTACK_H__
+} // namespace Debug
+} // namespace CrystalSpace
+
+#endif // __CS_LIBS_UTIL_WIN32_CALLSTACK_DBGHELP_H__
