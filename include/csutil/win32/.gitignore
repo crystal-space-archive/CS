@@ -4,6 +4,8 @@
 
 /cal3d
 
+/CEGUI*.*
+
 /Cg
 
 /d3d.h
@@ -17,6 +19,10 @@
 /dinput.h
 
 /dsound.h
+
+/elements
+
+/falagard
 
 /freetype
 
