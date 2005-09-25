@@ -19,6 +19,10 @@
 #ifndef _CS_IVIDEO_WXWIN_H_
 #define _CS_IVIDEO_WXWIN_H_
 
+/**\file
+ * wxWidgets specific interfaces
+ */
+
 #include "csutil/scf.h"
 
 // wxWidgets boilerplate.
