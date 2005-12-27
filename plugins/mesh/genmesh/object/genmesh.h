@@ -532,7 +532,6 @@ private:
   csVector3* mesh_normals;
   csColor4* mesh_colors;
   size_t num_mesh_vertices;
-  csVector3* mesh_tri_normals;
 
   bool autonormals;
   bool do_fullbright;
