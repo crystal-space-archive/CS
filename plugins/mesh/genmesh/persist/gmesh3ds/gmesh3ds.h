@@ -23,6 +23,7 @@
 #include "imap/reader.h"
 #include "imap/writer.h"
 #include "imap/services.h"
+#include "imap/modelload.h"
 #include "iutil/eventh.h"
 #include "iutil/comp.h"
 
@@ -46,8 +47,9 @@ struct csMatAndTris
  * Genmesh factory loader for 3DS models.
  */
 class csGenmesh3DSFactoryLoader : 
-  public scfImplementation2<csGenmesh3DSFactoryLoader,
+  public scfImplementation3<csGenmesh3DSFactoryLoader,
 			    iBinaryLoaderPlugin,
+			    iModelLoader,
 			    iComponent>
 {
 private:
@@ -76,6 +78,8 @@ public:
   /// Parse data  and return a new object for it.
   virtual csPtr<iBase> Parse (iDataBuffer* buf,
     iStreamSource*, iLoaderContext* ldr_context, iBase* context);
+
+  virtual iMeshFactoryWrapper* Load (const char* factname, const char* filename);
 };
 
 } // namespace cspluginGenmesh3DS
