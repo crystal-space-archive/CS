@@ -20,10 +20,10 @@
   <?Template Pass_Lighting ?>
     <?if vars."tex lightmap".texture ?>
       <buffer source="texture coordinate lightmap" 
-	destination="lighting.texCoordLM" />
+	destination="lightingClassicA2V.texCoordLM" />
       <texture name="tex lightmap" destination="lightingClassicA2F.lightmap" />
     <?else?>
-      <buffer source="color" destination="lighting.color" />
+      <buffer source="color" destination="lightingClassicA2V.color" />
     <?endif?>
   <?Endtemplate?>
   <?AddToList Passes Pass_Lighting ?>
