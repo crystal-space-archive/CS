@@ -1,12 +1,24 @@
+/AabbUtil2.h
+
 /AL
+
+/BroadphaseCollision
 
 /caca.h
 
 /cal3d
 
+/CcdPhysics
+
 /CEGUI*.*
 
 /Cg
+
+/CollisionDispatch
+
+/CollisionShapes
+
+/ConstraintSolver
 
 /d3d.h
 
@@ -20,6 +32,8 @@
 
 /dsound.h
 
+/Dynamics
+
 /elements
 
 /falagard
@@ -28,7 +42,11 @@
 
 /ft2build.h
 
+/GEN_*.h
+
 /iconv.h
+
+/IDebugDraw.h
 
 /ioapi.h
 
@@ -41,6 +59,8 @@
 /jmorecfg.h
 
 /jpeglib.h
+
+/js
 
 /lauxlib.h
 
@@ -94,15 +114,21 @@
 
 /mikmod.h
 
+/NarrowPhaseCollision
+
 /ode
 
 /ogg
 
 /perl5
 
+/PHY_*.h
+
 /png.h
 
 /pngconf.h
+
+/Simd*.h
 
 /unzip.h
 
