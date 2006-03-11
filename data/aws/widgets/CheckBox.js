@@ -47,13 +47,13 @@ function CheckBox(text, align)
 	
 	_widget.onMouseEnter = function()
 	{
-		_widget.over=true;
+		this.over=true;
 		this.Invalidate();	
 	}
 	
 	_widget.onMouseExit = function()
 	{
-		_widget.over=false;
+		this.over=false;
 		this.Invalidate();	
 	}
 		
