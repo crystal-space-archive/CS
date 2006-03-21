@@ -20,33 +20,24 @@
 #==============================================================================
 
 #------------------------------------------------------------------------------
-# Crystal Space adds additional build configurations to the default set
-# provided by the generic, project-agnostic builds[] array (control.tlib).
+# Search the default 'debug' build configuration to add the CS_DEBUG define
 #------------------------------------------------------------------------------
-builds = builds.merge([
-  {
-    tag => 'debug',
-    name => 'MemoryTracker',
-    defines => ['_DEBUG','CS_DEBUG','CS_MEMORY_TRACKER'],
-    defineskey => 'definedebug',
-    cflagskey => 'cflagsdebug',
-    incdirskey => 'includedebug',
-    lflagskey => 'lflagsdebug',
-    libskey => 'librarydebug',
-    libdirskey => 'libdirdebug',
-    priority => 400
-  },
-  {
-    tag => 'debug',
-    name => 'RefTracker',
-    defines => ['_DEBUG','CS_DEBUG','CS_REF_TRACKER'],
-    defineskey => 'definedebug',
-    cflagskey => 'cflagsdebug',
-    incdirskey => 'includedebug',
-    lflagskey => 'lflagsdebug',
-    libskey => 'librarydebug',
-    libdirskey => 'libdirdebug',
-    priority => 500
-  }]);
+builddebug = {};
+FOREACH build IN builds;
+  IF build.tag == 'debug';
+    builddebug = build;
+    BREAK;
+  END;
+END;
+# Add CS_DEBUG define
+builddebug.import({defines => builddebug.defines.merge(['CS_DEBUG'])});
+
+#------------------------------------------------------------------------------
+# Go over all configurations and add CS-specific defines needed by all
+# configurations.
+#------------------------------------------------------------------------------
+FOREACH build IN builds;
+  build.defines = build.defines.merge(['CS_WIN32_CSCONFIG','__CRYSTAL_SPACE__']);
+END;
 
 END %]
