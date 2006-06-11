@@ -25,7 +25,7 @@ struct iTerrainCellCollisionProperties : public virtual iBase
 {
   SCF_INTERFACE (iTerrainCellCollisionProperties, 1, 0, 0);
 
-  virtual bool GetCollideable() = 0;
+  virtual bool GetCollideable() const = 0;
   virtual void SetCollideable(bool value) = 0;
 };
 
