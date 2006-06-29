@@ -20,12 +20,13 @@
 #define __CS_ITERRAIN_TERRAINCOLLIDER_H__
 
 #include "csutil/scf.h"
-#include "csutil/array.h"
+#include "iutil/array.h"
+
+#include "terrainvector3array.h"
 
 struct iTerrainCellCollisionProperties;
 struct iTerrainCell;
 
-class csVector3;
 class csRect;
 
 struct iTerrainCollider : public virtual iBase
@@ -35,7 +36,7 @@ struct iTerrainCollider : public virtual iBase
   virtual csPtr<iTerrainCellCollisionProperties> CreateProperties () = 0;
   
   virtual bool CollideSegment (iTerrainCell* cell, const csVector3& start,
-           const csVector3& end, bool oneHit, csArray<csVector3>& points) = 0;
+        const csVector3& end, bool oneHit, iTerrainVector3Array& points) = 0;
 
   virtual void OnHeightUpdate (iTerrainCell* cell, const csRect& rectangle,
                                const float* data, unsigned int pitch) = 0;
