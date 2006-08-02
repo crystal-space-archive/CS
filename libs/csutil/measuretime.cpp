@@ -1,5 +1,6 @@
 /*
-    Copyright (C) 2002 by Jorrit Tyberghein
+    Copyright (C) 2004-2006 by Jorrit Tyberghein
+              (C) 2004-2006 by Frank Richter
 
     This library is free software; you can redistribute it and/or
     modify it under the terms of the GNU Library General Public
@@ -15,22 +16,15 @@
     License along with this library; if not, write to the Free
     Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
+
 #include "cssysdef.h"
-#include "csutil/sysfunc.h"
-#include "csutil/scfstr.h"
-#include "iutil/string.h"
-#include "csqint.h"
-#include "csqsqrt.h"
-#include "csgeom/math3d.h"
-#include "csgeom/pmtools.h"
-#include "imesh/objmodel.h"
-#include "igeom/polymesh.h"
-#include "dhistmgr.h"
+#include "csutil/measuretime.h"
 
-//---------------------------------------------------------------------------
-
-SCF_IMPLEMENT_IBASE (csVisibilityObjectHistory)
-SCF_IMPLEMENT_IBASE_END
-
-//---------------------------------------------------------------------------
-
+namespace CS
+{
+  void MeasureTime::PrintTime (const char* prefix, int64 time, 
+    const char* suffix)
+  {
+    csPrintf ("%s%" CS_PRId64 "%s", prefix, time, suffix);
+  }
+} // namespace CS
