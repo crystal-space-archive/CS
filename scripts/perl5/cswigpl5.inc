@@ -100980,98 +100980,6 @@ XS(_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_1) {
 }
 
 
-XS(_wrap_iGeneralMeshCommonState_AddSubMesh) {
-    dXSARGS;
-    
-    if (items == 4) {
-        int _v;
-        {
-            void *tmp;
-            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
-                _v = 0;
-            } else {
-                _v = 1;
-            }
-        }
-        if (_v) {
-            {
-                void *tmp;
-                if (SWIG_ConvertPtr(ST(1), (void **) &tmp, SWIGTYPE_p_unsigned_int, 0) == -1) {
-                    _v = 0;
-                } else {
-                    _v = 1;
-                }
-            }
-            if (_v) {
-                {
-                    _v = SvIOK(ST(2)) ? 1 : 0;
-                }
-                if (_v) {
-                    {
-                        void *tmp;
-                        if (SWIG_ConvertPtr(ST(3), (void **) &tmp, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
-                            _v = 0;
-                        } else {
-                            _v = 1;
-                        }
-                    }
-                    if (_v) {
-                        (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_0); return;
-                    }
-                }
-            }
-        }
-    }
-    if (items == 5) {
-        int _v;
-        {
-            void *tmp;
-            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
-                _v = 0;
-            } else {
-                _v = 1;
-            }
-        }
-        if (_v) {
-            {
-                void *tmp;
-                if (SWIG_ConvertPtr(ST(1), (void **) &tmp, SWIGTYPE_p_unsigned_int, 0) == -1) {
-                    _v = 0;
-                } else {
-                    _v = 1;
-                }
-            }
-            if (_v) {
-                {
-                    _v = SvIOK(ST(2)) ? 1 : 0;
-                }
-                if (_v) {
-                    {
-                        void *tmp;
-                        if (SWIG_ConvertPtr(ST(3), (void **) &tmp, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
-                            _v = 0;
-                        } else {
-                            _v = 1;
-                        }
-                    }
-                    if (_v) {
-                        {
-                            _v = SvIOK(ST(4)) ? 1 : 0;
-                        }
-                        if (_v) {
-                            (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_1); return;
-                        }
-                    }
-                }
-            }
-        }
-    }
-    
-    croak("No matching function for overloaded 'iGeneralMeshCommonState_AddSubMesh'");
-    XSRETURN(0);
-}
-
-
 XS(_wrap_iGeneralMeshCommonState_AddRenderBuffer) {
     {
         iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
@@ -101242,6 +101150,471 @@ XS(_wrap_iGeneralMeshCommonState_GetRenderBufferName) {
 }
 
 
+XS(_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_2) {
+    {
+        iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+        iRenderBuffer *arg2 = (iRenderBuffer *) 0 ;
+        iMaterialWrapper *arg3 = (iMaterialWrapper *) 0 ;
+        char *arg4 = (char *) 0 ;
+        uint arg5 ;
+        bool result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 5) || (items > 5)) {
+            SWIG_croak("Usage: iGeneralMeshCommonState_AddSubMesh(self,indices,material,name,mixmode);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshCommonState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshCommonState_AddSubMesh. Expected _p_iGeneralMeshCommonState");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(1), (void **) &arg2, SWIGTYPE_p_iRenderBuffer,0) < 0) {
+                SWIG_croak("Type error in argument 2 of iGeneralMeshCommonState_AddSubMesh. Expected _p_iRenderBuffer");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(2), (void **) &arg3, SWIGTYPE_p_iMaterialWrapper,0) < 0) {
+                SWIG_croak("Type error in argument 3 of iGeneralMeshCommonState_AddSubMesh. Expected _p_iMaterialWrapper");
+            }
+        }
+        if (!SvOK((SV*) ST(3))) arg4 = 0;
+        else arg4 = (char *) SvPV(ST(3), PL_na);
+        arg5 = (uint) SvUV(ST(4));
+        result = (bool)(arg1)->AddSubMesh(arg2,arg3,(char const *)arg4,arg5);
+        
+        ST(argvi) = sv_newmortal();
+        sv_setiv(ST(argvi++), (IV) result);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_3) {
+    {
+        iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+        iRenderBuffer *arg2 = (iRenderBuffer *) 0 ;
+        iMaterialWrapper *arg3 = (iMaterialWrapper *) 0 ;
+        char *arg4 = (char *) 0 ;
+        bool result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 4) || (items > 4)) {
+            SWIG_croak("Usage: iGeneralMeshCommonState_AddSubMesh(self,indices,material,name);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshCommonState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshCommonState_AddSubMesh. Expected _p_iGeneralMeshCommonState");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(1), (void **) &arg2, SWIGTYPE_p_iRenderBuffer,0) < 0) {
+                SWIG_croak("Type error in argument 2 of iGeneralMeshCommonState_AddSubMesh. Expected _p_iRenderBuffer");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(2), (void **) &arg3, SWIGTYPE_p_iMaterialWrapper,0) < 0) {
+                SWIG_croak("Type error in argument 3 of iGeneralMeshCommonState_AddSubMesh. Expected _p_iMaterialWrapper");
+            }
+        }
+        if (!SvOK((SV*) ST(3))) arg4 = 0;
+        else arg4 = (char *) SvPV(ST(3), PL_na);
+        result = (bool)(arg1)->AddSubMesh(arg2,arg3,(char const *)arg4);
+        
+        ST(argvi) = sv_newmortal();
+        sv_setiv(ST(argvi++), (IV) result);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_AddSubMesh) {
+    dXSARGS;
+    
+    if (items == 4) {
+        int _v;
+        {
+            void *tmp;
+            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
+                _v = 0;
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *tmp;
+                if (SWIG_ConvertPtr(ST(1), (void **) &tmp, SWIGTYPE_p_unsigned_int, 0) == -1) {
+                    _v = 0;
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                {
+                    _v = SvIOK(ST(2)) ? 1 : 0;
+                }
+                if (_v) {
+                    {
+                        void *tmp;
+                        if (SWIG_ConvertPtr(ST(3), (void **) &tmp, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
+                            _v = 0;
+                        } else {
+                            _v = 1;
+                        }
+                    }
+                    if (_v) {
+                        (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_0); return;
+                    }
+                }
+            }
+        }
+    }
+    if (items == 4) {
+        int _v;
+        {
+            void *tmp;
+            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
+                _v = 0;
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *tmp;
+                if (SWIG_ConvertPtr(ST(1), (void **) &tmp, SWIGTYPE_p_iRenderBuffer, 0) == -1) {
+                    _v = 0;
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                {
+                    void *tmp;
+                    if (SWIG_ConvertPtr(ST(2), (void **) &tmp, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
+                        _v = 0;
+                    } else {
+                        _v = 1;
+                    }
+                }
+                if (_v) {
+                    {
+                        _v = SvPOK(ST(3)) ? 1 : 0;
+                    }
+                    if (_v) {
+                        (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_3); return;
+                    }
+                }
+            }
+        }
+    }
+    if (items == 5) {
+        int _v;
+        {
+            void *tmp;
+            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
+                _v = 0;
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *tmp;
+                if (SWIG_ConvertPtr(ST(1), (void **) &tmp, SWIGTYPE_p_iRenderBuffer, 0) == -1) {
+                    _v = 0;
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                {
+                    void *tmp;
+                    if (SWIG_ConvertPtr(ST(2), (void **) &tmp, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
+                        _v = 0;
+                    } else {
+                        _v = 1;
+                    }
+                }
+                if (_v) {
+                    {
+                        _v = SvPOK(ST(3)) ? 1 : 0;
+                    }
+                    if (_v) {
+                        {
+                            _v = SvIOK(ST(4)) ? 1 : 0;
+                        }
+                        if (_v) {
+                            (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_2); return;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (items == 5) {
+        int _v;
+        {
+            void *tmp;
+            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
+                _v = 0;
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *tmp;
+                if (SWIG_ConvertPtr(ST(1), (void **) &tmp, SWIGTYPE_p_unsigned_int, 0) == -1) {
+                    _v = 0;
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                {
+                    _v = SvIOK(ST(2)) ? 1 : 0;
+                }
+                if (_v) {
+                    {
+                        void *tmp;
+                        if (SWIG_ConvertPtr(ST(3), (void **) &tmp, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
+                            _v = 0;
+                        } else {
+                            _v = 1;
+                        }
+                    }
+                    if (_v) {
+                        {
+                            _v = SvIOK(ST(4)) ? 1 : 0;
+                        }
+                        if (_v) {
+                            (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_1); return;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    croak("No matching function for overloaded 'iGeneralMeshCommonState_AddSubMesh'");
+    XSRETURN(0);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_FindSubMesh) {
+    {
+        iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+        char *arg2 = (char *) 0 ;
+        size_t result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 2) || (items > 2)) {
+            SWIG_croak("Usage: iGeneralMeshCommonState_FindSubMesh(self,name);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshCommonState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshCommonState_FindSubMesh. Expected _p_iGeneralMeshCommonState");
+            }
+        }
+        if (!SvOK((SV*) ST(1))) arg2 = 0;
+        else arg2 = (char *) SvPV(ST(1), PL_na);
+        result = ((iGeneralMeshCommonState const *)arg1)->FindSubMesh((char const *)arg2);
+        
+        ST(argvi) = sv_newmortal();
+        sv_setuv(ST(argvi++), (UV) result);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_DeleteSubMesh) {
+    {
+        iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+        size_t arg2 ;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 2) || (items > 2)) {
+            SWIG_croak("Usage: iGeneralMeshCommonState_DeleteSubMesh(self,index);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshCommonState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshCommonState_DeleteSubMesh. Expected _p_iGeneralMeshCommonState");
+            }
+        }
+        arg2 = (size_t) SvUV(ST(1));
+        (arg1)->DeleteSubMesh(arg2);
+        
+        
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_GetSubMeshCount) {
+    {
+        iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+        size_t result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 1) || (items > 1)) {
+            SWIG_croak("Usage: iGeneralMeshCommonState_GetSubMeshCount(self);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshCommonState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshCommonState_GetSubMeshCount. Expected _p_iGeneralMeshCommonState");
+            }
+        }
+        result = ((iGeneralMeshCommonState const *)arg1)->GetSubMeshCount();
+        
+        ST(argvi) = sv_newmortal();
+        sv_setuv(ST(argvi++), (UV) result);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_GetSubMeshIndices) {
+    {
+        iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+        size_t arg2 ;
+        iRenderBuffer *result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 2) || (items > 2)) {
+            SWIG_croak("Usage: iGeneralMeshCommonState_GetSubMeshIndices(self,index);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshCommonState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshCommonState_GetSubMeshIndices. Expected _p_iGeneralMeshCommonState");
+            }
+        }
+        arg2 = (size_t) SvUV(ST(1));
+        result = (iRenderBuffer *)((iGeneralMeshCommonState const *)arg1)->GetSubMeshIndices(arg2);
+        
+        ST(argvi) = sv_newmortal();
+        SWIG_MakePtr(ST(argvi++), (void *) result, SWIGTYPE_p_iRenderBuffer, 0|0);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_GetSubMeshMaterial) {
+    {
+        iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+        size_t arg2 ;
+        iMaterialWrapper *result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 2) || (items > 2)) {
+            SWIG_croak("Usage: iGeneralMeshCommonState_GetSubMeshMaterial(self,index);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshCommonState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshCommonState_GetSubMeshMaterial. Expected _p_iGeneralMeshCommonState");
+            }
+        }
+        arg2 = (size_t) SvUV(ST(1));
+        result = (iMaterialWrapper *)((iGeneralMeshCommonState const *)arg1)->GetSubMeshMaterial(arg2);
+        
+        ST(argvi) = sv_newmortal();
+        SWIG_MakePtr(ST(argvi++), (void *) result, SWIGTYPE_p_iMaterialWrapper, SWIG_SHADOW|0);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_GetSubMeshName) {
+    {
+        iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+        size_t arg2 ;
+        char *result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 2) || (items > 2)) {
+            SWIG_croak("Usage: iGeneralMeshCommonState_GetSubMeshName(self,index);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshCommonState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshCommonState_GetSubMeshName. Expected _p_iGeneralMeshCommonState");
+            }
+        }
+        arg2 = (size_t) SvUV(ST(1));
+        result = (char *)((iGeneralMeshCommonState const *)arg1)->GetSubMeshName(arg2);
+        
+        ST(argvi) = sv_newmortal();
+        if (result) {
+            sv_setpv((SV*)ST(argvi++), (char *) result);
+        } else {
+            sv_setsv((SV*)ST(argvi++), &PL_sv_undef);
+        }
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_GetSubMeshMixmode) {
+    {
+        iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+        size_t arg2 ;
+        uint result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 2) || (items > 2)) {
+            SWIG_croak("Usage: iGeneralMeshCommonState_GetSubMeshMixmode(self,index);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshCommonState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshCommonState_GetSubMeshMixmode. Expected _p_iGeneralMeshCommonState");
+            }
+        }
+        arg2 = (size_t) SvUV(ST(1));
+        result = (uint)((iGeneralMeshCommonState const *)arg1)->GetSubMeshMixmode(arg2);
+        
+        ST(argvi) = sv_newmortal();
+        sv_setuv(ST(argvi++), (UV) result);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
 XS(_wrap_delete_iGeneralMeshCommonState) {
     {
         iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
@@ -101317,6 +101690,31 @@ XS(_wrap_iGeneralMeshState_GetAnimationControl) {
         
         ST(argvi) = sv_newmortal();
         SWIG_MakePtr(ST(argvi++), (void *) result, SWIGTYPE_p_iGenMeshAnimationControl, SWIG_SHADOW|0);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iGeneralMeshState_CopySubMeshesFromFactory) {
+    {
+        iGeneralMeshState *arg1 = (iGeneralMeshState *) 0 ;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 1) || (items > 1)) {
+            SWIG_croak("Usage: iGeneralMeshState_CopySubMeshesFromFactory(self);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshState_CopySubMeshesFromFactory. Expected _p_iGeneralMeshState");
+            }
+        }
+        (arg1)->CopySubMeshesFromFactory();
+        
+        
         XSRETURN(argvi);
         fail:
         ;
@@ -212691,6 +213089,7 @@ static swig_constant_info swig_constants[] = {
 { SWIG_INT,     (char *) SWIG_prefix "CS_VATTRIB_SPECIFIC_LAST", (long) 15, 0, 0, 0},
 { SWIG_INT,     (char *) SWIG_prefix "CS_VATTRIB_GENERIC_FIRST", (long) 100, 0, 0, 0},
 { SWIG_INT,     (char *) SWIG_prefix "CS_VATTRIB_GENERIC_LAST", (long) (100+15), 0, 0, 0},
+{ SWIG_INT,     (char *) SWIG_prefix "CS_VATTRIB_UNUSED", (long) CS_VATTRIB_UNUSED, 0, 0, 0},
 { SWIG_INT,     (char *) SWIG_prefix "CS_VATTRIB_INVALID", (long) CS_VATTRIB_INVALID, 0, 0, 0},
 { SWIG_INT,     (char *) SWIG_prefix "CS_VATTRIB_POSITION", (long) CS_VATTRIB_POSITION, 0, 0, 0},
 { SWIG_INT,     (char *) SWIG_prefix "CS_VATTRIB_WEIGHT", (long) CS_VATTRIB_WEIGHT, 0, 0, 0},
@@ -214950,15 +215349,23 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralMeshCommonState_SetShadowReceiving", _wrap_iGeneralMeshCommonState_SetShadowReceiving},
 {"cspacec::iGeneralMeshCommonState_IsShadowReceiving", _wrap_iGeneralMeshCommonState_IsShadowReceiving},
 {"cspacec::iGeneralMeshCommonState_ClearSubMeshes", _wrap_iGeneralMeshCommonState_ClearSubMeshes},
-{"cspacec::iGeneralMeshCommonState_AddSubMesh", _wrap_iGeneralMeshCommonState_AddSubMesh},
 {"cspacec::iGeneralMeshCommonState_AddRenderBuffer", _wrap_iGeneralMeshCommonState_AddRenderBuffer},
 {"cspacec::iGeneralMeshCommonState_RemoveRenderBuffer", _wrap_iGeneralMeshCommonState_RemoveRenderBuffer},
 {"cspacec::iGeneralMeshCommonState_GetRenderBufferCount", _wrap_iGeneralMeshCommonState_GetRenderBufferCount},
 {"cspacec::iGeneralMeshCommonState_GetRenderBuffer", _wrap_iGeneralMeshCommonState_GetRenderBuffer},
 {"cspacec::iGeneralMeshCommonState_GetRenderBufferName", _wrap_iGeneralMeshCommonState_GetRenderBufferName},
+{"cspacec::iGeneralMeshCommonState_AddSubMesh", _wrap_iGeneralMeshCommonState_AddSubMesh},
+{"cspacec::iGeneralMeshCommonState_FindSubMesh", _wrap_iGeneralMeshCommonState_FindSubMesh},
+{"cspacec::iGeneralMeshCommonState_DeleteSubMesh", _wrap_iGeneralMeshCommonState_DeleteSubMesh},
+{"cspacec::iGeneralMeshCommonState_GetSubMeshCount", _wrap_iGeneralMeshCommonState_GetSubMeshCount},
+{"cspacec::iGeneralMeshCommonState_GetSubMeshIndices", _wrap_iGeneralMeshCommonState_GetSubMeshIndices},
+{"cspacec::iGeneralMeshCommonState_GetSubMeshMaterial", _wrap_iGeneralMeshCommonState_GetSubMeshMaterial},
+{"cspacec::iGeneralMeshCommonState_GetSubMeshName", _wrap_iGeneralMeshCommonState_GetSubMeshName},
+{"cspacec::iGeneralMeshCommonState_GetSubMeshMixmode", _wrap_iGeneralMeshCommonState_GetSubMeshMixmode},
 {"cspacec::delete_iGeneralMeshCommonState", _wrap_delete_iGeneralMeshCommonState},
 {"cspacec::iGeneralMeshState_SetAnimationControl", _wrap_iGeneralMeshState_SetAnimationControl},
 {"cspacec::iGeneralMeshState_GetAnimationControl", _wrap_iGeneralMeshState_GetAnimationControl},
+{"cspacec::iGeneralMeshState_CopySubMeshesFromFactory", _wrap_iGeneralMeshState_CopySubMeshesFromFactory},
 {"cspacec::delete_iGeneralMeshState", _wrap_delete_iGeneralMeshState},
 {"cspacec::iGeneralMeshState_scfGetVersion", _wrap_iGeneralMeshState_scfGetVersion},
 {"cspacec::iGeneralFactoryState_SetColor", _wrap_iGeneralFactoryState_SetColor},
