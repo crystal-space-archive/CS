@@ -1687,9 +1687,9 @@ SWIG_Python_GetTypeList() {
 #define  SWIGTYPE_p_csWrapPtr swig_types[336] 
 #define  SWIGTYPE_p_csRefTiDocumentNode_t swig_types[337] 
 #define  SWIGTYPE_p_csArrayCapacityLinearTcsArrayThresholdVariable_t swig_types[338] 
-#define  SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[339] 
-#define  SWIGTYPE_p_iPolygonHandle swig_types[340] 
-#define  SWIGTYPE_p_csRefArrayTiSceneNode_t swig_types[341] 
+#define  SWIGTYPE_p_iPolygonHandle swig_types[339] 
+#define  SWIGTYPE_p_csRefArrayTiSceneNode_t swig_types[340] 
+#define  SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[341] 
 #define  SWIGTYPE_p_csArrayTcsShaderVariable_p_csArrayElementHandlerTcsShaderVariable_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[342] 
 #define  SWIGTYPE_p_p_iTextureHandle swig_types[343] 
 #define  SWIGTYPE_p_iTextureHandle swig_types[344] 
@@ -101515,6 +101515,58 @@ static PyObject *_wrap_iThingState_GetPolygonLightmap(PyObject *, PyObject *args
 }
 
 
+static PyObject *_wrap_iThingState_GetPolygonPDLight(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iThingState *arg1 = (iThingState *) 0 ;
+    int arg2 ;
+    size_t arg3 ;
+    csRef<iImage > *arg4 = 0 ;
+    iLight **arg5 = 0 ;
+    bool result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    PyObject * obj2 = 0 ;
+    PyObject * obj3 = 0 ;
+    PyObject * obj4 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OOOOO:iThingState_GetPolygonPDLight",&obj0,&obj1,&obj2,&obj3,&obj4)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iThingState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    {
+        arg2 = (int)(SWIG_As_int(obj1)); 
+        if (SWIG_arg_fail(2)) SWIG_fail;
+    }
+    {
+        arg3 = (size_t)(SWIG_As_unsigned_SS_long(obj2)); 
+        if (SWIG_arg_fail(3)) SWIG_fail;
+    }
+    {
+        SWIG_Python_ConvertPtr(obj3, (void **)&arg4, SWIGTYPE_p_csRefTiImage_t, SWIG_POINTER_EXCEPTION | 0);
+        if (SWIG_arg_fail(4)) SWIG_fail;
+        if (arg4 == NULL) {
+            SWIG_null_ref("csRef<iImage >");
+        }
+        if (SWIG_arg_fail(4)) SWIG_fail;
+    }
+    {
+        SWIG_Python_ConvertPtr(obj4, (void **)&arg5, SWIGTYPE_p_p_iLight, SWIG_POINTER_EXCEPTION | 0);
+        if (SWIG_arg_fail(5)) SWIG_fail;
+        if (arg5 == NULL) {
+            SWIG_null_ref("iLight");
+        }
+        if (SWIG_arg_fail(5)) SWIG_fail;
+    }
+    result = (bool)(arg1)->GetPolygonPDLight(arg2,arg3,*arg4,*arg5);
+    
+    {
+        resultobj = SWIG_From_bool((bool)(result)); 
+    }
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
 static PyObject *_wrap_delete_iThingState(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iThingState *arg1 = (iThingState *) 0 ;
@@ -127659,26 +127711,22 @@ static PyObject *_wrap_RegisterWeakListener(PyObject *self, PyObject *args) {
 static PyObject *_wrap_RemoveWeakListener(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iEventQueue *arg1 = (iEventQueue *) 0 ;
-    iObjectRegistry *arg2 = (iObjectRegistry *) 0 ;
-    csRef<iEventHandler > *arg3 = 0 ;
+    csRef<iEventHandler > *arg2 = 0 ;
     PyObject * obj0 = 0 ;
     PyObject * obj1 = 0 ;
-    PyObject * obj2 = 0 ;
     
-    if(!PyArg_ParseTuple(args,(char *)"OOO:RemoveWeakListener",&obj0,&obj1,&obj2)) goto fail;
+    if(!PyArg_ParseTuple(args,(char *)"OO:RemoveWeakListener",&obj0,&obj1)) goto fail;
     SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iEventQueue, SWIG_POINTER_EXCEPTION | 0);
     if (SWIG_arg_fail(1)) SWIG_fail;
-    SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_iObjectRegistry, SWIG_POINTER_EXCEPTION | 0);
-    if (SWIG_arg_fail(2)) SWIG_fail;
     {
-        SWIG_Python_ConvertPtr(obj2, (void **)&arg3, SWIGTYPE_p_csRefTiEventHandler_t, SWIG_POINTER_EXCEPTION | 0);
-        if (SWIG_arg_fail(3)) SWIG_fail;
-        if (arg3 == NULL) {
+        SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_csRefTiEventHandler_t, SWIG_POINTER_EXCEPTION | 0);
+        if (SWIG_arg_fail(2)) SWIG_fail;
+        if (arg2 == NULL) {
             SWIG_null_ref("csRef<iEventHandler >");
         }
-        if (SWIG_arg_fail(3)) SWIG_fail;
+        if (SWIG_arg_fail(2)) SWIG_fail;
     }
-    RemoveWeakListener(arg1,arg2,*arg3);
+    RemoveWeakListener(arg1,*arg2);
     
     Py_INCREF(Py_None); resultobj = Py_None;
     return resultobj;
@@ -183744,6 +183792,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iThingState_CreatePolygonHandle", _wrap_iThingState_CreatePolygonHandle, METH_VARARGS, NULL},
 	 { (char *)"iThingState_GetPolygonWorldPlane", _wrap_iThingState_GetPolygonWorldPlane, METH_VARARGS, NULL},
 	 { (char *)"iThingState_GetPolygonLightmap", _wrap_iThingState_GetPolygonLightmap, METH_VARARGS, NULL},
+	 { (char *)"iThingState_GetPolygonPDLight", _wrap_iThingState_GetPolygonPDLight, METH_VARARGS, NULL},
 	 { (char *)"delete_iThingState", _wrap_delete_iThingState, METH_VARARGS, NULL},
 	 { (char *)"iThingState_scfGetVersion", _wrap_iThingState_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iThingState_swigregister", iThingState_swigregister, METH_VARARGS, NULL},
@@ -188745,9 +188794,9 @@ static swig_type_info _swigt__p_iSectorList[] = {{"_p_iSectorList", 0, "iSectorL
 static swig_type_info _swigt__p_csWrapPtr[] = {{"_p_csWrapPtr", 0, "csWrapPtr *", 0, 0, 0, 0},{"_p_csWrapPtr", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csRefTiDocumentNode_t[] = {{"_p_csRefTiDocumentNode_t", 0, "csRef<iDocumentNode > *", 0, 0, 0, 0},{"_p_csRefTiDocumentNode_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csArrayCapacityLinearTcsArrayThresholdVariable_t[] = {{"_p_csArrayCapacityLinearTcsArrayThresholdVariable_t", 0, "csArrayCapacityLinear<csArrayThresholdVariable > *", 0, 0, 0, 0},{"_p_csArrayCapacityLinearTcsArrayThresholdVariable_t", 0, 0, 0, 0, 0, 0},{"_p_csArrayCapacityDefault", _p_csArrayCapacityDefaultTo_p_csArrayCapacityLinearTcsArrayThresholdVariable_t, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
-static swig_type_info _swigt__p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t[] = {{"_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", 0, "csArray<iMaterialWrapper * > *", 0, 0, 0, 0},{"_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iPolygonHandle[] = {{"_p_iPolygonHandle", 0, "iPolygonHandle *", 0, 0, 0, 0},{"_p_iPolygonHandle", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csRefArrayTiSceneNode_t[] = {{"_p_csRefArrayTiSceneNode_t", 0, "csRefArray<iSceneNode > *", 0, 0, 0, 0},{"_p_csRefArrayTiSceneNode_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
+static swig_type_info _swigt__p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t[] = {{"_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", 0, "csArray<iMaterialWrapper * > *", 0, 0, 0, 0},{"_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csArrayTcsShaderVariable_p_csArrayElementHandlerTcsShaderVariable_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t[] = {{"_p_csArrayTcsShaderVariable_p_csArrayElementHandlerTcsShaderVariable_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", 0, "csArray<csShaderVariable * > *|csShaderVarStack *", 0, 0, 0, 0},{"_p_csArrayTcsShaderVariable_p_csArrayElementHandlerTcsShaderVariable_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_p_iTextureHandle[] = {{"_p_p_iTextureHandle", 0, "iTextureHandle **", 0, 0, 0, 0},{"_p_p_iTextureHandle", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iTextureHandle[] = {{"_p_iTextureHandle", 0, "iTextureHandle *", 0, 0, 0, 0},{"_p_iTextureHandle", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
@@ -189282,9 +189331,9 @@ _swigt__p_iSectorList,
 _swigt__p_csWrapPtr, 
 _swigt__p_csRefTiDocumentNode_t, 
 _swigt__p_csArrayCapacityLinearTcsArrayThresholdVariable_t, 
-_swigt__p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 
 _swigt__p_iPolygonHandle, 
 _swigt__p_csRefArrayTiSceneNode_t, 
+_swigt__p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 
 _swigt__p_csArrayTcsShaderVariable_p_csArrayElementHandlerTcsShaderVariable_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 
 _swigt__p_p_iTextureHandle, 
 _swigt__p_iTextureHandle, 

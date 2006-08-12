@@ -1417,10 +1417,10 @@ static void _swig_create_magic(CPerlObj *pPerl, SV *sv, const char *name, int (C
 #define  SWIGTYPE_p_csPtrTiEventOutlet_t swig_types[410] 
 #define  SWIGTYPE_p_csPtrTiShaderPriorityList_t swig_types[411] 
 #define  SWIGTYPE_p_csPixelCoord swig_types[412] 
-#define  SWIGTYPE_p_csParticleFalloffType swig_types[413] 
-#define  SWIGTYPE_p_AllocatorType swig_types[414] 
-#define  SWIGTYPE_p_iCamera swig_types[415] 
-#define  SWIGTYPE_p_iAwsCanvas swig_types[416] 
+#define  SWIGTYPE_p_AllocatorType swig_types[413] 
+#define  SWIGTYPE_p_iCamera swig_types[414] 
+#define  SWIGTYPE_p_iAwsCanvas swig_types[415] 
+#define  SWIGTYPE_p_csParticleFalloffType swig_types[416] 
 #define  SWIGTYPE_p_iSharedVariable swig_types[417] 
 #define  SWIGTYPE_p_csArrayThresholdVariable swig_types[418] 
 #define  SWIGTYPE_p_csShaderVariable swig_types[419] 
@@ -117579,6 +117579,49 @@ XS(_wrap_iThingState_GetPolygonLightmap) {
 }
 
 
+XS(_wrap_iThingState_GetPolygonPDLight) {
+    {
+        iThingState *arg1 = (iThingState *) 0 ;
+        int arg2 ;
+        size_t arg3 ;
+        csRef<iImage > *arg4 = 0 ;
+        iLight **arg5 = 0 ;
+        bool result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 5) || (items > 5)) {
+            SWIG_croak("Usage: iThingState_GetPolygonPDLight(self,polygon_idx,pdlight_index,map,light);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iThingState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iThingState_GetPolygonPDLight. Expected _p_iThingState");
+            }
+        }
+        arg2 = (int) SvIV(ST(1));
+        arg3 = (size_t) SvUV(ST(2));
+        {
+            if (SWIG_ConvertPtr(ST(3), (void **) &arg4, SWIGTYPE_p_csRefTiImage_t,0) < 0) {
+                SWIG_croak("Type error in argument 4 of iThingState_GetPolygonPDLight. Expected _p_csRefTiImage_t");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(4), (void **) &arg5, SWIGTYPE_p_p_iLight,0) < 0) {
+                SWIG_croak("Type error in argument 5 of iThingState_GetPolygonPDLight. Expected _p_p_iLight");
+            }
+        }
+        result = (bool)(arg1)->GetPolygonPDLight(arg2,arg3,*arg4,*arg5);
+        
+        ST(argvi) = sv_newmortal();
+        sv_setiv(ST(argvi++), (IV) result);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
 XS(_wrap_delete_iThingState) {
     {
         iThingState *arg1 = (iThingState *) 0 ;
@@ -147713,13 +147756,12 @@ XS(_wrap_RegisterWeakListener) {
 XS(_wrap_RemoveWeakListener) {
     {
         iEventQueue *arg1 = (iEventQueue *) 0 ;
-        iObjectRegistry *arg2 = (iObjectRegistry *) 0 ;
-        csRef<iEventHandler > *arg3 = 0 ;
+        csRef<iEventHandler > *arg2 = 0 ;
         int argvi = 0;
         dXSARGS;
         
-        if ((items < 3) || (items > 3)) {
-            SWIG_croak("Usage: RemoveWeakListener(q,r,handler);");
+        if ((items < 2) || (items > 2)) {
+            SWIG_croak("Usage: RemoveWeakListener(q,handler);");
         }
         {
             if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iEventQueue,0) < 0) {
@@ -147727,16 +147769,11 @@ XS(_wrap_RemoveWeakListener) {
             }
         }
         {
-            if (SWIG_ConvertPtr(ST(1), (void **) &arg2, SWIGTYPE_p_iObjectRegistry,0) < 0) {
-                SWIG_croak("Type error in argument 2 of RemoveWeakListener. Expected _p_iObjectRegistry");
+            if (SWIG_ConvertPtr(ST(1), (void **) &arg2, SWIGTYPE_p_csRefTiEventHandler_t,0) < 0) {
+                SWIG_croak("Type error in argument 2 of RemoveWeakListener. Expected _p_csRefTiEventHandler_t");
             }
         }
-        {
-            if (SWIG_ConvertPtr(ST(2), (void **) &arg3, SWIGTYPE_p_csRefTiEventHandler_t,0) < 0) {
-                SWIG_croak("Type error in argument 3 of RemoveWeakListener. Expected _p_csRefTiEventHandler_t");
-            }
-        }
-        RemoveWeakListener(arg1,arg2,*arg3);
+        RemoveWeakListener(arg1,*arg2);
         
         
         XSRETURN(argvi);
@@ -212613,10 +212650,10 @@ static swig_type_info _swigt__p_csPtrTiShadowBlockList_t[] = {{"_p_csPtrTiShadow
 static swig_type_info _swigt__p_csPtrTiEventOutlet_t[] = {{"_p_csPtrTiEventOutlet_t", 0, "csPtr<iEventOutlet > *", 0, 0, 0, 0},{"_p_csPtrTiEventOutlet_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csPtrTiShaderPriorityList_t[] = {{"_p_csPtrTiShaderPriorityList_t", 0, "csPtr<iShaderPriorityList > *", 0, 0, 0, 0},{"_p_csPtrTiShaderPriorityList_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csPixelCoord[] = {{"cspace::csPixelCoord", 0, "csPixelCoord *", 0, 0, 0, 0},{"cspace::csPixelCoord", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
-static swig_type_info _swigt__p_csParticleFalloffType[] = {{"_p_csParticleFalloffType", 0, "enum csParticleFalloffType *|csParticleFalloffType *", 0, 0, 0, 0},{"_p_csParticleFalloffType", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_AllocatorType[] = {{"_p_AllocatorType", 0, "AllocatorType *", 0, 0, 0, 0},{"_p_AllocatorType", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iCamera[] = {{"cspace::iCamera", 0, "iCamera *", 0, 0, 0, 0},{"cspace::iCamera", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iAwsCanvas[] = {{"_p_iAwsCanvas", 0, "iAwsCanvas *", 0, 0, 0, 0},{"_p_iAwsCanvas", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
+static swig_type_info _swigt__p_csParticleFalloffType[] = {{"_p_csParticleFalloffType", 0, "enum csParticleFalloffType *|csParticleFalloffType *", 0, 0, 0, 0},{"_p_csParticleFalloffType", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iSharedVariable[] = {{"_p_iSharedVariable", 0, "iSharedVariable *", 0, 0, 0, 0},{"_p_iSharedVariable", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csArrayThresholdVariable[] = {{"cspace::csArrayThresholdVariable", 0, "csArrayThresholdVariable *", 0, 0, 0, 0},{"cspace::csArrayThresholdVariable", 0, 0, 0, 0, 0, 0},{"cspace::csArrayThresholdVariableCapacityLinear", _p_csArrayCapacityLinearTcsArrayThresholdVariable_tTo_p_csArrayThresholdVariable, 0, 0, 0, 0, 0},{"cspace::csArrayCapacityDefault", _p_csArrayCapacityDefaultTo_p_csArrayThresholdVariable, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csShaderVariable[] = {{"cspace::csShaderVariable", 0, "csShaderVariable *", 0, 0, 0, 0},{"cspace::csShaderVariable", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
@@ -213143,10 +213180,10 @@ _swigt__p_csPtrTiShadowBlockList_t,
 _swigt__p_csPtrTiEventOutlet_t, 
 _swigt__p_csPtrTiShaderPriorityList_t, 
 _swigt__p_csPixelCoord, 
-_swigt__p_csParticleFalloffType, 
 _swigt__p_AllocatorType, 
 _swigt__p_iCamera, 
 _swigt__p_iAwsCanvas, 
+_swigt__p_csParticleFalloffType, 
 _swigt__p_iSharedVariable, 
 _swigt__p_csArrayThresholdVariable, 
 _swigt__p_csShaderVariable, 
@@ -216323,6 +216360,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iThingState_CreatePolygonHandle", _wrap_iThingState_CreatePolygonHandle},
 {"cspacec::iThingState_GetPolygonWorldPlane", _wrap_iThingState_GetPolygonWorldPlane},
 {"cspacec::iThingState_GetPolygonLightmap", _wrap_iThingState_GetPolygonLightmap},
+{"cspacec::iThingState_GetPolygonPDLight", _wrap_iThingState_GetPolygonPDLight},
 {"cspacec::delete_iThingState", _wrap_delete_iThingState},
 {"cspacec::iThingState_scfGetVersion", _wrap_iThingState_scfGetVersion},
 {"cspacec::iThingEnvironment_Clear", _wrap_iThingEnvironment_Clear},
