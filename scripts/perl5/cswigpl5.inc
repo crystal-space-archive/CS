@@ -100865,6 +100865,37 @@ XS(_wrap_iGeneralMeshSubMesh_GetMixmode) {
 }
 
 
+XS(_wrap_iGeneralMeshSubMesh_SetMaterial) {
+    {
+        iGeneralMeshSubMesh *arg1 = (iGeneralMeshSubMesh *) 0 ;
+        iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 2) || (items > 2)) {
+            SWIG_croak("Usage: iGeneralMeshSubMesh_SetMaterial(self,material);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iGeneralMeshSubMesh,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iGeneralMeshSubMesh_SetMaterial. Expected _p_iGeneralMeshSubMesh");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(1), (void **) &arg2, SWIGTYPE_p_iMaterialWrapper,0) < 0) {
+                SWIG_croak("Type error in argument 2 of iGeneralMeshSubMesh_SetMaterial. Expected _p_iMaterialWrapper");
+            }
+        }
+        (arg1)->SetMaterial(arg2);
+        
+        
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
 XS(_wrap_delete_iGeneralMeshSubMesh) {
     {
         iGeneralMeshSubMesh *arg1 = (iGeneralMeshSubMesh *) 0 ;
@@ -117614,6 +117645,39 @@ XS(_wrap_iThingState_GetPolygonPDLight) {
         
         ST(argvi) = sv_newmortal();
         sv_setiv(ST(argvi++), (IV) result);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iThingState_GetReplacedMaterial) {
+    {
+        iThingState *arg1 = (iThingState *) 0 ;
+        iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+        iMaterialWrapper *result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 2) || (items > 2)) {
+            SWIG_croak("Usage: iThingState_GetReplacedMaterial(self,oldMat);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iThingState,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iThingState_GetReplacedMaterial. Expected _p_iThingState");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(1), (void **) &arg2, SWIGTYPE_p_iMaterialWrapper,0) < 0) {
+                SWIG_croak("Type error in argument 2 of iThingState_GetReplacedMaterial. Expected _p_iMaterialWrapper");
+            }
+        }
+        result = (iMaterialWrapper *)(arg1)->GetReplacedMaterial(arg2);
+        
+        ST(argvi) = sv_newmortal();
+        SWIG_MakePtr(ST(argvi++), (void *) result, SWIGTYPE_p_iMaterialWrapper, SWIG_SHADOW|0);
         XSRETURN(argvi);
         fail:
         ;
@@ -215926,6 +215990,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralMeshSubMesh_GetMaterial", _wrap_iGeneralMeshSubMesh_GetMaterial},
 {"cspacec::iGeneralMeshSubMesh_GetName", _wrap_iGeneralMeshSubMesh_GetName},
 {"cspacec::iGeneralMeshSubMesh_GetMixmode", _wrap_iGeneralMeshSubMesh_GetMixmode},
+{"cspacec::iGeneralMeshSubMesh_SetMaterial", _wrap_iGeneralMeshSubMesh_SetMaterial},
 {"cspacec::delete_iGeneralMeshSubMesh", _wrap_delete_iGeneralMeshSubMesh},
 {"cspacec::iGeneralMeshCommonState_SetLighting", _wrap_iGeneralMeshCommonState_SetLighting},
 {"cspacec::iGeneralMeshCommonState_IsLighting", _wrap_iGeneralMeshCommonState_IsLighting},
@@ -216361,6 +216426,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iThingState_GetPolygonWorldPlane", _wrap_iThingState_GetPolygonWorldPlane},
 {"cspacec::iThingState_GetPolygonLightmap", _wrap_iThingState_GetPolygonLightmap},
 {"cspacec::iThingState_GetPolygonPDLight", _wrap_iThingState_GetPolygonPDLight},
+{"cspacec::iThingState_GetReplacedMaterial", _wrap_iThingState_GetReplacedMaterial},
 {"cspacec::delete_iThingState", _wrap_delete_iThingState},
 {"cspacec::iThingState_scfGetVersion", _wrap_iThingState_scfGetVersion},
 {"cspacec::iThingEnvironment_Clear", _wrap_iThingEnvironment_Clear},

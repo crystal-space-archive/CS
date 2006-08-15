@@ -86801,6 +86801,27 @@ static PyObject *_wrap_iGeneralMeshSubMesh_GetMixmode(PyObject *, PyObject *args
 }
 
 
+static PyObject *_wrap_iGeneralMeshSubMesh_SetMaterial(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshSubMesh *arg1 = (iGeneralMeshSubMesh *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:iGeneralMeshSubMesh_SetMaterial",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshSubMesh, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_iMaterialWrapper, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(2)) SWIG_fail;
+    (arg1)->SetMaterial(arg2);
+    
+    Py_INCREF(Py_None); resultobj = Py_None;
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
 static PyObject *_wrap_delete_iGeneralMeshSubMesh(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iGeneralMeshSubMesh *arg1 = (iGeneralMeshSubMesh *) 0 ;
@@ -101561,6 +101582,28 @@ static PyObject *_wrap_iThingState_GetPolygonPDLight(PyObject *, PyObject *args)
     {
         resultobj = SWIG_From_bool((bool)(result)); 
     }
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iThingState_GetReplacedMaterial(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iThingState *arg1 = (iThingState *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    iMaterialWrapper *result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:iThingState_GetReplacedMaterial",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iThingState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_iMaterialWrapper, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(2)) SWIG_fail;
+    result = (iMaterialWrapper *)(arg1)->GetReplacedMaterial(arg2);
+    
+    resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_iMaterialWrapper, 0);
     return resultobj;
     fail:
     return NULL;
@@ -183320,6 +183363,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iGeneralMeshSubMesh_GetMaterial", _wrap_iGeneralMeshSubMesh_GetMaterial, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshSubMesh_GetName", _wrap_iGeneralMeshSubMesh_GetName, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshSubMesh_GetMixmode", _wrap_iGeneralMeshSubMesh_GetMixmode, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshSubMesh_SetMaterial", _wrap_iGeneralMeshSubMesh_SetMaterial, METH_VARARGS, NULL},
 	 { (char *)"delete_iGeneralMeshSubMesh", _wrap_delete_iGeneralMeshSubMesh, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshSubMesh_swigregister", iGeneralMeshSubMesh_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshCommonState_SetLighting", _wrap_iGeneralMeshCommonState_SetLighting, METH_VARARGS, NULL},
@@ -183793,6 +183837,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iThingState_GetPolygonWorldPlane", _wrap_iThingState_GetPolygonWorldPlane, METH_VARARGS, NULL},
 	 { (char *)"iThingState_GetPolygonLightmap", _wrap_iThingState_GetPolygonLightmap, METH_VARARGS, NULL},
 	 { (char *)"iThingState_GetPolygonPDLight", _wrap_iThingState_GetPolygonPDLight, METH_VARARGS, NULL},
+	 { (char *)"iThingState_GetReplacedMaterial", _wrap_iThingState_GetReplacedMaterial, METH_VARARGS, NULL},
 	 { (char *)"delete_iThingState", _wrap_delete_iThingState, METH_VARARGS, NULL},
 	 { (char *)"iThingState_scfGetVersion", _wrap_iThingState_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iThingState_swigregister", iThingState_swigregister, METH_VARARGS, NULL},
