@@ -34,6 +34,7 @@ class csTerrainSimpleDataFeeder :
                             iTerrainDataFeeder,
                             iComponent>
 {
+protected:
   iObjectRegistry* object_reg;
 
   csString heightmap_source, mmap_source;
