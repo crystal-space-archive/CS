@@ -1394,8 +1394,8 @@ SWIG_Python_GetTypeList() {
 #define  SWIGTYPE_p_iSector swig_types[43] 
 #define  SWIGTYPE_p__csKeyCharType swig_types[44] 
 #define  SWIGTYPE_p_csRefArrayTcsShaderVariable_t swig_types[45] 
-#define  SWIGTYPE_p_iStringSet swig_types[46] 
-#define  SWIGTYPE_p_csStringSet swig_types[47] 
+#define  SWIGTYPE_p_csStringSet swig_types[46] 
+#define  SWIGTYPE_p_iStringSet swig_types[47] 
 #define  SWIGTYPE_p_iLightList swig_types[48] 
 #define  SWIGTYPE_p_iSndSysSoftwareFilter3DProperties swig_types[49] 
 #define  SWIGTYPE_p_csListenerProperties swig_types[50] 
@@ -1659,231 +1659,232 @@ SWIG_Python_GetTypeList() {
 #define  SWIGTYPE_p_iEvent swig_types[308] 
 #define  SWIGTYPE_p_csPtrTiObjectWatcher_t swig_types[309] 
 #define  SWIGTYPE_p_iThingState swig_types[310] 
-#define  SWIGTYPE_p_csPtrTiSequenceWrapper_t swig_types[311] 
-#define  SWIGTYPE_p_iHalo swig_types[312] 
-#define  SWIGTYPE_p_iCollider swig_types[313] 
-#define  SWIGTYPE_p_iDynamicsSystemCollider swig_types[314] 
-#define  SWIGTYPE_p_p_iCollider swig_types[315] 
-#define  SWIGTYPE_p_csColor swig_types[316] 
-#define  SWIGTYPE_p_unsigned_char swig_types[317] 
-#define  SWIGTYPE_p_iDocumentNode swig_types[318] 
-#define  SWIGTYPE_p_iAwsComponentNode swig_types[319] 
-#define  SWIGTYPE_p_iSequenceTrigger swig_types[320] 
-#define  SWIGTYPE_p_iGraphics2D swig_types[321] 
-#define  SWIGTYPE_p_iCameraPosition swig_types[322] 
-#define  SWIGTYPE_p_csPolygonMesh swig_types[323] 
-#define  SWIGTYPE_p_iPolygonMesh swig_types[324] 
-#define  SWIGTYPE_p_iTextureList swig_types[325] 
-#define  SWIGTYPE_p_csSetTcsPtrKeyTiMeshWrapper_t_CS__Memory__AllocatorMalloc_t swig_types[326] 
-#define  SWIGTYPE_p_csEvent swig_types[327] 
-#define  SWIGTYPE_p_iView swig_types[328] 
-#define  SWIGTYPE_p_iODEAMotorJoint swig_types[329] 
-#define  SWIGTYPE_p_iODESliderJoint swig_types[330] 
-#define  SWIGTYPE_p_iODEHinge2Joint swig_types[331] 
-#define  SWIGTYPE_p_csPtrTiLoaderStatus_t swig_types[332] 
-#define  SWIGTYPE_p_csPtrTiRigidBody_t swig_types[333] 
-#define  SWIGTYPE_p_csRefTiRigidBody_t swig_types[334] 
-#define  SWIGTYPE_p_iSectorList swig_types[335] 
-#define  SWIGTYPE_p_csWrapPtr swig_types[336] 
-#define  SWIGTYPE_p_csRefTiDocumentNode_t swig_types[337] 
-#define  SWIGTYPE_p_csArrayCapacityLinearTcsArrayThresholdVariable_t swig_types[338] 
-#define  SWIGTYPE_p_iPolygonHandle swig_types[339] 
-#define  SWIGTYPE_p_csRefArrayTiSceneNode_t swig_types[340] 
-#define  SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[341] 
-#define  SWIGTYPE_p_csArrayTcsShaderVariable_p_csArrayElementHandlerTcsShaderVariable_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[342] 
-#define  SWIGTYPE_p_p_iTextureHandle swig_types[343] 
-#define  SWIGTYPE_p_iTextureHandle swig_types[344] 
-#define  SWIGTYPE_p_iCommandLineParser swig_types[345] 
-#define  SWIGTYPE_p_csRenderBufferHolder swig_types[346] 
-#define  SWIGTYPE_p_iParticlesStateBase swig_types[347] 
-#define  SWIGTYPE_p_iFontDeleteNotify swig_types[348] 
-#define  SWIGTYPE_p_csColliderActor swig_types[349] 
-#define  SWIGTYPE_p_iAwsSlot swig_types[350] 
-#define  SWIGTYPE_p_csArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[351] 
-#define  SWIGTYPE_p_csInitializer swig_types[352] 
-#define  SWIGTYPE_p_iTerraFormer swig_types[353] 
-#define  SWIGTYPE_p__csKeyEventType swig_types[354] 
-#define  SWIGTYPE_p__csMouseEventType swig_types[355] 
-#define  SWIGTYPE_p_iMeshFactoryList swig_types[356] 
-#define  SWIGTYPE_p_csPtrTiPolygonHandle_t swig_types[357] 
-#define  SWIGTYPE_p_iAwsSource swig_types[358] 
-#define  SWIGTYPE_p_iSndSysSource swig_types[359] 
-#define  SWIGTYPE_p_iStreamSource swig_types[360] 
-#define  SWIGTYPE_std__size_t swig_types[361] 
-#define  SWIGTYPE_size_t swig_types[362] 
-#define  SWIGTYPE_p_size_t swig_types[363] 
-#define  SWIGTYPE_p_csGraphics3DCaps swig_types[364] 
-#define  SWIGTYPE_p_iGraphics3D swig_types[365] 
-#define  SWIGTYPE_p__csKeyModifierNumType swig_types[366] 
-#define  SWIGTYPE_p_iMeshObjectType swig_types[367] 
-#define  SWIGTYPE_p_int64_t swig_types[368] 
-#define  SWIGTYPE_p_uint64_t swig_types[369] 
-#define  SWIGTYPE_p_iRigidBody swig_types[370] 
-#define  SWIGTYPE_p_iSndSysSourceSoftware3D swig_types[371] 
-#define  SWIGTYPE_p__csKeyModifierType swig_types[372] 
-#define  SWIGTYPE_p_ElementHandlerType swig_types[373] 
-#define  SWIGTYPE_p_CapacityHandlerType swig_types[374] 
-#define  SWIGTYPE_p_csBitmapMetrics swig_types[375] 
-#define  SWIGTYPE_p_csGlyphMetrics swig_types[376] 
-#define  SWIGTYPE_p_iRenderLoopManager swig_types[377] 
-#define  SWIGTYPE_p_iCacheManager swig_types[378] 
-#define  SWIGTYPE_p_iAwsLayoutManager swig_types[379] 
-#define  SWIGTYPE_p_iTextureManager swig_types[380] 
-#define  SWIGTYPE_p_iAwsSinkManager swig_types[381] 
-#define  SWIGTYPE_p_iAwsPrefManager swig_types[382] 
-#define  SWIGTYPE_p_iPluginManager swig_types[383] 
-#define  SWIGTYPE_p_iVerbosityManager swig_types[384] 
-#define  SWIGTYPE_p_iConfigManager swig_types[385] 
-#define  SWIGTYPE_p_csRect swig_types[386] 
-#define  SWIGTYPE_p_iSndSysManager swig_types[387] 
-#define  SWIGTYPE_p_iNativeWindowManager swig_types[388] 
-#define  SWIGTYPE_p_iShaderManager swig_types[389] 
-#define  SWIGTYPE_p_iDynamics swig_types[390] 
-#define  SWIGTYPE_p_iEngineSequenceManager swig_types[391] 
-#define  SWIGTYPE_p_iSequenceManager swig_types[392] 
-#define  SWIGTYPE_p_iParameterESM swig_types[393] 
-#define  SWIGTYPE_p_iCrossHalo swig_types[394] 
-#define  SWIGTYPE_p_iRenderLoop swig_types[395] 
-#define  SWIGTYPE_p_csKeyEventHelper swig_types[396] 
-#define  SWIGTYPE_p_csMouseEventHelper swig_types[397] 
-#define  SWIGTYPE_p_csJoystickEventHelper swig_types[398] 
-#define  SWIGTYPE_p_csInputEventHelper swig_types[399] 
-#define  SWIGTYPE_p_csCommandEventHelper swig_types[400] 
-#define  SWIGTYPE_p_csReporterHelper swig_types[401] 
-#define  SWIGTYPE_p_csColliderHelper swig_types[402] 
-#define  SWIGTYPE_p_csSpriteCal3DActiveAnim swig_types[403] 
-#define  SWIGTYPE_p_csCommandLineHelper swig_types[404] 
-#define  SWIGTYPE_p_iDebugHelper swig_types[405] 
-#define  SWIGTYPE_p_csGeomDebugHelper swig_types[406] 
-#define  SWIGTYPE_p_iAwsRectKey swig_types[407] 
-#define  SWIGTYPE_p_iGenMeshAnimationControlFactory swig_types[408] 
-#define  SWIGTYPE_p_iMeshObjectFactory swig_types[409] 
-#define  SWIGTYPE_p_iAwsConnectionNodeFactory swig_types[410] 
-#define  SWIGTYPE_p_iAwsKeyFactory swig_types[411] 
-#define  SWIGTYPE_p_iAwsComponentFactory swig_types[412] 
-#define  SWIGTYPE_p_iFactory swig_types[413] 
-#define  SWIGTYPE_p_csPoly2DFactory swig_types[414] 
-#define  SWIGTYPE_p_csFog swig_types[415] 
-#define  SWIGTYPE_p_csPtrTiShadowBlockList_t swig_types[416] 
-#define  SWIGTYPE_p_csPtrTiEventOutlet_t swig_types[417] 
-#define  SWIGTYPE_p_csPtrTiShaderPriorityList_t swig_types[418] 
-#define  SWIGTYPE_p_csPixelCoord swig_types[419] 
-#define  SWIGTYPE_p_AllocatorType swig_types[420] 
-#define  SWIGTYPE_p_iCamera swig_types[421] 
-#define  SWIGTYPE_p_iAwsCanvas swig_types[422] 
-#define  SWIGTYPE_p_csParticleFalloffType swig_types[423] 
-#define  SWIGTYPE_p_iSharedVariable swig_types[424] 
-#define  SWIGTYPE_p_csArrayThresholdVariable swig_types[425] 
-#define  SWIGTYPE_p_csShaderVariable swig_types[426] 
-#define  SWIGTYPE_p_p_csShaderVariable swig_types[427] 
-#define  SWIGTYPE_p_iShadowReceiver swig_types[428] 
-#define  SWIGTYPE_p_iFrustumViewUserdata swig_types[429] 
-#define  SWIGTYPE_p_int swig_types[430] 
-#define  SWIGTYPE_p__csMouseCursorID swig_types[431] 
-#define  SWIGTYPE_p_iObjectModel swig_types[432] 
-#define  SWIGTYPE_p_csParticlesData swig_types[433] 
-#define  SWIGTYPE_p_csArrayTcsIntersectingTriangle_csArrayElementHandlerTcsIntersectingTriangle_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[434] 
-#define  SWIGTYPE_p_p_void swig_types[435] 
-#define  SWIGTYPE_p_void swig_types[436] 
-#define  SWIGTYPE_p__csKeyModifiers swig_types[437] 
-#define  SWIGTYPE_p_iMovable swig_types[438] 
-#define  SWIGTYPE_p_csPoly2D swig_types[439] 
-#define  SWIGTYPE_p_csStrKey swig_types[440] 
-#define  SWIGTYPE_p_csSprite2DVertex swig_types[441] 
-#define  SWIGTYPE_p_csHandlerID swig_types[442] 
-#define  SWIGTYPE_p_iNativeWindow swig_types[443] 
-#define  SWIGTYPE_p_csCompressVertex swig_types[444] 
-#define  SWIGTYPE_p_iSndSysStream swig_types[445] 
-#define  SWIGTYPE_p_csEllipsoid swig_types[446] 
-#define  SWIGTYPE_p_iLoaderPlugin swig_types[447] 
-#define  SWIGTYPE_p_iBinaryLoaderPlugin swig_types[448] 
-#define  SWIGTYPE_p_csBSpline swig_types[449] 
-#define  SWIGTYPE_p_csTriangle swig_types[450] 
-#define  SWIGTYPE_p_csSpline swig_types[451] 
-#define  SWIGTYPE_p_csCubicSpline swig_types[452] 
-#define  SWIGTYPE_p_csCatmullRomSpline swig_types[453] 
-#define  SWIGTYPE_p_csIntersectingTriangle swig_types[454] 
-#define  SWIGTYPE_p_iPortalContainer swig_types[455] 
-#define  SWIGTYPE_p_iAwsKeyContainer swig_types[456] 
-#define  SWIGTYPE_p_iAwsParmList swig_types[457] 
-#define  SWIGTYPE_p_iImageIO swig_types[458] 
-#define  SWIGTYPE_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[459] 
-#define  SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[460] 
-#define  SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[461] 
-#define  SWIGTYPE_p_iSprite2DState swig_types[462] 
-#define  SWIGTYPE_p_p_iRenderBuffer swig_types[463] 
-#define  SWIGTYPE_p_iRenderBuffer swig_types[464] 
-#define  SWIGTYPE_p_iSpriteCal3DState swig_types[465] 
-#define  SWIGTYPE_p_iSprite3DState swig_types[466] 
-#define  SWIGTYPE_p_iDataBuffer swig_types[467] 
-#define  SWIGTYPE_p_csKeyEventData swig_types[468] 
-#define  SWIGTYPE_p_csMouseEventData swig_types[469] 
-#define  SWIGTYPE_p_csJoystickEventData swig_types[470] 
-#define  SWIGTYPE_p_csCommandEventData swig_types[471] 
-#define  SWIGTYPE_p_iShaderCompiler swig_types[472] 
-#define  SWIGTYPE_p_iODEHingeJoint swig_types[473] 
-#define  SWIGTYPE_p_iRendererLightmap swig_types[474] 
-#define  SWIGTYPE_p_iSuperLightmap swig_types[475] 
-#define  SWIGTYPE_p_csSphere swig_types[476] 
-#define  SWIGTYPE_p_p_csImageIOFileFormatDescription swig_types[477] 
-#define  SWIGTYPE_p_csImageIOFileFormatDescription swig_types[478] 
-#define  SWIGTYPE_p_FileFormatDescription swig_types[479] 
-#define  SWIGTYPE_p_iAwsComponent swig_types[480] 
-#define  SWIGTYPE_p_iComponent swig_types[481] 
-#define  SWIGTYPE_p_iSpriteAction swig_types[482] 
-#define  SWIGTYPE_p_SndSysFilterLocation swig_types[483] 
-#define  SWIGTYPE_p_iThingFactoryState swig_types[484] 
-#define  SWIGTYPE_p_iSpriteCal3DFactoryState swig_types[485] 
-#define  SWIGTYPE_p_iSprite3DFactoryState swig_types[486] 
-#define  SWIGTYPE_p_iGeneralFactoryState swig_types[487] 
-#define  SWIGTYPE_p_iSprite2DFactoryState swig_types[488] 
-#define  SWIGTYPE_p_iTerrainFactoryState swig_types[489] 
-#define  SWIGTYPE_p_iParticlesFactoryState swig_types[490] 
-#define  SWIGTYPE_p_iMissingLoaderData swig_types[491] 
-#define  SWIGTYPE_p_csPixmap swig_types[492] 
-#define  SWIGTYPE_p_csPoly3D swig_types[493] 
-#define  SWIGTYPE_p_csSimplePixmap swig_types[494] 
-#define  SWIGTYPE_p_int16_t swig_types[495] 
-#define  SWIGTYPE_p_uint16_t swig_types[496] 
-#define  SWIGTYPE_p_iGeneralMeshCommonState swig_types[497] 
-#define  SWIGTYPE_p_csPtrTiGenMeshAnimationControlFactory_t swig_types[498] 
-#define  SWIGTYPE_p_iShaderVarStack swig_types[499] 
-#define  SWIGTYPE_p_csSourceParameters3D swig_types[500] 
-#define  SWIGTYPE_p_iSndSysData swig_types[501] 
-#define  SWIGTYPE_p_iAwsRGBKey__RGB swig_types[502] 
-#define  SWIGTYPE_p_csMatrix2 swig_types[503] 
-#define  SWIGTYPE_p_iSndSysSoftwareOutputFilter swig_types[504] 
-#define  SWIGTYPE_p_csMatrix3 swig_types[505] 
-#define  SWIGTYPE_p_csXRotMatrix3 swig_types[506] 
-#define  SWIGTYPE_p_csYRotMatrix3 swig_types[507] 
-#define  SWIGTYPE_p_csZRotMatrix3 swig_types[508] 
-#define  SWIGTYPE_p_csXScaleMatrix3 swig_types[509] 
-#define  SWIGTYPE_p_csYScaleMatrix3 swig_types[510] 
-#define  SWIGTYPE_p_csZScaleMatrix3 swig_types[511] 
-#define  SWIGTYPE_p_iAws swig_types[512] 
-#define  SWIGTYPE_p_csRenderMeshModes swig_types[513] 
-#define  SWIGTYPE_p_iODEDynamicState swig_types[514] 
-#define  SWIGTYPE_p_int8_t swig_types[515] 
-#define  SWIGTYPE_p_uint8_t swig_types[516] 
-#define  SWIGTYPE_p_iSprite2DUVAnimation swig_types[517] 
-#define  SWIGTYPE_p_csScreenBoxResult swig_types[518] 
-#define  SWIGTYPE_p_csHitBeamResult swig_types[519] 
-#define  SWIGTYPE_p_csSectorHitBeamResult swig_types[520] 
-#define  SWIGTYPE_p_csTraceBeamResult swig_types[521] 
-#define  SWIGTYPE_p_iParticlesPhysics swig_types[522] 
-#define  SWIGTYPE_p_csSquaredDist swig_types[523] 
-#define  SWIGTYPE_p_iShadowCaster swig_types[524] 
-#define  SWIGTYPE_p_iEventPlug swig_types[525] 
-#define  SWIGTYPE_p_iSequence swig_types[526] 
-#define  SWIGTYPE_p_csPath swig_types[527] 
-#define  SWIGTYPE_p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[528] 
-#define  SWIGTYPE_p_csArrayTcsParticlesData_csArrayElementHandlerTcsParticlesData_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[529] 
-#define  SWIGTYPE_p_csPlane2 swig_types[530] 
-#define  SWIGTYPE_p_csPlane3 swig_types[531] 
-#define  SWIGTYPE_p_iEventCord swig_types[532] 
-#define  SWIGTYPE_p_iPortal swig_types[533] 
-#define  SWIGTYPE_p_p_iPortal swig_types[534] 
-static swig_type_info *swig_types[536];
+#define  SWIGTYPE_p_CS__ShaderVarName swig_types[311] 
+#define  SWIGTYPE_p_csPtrTiSequenceWrapper_t swig_types[312] 
+#define  SWIGTYPE_p_iHalo swig_types[313] 
+#define  SWIGTYPE_p_iCollider swig_types[314] 
+#define  SWIGTYPE_p_iDynamicsSystemCollider swig_types[315] 
+#define  SWIGTYPE_p_p_iCollider swig_types[316] 
+#define  SWIGTYPE_p_csColor swig_types[317] 
+#define  SWIGTYPE_p_unsigned_char swig_types[318] 
+#define  SWIGTYPE_p_iDocumentNode swig_types[319] 
+#define  SWIGTYPE_p_iAwsComponentNode swig_types[320] 
+#define  SWIGTYPE_p_iSequenceTrigger swig_types[321] 
+#define  SWIGTYPE_p_iGraphics2D swig_types[322] 
+#define  SWIGTYPE_p_iCameraPosition swig_types[323] 
+#define  SWIGTYPE_p_csPolygonMesh swig_types[324] 
+#define  SWIGTYPE_p_iPolygonMesh swig_types[325] 
+#define  SWIGTYPE_p_iTextureList swig_types[326] 
+#define  SWIGTYPE_p_csSetTcsPtrKeyTiMeshWrapper_t_CS__Memory__AllocatorMalloc_t swig_types[327] 
+#define  SWIGTYPE_p_csEvent swig_types[328] 
+#define  SWIGTYPE_p_iView swig_types[329] 
+#define  SWIGTYPE_p_iODEAMotorJoint swig_types[330] 
+#define  SWIGTYPE_p_iODESliderJoint swig_types[331] 
+#define  SWIGTYPE_p_iODEHinge2Joint swig_types[332] 
+#define  SWIGTYPE_p_csPtrTiLoaderStatus_t swig_types[333] 
+#define  SWIGTYPE_p_csPtrTiRigidBody_t swig_types[334] 
+#define  SWIGTYPE_p_csRefTiRigidBody_t swig_types[335] 
+#define  SWIGTYPE_p_iSectorList swig_types[336] 
+#define  SWIGTYPE_p_csWrapPtr swig_types[337] 
+#define  SWIGTYPE_p_csRefTiDocumentNode_t swig_types[338] 
+#define  SWIGTYPE_p_csArrayCapacityLinearTcsArrayThresholdVariable_t swig_types[339] 
+#define  SWIGTYPE_p_iPolygonHandle swig_types[340] 
+#define  SWIGTYPE_p_csRefArrayTiSceneNode_t swig_types[341] 
+#define  SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[342] 
+#define  SWIGTYPE_p_csArrayTcsShaderVariable_p_csArrayElementHandlerTcsShaderVariable_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[343] 
+#define  SWIGTYPE_p_p_iTextureHandle swig_types[344] 
+#define  SWIGTYPE_p_iTextureHandle swig_types[345] 
+#define  SWIGTYPE_p_iCommandLineParser swig_types[346] 
+#define  SWIGTYPE_p_csRenderBufferHolder swig_types[347] 
+#define  SWIGTYPE_p_iParticlesStateBase swig_types[348] 
+#define  SWIGTYPE_p_iFontDeleteNotify swig_types[349] 
+#define  SWIGTYPE_p_csColliderActor swig_types[350] 
+#define  SWIGTYPE_p_iAwsSlot swig_types[351] 
+#define  SWIGTYPE_p_csArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[352] 
+#define  SWIGTYPE_p_csInitializer swig_types[353] 
+#define  SWIGTYPE_p_iTerraFormer swig_types[354] 
+#define  SWIGTYPE_p__csKeyEventType swig_types[355] 
+#define  SWIGTYPE_p__csMouseEventType swig_types[356] 
+#define  SWIGTYPE_p_iMeshFactoryList swig_types[357] 
+#define  SWIGTYPE_p_csPtrTiPolygonHandle_t swig_types[358] 
+#define  SWIGTYPE_p_iAwsSource swig_types[359] 
+#define  SWIGTYPE_p_iSndSysSource swig_types[360] 
+#define  SWIGTYPE_p_iStreamSource swig_types[361] 
+#define  SWIGTYPE_std__size_t swig_types[362] 
+#define  SWIGTYPE_size_t swig_types[363] 
+#define  SWIGTYPE_p_size_t swig_types[364] 
+#define  SWIGTYPE_p_csGraphics3DCaps swig_types[365] 
+#define  SWIGTYPE_p_iGraphics3D swig_types[366] 
+#define  SWIGTYPE_p__csKeyModifierNumType swig_types[367] 
+#define  SWIGTYPE_p_iMeshObjectType swig_types[368] 
+#define  SWIGTYPE_p_int64_t swig_types[369] 
+#define  SWIGTYPE_p_uint64_t swig_types[370] 
+#define  SWIGTYPE_p_iRigidBody swig_types[371] 
+#define  SWIGTYPE_p_iSndSysSourceSoftware3D swig_types[372] 
+#define  SWIGTYPE_p__csKeyModifierType swig_types[373] 
+#define  SWIGTYPE_p_ElementHandlerType swig_types[374] 
+#define  SWIGTYPE_p_CapacityHandlerType swig_types[375] 
+#define  SWIGTYPE_p_csBitmapMetrics swig_types[376] 
+#define  SWIGTYPE_p_csGlyphMetrics swig_types[377] 
+#define  SWIGTYPE_p_iRenderLoopManager swig_types[378] 
+#define  SWIGTYPE_p_iCacheManager swig_types[379] 
+#define  SWIGTYPE_p_iAwsLayoutManager swig_types[380] 
+#define  SWIGTYPE_p_iTextureManager swig_types[381] 
+#define  SWIGTYPE_p_iAwsSinkManager swig_types[382] 
+#define  SWIGTYPE_p_iAwsPrefManager swig_types[383] 
+#define  SWIGTYPE_p_iPluginManager swig_types[384] 
+#define  SWIGTYPE_p_iVerbosityManager swig_types[385] 
+#define  SWIGTYPE_p_iConfigManager swig_types[386] 
+#define  SWIGTYPE_p_csRect swig_types[387] 
+#define  SWIGTYPE_p_iSndSysManager swig_types[388] 
+#define  SWIGTYPE_p_iNativeWindowManager swig_types[389] 
+#define  SWIGTYPE_p_iShaderManager swig_types[390] 
+#define  SWIGTYPE_p_iDynamics swig_types[391] 
+#define  SWIGTYPE_p_iEngineSequenceManager swig_types[392] 
+#define  SWIGTYPE_p_iSequenceManager swig_types[393] 
+#define  SWIGTYPE_p_iParameterESM swig_types[394] 
+#define  SWIGTYPE_p_iCrossHalo swig_types[395] 
+#define  SWIGTYPE_p_iRenderLoop swig_types[396] 
+#define  SWIGTYPE_p_csKeyEventHelper swig_types[397] 
+#define  SWIGTYPE_p_csMouseEventHelper swig_types[398] 
+#define  SWIGTYPE_p_csJoystickEventHelper swig_types[399] 
+#define  SWIGTYPE_p_csInputEventHelper swig_types[400] 
+#define  SWIGTYPE_p_csCommandEventHelper swig_types[401] 
+#define  SWIGTYPE_p_csReporterHelper swig_types[402] 
+#define  SWIGTYPE_p_csColliderHelper swig_types[403] 
+#define  SWIGTYPE_p_csSpriteCal3DActiveAnim swig_types[404] 
+#define  SWIGTYPE_p_csCommandLineHelper swig_types[405] 
+#define  SWIGTYPE_p_iDebugHelper swig_types[406] 
+#define  SWIGTYPE_p_csGeomDebugHelper swig_types[407] 
+#define  SWIGTYPE_p_iAwsRectKey swig_types[408] 
+#define  SWIGTYPE_p_iGenMeshAnimationControlFactory swig_types[409] 
+#define  SWIGTYPE_p_iMeshObjectFactory swig_types[410] 
+#define  SWIGTYPE_p_iAwsConnectionNodeFactory swig_types[411] 
+#define  SWIGTYPE_p_iAwsKeyFactory swig_types[412] 
+#define  SWIGTYPE_p_iAwsComponentFactory swig_types[413] 
+#define  SWIGTYPE_p_iFactory swig_types[414] 
+#define  SWIGTYPE_p_csPoly2DFactory swig_types[415] 
+#define  SWIGTYPE_p_csFog swig_types[416] 
+#define  SWIGTYPE_p_csPtrTiShadowBlockList_t swig_types[417] 
+#define  SWIGTYPE_p_csPtrTiEventOutlet_t swig_types[418] 
+#define  SWIGTYPE_p_csPtrTiShaderPriorityList_t swig_types[419] 
+#define  SWIGTYPE_p_csPixelCoord swig_types[420] 
+#define  SWIGTYPE_p_AllocatorType swig_types[421] 
+#define  SWIGTYPE_p_iCamera swig_types[422] 
+#define  SWIGTYPE_p_iAwsCanvas swig_types[423] 
+#define  SWIGTYPE_p_csParticleFalloffType swig_types[424] 
+#define  SWIGTYPE_p_iSharedVariable swig_types[425] 
+#define  SWIGTYPE_p_csArrayThresholdVariable swig_types[426] 
+#define  SWIGTYPE_p_csShaderVariable swig_types[427] 
+#define  SWIGTYPE_p_p_csShaderVariable swig_types[428] 
+#define  SWIGTYPE_p_iShadowReceiver swig_types[429] 
+#define  SWIGTYPE_p_iFrustumViewUserdata swig_types[430] 
+#define  SWIGTYPE_p_int swig_types[431] 
+#define  SWIGTYPE_p__csMouseCursorID swig_types[432] 
+#define  SWIGTYPE_p_iObjectModel swig_types[433] 
+#define  SWIGTYPE_p_csParticlesData swig_types[434] 
+#define  SWIGTYPE_p_csArrayTcsIntersectingTriangle_csArrayElementHandlerTcsIntersectingTriangle_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[435] 
+#define  SWIGTYPE_p_p_void swig_types[436] 
+#define  SWIGTYPE_p_void swig_types[437] 
+#define  SWIGTYPE_p__csKeyModifiers swig_types[438] 
+#define  SWIGTYPE_p_iMovable swig_types[439] 
+#define  SWIGTYPE_p_csPoly2D swig_types[440] 
+#define  SWIGTYPE_p_csStrKey swig_types[441] 
+#define  SWIGTYPE_p_csSprite2DVertex swig_types[442] 
+#define  SWIGTYPE_p_csHandlerID swig_types[443] 
+#define  SWIGTYPE_p_iNativeWindow swig_types[444] 
+#define  SWIGTYPE_p_csCompressVertex swig_types[445] 
+#define  SWIGTYPE_p_iSndSysStream swig_types[446] 
+#define  SWIGTYPE_p_csEllipsoid swig_types[447] 
+#define  SWIGTYPE_p_iLoaderPlugin swig_types[448] 
+#define  SWIGTYPE_p_iBinaryLoaderPlugin swig_types[449] 
+#define  SWIGTYPE_p_csBSpline swig_types[450] 
+#define  SWIGTYPE_p_csTriangle swig_types[451] 
+#define  SWIGTYPE_p_csSpline swig_types[452] 
+#define  SWIGTYPE_p_csCubicSpline swig_types[453] 
+#define  SWIGTYPE_p_csCatmullRomSpline swig_types[454] 
+#define  SWIGTYPE_p_csIntersectingTriangle swig_types[455] 
+#define  SWIGTYPE_p_iPortalContainer swig_types[456] 
+#define  SWIGTYPE_p_iAwsKeyContainer swig_types[457] 
+#define  SWIGTYPE_p_iAwsParmList swig_types[458] 
+#define  SWIGTYPE_p_iImageIO swig_types[459] 
+#define  SWIGTYPE_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[460] 
+#define  SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[461] 
+#define  SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[462] 
+#define  SWIGTYPE_p_iSprite2DState swig_types[463] 
+#define  SWIGTYPE_p_p_iRenderBuffer swig_types[464] 
+#define  SWIGTYPE_p_iRenderBuffer swig_types[465] 
+#define  SWIGTYPE_p_iSpriteCal3DState swig_types[466] 
+#define  SWIGTYPE_p_iSprite3DState swig_types[467] 
+#define  SWIGTYPE_p_iDataBuffer swig_types[468] 
+#define  SWIGTYPE_p_csKeyEventData swig_types[469] 
+#define  SWIGTYPE_p_csMouseEventData swig_types[470] 
+#define  SWIGTYPE_p_csJoystickEventData swig_types[471] 
+#define  SWIGTYPE_p_csCommandEventData swig_types[472] 
+#define  SWIGTYPE_p_iShaderCompiler swig_types[473] 
+#define  SWIGTYPE_p_iODEHingeJoint swig_types[474] 
+#define  SWIGTYPE_p_iRendererLightmap swig_types[475] 
+#define  SWIGTYPE_p_iSuperLightmap swig_types[476] 
+#define  SWIGTYPE_p_csSphere swig_types[477] 
+#define  SWIGTYPE_p_p_csImageIOFileFormatDescription swig_types[478] 
+#define  SWIGTYPE_p_csImageIOFileFormatDescription swig_types[479] 
+#define  SWIGTYPE_p_FileFormatDescription swig_types[480] 
+#define  SWIGTYPE_p_iAwsComponent swig_types[481] 
+#define  SWIGTYPE_p_iComponent swig_types[482] 
+#define  SWIGTYPE_p_iSpriteAction swig_types[483] 
+#define  SWIGTYPE_p_SndSysFilterLocation swig_types[484] 
+#define  SWIGTYPE_p_iThingFactoryState swig_types[485] 
+#define  SWIGTYPE_p_iSpriteCal3DFactoryState swig_types[486] 
+#define  SWIGTYPE_p_iSprite3DFactoryState swig_types[487] 
+#define  SWIGTYPE_p_iGeneralFactoryState swig_types[488] 
+#define  SWIGTYPE_p_iSprite2DFactoryState swig_types[489] 
+#define  SWIGTYPE_p_iTerrainFactoryState swig_types[490] 
+#define  SWIGTYPE_p_iParticlesFactoryState swig_types[491] 
+#define  SWIGTYPE_p_iMissingLoaderData swig_types[492] 
+#define  SWIGTYPE_p_csPixmap swig_types[493] 
+#define  SWIGTYPE_p_csPoly3D swig_types[494] 
+#define  SWIGTYPE_p_csSimplePixmap swig_types[495] 
+#define  SWIGTYPE_p_int16_t swig_types[496] 
+#define  SWIGTYPE_p_uint16_t swig_types[497] 
+#define  SWIGTYPE_p_iGeneralMeshCommonState swig_types[498] 
+#define  SWIGTYPE_p_csPtrTiGenMeshAnimationControlFactory_t swig_types[499] 
+#define  SWIGTYPE_p_iShaderVarStack swig_types[500] 
+#define  SWIGTYPE_p_csSourceParameters3D swig_types[501] 
+#define  SWIGTYPE_p_iSndSysData swig_types[502] 
+#define  SWIGTYPE_p_iAwsRGBKey__RGB swig_types[503] 
+#define  SWIGTYPE_p_csMatrix2 swig_types[504] 
+#define  SWIGTYPE_p_iSndSysSoftwareOutputFilter swig_types[505] 
+#define  SWIGTYPE_p_csMatrix3 swig_types[506] 
+#define  SWIGTYPE_p_csXRotMatrix3 swig_types[507] 
+#define  SWIGTYPE_p_csYRotMatrix3 swig_types[508] 
+#define  SWIGTYPE_p_csZRotMatrix3 swig_types[509] 
+#define  SWIGTYPE_p_csXScaleMatrix3 swig_types[510] 
+#define  SWIGTYPE_p_csYScaleMatrix3 swig_types[511] 
+#define  SWIGTYPE_p_csZScaleMatrix3 swig_types[512] 
+#define  SWIGTYPE_p_iAws swig_types[513] 
+#define  SWIGTYPE_p_csRenderMeshModes swig_types[514] 
+#define  SWIGTYPE_p_iODEDynamicState swig_types[515] 
+#define  SWIGTYPE_p_int8_t swig_types[516] 
+#define  SWIGTYPE_p_uint8_t swig_types[517] 
+#define  SWIGTYPE_p_iSprite2DUVAnimation swig_types[518] 
+#define  SWIGTYPE_p_csScreenBoxResult swig_types[519] 
+#define  SWIGTYPE_p_csHitBeamResult swig_types[520] 
+#define  SWIGTYPE_p_csSectorHitBeamResult swig_types[521] 
+#define  SWIGTYPE_p_csTraceBeamResult swig_types[522] 
+#define  SWIGTYPE_p_iParticlesPhysics swig_types[523] 
+#define  SWIGTYPE_p_csSquaredDist swig_types[524] 
+#define  SWIGTYPE_p_iShadowCaster swig_types[525] 
+#define  SWIGTYPE_p_iEventPlug swig_types[526] 
+#define  SWIGTYPE_p_iSequence swig_types[527] 
+#define  SWIGTYPE_p_csPath swig_types[528] 
+#define  SWIGTYPE_p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[529] 
+#define  SWIGTYPE_p_csArrayTcsParticlesData_csArrayElementHandlerTcsParticlesData_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[530] 
+#define  SWIGTYPE_p_csPlane2 swig_types[531] 
+#define  SWIGTYPE_p_csPlane3 swig_types[532] 
+#define  SWIGTYPE_p_iEventCord swig_types[533] 
+#define  SWIGTYPE_p_iPortal swig_types[534] 
+#define  SWIGTYPE_p_p_iPortal swig_types[535] 
+static swig_type_info *swig_types[537];
 
 /* -------- TYPES TABLE (END) -------- */
 
@@ -45404,6 +45405,146 @@ static PyObject * csShaderVariable_swigregister(PyObject *, PyObject *args) {
     Py_INCREF(obj);
     return Py_BuildValue((char *)"");
 }
+static PyObject *_wrap_ShaderVarName_name_set(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    CS::ShaderVarName *arg1 = (CS::ShaderVarName *) 0 ;
+    csStringID arg2 ;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:ShaderVarName_name_set",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_CS__ShaderVarName, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    {
+        arg2 = (csStringID)(SWIG_As_unsigned_SS_long(obj1)); 
+        if (SWIG_arg_fail(2)) SWIG_fail;
+    }
+    if (arg1) (arg1)->name = arg2;
+    
+    Py_INCREF(Py_None); resultobj = Py_None;
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_ShaderVarName_name_get(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    CS::ShaderVarName *arg1 = (CS::ShaderVarName *) 0 ;
+    csStringID result;
+    PyObject * obj0 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"O:ShaderVarName_name_get",&obj0)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_CS__ShaderVarName, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    result = (csStringID) ((arg1)->name);
+    
+    {
+        resultobj = SWIG_From_unsigned_SS_long((unsigned long)(result)); 
+    }
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_new_ShaderVarName__SWIG_0(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    CS::ShaderVarName *result;
+    
+    if(!PyArg_ParseTuple(args,(char *)":new_ShaderVarName")) goto fail;
+    result = (CS::ShaderVarName *)new CS::ShaderVarName();
+    
+    resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_CS__ShaderVarName, 1);
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_new_ShaderVarName__SWIG_1(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iStringSet *arg1 = (iStringSet *) 0 ;
+    char *arg2 = (char *) 0 ;
+    CS::ShaderVarName *result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:new_ShaderVarName",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iStringSet, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    if (!SWIG_AsCharPtr(obj1, (char**)&arg2)) {
+        SWIG_arg_fail(2);SWIG_fail;
+    }
+    result = (CS::ShaderVarName *)new CS::ShaderVarName(arg1,(char const *)arg2);
+    
+    resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_CS__ShaderVarName, 1);
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_new_ShaderVarName(PyObject *self, PyObject *args) {
+    int argc;
+    PyObject *argv[3];
+    int ii;
+    
+    argc = PyObject_Length(args);
+    for (ii = 0; (ii < argc) && (ii < 2); ii++) {
+        argv[ii] = PyTuple_GetItem(args,ii);
+    }
+    if (argc == 0) {
+        return _wrap_new_ShaderVarName__SWIG_0(self,args);
+    }
+    if (argc == 2) {
+        int _v;
+        {
+            void *ptr;
+            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iStringSet, 0) == -1) {
+                _v = 0;
+                PyErr_Clear();
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            _v = SWIG_AsCharPtr(argv[1], (char **)(0));
+            if (_v) {
+                return _wrap_new_ShaderVarName__SWIG_1(self,args);
+            }
+        }
+    }
+    
+    PyErr_SetString(PyExc_NotImplementedError,"No matching function for overloaded 'new_ShaderVarName'");
+    return NULL;
+}
+
+
+static PyObject *_wrap_delete_ShaderVarName(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    CS::ShaderVarName *arg1 = (CS::ShaderVarName *) 0 ;
+    PyObject * obj0 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"O:delete_ShaderVarName",&obj0)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_CS__ShaderVarName, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    delete arg1;
+    
+    Py_INCREF(Py_None); resultobj = Py_None;
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject * ShaderVarName_swigregister(PyObject *, PyObject *args) {
+    PyObject *obj;
+    if (!PyArg_ParseTuple(args,(char*)"O", &obj)) return NULL;
+    SWIG_TypeClientData(SWIGTYPE_p_CS__ShaderVarName, obj);
+    Py_INCREF(obj);
+    return Py_BuildValue((char *)"");
+}
 static PyObject *_wrap_csShaderVariableArrayReadOnly_GetSize(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iArrayReadOnly<csShaderVariable * > *arg1 = (iArrayReadOnly<csShaderVariable * > *) 0 ;
@@ -63313,49 +63454,6 @@ static PyObject * iLightIterator_swigregister(PyObject *, PyObject *args) {
     Py_INCREF(obj);
     return Py_BuildValue((char *)"");
 }
-static PyObject *_wrap_csFog_enabled_set(PyObject *, PyObject *args) {
-    PyObject *resultobj;
-    csFog *arg1 = (csFog *) 0 ;
-    bool arg2 ;
-    PyObject * obj0 = 0 ;
-    PyObject * obj1 = 0 ;
-    
-    if(!PyArg_ParseTuple(args,(char *)"OO:csFog_enabled_set",&obj0,&obj1)) goto fail;
-    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_csFog, SWIG_POINTER_EXCEPTION | 0);
-    if (SWIG_arg_fail(1)) SWIG_fail;
-    {
-        arg2 = (bool)(SWIG_As_bool(obj1)); 
-        if (SWIG_arg_fail(2)) SWIG_fail;
-    }
-    if (arg1) (arg1)->enabled = arg2;
-    
-    Py_INCREF(Py_None); resultobj = Py_None;
-    return resultobj;
-    fail:
-    return NULL;
-}
-
-
-static PyObject *_wrap_csFog_enabled_get(PyObject *, PyObject *args) {
-    PyObject *resultobj;
-    csFog *arg1 = (csFog *) 0 ;
-    bool result;
-    PyObject * obj0 = 0 ;
-    
-    if(!PyArg_ParseTuple(args,(char *)"O:csFog_enabled_get",&obj0)) goto fail;
-    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_csFog, SWIG_POINTER_EXCEPTION | 0);
-    if (SWIG_arg_fail(1)) SWIG_fail;
-    result = (bool) ((arg1)->enabled);
-    
-    {
-        resultobj = SWIG_From_bool((bool)(result)); 
-    }
-    return resultobj;
-    fail:
-    return NULL;
-}
-
-
 static PyObject *_wrap_csFog_density_set(PyObject *, PyObject *args) {
     PyObject *resultobj;
     csFog *arg1 = (csFog *) 0 ;
@@ -63399,21 +63497,19 @@ static PyObject *_wrap_csFog_density_get(PyObject *, PyObject *args) {
 }
 
 
-static PyObject *_wrap_csFog_red_set(PyObject *, PyObject *args) {
+static PyObject *_wrap_csFog_color_set(PyObject *, PyObject *args) {
     PyObject *resultobj;
     csFog *arg1 = (csFog *) 0 ;
-    float arg2 ;
+    csColor *arg2 = (csColor *) 0 ;
     PyObject * obj0 = 0 ;
     PyObject * obj1 = 0 ;
     
-    if(!PyArg_ParseTuple(args,(char *)"OO:csFog_red_set",&obj0,&obj1)) goto fail;
+    if(!PyArg_ParseTuple(args,(char *)"OO:csFog_color_set",&obj0,&obj1)) goto fail;
     SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_csFog, SWIG_POINTER_EXCEPTION | 0);
     if (SWIG_arg_fail(1)) SWIG_fail;
-    {
-        arg2 = (float)(SWIG_As_float(obj1)); 
-        if (SWIG_arg_fail(2)) SWIG_fail;
-    }
-    if (arg1) (arg1)->red = arg2;
+    SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_csColor, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(2)) SWIG_fail;
+    if (arg1) (arg1)->color = *arg2;
     
     Py_INCREF(Py_None); resultobj = Py_None;
     return resultobj;
@@ -63422,106 +63518,18 @@ static PyObject *_wrap_csFog_red_set(PyObject *, PyObject *args) {
 }
 
 
-static PyObject *_wrap_csFog_red_get(PyObject *, PyObject *args) {
+static PyObject *_wrap_csFog_color_get(PyObject *, PyObject *args) {
     PyObject *resultobj;
     csFog *arg1 = (csFog *) 0 ;
-    float result;
+    csColor *result;
     PyObject * obj0 = 0 ;
     
-    if(!PyArg_ParseTuple(args,(char *)"O:csFog_red_get",&obj0)) goto fail;
+    if(!PyArg_ParseTuple(args,(char *)"O:csFog_color_get",&obj0)) goto fail;
     SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_csFog, SWIG_POINTER_EXCEPTION | 0);
     if (SWIG_arg_fail(1)) SWIG_fail;
-    result = (float) ((arg1)->red);
+    result = (csColor *)& ((arg1)->color);
     
-    {
-        resultobj = SWIG_From_float((float)(result)); 
-    }
-    return resultobj;
-    fail:
-    return NULL;
-}
-
-
-static PyObject *_wrap_csFog_green_set(PyObject *, PyObject *args) {
-    PyObject *resultobj;
-    csFog *arg1 = (csFog *) 0 ;
-    float arg2 ;
-    PyObject * obj0 = 0 ;
-    PyObject * obj1 = 0 ;
-    
-    if(!PyArg_ParseTuple(args,(char *)"OO:csFog_green_set",&obj0,&obj1)) goto fail;
-    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_csFog, SWIG_POINTER_EXCEPTION | 0);
-    if (SWIG_arg_fail(1)) SWIG_fail;
-    {
-        arg2 = (float)(SWIG_As_float(obj1)); 
-        if (SWIG_arg_fail(2)) SWIG_fail;
-    }
-    if (arg1) (arg1)->green = arg2;
-    
-    Py_INCREF(Py_None); resultobj = Py_None;
-    return resultobj;
-    fail:
-    return NULL;
-}
-
-
-static PyObject *_wrap_csFog_green_get(PyObject *, PyObject *args) {
-    PyObject *resultobj;
-    csFog *arg1 = (csFog *) 0 ;
-    float result;
-    PyObject * obj0 = 0 ;
-    
-    if(!PyArg_ParseTuple(args,(char *)"O:csFog_green_get",&obj0)) goto fail;
-    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_csFog, SWIG_POINTER_EXCEPTION | 0);
-    if (SWIG_arg_fail(1)) SWIG_fail;
-    result = (float) ((arg1)->green);
-    
-    {
-        resultobj = SWIG_From_float((float)(result)); 
-    }
-    return resultobj;
-    fail:
-    return NULL;
-}
-
-
-static PyObject *_wrap_csFog_blue_set(PyObject *, PyObject *args) {
-    PyObject *resultobj;
-    csFog *arg1 = (csFog *) 0 ;
-    float arg2 ;
-    PyObject * obj0 = 0 ;
-    PyObject * obj1 = 0 ;
-    
-    if(!PyArg_ParseTuple(args,(char *)"OO:csFog_blue_set",&obj0,&obj1)) goto fail;
-    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_csFog, SWIG_POINTER_EXCEPTION | 0);
-    if (SWIG_arg_fail(1)) SWIG_fail;
-    {
-        arg2 = (float)(SWIG_As_float(obj1)); 
-        if (SWIG_arg_fail(2)) SWIG_fail;
-    }
-    if (arg1) (arg1)->blue = arg2;
-    
-    Py_INCREF(Py_None); resultobj = Py_None;
-    return resultobj;
-    fail:
-    return NULL;
-}
-
-
-static PyObject *_wrap_csFog_blue_get(PyObject *, PyObject *args) {
-    PyObject *resultobj;
-    csFog *arg1 = (csFog *) 0 ;
-    float result;
-    PyObject * obj0 = 0 ;
-    
-    if(!PyArg_ParseTuple(args,(char *)"O:csFog_blue_get",&obj0)) goto fail;
-    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_csFog, SWIG_POINTER_EXCEPTION | 0);
-    if (SWIG_arg_fail(1)) SWIG_fail;
-    result = (float) ((arg1)->blue);
-    
-    {
-        resultobj = SWIG_From_float((float)(result)); 
-    }
+    resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_csColor, 0);
     return resultobj;
     fail:
     return NULL;
@@ -64495,7 +64503,10 @@ static PyObject *_wrap_iSector_GetFog(PyObject *, PyObject *args) {
     if(!PyArg_ParseTuple(args,(char *)"O:iSector_GetFog",&obj0)) goto fail;
     SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iSector, SWIG_POINTER_EXCEPTION | 0);
     if (SWIG_arg_fail(1)) SWIG_fail;
-    result = (csFog *)((iSector const *)arg1)->GetFog();
+    {
+        csFog const &_result_ref = ((iSector const *)arg1)->GetFog();
+        result = (csFog *) &_result_ref;
+    }
     
     resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_csFog, 0);
     return resultobj;
@@ -64504,7 +64515,7 @@ static PyObject *_wrap_iSector_GetFog(PyObject *, PyObject *args) {
 }
 
 
-static PyObject *_wrap_iSector_SetFog(PyObject *, PyObject *args) {
+static PyObject *_wrap_iSector_SetFog__SWIG_0(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iSector *arg1 = (iSector *) 0 ;
     float arg2 ;
@@ -64533,6 +64544,103 @@ static PyObject *_wrap_iSector_SetFog(PyObject *, PyObject *args) {
     Py_INCREF(Py_None); resultobj = Py_None;
     return resultobj;
     fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iSector_SetFog__SWIG_1(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iSector *arg1 = (iSector *) 0 ;
+    csFog *arg2 = 0 ;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:iSector_SetFog",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iSector, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    {
+        SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_csFog, SWIG_POINTER_EXCEPTION | 0);
+        if (SWIG_arg_fail(2)) SWIG_fail;
+        if (arg2 == NULL) {
+            SWIG_null_ref("csFog");
+        }
+        if (SWIG_arg_fail(2)) SWIG_fail;
+    }
+    (arg1)->SetFog((csFog const &)*arg2);
+    
+    Py_INCREF(Py_None); resultobj = Py_None;
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iSector_SetFog(PyObject *self, PyObject *args) {
+    int argc;
+    PyObject *argv[4];
+    int ii;
+    
+    argc = PyObject_Length(args);
+    for (ii = 0; (ii < argc) && (ii < 3); ii++) {
+        argv[ii] = PyTuple_GetItem(args,ii);
+    }
+    if (argc == 2) {
+        int _v;
+        {
+            void *ptr;
+            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iSector, 0) == -1) {
+                _v = 0;
+                PyErr_Clear();
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *ptr = 0;
+                if (SWIG_ConvertPtr(argv[1], &ptr, SWIGTYPE_p_csFog, 0) == -1) {
+                    _v = 0;
+                    PyErr_Clear();
+                } else {
+                    _v = (ptr != 0);
+                }
+            }
+            if (_v) {
+                return _wrap_iSector_SetFog__SWIG_1(self,args);
+            }
+        }
+    }
+    if (argc == 3) {
+        int _v;
+        {
+            void *ptr;
+            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iSector, 0) == -1) {
+                _v = 0;
+                PyErr_Clear();
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            _v = SWIG_Check_float(argv[1]);
+            if (_v) {
+                {
+                    void *ptr = 0;
+                    if (SWIG_ConvertPtr(argv[2], &ptr, SWIGTYPE_p_csColor, 0) == -1) {
+                        _v = 0;
+                        PyErr_Clear();
+                    } else {
+                        _v = (ptr != 0);
+                    }
+                }
+                if (_v) {
+                    return _wrap_iSector_SetFog__SWIG_0(self,args);
+                }
+            }
+        }
+    }
+    
+    PyErr_SetString(PyExc_NotImplementedError,"No matching function for overloaded 'iSector_SetFog'");
     return NULL;
 }
 
@@ -66010,6 +66118,24 @@ static PyObject *_wrap_iSector_RemoveLightVisibleCallback(PyObject *, PyObject *
     (arg1)->RemoveLightVisibleCallback(arg2);
     
     Py_INCREF(Py_None); resultobj = Py_None;
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iSector_GetSVContext(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iSector *arg1 = (iSector *) 0 ;
+    iShaderVariableContext *result;
+    PyObject * obj0 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"O:iSector_GetSVContext",&obj0)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iSector, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    result = (iShaderVariableContext *)(arg1)->GetSVContext();
+    
+    resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_iShaderVariableContext, 0);
     return resultobj;
     fail:
     return NULL;
@@ -150042,76 +150168,6 @@ static PyObject *_wrap_iMaterial_SetFlatColor(PyObject *, PyObject *args) {
 }
 
 
-static PyObject *_wrap_iMaterial_GetReflection(PyObject *, PyObject *args) {
-    PyObject *resultobj;
-    iMaterial *arg1 = (iMaterial *) 0 ;
-    float *arg2 = 0 ;
-    float *arg3 = 0 ;
-    float *arg4 = 0 ;
-    float temp2 ;
-    int res2 = 0 ;
-    float temp3 ;
-    int res3 = 0 ;
-    float temp4 ;
-    int res4 = 0 ;
-    PyObject * obj0 = 0 ;
-    
-    arg2 = &temp2; res2 = SWIG_NEWOBJ;
-    arg3 = &temp3; res3 = SWIG_NEWOBJ;
-    arg4 = &temp4; res4 = SWIG_NEWOBJ;
-    if(!PyArg_ParseTuple(args,(char *)"O:iMaterial_GetReflection",&obj0)) goto fail;
-    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iMaterial, SWIG_POINTER_EXCEPTION | 0);
-    if (SWIG_arg_fail(1)) SWIG_fail;
-    (arg1)->GetReflection(*arg2,*arg3,*arg4);
-    
-    Py_INCREF(Py_None); resultobj = Py_None;
-    resultobj = t_output_helper(resultobj, ((res2 == SWIG_NEWOBJ) ?
-    SWIG_From_float((*arg2)) : SWIG_NewPointerObj((void*)(arg2), SWIGTYPE_p_float, 0)));
-    resultobj = t_output_helper(resultobj, ((res3 == SWIG_NEWOBJ) ?
-    SWIG_From_float((*arg3)) : SWIG_NewPointerObj((void*)(arg3), SWIGTYPE_p_float, 0)));
-    resultobj = t_output_helper(resultobj, ((res4 == SWIG_NEWOBJ) ?
-    SWIG_From_float((*arg4)) : SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_float, 0)));
-    return resultobj;
-    fail:
-    return NULL;
-}
-
-
-static PyObject *_wrap_iMaterial_SetReflection(PyObject *, PyObject *args) {
-    PyObject *resultobj;
-    iMaterial *arg1 = (iMaterial *) 0 ;
-    float arg2 ;
-    float arg3 ;
-    float arg4 ;
-    PyObject * obj0 = 0 ;
-    PyObject * obj1 = 0 ;
-    PyObject * obj2 = 0 ;
-    PyObject * obj3 = 0 ;
-    
-    if(!PyArg_ParseTuple(args,(char *)"OOOO:iMaterial_SetReflection",&obj0,&obj1,&obj2,&obj3)) goto fail;
-    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iMaterial, SWIG_POINTER_EXCEPTION | 0);
-    if (SWIG_arg_fail(1)) SWIG_fail;
-    {
-        arg2 = (float)(SWIG_As_float(obj1)); 
-        if (SWIG_arg_fail(2)) SWIG_fail;
-    }
-    {
-        arg3 = (float)(SWIG_As_float(obj2)); 
-        if (SWIG_arg_fail(3)) SWIG_fail;
-    }
-    {
-        arg4 = (float)(SWIG_As_float(obj3)); 
-        if (SWIG_arg_fail(4)) SWIG_fail;
-    }
-    (arg1)->SetReflection(arg2,arg3,arg4);
-    
-    Py_INCREF(Py_None); resultobj = Py_None;
-    return resultobj;
-    fail:
-    return NULL;
-}
-
-
 static PyObject *_wrap_delete_iMaterial(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iMaterial *arg1 = (iMaterial *) 0 ;
@@ -157742,18 +157798,44 @@ static PyObject *_wrap_iDynamicsCollisionCallback_Execute(PyObject *, PyObject *
     iDynamicsCollisionCallback *arg1 = (iDynamicsCollisionCallback *) 0 ;
     iRigidBody *arg2 = (iRigidBody *) 0 ;
     iRigidBody *arg3 = (iRigidBody *) 0 ;
+    csVector3 *arg4 = 0 ;
+    csVector3 *arg5 = 0 ;
+    float arg6 ;
     PyObject * obj0 = 0 ;
     PyObject * obj1 = 0 ;
     PyObject * obj2 = 0 ;
+    PyObject * obj3 = 0 ;
+    PyObject * obj4 = 0 ;
+    PyObject * obj5 = 0 ;
     
-    if(!PyArg_ParseTuple(args,(char *)"OOO:iDynamicsCollisionCallback_Execute",&obj0,&obj1,&obj2)) goto fail;
+    if(!PyArg_ParseTuple(args,(char *)"OOOOOO:iDynamicsCollisionCallback_Execute",&obj0,&obj1,&obj2,&obj3,&obj4,&obj5)) goto fail;
     SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iDynamicsCollisionCallback, SWIG_POINTER_EXCEPTION | 0);
     if (SWIG_arg_fail(1)) SWIG_fail;
     SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_iRigidBody, SWIG_POINTER_EXCEPTION | 0);
     if (SWIG_arg_fail(2)) SWIG_fail;
     SWIG_Python_ConvertPtr(obj2, (void **)&arg3, SWIGTYPE_p_iRigidBody, SWIG_POINTER_EXCEPTION | 0);
     if (SWIG_arg_fail(3)) SWIG_fail;
-    (arg1)->Execute(arg2,arg3);
+    {
+        SWIG_Python_ConvertPtr(obj3, (void **)&arg4, SWIGTYPE_p_csVector3, SWIG_POINTER_EXCEPTION | 0);
+        if (SWIG_arg_fail(4)) SWIG_fail;
+        if (arg4 == NULL) {
+            SWIG_null_ref("csVector3");
+        }
+        if (SWIG_arg_fail(4)) SWIG_fail;
+    }
+    {
+        SWIG_Python_ConvertPtr(obj4, (void **)&arg5, SWIGTYPE_p_csVector3, SWIG_POINTER_EXCEPTION | 0);
+        if (SWIG_arg_fail(5)) SWIG_fail;
+        if (arg5 == NULL) {
+            SWIG_null_ref("csVector3");
+        }
+        if (SWIG_arg_fail(5)) SWIG_fail;
+    }
+    {
+        arg6 = (float)(SWIG_As_float(obj5)); 
+        if (SWIG_arg_fail(6)) SWIG_fail;
+    }
+    (arg1)->Execute(arg2,arg3,(csVector3 const &)*arg4,(csVector3 const &)*arg5,arg6);
     
     Py_INCREF(Py_None); resultobj = Py_None;
     return resultobj;
@@ -160056,15 +160138,41 @@ static PyObject *_wrap_iRigidBody_Collision(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iRigidBody *arg1 = (iRigidBody *) 0 ;
     iRigidBody *arg2 = (iRigidBody *) 0 ;
+    csVector3 *arg3 = 0 ;
+    csVector3 *arg4 = 0 ;
+    float arg5 ;
     PyObject * obj0 = 0 ;
     PyObject * obj1 = 0 ;
+    PyObject * obj2 = 0 ;
+    PyObject * obj3 = 0 ;
+    PyObject * obj4 = 0 ;
     
-    if(!PyArg_ParseTuple(args,(char *)"OO:iRigidBody_Collision",&obj0,&obj1)) goto fail;
+    if(!PyArg_ParseTuple(args,(char *)"OOOOO:iRigidBody_Collision",&obj0,&obj1,&obj2,&obj3,&obj4)) goto fail;
     SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iRigidBody, SWIG_POINTER_EXCEPTION | 0);
     if (SWIG_arg_fail(1)) SWIG_fail;
     SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_iRigidBody, SWIG_POINTER_EXCEPTION | 0);
     if (SWIG_arg_fail(2)) SWIG_fail;
-    (arg1)->Collision(arg2);
+    {
+        SWIG_Python_ConvertPtr(obj2, (void **)&arg3, SWIGTYPE_p_csVector3, SWIG_POINTER_EXCEPTION | 0);
+        if (SWIG_arg_fail(3)) SWIG_fail;
+        if (arg3 == NULL) {
+            SWIG_null_ref("csVector3");
+        }
+        if (SWIG_arg_fail(3)) SWIG_fail;
+    }
+    {
+        SWIG_Python_ConvertPtr(obj3, (void **)&arg4, SWIGTYPE_p_csVector3, SWIG_POINTER_EXCEPTION | 0);
+        if (SWIG_arg_fail(4)) SWIG_fail;
+        if (arg4 == NULL) {
+            SWIG_null_ref("csVector3");
+        }
+        if (SWIG_arg_fail(4)) SWIG_fail;
+    }
+    {
+        arg5 = (float)(SWIG_As_float(obj4)); 
+        if (SWIG_arg_fail(5)) SWIG_fail;
+    }
+    (arg1)->Collision(arg2,(csVector3 const &)*arg3,(csVector3 const &)*arg4,arg5);
     
     Py_INCREF(Py_None); resultobj = Py_None;
     return resultobj;
@@ -182039,6 +182147,11 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csShaderVariable_GetArrayElement", _wrap_csShaderVariable_GetArrayElement, METH_VARARGS, NULL},
 	 { (char *)"csShaderVariable_SetArrayElement", _wrap_csShaderVariable_SetArrayElement, METH_VARARGS, NULL},
 	 { (char *)"csShaderVariable_swigregister", csShaderVariable_swigregister, METH_VARARGS, NULL},
+	 { (char *)"ShaderVarName_name_set", _wrap_ShaderVarName_name_set, METH_VARARGS, NULL},
+	 { (char *)"ShaderVarName_name_get", _wrap_ShaderVarName_name_get, METH_VARARGS, NULL},
+	 { (char *)"new_ShaderVarName", _wrap_new_ShaderVarName, METH_VARARGS, NULL},
+	 { (char *)"delete_ShaderVarName", _wrap_delete_ShaderVarName, METH_VARARGS, NULL},
+	 { (char *)"ShaderVarName_swigregister", ShaderVarName_swigregister, METH_VARARGS, NULL},
 	 { (char *)"csShaderVariableArrayReadOnly_GetSize", _wrap_csShaderVariableArrayReadOnly_GetSize, METH_VARARGS, NULL},
 	 { (char *)"csShaderVariableArrayReadOnly_Get", _wrap_csShaderVariableArrayReadOnly_Get, METH_VARARGS, NULL},
 	 { (char *)"csShaderVariableArrayReadOnly_Top", _wrap_csShaderVariableArrayReadOnly_Top, METH_VARARGS, NULL},
@@ -182709,16 +182822,10 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iLightIterator_Reset", _wrap_iLightIterator_Reset, METH_VARARGS, NULL},
 	 { (char *)"delete_iLightIterator", _wrap_delete_iLightIterator, METH_VARARGS, NULL},
 	 { (char *)"iLightIterator_swigregister", iLightIterator_swigregister, METH_VARARGS, NULL},
-	 { (char *)"csFog_enabled_set", _wrap_csFog_enabled_set, METH_VARARGS, NULL},
-	 { (char *)"csFog_enabled_get", _wrap_csFog_enabled_get, METH_VARARGS, NULL},
 	 { (char *)"csFog_density_set", _wrap_csFog_density_set, METH_VARARGS, NULL},
 	 { (char *)"csFog_density_get", _wrap_csFog_density_get, METH_VARARGS, NULL},
-	 { (char *)"csFog_red_set", _wrap_csFog_red_set, METH_VARARGS, NULL},
-	 { (char *)"csFog_red_get", _wrap_csFog_red_get, METH_VARARGS, NULL},
-	 { (char *)"csFog_green_set", _wrap_csFog_green_set, METH_VARARGS, NULL},
-	 { (char *)"csFog_green_get", _wrap_csFog_green_get, METH_VARARGS, NULL},
-	 { (char *)"csFog_blue_set", _wrap_csFog_blue_set, METH_VARARGS, NULL},
-	 { (char *)"csFog_blue_get", _wrap_csFog_blue_get, METH_VARARGS, NULL},
+	 { (char *)"csFog_color_set", _wrap_csFog_color_set, METH_VARARGS, NULL},
+	 { (char *)"csFog_color_get", _wrap_csFog_color_get, METH_VARARGS, NULL},
 	 { (char *)"csFog_start_set", _wrap_csFog_start_set, METH_VARARGS, NULL},
 	 { (char *)"csFog_start_get", _wrap_csFog_start_get, METH_VARARGS, NULL},
 	 { (char *)"csFog_end_set", _wrap_csFog_end_set, METH_VARARGS, NULL},
@@ -182793,6 +182900,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSector_IsLightCullingEnabled", _wrap_iSector_IsLightCullingEnabled, METH_VARARGS, NULL},
 	 { (char *)"iSector_AddLightVisibleCallback", _wrap_iSector_AddLightVisibleCallback, METH_VARARGS, NULL},
 	 { (char *)"iSector_RemoveLightVisibleCallback", _wrap_iSector_RemoveLightVisibleCallback, METH_VARARGS, NULL},
+	 { (char *)"iSector_GetSVContext", _wrap_iSector_GetSVContext, METH_VARARGS, NULL},
 	 { (char *)"delete_iSector", _wrap_delete_iSector, METH_VARARGS, NULL},
 	 { (char *)"iSector_scfGetVersion", _wrap_iSector_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iSector_swigregister", iSector_swigregister, METH_VARARGS, NULL},
@@ -185152,8 +185260,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iMaterial_GetTexture", _wrap_iMaterial_GetTexture, METH_VARARGS, NULL},
 	 { (char *)"iMaterial_GetFlatColor", _wrap_iMaterial_GetFlatColor, METH_VARARGS, NULL},
 	 { (char *)"iMaterial_SetFlatColor", _wrap_iMaterial_SetFlatColor, METH_VARARGS, NULL},
-	 { (char *)"iMaterial_GetReflection", _wrap_iMaterial_GetReflection, METH_VARARGS, NULL},
-	 { (char *)"iMaterial_SetReflection", _wrap_iMaterial_SetReflection, METH_VARARGS, NULL},
 	 { (char *)"delete_iMaterial", _wrap_delete_iMaterial, METH_VARARGS, NULL},
 	 { (char *)"iMaterial_scfGetVersion", _wrap_iMaterial_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iMaterial_swigregister", iMaterial_swigregister, METH_VARARGS, NULL},
@@ -186094,26 +186200,8 @@ static PyMethodDef SwigMethods[] = {
 
 /* -------- TYPE CONVERSION AND EQUIVALENCE RULES (BEGIN) -------- */
 
-static void *_p_csOrthoTransformTo_p_csReversibleTransform(void *x) {
-    return (void *)((csReversibleTransform *)  ((csOrthoTransform *) x));
-}
-static void *_p_csReversibleTransformTo_p_csTransform(void *x) {
-    return (void *)((csTransform *)  ((csReversibleTransform *) x));
-}
-static void *_p_csOrthoTransformTo_p_csTransform(void *x) {
-    return (void *)((csTransform *) (csReversibleTransform *) ((csOrthoTransform *) x));
-}
-static void *_p_p_csOrthoTransformTo_p_p_csReversibleTransform(void *x) {
-    return (void *)((csReversibleTransform **)  ((csOrthoTransform **) x));
-}
-static void *_p_iShaderManagerTo_p_iShaderVariableContext(void *x) {
-    return (void *)((iShaderVariableContext *)  ((iShaderManager *) x));
-}
-static void *_p_iShaderTo_p_iShaderVariableContext(void *x) {
-    return (void *)((iShaderVariableContext *)  ((iShader *) x));
-}
-static void *_p_iMaterialTo_p_iShaderVariableContext(void *x) {
-    return (void *)((iShaderVariableContext *)  ((iMaterial *) x));
+static void *_p__csPyEventHandlerTo_p_iEventHandler(void *x) {
+    return (void *)((iEventHandler *)  ((_csPyEventHandler *) x));
 }
 static void *_p_csStringFastT36_tTo_p_csStringBase(void *x) {
     return (void *)((csStringBase *)  ((csStringFast<36 > *) x));
@@ -186121,1613 +186209,8 @@ static void *_p_csStringFastT36_tTo_p_csStringBase(void *x) {
 static void *_p_csStringTo_p_csStringBase(void *x) {
     return (void *)((csStringBase *) (csStringFast<36 > *) ((csString *) x));
 }
-static void *_p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iArrayReadOnlyTcsSprite2DVertex_t(void *x) {
-    return (void *)((iArrayReadOnly<csSprite2DVertex > *)  ((iArrayChangeElements<csSprite2DVertex > *) x));
-}
-static void *_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iArrayReadOnlyTcsSprite2DVertex_t(void *x) {
-    return (void *)((iArrayReadOnly<csSprite2DVertex > *) (iArrayChangeElements<csSprite2DVertex > *) ((iArrayChangeAll<csSprite2DVertex > *) x));
-}
-static void *_p_iColoredVerticesTo_p_iArrayReadOnlyTcsSprite2DVertex_t(void *x) {
-    return (void *)((iArrayReadOnly<csSprite2DVertex > *) (iArrayChangeElements<csSprite2DVertex > *)(iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *) x));
-}
-static void *_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iArrayChangeElementsTcsSprite2DVertex_t(void *x) {
-    return (void *)((iArrayChangeElements<csSprite2DVertex > *)  ((iArrayChangeAll<csSprite2DVertex > *) x));
-}
-static void *_p_iColoredVerticesTo_p_iArrayChangeElementsTcsSprite2DVertex_t(void *x) {
-    return (void *)((iArrayChangeElements<csSprite2DVertex > *) (iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *) x));
-}
-static void *_p_iColoredVerticesTo_p_iArrayChangeAllTcsSprite2DVertex_t(void *x) {
-    return (void *)((iArrayChangeAll<csSprite2DVertex > *)  ((iColoredVertices *) x));
-}
-static void *_p__csPyEventHandlerTo_p_iEventHandler(void *x) {
-    return (void *)((iEventHandler *)  ((_csPyEventHandler *) x));
-}
-static void *_p_iAwsRectKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsRectKey *) x));
-}
-static void *_p_iAwsConnectionKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsConnectionKey *) x));
-}
-static void *_p_iAwsPointKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsPointKey *) x));
-}
-static void *_p_iAwsIntKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsIntKey *) x));
-}
-static void *_p_iAwsStringKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsStringKey *) x));
-}
-static void *_p_iAwsRGBKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsRGBKey *) x));
-}
-static void *_p_iAwsKeyContainerTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsKeyContainer *) x));
-}
-static void *_p_iAwsComponentNodeTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *) (iAwsKeyContainer *) ((iAwsComponentNode *) x));
-}
-static void *_p_iAwsFloatKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsFloatKey *) x));
-}
-static void *_p_iSndSysSourceSoftware3DTo_p_iSndSysSourceSoftware(void *x) {
-    return (void *)((iSndSysSourceSoftware *)  ((iSndSysSourceSoftware3D *) x));
-}
-static void *_p_iSpriteCal3DSocketTo_p_iSpriteSocket(void *x) {
-    return (void *)((iSpriteSocket *)  ((iSpriteCal3DSocket *) x));
-}
-static void *_p_iODEUniversalJointTo_p_iODEGeneralJointState(void *x) {
-    return (void *)((iODEGeneralJointState *)  ((iODEUniversalJoint *) x));
-}
-static void *_p_iODEHingeJointTo_p_iODEGeneralJointState(void *x) {
-    return (void *)((iODEGeneralJointState *)  ((iODEHingeJoint *) x));
-}
-static void *_p_iODESliderJointTo_p_iODEGeneralJointState(void *x) {
-    return (void *)((iODEGeneralJointState *)  ((iODESliderJoint *) x));
-}
-static void *_p_iODEAMotorJointTo_p_iODEGeneralJointState(void *x) {
-    return (void *)((iODEGeneralJointState *)  ((iODEAMotorJoint *) x));
-}
-static void *_p_iODEHinge2JointTo_p_iODEGeneralJointState(void *x) {
-    return (void *)((iODEGeneralJointState *)  ((iODEHinge2Joint *) x));
-}
-static void *_p_csArrayCapacityDefaultTo_p_csArrayCapacityLinearTcsArrayThresholdVariable_t(void *x) {
-    return (void *)((csArrayCapacityLinear<csArrayThresholdVariable > *)  ((csArrayCapacityDefault *) x));
-}
 static void *_p_csShaderVariableTo_p_csRefCount(void *x) {
     return (void *)((csRefCount *)  ((csShaderVariable *) x));
-}
-static void *_p_csStringTo_p_csStringFastT36_t(void *x) {
-    return (void *)((csStringFast<36 > *)  ((csString *) x));
-}
-static void *_p_iConfigManagerTo_p_iConfigFile(void *x) {
-    return (void *)((iConfigFile *)  ((iConfigManager *) x));
-}
-static void *_p_csColor4To_p_csColor(void *x) {
-    return (void *)((csColor *)  ((csColor4 *) x));
-}
-static void *_p_csPathTo_p_scfImplementation1TcsPath_iPath_t(void *x) {
-    return (void *)((scfImplementation1<csPath,iPath > *)  ((csPath *) x));
-}
-static void *_p_iParticlesObjectStateTo_p_iParticlesStateBase(void *x) {
-    return (void *)((iParticlesStateBase *)  ((iParticlesObjectState *) x));
-}
-static void *_p_iParticlesFactoryStateTo_p_iParticlesStateBase(void *x) {
-    return (void *)((iParticlesStateBase *)  ((iParticlesFactoryState *) x));
-}
-static void *_p_iAwsComponentTo_p_iAwsSource(void *x) {
-    return (void *)((iAwsSource *)  ((iAwsComponent *) x));
-}
-static void *_p_iSndSysSourceSoftware3DTo_p_iSndSysSource(void *x) {
-    return (void *)((iSndSysSource *) (iSndSysSourceSoftware *) ((iSndSysSourceSoftware3D *) x));
-}
-static void *_p_iSndSysSourceSoftwareTo_p_iSndSysSource(void *x) {
-    return (void *)((iSndSysSource *)  ((iSndSysSourceSoftware *) x));
-}
-static void *_p_iShaderVarStackTo_p_iArrayReadOnlyTcsShaderVariable_p_t(void *x) {
-    return (void *)((iArrayReadOnly<csShaderVariable * > *) (iArrayChangeElements<csShaderVariable * > *)(iArrayChangeAll<csShaderVariable * > *) ((iShaderVarStack *) x));
-}
-static void *_p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_iArrayReadOnlyTcsShaderVariable_p_t(void *x) {
-    return (void *)((iArrayReadOnly<csShaderVariable * > *)  ((iArrayChangeElements<csShaderVariable * > *) x));
-}
-static void *_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iArrayReadOnlyTcsShaderVariable_p_t(void *x) {
-    return (void *)((iArrayReadOnly<csShaderVariable * > *) (iArrayChangeElements<csShaderVariable * > *) ((iArrayChangeAll<csShaderVariable * > *) x));
-}
-static void *_p_iShaderVarStackTo_p_iArrayChangeElementsTcsShaderVariable_p_t(void *x) {
-    return (void *)((iArrayChangeElements<csShaderVariable * > *) (iArrayChangeAll<csShaderVariable * > *) ((iShaderVarStack *) x));
-}
-static void *_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iArrayChangeElementsTcsShaderVariable_p_t(void *x) {
-    return (void *)((iArrayChangeElements<csShaderVariable * > *)  ((iArrayChangeAll<csShaderVariable * > *) x));
-}
-static void *_p_iShaderVarStackTo_p_iArrayChangeAllTcsShaderVariable_p_t(void *x) {
-    return (void *)((iArrayChangeAll<csShaderVariable * > *)  ((iShaderVarStack *) x));
-}
-static void *_p_csArrayCapacityDefaultTo_p_csArrayThresholdVariable(void *x) {
-    return (void *)((csArrayThresholdVariable *) (csArrayCapacityLinear<csArrayThresholdVariable > *) ((csArrayCapacityDefault *) x));
-}
-static void *_p_csArrayCapacityLinearTcsArrayThresholdVariable_tTo_p_csArrayThresholdVariable(void *x) {
-    return (void *)((csArrayThresholdVariable *)  ((csArrayCapacityLinear<csArrayThresholdVariable > *) x));
-}
-static void *_p_iLightingProcessInfoTo_p_iFrustumViewUserdata(void *x) {
-    return (void *)((iFrustumViewUserdata *)  ((iLightingProcessInfo *) x));
-}
-static void *_p_csCatmullRomSplineTo_p_csBSpline(void *x) {
-    return (void *)((csBSpline *)  ((csCatmullRomSpline *) x));
-}
-static void *_p_csBSplineTo_p_csSpline(void *x) {
-    return (void *)((csSpline *)  ((csBSpline *) x));
-}
-static void *_p_csCubicSplineTo_p_csSpline(void *x) {
-    return (void *)((csSpline *)  ((csCubicSpline *) x));
-}
-static void *_p_csCatmullRomSplineTo_p_csSpline(void *x) {
-    return (void *)((csSpline *) (csBSpline *) ((csCatmullRomSpline *) x));
-}
-static void *_p_iAwsComponentNodeTo_p_iAwsKeyContainer(void *x) {
-    return (void *)((iAwsKeyContainer *)  ((iAwsComponentNode *) x));
-}
-static void *_p_f_p_iBase__p_iAwsRGBKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsRGBKey *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEventTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEvent *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iRendererLightmapTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iRendererLightmap *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSuperLightmapTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSuperLightmap *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iConsoleOutputTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iConsoleOutput *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iParticlesObjectStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iParticlesStateBase *) ((iParticlesObjectState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iTerrainObjectStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iTerrainObjectState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iClipper2DTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iClipper2D *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDebugHelperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDebugHelper *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEDynamicStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iODEDynamicState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMaterialEngineTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMaterialEngine *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDocumentAttributeTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDocumentAttribute *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iImageIOTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iImageIO *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEHingeJointTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODEHingeJoint *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLoaderStatusTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLoaderStatus *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iImageTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iImage *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEBallJointTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iODEBallJoint *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iTextureHandleTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iTextureHandle *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iGeneralMeshStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iGeneralMeshCommonState *) ((iGeneralMeshState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDynamicsTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDynamics *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iParameterESMTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iParameterESM *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysSoftwareOutputFilterTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareOutputFilter *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsIntKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsIntKey *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSaverTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSaver *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEDynamicSystemStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iODEDynamicSystemState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshList *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEventPlugTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEventPlug *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEJointStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iODEJointState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEGeneralJointStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iODEGeneralJointState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysWrapperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysWrapper *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iTextureWrapperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iTextureWrapper *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMaterialWrapperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMaterialWrapper *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshWrapperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshWrapper *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshFactoryWrapperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshFactoryWrapper *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iStringTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iString *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSequenceWrapperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSequenceWrapper *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEngineTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEngine *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iConsoleWatcherTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iConsoleWatcher *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMaterialTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iShaderVariableContext *) ((iMaterial *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSimpleFormerStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSimpleFormerState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSprite2DUVAnimationTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSprite2DUVAnimation *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iPolygonMeshTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPolygonMesh *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iParticlesFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iParticlesStateBase *) ((iParticlesFactoryState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iTerrainFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iTerrainFactoryState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iThingFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iThingFactoryState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSpriteCal3DFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSpriteCal3DFactoryState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSprite3DFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSprite3DFactoryState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSprite2DFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSprite2DFactoryState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iGeneralFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iGeneralMeshCommonState *) ((iGeneralFactoryState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSCFTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSCF *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDocumentTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDocument *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iGraphics2DTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iGraphics2D *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iShaderPriorityListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iShaderPriorityList *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysSourceSoftware3DTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iSndSysSource *)(iSndSysSourceSoftware *) ((iSndSysSourceSoftware3D *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshObjectTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshObject *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDataBufferTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDataBuffer *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iScriptObjectTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iScriptObject *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSequenceTimedOperationTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSequenceTimedOperation *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iFontServerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iFontServer *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_scfImplementation1TcsPath_iPath_tTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iPath *) ((scfImplementation1<csPath,iPath > *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iStringArrayTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iStringArray *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iReporterTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iReporter *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iPathTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPath *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEventAttributeIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEventAttributeIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iObjectRegistryIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iObjectRegistryIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iObjectIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iObjectIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iVisibilityObjectIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iVisibilityObjectIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLightIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLightIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSectorIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSectorIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshWrapperIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshWrapperIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iPluginIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPluginIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iConfigIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iConfigIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDocumentAttributeIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDocumentAttributeIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDocumentNodeIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDocumentNodeIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iReporterIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iReporterIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMapNodeTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMapNode *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iGenMeshAnimationControlTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iGenMeshAnimationControl *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iObjectRegistryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iObjectRegistry *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEventNameRegistryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEventNameRegistry *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iObjectNameChangeListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iObjectNameChangeListener *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysListener *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iVisibilityCullerListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iVisibilityCullerListener *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iObjectModelListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iObjectModelListener *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iCameraSectorListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iCameraSectorListener *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMovableListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMovableListener *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDocumentSystemTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDocumentSystem *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iReporterListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iReporterListener *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iStandardReporterListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iStandardReporterListener *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysRendererSoftwareTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysRendererSoftware *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysSourceSoftwareTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iSndSysSource *) ((iSndSysSourceSoftware *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSprite2DUVAnimationFrameTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSprite2DUVAnimationFrame *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iTerraFormerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iTerraFormer *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSectorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSector *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSequenceTriggerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSequenceTrigger *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iPortalContainerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPortalContainer *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsKeyContainerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsKeyContainer *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODESliderJointTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODESliderJoint *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEAMotorJointTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODEAMotorJoint *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEHinge2JointTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODEHinge2Joint *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iRegionListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iRegionList *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iCameraPositionListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iCameraPositionList *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSpriteActionTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSpriteAction *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLightListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLightList *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysRendererCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysRendererCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysStreamCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysStreamCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iParticlesColorCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iParticlesColorCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshObjectDrawCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshObjectDrawCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iPortalCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPortalCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLightCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLightCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSectorCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSectorCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSectorMeshCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSectorMeshCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLightVisibleCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLightVisibleCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEngineFrameCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEngineFrameCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEngineSectorCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEngineSectorCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iTextureCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iTextureCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshDrawCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshDrawCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iObjectTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iObject *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iVisibilityObjectTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iVisibilityObject *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iOffscreenCanvasCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iOffscreenCanvasCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDynamicsMoveCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDynamicsMoveCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDynamicsCollisionCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDynamicsCollisionCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDynamicsColliderCollisionCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDynamicsColliderCollisionCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEFrameUpdateCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iODEFrameUpdateCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iCameraTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iCamera *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iCommandLineParserTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iCommandLineParser *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshFactoryListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshFactoryList *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iVirtualClockTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iVirtualClock *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshObjectTypeTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshObjectType *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iGraphics3DTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iGraphics3D *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMovieRecorderTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMovieRecorder *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSprite2DStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iSprite2DFactoryState *) ((iSprite2DState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iThingEnvironmentTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iThingEnvironment *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMovableTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMovable *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSectorListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSectorList *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iShaderVariableContextTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iShaderVariableContext *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysSoftwareFilter3DTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareFilter3D *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iCollideSystemTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iCollideSystem *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDynamicSystemTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDynamicSystem *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_csPathTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iPath *)(scfImplementation1<csPath,iPath > *) ((csPath *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iShaderCompilerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iShaderCompiler *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iParticlesPhysicsTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iParticlesPhysics *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLightingProcessDataTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLightingProcessData *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iCameraPositionTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iCameraPosition *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iBinaryLoaderPluginTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iBinaryLoaderPlugin *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLoaderPluginTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLoaderPlugin *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iHaloTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iHalo *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSpriteCal3DSocketTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iSpriteSocket *) ((iSpriteCal3DSocket *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysStreamTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysStream *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iVisibilityCullerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iVisibilityCuller *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iGeneralMeshCommonStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iGeneralMeshCommonState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iConfigFileTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iConfigFile *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEventQueueTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEventQueue *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iRigidBodyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iRigidBody *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEventOutletTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEventOutlet *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsComponentNodeTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *)(iAwsKeyContainer *) ((iAwsComponentNode *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDocumentNodeTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDocumentNode *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSpriteCal3DStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSpriteCal3DState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSprite3DStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSprite3DState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iKeyboardDriverTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iKeyboardDriver *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iBodyGroupTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iBodyGroup *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iFrustumViewTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iFrustumView *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAnimTimeUpdateHandlerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAnimTimeUpdateHandler *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEventHandlerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEventHandler *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p__csPyEventHandlerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iEventHandler *) ((_csPyEventHandler *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iPortalTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPortal *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAws *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEngineSequenceParametersTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEngineSequenceParameters *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsKey *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *) ((iArrayChangeAll<csSprite2DVertex > *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csSprite2DVertex > *) ((iArrayChangeElements<csSprite2DVertex > *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iArrayReadOnly<csSprite2DVertex > *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iGenMeshAnimationControlTypeTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iGenMeshAnimationControlType *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iFileTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iFile *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iKeyComposerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iKeyComposer *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMaterialListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMaterialList *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsRectKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsRectKey *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLightingProcessInfoTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iFrustumViewUserdata *) ((iLightingProcessInfo *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSpriteSocketTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSpriteSocket *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysRendererTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysRenderer *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iComponentTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iComponent *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsComponentTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsSource *) ((iAwsComponent *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsStringKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsStringKey *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysSourceTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysSource *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsSourceTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsSource *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iVFSTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iVFS *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysSoftwareDriverTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareDriver *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshObjectFactoryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshObjectFactory *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iGenMeshAnimationControlFactoryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iGenMeshAnimationControlFactory *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsConnectionNodeFactoryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsConnectionNodeFactory *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsKeyFactoryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsKeyFactory *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsComponentFactoryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsComponentFactory *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iFactoryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iFactory *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMouseDriverTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMouseDriver *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iJoystickDriverTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iJoystickDriver *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysLoaderTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysLoader *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLoaderTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLoader *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iFrustumViewUserdataTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iFrustumViewUserdata *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsSinkTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsSink *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iShaderTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iShaderVariableContext *) ((iShader *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iTextureListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iTextureList *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iNativeWindowTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iNativeWindow *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSpriteFrameTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSpriteFrame *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iFontDeleteNotifyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iFontDeleteNotify *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iThingStateTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iThingState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsFloatKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsFloatKey *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iJointTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iJoint *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iShaderVariableAccessorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iShaderVariableAccessor *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iFontTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iFont *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iTerraSamplerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iTerraSampler *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iArrayReadOnly<csShaderVariable * > *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csShaderVariable * > *) ((iArrayChangeElements<csShaderVariable * > *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csShaderVariable * > *)(iArrayChangeElements<csShaderVariable * > *) ((iArrayChangeAll<csShaderVariable * > *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsSlotTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsSlot *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSceneNodeTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSceneNode *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLightTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLight *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iShaderVarStackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csShaderVariable * > *)(iArrayChangeElements<csShaderVariable * > *)(iArrayChangeAll<csShaderVariable * > *) ((iShaderVarStack *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iViewTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iView *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iGeneralMeshSubMeshTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iGeneralMeshSubMesh *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iColliderTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iCollider *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iDynamicsSystemColliderTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDynamicsSystemCollider *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iODEUniversalJointTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODEUniversalJoint *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iPolygonHandleTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPolygonHandle *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iObjectModelTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iObjectModel *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsConnectionKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsConnectionKey *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMissingLoaderDataTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMissingLoaderData *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iRegionTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iRegion *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iStringSetTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iStringSet *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iColoredVerticesTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *)(iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iCacheManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iCacheManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsLayoutManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsLayoutManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsSinkManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsSinkManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsPrefManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsPrefManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iParticlesStateBaseTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iParticlesStateBase *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iPluginManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPluginManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iConfigManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iConfigFile *) ((iConfigManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iNativeWindowManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iNativeWindowManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iShaderManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iShaderVariableContext *) ((iShaderManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iTextureManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iTextureManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEngineSequenceManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEngineSequenceManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsPointKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsPointKey *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iScriptTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iScript *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysDataTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysData *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iEventCordTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iEventCord *(*)(iBase *)) x));
-}
-static void *_p_iAwsRGBKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsRGBKey *) x));
-}
-static void *_p_iEventTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEvent *) x));
-}
-static void *_p_iRendererLightmapTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iRendererLightmap *) x));
-}
-static void *_p_iSuperLightmapTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSuperLightmap *) x));
-}
-static void *_p_iConsoleOutputTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iConsoleOutput *) x));
-}
-static void *_p_iParticlesObjectStateTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iParticlesStateBase *) ((iParticlesObjectState *) x));
-}
-static void *_p_iTerrainObjectStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iTerrainObjectState *) x));
-}
-static void *_p_iClipper2DTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iClipper2D *) x));
-}
-static void *_p_iDebugHelperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDebugHelper *) x));
-}
-static void *_p_iODEDynamicStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iODEDynamicState *) x));
-}
-static void *_p_iMaterialEngineTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMaterialEngine *) x));
-}
-static void *_p_iDocumentAttributeTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDocumentAttribute *) x));
-}
-static void *_p_iImageIOTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iImageIO *) x));
-}
-static void *_p_iODEHingeJointTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iODEGeneralJointState *) ((iODEHingeJoint *) x));
-}
-static void *_p_iLoaderStatusTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLoaderStatus *) x));
-}
-static void *_p_iImageTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iImage *) x));
-}
-static void *_p_iODEBallJointTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iODEBallJoint *) x));
-}
-static void *_p_iTextureHandleTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iTextureHandle *) x));
-}
-static void *_p_iGeneralMeshStateTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iGeneralMeshCommonState *) ((iGeneralMeshState *) x));
-}
-static void *_p_iDynamicsTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDynamics *) x));
-}
-static void *_p_iParameterESMTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iParameterESM *) x));
-}
-static void *_p_iSndSysSoftwareOutputFilterTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysSoftwareOutputFilter *) x));
-}
-static void *_p_iAwsIntKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsIntKey *) x));
-}
-static void *_p_iSaverTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSaver *) x));
-}
-static void *_p_iODEDynamicSystemStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iODEDynamicSystemState *) x));
-}
-static void *_p_iMeshListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshList *) x));
-}
-static void *_p_iEventPlugTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEventPlug *) x));
-}
-static void *_p_iODEJointStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iODEJointState *) x));
-}
-static void *_p_iODEGeneralJointStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iODEGeneralJointState *) x));
-}
-static void *_p_iSndSysWrapperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysWrapper *) x));
-}
-static void *_p_iTextureWrapperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iTextureWrapper *) x));
-}
-static void *_p_iMaterialWrapperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMaterialWrapper *) x));
-}
-static void *_p_iMeshWrapperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshWrapper *) x));
-}
-static void *_p_iMeshFactoryWrapperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshFactoryWrapper *) x));
-}
-static void *_p_iStringTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iString *) x));
-}
-static void *_p_iSequenceWrapperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSequenceWrapper *) x));
-}
-static void *_p_iEngineTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEngine *) x));
-}
-static void *_p_iConsoleWatcherTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iConsoleWatcher *) x));
-}
-static void *_p_iMaterialTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iShaderVariableContext *) ((iMaterial *) x));
-}
-static void *_p_iSimpleFormerStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSimpleFormerState *) x));
-}
-static void *_p_iSprite2DUVAnimationTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSprite2DUVAnimation *) x));
-}
-static void *_p_iPolygonMeshTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPolygonMesh *) x));
-}
-static void *_p_iParticlesFactoryStateTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iParticlesStateBase *) ((iParticlesFactoryState *) x));
-}
-static void *_p_iTerrainFactoryStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iTerrainFactoryState *) x));
-}
-static void *_p_iThingFactoryStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iThingFactoryState *) x));
-}
-static void *_p_iSpriteCal3DFactoryStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSpriteCal3DFactoryState *) x));
-}
-static void *_p_iSprite3DFactoryStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSprite3DFactoryState *) x));
-}
-static void *_p_iSprite2DFactoryStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSprite2DFactoryState *) x));
-}
-static void *_p_iGeneralFactoryStateTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iGeneralMeshCommonState *) ((iGeneralFactoryState *) x));
-}
-static void *_p_iSCFTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSCF *) x));
-}
-static void *_p_iDocumentTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDocument *) x));
-}
-static void *_p_iGraphics2DTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iGraphics2D *) x));
-}
-static void *_p_iShaderPriorityListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iShaderPriorityList *) x));
-}
-static void *_p_iSndSysSourceSoftware3DTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iSndSysSource *)(iSndSysSourceSoftware *) ((iSndSysSourceSoftware3D *) x));
-}
-static void *_p_iMeshObjectTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshObject *) x));
-}
-static void *_p_iDataBufferTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDataBuffer *) x));
-}
-static void *_p_iScriptObjectTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iScriptObject *) x));
-}
-static void *_p_iSequenceTimedOperationTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSequenceTimedOperation *) x));
-}
-static void *_p_iFontServerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iFontServer *) x));
-}
-static void *_p_scfImplementation1TcsPath_iPath_tTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iPath *) ((scfImplementation1<csPath,iPath > *) x));
-}
-static void *_p_iStringArrayTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iStringArray *) x));
-}
-static void *_p_iReporterTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iReporter *) x));
-}
-static void *_p_iPathTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPath *) x));
-}
-static void *_p_iEventAttributeIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEventAttributeIterator *) x));
-}
-static void *_p_iObjectRegistryIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iObjectRegistryIterator *) x));
-}
-static void *_p_iObjectIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iObjectIterator *) x));
-}
-static void *_p_iVisibilityObjectIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iVisibilityObjectIterator *) x));
-}
-static void *_p_iLightIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLightIterator *) x));
-}
-static void *_p_iSectorIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSectorIterator *) x));
-}
-static void *_p_iMeshWrapperIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshWrapperIterator *) x));
-}
-static void *_p_iPluginIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPluginIterator *) x));
-}
-static void *_p_iConfigIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iConfigIterator *) x));
-}
-static void *_p_iDocumentAttributeIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDocumentAttributeIterator *) x));
-}
-static void *_p_iDocumentNodeIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDocumentNodeIterator *) x));
-}
-static void *_p_iReporterIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iReporterIterator *) x));
-}
-static void *_p_iMapNodeTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMapNode *) x));
-}
-static void *_p_iGenMeshAnimationControlTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iGenMeshAnimationControl *) x));
-}
-static void *_p_iObjectRegistryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iObjectRegistry *) x));
-}
-static void *_p_iEventNameRegistryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEventNameRegistry *) x));
-}
-static void *_p_iObjectNameChangeListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iObjectNameChangeListener *) x));
-}
-static void *_p_iSndSysListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysListener *) x));
-}
-static void *_p_iVisibilityCullerListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iVisibilityCullerListener *) x));
-}
-static void *_p_iObjectModelListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iObjectModelListener *) x));
-}
-static void *_p_iCameraSectorListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iCameraSectorListener *) x));
-}
-static void *_p_iMovableListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMovableListener *) x));
-}
-static void *_p_iDocumentSystemTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDocumentSystem *) x));
-}
-static void *_p_iReporterListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iReporterListener *) x));
-}
-static void *_p_iStandardReporterListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iStandardReporterListener *) x));
-}
-static void *_p_iSndSysRendererSoftwareTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysRendererSoftware *) x));
-}
-static void *_p_iSndSysSourceSoftwareTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iSndSysSource *) ((iSndSysSourceSoftware *) x));
-}
-static void *_p_iSprite2DUVAnimationFrameTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSprite2DUVAnimationFrame *) x));
-}
-static void *_p_iTerraFormerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iTerraFormer *) x));
-}
-static void *_p_iSectorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSector *) x));
-}
-static void *_p_iSequenceTriggerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSequenceTrigger *) x));
-}
-static void *_p_iPortalContainerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPortalContainer *) x));
-}
-static void *_p_iAwsKeyContainerTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsKeyContainer *) x));
-}
-static void *_p_iODESliderJointTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iODEGeneralJointState *) ((iODESliderJoint *) x));
-}
-static void *_p_iODEAMotorJointTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iODEGeneralJointState *) ((iODEAMotorJoint *) x));
-}
-static void *_p_iODEHinge2JointTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iODEGeneralJointState *) ((iODEHinge2Joint *) x));
-}
-static void *_p_iRegionListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iRegionList *) x));
-}
-static void *_p_iCameraPositionListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iCameraPositionList *) x));
-}
-static void *_p_iSpriteActionTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSpriteAction *) x));
-}
-static void *_p_iLightListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLightList *) x));
-}
-static void *_p_iSndSysRendererCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysRendererCallback *) x));
-}
-static void *_p_iSndSysStreamCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysStreamCallback *) x));
-}
-static void *_p_iParticlesColorCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iParticlesColorCallback *) x));
-}
-static void *_p_iMeshObjectDrawCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshObjectDrawCallback *) x));
-}
-static void *_p_iPortalCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPortalCallback *) x));
-}
-static void *_p_iLightCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLightCallback *) x));
-}
-static void *_p_iSectorCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSectorCallback *) x));
-}
-static void *_p_iSectorMeshCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSectorMeshCallback *) x));
-}
-static void *_p_iLightVisibleCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLightVisibleCallback *) x));
-}
-static void *_p_iEngineFrameCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEngineFrameCallback *) x));
-}
-static void *_p_iEngineSectorCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEngineSectorCallback *) x));
-}
-static void *_p_iTextureCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iTextureCallback *) x));
-}
-static void *_p_iMeshDrawCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshDrawCallback *) x));
-}
-static void *_p_iObjectTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iObject *) x));
-}
-static void *_p_iVisibilityObjectTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iVisibilityObject *) x));
-}
-static void *_p_iOffscreenCanvasCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iOffscreenCanvasCallback *) x));
-}
-static void *_p_iDynamicsMoveCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDynamicsMoveCallback *) x));
-}
-static void *_p_iDynamicsCollisionCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDynamicsCollisionCallback *) x));
-}
-static void *_p_iDynamicsColliderCollisionCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDynamicsColliderCollisionCallback *) x));
-}
-static void *_p_iODEFrameUpdateCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iODEFrameUpdateCallback *) x));
-}
-static void *_p_iCameraTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iCamera *) x));
-}
-static void *_p_iCommandLineParserTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iCommandLineParser *) x));
-}
-static void *_p_iMeshFactoryListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshFactoryList *) x));
-}
-static void *_p_iVirtualClockTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iVirtualClock *) x));
-}
-static void *_p_iMeshObjectTypeTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshObjectType *) x));
-}
-static void *_p_iGraphics3DTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iGraphics3D *) x));
-}
-static void *_p_iMovieRecorderTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMovieRecorder *) x));
-}
-static void *_p_iSprite2DStateTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iSprite2DFactoryState *) ((iSprite2DState *) x));
-}
-static void *_p_iThingEnvironmentTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iThingEnvironment *) x));
-}
-static void *_p_iMovableTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMovable *) x));
-}
-static void *_p_iSectorListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSectorList *) x));
-}
-static void *_p_iShaderVariableContextTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iShaderVariableContext *) x));
-}
-static void *_p_iSndSysSoftwareFilter3DTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysSoftwareFilter3D *) x));
-}
-static void *_p_iCollideSystemTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iCollideSystem *) x));
-}
-static void *_p_iDynamicSystemTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDynamicSystem *) x));
-}
-static void *_p_csPathTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iPath *)(scfImplementation1<csPath,iPath > *) ((csPath *) x));
-}
-static void *_p_iShaderCompilerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iShaderCompiler *) x));
-}
-static void *_p_iParticlesPhysicsTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iParticlesPhysics *) x));
-}
-static void *_p_iLightingProcessDataTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLightingProcessData *) x));
-}
-static void *_p_iCameraPositionTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iCameraPosition *) x));
-}
-static void *_p_iBinaryLoaderPluginTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iBinaryLoaderPlugin *) x));
-}
-static void *_p_iLoaderPluginTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLoaderPlugin *) x));
-}
-static void *_p_iHaloTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iHalo *) x));
-}
-static void *_p_iSpriteCal3DSocketTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iSpriteSocket *) ((iSpriteCal3DSocket *) x));
-}
-static void *_p_iSndSysStreamTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysStream *) x));
-}
-static void *_p_iVisibilityCullerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iVisibilityCuller *) x));
-}
-static void *_p_iGeneralMeshCommonStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iGeneralMeshCommonState *) x));
-}
-static void *_p_iConfigFileTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iConfigFile *) x));
-}
-static void *_p_iEventQueueTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEventQueue *) x));
-}
-static void *_p_iRigidBodyTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iRigidBody *) x));
-}
-static void *_p_iEventOutletTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEventOutlet *) x));
-}
-static void *_p_iAwsComponentNodeTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *)(iAwsKeyContainer *) ((iAwsComponentNode *) x));
-}
-static void *_p_iDocumentNodeTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDocumentNode *) x));
-}
-static void *_p_iSpriteCal3DStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSpriteCal3DState *) x));
-}
-static void *_p_iSprite3DStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSprite3DState *) x));
-}
-static void *_p_iKeyboardDriverTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iKeyboardDriver *) x));
-}
-static void *_p_iBodyGroupTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iBodyGroup *) x));
-}
-static void *_p_iFrustumViewTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iFrustumView *) x));
-}
-static void *_p_iAnimTimeUpdateHandlerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAnimTimeUpdateHandler *) x));
-}
-static void *_p_iEventHandlerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEventHandler *) x));
-}
-static void *_p__csPyEventHandlerTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iEventHandler *) ((_csPyEventHandler *) x));
-}
-static void *_p_iPortalTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPortal *) x));
-}
-static void *_p_iAwsTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAws *) x));
-}
-static void *_p_iEngineSequenceParametersTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEngineSequenceParameters *) x));
-}
-static void *_p_iAwsKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsKey *) x));
-}
-static void *_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *) ((iArrayChangeAll<csSprite2DVertex > *) x));
-}
-static void *_p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iArrayReadOnly<csSprite2DVertex > *) ((iArrayChangeElements<csSprite2DVertex > *) x));
-}
-static void *_p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iArrayReadOnly<csSprite2DVertex > *) x));
-}
-static void *_p_iGenMeshAnimationControlTypeTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iGenMeshAnimationControlType *) x));
-}
-static void *_p_iFileTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iFile *) x));
-}
-static void *_p_iKeyComposerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iKeyComposer *) x));
-}
-static void *_p_iMaterialListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMaterialList *) x));
-}
-static void *_p_iAwsRectKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsRectKey *) x));
-}
-static void *_p_iLightingProcessInfoTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iFrustumViewUserdata *) ((iLightingProcessInfo *) x));
-}
-static void *_p_iSpriteSocketTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSpriteSocket *) x));
-}
-static void *_p_iSndSysRendererTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysRenderer *) x));
-}
-static void *_p_iComponentTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iComponent *) x));
-}
-static void *_p_iAwsComponentTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsSource *) ((iAwsComponent *) x));
-}
-static void *_p_iAwsStringKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsStringKey *) x));
-}
-static void *_p_iSndSysSourceTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysSource *) x));
-}
-static void *_p_iAwsSourceTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsSource *) x));
-}
-static void *_p_iVFSTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iVFS *) x));
-}
-static void *_p_iSndSysSoftwareDriverTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysSoftwareDriver *) x));
-}
-static void *_p_iMeshObjectFactoryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshObjectFactory *) x));
-}
-static void *_p_iGenMeshAnimationControlFactoryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iGenMeshAnimationControlFactory *) x));
-}
-static void *_p_iAwsConnectionNodeFactoryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsConnectionNodeFactory *) x));
-}
-static void *_p_iAwsKeyFactoryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsKeyFactory *) x));
-}
-static void *_p_iAwsComponentFactoryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsComponentFactory *) x));
-}
-static void *_p_iFactoryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iFactory *) x));
-}
-static void *_p_iMouseDriverTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMouseDriver *) x));
-}
-static void *_p_iJoystickDriverTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iJoystickDriver *) x));
-}
-static void *_p_iSndSysLoaderTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysLoader *) x));
-}
-static void *_p_iLoaderTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLoader *) x));
-}
-static void *_p_iFrustumViewUserdataTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iFrustumViewUserdata *) x));
-}
-static void *_p_iAwsSinkTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsSink *) x));
-}
-static void *_p_iShaderTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iShaderVariableContext *) ((iShader *) x));
-}
-static void *_p_iTextureListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iTextureList *) x));
-}
-static void *_p_iNativeWindowTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iNativeWindow *) x));
-}
-static void *_p_iSpriteFrameTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSpriteFrame *) x));
-}
-static void *_p_iFontDeleteNotifyTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iFontDeleteNotify *) x));
-}
-static void *_p_iThingStateTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iThingState *) x));
-}
-static void *_p_iAwsFloatKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsFloatKey *) x));
-}
-static void *_p_iJointTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iJoint *) x));
-}
-static void *_p_iShaderVariableAccessorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iShaderVariableAccessor *) x));
-}
-static void *_p_iFontTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iFont *) x));
-}
-static void *_p_iTerraSamplerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iTerraSampler *) x));
-}
-static void *_p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iArrayReadOnly<csShaderVariable * > *) x));
-}
-static void *_p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iArrayReadOnly<csShaderVariable * > *) ((iArrayChangeElements<csShaderVariable * > *) x));
-}
-static void *_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iArrayReadOnly<csShaderVariable * > *)(iArrayChangeElements<csShaderVariable * > *) ((iArrayChangeAll<csShaderVariable * > *) x));
-}
-static void *_p_iAwsSlotTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsSlot *) x));
-}
-static void *_p_iSceneNodeTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSceneNode *) x));
-}
-static void *_p_iLightTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLight *) x));
-}
-static void *_p_iShaderVarStackTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iArrayReadOnly<csShaderVariable * > *)(iArrayChangeElements<csShaderVariable * > *)(iArrayChangeAll<csShaderVariable * > *) ((iShaderVarStack *) x));
-}
-static void *_p_iViewTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iView *) x));
-}
-static void *_p_iGeneralMeshSubMeshTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iGeneralMeshSubMesh *) x));
-}
-static void *_p_iColliderTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iCollider *) x));
-}
-static void *_p_iDynamicsSystemColliderTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDynamicsSystemCollider *) x));
-}
-static void *_p_iODEUniversalJointTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iODEGeneralJointState *) ((iODEUniversalJoint *) x));
-}
-static void *_p_iPolygonHandleTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPolygonHandle *) x));
-}
-static void *_p_iObjectModelTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iObjectModel *) x));
-}
-static void *_p_iAwsConnectionKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsConnectionKey *) x));
-}
-static void *_p_iMissingLoaderDataTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMissingLoaderData *) x));
-}
-static void *_p_iRegionTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iRegion *) x));
-}
-static void *_p_iStringSetTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iStringSet *) x));
-}
-static void *_p_iColoredVerticesTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *)(iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *) x));
-}
-static void *_p_iCacheManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iCacheManager *) x));
-}
-static void *_p_iSndSysManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysManager *) x));
-}
-static void *_p_iAwsLayoutManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsLayoutManager *) x));
-}
-static void *_p_iAwsSinkManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsSinkManager *) x));
-}
-static void *_p_iAwsPrefManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsPrefManager *) x));
-}
-static void *_p_iParticlesStateBaseTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iParticlesStateBase *) x));
-}
-static void *_p_iPluginManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPluginManager *) x));
-}
-static void *_p_iConfigManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iConfigFile *) ((iConfigManager *) x));
-}
-static void *_p_iNativeWindowManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iNativeWindowManager *) x));
-}
-static void *_p_iShaderManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iShaderVariableContext *) ((iShaderManager *) x));
-}
-static void *_p_iTextureManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iTextureManager *) x));
-}
-static void *_p_iEngineSequenceManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEngineSequenceManager *) x));
-}
-static void *_p_iAwsPointKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsPointKey *) x));
-}
-static void *_p_iScriptTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iScript *) x));
-}
-static void *_p_iSndSysDataTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysData *) x));
-}
-static void *_p_iEventCordTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iEventCord *) x));
 }
 static void *_p_p_iAwsRGBKeyTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iAwsKey *) ((iAwsRGBKey **) x));
@@ -188461,20 +186944,1520 @@ static void *_p_p_iSndSysDataTo_p_p_iBase(void *x) {
 static void *_p_p_iEventCordTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iEventCord **) x));
 }
+static void *_p_iAwsRGBKeyTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsKey *) ((iAwsRGBKey *) x));
+}
+static void *_p_iEventTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEvent *) x));
+}
+static void *_p_iRendererLightmapTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iRendererLightmap *) x));
+}
+static void *_p_iSuperLightmapTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSuperLightmap *) x));
+}
+static void *_p_iConsoleOutputTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iConsoleOutput *) x));
+}
+static void *_p_iParticlesObjectStateTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iParticlesStateBase *) ((iParticlesObjectState *) x));
+}
+static void *_p_iTerrainObjectStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iTerrainObjectState *) x));
+}
+static void *_p_iClipper2DTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iClipper2D *) x));
+}
+static void *_p_iDebugHelperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDebugHelper *) x));
+}
+static void *_p_iODEDynamicStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iODEDynamicState *) x));
+}
+static void *_p_iMaterialEngineTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMaterialEngine *) x));
+}
+static void *_p_iDocumentAttributeTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDocumentAttribute *) x));
+}
+static void *_p_iImageIOTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iImageIO *) x));
+}
+static void *_p_iODEHingeJointTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iODEGeneralJointState *) ((iODEHingeJoint *) x));
+}
+static void *_p_iLoaderStatusTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLoaderStatus *) x));
+}
+static void *_p_iImageTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iImage *) x));
+}
+static void *_p_iODEBallJointTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iODEBallJoint *) x));
+}
+static void *_p_iTextureHandleTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iTextureHandle *) x));
+}
+static void *_p_iGeneralMeshStateTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iGeneralMeshCommonState *) ((iGeneralMeshState *) x));
+}
+static void *_p_iDynamicsTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDynamics *) x));
+}
+static void *_p_iParameterESMTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iParameterESM *) x));
+}
+static void *_p_iSndSysSoftwareOutputFilterTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSoftwareOutputFilter *) x));
+}
+static void *_p_iAwsIntKeyTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsKey *) ((iAwsIntKey *) x));
+}
+static void *_p_iSaverTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSaver *) x));
+}
+static void *_p_iODEDynamicSystemStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iODEDynamicSystemState *) x));
+}
+static void *_p_iMeshListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshList *) x));
+}
+static void *_p_iEventPlugTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEventPlug *) x));
+}
+static void *_p_iODEJointStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iODEJointState *) x));
+}
+static void *_p_iODEGeneralJointStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iODEGeneralJointState *) x));
+}
+static void *_p_iSndSysWrapperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysWrapper *) x));
+}
+static void *_p_iTextureWrapperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iTextureWrapper *) x));
+}
+static void *_p_iMaterialWrapperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMaterialWrapper *) x));
+}
+static void *_p_iMeshWrapperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshWrapper *) x));
+}
+static void *_p_iMeshFactoryWrapperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshFactoryWrapper *) x));
+}
+static void *_p_iStringTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iString *) x));
+}
+static void *_p_iSequenceWrapperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSequenceWrapper *) x));
+}
+static void *_p_iEngineTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEngine *) x));
+}
+static void *_p_iConsoleWatcherTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iConsoleWatcher *) x));
+}
+static void *_p_iMaterialTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iShaderVariableContext *) ((iMaterial *) x));
+}
+static void *_p_iSimpleFormerStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSimpleFormerState *) x));
+}
+static void *_p_iSprite2DUVAnimationTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSprite2DUVAnimation *) x));
+}
+static void *_p_iPolygonMeshTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPolygonMesh *) x));
+}
+static void *_p_iParticlesFactoryStateTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iParticlesStateBase *) ((iParticlesFactoryState *) x));
+}
+static void *_p_iTerrainFactoryStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iTerrainFactoryState *) x));
+}
+static void *_p_iThingFactoryStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iThingFactoryState *) x));
+}
+static void *_p_iSpriteCal3DFactoryStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSpriteCal3DFactoryState *) x));
+}
+static void *_p_iSprite3DFactoryStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSprite3DFactoryState *) x));
+}
+static void *_p_iSprite2DFactoryStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSprite2DFactoryState *) x));
+}
+static void *_p_iGeneralFactoryStateTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iGeneralMeshCommonState *) ((iGeneralFactoryState *) x));
+}
+static void *_p_iSCFTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSCF *) x));
+}
+static void *_p_iDocumentTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDocument *) x));
+}
+static void *_p_iGraphics2DTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iGraphics2D *) x));
+}
+static void *_p_iShaderPriorityListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iShaderPriorityList *) x));
+}
+static void *_p_iSndSysSourceSoftware3DTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iSndSysSource *)(iSndSysSourceSoftware *) ((iSndSysSourceSoftware3D *) x));
+}
+static void *_p_iMeshObjectTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshObject *) x));
+}
+static void *_p_iDataBufferTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDataBuffer *) x));
+}
+static void *_p_iScriptObjectTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iScriptObject *) x));
+}
+static void *_p_iSequenceTimedOperationTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSequenceTimedOperation *) x));
+}
+static void *_p_iFontServerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iFontServer *) x));
+}
+static void *_p_scfImplementation1TcsPath_iPath_tTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iPath *) ((scfImplementation1<csPath,iPath > *) x));
+}
+static void *_p_iStringArrayTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iStringArray *) x));
+}
+static void *_p_iReporterTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iReporter *) x));
+}
+static void *_p_iPathTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPath *) x));
+}
+static void *_p_iEventAttributeIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEventAttributeIterator *) x));
+}
+static void *_p_iObjectRegistryIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iObjectRegistryIterator *) x));
+}
+static void *_p_iObjectIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iObjectIterator *) x));
+}
+static void *_p_iVisibilityObjectIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iVisibilityObjectIterator *) x));
+}
+static void *_p_iLightIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLightIterator *) x));
+}
+static void *_p_iSectorIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSectorIterator *) x));
+}
+static void *_p_iMeshWrapperIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshWrapperIterator *) x));
+}
+static void *_p_iPluginIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPluginIterator *) x));
+}
+static void *_p_iConfigIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iConfigIterator *) x));
+}
+static void *_p_iDocumentAttributeIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDocumentAttributeIterator *) x));
+}
+static void *_p_iDocumentNodeIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDocumentNodeIterator *) x));
+}
+static void *_p_iReporterIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iReporterIterator *) x));
+}
+static void *_p_iMapNodeTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMapNode *) x));
+}
+static void *_p_iGenMeshAnimationControlTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iGenMeshAnimationControl *) x));
+}
+static void *_p_iObjectRegistryTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iObjectRegistry *) x));
+}
+static void *_p_iEventNameRegistryTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEventNameRegistry *) x));
+}
+static void *_p_iObjectNameChangeListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iObjectNameChangeListener *) x));
+}
+static void *_p_iSndSysListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysListener *) x));
+}
+static void *_p_iVisibilityCullerListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iVisibilityCullerListener *) x));
+}
+static void *_p_iObjectModelListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iObjectModelListener *) x));
+}
+static void *_p_iCameraSectorListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iCameraSectorListener *) x));
+}
+static void *_p_iMovableListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMovableListener *) x));
+}
+static void *_p_iDocumentSystemTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDocumentSystem *) x));
+}
+static void *_p_iReporterListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iReporterListener *) x));
+}
+static void *_p_iStandardReporterListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iStandardReporterListener *) x));
+}
+static void *_p_iSndSysRendererSoftwareTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysRendererSoftware *) x));
+}
+static void *_p_iSndSysSourceSoftwareTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iSndSysSource *) ((iSndSysSourceSoftware *) x));
+}
+static void *_p_iSprite2DUVAnimationFrameTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSprite2DUVAnimationFrame *) x));
+}
+static void *_p_iTerraFormerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iTerraFormer *) x));
+}
+static void *_p_iSectorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSector *) x));
+}
+static void *_p_iSequenceTriggerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSequenceTrigger *) x));
+}
+static void *_p_iPortalContainerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPortalContainer *) x));
+}
+static void *_p_iAwsKeyContainerTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsKey *) ((iAwsKeyContainer *) x));
+}
+static void *_p_iODESliderJointTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iODEGeneralJointState *) ((iODESliderJoint *) x));
+}
+static void *_p_iODEAMotorJointTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iODEGeneralJointState *) ((iODEAMotorJoint *) x));
+}
+static void *_p_iODEHinge2JointTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iODEGeneralJointState *) ((iODEHinge2Joint *) x));
+}
+static void *_p_iRegionListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iRegionList *) x));
+}
+static void *_p_iCameraPositionListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iCameraPositionList *) x));
+}
+static void *_p_iSpriteActionTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSpriteAction *) x));
+}
+static void *_p_iLightListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLightList *) x));
+}
+static void *_p_iSndSysRendererCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysRendererCallback *) x));
+}
+static void *_p_iSndSysStreamCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysStreamCallback *) x));
+}
+static void *_p_iParticlesColorCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iParticlesColorCallback *) x));
+}
+static void *_p_iMeshObjectDrawCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshObjectDrawCallback *) x));
+}
+static void *_p_iPortalCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPortalCallback *) x));
+}
+static void *_p_iLightCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLightCallback *) x));
+}
+static void *_p_iSectorCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSectorCallback *) x));
+}
+static void *_p_iSectorMeshCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSectorMeshCallback *) x));
+}
+static void *_p_iLightVisibleCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLightVisibleCallback *) x));
+}
+static void *_p_iEngineFrameCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEngineFrameCallback *) x));
+}
+static void *_p_iEngineSectorCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEngineSectorCallback *) x));
+}
+static void *_p_iTextureCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iTextureCallback *) x));
+}
+static void *_p_iMeshDrawCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshDrawCallback *) x));
+}
+static void *_p_iObjectTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iObject *) x));
+}
+static void *_p_iVisibilityObjectTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iVisibilityObject *) x));
+}
+static void *_p_iOffscreenCanvasCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iOffscreenCanvasCallback *) x));
+}
+static void *_p_iDynamicsMoveCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDynamicsMoveCallback *) x));
+}
+static void *_p_iDynamicsCollisionCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDynamicsCollisionCallback *) x));
+}
+static void *_p_iDynamicsColliderCollisionCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDynamicsColliderCollisionCallback *) x));
+}
+static void *_p_iODEFrameUpdateCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iODEFrameUpdateCallback *) x));
+}
+static void *_p_iCameraTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iCamera *) x));
+}
+static void *_p_iCommandLineParserTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iCommandLineParser *) x));
+}
+static void *_p_iMeshFactoryListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshFactoryList *) x));
+}
+static void *_p_iVirtualClockTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iVirtualClock *) x));
+}
+static void *_p_iMeshObjectTypeTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshObjectType *) x));
+}
+static void *_p_iGraphics3DTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iGraphics3D *) x));
+}
+static void *_p_iMovieRecorderTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMovieRecorder *) x));
+}
+static void *_p_iSprite2DStateTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iSprite2DFactoryState *) ((iSprite2DState *) x));
+}
+static void *_p_iThingEnvironmentTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iThingEnvironment *) x));
+}
+static void *_p_iMovableTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMovable *) x));
+}
+static void *_p_iSectorListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSectorList *) x));
+}
+static void *_p_iShaderVariableContextTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iShaderVariableContext *) x));
+}
+static void *_p_iSndSysSoftwareFilter3DTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSoftwareFilter3D *) x));
+}
+static void *_p_iCollideSystemTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iCollideSystem *) x));
+}
+static void *_p_iDynamicSystemTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDynamicSystem *) x));
+}
+static void *_p_csPathTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iPath *)(scfImplementation1<csPath,iPath > *) ((csPath *) x));
+}
+static void *_p_iShaderCompilerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iShaderCompiler *) x));
+}
+static void *_p_iParticlesPhysicsTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iParticlesPhysics *) x));
+}
+static void *_p_iLightingProcessDataTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLightingProcessData *) x));
+}
+static void *_p_iCameraPositionTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iCameraPosition *) x));
+}
+static void *_p_iBinaryLoaderPluginTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iBinaryLoaderPlugin *) x));
+}
+static void *_p_iLoaderPluginTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLoaderPlugin *) x));
+}
+static void *_p_iHaloTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iHalo *) x));
+}
+static void *_p_iSpriteCal3DSocketTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iSpriteSocket *) ((iSpriteCal3DSocket *) x));
+}
+static void *_p_iSndSysStreamTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysStream *) x));
+}
+static void *_p_iVisibilityCullerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iVisibilityCuller *) x));
+}
+static void *_p_iGeneralMeshCommonStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iGeneralMeshCommonState *) x));
+}
+static void *_p_iConfigFileTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iConfigFile *) x));
+}
+static void *_p_iEventQueueTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEventQueue *) x));
+}
+static void *_p_iRigidBodyTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iRigidBody *) x));
+}
+static void *_p_iEventOutletTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEventOutlet *) x));
+}
+static void *_p_iAwsComponentNodeTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsKey *)(iAwsKeyContainer *) ((iAwsComponentNode *) x));
+}
+static void *_p_iDocumentNodeTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDocumentNode *) x));
+}
+static void *_p_iSpriteCal3DStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSpriteCal3DState *) x));
+}
+static void *_p_iSprite3DStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSprite3DState *) x));
+}
+static void *_p_iKeyboardDriverTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iKeyboardDriver *) x));
+}
+static void *_p_iBodyGroupTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iBodyGroup *) x));
+}
+static void *_p_iFrustumViewTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iFrustumView *) x));
+}
+static void *_p_iAnimTimeUpdateHandlerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAnimTimeUpdateHandler *) x));
+}
+static void *_p_iEventHandlerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEventHandler *) x));
+}
+static void *_p__csPyEventHandlerTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iEventHandler *) ((_csPyEventHandler *) x));
+}
+static void *_p_iPortalTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPortal *) x));
+}
+static void *_p_iAwsTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAws *) x));
+}
+static void *_p_iEngineSequenceParametersTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEngineSequenceParameters *) x));
+}
+static void *_p_iAwsKeyTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsKey *) x));
+}
+static void *_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *) ((iArrayChangeAll<csSprite2DVertex > *) x));
+}
+static void *_p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iArrayReadOnly<csSprite2DVertex > *) ((iArrayChangeElements<csSprite2DVertex > *) x));
+}
+static void *_p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iArrayReadOnly<csSprite2DVertex > *) x));
+}
+static void *_p_iGenMeshAnimationControlTypeTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iGenMeshAnimationControlType *) x));
+}
+static void *_p_iFileTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iFile *) x));
+}
+static void *_p_iKeyComposerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iKeyComposer *) x));
+}
+static void *_p_iMaterialListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMaterialList *) x));
+}
+static void *_p_iAwsRectKeyTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsKey *) ((iAwsRectKey *) x));
+}
+static void *_p_iLightingProcessInfoTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iFrustumViewUserdata *) ((iLightingProcessInfo *) x));
+}
+static void *_p_iSpriteSocketTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSpriteSocket *) x));
+}
+static void *_p_iSndSysRendererTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysRenderer *) x));
+}
+static void *_p_iComponentTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iComponent *) x));
+}
+static void *_p_iAwsComponentTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsSource *) ((iAwsComponent *) x));
+}
+static void *_p_iAwsStringKeyTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsKey *) ((iAwsStringKey *) x));
+}
+static void *_p_iSndSysSourceTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSource *) x));
+}
+static void *_p_iAwsSourceTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsSource *) x));
+}
+static void *_p_iVFSTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iVFS *) x));
+}
+static void *_p_iSndSysSoftwareDriverTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSoftwareDriver *) x));
+}
+static void *_p_iMeshObjectFactoryTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshObjectFactory *) x));
+}
+static void *_p_iGenMeshAnimationControlFactoryTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iGenMeshAnimationControlFactory *) x));
+}
+static void *_p_iAwsConnectionNodeFactoryTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsConnectionNodeFactory *) x));
+}
+static void *_p_iAwsKeyFactoryTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsKeyFactory *) x));
+}
+static void *_p_iAwsComponentFactoryTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsComponentFactory *) x));
+}
+static void *_p_iFactoryTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iFactory *) x));
+}
+static void *_p_iMouseDriverTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMouseDriver *) x));
+}
+static void *_p_iJoystickDriverTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iJoystickDriver *) x));
+}
+static void *_p_iSndSysLoaderTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysLoader *) x));
+}
+static void *_p_iLoaderTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLoader *) x));
+}
+static void *_p_iFrustumViewUserdataTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iFrustumViewUserdata *) x));
+}
+static void *_p_iAwsSinkTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsSink *) x));
+}
+static void *_p_iShaderTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iShaderVariableContext *) ((iShader *) x));
+}
+static void *_p_iTextureListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iTextureList *) x));
+}
+static void *_p_iNativeWindowTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iNativeWindow *) x));
+}
+static void *_p_iSpriteFrameTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSpriteFrame *) x));
+}
+static void *_p_iFontDeleteNotifyTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iFontDeleteNotify *) x));
+}
+static void *_p_iThingStateTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iThingState *) x));
+}
+static void *_p_iAwsFloatKeyTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsKey *) ((iAwsFloatKey *) x));
+}
+static void *_p_iJointTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iJoint *) x));
+}
+static void *_p_iShaderVariableAccessorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iShaderVariableAccessor *) x));
+}
+static void *_p_iFontTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iFont *) x));
+}
+static void *_p_iTerraSamplerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iTerraSampler *) x));
+}
+static void *_p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iArrayReadOnly<csShaderVariable * > *) x));
+}
+static void *_p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iArrayReadOnly<csShaderVariable * > *) ((iArrayChangeElements<csShaderVariable * > *) x));
+}
+static void *_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iArrayReadOnly<csShaderVariable * > *)(iArrayChangeElements<csShaderVariable * > *) ((iArrayChangeAll<csShaderVariable * > *) x));
+}
+static void *_p_iAwsSlotTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsSlot *) x));
+}
+static void *_p_iSceneNodeTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSceneNode *) x));
+}
+static void *_p_iLightTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLight *) x));
+}
+static void *_p_iShaderVarStackTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iArrayReadOnly<csShaderVariable * > *)(iArrayChangeElements<csShaderVariable * > *)(iArrayChangeAll<csShaderVariable * > *) ((iShaderVarStack *) x));
+}
+static void *_p_iViewTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iView *) x));
+}
+static void *_p_iGeneralMeshSubMeshTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iGeneralMeshSubMesh *) x));
+}
+static void *_p_iColliderTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iCollider *) x));
+}
+static void *_p_iDynamicsSystemColliderTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDynamicsSystemCollider *) x));
+}
+static void *_p_iODEUniversalJointTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iODEGeneralJointState *) ((iODEUniversalJoint *) x));
+}
+static void *_p_iPolygonHandleTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPolygonHandle *) x));
+}
+static void *_p_iObjectModelTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iObjectModel *) x));
+}
+static void *_p_iAwsConnectionKeyTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsKey *) ((iAwsConnectionKey *) x));
+}
+static void *_p_iMissingLoaderDataTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMissingLoaderData *) x));
+}
+static void *_p_iRegionTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iRegion *) x));
+}
+static void *_p_iStringSetTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iStringSet *) x));
+}
+static void *_p_iColoredVerticesTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *)(iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *) x));
+}
+static void *_p_iCacheManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iCacheManager *) x));
+}
+static void *_p_iSndSysManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysManager *) x));
+}
+static void *_p_iAwsLayoutManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsLayoutManager *) x));
+}
+static void *_p_iAwsSinkManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsSinkManager *) x));
+}
+static void *_p_iAwsPrefManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iAwsPrefManager *) x));
+}
+static void *_p_iParticlesStateBaseTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iParticlesStateBase *) x));
+}
+static void *_p_iPluginManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPluginManager *) x));
+}
+static void *_p_iConfigManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iConfigFile *) ((iConfigManager *) x));
+}
+static void *_p_iNativeWindowManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iNativeWindowManager *) x));
+}
+static void *_p_iShaderManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iShaderVariableContext *) ((iShaderManager *) x));
+}
+static void *_p_iTextureManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iTextureManager *) x));
+}
+static void *_p_iEngineSequenceManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEngineSequenceManager *) x));
+}
+static void *_p_iAwsPointKeyTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iAwsKey *) ((iAwsPointKey *) x));
+}
+static void *_p_iScriptTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iScript *) x));
+}
+static void *_p_iSndSysDataTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysData *) x));
+}
+static void *_p_iEventCordTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iEventCord *) x));
+}
+static void *_p_f_p_iBase__p_iAwsRGBKeyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsRGBKey *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEventTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEvent *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iRendererLightmapTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iRendererLightmap *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSuperLightmapTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSuperLightmap *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iConsoleOutputTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iConsoleOutput *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iParticlesObjectStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iParticlesStateBase *) ((iParticlesObjectState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iTerrainObjectStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iTerrainObjectState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iClipper2DTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iClipper2D *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDebugHelperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDebugHelper *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEDynamicStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iODEDynamicState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMaterialEngineTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMaterialEngine *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDocumentAttributeTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDocumentAttribute *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iImageIOTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iImageIO *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEHingeJointTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODEHingeJoint *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLoaderStatusTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLoaderStatus *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iImageTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iImage *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEBallJointTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iODEBallJoint *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iTextureHandleTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iTextureHandle *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iGeneralMeshStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iGeneralMeshCommonState *) ((iGeneralMeshState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDynamicsTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDynamics *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iParameterESMTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iParameterESM *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSoftwareOutputFilterTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareOutputFilter *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsIntKeyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsIntKey *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSaverTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSaver *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEDynamicSystemStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iODEDynamicSystemState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEventPlugTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEventPlug *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEJointStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iODEJointState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEGeneralJointStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iODEGeneralJointState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysWrapperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysWrapper *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iTextureWrapperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iTextureWrapper *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMaterialWrapperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMaterialWrapper *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshWrapperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshWrapper *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshFactoryWrapperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshFactoryWrapper *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iStringTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iString *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSequenceWrapperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSequenceWrapper *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEngineTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEngine *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iConsoleWatcherTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iConsoleWatcher *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMaterialTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iShaderVariableContext *) ((iMaterial *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSimpleFormerStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSimpleFormerState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSprite2DUVAnimationTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSprite2DUVAnimation *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iPolygonMeshTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPolygonMesh *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iParticlesFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iParticlesStateBase *) ((iParticlesFactoryState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iTerrainFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iTerrainFactoryState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iThingFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iThingFactoryState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSpriteCal3DFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSpriteCal3DFactoryState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSprite3DFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSprite3DFactoryState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSprite2DFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSprite2DFactoryState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iGeneralFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iGeneralMeshCommonState *) ((iGeneralFactoryState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSCFTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSCF *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDocumentTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDocument *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iGraphics2DTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iGraphics2D *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iShaderPriorityListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iShaderPriorityList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSourceSoftware3DTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iSndSysSource *)(iSndSysSourceSoftware *) ((iSndSysSourceSoftware3D *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshObjectTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshObject *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDataBufferTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDataBuffer *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iScriptObjectTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iScriptObject *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSequenceTimedOperationTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSequenceTimedOperation *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iFontServerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iFontServer *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_scfImplementation1TcsPath_iPath_tTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iPath *) ((scfImplementation1<csPath,iPath > *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iStringArrayTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iStringArray *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iReporterTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iReporter *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iPathTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPath *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEventAttributeIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEventAttributeIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iObjectRegistryIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iObjectRegistryIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iObjectIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iObjectIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iVisibilityObjectIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iVisibilityObjectIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLightIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLightIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSectorIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSectorIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshWrapperIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshWrapperIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iPluginIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPluginIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iConfigIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iConfigIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDocumentAttributeIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDocumentAttributeIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDocumentNodeIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDocumentNodeIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iReporterIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iReporterIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMapNodeTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMapNode *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iGenMeshAnimationControlTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iGenMeshAnimationControl *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iObjectRegistryTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iObjectRegistry *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEventNameRegistryTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEventNameRegistry *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iObjectNameChangeListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iObjectNameChangeListener *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysListener *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iVisibilityCullerListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iVisibilityCullerListener *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iObjectModelListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iObjectModelListener *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iCameraSectorListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iCameraSectorListener *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMovableListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMovableListener *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDocumentSystemTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDocumentSystem *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iReporterListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iReporterListener *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iStandardReporterListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iStandardReporterListener *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysRendererSoftwareTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysRendererSoftware *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSourceSoftwareTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iSndSysSource *) ((iSndSysSourceSoftware *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSprite2DUVAnimationFrameTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSprite2DUVAnimationFrame *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iTerraFormerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iTerraFormer *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSectorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSector *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSequenceTriggerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSequenceTrigger *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iPortalContainerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPortalContainer *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsKeyContainerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsKeyContainer *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODESliderJointTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODESliderJoint *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEAMotorJointTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODEAMotorJoint *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEHinge2JointTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODEHinge2Joint *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iRegionListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iRegionList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iCameraPositionListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iCameraPositionList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSpriteActionTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSpriteAction *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLightListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLightList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysRendererCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysRendererCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysStreamCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysStreamCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iParticlesColorCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iParticlesColorCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshObjectDrawCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshObjectDrawCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iPortalCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPortalCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLightCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLightCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSectorCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSectorCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSectorMeshCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSectorMeshCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLightVisibleCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLightVisibleCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEngineFrameCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEngineFrameCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEngineSectorCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEngineSectorCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iTextureCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iTextureCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshDrawCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshDrawCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iObjectTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iObject *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iVisibilityObjectTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iVisibilityObject *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iOffscreenCanvasCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iOffscreenCanvasCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDynamicsMoveCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDynamicsMoveCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDynamicsCollisionCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDynamicsCollisionCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDynamicsColliderCollisionCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDynamicsColliderCollisionCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEFrameUpdateCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iODEFrameUpdateCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iCameraTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iCamera *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iCommandLineParserTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iCommandLineParser *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshFactoryListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshFactoryList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iVirtualClockTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iVirtualClock *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshObjectTypeTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshObjectType *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iGraphics3DTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iGraphics3D *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMovieRecorderTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMovieRecorder *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSprite2DStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iSprite2DFactoryState *) ((iSprite2DState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iThingEnvironmentTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iThingEnvironment *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMovableTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMovable *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSectorListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSectorList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iShaderVariableContextTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iShaderVariableContext *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSoftwareFilter3DTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareFilter3D *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iCollideSystemTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iCollideSystem *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDynamicSystemTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDynamicSystem *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_csPathTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iPath *)(scfImplementation1<csPath,iPath > *) ((csPath *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iShaderCompilerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iShaderCompiler *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iParticlesPhysicsTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iParticlesPhysics *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLightingProcessDataTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLightingProcessData *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iCameraPositionTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iCameraPosition *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iBinaryLoaderPluginTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iBinaryLoaderPlugin *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLoaderPluginTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLoaderPlugin *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iHaloTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iHalo *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSpriteCal3DSocketTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iSpriteSocket *) ((iSpriteCal3DSocket *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysStreamTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysStream *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iVisibilityCullerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iVisibilityCuller *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iGeneralMeshCommonStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iGeneralMeshCommonState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iConfigFileTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iConfigFile *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEventQueueTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEventQueue *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iRigidBodyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iRigidBody *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEventOutletTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEventOutlet *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsComponentNodeTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsKey *)(iAwsKeyContainer *) ((iAwsComponentNode *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDocumentNodeTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDocumentNode *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSpriteCal3DStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSpriteCal3DState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSprite3DStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSprite3DState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iKeyboardDriverTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iKeyboardDriver *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iBodyGroupTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iBodyGroup *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iFrustumViewTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iFrustumView *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAnimTimeUpdateHandlerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAnimTimeUpdateHandler *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEventHandlerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEventHandler *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p__csPyEventHandlerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iEventHandler *) ((_csPyEventHandler *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iPortalTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPortal *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAws *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEngineSequenceParametersTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEngineSequenceParameters *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsKeyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsKey *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *) ((iArrayChangeAll<csSprite2DVertex > *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csSprite2DVertex > *) ((iArrayChangeElements<csSprite2DVertex > *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iArrayReadOnly<csSprite2DVertex > *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iGenMeshAnimationControlTypeTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iGenMeshAnimationControlType *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iFileTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iFile *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iKeyComposerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iKeyComposer *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMaterialListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMaterialList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsRectKeyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsRectKey *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLightingProcessInfoTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iFrustumViewUserdata *) ((iLightingProcessInfo *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSpriteSocketTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSpriteSocket *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysRendererTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysRenderer *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iComponentTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iComponent *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsComponentTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsSource *) ((iAwsComponent *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsStringKeyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsStringKey *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSourceTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSource *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsSourceTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsSource *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iVFSTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iVFS *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSoftwareDriverTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareDriver *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshObjectFactoryTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshObjectFactory *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iGenMeshAnimationControlFactoryTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iGenMeshAnimationControlFactory *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsConnectionNodeFactoryTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsConnectionNodeFactory *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsKeyFactoryTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsKeyFactory *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsComponentFactoryTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsComponentFactory *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iFactoryTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iFactory *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMouseDriverTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMouseDriver *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iJoystickDriverTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iJoystickDriver *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysLoaderTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysLoader *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLoaderTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLoader *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iFrustumViewUserdataTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iFrustumViewUserdata *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsSinkTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsSink *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iShaderTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iShaderVariableContext *) ((iShader *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iTextureListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iTextureList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iNativeWindowTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iNativeWindow *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSpriteFrameTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSpriteFrame *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iFontDeleteNotifyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iFontDeleteNotify *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iThingStateTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iThingState *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsFloatKeyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsFloatKey *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iJointTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iJoint *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iShaderVariableAccessorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iShaderVariableAccessor *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iFontTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iFont *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iTerraSamplerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iTerraSampler *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iArrayReadOnly<csShaderVariable * > *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csShaderVariable * > *) ((iArrayChangeElements<csShaderVariable * > *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csShaderVariable * > *)(iArrayChangeElements<csShaderVariable * > *) ((iArrayChangeAll<csShaderVariable * > *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsSlotTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsSlot *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSceneNodeTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSceneNode *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLightTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLight *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iShaderVarStackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csShaderVariable * > *)(iArrayChangeElements<csShaderVariable * > *)(iArrayChangeAll<csShaderVariable * > *) ((iShaderVarStack *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iViewTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iView *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iGeneralMeshSubMeshTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iGeneralMeshSubMesh *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iColliderTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iCollider *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iDynamicsSystemColliderTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDynamicsSystemCollider *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iODEUniversalJointTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODEUniversalJoint *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iPolygonHandleTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPolygonHandle *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iObjectModelTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iObjectModel *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsConnectionKeyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsConnectionKey *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMissingLoaderDataTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMissingLoaderData *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iRegionTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iRegion *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iStringSetTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iStringSet *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iColoredVerticesTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *)(iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iCacheManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iCacheManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsLayoutManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsLayoutManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsSinkManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsSinkManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsPrefManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iAwsPrefManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iParticlesStateBaseTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iParticlesStateBase *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iPluginManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPluginManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iConfigManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iConfigFile *) ((iConfigManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iNativeWindowManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iNativeWindowManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iShaderManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iShaderVariableContext *) ((iShaderManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iTextureManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iTextureManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEngineSequenceManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEngineSequenceManager *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iAwsPointKeyTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsPointKey *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iScriptTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iScript *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysDataTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysData *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iEventCordTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iEventCord *(*)(iBase *)) x));
+}
+static void *_p_csPathTo_p_scfImplementation1TcsPath_iPath_t(void *x) {
+    return (void *)((scfImplementation1<csPath,iPath > *)  ((csPath *) x));
+}
 static void *_p_iSprite2DStateTo_p_iSprite2DFactoryState(void *x) {
     return (void *)((iSprite2DFactoryState *)  ((iSprite2DState *) x));
 }
-static void *_p_csPathTo_p_iPath(void *x) {
-    return (void *)((iPath *) (scfImplementation1<csPath,iPath > *) ((csPath *) x));
+static void *_p_iODEUniversalJointTo_p_iODEGeneralJointState(void *x) {
+    return (void *)((iODEGeneralJointState *)  ((iODEUniversalJoint *) x));
 }
-static void *_p_scfImplementation1TcsPath_iPath_tTo_p_iPath(void *x) {
-    return (void *)((iPath *)  ((scfImplementation1<csPath,iPath > *) x));
+static void *_p_iODEHingeJointTo_p_iODEGeneralJointState(void *x) {
+    return (void *)((iODEGeneralJointState *)  ((iODEHingeJoint *) x));
 }
-static void *_p_csSimplePixmapTo_p_csPixmap(void *x) {
-    return (void *)((csPixmap *)  ((csSimplePixmap *) x));
+static void *_p_iODESliderJointTo_p_iODEGeneralJointState(void *x) {
+    return (void *)((iODEGeneralJointState *)  ((iODESliderJoint *) x));
 }
-static void *_p_csVector3ArrayTo_p_csPoly3D(void *x) {
-    return (void *)((csPoly3D *)  ((csVector3Array *) x));
+static void *_p_iODEAMotorJointTo_p_iODEGeneralJointState(void *x) {
+    return (void *)((iODEGeneralJointState *)  ((iODEAMotorJoint *) x));
+}
+static void *_p_iODEHinge2JointTo_p_iODEGeneralJointState(void *x) {
+    return (void *)((iODEGeneralJointState *)  ((iODEHinge2Joint *) x));
+}
+static void *_p_iShaderVarStackTo_p_iArrayChangeAllTcsShaderVariable_p_t(void *x) {
+    return (void *)((iArrayChangeAll<csShaderVariable * > *)  ((iShaderVarStack *) x));
+}
+static void *_p_iShaderVarStackTo_p_iArrayChangeElementsTcsShaderVariable_p_t(void *x) {
+    return (void *)((iArrayChangeElements<csShaderVariable * > *) (iArrayChangeAll<csShaderVariable * > *) ((iShaderVarStack *) x));
+}
+static void *_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iArrayChangeElementsTcsShaderVariable_p_t(void *x) {
+    return (void *)((iArrayChangeElements<csShaderVariable * > *)  ((iArrayChangeAll<csShaderVariable * > *) x));
+}
+static void *_p_iShaderVarStackTo_p_iArrayReadOnlyTcsShaderVariable_p_t(void *x) {
+    return (void *)((iArrayReadOnly<csShaderVariable * > *) (iArrayChangeElements<csShaderVariable * > *)(iArrayChangeAll<csShaderVariable * > *) ((iShaderVarStack *) x));
+}
+static void *_p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_iArrayReadOnlyTcsShaderVariable_p_t(void *x) {
+    return (void *)((iArrayReadOnly<csShaderVariable * > *)  ((iArrayChangeElements<csShaderVariable * > *) x));
+}
+static void *_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iArrayReadOnlyTcsShaderVariable_p_t(void *x) {
+    return (void *)((iArrayReadOnly<csShaderVariable * > *) (iArrayChangeElements<csShaderVariable * > *) ((iArrayChangeAll<csShaderVariable * > *) x));
+}
+static void *_p_iLightingProcessInfoTo_p_iFrustumViewUserdata(void *x) {
+    return (void *)((iFrustumViewUserdata *)  ((iLightingProcessInfo *) x));
+}
+static void *_p_iShaderManagerTo_p_iShaderVariableContext(void *x) {
+    return (void *)((iShaderVariableContext *)  ((iShaderManager *) x));
+}
+static void *_p_iShaderTo_p_iShaderVariableContext(void *x) {
+    return (void *)((iShaderVariableContext *)  ((iShader *) x));
+}
+static void *_p_iMaterialTo_p_iShaderVariableContext(void *x) {
+    return (void *)((iShaderVariableContext *)  ((iMaterial *) x));
 }
 static void *_p_iGeneralMeshStateTo_p_iGeneralMeshCommonState(void *x) {
     return (void *)((iGeneralMeshCommonState *)  ((iGeneralMeshState *) x));
@@ -188499,6 +188482,129 @@ static void *_p_csYScaleMatrix3To_p_csMatrix3(void *x) {
 }
 static void *_p_csZScaleMatrix3To_p_csMatrix3(void *x) {
     return (void *)((csMatrix3 *)  ((csZScaleMatrix3 *) x));
+}
+static void *_p_iSndSysSourceSoftware3DTo_p_iSndSysSourceSoftware(void *x) {
+    return (void *)((iSndSysSourceSoftware *)  ((iSndSysSourceSoftware3D *) x));
+}
+static void *_p_csColor4To_p_csColor(void *x) {
+    return (void *)((csColor *)  ((csColor4 *) x));
+}
+static void *_p_csBSplineTo_p_csSpline(void *x) {
+    return (void *)((csSpline *)  ((csBSpline *) x));
+}
+static void *_p_csCubicSplineTo_p_csSpline(void *x) {
+    return (void *)((csSpline *)  ((csCubicSpline *) x));
+}
+static void *_p_csCatmullRomSplineTo_p_csSpline(void *x) {
+    return (void *)((csSpline *) (csBSpline *) ((csCatmullRomSpline *) x));
+}
+static void *_p_iColoredVerticesTo_p_iArrayChangeAllTcsSprite2DVertex_t(void *x) {
+    return (void *)((iArrayChangeAll<csSprite2DVertex > *)  ((iColoredVertices *) x));
+}
+static void *_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iArrayChangeElementsTcsSprite2DVertex_t(void *x) {
+    return (void *)((iArrayChangeElements<csSprite2DVertex > *)  ((iArrayChangeAll<csSprite2DVertex > *) x));
+}
+static void *_p_iColoredVerticesTo_p_iArrayChangeElementsTcsSprite2DVertex_t(void *x) {
+    return (void *)((iArrayChangeElements<csSprite2DVertex > *) (iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *) x));
+}
+static void *_p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iArrayReadOnlyTcsSprite2DVertex_t(void *x) {
+    return (void *)((iArrayReadOnly<csSprite2DVertex > *)  ((iArrayChangeElements<csSprite2DVertex > *) x));
+}
+static void *_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iArrayReadOnlyTcsSprite2DVertex_t(void *x) {
+    return (void *)((iArrayReadOnly<csSprite2DVertex > *) (iArrayChangeElements<csSprite2DVertex > *) ((iArrayChangeAll<csSprite2DVertex > *) x));
+}
+static void *_p_iColoredVerticesTo_p_iArrayReadOnlyTcsSprite2DVertex_t(void *x) {
+    return (void *)((iArrayReadOnly<csSprite2DVertex > *) (iArrayChangeElements<csSprite2DVertex > *)(iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *) x));
+}
+static void *_p_csCatmullRomSplineTo_p_csBSpline(void *x) {
+    return (void *)((csBSpline *)  ((csCatmullRomSpline *) x));
+}
+static void *_p_iConfigManagerTo_p_iConfigFile(void *x) {
+    return (void *)((iConfigFile *)  ((iConfigManager *) x));
+}
+static void *_p_iAwsComponentNodeTo_p_iAwsKeyContainer(void *x) {
+    return (void *)((iAwsKeyContainer *)  ((iAwsComponentNode *) x));
+}
+static void *_p_csStringTo_p_csStringFastT36_t(void *x) {
+    return (void *)((csStringFast<36 > *)  ((csString *) x));
+}
+static void *_p_csArrayCapacityDefaultTo_p_csArrayCapacityLinearTcsArrayThresholdVariable_t(void *x) {
+    return (void *)((csArrayCapacityLinear<csArrayThresholdVariable > *)  ((csArrayCapacityDefault *) x));
+}
+static void *_p_iAwsRectKeyTo_p_iAwsKey(void *x) {
+    return (void *)((iAwsKey *)  ((iAwsRectKey *) x));
+}
+static void *_p_iAwsConnectionKeyTo_p_iAwsKey(void *x) {
+    return (void *)((iAwsKey *)  ((iAwsConnectionKey *) x));
+}
+static void *_p_iAwsPointKeyTo_p_iAwsKey(void *x) {
+    return (void *)((iAwsKey *)  ((iAwsPointKey *) x));
+}
+static void *_p_iAwsIntKeyTo_p_iAwsKey(void *x) {
+    return (void *)((iAwsKey *)  ((iAwsIntKey *) x));
+}
+static void *_p_iAwsStringKeyTo_p_iAwsKey(void *x) {
+    return (void *)((iAwsKey *)  ((iAwsStringKey *) x));
+}
+static void *_p_iAwsRGBKeyTo_p_iAwsKey(void *x) {
+    return (void *)((iAwsKey *)  ((iAwsRGBKey *) x));
+}
+static void *_p_iAwsKeyContainerTo_p_iAwsKey(void *x) {
+    return (void *)((iAwsKey *)  ((iAwsKeyContainer *) x));
+}
+static void *_p_iAwsComponentNodeTo_p_iAwsKey(void *x) {
+    return (void *)((iAwsKey *) (iAwsKeyContainer *) ((iAwsComponentNode *) x));
+}
+static void *_p_iAwsFloatKeyTo_p_iAwsKey(void *x) {
+    return (void *)((iAwsKey *)  ((iAwsFloatKey *) x));
+}
+static void *_p_iSndSysSourceSoftware3DTo_p_iSndSysSource(void *x) {
+    return (void *)((iSndSysSource *) (iSndSysSourceSoftware *) ((iSndSysSourceSoftware3D *) x));
+}
+static void *_p_iSndSysSourceSoftwareTo_p_iSndSysSource(void *x) {
+    return (void *)((iSndSysSource *)  ((iSndSysSourceSoftware *) x));
+}
+static void *_p_iAwsComponentTo_p_iAwsSource(void *x) {
+    return (void *)((iAwsSource *)  ((iAwsComponent *) x));
+}
+static void *_p_csSimplePixmapTo_p_csPixmap(void *x) {
+    return (void *)((csPixmap *)  ((csSimplePixmap *) x));
+}
+static void *_p_csArrayCapacityDefaultTo_p_csArrayThresholdVariable(void *x) {
+    return (void *)((csArrayThresholdVariable *) (csArrayCapacityLinear<csArrayThresholdVariable > *) ((csArrayCapacityDefault *) x));
+}
+static void *_p_csArrayCapacityLinearTcsArrayThresholdVariable_tTo_p_csArrayThresholdVariable(void *x) {
+    return (void *)((csArrayThresholdVariable *)  ((csArrayCapacityLinear<csArrayThresholdVariable > *) x));
+}
+static void *_p_iSpriteCal3DSocketTo_p_iSpriteSocket(void *x) {
+    return (void *)((iSpriteSocket *)  ((iSpriteCal3DSocket *) x));
+}
+static void *_p_csPathTo_p_iPath(void *x) {
+    return (void *)((iPath *) (scfImplementation1<csPath,iPath > *) ((csPath *) x));
+}
+static void *_p_scfImplementation1TcsPath_iPath_tTo_p_iPath(void *x) {
+    return (void *)((iPath *)  ((scfImplementation1<csPath,iPath > *) x));
+}
+static void *_p_csVector3ArrayTo_p_csPoly3D(void *x) {
+    return (void *)((csPoly3D *)  ((csVector3Array *) x));
+}
+static void *_p_p_csOrthoTransformTo_p_p_csReversibleTransform(void *x) {
+    return (void *)((csReversibleTransform **)  ((csOrthoTransform **) x));
+}
+static void *_p_csOrthoTransformTo_p_csReversibleTransform(void *x) {
+    return (void *)((csReversibleTransform *)  ((csOrthoTransform *) x));
+}
+static void *_p_csReversibleTransformTo_p_csTransform(void *x) {
+    return (void *)((csTransform *)  ((csReversibleTransform *) x));
+}
+static void *_p_csOrthoTransformTo_p_csTransform(void *x) {
+    return (void *)((csTransform *) (csReversibleTransform *) ((csOrthoTransform *) x));
+}
+static void *_p_iParticlesObjectStateTo_p_iParticlesStateBase(void *x) {
+    return (void *)((iParticlesStateBase *)  ((iParticlesObjectState *) x));
+}
+static void *_p_iParticlesFactoryStateTo_p_iParticlesStateBase(void *x) {
+    return (void *)((iParticlesStateBase *)  ((iParticlesFactoryState *) x));
 }
 static swig_type_info _swigt__p_csRGBpixel[] = {{"_p_csRGBpixel", 0, "csRGBpixel *", 0, 0, 0, 0},{"_p_csRGBpixel", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iSaver[] = {{"_p_iSaver", 0, "iSaver *", 0, 0, 0, 0},{"_p_iSaver", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
@@ -188546,8 +188652,8 @@ static swig_type_info _swigt__p_p_iSector[] = {{"_p_p_iSector", 0, "iSector **",
 static swig_type_info _swigt__p_iSector[] = {{"_p_iSector", 0, "iSector *", 0, 0, 0, 0},{"_p_iSector", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p__csKeyCharType[] = {{"_p__csKeyCharType", 0, "enum _csKeyCharType *|csKeyCharType *", 0, 0, 0, 0},{"_p__csKeyCharType", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csRefArrayTcsShaderVariable_t[] = {{"_p_csRefArrayTcsShaderVariable_t", 0, "csRefArray<csShaderVariable > *", 0, 0, 0, 0},{"_p_csRefArrayTcsShaderVariable_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
-static swig_type_info _swigt__p_iStringSet[] = {{"_p_iStringSet", 0, "iStringSet *", 0, 0, 0, 0},{"_p_iStringSet", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csStringSet[] = {{"_p_csStringSet", 0, "csStringSet *", 0, 0, 0, 0},{"_p_csStringSet", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
+static swig_type_info _swigt__p_iStringSet[] = {{"_p_iStringSet", 0, "iStringSet *", 0, 0, 0, 0},{"_p_iStringSet", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iLightList[] = {{"_p_iLightList", 0, "iLightList *", 0, 0, 0, 0},{"_p_iLightList", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iSndSysSoftwareFilter3DProperties[] = {{"_p_iSndSysSoftwareFilter3DProperties", 0, "iSndSysSoftwareFilter3DProperties *", 0, 0, 0, 0},{"_p_iSndSysSoftwareFilter3DProperties", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csListenerProperties[] = {{"_p_csListenerProperties", 0, "csListenerProperties *", 0, 0, 0, 0},{"_p_csListenerProperties", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
@@ -188811,6 +188917,7 @@ static swig_type_info _swigt__p_csRefTiDocumentAttributeIterator_t[] = {{"_p_csR
 static swig_type_info _swigt__p_iEvent[] = {{"_p_iEvent", 0, "iEvent *", 0, 0, 0, 0},{"_p_iEvent", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csPtrTiObjectWatcher_t[] = {{"_p_csPtrTiObjectWatcher_t", 0, "csPtr<iObjectWatcher > *", 0, 0, 0, 0},{"_p_csPtrTiObjectWatcher_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iThingState[] = {{"_p_iThingState", 0, "iThingState *", 0, 0, 0, 0},{"_p_iThingState", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
+static swig_type_info _swigt__p_CS__ShaderVarName[] = {{"_p_CS__ShaderVarName", 0, "CS::ShaderVarName *", 0, 0, 0, 0},{"_p_CS__ShaderVarName", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_csPtrTiSequenceWrapper_t[] = {{"_p_csPtrTiSequenceWrapper_t", 0, "csPtr<iSequenceWrapper > *", 0, 0, 0, 0},{"_p_csPtrTiSequenceWrapper_t", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iHalo[] = {{"_p_iHalo", 0, "iHalo *", 0, 0, 0, 0},{"_p_iHalo", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
 static swig_type_info _swigt__p_iCollider[] = {{"_p_iCollider", 0, "iCollider *", 0, 0, 0, 0},{"_p_iCollider", 0, 0, 0, 0, 0, 0},{0, 0, 0, 0, 0, 0, 0}};
@@ -189083,8 +189190,8 @@ _swigt__p_p_iSector,
 _swigt__p_iSector, 
 _swigt__p__csKeyCharType, 
 _swigt__p_csRefArrayTcsShaderVariable_t, 
-_swigt__p_iStringSet, 
 _swigt__p_csStringSet, 
+_swigt__p_iStringSet, 
 _swigt__p_iLightList, 
 _swigt__p_iSndSysSoftwareFilter3DProperties, 
 _swigt__p_csListenerProperties, 
@@ -189348,6 +189455,7 @@ _swigt__p_csRefTiDocumentAttributeIterator_t,
 _swigt__p_iEvent, 
 _swigt__p_csPtrTiObjectWatcher_t, 
 _swigt__p_iThingState, 
+_swigt__p_CS__ShaderVarName, 
 _swigt__p_csPtrTiSequenceWrapper_t, 
 _swigt__p_iHalo, 
 _swigt__p_iCollider, 
@@ -189584,9 +189692,6 @@ static swig_const_info swig_const_table[] = {
 { SWIG_PY_POINTER, (char*)"CSFONT_ITALIC", 0, 0, (void *)"*italic", &SWIGTYPE_p_char},
 { SWIG_PY_POINTER, (char*)"CSFONT_COURIER", 0, 0, (void *)"*courier", &SWIGTYPE_p_char},
 { SWIG_PY_POINTER, (char*)"CSFONT_SMALL", 0, 0, (void *)"*small", &SWIGTYPE_p_char},
-{ SWIG_PY_POINTER, (char*)"CS_MATERIAL_VARNAME_DIFFUSE", 0, 0, (void *)"mat diffuse", &SWIGTYPE_p_char},
-{ SWIG_PY_POINTER, (char*)"CS_MATERIAL_VARNAME_AMBIENT", 0, 0, (void *)"mat ambient", &SWIGTYPE_p_char},
-{ SWIG_PY_POINTER, (char*)"CS_MATERIAL_VARNAME_REFLECTION", 0, 0, (void *)"mat reflection", &SWIGTYPE_p_char},
 { SWIG_PY_POINTER, (char*)"CS_MATERIAL_VARNAME_FLATCOLOR", 0, 0, (void *)"mat flatcolor", &SWIGTYPE_p_char},
 { SWIG_PY_POINTER, (char*)"CS_MATERIAL_TEXTURE_DIFFUSE", 0, 0, (void *)"tex diffuse", &SWIGTYPE_p_char},
 {0, 0, 0, 0.0, 0, 0}};
@@ -190327,6 +190432,9 @@ SWIGEXPORT(void) SWIG_init(void) {
     }
     {
         PyDict_SetItemString(d,"CS_FOG_MODE_EXP2", SWIG_From_int((int)(CS_FOG_MODE_EXP2))); 
+    }
+    {
+        PyDict_SetItemString(d,"CS_FOG_MODE_CRYSTALSPACE", SWIG_From_int((int)(CS_FOG_MODE_CRYSTALSPACE))); 
     }
     {
         PyDict_SetItemString(d,"CS_ENGINE_CACHE_READ", SWIG_From_int((int)(1))); 
@@ -191459,18 +191567,6 @@ SWIGEXPORT(void) SWIG_init(void) {
     {
         PyDict_SetItemString(d,"CS_TEXTURE_SCALE_DOWN", SWIG_From_int((int)(0x00000100))); 
     }
-    {
-        PyDict_SetItemString(d,"CS_DEFMAT_DIFFUSE", SWIG_From_double((double)(0.7f))); 
-    }
-    {
-        PyDict_SetItemString(d,"CS_DEFMAT_AMBIENT", SWIG_From_double((double)(0.0f))); 
-    }
-    {
-        PyDict_SetItemString(d,"CS_DEFMAT_REFLECTION", SWIG_From_double((double)(0.0f))); 
-    }
-    PyDict_SetItemString(d,"CS_MATERIAL_VARNAME_DIFFUSE", SWIG_FromCharPtr("mat diffuse"));
-    PyDict_SetItemString(d,"CS_MATERIAL_VARNAME_AMBIENT", SWIG_FromCharPtr("mat ambient"));
-    PyDict_SetItemString(d,"CS_MATERIAL_VARNAME_REFLECTION", SWIG_FromCharPtr("mat reflection"));
     PyDict_SetItemString(d,"CS_MATERIAL_VARNAME_FLATCOLOR", SWIG_FromCharPtr("mat flatcolor"));
     PyDict_SetItemString(d,"CS_MATERIAL_TEXTURE_DIFFUSE", SWIG_FromCharPtr("tex diffuse"));
     {
