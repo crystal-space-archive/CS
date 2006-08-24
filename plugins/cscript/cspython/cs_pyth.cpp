@@ -57969,7 +57969,7 @@ static PyObject *_wrap_iObjectModel_CreateLowerDetailPolygonMesh(PyObject *, PyO
 }
 
 
-static PyObject *_wrap_iObjectModel_GetObjectBoundingBox(PyObject *, PyObject *args) {
+static PyObject *_wrap_iObjectModel_GetObjectBoundingBox__SWIG_0(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iObjectModel *arg1 = (iObjectModel *) 0 ;
     csBox3 *arg2 = 0 ;
@@ -57992,6 +57992,83 @@ static PyObject *_wrap_iObjectModel_GetObjectBoundingBox(PyObject *, PyObject *a
     Py_INCREF(Py_None); resultobj = Py_None;
     return resultobj;
     fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iObjectModel_GetObjectBoundingBox__SWIG_1(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iObjectModel *arg1 = (iObjectModel *) 0 ;
+    csBox3 *result;
+    PyObject * obj0 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"O:iObjectModel_GetObjectBoundingBox",&obj0)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iObjectModel, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    {
+        csBox3 const &_result_ref = (arg1)->GetObjectBoundingBox();
+        result = (csBox3 *) &_result_ref;
+    }
+    
+    resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_csBox3, 0);
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iObjectModel_GetObjectBoundingBox(PyObject *self, PyObject *args) {
+    int argc;
+    PyObject *argv[3];
+    int ii;
+    
+    argc = PyObject_Length(args);
+    for (ii = 0; (ii < argc) && (ii < 2); ii++) {
+        argv[ii] = PyTuple_GetItem(args,ii);
+    }
+    if (argc == 1) {
+        int _v;
+        {
+            void *ptr;
+            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iObjectModel, 0) == -1) {
+                _v = 0;
+                PyErr_Clear();
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            return _wrap_iObjectModel_GetObjectBoundingBox__SWIG_1(self,args);
+        }
+    }
+    if (argc == 2) {
+        int _v;
+        {
+            void *ptr;
+            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iObjectModel, 0) == -1) {
+                _v = 0;
+                PyErr_Clear();
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *ptr = 0;
+                if (SWIG_ConvertPtr(argv[1], &ptr, SWIGTYPE_p_csBox3, 0) == -1) {
+                    _v = 0;
+                    PyErr_Clear();
+                } else {
+                    _v = (ptr != 0);
+                }
+            }
+            if (_v) {
+                return _wrap_iObjectModel_GetObjectBoundingBox__SWIG_0(self,args);
+            }
+        }
+    }
+    
+    PyErr_SetString(PyExc_NotImplementedError,"No matching function for overloaded 'iObjectModel_GetObjectBoundingBox'");
     return NULL;
 }
 

@@ -68664,7 +68664,7 @@ XS(_wrap_iObjectModel_CreateLowerDetailPolygonMesh) {
 }
 
 
-XS(_wrap_iObjectModel_GetObjectBoundingBox) {
+XS(_wrap_iObjectModel_GetObjectBoundingBox__SWIG_0) {
     {
         iObjectModel *arg1 = (iObjectModel *) 0 ;
         csBox3 *arg2 = 0 ;
@@ -68692,6 +68692,83 @@ XS(_wrap_iObjectModel_GetObjectBoundingBox) {
         ;
     }
     croak(Nullch);
+}
+
+
+XS(_wrap_iObjectModel_GetObjectBoundingBox__SWIG_1) {
+    {
+        iObjectModel *arg1 = (iObjectModel *) 0 ;
+        csBox3 *result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 1) || (items > 1)) {
+            SWIG_croak("Usage: iObjectModel_GetObjectBoundingBox(self);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_iObjectModel,0) < 0) {
+                SWIG_croak("Type error in argument 1 of iObjectModel_GetObjectBoundingBox. Expected _p_iObjectModel");
+            }
+        }
+        {
+            csBox3 const &_result_ref = (arg1)->GetObjectBoundingBox();
+            result = (csBox3 *) &_result_ref;
+        }
+        
+        ST(argvi) = sv_newmortal();
+        SWIG_MakePtr(ST(argvi++), (void *) result, SWIGTYPE_p_csBox3, SWIG_SHADOW|0);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_iObjectModel_GetObjectBoundingBox) {
+    dXSARGS;
+    
+    if (items == 1) {
+        int _v;
+        {
+            void *tmp;
+            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_iObjectModel, 0) == -1) {
+                _v = 0;
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iObjectModel_GetObjectBoundingBox__SWIG_1); return;
+        }
+    }
+    if (items == 2) {
+        int _v;
+        {
+            void *tmp;
+            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_iObjectModel, 0) == -1) {
+                _v = 0;
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *tmp;
+                if (SWIG_ConvertPtr(ST(1), (void **) &tmp, SWIGTYPE_p_csBox3, 0) == -1) {
+                    _v = 0;
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iObjectModel_GetObjectBoundingBox__SWIG_0); return;
+            }
+        }
+    }
+    
+    croak("No matching function for overloaded 'iObjectModel_GetObjectBoundingBox'");
+    XSRETURN(0);
 }
 
 
