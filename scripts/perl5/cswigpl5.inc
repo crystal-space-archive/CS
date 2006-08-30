@@ -27031,6 +27031,120 @@ XS(_wrap_csPlane3_ClipPolygon__SWIG_1) {
 }
 
 
+XS(_wrap_csPlane3_ClipPolygon__SWIG_2) {
+    {
+        csPlane3 *arg1 = (csPlane3 *) 0 ;
+        csVector3 *arg2 = (csVector3 *) 0 ;
+        size_t arg3 ;
+        csVector3 *arg4 = (csVector3 *) 0 ;
+        size_t *arg5 = 0 ;
+        csVertexStatus *arg6 = (csVertexStatus *) 0 ;
+        bool arg7 ;
+        uint8 result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 7) || (items > 7)) {
+            SWIG_croak("Usage: csPlane3_ClipPolygon(self,InVerts,InCount,OutPolygon,OutCount,OutStatus,reversed);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_csPlane3,0) < 0) {
+                SWIG_croak("Type error in argument 1 of csPlane3_ClipPolygon. Expected _p_csPlane3");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(1), (void **) &arg2, SWIGTYPE_p_csVector3,0) < 0) {
+                SWIG_croak("Type error in argument 2 of csPlane3_ClipPolygon. Expected _p_csVector3");
+            }
+        }
+        arg3 = (size_t) SvUV(ST(2));
+        {
+            if (SWIG_ConvertPtr(ST(3), (void **) &arg4, SWIGTYPE_p_csVector3,0) < 0) {
+                SWIG_croak("Type error in argument 4 of csPlane3_ClipPolygon. Expected _p_csVector3");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(4), (void **) &arg5, SWIGTYPE_p_size_t,0) < 0) {
+                SWIG_croak("Type error in argument 5 of csPlane3_ClipPolygon. Expected _p_size_t");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(5), (void **) &arg6, SWIGTYPE_p_csVertexStatus,0) < 0) {
+                SWIG_croak("Type error in argument 6 of csPlane3_ClipPolygon. Expected _p_csVertexStatus");
+            }
+        }
+        arg7 = (bool) SvIV(ST(6));
+        result = ((csPlane3 const *)arg1)->ClipPolygon((csVector3 const *)arg2,arg3,arg4,*arg5,arg6,arg7);
+        
+        {
+            uint8 * resultobj = new uint8((uint8 &)result);
+            ST(argvi) = sv_newmortal();
+            SWIG_MakePtr(ST(argvi++), (void *) resultobj, SWIGTYPE_p_uint8_t, 0|SWIG_OWNER);
+        }
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
+XS(_wrap_csPlane3_ClipPolygon__SWIG_3) {
+    {
+        csPlane3 *arg1 = (csPlane3 *) 0 ;
+        csVector3 *arg2 = (csVector3 *) 0 ;
+        size_t arg3 ;
+        csVector3 *arg4 = (csVector3 *) 0 ;
+        size_t *arg5 = 0 ;
+        csVertexStatus *arg6 = (csVertexStatus *) 0 ;
+        uint8 result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 6) || (items > 6)) {
+            SWIG_croak("Usage: csPlane3_ClipPolygon(self,InVerts,InCount,OutPolygon,OutCount,OutStatus);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_csPlane3,0) < 0) {
+                SWIG_croak("Type error in argument 1 of csPlane3_ClipPolygon. Expected _p_csPlane3");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(1), (void **) &arg2, SWIGTYPE_p_csVector3,0) < 0) {
+                SWIG_croak("Type error in argument 2 of csPlane3_ClipPolygon. Expected _p_csVector3");
+            }
+        }
+        arg3 = (size_t) SvUV(ST(2));
+        {
+            if (SWIG_ConvertPtr(ST(3), (void **) &arg4, SWIGTYPE_p_csVector3,0) < 0) {
+                SWIG_croak("Type error in argument 4 of csPlane3_ClipPolygon. Expected _p_csVector3");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(4), (void **) &arg5, SWIGTYPE_p_size_t,0) < 0) {
+                SWIG_croak("Type error in argument 5 of csPlane3_ClipPolygon. Expected _p_size_t");
+            }
+        }
+        {
+            if (SWIG_ConvertPtr(ST(5), (void **) &arg6, SWIGTYPE_p_csVertexStatus,0) < 0) {
+                SWIG_croak("Type error in argument 6 of csPlane3_ClipPolygon. Expected _p_csVertexStatus");
+            }
+        }
+        result = ((csPlane3 const *)arg1)->ClipPolygon((csVector3 const *)arg2,arg3,arg4,*arg5,arg6);
+        
+        {
+            uint8 * resultobj = new uint8((uint8 &)result);
+            ST(argvi) = sv_newmortal();
+            SWIG_MakePtr(ST(argvi++), (void *) resultobj, SWIGTYPE_p_uint8_t, 0|SWIG_OWNER);
+        }
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
 XS(_wrap_csPlane3_ClipPolygon) {
     dXSARGS;
     
@@ -27102,6 +27216,139 @@ XS(_wrap_csPlane3_ClipPolygon) {
                     }
                     if (_v) {
                         (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_csPlane3_ClipPolygon__SWIG_0); return;
+                    }
+                }
+            }
+        }
+    }
+    if (items == 6) {
+        int _v;
+        {
+            void *tmp;
+            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_csPlane3, 0) == -1) {
+                _v = 0;
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *tmp;
+                if (SWIG_ConvertPtr(ST(1), (void **) &tmp, SWIGTYPE_p_csVector3, 0) == -1) {
+                    _v = 0;
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                {
+                    void *tmp;
+                    if (SWIG_ConvertPtr(ST(2), (void **) &tmp, SWIGTYPE_p_size_t, 0) == -1) {
+                        _v = 0;
+                    } else {
+                        _v = 1;
+                    }
+                }
+                if (_v) {
+                    {
+                        void *tmp;
+                        if (SWIG_ConvertPtr(ST(3), (void **) &tmp, SWIGTYPE_p_csVector3, 0) == -1) {
+                            _v = 0;
+                        } else {
+                            _v = 1;
+                        }
+                    }
+                    if (_v) {
+                        {
+                            void *tmp;
+                            if (SWIG_ConvertPtr(ST(4), (void **) &tmp, SWIGTYPE_p_size_t, 0) == -1) {
+                                _v = 0;
+                            } else {
+                                _v = 1;
+                            }
+                        }
+                        if (_v) {
+                            {
+                                void *tmp;
+                                if (SWIG_ConvertPtr(ST(5), (void **) &tmp, SWIGTYPE_p_csVertexStatus, 0) == -1) {
+                                    _v = 0;
+                                } else {
+                                    _v = 1;
+                                }
+                            }
+                            if (_v) {
+                                (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_csPlane3_ClipPolygon__SWIG_3); return;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (items == 7) {
+        int _v;
+        {
+            void *tmp;
+            if (SWIG_ConvertPtr(ST(0), (void **) &tmp, SWIGTYPE_p_csPlane3, 0) == -1) {
+                _v = 0;
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *tmp;
+                if (SWIG_ConvertPtr(ST(1), (void **) &tmp, SWIGTYPE_p_csVector3, 0) == -1) {
+                    _v = 0;
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                {
+                    void *tmp;
+                    if (SWIG_ConvertPtr(ST(2), (void **) &tmp, SWIGTYPE_p_size_t, 0) == -1) {
+                        _v = 0;
+                    } else {
+                        _v = 1;
+                    }
+                }
+                if (_v) {
+                    {
+                        void *tmp;
+                        if (SWIG_ConvertPtr(ST(3), (void **) &tmp, SWIGTYPE_p_csVector3, 0) == -1) {
+                            _v = 0;
+                        } else {
+                            _v = 1;
+                        }
+                    }
+                    if (_v) {
+                        {
+                            void *tmp;
+                            if (SWIG_ConvertPtr(ST(4), (void **) &tmp, SWIGTYPE_p_size_t, 0) == -1) {
+                                _v = 0;
+                            } else {
+                                _v = 1;
+                            }
+                        }
+                        if (_v) {
+                            {
+                                void *tmp;
+                                if (SWIG_ConvertPtr(ST(5), (void **) &tmp, SWIGTYPE_p_csVertexStatus, 0) == -1) {
+                                    _v = 0;
+                                } else {
+                                    _v = 1;
+                                }
+                            }
+                            if (_v) {
+                                {
+                                    _v = SvIOK(ST(6)) ? 1 : 0;
+                                }
+                                if (_v) {
+                                    (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_csPlane3_ClipPolygon__SWIG_2); return;
+                                }
+                            }
+                        }
                     }
                 }
             }
