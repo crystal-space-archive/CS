@@ -15331,6 +15331,33 @@ XS(_wrap_csVector3_UnitAxisClamped) {
 }
 
 
+XS(_wrap_csVector3_DominantAxis) {
+    {
+        csVector3 *arg1 = (csVector3 *) 0 ;
+        size_t result;
+        int argvi = 0;
+        dXSARGS;
+        
+        if ((items < 1) || (items > 1)) {
+            SWIG_croak("Usage: csVector3_DominantAxis(self);");
+        }
+        {
+            if (SWIG_ConvertPtr(ST(0), (void **) &arg1, SWIGTYPE_p_csVector3,0) < 0) {
+                SWIG_croak("Type error in argument 1 of csVector3_DominantAxis. Expected _p_csVector3");
+            }
+        }
+        result = ((csVector3 const *)arg1)->DominantAxis();
+        
+        ST(argvi) = sv_newmortal();
+        sv_setuv(ST(argvi++), (UV) result);
+        XSRETURN(argvi);
+        fail:
+        ;
+    }
+    croak(Nullch);
+}
+
+
 XS(_wrap_csVector3___add____SWIG_1) {
     {
         csVector3 *arg1 = (csVector3 *) 0 ;
@@ -215646,6 +215673,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csVector3_Normalize", _wrap_csVector3_Normalize},
 {"cspacec::csVector3_IsZero", _wrap_csVector3_IsZero},
 {"cspacec::csVector3_UnitAxisClamped", _wrap_csVector3_UnitAxisClamped},
+{"cspacec::csVector3_DominantAxis", _wrap_csVector3_DominantAxis},
 {"cspacec::csVector3___add__", _wrap_csVector3___add__},
 {"cspacec::csVector3___subtr__", _wrap_csVector3___subtr__},
 {"cspacec::csVector3___mult__", _wrap_csVector3___mult__},
