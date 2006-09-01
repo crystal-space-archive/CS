@@ -12751,6 +12751,26 @@ static PyObject *_wrap_csVector3_UnitAxisClamped(PyObject *, PyObject *args) {
 }
 
 
+static PyObject *_wrap_csVector3_DominantAxis(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    csVector3 *arg1 = (csVector3 *) 0 ;
+    size_t result;
+    PyObject * obj0 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"O:csVector3_DominantAxis",&obj0)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_csVector3, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    result = ((csVector3 const *)arg1)->DominantAxis();
+    
+    {
+        resultobj = SWIG_From_unsigned_SS_long((unsigned long)(result)); 
+    }
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
 static PyObject *_wrap_csVector3___add__(PyObject *, PyObject *args) {
     PyObject *resultobj;
     csVector3 *arg1 = (csVector3 *) 0 ;
@@ -182576,6 +182596,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csVector3_Normalize", _wrap_csVector3_Normalize, METH_VARARGS, NULL},
 	 { (char *)"csVector3_IsZero", _wrap_csVector3_IsZero, METH_VARARGS, NULL},
 	 { (char *)"csVector3_UnitAxisClamped", _wrap_csVector3_UnitAxisClamped, METH_VARARGS, NULL},
+	 { (char *)"csVector3_DominantAxis", _wrap_csVector3_DominantAxis, METH_VARARGS, NULL},
 	 { (char *)"csVector3___add__", _wrap_csVector3___add__, METH_VARARGS, NULL},
 	 { (char *)"csVector3___sub__", _wrap_csVector3___sub__, METH_VARARGS, NULL},
 	 { (char *)"csVector3___mul__", _wrap_csVector3___mul__, METH_VARARGS, NULL},
