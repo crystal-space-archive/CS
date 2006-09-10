@@ -122268,7 +122268,77 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iParticleEmitter_EmitParticles(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iParticleEmitter_EmitParticles__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iParticleEmitter *arg1 = (iParticleEmitter *) 0 ;
+  iParticleSystemBase *arg2 = (iParticleSystemBase *) 0 ;
+  csParticleBuffer *arg3 = 0 ;
+  float arg4 ;
+  float arg5 ;
+  csReversibleTransform *arg6 = (csReversibleTransform *) (csReversibleTransform *)0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
+  float val4 ;
+  int ecode4 = 0 ;
+  float val5 ;
+  int ecode5 = 0 ;
+  void *argp6 = 0 ;
+  int res6 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  PyObject * obj3 = 0 ;
+  PyObject * obj4 = 0 ;
+  PyObject * obj5 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOOOOO:iParticleEmitter_EmitParticles",&obj0,&obj1,&obj2,&obj3,&obj4,&obj5)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iParticleEmitter, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleEmitter_EmitParticles" "', argument " "1"" of type '" "iParticleEmitter *""'"); 
+  }
+  arg1 = reinterpret_cast<iParticleEmitter * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iParticleSystemBase, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iParticleEmitter_EmitParticles" "', argument " "2"" of type '" "iParticleSystemBase *""'"); 
+  }
+  arg2 = reinterpret_cast<iParticleSystemBase * >(argp2);
+  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csParticleBuffer,  0  | 0);
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iParticleEmitter_EmitParticles" "', argument " "3"" of type '" "csParticleBuffer const &""'"); 
+  }
+  if (!argp3) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iParticleEmitter_EmitParticles" "', argument " "3"" of type '" "csParticleBuffer const &""'"); 
+  }
+  arg3 = reinterpret_cast<csParticleBuffer * >(argp3);
+  ecode4 = SWIG_AsVal_float(obj3, &val4);
+  if (!SWIG_IsOK(ecode4)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iParticleEmitter_EmitParticles" "', argument " "4"" of type '" "float""'");
+  } 
+  arg4 = static_cast<float >(val4);
+  ecode5 = SWIG_AsVal_float(obj4, &val5);
+  if (!SWIG_IsOK(ecode5)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iParticleEmitter_EmitParticles" "', argument " "5"" of type '" "float""'");
+  } 
+  arg5 = static_cast<float >(val5);
+  res6 = SWIG_ConvertPtr(obj5, &argp6,SWIGTYPE_p_csReversibleTransform, 0 |  0 );
+  if (!SWIG_IsOK(res6)) {
+    SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iParticleEmitter_EmitParticles" "', argument " "6"" of type '" "csReversibleTransform const *const""'"); 
+  }
+  arg6 = reinterpret_cast<csReversibleTransform * >(argp6);
+  (arg1)->EmitParticles(arg2,(csParticleBuffer const &)*arg3,arg4,arg5,(csReversibleTransform const *)arg6);
+  
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iParticleEmitter_EmitParticles__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iParticleEmitter *arg1 = (iParticleEmitter *) 0 ;
   iParticleSystemBase *arg2 = (iParticleSystemBase *) 0 ;
@@ -122325,6 +122395,88 @@ SWIGINTERN PyObject *_wrap_iParticleEmitter_EmitParticles(PyObject *SWIGUNUSEDPA
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iParticleEmitter_EmitParticles(PyObject *self, PyObject *args) {
+  int argc;
+  PyObject *argv[7];
+  int ii;
+  
+  if (!PyTuple_Check(args)) SWIG_fail;
+  argc = PyObject_Length(args);
+  for (ii = 0; (ii < argc) && (ii < 6); ii++) {
+    argv[ii] = PyTuple_GET_ITEM(args,ii);
+  }
+  if (argc == 5) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iParticleEmitter, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iParticleSystemBase, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        int res = SWIG_ConvertPtr(argv[2], 0, SWIGTYPE_p_csParticleBuffer, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          {
+            int res = SWIG_AsVal_float(argv[3], NULL);
+            _v = SWIG_CheckState(res);
+          }
+          if (_v) {
+            {
+              int res = SWIG_AsVal_float(argv[4], NULL);
+              _v = SWIG_CheckState(res);
+            }
+            if (_v) {
+              return _wrap_iParticleEmitter_EmitParticles__SWIG_1(self, args);
+            }
+          }
+        }
+      }
+    }
+  }
+  if (argc == 6) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iParticleEmitter, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iParticleSystemBase, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        int res = SWIG_ConvertPtr(argv[2], 0, SWIGTYPE_p_csParticleBuffer, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          {
+            int res = SWIG_AsVal_float(argv[3], NULL);
+            _v = SWIG_CheckState(res);
+          }
+          if (_v) {
+            {
+              int res = SWIG_AsVal_float(argv[4], NULL);
+              _v = SWIG_CheckState(res);
+            }
+            if (_v) {
+              void *vptr = 0;
+              int res = SWIG_ConvertPtr(argv[5], &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+              _v = SWIG_CheckState(res);
+              if (_v) {
+                return _wrap_iParticleEmitter_EmitParticles__SWIG_0(self, args);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  
+fail:
+  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iParticleEmitter_EmitParticles'");
   return NULL;
 }
 
@@ -122781,29 +122933,29 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iParticleSystemBase_SetLocalMode(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iParticleSystemBase_SetTransformMode(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iParticleSystemBase *arg1 = (iParticleSystemBase *) 0 ;
-  bool arg2 ;
+  csParticleTransformMode arg2 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  bool val2 ;
+  int val2 ;
   int ecode2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
-  if (!PyArg_ParseTuple(args,(char *)"OO:iParticleSystemBase_SetLocalMode",&obj0,&obj1)) SWIG_fail;
+  if (!PyArg_ParseTuple(args,(char *)"OO:iParticleSystemBase_SetTransformMode",&obj0,&obj1)) SWIG_fail;
   res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iParticleSystemBase, 0 |  0 );
   if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystemBase_SetLocalMode" "', argument " "1"" of type '" "iParticleSystemBase *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystemBase_SetTransformMode" "', argument " "1"" of type '" "iParticleSystemBase *""'"); 
   }
   arg1 = reinterpret_cast<iParticleSystemBase * >(argp1);
-  ecode2 = SWIG_AsVal_bool(obj1, &val2);
+  ecode2 = SWIG_AsVal_int(obj1, &val2);
   if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleSystemBase_SetLocalMode" "', argument " "2"" of type '" "bool""'");
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleSystemBase_SetTransformMode" "', argument " "2"" of type '" "csParticleTransformMode""'");
   } 
-  arg2 = static_cast<bool >(val2);
-  (arg1)->SetLocalMode(arg2);
+  arg2 = static_cast<csParticleTransformMode >(val2);
+  (arg1)->SetTransformMode(arg2);
   
   resultobj = SWIG_Py_Void();
   return resultobj;
@@ -122812,23 +122964,23 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iParticleSystemBase_GetLocalMode(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iParticleSystemBase_GetTransformMode(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iParticleSystemBase *arg1 = (iParticleSystemBase *) 0 ;
-  bool result;
+  csParticleTransformMode result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
   
-  if (!PyArg_ParseTuple(args,(char *)"O:iParticleSystemBase_GetLocalMode",&obj0)) SWIG_fail;
+  if (!PyArg_ParseTuple(args,(char *)"O:iParticleSystemBase_GetTransformMode",&obj0)) SWIG_fail;
   res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iParticleSystemBase, 0 |  0 );
   if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystemBase_GetLocalMode" "', argument " "1"" of type '" "iParticleSystemBase const *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystemBase_GetTransformMode" "', argument " "1"" of type '" "iParticleSystemBase const *""'"); 
   }
   arg1 = reinterpret_cast<iParticleSystemBase * >(argp1);
-  result = (bool)((iParticleSystemBase const *)arg1)->GetLocalMode();
+  result = (csParticleTransformMode)((iParticleSystemBase const *)arg1)->GetTransformMode();
   
-  resultobj = SWIG_From_bool(static_cast<bool >(result));
+  resultobj = SWIG_From_int(static_cast<int >(result));
   return resultobj;
 fail:
   return NULL;
@@ -217843,8 +217995,8 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iParticleSystemBase_GetIntegrationMode", _wrap_iParticleSystemBase_GetIntegrationMode, METH_VARARGS, NULL},
 	 { (char *)"iParticleSystemBase_SetCommonDirection", _wrap_iParticleSystemBase_SetCommonDirection, METH_VARARGS, NULL},
 	 { (char *)"iParticleSystemBase_GetCommonDirection", _wrap_iParticleSystemBase_GetCommonDirection, METH_VARARGS, NULL},
-	 { (char *)"iParticleSystemBase_SetLocalMode", _wrap_iParticleSystemBase_SetLocalMode, METH_VARARGS, NULL},
-	 { (char *)"iParticleSystemBase_GetLocalMode", _wrap_iParticleSystemBase_GetLocalMode, METH_VARARGS, NULL},
+	 { (char *)"iParticleSystemBase_SetTransformMode", _wrap_iParticleSystemBase_SetTransformMode, METH_VARARGS, NULL},
+	 { (char *)"iParticleSystemBase_GetTransformMode", _wrap_iParticleSystemBase_GetTransformMode, METH_VARARGS, NULL},
 	 { (char *)"iParticleSystemBase_SetUseIndividualSize", _wrap_iParticleSystemBase_SetUseIndividualSize, METH_VARARGS, NULL},
 	 { (char *)"iParticleSystemBase_GetUseIndividualSize", _wrap_iParticleSystemBase_GetUseIndividualSize, METH_VARARGS, NULL},
 	 { (char *)"iParticleSystemBase_SetParticleSize", _wrap_iParticleSystemBase_SetParticleSize, METH_VARARGS, NULL},
@@ -227426,6 +227578,9 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "CS_PARTICLE_INTEGRATE_NONE",SWIG_From_int(static_cast<int >(CS_PARTICLE_INTEGRATE_NONE)));
   SWIG_Python_SetConstant(d, "CS_PARTICLE_INTEGRATE_LINEAR",SWIG_From_int(static_cast<int >(CS_PARTICLE_INTEGRATE_LINEAR)));
   SWIG_Python_SetConstant(d, "CS_PARTICLE_INTEGRATE_BOTH",SWIG_From_int(static_cast<int >(CS_PARTICLE_INTEGRATE_BOTH)));
+  SWIG_Python_SetConstant(d, "CS_PARTICLE_LOCAL_MODE",SWIG_From_int(static_cast<int >(CS_PARTICLE_LOCAL_MODE)));
+  SWIG_Python_SetConstant(d, "CS_PARTICLE_LOCAL_EMITTER",SWIG_From_int(static_cast<int >(CS_PARTICLE_LOCAL_EMITTER)));
+  SWIG_Python_SetConstant(d, "CS_PARTICLE_WORLD_MODE",SWIG_From_int(static_cast<int >(CS_PARTICLE_WORLD_MODE)));
   SWIG_Python_SetConstant(d, "CS_PARTICLE_BUILTIN_CENTER",SWIG_From_int(static_cast<int >(CS_PARTICLE_BUILTIN_CENTER)));
   SWIG_Python_SetConstant(d, "CS_PARTICLE_BUILTIN_VOLUME",SWIG_From_int(static_cast<int >(CS_PARTICLE_BUILTIN_VOLUME)));
   SWIG_Python_SetConstant(d, "CS_PARTICLE_BUILTIN_SURFACE",SWIG_From_int(static_cast<int >(CS_PARTICLE_BUILTIN_SURFACE)));

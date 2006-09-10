@@ -160115,7 +160115,88 @@ XS(_wrap_iParticleEmitter_ParticlesToEmit) {
 }
 
 
-XS(_wrap_iParticleEmitter_EmitParticles) {
+XS(_wrap_iParticleEmitter_EmitParticles__SWIG_0) {
+  {
+    iParticleEmitter *arg1 = (iParticleEmitter *) 0 ;
+    iParticleSystemBase *arg2 = (iParticleSystemBase *) 0 ;
+    csParticleBuffer *arg3 = 0 ;
+    float arg4 ;
+    float arg5 ;
+    csReversibleTransform *arg6 = (csReversibleTransform *) (csReversibleTransform *)0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    float val4 ;
+    int ecode4 = 0 ;
+    float val5 ;
+    int ecode5 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 6) || (items > 6)) {
+      SWIG_croak("Usage: iParticleEmitter_EmitParticles(self,system,particleBuffer,dt,totalTime,emitterToParticle);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleEmitter, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleEmitter_EmitParticles" "', argument " "1"" of type '" "iParticleEmitter *""'"); 
+    }
+    arg1 = reinterpret_cast<iParticleEmitter * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iParticleSystemBase, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iParticleEmitter_EmitParticles" "', argument " "2"" of type '" "iParticleSystemBase *""'"); 
+    }
+    arg2 = reinterpret_cast<iParticleSystemBase * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csParticleBuffer,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iParticleEmitter_EmitParticles" "', argument " "3"" of type '" "csParticleBuffer const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iParticleEmitter_EmitParticles" "', argument " "3"" of type '" "csParticleBuffer const &""'"); 
+    }
+    arg3 = reinterpret_cast<csParticleBuffer * >(argp3);
+    ecode4 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iParticleEmitter_EmitParticles" "', argument " "4"" of type '" "float""'");
+    } 
+    arg4 = static_cast<float >(val4);
+    ecode5 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iParticleEmitter_EmitParticles" "', argument " "5"" of type '" "float""'");
+    } 
+    arg5 = static_cast<float >(val5);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_csReversibleTransform, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iParticleEmitter_EmitParticles" "', argument " "6"" of type '" "csReversibleTransform const *const""'"); 
+    }
+    arg6 = reinterpret_cast<csReversibleTransform * >(argp6);
+    (arg1)->EmitParticles(arg2,(csParticleBuffer const &)*arg3,arg4,arg5,(csReversibleTransform const *)arg6);
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleEmitter_EmitParticles__SWIG_1) {
   {
     iParticleEmitter *arg1 = (iParticleEmitter *) 0 ;
     iParticleSystemBase *arg2 = (iParticleSystemBase *) 0 ;
@@ -160183,6 +160264,153 @@ XS(_wrap_iParticleEmitter_EmitParticles) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iParticleEmitter_EmitParticles) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 5) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iParticleEmitter, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iParticleSystemBase, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csParticleBuffer, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 6) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iParticleEmitter, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iParticleSystemBase, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csParticleBuffer, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iParticleEmitter_EmitParticles__SWIG_1); return;
+    case 2:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iParticleEmitter_EmitParticles__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iParticleEmitter_EmitParticles'");
+  XSRETURN(0);
 }
 
 
@@ -160738,31 +160966,31 @@ XS(_wrap_iParticleSystemBase_GetCommonDirection) {
 }
 
 
-XS(_wrap_iParticleSystemBase_SetLocalMode) {
+XS(_wrap_iParticleSystemBase_SetTransformMode) {
   {
     iParticleSystemBase *arg1 = (iParticleSystemBase *) 0 ;
-    bool arg2 ;
+    csParticleTransformMode arg2 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    bool val2 ;
+    int val2 ;
     int ecode2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iParticleSystemBase_SetLocalMode(self,local);");
+      SWIG_croak("Usage: iParticleSystemBase_SetTransformMode(self,mode);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleSystemBase, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystemBase_SetLocalMode" "', argument " "1"" of type '" "iParticleSystemBase *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystemBase_SetTransformMode" "', argument " "1"" of type '" "iParticleSystemBase *""'"); 
     }
     arg1 = reinterpret_cast<iParticleSystemBase * >(argp1);
-    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleSystemBase_SetLocalMode" "', argument " "2"" of type '" "bool""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleSystemBase_SetTransformMode" "', argument " "2"" of type '" "csParticleTransformMode""'");
     } 
-    arg2 = static_cast<bool >(val2);
-    (arg1)->SetLocalMode(arg2);
+    arg2 = static_cast<csParticleTransformMode >(val2);
+    (arg1)->SetTransformMode(arg2);
     
     
     
@@ -160776,26 +161004,26 @@ XS(_wrap_iParticleSystemBase_SetLocalMode) {
 }
 
 
-XS(_wrap_iParticleSystemBase_GetLocalMode) {
+XS(_wrap_iParticleSystemBase_GetTransformMode) {
   {
     iParticleSystemBase *arg1 = (iParticleSystemBase *) 0 ;
-    bool result;
+    csParticleTransformMode result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iParticleSystemBase_GetLocalMode(self);");
+      SWIG_croak("Usage: iParticleSystemBase_GetTransformMode(self);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleSystemBase, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystemBase_GetLocalMode" "', argument " "1"" of type '" "iParticleSystemBase const *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystemBase_GetTransformMode" "', argument " "1"" of type '" "iParticleSystemBase const *""'"); 
     }
     arg1 = reinterpret_cast<iParticleSystemBase * >(argp1);
-    result = (bool)((iParticleSystemBase const *)arg1)->GetLocalMode();
+    result = (csParticleTransformMode)((iParticleSystemBase const *)arg1)->GetTransformMode();
     
-    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast<bool >(result)); argvi++ ;
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast<int >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -288630,8 +288858,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleSystemBase_GetIntegrationMode", _wrap_iParticleSystemBase_GetIntegrationMode},
 {"cspacec::iParticleSystemBase_SetCommonDirection", _wrap_iParticleSystemBase_SetCommonDirection},
 {"cspacec::iParticleSystemBase_GetCommonDirection", _wrap_iParticleSystemBase_GetCommonDirection},
-{"cspacec::iParticleSystemBase_SetLocalMode", _wrap_iParticleSystemBase_SetLocalMode},
-{"cspacec::iParticleSystemBase_GetLocalMode", _wrap_iParticleSystemBase_GetLocalMode},
+{"cspacec::iParticleSystemBase_SetTransformMode", _wrap_iParticleSystemBase_SetTransformMode},
+{"cspacec::iParticleSystemBase_GetTransformMode", _wrap_iParticleSystemBase_GetTransformMode},
 {"cspacec::iParticleSystemBase_SetUseIndividualSize", _wrap_iParticleSystemBase_SetUseIndividualSize},
 {"cspacec::iParticleSystemBase_GetUseIndividualSize", _wrap_iParticleSystemBase_GetUseIndividualSize},
 {"cspacec::iParticleSystemBase_SetParticleSize", _wrap_iParticleSystemBase_SetParticleSize},
@@ -292089,6 +292317,21 @@ XS(SWIG_init) {
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_INTEGRATE_BOTH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast<int >(CS_PARTICLE_INTEGRATE_BOTH)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_LOCAL_MODE", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast<int >(CS_PARTICLE_LOCAL_MODE)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_LOCAL_EMITTER", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast<int >(CS_PARTICLE_LOCAL_EMITTER)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_WORLD_MODE", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast<int >(CS_PARTICLE_WORLD_MODE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csParticle, (void*) "cspace::csParticle");
