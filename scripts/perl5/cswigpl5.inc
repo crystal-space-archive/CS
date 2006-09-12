@@ -116180,6 +116180,192 @@ XS(_wrap_iEngine_RemoveObject) {
 }
 
 
+XS(_wrap_iEngine_DelayedRemoveObject) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    csTicks arg2 ;
+    iBase *arg3 = (iBase *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iEngine_DelayedRemoveObject(self,delay,object);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_DelayedRemoveObject" "', argument " "1"" of type '" "iEngine *""'"); 
+    }
+    arg1 = reinterpret_cast<iEngine * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iEngine_DelayedRemoveObject" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast<csTicks >(val2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iBase, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iEngine_DelayedRemoveObject" "', argument " "3"" of type '" "iBase *""'"); 
+    }
+    arg3 = reinterpret_cast<iBase * >(argp3);
+    (arg1)->DelayedRemoveObject(arg2,arg3);
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEngine_RemoveDelayedRemoves__SWIG_0) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iEngine_RemoveDelayedRemoves(self,remove);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_RemoveDelayedRemoves" "', argument " "1"" of type '" "iEngine *""'"); 
+    }
+    arg1 = reinterpret_cast<iEngine * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iEngine_RemoveDelayedRemoves" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast<bool >(val2);
+    (arg1)->RemoveDelayedRemoves(arg2);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEngine_RemoveDelayedRemoves__SWIG_1) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iEngine_RemoveDelayedRemoves(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_RemoveDelayedRemoves" "', argument " "1"" of type '" "iEngine *""'"); 
+    }
+    arg1 = reinterpret_cast<iEngine * >(argp1);
+    (arg1)->RemoveDelayedRemoves();
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEngine_RemoveDelayedRemoves) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEngine, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEngine, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iEngine_RemoveDelayedRemoves__SWIG_1); return;
+    case 2:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap_iEngine_RemoveDelayedRemoves__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iEngine_RemoveDelayedRemoves'");
+  XSRETURN(0);
+}
+
+
 XS(_wrap_iEngine_DeleteAll) {
   {
     iEngine *arg1 = (iEngine *) 0 ;
@@ -287928,6 +288114,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEngine_GetCollections", _wrap_iEngine_GetCollections},
 {"cspacec::iEngine_FindCollection", _wrap_iEngine_FindCollection},
 {"cspacec::iEngine_RemoveObject", _wrap_iEngine_RemoveObject},
+{"cspacec::iEngine_DelayedRemoveObject", _wrap_iEngine_DelayedRemoveObject},
+{"cspacec::iEngine_RemoveDelayedRemoves", _wrap_iEngine_RemoveDelayedRemoves},
 {"cspacec::iEngine_DeleteAll", _wrap_iEngine_DeleteAll},
 {"cspacec::iEngine_ResetWorldSpecificSettings", _wrap_iEngine_ResetWorldSpecificSettings},
 {"cspacec::delete_iEngine", _wrap_delete_iEngine},
