@@ -12761,6 +12761,267 @@ XS(_wrap_delete_csColor4) {
 }
 
 
+XS(_wrap___div____SWIG_0) {
+  {
+    csColor4 *arg1 = 0 ;
+    float arg2 ;
+    csColor4 result;
+    void *argp1 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: __div__(v,f);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "__div__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "__div__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    arg1 = reinterpret_cast<csColor4 * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "__div__" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast<float >(val2);
+    result = operator /((csColor4 const &)*arg1,arg2);
+    
+    ST(argvi) = SWIG_NewPointerObj((new csColor4(static_cast<const csColor4& >(result))), SWIGTYPE_p_csColor4, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap___mult____SWIG_0) {
+  {
+    csColor4 *arg1 = 0 ;
+    csColor4 *arg2 = 0 ;
+    csColor4 result;
+    void *argp1 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: __mult__(v1,v2);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "__mult__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "__mult__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    arg1 = reinterpret_cast<csColor4 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "__mult__" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "__mult__" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    arg2 = reinterpret_cast<csColor4 * >(argp2);
+    result = operator *((csColor4 const &)*arg1,(csColor4 const &)*arg2);
+    
+    ST(argvi) = SWIG_NewPointerObj((new csColor4(static_cast<const csColor4& >(result))), SWIGTYPE_p_csColor4, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap___mult____SWIG_1) {
+  {
+    csColor4 *arg1 = 0 ;
+    float arg2 ;
+    csColor4 result;
+    void *argp1 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: __mult__(s,f);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "__mult__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "__mult__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    arg1 = reinterpret_cast<csColor4 * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "__mult__" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast<float >(val2);
+    result = operator *((csColor4 const &)*arg1,arg2);
+    
+    ST(argvi) = SWIG_NewPointerObj((new csColor4(static_cast<const csColor4& >(result))), SWIGTYPE_p_csColor4, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap___mult____SWIG_2) {
+  {
+    float arg1 ;
+    csColor4 *arg2 = 0 ;
+    csColor4 result;
+    float val1 ;
+    int ecode1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: __mult__(f,s);");
+    }
+    ecode1 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
+    if (!SWIG_IsOK(ecode1)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "__mult__" "', argument " "1"" of type '" "float""'");
+    } 
+    arg1 = static_cast<float >(val1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "__mult__" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "__mult__" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    arg2 = reinterpret_cast<csColor4 * >(argp2);
+    result = operator *(arg1,(csColor4 const &)*arg2);
+    
+    ST(argvi) = SWIG_NewPointerObj((new csColor4(static_cast<const csColor4& >(result))), SWIGTYPE_p_csColor4, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap___add____SWIG_0) {
+  {
+    csColor4 *arg1 = 0 ;
+    csColor4 *arg2 = 0 ;
+    csColor4 result;
+    void *argp1 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: __add__(s1,s2);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "__add__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "__add__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    arg1 = reinterpret_cast<csColor4 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "__add__" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "__add__" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    arg2 = reinterpret_cast<csColor4 * >(argp2);
+    result = operator +((csColor4 const &)*arg1,(csColor4 const &)*arg2);
+    
+    ST(argvi) = SWIG_NewPointerObj((new csColor4(static_cast<const csColor4& >(result))), SWIGTYPE_p_csColor4, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap___subtr____SWIG_0) {
+  {
+    csColor4 *arg1 = 0 ;
+    csColor4 *arg2 = 0 ;
+    csColor4 result;
+    void *argp1 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: __subtr__(s1,s2);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "__subtr__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "__subtr__" "', argument " "1"" of type '" "csColor4 const &""'"); 
+    }
+    arg1 = reinterpret_cast<csColor4 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "__subtr__" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "__subtr__" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    arg2 = reinterpret_cast<csColor4 * >(argp2);
+    result = operator -((csColor4 const &)*arg1,(csColor4 const &)*arg2);
+    
+    ST(argvi) = SWIG_NewPointerObj((new csColor4(static_cast<const csColor4& >(result))), SWIGTYPE_p_csColor4, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csCommandLineHelper_Help__SWIG_0) {
   {
     iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
@@ -15213,7 +15474,7 @@ XS(_wrap_iString___concat_ass__) {
 }
 
 
-XS(_wrap___add____SWIG_0) {
+XS(_wrap___add____SWIG_1) {
   {
     char *arg1 = (char *) 0 ;
     csStringBase *arg2 = 0 ;
@@ -15256,7 +15517,7 @@ XS(_wrap___add____SWIG_0) {
 }
 
 
-XS(_wrap___add____SWIG_1) {
+XS(_wrap___add____SWIG_2) {
   {
     csStringBase *arg1 = 0 ;
     char *arg2 = (char *) 0 ;
@@ -17424,7 +17685,7 @@ XS(_wrap_csVector2___neg__) {
 }
 
 
-XS(_wrap___add____SWIG_2) {
+XS(_wrap___add____SWIG_3) {
   {
     csVector2 *arg1 = 0 ;
     csVector2 *arg2 = 0 ;
@@ -17469,7 +17730,7 @@ XS(_wrap___add____SWIG_2) {
 }
 
 
-XS(_wrap___subtr____SWIG_0) {
+XS(_wrap___subtr____SWIG_1) {
   {
     csVector2 *arg1 = 0 ;
     csVector2 *arg2 = 0 ;
@@ -17514,7 +17775,7 @@ XS(_wrap___subtr____SWIG_0) {
 }
 
 
-XS(_wrap___mult____SWIG_0) {
+XS(_wrap___mult____SWIG_3) {
   {
     csVector2 *arg1 = 0 ;
     csVector2 *arg2 = 0 ;
@@ -17559,7 +17820,7 @@ XS(_wrap___mult____SWIG_0) {
 }
 
 
-XS(_wrap___mult____SWIG_1) {
+XS(_wrap___mult____SWIG_4) {
   {
     csVector2 *arg1 = 0 ;
     float arg2 ;
@@ -17601,7 +17862,7 @@ XS(_wrap___mult____SWIG_1) {
 }
 
 
-XS(_wrap___mult____SWIG_2) {
+XS(_wrap___mult____SWIG_5) {
   {
     float arg1 ;
     csVector2 *arg2 = 0 ;
@@ -17643,7 +17904,7 @@ XS(_wrap___mult____SWIG_2) {
 }
 
 
-XS(_wrap___div____SWIG_0) {
+XS(_wrap___div____SWIG_1) {
   {
     csVector2 *arg1 = 0 ;
     float arg2 ;
@@ -19092,7 +19353,7 @@ XS(_wrap_csVector3_Description) {
 }
 
 
-XS(_wrap___add____SWIG_3) {
+XS(_wrap___add____SWIG_4) {
   {
     csVector3 *arg1 = 0 ;
     csVector3 *arg2 = 0 ;
@@ -19137,7 +19398,7 @@ XS(_wrap___add____SWIG_3) {
 }
 
 
-XS(_wrap___add____SWIG_4) {
+XS(_wrap___add____SWIG_5) {
   {
     csDVector3 *arg1 = 0 ;
     csVector3 *arg2 = 0 ;
@@ -19182,7 +19443,7 @@ XS(_wrap___add____SWIG_4) {
 }
 
 
-XS(_wrap___add____SWIG_5) {
+XS(_wrap___add____SWIG_6) {
   {
     csVector3 *arg1 = 0 ;
     csDVector3 *arg2 = 0 ;
@@ -19227,7 +19488,7 @@ XS(_wrap___add____SWIG_5) {
 }
 
 
-XS(_wrap___subtr____SWIG_1) {
+XS(_wrap___subtr____SWIG_2) {
   {
     csVector3 *arg1 = 0 ;
     csVector3 *arg2 = 0 ;
@@ -19272,7 +19533,7 @@ XS(_wrap___subtr____SWIG_1) {
 }
 
 
-XS(_wrap___subtr____SWIG_2) {
+XS(_wrap___subtr____SWIG_3) {
   {
     csVector3 *arg1 = 0 ;
     csDVector3 *arg2 = 0 ;
@@ -19317,7 +19578,7 @@ XS(_wrap___subtr____SWIG_2) {
 }
 
 
-XS(_wrap___subtr____SWIG_3) {
+XS(_wrap___subtr____SWIG_4) {
   {
     csDVector3 *arg1 = 0 ;
     csVector3 *arg2 = 0 ;
@@ -19362,7 +19623,7 @@ XS(_wrap___subtr____SWIG_3) {
 }
 
 
-XS(_wrap___mult____SWIG_3) {
+XS(_wrap___mult____SWIG_6) {
   {
     csVector3 *arg1 = 0 ;
     csVector3 *arg2 = 0 ;
@@ -19506,7 +19767,7 @@ XS(_wrap_csVector3_Cross) {
 }
 
 
-XS(_wrap___mult____SWIG_4) {
+XS(_wrap___mult____SWIG_7) {
   {
     csVector3 *arg1 = 0 ;
     double arg2 ;
@@ -19548,7 +19809,7 @@ XS(_wrap___mult____SWIG_4) {
 }
 
 
-XS(_wrap___mult____SWIG_5) {
+XS(_wrap___mult____SWIG_8) {
   {
     double arg1 ;
     csVector3 *arg2 = 0 ;
@@ -19590,7 +19851,7 @@ XS(_wrap___mult____SWIG_5) {
 }
 
 
-XS(_wrap___mult____SWIG_6) {
+XS(_wrap___mult____SWIG_9) {
   {
     csVector3 *arg1 = 0 ;
     int arg2 ;
@@ -19632,7 +19893,7 @@ XS(_wrap___mult____SWIG_6) {
 }
 
 
-XS(_wrap___mult____SWIG_7) {
+XS(_wrap___mult____SWIG_10) {
   {
     int arg1 ;
     csVector3 *arg2 = 0 ;
@@ -19674,7 +19935,7 @@ XS(_wrap___mult____SWIG_7) {
 }
 
 
-XS(_wrap___div____SWIG_1) {
+XS(_wrap___div____SWIG_2) {
   {
     csVector3 *arg1 = 0 ;
     double arg2 ;
@@ -19716,7 +19977,7 @@ XS(_wrap___div____SWIG_1) {
 }
 
 
-XS(_wrap___div____SWIG_2) {
+XS(_wrap___div____SWIG_3) {
   {
     csVector3 *arg1 = 0 ;
     int arg2 ;
@@ -23128,7 +23389,7 @@ XS(_wrap_csMatrix2_Identity) {
 }
 
 
-XS(_wrap___add____SWIG_6) {
+XS(_wrap___add____SWIG_7) {
   {
     csMatrix2 *arg1 = 0 ;
     csMatrix2 *arg2 = 0 ;
@@ -23173,7 +23434,7 @@ XS(_wrap___add____SWIG_6) {
 }
 
 
-XS(_wrap___subtr____SWIG_4) {
+XS(_wrap___subtr____SWIG_5) {
   {
     csMatrix2 *arg1 = 0 ;
     csMatrix2 *arg2 = 0 ;
@@ -23218,7 +23479,7 @@ XS(_wrap___subtr____SWIG_4) {
 }
 
 
-XS(_wrap___mult____SWIG_8) {
+XS(_wrap___mult____SWIG_11) {
   {
     csMatrix2 *arg1 = 0 ;
     csMatrix2 *arg2 = 0 ;
@@ -23263,7 +23524,7 @@ XS(_wrap___mult____SWIG_8) {
 }
 
 
-XS(_wrap___mult____SWIG_9) {
+XS(_wrap___mult____SWIG_12) {
   {
     csMatrix2 *arg1 = 0 ;
     csVector2 *arg2 = 0 ;
@@ -23308,7 +23569,7 @@ XS(_wrap___mult____SWIG_9) {
 }
 
 
-XS(_wrap___mult____SWIG_10) {
+XS(_wrap___mult____SWIG_13) {
   {
     csMatrix2 *arg1 = 0 ;
     float arg2 ;
@@ -23350,7 +23611,7 @@ XS(_wrap___mult____SWIG_10) {
 }
 
 
-XS(_wrap___mult____SWIG_11) {
+XS(_wrap___mult____SWIG_14) {
   {
     float arg1 ;
     csMatrix2 *arg2 = 0 ;
@@ -23392,7 +23653,7 @@ XS(_wrap___mult____SWIG_11) {
 }
 
 
-XS(_wrap___div____SWIG_3) {
+XS(_wrap___div____SWIG_4) {
   {
     csMatrix2 *arg1 = 0 ;
     float arg2 ;
@@ -25635,7 +25896,7 @@ XS(_wrap_csMatrix3_IsIdentity) {
 }
 
 
-XS(_wrap___add____SWIG_7) {
+XS(_wrap___add____SWIG_8) {
   {
     csMatrix3 *arg1 = 0 ;
     csMatrix3 *arg2 = 0 ;
@@ -25680,7 +25941,7 @@ XS(_wrap___add____SWIG_7) {
 }
 
 
-XS(_wrap___subtr____SWIG_5) {
+XS(_wrap___subtr____SWIG_6) {
   {
     csMatrix3 *arg1 = 0 ;
     csMatrix3 *arg2 = 0 ;
@@ -25725,7 +25986,7 @@ XS(_wrap___subtr____SWIG_5) {
 }
 
 
-XS(_wrap___mult____SWIG_12) {
+XS(_wrap___mult____SWIG_15) {
   {
     csMatrix3 *arg1 = 0 ;
     csMatrix3 *arg2 = 0 ;
@@ -25770,7 +26031,7 @@ XS(_wrap___mult____SWIG_12) {
 }
 
 
-XS(_wrap___mult____SWIG_13) {
+XS(_wrap___mult____SWIG_16) {
   {
     csMatrix3 *arg1 = 0 ;
     csVector3 *arg2 = 0 ;
@@ -25815,7 +26076,7 @@ XS(_wrap___mult____SWIG_13) {
 }
 
 
-XS(_wrap___mult____SWIG_14) {
+XS(_wrap___mult____SWIG_17) {
   {
     csMatrix3 *arg1 = 0 ;
     float arg2 ;
@@ -25857,7 +26118,7 @@ XS(_wrap___mult____SWIG_14) {
 }
 
 
-XS(_wrap___mult____SWIG_15) {
+XS(_wrap___mult____SWIG_18) {
   {
     float arg1 ;
     csMatrix3 *arg2 = 0 ;
@@ -25899,7 +26160,7 @@ XS(_wrap___mult____SWIG_15) {
 }
 
 
-XS(_wrap___div____SWIG_4) {
+XS(_wrap___div____SWIG_5) {
   {
     csMatrix3 *arg1 = 0 ;
     float arg2 ;
@@ -28256,7 +28517,7 @@ XS(_wrap_csTransform_Other2This) {
 }
 
 
-XS(_wrap___mult____SWIG_16) {
+XS(_wrap___mult____SWIG_19) {
   {
     csVector3 *arg1 = 0 ;
     csTransform *arg2 = 0 ;
@@ -28301,7 +28562,7 @@ XS(_wrap___mult____SWIG_16) {
 }
 
 
-XS(_wrap___mult____SWIG_17) {
+XS(_wrap___mult____SWIG_20) {
   {
     csTransform *arg1 = 0 ;
     csVector3 *arg2 = 0 ;
@@ -28394,7 +28655,7 @@ XS(_wrap___mult_ass____SWIG_0) {
 }
 
 
-XS(_wrap___mult____SWIG_18) {
+XS(_wrap___mult____SWIG_21) {
   {
     csPlane3 *arg1 = 0 ;
     csTransform *arg2 = 0 ;
@@ -28439,7 +28700,7 @@ XS(_wrap___mult____SWIG_18) {
 }
 
 
-XS(_wrap___mult____SWIG_19) {
+XS(_wrap___mult____SWIG_22) {
   {
     csTransform *arg1 = 0 ;
     csPlane3 *arg2 = 0 ;
@@ -28532,7 +28793,7 @@ XS(_wrap___mult_ass____SWIG_1) {
 }
 
 
-XS(_wrap___mult____SWIG_20) {
+XS(_wrap___mult____SWIG_23) {
   {
     csSphere *arg1 = 0 ;
     csTransform *arg2 = 0 ;
@@ -28577,7 +28838,7 @@ XS(_wrap___mult____SWIG_20) {
 }
 
 
-XS(_wrap___mult____SWIG_21) {
+XS(_wrap___mult____SWIG_24) {
   {
     csTransform *arg1 = 0 ;
     csSphere *arg2 = 0 ;
@@ -28670,7 +28931,7 @@ XS(_wrap___mult_ass____SWIG_2) {
 }
 
 
-XS(_wrap___mult____SWIG_22) {
+XS(_wrap___mult____SWIG_25) {
   {
     csMatrix3 *arg1 = 0 ;
     csTransform *arg2 = 0 ;
@@ -28715,7 +28976,7 @@ XS(_wrap___mult____SWIG_22) {
 }
 
 
-XS(_wrap___mult____SWIG_23) {
+XS(_wrap___mult____SWIG_26) {
   {
     csTransform *arg1 = 0 ;
     csMatrix3 *arg2 = 0 ;
@@ -28808,7 +29069,7 @@ XS(_wrap___mult_ass____SWIG_3) {
 }
 
 
-XS(_wrap___mult____SWIG_24) {
+XS(_wrap___mult____SWIG_27) {
   {
     csTransform *arg1 = 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -30699,7 +30960,7 @@ XS(_wrap_csReversibleTransform_LookAt) {
 }
 
 
-XS(_wrap___div____SWIG_5) {
+XS(_wrap___div____SWIG_6) {
   {
     csVector3 *arg1 = 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -30792,7 +31053,7 @@ XS(_wrap___divide_ass____SWIG_0) {
 }
 
 
-XS(_wrap___div____SWIG_6) {
+XS(_wrap___div____SWIG_7) {
   {
     csPlane3 *arg1 = 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -30885,7 +31146,7 @@ XS(_wrap___divide_ass____SWIG_1) {
 }
 
 
-XS(_wrap___div____SWIG_7) {
+XS(_wrap___div____SWIG_8) {
   {
     csSphere *arg1 = 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -31154,7 +31415,7 @@ XS(_wrap___mult_ass__) {
 }
 
 
-XS(_wrap___mult____SWIG_25) {
+XS(_wrap___mult____SWIG_28) {
   {
     csReversibleTransform *arg1 = 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -31359,7 +31620,7 @@ XS(_wrap___divide_ass__) {
 }
 
 
-XS(_wrap___div____SWIG_8) {
+XS(_wrap___div____SWIG_9) {
   {
     csReversibleTransform *arg1 = 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -32259,7 +32520,7 @@ XS(_wrap_csSphere_Union) {
 }
 
 
-XS(_wrap___add____SWIG_8) {
+XS(_wrap___add____SWIG_9) {
   {
     csSphere *arg1 = 0 ;
     csSphere *arg2 = 0 ;
@@ -52252,7 +52513,7 @@ XS(_wrap_csQuaternion_SetIdentity) {
 }
 
 
-XS(_wrap___add____SWIG_9) {
+XS(_wrap___add____SWIG_10) {
   {
     csQuaternion *arg1 = 0 ;
     csQuaternion *arg2 = 0 ;
@@ -52342,7 +52603,7 @@ XS(_wrap_csQuaternion___add_ass__) {
 }
 
 
-XS(_wrap___subtr____SWIG_6) {
+XS(_wrap___subtr____SWIG_7) {
   {
     csQuaternion *arg1 = 0 ;
     csQuaternion *arg2 = 0 ;
@@ -52432,7 +52693,7 @@ XS(_wrap_csQuaternion___subtr_ass__) {
 }
 
 
-XS(_wrap___subtr____SWIG_7) {
+XS(_wrap___subtr____SWIG_8) {
   {
     csQuaternion *arg1 = 0 ;
     csQuaternion result;
@@ -52498,7 +52759,7 @@ XS(_wrap___subtr__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -52507,7 +52768,7 @@ XS(_wrap___subtr__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -52537,7 +52798,7 @@ XS(_wrap___subtr__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csDVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -52558,7 +52819,7 @@ XS(_wrap___subtr__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csDVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
@@ -52567,7 +52828,7 @@ XS(_wrap___subtr__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csDVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
@@ -52588,7 +52849,7 @@ XS(_wrap___subtr__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csDVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
@@ -52597,7 +52858,7 @@ XS(_wrap___subtr__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix2, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
@@ -52618,7 +52879,7 @@ XS(_wrap___subtr__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
@@ -52627,7 +52888,7 @@ XS(_wrap___subtr__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
@@ -52648,7 +52909,7 @@ XS(_wrap___subtr__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_7;
@@ -52657,7 +52918,7 @@ XS(_wrap___subtr__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_7;
@@ -52678,7 +52939,7 @@ XS(_wrap___subtr__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_8;
@@ -52687,7 +52948,7 @@ XS(_wrap___subtr__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_8;
@@ -52701,10 +52962,40 @@ XS(_wrap___subtr__) {
     }
   check_8:
     
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csColor4, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_9;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csColor4, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_9;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 9;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_9:
+    
   dispatch:
     switch(_index) {
     case 1:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___subtr____SWIG_7); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___subtr____SWIG_8); return;
     case 2:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___subtr____SWIG_1); return;
     case 3:
@@ -52718,6 +53009,8 @@ XS(_wrap___subtr__) {
     case 7:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___subtr____SWIG_6); return;
     case 8:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___subtr____SWIG_7); return;
+    case 9:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___subtr____SWIG_0); return;
     }
   }
@@ -52727,7 +53020,7 @@ XS(_wrap___subtr__) {
 }
 
 
-XS(_wrap___mult____SWIG_26) {
+XS(_wrap___mult____SWIG_29) {
   {
     csQuaternion *arg1 = 0 ;
     csQuaternion *arg2 = 0 ;
@@ -52817,7 +53110,7 @@ XS(_wrap_csQuaternion___mult_ass__) {
 }
 
 
-XS(_wrap___mult____SWIG_27) {
+XS(_wrap___mult____SWIG_30) {
   {
     csQuaternion arg1 ;
     float arg2 ;
@@ -52860,7 +53153,7 @@ XS(_wrap___mult____SWIG_27) {
 }
 
 
-XS(_wrap___mult____SWIG_28) {
+XS(_wrap___mult____SWIG_31) {
   {
     float arg1 ;
     csQuaternion arg2 ;
@@ -52903,7 +53196,7 @@ XS(_wrap___mult____SWIG_28) {
 }
 
 
-XS(_wrap___div____SWIG_9) {
+XS(_wrap___div____SWIG_10) {
   {
     csQuaternion arg1 ;
     float arg2 ;
@@ -52946,7 +53239,7 @@ XS(_wrap___div____SWIG_9) {
 }
 
 
-XS(_wrap___div____SWIG_10) {
+XS(_wrap___div____SWIG_11) {
   {
     float arg1 ;
     csQuaternion arg2 ;
@@ -53002,7 +53295,7 @@ XS(_wrap___div__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csColor4, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -53033,7 +53326,7 @@ XS(_wrap___div__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -53041,9 +53334,10 @@ XS(_wrap___div__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -53071,10 +53365,9 @@ XS(_wrap___div__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
       _ranki += _v*_pi;
@@ -53094,7 +53387,7 @@ XS(_wrap___div__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
@@ -53103,7 +53396,7 @@ XS(_wrap___div__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -53125,7 +53418,7 @@ XS(_wrap___div__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
@@ -53156,7 +53449,7 @@ XS(_wrap___div__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
@@ -53165,7 +53458,7 @@ XS(_wrap___div__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_double SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -53187,7 +53480,7 @@ XS(_wrap___div__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csPlane3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_7;
@@ -53195,9 +53488,10 @@ XS(_wrap___div__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_double SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_7;
       _ranki += _v*_pi;
@@ -53217,7 +53511,7 @@ XS(_wrap___div__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csSphere, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csPlane3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_8;
@@ -53247,7 +53541,7 @@ XS(_wrap___div__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csSphere, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_9;
@@ -53277,7 +53571,7 @@ XS(_wrap___div__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_10;
@@ -53285,10 +53579,9 @@ XS(_wrap___div__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_10;
       _ranki += _v*_pi;
@@ -53307,19 +53600,19 @@ XS(_wrap___div__) {
       SWIG_TypeRank _pi = 1;
       int _v = 0;
       {
-        {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_11;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_11;
       _ranki += _v*_pi;
@@ -53332,22 +53625,53 @@ XS(_wrap___div__) {
     }
   check_11:
     
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_12;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_12;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 12;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_12:
+    
   dispatch:
     switch(_index) {
     case 1:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_0); return;
     case 2:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_5); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_1); return;
     case 3:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_2); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_6); return;
     case 4:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_3); return;
     case 5:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_4); return;
     case 6:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_1); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_5); return;
     case 7:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_6); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_2); return;
     case 8:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_7); return;
     case 9:
@@ -53356,6 +53680,8 @@ XS(_wrap___div__) {
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_9); return;
     case 11:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_10); return;
+    case 12:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___div____SWIG_11); return;
     }
   }
   
@@ -58801,7 +59127,7 @@ XS(_wrap_csBox2_TestIntersect) {
 }
 
 
-XS(_wrap___add____SWIG_10) {
+XS(_wrap___add____SWIG_11) {
   {
     csBox2 *arg1 = 0 ;
     csBox2 *arg2 = 0 ;
@@ -58846,7 +59172,7 @@ XS(_wrap___add____SWIG_10) {
 }
 
 
-XS(_wrap___add____SWIG_11) {
+XS(_wrap___add____SWIG_12) {
   {
     csBox2 *arg1 = 0 ;
     csVector2 *arg2 = 0 ;
@@ -58891,7 +59217,7 @@ XS(_wrap___add____SWIG_11) {
 }
 
 
-XS(_wrap___mult____SWIG_29) {
+XS(_wrap___mult____SWIG_32) {
   {
     csBox2 *arg1 = 0 ;
     csBox2 *arg2 = 0 ;
@@ -65267,7 +65593,7 @@ XS(_wrap_csBox3_TestIntersect) {
 }
 
 
-XS(_wrap___add____SWIG_12) {
+XS(_wrap___add____SWIG_13) {
   {
     csBox3 *arg1 = 0 ;
     csBox3 *arg2 = 0 ;
@@ -65312,7 +65638,7 @@ XS(_wrap___add____SWIG_12) {
 }
 
 
-XS(_wrap___add____SWIG_13) {
+XS(_wrap___add____SWIG_14) {
   {
     csBox3 *arg1 = 0 ;
     csVector3 *arg2 = 0 ;
@@ -65370,7 +65696,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csStringBase, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csColor4, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -65378,7 +65704,8 @@ XS(_wrap___add__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csColor4, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -65399,7 +65726,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csStringBase, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -65407,8 +65734,7 @@ XS(_wrap___add__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -65429,7 +65755,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -65438,7 +65764,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -65459,7 +65785,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csDVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
@@ -65489,7 +65815,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csDVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
@@ -65498,7 +65824,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csDVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
@@ -65519,7 +65845,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
@@ -65528,7 +65854,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix2, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csDVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
@@ -65549,7 +65875,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_7;
@@ -65558,7 +65884,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_7;
@@ -65579,7 +65905,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csSphere, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_8;
@@ -65588,7 +65914,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csSphere, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_8;
@@ -65609,7 +65935,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csSphere, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_9;
@@ -65618,7 +65944,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csSphere, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_9;
@@ -65639,7 +65965,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_10;
@@ -65648,7 +65974,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csBox2, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_10;
@@ -65678,7 +66004,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csBox2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_11;
@@ -65699,7 +66025,7 @@ XS(_wrap___add__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_12;
@@ -65708,7 +66034,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csBox3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_12;
@@ -65738,7 +66064,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csBox3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_13;
@@ -65758,7 +66084,8 @@ XS(_wrap___add__) {
       SWIG_TypeRank _pi = 1;
       int _v = 0;
       {
-        int res = SWIG_AsCharPtrAndSize(ST(0), 0, NULL, 0);
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_14;
@@ -65767,7 +66094,7 @@ XS(_wrap___add__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csStringBase, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_14;
@@ -65781,10 +66108,39 @@ XS(_wrap___add__) {
     }
   check_14:
     
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(0), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_15;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csStringBase, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_15;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 15;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_15:
+    
   dispatch:
     switch(_index) {
     case 1:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___add____SWIG_1); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___add____SWIG_0); return;
     case 2:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___add____SWIG_2); return;
     case 3:
@@ -65810,7 +66166,9 @@ XS(_wrap___add__) {
     case 13:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___add____SWIG_13); return;
     case 14:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___add____SWIG_0); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___add____SWIG_14); return;
+    case 15:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___add____SWIG_1); return;
     }
   }
   
@@ -65819,7 +66177,7 @@ XS(_wrap___add__) {
 }
 
 
-XS(_wrap___mult____SWIG_30) {
+XS(_wrap___mult____SWIG_33) {
   {
     csBox3 *arg1 = 0 ;
     csBox3 *arg2 = 0 ;
@@ -65877,7 +66235,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csColor4, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -65886,7 +66244,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csColor4, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -65907,7 +66265,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csColor4, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -65938,7 +66296,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -65947,7 +66305,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -65968,7 +66326,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
@@ -65976,9 +66334,10 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csTransform, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_4;
       _ranki += _v*_pi;
@@ -66006,10 +66365,9 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
       _ranki += _v*_pi;
@@ -66029,7 +66387,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
@@ -66038,7 +66396,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix2, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csTransform, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
@@ -66059,7 +66417,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_7;
@@ -66067,9 +66425,10 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_7;
       _ranki += _v*_pi;
@@ -66097,10 +66456,9 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix2, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_8;
       _ranki += _v*_pi;
@@ -66120,7 +66478,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_9;
@@ -66129,7 +66487,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_9;
@@ -66150,7 +66508,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_10;
@@ -66158,9 +66516,10 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_10;
       _ranki += _v*_pi;
@@ -66189,7 +66548,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csTransform, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_11;
@@ -66210,7 +66569,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_12;
@@ -66218,10 +66577,9 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_double SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_12;
       _ranki += _v*_pi;
@@ -66241,7 +66599,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_13;
@@ -66250,7 +66608,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csTransform, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_13;
@@ -66271,7 +66629,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csPlane3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_14;
@@ -66279,9 +66637,10 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csTransform, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_double SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_14;
       _ranki += _v*_pi;
@@ -66301,7 +66660,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csTransform, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_15;
@@ -66310,7 +66669,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csPlane3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_15;
@@ -66331,7 +66690,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csSphere, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csPlane3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_16;
@@ -66370,7 +66729,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csSphere, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csPlane3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_17;
@@ -66391,7 +66750,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csSphere, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_18;
@@ -66399,10 +66758,9 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csTransform, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_18;
       _ranki += _v*_pi;
@@ -66431,7 +66789,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csSphere, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_19;
@@ -66452,7 +66810,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csTransform, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_20;
@@ -66460,9 +66818,10 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_20;
       _ranki += _v*_pi;
@@ -66491,7 +66850,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_21;
@@ -66512,7 +66871,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csTransform, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_22;
@@ -66521,7 +66880,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_22;
@@ -66542,7 +66901,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csTransform, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_23;
@@ -66550,10 +66909,9 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_23;
       _ranki += _v*_pi;
@@ -66573,7 +66931,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox2, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_24;
@@ -66582,7 +66940,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csBox2, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_24;
@@ -66603,7 +66961,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox3, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_25;
@@ -66611,9 +66969,10 @@ XS(_wrap___mult__) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csBox3, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_25;
       _ranki += _v*_pi;
@@ -66632,10 +66991,9 @@ XS(_wrap___mult__) {
       SWIG_TypeRank _pi = 1;
       int _v = 0;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox2, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_26;
       _ranki += _v*_pi;
@@ -66643,7 +67001,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csBox2, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_26;
@@ -66663,10 +67021,9 @@ XS(_wrap___mult__) {
       SWIG_TypeRank _pi = 1;
       int _v = 0;
       {
-        {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox3, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_27;
       _ranki += _v*_pi;
@@ -66674,7 +67031,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csBox3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_27;
@@ -66695,7 +67052,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -66705,7 +67062,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_28;
@@ -66767,7 +67124,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_30;
@@ -66788,7 +67145,7 @@ XS(_wrap___mult__) {
       int _v = 0;
       {
         {
-          int res = SWIG_AsVal_double SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -66798,7 +67155,7 @@ XS(_wrap___mult__) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_31;
@@ -66812,6 +67169,99 @@ XS(_wrap___mult__) {
     }
   check_31:
     
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_32;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector2, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_32;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 32;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_32:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_33;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csColor4, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_33;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 33;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_33:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_double SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_34;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_34;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 34;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_34:
+    
   dispatch:
     switch(_index) {
     case 1:
@@ -66821,61 +67271,67 @@ XS(_wrap___mult__) {
     case 3:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_3); return;
     case 4:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_16); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_4); return;
     case 5:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_6); return;
     case 6:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_8); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_19); return;
     case 7:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_9); return;
     case 8:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_10); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_11); return;
     case 9:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_12); return;
     case 10:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_13); return;
     case 11:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_22); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_15); return;
     case 12:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_4); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_16); return;
     case 13:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_25); return;
     case 14:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_18); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_7); return;
     case 15:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_19); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_28); return;
     case 16:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_20); return;
-    case 17:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_21); return;
+    case 17:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_22); return;
     case 18:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_14); return;
-    case 19:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_23); return;
-    case 20:
+    case 19:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_24); return;
-    case 21:
+    case 20:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_17); return;
-    case 22:
+    case 21:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_26); return;
-    case 23:
+    case 22:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_27); return;
+    case 23:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_20); return;
     case 24:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_29); return;
     case 25:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_30); return;
     case 26:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_7); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_32); return;
     case 27:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_15); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_33); return;
     case 28:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_28); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_10); return;
     case 29:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_11); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_14); return;
     case 30:
-      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_2); return;
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_18); return;
     case 31:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_31); return;
+    case 32:
       (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_5); return;
+    case 33:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_2); return;
+    case 34:
+      (*PL_markstack_ptr++);SWIG_CALLXS(_wrap___mult____SWIG_8); return;
     }
   }
   
