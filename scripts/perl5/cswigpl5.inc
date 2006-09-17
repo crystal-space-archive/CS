@@ -197929,7 +197929,7 @@ XS(_wrap_RegisterWeakListener__SWIG_0) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "RegisterWeakListener" "', argument " "3"" of type '" "csRef<iEventHandler > &""'"); 
     }
     arg3 = reinterpret_cast<csRef<iEventHandler > * >(argp3);
-    result = RegisterWeakListener(arg1,arg2,*arg3);
+    result = CS::RegisterWeakListener(arg1,arg2,*arg3);
     
     ST(argvi) = SWIG_NewPointerObj((new csHandlerID(static_cast<const csHandlerID& >(result))), SWIGTYPE_p_csHandlerID, SWIG_POINTER_OWN | 0); argvi++ ;
     
@@ -197991,7 +197991,7 @@ XS(_wrap_RegisterWeakListener__SWIG_1) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "RegisterWeakListener" "', argument " "4"" of type '" "csRef<iEventHandler > &""'"); 
     }
     arg4 = reinterpret_cast<csRef<iEventHandler > * >(argp4);
-    result = RegisterWeakListener(arg1,arg2,(unsigned long const &)*arg3,*arg4);
+    result = CS::RegisterWeakListener(arg1,arg2,(unsigned long const &)*arg3,*arg4);
     
     ST(argvi) = SWIG_NewPointerObj((new csHandlerID(static_cast<const csHandlerID& >(result))), SWIGTYPE_p_csHandlerID, SWIG_POINTER_OWN | 0); argvi++ ;
     
@@ -198053,7 +198053,7 @@ XS(_wrap_RegisterWeakListener__SWIG_2) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "RegisterWeakListener" "', argument " "4"" of type '" "csRef<iEventHandler > &""'"); 
     }
     arg4 = reinterpret_cast<csRef<iEventHandler > * >(argp4);
-    result = RegisterWeakListener(arg1,arg2,(unsigned long const (*))arg3,*arg4);
+    result = CS::RegisterWeakListener(arg1,arg2,(unsigned long const (*))arg3,*arg4);
     
     ST(argvi) = SWIG_NewPointerObj((new csHandlerID(static_cast<const csHandlerID& >(result))), SWIGTYPE_p_csHandlerID, SWIG_POINTER_OWN | 0); argvi++ ;
     
@@ -198256,7 +198256,7 @@ XS(_wrap_RemoveWeakListener) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "RemoveWeakListener" "', argument " "2"" of type '" "csRef<iEventHandler > &""'"); 
     }
     arg2 = reinterpret_cast<csRef<iEventHandler > * >(argp2);
-    RemoveWeakListener(arg1,*arg2);
+    CS::RemoveWeakListener(arg1,*arg2);
     
     
     
