@@ -161102,11 +161102,11 @@ XS(_wrap_iParticleBuiltinEffectorForce_GetForce) {
 XS(_wrap_iParticleBuiltinEffectorForce_SetRandomAcceleration) {
   {
     iParticleBuiltinEffectorForce *arg1 = (iParticleBuiltinEffectorForce *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -161118,12 +161118,15 @@ XS(_wrap_iParticleBuiltinEffectorForce_SetRandomAcceleration) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorForce_SetRandomAcceleration" "', argument " "1"" of type '" "iParticleBuiltinEffectorForce *""'"); 
     }
     arg1 = reinterpret_cast< iParticleBuiltinEffectorForce * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorForce_SetRandomAcceleration" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetRandomAcceleration(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iParticleBuiltinEffectorForce_SetRandomAcceleration" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iParticleBuiltinEffectorForce_SetRandomAcceleration" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetRandomAcceleration((csVector3 const &)*arg2);
     
     
     
@@ -161139,7 +161142,7 @@ XS(_wrap_iParticleBuiltinEffectorForce_SetRandomAcceleration) {
 XS(_wrap_iParticleBuiltinEffectorForce_GetRandomAcceleration) {
   {
     iParticleBuiltinEffectorForce *arg1 = (iParticleBuiltinEffectorForce *) 0 ;
-    float result;
+    csVector3 *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -161153,8 +161156,11 @@ XS(_wrap_iParticleBuiltinEffectorForce_GetRandomAcceleration) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorForce_GetRandomAcceleration" "', argument " "1"" of type '" "iParticleBuiltinEffectorForce const *""'"); 
     }
     arg1 = reinterpret_cast< iParticleBuiltinEffectorForce * >(argp1);
-    result = (float)((iParticleBuiltinEffectorForce const *)arg1)->GetRandomAcceleration();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    {
+      csVector3 const &_result_ref = ((iParticleBuiltinEffectorForce const *)arg1)->GetRandomAcceleration();
+      result = (csVector3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector3, 0 | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:

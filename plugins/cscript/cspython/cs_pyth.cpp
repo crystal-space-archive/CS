@@ -122305,11 +122305,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iParticleBuiltinEffectorForce_SetRandomAcceleration(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iParticleBuiltinEffectorForce *arg1 = (iParticleBuiltinEffectorForce *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -122319,12 +122319,15 @@ SWIGINTERN PyObject *_wrap_iParticleBuiltinEffectorForce_SetRandomAcceleration(P
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorForce_SetRandomAcceleration" "', argument " "1"" of type '" "iParticleBuiltinEffectorForce *""'"); 
   }
   arg1 = reinterpret_cast< iParticleBuiltinEffectorForce * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorForce_SetRandomAcceleration" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetRandomAcceleration(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iParticleBuiltinEffectorForce_SetRandomAcceleration" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iParticleBuiltinEffectorForce_SetRandomAcceleration" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetRandomAcceleration((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -122335,7 +122338,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iParticleBuiltinEffectorForce_GetRandomAcceleration(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iParticleBuiltinEffectorForce *arg1 = (iParticleBuiltinEffectorForce *) 0 ;
-  float result;
+  csVector3 *result = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -122346,8 +122349,11 @@ SWIGINTERN PyObject *_wrap_iParticleBuiltinEffectorForce_GetRandomAcceleration(P
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorForce_GetRandomAcceleration" "', argument " "1"" of type '" "iParticleBuiltinEffectorForce const *""'"); 
   }
   arg1 = reinterpret_cast< iParticleBuiltinEffectorForce * >(argp1);
-  result = (float)((iParticleBuiltinEffectorForce const *)arg1)->GetRandomAcceleration();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  {
+    csVector3 const &_result_ref = ((iParticleBuiltinEffectorForce const *)arg1)->GetRandomAcceleration();
+    result = (csVector3 *) &_result_ref;
+  }
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector3, 0 |  0 );
   return resultobj;
 fail:
   return NULL;
