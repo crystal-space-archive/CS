@@ -156187,6 +156187,154 @@ XS(_wrap_iTerrainObjectState_GetMaterialMapFile) {
 }
 
 
+XS(_wrap_iTerrainObjectState_SetTopNeighbor) {
+  {
+    iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
+    iTerrainObjectState *arg2 = (iTerrainObjectState *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainObjectState_SetTopNeighbor(self,top);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_SetTopNeighbor" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetTopNeighbor" "', argument " "2"" of type '" "iTerrainObjectState *""'"); 
+    }
+    arg2 = reinterpret_cast< iTerrainObjectState * >(argp2);
+    (arg1)->SetTopNeighbor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainObjectState_SetRightNeighbor) {
+  {
+    iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
+    iTerrainObjectState *arg2 = (iTerrainObjectState *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainObjectState_SetRightNeighbor(self,right);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_SetRightNeighbor" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetRightNeighbor" "', argument " "2"" of type '" "iTerrainObjectState *""'"); 
+    }
+    arg2 = reinterpret_cast< iTerrainObjectState * >(argp2);
+    (arg1)->SetRightNeighbor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainObjectState_SetLeftNeighbor) {
+  {
+    iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
+    iTerrainObjectState *arg2 = (iTerrainObjectState *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainObjectState_SetLeftNeighbor(self,left);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_SetLeftNeighbor" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetLeftNeighbor" "', argument " "2"" of type '" "iTerrainObjectState *""'"); 
+    }
+    arg2 = reinterpret_cast< iTerrainObjectState * >(argp2);
+    (arg1)->SetLeftNeighbor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainObjectState_SetBottomNeighbor) {
+  {
+    iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
+    iTerrainObjectState *arg2 = (iTerrainObjectState *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainObjectState_SetBottomNeighbor(self,bottom);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_SetBottomNeighbor" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetBottomNeighbor" "', argument " "2"" of type '" "iTerrainObjectState *""'"); 
+    }
+    arg2 = reinterpret_cast< iTerrainObjectState * >(argp2);
+    (arg1)->SetBottomNeighbor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTerrainObjectState) {
   {
     iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
@@ -205722,6 +205870,51 @@ XS(_wrap_iConfigIterator_GetBool) {
     arg1 = reinterpret_cast< iConfigIterator * >(argp1);
     result = (bool)((iConfigIterator const *)arg1)->GetBool();
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iConfigIterator_GetTuple) {
+  {
+    iConfigIterator *arg1 = (iConfigIterator *) 0 ;
+    SwigValueWrapper<csPtr<iStringArray > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iConfigIterator_GetTuple(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iConfigIterator, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iConfigIterator_GetTuple" "', argument " "1"" of type '" "iConfigIterator const *""'"); 
+    }
+    arg1 = reinterpret_cast< iConfigIterator * >(argp1);
+    result = ((iConfigIterator const *)arg1)->GetTuple();
+    {
+      csRef<iStringArray> rf ((csPtr<iStringArray>&)result); /* explicit cast */
+      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+      if (rf.IsValid ())
+      {
+        rf->IncRef ();
+        SV* rv = sv_newmortal();
+        SWIG_MakePtr(rv, (iStringArray*)rf, SWIG_TypeQuery("cspace::""iStringArray"), 0);
+        ST(argvi) = rv;
+      }
+      else
+      {
+        SvREFCNT_inc (& PL_sv_undef);
+        ST(argvi) = & PL_sv_undef;
+      }
+      argvi++;
+      /*@SWIG@*/
+    }
     
     XSRETURN(argvi);
   fail:
@@ -264218,6 +264411,75 @@ XS(_wrap_iSimpleFormerState_SetFloatMap) {
 }
 
 
+XS(_wrap_iSimpleFormerState_GetFloatMap) {
+  {
+    iSimpleFormerState *arg1 = (iSimpleFormerState *) 0 ;
+    float *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSimpleFormerState_GetFloatMap(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSimpleFormerState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSimpleFormerState_GetFloatMap" "', argument " "1"" of type '" "iSimpleFormerState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSimpleFormerState * >(argp1);
+    result = (float *)(arg1)->GetFloatMap();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_float, 0 | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSimpleFormerState_SetMaterialScale) {
+  {
+    iSimpleFormerState *arg1 = (iSimpleFormerState *) 0 ;
+    csVector2 arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSimpleFormerState_SetMaterialScale(self,scale);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSimpleFormerState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSimpleFormerState_SetMaterialScale" "', argument " "1"" of type '" "iSimpleFormerState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSimpleFormerState * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector2,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSimpleFormerState_SetMaterialScale" "', argument " "2"" of type '" "csVector2""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSimpleFormerState_SetMaterialScale" "', argument " "2"" of type '" "csVector2""'");
+      } else {
+        arg2 = *(reinterpret_cast< csVector2 * >(argp2));
+      }
+    }
+    (arg1)->SetMaterialScale(arg2);
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSimpleFormerState) {
   {
     iSimpleFormerState *arg1 = (iSimpleFormerState *) 0 ;
@@ -264519,6 +264781,44 @@ XS(_wrap_iTerraFormer_GetSampler) {
   
   croak("No matching function for overloaded 'iTerraFormer_GetSampler'");
   XSRETURN(0);
+}
+
+
+XS(_wrap_iTerraFormer_GetIntegerMapSize) {
+  {
+    iTerraFormer *arg1 = (iTerraFormer *) 0 ;
+    csStringID arg2 ;
+    csVector2 result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerraFormer_GetIntegerMapSize(self,type);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerraFormer, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerraFormer_GetIntegerMapSize" "', argument " "1"" of type '" "iTerraFormer *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerraFormer * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerraFormer_GetIntegerMapSize" "', argument " "2"" of type '" "csStringID""'");
+    } 
+    arg2 = static_cast< csStringID >(val2);
+    result = (arg1)->GetIntegerMapSize(arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
 }
 
 
@@ -284630,6 +284930,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainObjectState_GetCastShadows", _wrap_iTerrainObjectState_GetCastShadows},
 {"cspacec::iTerrainObjectState_SetMaterialMapFile", _wrap_iTerrainObjectState_SetMaterialMapFile},
 {"cspacec::iTerrainObjectState_GetMaterialMapFile", _wrap_iTerrainObjectState_GetMaterialMapFile},
+{"cspacec::iTerrainObjectState_SetTopNeighbor", _wrap_iTerrainObjectState_SetTopNeighbor},
+{"cspacec::iTerrainObjectState_SetRightNeighbor", _wrap_iTerrainObjectState_SetRightNeighbor},
+{"cspacec::iTerrainObjectState_SetLeftNeighbor", _wrap_iTerrainObjectState_SetLeftNeighbor},
+{"cspacec::iTerrainObjectState_SetBottomNeighbor", _wrap_iTerrainObjectState_SetBottomNeighbor},
 {"cspacec::delete_iTerrainObjectState", _wrap_delete_iTerrainObjectState},
 {"cspacec::iTerrainObjectState_scfGetVersion", _wrap_iTerrainObjectState_scfGetVersion},
 {"cspacec::iTerrainFactoryState_SetTerraFormer", _wrap_iTerrainFactoryState_SetTerraFormer},
@@ -285389,6 +285693,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iConfigIterator_GetFloat", _wrap_iConfigIterator_GetFloat},
 {"cspacec::iConfigIterator_GetStr", _wrap_iConfigIterator_GetStr},
 {"cspacec::iConfigIterator_GetBool", _wrap_iConfigIterator_GetBool},
+{"cspacec::iConfigIterator_GetTuple", _wrap_iConfigIterator_GetTuple},
 {"cspacec::iConfigIterator_GetComment", _wrap_iConfigIterator_GetComment},
 {"cspacec::delete_iConfigIterator", _wrap_delete_iConfigIterator},
 {"cspacec::iConfigIterator_scfGetVersion", _wrap_iConfigIterator_scfGetVersion},
@@ -286528,9 +286833,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSimpleFormerState_SetOffset", _wrap_iSimpleFormerState_SetOffset},
 {"cspacec::iSimpleFormerState_SetIntegerMap", _wrap_iSimpleFormerState_SetIntegerMap},
 {"cspacec::iSimpleFormerState_SetFloatMap", _wrap_iSimpleFormerState_SetFloatMap},
+{"cspacec::iSimpleFormerState_GetFloatMap", _wrap_iSimpleFormerState_GetFloatMap},
+{"cspacec::iSimpleFormerState_SetMaterialScale", _wrap_iSimpleFormerState_SetMaterialScale},
 {"cspacec::delete_iSimpleFormerState", _wrap_delete_iSimpleFormerState},
 {"cspacec::iSimpleFormerState_scfGetVersion", _wrap_iSimpleFormerState_scfGetVersion},
 {"cspacec::iTerraFormer_GetSampler", _wrap_iTerraFormer_GetSampler},
+{"cspacec::iTerraFormer_GetIntegerMapSize", _wrap_iTerraFormer_GetIntegerMapSize},
 {"cspacec::iTerraFormer_SampleFloat", _wrap_iTerraFormer_SampleFloat},
 {"cspacec::iTerraFormer_SampleVector2", _wrap_iTerraFormer_SampleVector2},
 {"cspacec::iTerraFormer_SampleVector3", _wrap_iTerraFormer_SampleVector3},

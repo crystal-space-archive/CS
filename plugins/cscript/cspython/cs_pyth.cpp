@@ -118324,6 +118324,126 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iTerrainObjectState_SetTopNeighbor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
+  iTerrainObjectState *arg2 = (iTerrainObjectState *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iTerrainObjectState_SetTopNeighbor",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_SetTopNeighbor" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
+  }
+  arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetTopNeighbor" "', argument " "2"" of type '" "iTerrainObjectState *""'"); 
+  }
+  arg2 = reinterpret_cast< iTerrainObjectState * >(argp2);
+  (arg1)->SetTopNeighbor(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iTerrainObjectState_SetRightNeighbor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
+  iTerrainObjectState *arg2 = (iTerrainObjectState *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iTerrainObjectState_SetRightNeighbor",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_SetRightNeighbor" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
+  }
+  arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetRightNeighbor" "', argument " "2"" of type '" "iTerrainObjectState *""'"); 
+  }
+  arg2 = reinterpret_cast< iTerrainObjectState * >(argp2);
+  (arg1)->SetRightNeighbor(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iTerrainObjectState_SetLeftNeighbor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
+  iTerrainObjectState *arg2 = (iTerrainObjectState *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iTerrainObjectState_SetLeftNeighbor",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_SetLeftNeighbor" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
+  }
+  arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetLeftNeighbor" "', argument " "2"" of type '" "iTerrainObjectState *""'"); 
+  }
+  arg2 = reinterpret_cast< iTerrainObjectState * >(argp2);
+  (arg1)->SetLeftNeighbor(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iTerrainObjectState_SetBottomNeighbor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
+  iTerrainObjectState *arg2 = (iTerrainObjectState *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iTerrainObjectState_SetBottomNeighbor",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_SetBottomNeighbor" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
+  }
+  arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetBottomNeighbor" "', argument " "2"" of type '" "iTerrainObjectState *""'"); 
+  }
+  arg2 = reinterpret_cast< iTerrainObjectState * >(argp2);
+  (arg1)->SetBottomNeighbor(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_delete_iTerrainObjectState(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
@@ -156170,6 +156290,34 @@ SWIGINTERN PyObject *_wrap_iConfigIterator_GetBool(PyObject *SWIGUNUSEDPARM(self
   arg1 = reinterpret_cast< iConfigIterator * >(argp1);
   result = (bool)((iConfigIterator const *)arg1)->GetBool();
   resultobj = SWIG_From_bool(static_cast< bool >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iConfigIterator_GetTuple(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iConfigIterator *arg1 = (iConfigIterator *) 0 ;
+  SwigValueWrapper<csPtr<iStringArray > > result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iConfigIterator_GetTuple",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iConfigIterator, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iConfigIterator_GetTuple" "', argument " "1"" of type '" "iConfigIterator const *""'"); 
+  }
+  arg1 = reinterpret_cast< iConfigIterator * >(argp1);
+  result = ((iConfigIterator const *)arg1)->GetTuple();
+  {
+    /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+    csRef<iStringArray> ref((csPtr<iStringArray>&)result); /* explicit cast */
+    resultobj = _csRef_to_Python(csRef<iBase>(
+        (iStringArray *)ref), (void *)(iStringArray *)ref, "iStringArray" " *");
+    /*@SWIG@*/
+  }
   return resultobj;
 fail:
   return NULL;
@@ -202325,6 +202473,66 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iSimpleFormerState_GetFloatMap(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSimpleFormerState *arg1 = (iSimpleFormerState *) 0 ;
+  float *result = 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iSimpleFormerState_GetFloatMap",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSimpleFormerState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSimpleFormerState_GetFloatMap" "', argument " "1"" of type '" "iSimpleFormerState *""'"); 
+  }
+  arg1 = reinterpret_cast< iSimpleFormerState * >(argp1);
+  result = (float *)(arg1)->GetFloatMap();
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_float, 0 |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSimpleFormerState_SetMaterialScale(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSimpleFormerState *arg1 = (iSimpleFormerState *) 0 ;
+  csVector2 arg2 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iSimpleFormerState_SetMaterialScale",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSimpleFormerState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSimpleFormerState_SetMaterialScale" "', argument " "1"" of type '" "iSimpleFormerState *""'"); 
+  }
+  arg1 = reinterpret_cast< iSimpleFormerState * >(argp1);
+  {
+    res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector2,  0  | 0);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSimpleFormerState_SetMaterialScale" "', argument " "2"" of type '" "csVector2""'"); 
+    }  
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSimpleFormerState_SetMaterialScale" "', argument " "2"" of type '" "csVector2""'");
+    } else {
+      csVector2 * temp = reinterpret_cast< csVector2 * >(argp2);
+      arg2 = *temp;
+      if (SWIG_IsNewObj(res2)) delete temp;
+    }
+  }
+  (arg1)->SetMaterialScale(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_delete_iSimpleFormerState(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSimpleFormerState *arg1 = (iSimpleFormerState *) 0 ;
@@ -202541,6 +202749,37 @@ SWIGINTERN PyObject *_wrap_iTerraFormer_GetSampler(PyObject *self, PyObject *arg
   
 fail:
   SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iTerraFormer_GetSampler'");
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iTerraFormer_GetIntegerMapSize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iTerraFormer *arg1 = (iTerraFormer *) 0 ;
+  csStringID arg2 ;
+  csVector2 result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  unsigned long val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iTerraFormer_GetIntegerMapSize",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iTerraFormer, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerraFormer_GetIntegerMapSize" "', argument " "1"" of type '" "iTerraFormer *""'"); 
+  }
+  arg1 = reinterpret_cast< iTerraFormer * >(argp1);
+  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerraFormer_GetIntegerMapSize" "', argument " "2"" of type '" "csStringID""'");
+  } 
+  arg2 = static_cast< csStringID >(val2);
+  result = (arg1)->GetIntegerMapSize(arg2);
+  resultobj = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN |  0 );
+  return resultobj;
+fail:
   return NULL;
 }
 
@@ -213391,6 +213630,10 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iTerrainObjectState_GetCastShadows", _wrap_iTerrainObjectState_GetCastShadows, METH_VARARGS, NULL},
 	 { (char *)"iTerrainObjectState_SetMaterialMapFile", _wrap_iTerrainObjectState_SetMaterialMapFile, METH_VARARGS, NULL},
 	 { (char *)"iTerrainObjectState_GetMaterialMapFile", _wrap_iTerrainObjectState_GetMaterialMapFile, METH_VARARGS, NULL},
+	 { (char *)"iTerrainObjectState_SetTopNeighbor", _wrap_iTerrainObjectState_SetTopNeighbor, METH_VARARGS, NULL},
+	 { (char *)"iTerrainObjectState_SetRightNeighbor", _wrap_iTerrainObjectState_SetRightNeighbor, METH_VARARGS, NULL},
+	 { (char *)"iTerrainObjectState_SetLeftNeighbor", _wrap_iTerrainObjectState_SetLeftNeighbor, METH_VARARGS, NULL},
+	 { (char *)"iTerrainObjectState_SetBottomNeighbor", _wrap_iTerrainObjectState_SetBottomNeighbor, METH_VARARGS, NULL},
 	 { (char *)"delete_iTerrainObjectState", _wrap_delete_iTerrainObjectState, METH_VARARGS, NULL},
 	 { (char *)"iTerrainObjectState_scfGetVersion", _wrap_iTerrainObjectState_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iTerrainObjectState_swigregister", iTerrainObjectState_swigregister, METH_VARARGS, NULL},
@@ -214232,6 +214475,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iConfigIterator_GetFloat", _wrap_iConfigIterator_GetFloat, METH_VARARGS, NULL},
 	 { (char *)"iConfigIterator_GetStr", _wrap_iConfigIterator_GetStr, METH_VARARGS, NULL},
 	 { (char *)"iConfigIterator_GetBool", _wrap_iConfigIterator_GetBool, METH_VARARGS, NULL},
+	 { (char *)"iConfigIterator_GetTuple", _wrap_iConfigIterator_GetTuple, METH_VARARGS, NULL},
 	 { (char *)"iConfigIterator_GetComment", _wrap_iConfigIterator_GetComment, METH_VARARGS, NULL},
 	 { (char *)"delete_iConfigIterator", _wrap_delete_iConfigIterator, METH_VARARGS, NULL},
 	 { (char *)"iConfigIterator_scfGetVersion", _wrap_iConfigIterator_scfGetVersion, METH_VARARGS, NULL},
@@ -215458,10 +215702,13 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSimpleFormerState_SetOffset", _wrap_iSimpleFormerState_SetOffset, METH_VARARGS, NULL},
 	 { (char *)"iSimpleFormerState_SetIntegerMap", _wrap_iSimpleFormerState_SetIntegerMap, METH_VARARGS, NULL},
 	 { (char *)"iSimpleFormerState_SetFloatMap", _wrap_iSimpleFormerState_SetFloatMap, METH_VARARGS, NULL},
+	 { (char *)"iSimpleFormerState_GetFloatMap", _wrap_iSimpleFormerState_GetFloatMap, METH_VARARGS, NULL},
+	 { (char *)"iSimpleFormerState_SetMaterialScale", _wrap_iSimpleFormerState_SetMaterialScale, METH_VARARGS, NULL},
 	 { (char *)"delete_iSimpleFormerState", _wrap_delete_iSimpleFormerState, METH_VARARGS, NULL},
 	 { (char *)"iSimpleFormerState_scfGetVersion", _wrap_iSimpleFormerState_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iSimpleFormerState_swigregister", iSimpleFormerState_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iTerraFormer_GetSampler", _wrap_iTerraFormer_GetSampler, METH_VARARGS, NULL},
+	 { (char *)"iTerraFormer_GetIntegerMapSize", _wrap_iTerraFormer_GetIntegerMapSize, METH_VARARGS, NULL},
 	 { (char *)"iTerraFormer_SampleFloat", _wrap_iTerraFormer_SampleFloat, METH_VARARGS, NULL},
 	 { (char *)"iTerraFormer_SampleVector2", _wrap_iTerraFormer_SampleVector2, METH_VARARGS, NULL},
 	 { (char *)"iTerraFormer_SampleVector3", _wrap_iTerraFormer_SampleVector3, METH_VARARGS, NULL},
