@@ -38130,6 +38130,117 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_csQuaternion_Log(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csQuaternion *arg1 = (csQuaternion *) 0 ;
+  csQuaternion result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:csQuaternion_Log",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csQuaternion, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csQuaternion_Log" "', argument " "1"" of type '" "csQuaternion const *""'"); 
+  }
+  arg1 = reinterpret_cast< csQuaternion * >(argp1);
+  result = ((csQuaternion const *)arg1)->Log();
+  resultobj = SWIG_NewPointerObj((new csQuaternion(static_cast< const csQuaternion& >(result))), SWIGTYPE_p_csQuaternion, SWIG_POINTER_OWN |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_csQuaternion_Exp(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csQuaternion *arg1 = (csQuaternion *) 0 ;
+  csQuaternion result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:csQuaternion_Exp",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csQuaternion, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csQuaternion_Exp" "', argument " "1"" of type '" "csQuaternion const *""'"); 
+  }
+  arg1 = reinterpret_cast< csQuaternion * >(argp1);
+  result = ((csQuaternion const *)arg1)->Exp();
+  resultobj = SWIG_NewPointerObj((new csQuaternion(static_cast< const csQuaternion& >(result))), SWIGTYPE_p_csQuaternion, SWIG_POINTER_OWN |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_csQuaternion_Squad(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csQuaternion *arg1 = (csQuaternion *) 0 ;
+  csQuaternion *arg2 = 0 ;
+  csQuaternion *arg3 = 0 ;
+  csQuaternion *arg4 = 0 ;
+  float arg5 ;
+  csQuaternion result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
+  void *argp4 = 0 ;
+  int res4 = 0 ;
+  float val5 ;
+  int ecode5 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  PyObject * obj3 = 0 ;
+  PyObject * obj4 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOOOO:csQuaternion_Squad",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csQuaternion, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csQuaternion_Squad" "', argument " "1"" of type '" "csQuaternion const *""'"); 
+  }
+  arg1 = reinterpret_cast< csQuaternion * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csQuaternion,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csQuaternion_Squad" "', argument " "2"" of type '" "csQuaternion const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csQuaternion_Squad" "', argument " "2"" of type '" "csQuaternion const &""'"); 
+  }
+  arg2 = reinterpret_cast< csQuaternion * >(argp2);
+  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csQuaternion,  0  | 0);
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csQuaternion_Squad" "', argument " "3"" of type '" "csQuaternion const &""'"); 
+  }
+  if (!argp3) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csQuaternion_Squad" "', argument " "3"" of type '" "csQuaternion const &""'"); 
+  }
+  arg3 = reinterpret_cast< csQuaternion * >(argp3);
+  res4 = SWIG_ConvertPtr(obj3, &argp4, SWIGTYPE_p_csQuaternion,  0  | 0);
+  if (!SWIG_IsOK(res4)) {
+    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csQuaternion_Squad" "', argument " "4"" of type '" "csQuaternion const &""'"); 
+  }
+  if (!argp4) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csQuaternion_Squad" "', argument " "4"" of type '" "csQuaternion const &""'"); 
+  }
+  arg4 = reinterpret_cast< csQuaternion * >(argp4);
+  ecode5 = SWIG_AsVal_float(obj4, &val5);
+  if (!SWIG_IsOK(ecode5)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csQuaternion_Squad" "', argument " "5"" of type '" "float""'");
+  } 
+  arg5 = static_cast< float >(val5);
+  result = ((csQuaternion const *)arg1)->Squad((csQuaternion const &)*arg2,(csQuaternion const &)*arg3,(csQuaternion const &)*arg4,arg5);
+  resultobj = SWIG_NewPointerObj((new csQuaternion(static_cast< const csQuaternion& >(result))), SWIGTYPE_p_csQuaternion, SWIG_POINTER_OWN |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_csQuaternion_v_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csQuaternion *arg1 = (csQuaternion *) 0 ;
@@ -211558,6 +211669,9 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csQuaternion_GetMatrix", _wrap_csQuaternion_GetMatrix, METH_VARARGS, NULL},
 	 { (char *)"csQuaternion_NLerp", _wrap_csQuaternion_NLerp, METH_VARARGS, NULL},
 	 { (char *)"csQuaternion_SLerp", _wrap_csQuaternion_SLerp, METH_VARARGS, NULL},
+	 { (char *)"csQuaternion_Log", _wrap_csQuaternion_Log, METH_VARARGS, NULL},
+	 { (char *)"csQuaternion_Exp", _wrap_csQuaternion_Exp, METH_VARARGS, NULL},
+	 { (char *)"csQuaternion_Squad", _wrap_csQuaternion_Squad, METH_VARARGS, NULL},
 	 { (char *)"csQuaternion_v_set", _wrap_csQuaternion_v_set, METH_VARARGS, NULL},
 	 { (char *)"csQuaternion_v_get", _wrap_csQuaternion_v_get, METH_VARARGS, NULL},
 	 { (char *)"csQuaternion_w_set", _wrap_csQuaternion_w_set, METH_VARARGS, NULL},
