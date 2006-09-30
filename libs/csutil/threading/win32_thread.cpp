@@ -76,7 +76,7 @@ namespace Implementation
     class ThreadStartParams
     {
     public:
-      ThreadStartParams (Runnable* runner, bool& isRunningFlag)
+      ThreadStartParams (Runnable* runner, int32& isRunningFlag)
         : runnable (runner), isRunning (isRunningFlag)
       {
       }
@@ -92,14 +92,13 @@ namespace Implementation
       void Started ()
       {
         ScopedLock<Mutex> lock (mutex);
-        isRunning = true;
+        AtomicOperations::Set (&isRunning, 1);
         startCondition.NotifyOne ();
       }
 
       void Stopped ()
       {
-        ScopedLock<Mutex> lock (mutex);
-        isRunning = false;
+        AtomicOperations::Set (&isRunning, 0);
       }
 
     
@@ -107,7 +106,7 @@ namespace Implementation
       Condition startCondition;
 
       Runnable* runnable;
-      bool& isRunning;
+      int32& isRunning;
     };
 
     unsigned int __stdcall proxyFunc (void* param)
@@ -139,7 +138,7 @@ namespace Implementation
       ThreadStartParams param (runnable, isRunning);
 
       threadHandle = reinterpret_cast<void*> (_beginthreadex (0, 0, 
-        &proxyFunc, &param, CREATE_SUSPENDED, &threadId));
+        &proxyFunc, &param, 0, &threadId));
 
       if (threadHandle == 0)
         return;
@@ -156,14 +155,14 @@ namespace Implementation
       if (res == 0)
       {
         threadHandle = 0;
-        isRunning = false;
+        AtomicOperations::Set (&isRunning, 0);
       }
     }
   }
 
   bool ThreadBase::IsRunning () const
   {
-    return isRunning;
+    return (AtomicOperations::Read ((int32*)&isRunning) != 0);
   }
 
   bool ThreadBase::SetPriority (ThreadPriority prio)
