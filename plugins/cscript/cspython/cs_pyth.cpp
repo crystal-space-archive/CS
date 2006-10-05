@@ -188104,6 +188104,79 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iJoint_SetAngularConstraintAxis(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iJoint *arg1 = (iJoint *) 0 ;
+  csVector3 *arg2 = 0 ;
+  int arg3 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  int val3 ;
+  int ecode3 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOO:iJoint_SetAngularConstraintAxis",&obj0,&obj1,&obj2)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iJoint, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iJoint_SetAngularConstraintAxis" "', argument " "1"" of type '" "iJoint *""'"); 
+  }
+  arg1 = reinterpret_cast< iJoint * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iJoint_SetAngularConstraintAxis" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iJoint_SetAngularConstraintAxis" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  ecode3 = SWIG_AsVal_int(obj2, &val3);
+  if (!SWIG_IsOK(ecode3)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iJoint_SetAngularConstraintAxis" "', argument " "3"" of type '" "int""'");
+  } 
+  arg3 = static_cast< int >(val3);
+  (arg1)->SetAngularConstraintAxis((csVector3 const &)*arg2,arg3);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iJoint_GetAngularConstraintAxis(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iJoint *arg1 = (iJoint *) 0 ;
+  int arg2 ;
+  csVector3 result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  int val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iJoint_GetAngularConstraintAxis",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iJoint, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iJoint_GetAngularConstraintAxis" "', argument " "1"" of type '" "iJoint *""'"); 
+  }
+  arg1 = reinterpret_cast< iJoint * >(argp1);
+  ecode2 = SWIG_AsVal_int(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iJoint_GetAngularConstraintAxis" "', argument " "2"" of type '" "int""'");
+  } 
+  arg2 = static_cast< int >(val2);
+  result = (arg1)->GetAngularConstraintAxis(arg2);
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_delete_iJoint(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iJoint *arg1 = (iJoint *) 0 ;
@@ -190182,11 +190255,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetLoStop(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190196,12 +190269,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetLoStop(PyObject *SWIGUNUSEDPARM(sel
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetLoStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetLoStop" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetLoStop(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetLoStop" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetLoStop" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetLoStop((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190212,11 +190288,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetHiStop(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190226,12 +190302,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetHiStop(PyObject *SWIGUNUSEDPARM(sel
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHiStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetHiStop" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetHiStop(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetHiStop" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetHiStop" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetHiStop((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190242,11 +190321,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetVel(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190256,12 +190335,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetVel(PyObject *SWIGUNUSEDPARM(self),
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetVel" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetVel" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetVel(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetVel" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetVel" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetVel((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190272,11 +190354,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetFMax(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190286,12 +190368,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetFMax(PyObject *SWIGUNUSEDPARM(self)
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFMax" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFMax" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetFMax(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetFMax" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetFMax" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetFMax((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190302,11 +190387,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetFudgeFactor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190316,12 +190401,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetFudgeFactor(PyObject *SWIGUNUSEDPAR
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFudgeFactor" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFudgeFactor" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetFudgeFactor(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetFudgeFactor" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetFudgeFactor" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetFudgeFactor((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190332,11 +190420,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetBounce(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190346,12 +190434,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetBounce(PyObject *SWIGUNUSEDPARM(sel
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetBounce" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetBounce" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetBounce(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetBounce" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetBounce" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetBounce((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190362,11 +190453,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetCFM(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190376,12 +190467,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetCFM(PyObject *SWIGUNUSEDPARM(self),
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetCFM" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetCFM(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetCFM((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190392,11 +190486,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetStopERP(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190406,12 +190500,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetStopERP(PyObject *SWIGUNUSEDPARM(se
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopERP" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopERP" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetStopERP(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetStopERP" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetStopERP" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetStopERP((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190422,11 +190519,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetStopCFM(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190436,12 +190533,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetStopCFM(PyObject *SWIGUNUSEDPARM(se
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopCFM" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetStopCFM(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetStopCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetStopCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetStopCFM((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190452,11 +190552,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetSuspensionERP(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190466,12 +190566,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetSuspensionERP(PyObject *SWIGUNUSEDP
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionERP" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionERP" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetSuspensionERP(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetSuspensionERP" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetSuspensionERP" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetSuspensionERP((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190482,11 +190585,11 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_SetSuspensionCFM(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 *arg2 = 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
@@ -190496,12 +190599,15 @@ SWIGINTERN PyObject *_wrap_iODEJointState_SetSuspensionCFM(PyObject *SWIGUNUSEDP
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionCFM" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetSuspensionCFM(arg2);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetSuspensionCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetSuspensionCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csVector3 * >(argp2);
+  (arg1)->SetSuspensionCFM((csVector3 const &)*arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -190509,704 +190615,44 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iODEJointState_SetLoStop2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iODEJointState_GetLowStop(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
   PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
   
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetLoStop2",&obj0,&obj1)) SWIG_fail;
+  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetLowStop",&obj0)) SWIG_fail;
   res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
   if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetLoStop2" "', argument " "1"" of type '" "iODEJointState *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetLowStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetLoStop2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetLoStop2(arg2);
-  resultobj = SWIG_Py_Void();
+  result = (arg1)->GetLowStop();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
 }
 
 
-SWIGINTERN PyObject *_wrap_iODEJointState_SetHiStop2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iODEJointState_GetHighStop(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetHiStop2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHiStop2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetHiStop2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetHiStop2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetVel2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetVel2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetVel2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetVel2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetVel2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetFMax2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetFMax2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFMax2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFMax2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetFMax2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetFudgeFactor2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetFudgeFactor2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFudgeFactor2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFudgeFactor2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetFudgeFactor2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetBounce2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetBounce2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetBounce2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetBounce2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetBounce2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetCFM2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetCFM2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetCFM2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetCFM2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetStopERP2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetStopERP2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopERP2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopERP2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetStopERP2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetStopCFM2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetStopCFM2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopCFM2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetStopCFM2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetSuspensionERP2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetSuspensionERP2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionERP2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionERP2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetSuspensionERP2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetSuspensionCFM2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetSuspensionCFM2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionCFM2" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetSuspensionCFM2(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetLoStop3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetLoStop3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetLoStop3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetLoStop3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetLoStop3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetHiStop3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetHiStop3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHiStop3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetHiStop3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetHiStop3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetVel3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetVel3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetVel3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetVel3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetVel3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetFMax3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetFMax3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFMax3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFMax3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetFMax3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetFudgeFactor3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetFudgeFactor3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFudgeFactor3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFudgeFactor3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetFudgeFactor3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetBounce3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetBounce3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetBounce3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetBounce3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetBounce3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetCFM3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetCFM3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetCFM3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetCFM3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetStopERP3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetStopERP3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopERP3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopERP3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetStopERP3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetStopCFM3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetStopCFM3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopCFM3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetStopCFM3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetSuspensionERP3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetSuspensionERP3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionERP3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionERP3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetSuspensionERP3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetSuspensionCFM3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetSuspensionCFM3",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionCFM3" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  (arg1)->SetSuspensionCFM3(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetLoStop(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
   
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetLoStop",&obj0)) SWIG_fail;
+  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetHighStop",&obj0)) SWIG_fail;
   res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
   if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetLoStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetHighStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetLoStop();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetHiStop(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetHiStop",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetHiStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetHiStop();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  result = (arg1)->GetHighStop();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -191216,7 +190662,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_GetVel(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -191227,30 +190673,30 @@ SWIGINTERN PyObject *_wrap_iODEJointState_GetVel(PyObject *SWIGUNUSEDPARM(self),
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetVel" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetVel();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  result = (arg1)->GetVel();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
 }
 
 
-SWIGINTERN PyObject *_wrap_iODEJointState_GetFMax(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iODEJointState_GetMaxForce(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
   
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetFMax",&obj0)) SWIG_fail;
+  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetMaxForce",&obj0)) SWIG_fail;
   res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
   if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFMax" "', argument " "1"" of type '" "iODEJointState *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetMaxForce" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetFMax();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  result = (arg1)->GetMaxForce();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -191260,7 +190706,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_GetFudgeFactor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -191271,8 +190717,8 @@ SWIGINTERN PyObject *_wrap_iODEJointState_GetFudgeFactor(PyObject *SWIGUNUSEDPAR
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFudgeFactor" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetFudgeFactor();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  result = (arg1)->GetFudgeFactor();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -191282,7 +190728,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_GetBounce(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -191293,8 +190739,8 @@ SWIGINTERN PyObject *_wrap_iODEJointState_GetBounce(PyObject *SWIGUNUSEDPARM(sel
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetBounce" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetBounce();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  result = (arg1)->GetBounce();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -191304,7 +190750,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_GetCFM(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -191315,8 +190761,8 @@ SWIGINTERN PyObject *_wrap_iODEJointState_GetCFM(PyObject *SWIGUNUSEDPARM(self),
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetCFM();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  result = (arg1)->GetCFM();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -191326,7 +190772,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_GetStopERP(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -191337,8 +190783,8 @@ SWIGINTERN PyObject *_wrap_iODEJointState_GetStopERP(PyObject *SWIGUNUSEDPARM(se
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopERP" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetStopERP();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  result = (arg1)->GetStopERP();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -191348,7 +190794,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_GetStopCFM(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -191359,8 +190805,8 @@ SWIGINTERN PyObject *_wrap_iODEJointState_GetStopCFM(PyObject *SWIGUNUSEDPARM(se
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetStopCFM();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  result = (arg1)->GetStopCFM();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -191370,7 +190816,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_GetSuspensionERP(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -191381,8 +190827,8 @@ SWIGINTERN PyObject *_wrap_iODEJointState_GetSuspensionERP(PyObject *SWIGUNUSEDP
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionERP" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetSuspensionERP();
-  resultobj = SWIG_From_float(static_cast< float >(result));
+  result = (arg1)->GetSuspensionERP();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -191392,7 +190838,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iODEJointState_GetSuspensionCFM(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
+  csVector3 result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -191403,591 +190849,8 @@ SWIGINTERN PyObject *_wrap_iODEJointState_GetSuspensionCFM(PyObject *SWIGUNUSEDP
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
   }
   arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetSuspensionCFM();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetLoStop2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetLoStop2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetLoStop2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetLoStop2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetHiStop2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetHiStop2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetHiStop2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetHiStop2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetVel2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetVel2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetVel2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetVel2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetFMax2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetFMax2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFMax2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetFMax2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetFudgeFactor2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetFudgeFactor2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFudgeFactor2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetFudgeFactor2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetBounce2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetBounce2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetBounce2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetBounce2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetCFM2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetCFM2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetCFM2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetStopERP2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetStopERP2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopERP2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetStopERP2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetStopCFM2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetStopCFM2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetStopCFM2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetSuspensionERP2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetSuspensionERP2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionERP2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetSuspensionERP2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetSuspensionCFM2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetSuspensionCFM2",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetSuspensionCFM2();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetLoStop3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetLoStop3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetLoStop3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetLoStop3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetHiStop3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetHiStop3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetHiStop3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetHiStop3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetVel3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetVel3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetVel3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetVel3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetFMax3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetFMax3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFMax3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetFMax3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetFudgeFactor3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetFudgeFactor3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFudgeFactor3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetFudgeFactor3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetBounce3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetBounce3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetBounce3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetBounce3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetCFM3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetCFM3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetCFM3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetStopERP3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetStopERP3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopERP3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetStopERP3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetStopCFM3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetStopCFM3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetStopCFM3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetSuspensionERP3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetSuspensionERP3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionERP3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetSuspensionERP3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_GetSuspensionCFM3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iODEJointState_GetSuspensionCFM3",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  result = (float)(arg1)->GetSuspensionCFM3();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetHinge2Axis1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  csVector3 *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetHinge2Axis1",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHinge2Axis1" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetHinge2Axis1" "', argument " "2"" of type '" "csVector3 const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetHinge2Axis1" "', argument " "2"" of type '" "csVector3 const &""'"); 
-  }
-  arg2 = reinterpret_cast< csVector3 * >(argp2);
-  (arg1)->SetHinge2Axis1((csVector3 const &)*arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetHinge2Axis2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  csVector3 *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetHinge2Axis2",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHinge2Axis2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetHinge2Axis2" "', argument " "2"" of type '" "csVector3 const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetHinge2Axis2" "', argument " "2"" of type '" "csVector3 const &""'"); 
-  }
-  arg2 = reinterpret_cast< csVector3 * >(argp2);
-  (arg1)->SetHinge2Axis2((csVector3 const &)*arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iODEJointState_SetHinge2Anchor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iODEJointState *arg1 = (iODEJointState *) 0 ;
-  csVector3 *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iODEJointState_SetHinge2Anchor",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHinge2Anchor" "', argument " "1"" of type '" "iODEJointState *""'"); 
-  }
-  arg1 = reinterpret_cast< iODEJointState * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csVector3,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetHinge2Anchor" "', argument " "2"" of type '" "csVector3 const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetHinge2Anchor" "', argument " "2"" of type '" "csVector3 const &""'"); 
-  }
-  arg2 = reinterpret_cast< csVector3 * >(argp2);
-  (arg1)->SetHinge2Anchor((csVector3 const &)*arg2);
-  resultobj = SWIG_Py_Void();
+  result = (arg1)->GetSuspensionCFM();
+  resultobj = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -215457,6 +214320,8 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iJoint_GetDesiredVelocity", _wrap_iJoint_GetDesiredVelocity, METH_VARARGS, NULL},
 	 { (char *)"iJoint_SetMaxForce", _wrap_iJoint_SetMaxForce, METH_VARARGS, NULL},
 	 { (char *)"iJoint_GetMaxForce", _wrap_iJoint_GetMaxForce, METH_VARARGS, NULL},
+	 { (char *)"iJoint_SetAngularConstraintAxis", _wrap_iJoint_SetAngularConstraintAxis, METH_VARARGS, NULL},
+	 { (char *)"iJoint_GetAngularConstraintAxis", _wrap_iJoint_GetAngularConstraintAxis, METH_VARARGS, NULL},
 	 { (char *)"delete_iJoint", _wrap_delete_iJoint, METH_VARARGS, NULL},
 	 { (char *)"iJoint_scfGetVersion", _wrap_iJoint_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iJoint_swigregister", iJoint_swigregister, METH_VARARGS, NULL},
@@ -215541,32 +214406,10 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iODEJointState_SetStopCFM", _wrap_iODEJointState_SetStopCFM, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_SetSuspensionERP", _wrap_iODEJointState_SetSuspensionERP, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_SetSuspensionCFM", _wrap_iODEJointState_SetSuspensionCFM, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetLoStop2", _wrap_iODEJointState_SetLoStop2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetHiStop2", _wrap_iODEJointState_SetHiStop2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetVel2", _wrap_iODEJointState_SetVel2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetFMax2", _wrap_iODEJointState_SetFMax2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetFudgeFactor2", _wrap_iODEJointState_SetFudgeFactor2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetBounce2", _wrap_iODEJointState_SetBounce2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetCFM2", _wrap_iODEJointState_SetCFM2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetStopERP2", _wrap_iODEJointState_SetStopERP2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetStopCFM2", _wrap_iODEJointState_SetStopCFM2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetSuspensionERP2", _wrap_iODEJointState_SetSuspensionERP2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetSuspensionCFM2", _wrap_iODEJointState_SetSuspensionCFM2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetLoStop3", _wrap_iODEJointState_SetLoStop3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetHiStop3", _wrap_iODEJointState_SetHiStop3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetVel3", _wrap_iODEJointState_SetVel3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetFMax3", _wrap_iODEJointState_SetFMax3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetFudgeFactor3", _wrap_iODEJointState_SetFudgeFactor3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetBounce3", _wrap_iODEJointState_SetBounce3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetCFM3", _wrap_iODEJointState_SetCFM3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetStopERP3", _wrap_iODEJointState_SetStopERP3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetStopCFM3", _wrap_iODEJointState_SetStopCFM3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetSuspensionERP3", _wrap_iODEJointState_SetSuspensionERP3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetSuspensionCFM3", _wrap_iODEJointState_SetSuspensionCFM3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetLoStop", _wrap_iODEJointState_GetLoStop, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetHiStop", _wrap_iODEJointState_GetHiStop, METH_VARARGS, NULL},
+	 { (char *)"iODEJointState_GetLowStop", _wrap_iODEJointState_GetLowStop, METH_VARARGS, NULL},
+	 { (char *)"iODEJointState_GetHighStop", _wrap_iODEJointState_GetHighStop, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_GetVel", _wrap_iODEJointState_GetVel, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetFMax", _wrap_iODEJointState_GetFMax, METH_VARARGS, NULL},
+	 { (char *)"iODEJointState_GetMaxForce", _wrap_iODEJointState_GetMaxForce, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_GetFudgeFactor", _wrap_iODEJointState_GetFudgeFactor, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_GetBounce", _wrap_iODEJointState_GetBounce, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_GetCFM", _wrap_iODEJointState_GetCFM, METH_VARARGS, NULL},
@@ -215574,31 +214417,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iODEJointState_GetStopCFM", _wrap_iODEJointState_GetStopCFM, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_GetSuspensionERP", _wrap_iODEJointState_GetSuspensionERP, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_GetSuspensionCFM", _wrap_iODEJointState_GetSuspensionCFM, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetLoStop2", _wrap_iODEJointState_GetLoStop2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetHiStop2", _wrap_iODEJointState_GetHiStop2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetVel2", _wrap_iODEJointState_GetVel2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetFMax2", _wrap_iODEJointState_GetFMax2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetFudgeFactor2", _wrap_iODEJointState_GetFudgeFactor2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetBounce2", _wrap_iODEJointState_GetBounce2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetCFM2", _wrap_iODEJointState_GetCFM2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetStopERP2", _wrap_iODEJointState_GetStopERP2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetStopCFM2", _wrap_iODEJointState_GetStopCFM2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetSuspensionERP2", _wrap_iODEJointState_GetSuspensionERP2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetSuspensionCFM2", _wrap_iODEJointState_GetSuspensionCFM2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetLoStop3", _wrap_iODEJointState_GetLoStop3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetHiStop3", _wrap_iODEJointState_GetHiStop3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetVel3", _wrap_iODEJointState_GetVel3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetFMax3", _wrap_iODEJointState_GetFMax3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetFudgeFactor3", _wrap_iODEJointState_GetFudgeFactor3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetBounce3", _wrap_iODEJointState_GetBounce3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetCFM3", _wrap_iODEJointState_GetCFM3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetStopERP3", _wrap_iODEJointState_GetStopERP3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetStopCFM3", _wrap_iODEJointState_GetStopCFM3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetSuspensionERP3", _wrap_iODEJointState_GetSuspensionERP3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_GetSuspensionCFM3", _wrap_iODEJointState_GetSuspensionCFM3, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetHinge2Axis1", _wrap_iODEJointState_SetHinge2Axis1, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetHinge2Axis2", _wrap_iODEJointState_SetHinge2Axis2, METH_VARARGS, NULL},
-	 { (char *)"iODEJointState_SetHinge2Anchor", _wrap_iODEJointState_SetHinge2Anchor, METH_VARARGS, NULL},
 	 { (char *)"delete_iODEJointState", _wrap_delete_iODEJointState, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_scfGetVersion", _wrap_iODEJointState_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iODEJointState_swigregister", iODEJointState_swigregister, METH_VARARGS, NULL},
