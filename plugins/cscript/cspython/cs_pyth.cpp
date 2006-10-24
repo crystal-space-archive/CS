@@ -75013,6 +75013,27 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iSector_PrecacheDraw(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSector *arg1 = (iSector *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iSector_PrecacheDraw",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSector, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSector_PrecacheDraw" "', argument " "1"" of type '" "iSector *""'"); 
+  }
+  arg1 = reinterpret_cast< iSector * >(argp1);
+  (arg1)->PrecacheDraw();
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_delete_iSector(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSector *arg1 = (iSector *) 0 ;
@@ -100883,6 +100904,27 @@ SWIGINTERN PyObject *_wrap_iGeneralFactoryState_GetSubMesh(PyObject *SWIGUNUSEDP
   arg2 = static_cast< size_t >(val2);
   result = (iGeneralMeshSubMesh *)((iGeneralFactoryState const *)arg1)->GetSubMesh(arg2);
   resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iGeneralMeshSubMesh, 0 |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iGeneralFactoryState_DisableAutoNormals(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iGeneralFactoryState *arg1 = (iGeneralFactoryState *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iGeneralFactoryState_DisableAutoNormals",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iGeneralFactoryState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralFactoryState_DisableAutoNormals" "', argument " "1"" of type '" "iGeneralFactoryState *""'"); 
+  }
+  arg1 = reinterpret_cast< iGeneralFactoryState * >(argp1);
+  (arg1)->DisableAutoNormals();
+  resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
   return NULL;
@@ -212149,6 +212191,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSector_AddLightVisibleCallback", _wrap_iSector_AddLightVisibleCallback, METH_VARARGS, NULL},
 	 { (char *)"iSector_RemoveLightVisibleCallback", _wrap_iSector_RemoveLightVisibleCallback, METH_VARARGS, NULL},
 	 { (char *)"iSector_GetSVContext", _wrap_iSector_GetSVContext, METH_VARARGS, NULL},
+	 { (char *)"iSector_PrecacheDraw", _wrap_iSector_PrecacheDraw, METH_VARARGS, NULL},
 	 { (char *)"delete_iSector", _wrap_delete_iSector, METH_VARARGS, NULL},
 	 { (char *)"iSector_scfGetVersion", _wrap_iSector_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iSector_swigregister", iSector_swigregister, METH_VARARGS, NULL},
@@ -212784,6 +212827,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iGeneralFactoryState_DeleteSubMesh", _wrap_iGeneralFactoryState_DeleteSubMesh, METH_VARARGS, NULL},
 	 { (char *)"iGeneralFactoryState_GetSubMeshCount", _wrap_iGeneralFactoryState_GetSubMeshCount, METH_VARARGS, NULL},
 	 { (char *)"iGeneralFactoryState_GetSubMesh", _wrap_iGeneralFactoryState_GetSubMesh, METH_VARARGS, NULL},
+	 { (char *)"iGeneralFactoryState_DisableAutoNormals", _wrap_iGeneralFactoryState_DisableAutoNormals, METH_VARARGS, NULL},
 	 { (char *)"delete_iGeneralFactoryState", _wrap_delete_iGeneralFactoryState, METH_VARARGS, NULL},
 	 { (char *)"iGeneralFactoryState_scfGetVersion", _wrap_iGeneralFactoryState_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iGeneralFactoryState_GetVertexByIndex", _wrap_iGeneralFactoryState_GetVertexByIndex, METH_VARARGS, NULL},

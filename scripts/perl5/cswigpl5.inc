@@ -103205,6 +103205,33 @@ XS(_wrap_iSector_GetSVContext) {
 }
 
 
+XS(_wrap_iSector_PrecacheDraw) {
+  {
+    iSector *arg1 = (iSector *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSector_PrecacheDraw(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSector_PrecacheDraw" "', argument " "1"" of type '" "iSector *""'"); 
+    }
+    arg1 = reinterpret_cast< iSector * >(argp1);
+    (arg1)->PrecacheDraw();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSector) {
   {
     iSector *arg1 = (iSector *) 0 ;
@@ -134268,6 +134295,33 @@ XS(_wrap_iGeneralFactoryState_GetSubMesh) {
     XSRETURN(argvi);
   fail:
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGeneralFactoryState_DisableAutoNormals) {
+  {
+    iGeneralFactoryState *arg1 = (iGeneralFactoryState *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGeneralFactoryState_DisableAutoNormals(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralFactoryState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralFactoryState_DisableAutoNormals" "', argument " "1"" of type '" "iGeneralFactoryState *""'"); 
+    }
+    arg1 = reinterpret_cast< iGeneralFactoryState * >(argp1);
+    (arg1)->DisableAutoNormals();
+    
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -283516,6 +283570,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSector_AddLightVisibleCallback", _wrap_iSector_AddLightVisibleCallback},
 {"cspacec::iSector_RemoveLightVisibleCallback", _wrap_iSector_RemoveLightVisibleCallback},
 {"cspacec::iSector_GetSVContext", _wrap_iSector_GetSVContext},
+{"cspacec::iSector_PrecacheDraw", _wrap_iSector_PrecacheDraw},
 {"cspacec::delete_iSector", _wrap_delete_iSector},
 {"cspacec::iSector_scfGetVersion", _wrap_iSector_scfGetVersion},
 {"cspacec::iSectorList_GetCount", _wrap_iSectorList_GetCount},
@@ -284070,6 +284125,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralFactoryState_DeleteSubMesh", _wrap_iGeneralFactoryState_DeleteSubMesh},
 {"cspacec::iGeneralFactoryState_GetSubMeshCount", _wrap_iGeneralFactoryState_GetSubMeshCount},
 {"cspacec::iGeneralFactoryState_GetSubMesh", _wrap_iGeneralFactoryState_GetSubMesh},
+{"cspacec::iGeneralFactoryState_DisableAutoNormals", _wrap_iGeneralFactoryState_DisableAutoNormals},
 {"cspacec::delete_iGeneralFactoryState", _wrap_delete_iGeneralFactoryState},
 {"cspacec::iGeneralFactoryState_scfGetVersion", _wrap_iGeneralFactoryState_scfGetVersion},
 {"cspacec::iGeneralFactoryState_GetVertexByIndex", _wrap_iGeneralFactoryState_GetVertexByIndex},
