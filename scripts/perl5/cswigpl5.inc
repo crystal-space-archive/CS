@@ -120935,6 +120935,33 @@ XS(_wrap_iGeneralFactoryState_GetSubMesh) {
 }
 
 
+XS(_wrap_iGeneralFactoryState_DisableAutoNormals) {
+  {
+    iGeneralFactoryState *arg1 = (iGeneralFactoryState *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGeneralFactoryState_DisableAutoNormals(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralFactoryState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralFactoryState_DisableAutoNormals" "', argument " "1"" of type '" "iGeneralFactoryState *""'"); 
+    }
+    arg1 = reinterpret_cast< iGeneralFactoryState * >(argp1);
+    (arg1)->DisableAutoNormals();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iGeneralFactoryState) {
   {
     iGeneralFactoryState *arg1 = (iGeneralFactoryState *) 0 ;
@@ -192673,6 +192700,34 @@ XS(_wrap_iConfigIterator_Next) {
 }
 
 
+XS(_wrap_iConfigIterator_HasNext) {
+  {
+    iConfigIterator *arg1 = (iConfigIterator *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iConfigIterator_HasNext(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iConfigIterator, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iConfigIterator_HasNext" "', argument " "1"" of type '" "iConfigIterator *""'"); 
+    }
+    arg1 = reinterpret_cast< iConfigIterator * >(argp1);
+    result = (bool)(arg1)->HasNext();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iConfigIterator_GetKey__SWIG_0) {
   {
     iConfigIterator *arg1 = (iConfigIterator *) 0 ;
@@ -233322,6 +233377,94 @@ XS(_wrap_iJoint_GetMaxForce) {
 }
 
 
+XS(_wrap_iJoint_SetAngularConstraintAxis) {
+  {
+    iJoint *arg1 = (iJoint *) 0 ;
+    csVector3 *arg2 = 0 ;
+    int arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iJoint_SetAngularConstraintAxis(self,axis,body);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iJoint, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iJoint_SetAngularConstraintAxis" "', argument " "1"" of type '" "iJoint *""'"); 
+    }
+    arg1 = reinterpret_cast< iJoint * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iJoint_SetAngularConstraintAxis" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iJoint_SetAngularConstraintAxis" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iJoint_SetAngularConstraintAxis" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    (arg1)->SetAngularConstraintAxis((csVector3 const &)*arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iJoint_GetAngularConstraintAxis) {
+  {
+    iJoint *arg1 = (iJoint *) 0 ;
+    int arg2 ;
+    csVector3 result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iJoint_GetAngularConstraintAxis(self,body);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iJoint, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iJoint_GetAngularConstraintAxis" "', argument " "1"" of type '" "iJoint *""'"); 
+    }
+    arg1 = reinterpret_cast< iJoint * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iJoint_GetAngularConstraintAxis" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    result = (arg1)->GetAngularConstraintAxis(arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iJoint) {
   {
     iJoint *arg1 = (iJoint *) 0 ;
@@ -236014,11 +236157,11 @@ XS(_wrap_iODEJointState_GetType) {
 XS(_wrap_iODEJointState_SetLoStop) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236030,12 +236173,15 @@ XS(_wrap_iODEJointState_SetLoStop) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetLoStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetLoStop" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetLoStop(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetLoStop" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetLoStop" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetLoStop((csVector3 const &)*arg2);
     
     
     
@@ -236051,11 +236197,11 @@ XS(_wrap_iODEJointState_SetLoStop) {
 XS(_wrap_iODEJointState_SetHiStop) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236067,12 +236213,15 @@ XS(_wrap_iODEJointState_SetHiStop) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHiStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetHiStop" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetHiStop(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetHiStop" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetHiStop" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetHiStop((csVector3 const &)*arg2);
     
     
     
@@ -236088,11 +236237,11 @@ XS(_wrap_iODEJointState_SetHiStop) {
 XS(_wrap_iODEJointState_SetVel) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236104,12 +236253,15 @@ XS(_wrap_iODEJointState_SetVel) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetVel" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetVel" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetVel(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetVel" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetVel" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetVel((csVector3 const &)*arg2);
     
     
     
@@ -236125,11 +236277,11 @@ XS(_wrap_iODEJointState_SetVel) {
 XS(_wrap_iODEJointState_SetFMax) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236141,12 +236293,15 @@ XS(_wrap_iODEJointState_SetFMax) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFMax" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFMax" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetFMax(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetFMax" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetFMax" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetFMax((csVector3 const &)*arg2);
     
     
     
@@ -236162,11 +236317,11 @@ XS(_wrap_iODEJointState_SetFMax) {
 XS(_wrap_iODEJointState_SetFudgeFactor) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236178,12 +236333,15 @@ XS(_wrap_iODEJointState_SetFudgeFactor) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFudgeFactor" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFudgeFactor" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetFudgeFactor(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetFudgeFactor" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetFudgeFactor" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetFudgeFactor((csVector3 const &)*arg2);
     
     
     
@@ -236199,11 +236357,11 @@ XS(_wrap_iODEJointState_SetFudgeFactor) {
 XS(_wrap_iODEJointState_SetBounce) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236215,12 +236373,15 @@ XS(_wrap_iODEJointState_SetBounce) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetBounce" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetBounce" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetBounce(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetBounce" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetBounce" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetBounce((csVector3 const &)*arg2);
     
     
     
@@ -236236,11 +236397,11 @@ XS(_wrap_iODEJointState_SetBounce) {
 XS(_wrap_iODEJointState_SetCFM) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236252,12 +236413,15 @@ XS(_wrap_iODEJointState_SetCFM) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetCFM" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetCFM(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetCFM((csVector3 const &)*arg2);
     
     
     
@@ -236273,11 +236437,11 @@ XS(_wrap_iODEJointState_SetCFM) {
 XS(_wrap_iODEJointState_SetStopERP) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236289,12 +236453,15 @@ XS(_wrap_iODEJointState_SetStopERP) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopERP" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopERP" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetStopERP(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetStopERP" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetStopERP" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetStopERP((csVector3 const &)*arg2);
     
     
     
@@ -236310,11 +236477,11 @@ XS(_wrap_iODEJointState_SetStopERP) {
 XS(_wrap_iODEJointState_SetStopCFM) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236326,12 +236493,15 @@ XS(_wrap_iODEJointState_SetStopCFM) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopCFM" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetStopCFM(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetStopCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetStopCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetStopCFM((csVector3 const &)*arg2);
     
     
     
@@ -236347,11 +236517,11 @@ XS(_wrap_iODEJointState_SetStopCFM) {
 XS(_wrap_iODEJointState_SetSuspensionERP) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236363,12 +236533,15 @@ XS(_wrap_iODEJointState_SetSuspensionERP) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionERP" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionERP" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetSuspensionERP(arg2);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetSuspensionERP" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetSuspensionERP" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetSuspensionERP((csVector3 const &)*arg2);
     
     
     
@@ -236384,11 +236557,11 @@ XS(_wrap_iODEJointState_SetSuspensionERP) {
 XS(_wrap_iODEJointState_SetSuspensionCFM) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
+    csVector3 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -236400,826 +236573,15 @@ XS(_wrap_iODEJointState_SetSuspensionCFM) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionCFM" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetSuspensionCFM(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetLoStop2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetLoStop2(self,value);");
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetSuspensionCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
     }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetLoStop2" "', argument " "1"" of type '" "iODEJointState *""'"); 
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetSuspensionCFM" "', argument " "2"" of type '" "csVector3 const &""'"); 
     }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetLoStop2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetLoStop2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetHiStop2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetHiStop2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHiStop2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetHiStop2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetHiStop2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetVel2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetVel2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetVel2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetVel2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetVel2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetFMax2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetFMax2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFMax2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFMax2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetFMax2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetFudgeFactor2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetFudgeFactor2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFudgeFactor2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFudgeFactor2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetFudgeFactor2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetBounce2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetBounce2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetBounce2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetBounce2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetBounce2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetCFM2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetCFM2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetCFM2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetCFM2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetStopERP2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetStopERP2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopERP2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopERP2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetStopERP2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetStopCFM2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetStopCFM2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopCFM2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetStopCFM2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetSuspensionERP2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetSuspensionERP2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionERP2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionERP2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetSuspensionERP2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetSuspensionCFM2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetSuspensionCFM2(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionCFM2" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetSuspensionCFM2(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetLoStop3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetLoStop3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetLoStop3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetLoStop3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetLoStop3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetHiStop3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetHiStop3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHiStop3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetHiStop3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetHiStop3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetVel3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetVel3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetVel3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetVel3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetVel3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetFMax3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetFMax3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFMax3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFMax3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetFMax3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetFudgeFactor3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetFudgeFactor3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetFudgeFactor3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetFudgeFactor3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetFudgeFactor3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetBounce3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetBounce3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetBounce3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetBounce3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetBounce3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetCFM3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetCFM3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetCFM3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetCFM3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetStopERP3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetStopERP3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopERP3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopERP3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetStopERP3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetStopCFM3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetStopCFM3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetStopCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetStopCFM3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetStopCFM3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetSuspensionERP3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetSuspensionERP3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionERP3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionERP3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetSuspensionERP3(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetSuspensionCFM3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetSuspensionCFM3(self,value);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetSuspensionCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEJointState_SetSuspensionCFM3" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    (arg1)->SetSuspensionCFM3(arg2);
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetSuspensionCFM((csVector3 const &)*arg2);
     
     
     
@@ -237235,7 +236597,7 @@ XS(_wrap_iODEJointState_SetSuspensionCFM3) {
 XS(_wrap_iODEJointState_GetLoStop) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237249,8 +236611,8 @@ XS(_wrap_iODEJointState_GetLoStop) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetLoStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetLoStop();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetLoStop();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237263,7 +236625,7 @@ XS(_wrap_iODEJointState_GetLoStop) {
 XS(_wrap_iODEJointState_GetHiStop) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237277,8 +236639,8 @@ XS(_wrap_iODEJointState_GetHiStop) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetHiStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetHiStop();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetHiStop();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237291,7 +236653,7 @@ XS(_wrap_iODEJointState_GetHiStop) {
 XS(_wrap_iODEJointState_GetVel) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237305,8 +236667,8 @@ XS(_wrap_iODEJointState_GetVel) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetVel" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetVel();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetVel();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237316,25 +236678,25 @@ XS(_wrap_iODEJointState_GetVel) {
 }
 
 
-XS(_wrap_iODEJointState_GetFMax) {
+XS(_wrap_iODEJointState_GetMaxForce) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetFMax(self);");
+      SWIG_croak("Usage: iODEJointState_GetMaxForce(self);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFMax" "', argument " "1"" of type '" "iODEJointState *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetMaxForce" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetFMax();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetMaxForce();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237347,7 +236709,7 @@ XS(_wrap_iODEJointState_GetFMax) {
 XS(_wrap_iODEJointState_GetFudgeFactor) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237361,8 +236723,8 @@ XS(_wrap_iODEJointState_GetFudgeFactor) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFudgeFactor" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetFudgeFactor();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetFudgeFactor();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237375,7 +236737,7 @@ XS(_wrap_iODEJointState_GetFudgeFactor) {
 XS(_wrap_iODEJointState_GetBounce) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237389,8 +236751,8 @@ XS(_wrap_iODEJointState_GetBounce) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetBounce" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetBounce();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetBounce();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237403,7 +236765,7 @@ XS(_wrap_iODEJointState_GetBounce) {
 XS(_wrap_iODEJointState_GetCFM) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237417,8 +236779,8 @@ XS(_wrap_iODEJointState_GetCFM) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetCFM();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetCFM();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237431,7 +236793,7 @@ XS(_wrap_iODEJointState_GetCFM) {
 XS(_wrap_iODEJointState_GetStopERP) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237445,8 +236807,8 @@ XS(_wrap_iODEJointState_GetStopERP) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopERP" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetStopERP();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetStopERP();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237459,7 +236821,7 @@ XS(_wrap_iODEJointState_GetStopERP) {
 XS(_wrap_iODEJointState_GetStopCFM) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237473,8 +236835,8 @@ XS(_wrap_iODEJointState_GetStopCFM) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetStopCFM();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetStopCFM();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237487,7 +236849,7 @@ XS(_wrap_iODEJointState_GetStopCFM) {
 XS(_wrap_iODEJointState_GetSuspensionERP) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237501,8 +236863,8 @@ XS(_wrap_iODEJointState_GetSuspensionERP) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionERP" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetSuspensionERP();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetSuspensionERP();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -237515,7 +236877,7 @@ XS(_wrap_iODEJointState_GetSuspensionERP) {
 XS(_wrap_iODEJointState_GetSuspensionCFM) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
+    csVector3 result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -237529,747 +236891,11 @@ XS(_wrap_iODEJointState_GetSuspensionCFM) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionCFM" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetSuspensionCFM();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    result = (arg1)->GetSuspensionCFM();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetLoStop2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetLoStop2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetLoStop2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetLoStop2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetHiStop2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetHiStop2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetHiStop2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetHiStop2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetVel2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetVel2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetVel2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetVel2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetFMax2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetFMax2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFMax2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetFMax2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetFudgeFactor2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetFudgeFactor2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFudgeFactor2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetFudgeFactor2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetBounce2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetBounce2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetBounce2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetBounce2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetCFM2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetCFM2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetCFM2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetStopERP2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetStopERP2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopERP2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetStopERP2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetStopCFM2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetStopCFM2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetStopCFM2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetSuspensionERP2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetSuspensionERP2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionERP2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetSuspensionERP2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetSuspensionCFM2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetSuspensionCFM2(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionCFM2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetSuspensionCFM2();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetLoStop3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetLoStop3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetLoStop3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetLoStop3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetHiStop3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetHiStop3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetHiStop3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetHiStop3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetVel3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetVel3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetVel3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetVel3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetFMax3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetFMax3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFMax3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetFMax3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetFudgeFactor3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetFudgeFactor3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetFudgeFactor3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetFudgeFactor3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetBounce3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetBounce3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetBounce3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetBounce3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetCFM3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetCFM3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetCFM3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetStopERP3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetStopERP3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopERP3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetStopERP3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetStopCFM3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetStopCFM3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetStopCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetStopCFM3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetSuspensionERP3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetSuspensionERP3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionERP3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetSuspensionERP3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_GetSuspensionCFM3) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    float result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetSuspensionCFM3(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetSuspensionCFM3" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (float)(arg1)->GetSuspensionCFM3();
-    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetHinge2Axis1) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    csVector3 *arg2 = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetHinge2Axis1(self,axis);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHinge2Axis1" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetHinge2Axis1" "', argument " "2"" of type '" "csVector3 const &""'"); 
-    }
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetHinge2Axis1" "', argument " "2"" of type '" "csVector3 const &""'"); 
-    }
-    arg2 = reinterpret_cast< csVector3 * >(argp2);
-    (arg1)->SetHinge2Axis1((csVector3 const &)*arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetHinge2Axis2) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    csVector3 *arg2 = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetHinge2Axis2(self,axis);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHinge2Axis2" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetHinge2Axis2" "', argument " "2"" of type '" "csVector3 const &""'"); 
-    }
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetHinge2Axis2" "', argument " "2"" of type '" "csVector3 const &""'"); 
-    }
-    arg2 = reinterpret_cast< csVector3 * >(argp2);
-    (arg1)->SetHinge2Axis2((csVector3 const &)*arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iODEJointState_SetHinge2Anchor) {
-  {
-    iODEJointState *arg1 = (iODEJointState *) 0 ;
-    csVector3 *arg2 = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iODEJointState_SetHinge2Anchor(self,point);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_SetHinge2Anchor" "', argument " "1"" of type '" "iODEJointState *""'"); 
-    }
-    arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iODEJointState_SetHinge2Anchor" "', argument " "2"" of type '" "csVector3 const &""'"); 
-    }
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iODEJointState_SetHinge2Anchor" "', argument " "2"" of type '" "csVector3 const &""'"); 
-    }
-    arg2 = reinterpret_cast< csVector3 * >(argp2);
-    (arg1)->SetHinge2Anchor((csVector3 const &)*arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
     
     SWIG_croak_null();
   }
@@ -270772,6 +269398,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralFactoryState_DeleteSubMesh", _wrap_iGeneralFactoryState_DeleteSubMesh},
 {"cspacec::iGeneralFactoryState_GetSubMeshCount", _wrap_iGeneralFactoryState_GetSubMeshCount},
 {"cspacec::iGeneralFactoryState_GetSubMesh", _wrap_iGeneralFactoryState_GetSubMesh},
+{"cspacec::iGeneralFactoryState_DisableAutoNormals", _wrap_iGeneralFactoryState_DisableAutoNormals},
 {"cspacec::delete_iGeneralFactoryState", _wrap_delete_iGeneralFactoryState},
 {"cspacec::iGeneralFactoryState_scfGetVersion", _wrap_iGeneralFactoryState_scfGetVersion},
 {"cspacec::iGeneralFactoryState_GetVertexByIndex", _wrap_iGeneralFactoryState_GetVertexByIndex},
@@ -271973,6 +270600,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iConfigIterator_GetSubsection", _wrap_iConfigIterator_GetSubsection},
 {"cspacec::iConfigIterator_Rewind", _wrap_iConfigIterator_Rewind},
 {"cspacec::iConfigIterator_Next", _wrap_iConfigIterator_Next},
+{"cspacec::iConfigIterator_HasNext", _wrap_iConfigIterator_HasNext},
 {"cspacec::iConfigIterator_GetKey", _wrap_iConfigIterator_GetKey},
 {"cspacec::iConfigIterator_GetInt", _wrap_iConfigIterator_GetInt},
 {"cspacec::iConfigIterator_GetFloat", _wrap_iConfigIterator_GetFloat},
@@ -272751,6 +271379,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iJoint_GetDesiredVelocity", _wrap_iJoint_GetDesiredVelocity},
 {"cspacec::iJoint_SetMaxForce", _wrap_iJoint_SetMaxForce},
 {"cspacec::iJoint_GetMaxForce", _wrap_iJoint_GetMaxForce},
+{"cspacec::iJoint_SetAngularConstraintAxis", _wrap_iJoint_SetAngularConstraintAxis},
+{"cspacec::iJoint_GetAngularConstraintAxis", _wrap_iJoint_GetAngularConstraintAxis},
 {"cspacec::delete_iJoint", _wrap_delete_iJoint},
 {"cspacec::iJoint_scfGetVersion", _wrap_iJoint_scfGetVersion},
 {"cspacec::iODEFrameUpdateCallback_Execute", _wrap_iODEFrameUpdateCallback_Execute},
@@ -272831,32 +271461,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEJointState_SetStopCFM", _wrap_iODEJointState_SetStopCFM},
 {"cspacec::iODEJointState_SetSuspensionERP", _wrap_iODEJointState_SetSuspensionERP},
 {"cspacec::iODEJointState_SetSuspensionCFM", _wrap_iODEJointState_SetSuspensionCFM},
-{"cspacec::iODEJointState_SetLoStop2", _wrap_iODEJointState_SetLoStop2},
-{"cspacec::iODEJointState_SetHiStop2", _wrap_iODEJointState_SetHiStop2},
-{"cspacec::iODEJointState_SetVel2", _wrap_iODEJointState_SetVel2},
-{"cspacec::iODEJointState_SetFMax2", _wrap_iODEJointState_SetFMax2},
-{"cspacec::iODEJointState_SetFudgeFactor2", _wrap_iODEJointState_SetFudgeFactor2},
-{"cspacec::iODEJointState_SetBounce2", _wrap_iODEJointState_SetBounce2},
-{"cspacec::iODEJointState_SetCFM2", _wrap_iODEJointState_SetCFM2},
-{"cspacec::iODEJointState_SetStopERP2", _wrap_iODEJointState_SetStopERP2},
-{"cspacec::iODEJointState_SetStopCFM2", _wrap_iODEJointState_SetStopCFM2},
-{"cspacec::iODEJointState_SetSuspensionERP2", _wrap_iODEJointState_SetSuspensionERP2},
-{"cspacec::iODEJointState_SetSuspensionCFM2", _wrap_iODEJointState_SetSuspensionCFM2},
-{"cspacec::iODEJointState_SetLoStop3", _wrap_iODEJointState_SetLoStop3},
-{"cspacec::iODEJointState_SetHiStop3", _wrap_iODEJointState_SetHiStop3},
-{"cspacec::iODEJointState_SetVel3", _wrap_iODEJointState_SetVel3},
-{"cspacec::iODEJointState_SetFMax3", _wrap_iODEJointState_SetFMax3},
-{"cspacec::iODEJointState_SetFudgeFactor3", _wrap_iODEJointState_SetFudgeFactor3},
-{"cspacec::iODEJointState_SetBounce3", _wrap_iODEJointState_SetBounce3},
-{"cspacec::iODEJointState_SetCFM3", _wrap_iODEJointState_SetCFM3},
-{"cspacec::iODEJointState_SetStopERP3", _wrap_iODEJointState_SetStopERP3},
-{"cspacec::iODEJointState_SetStopCFM3", _wrap_iODEJointState_SetStopCFM3},
-{"cspacec::iODEJointState_SetSuspensionERP3", _wrap_iODEJointState_SetSuspensionERP3},
-{"cspacec::iODEJointState_SetSuspensionCFM3", _wrap_iODEJointState_SetSuspensionCFM3},
 {"cspacec::iODEJointState_GetLoStop", _wrap_iODEJointState_GetLoStop},
 {"cspacec::iODEJointState_GetHiStop", _wrap_iODEJointState_GetHiStop},
 {"cspacec::iODEJointState_GetVel", _wrap_iODEJointState_GetVel},
-{"cspacec::iODEJointState_GetFMax", _wrap_iODEJointState_GetFMax},
+{"cspacec::iODEJointState_GetMaxForce", _wrap_iODEJointState_GetMaxForce},
 {"cspacec::iODEJointState_GetFudgeFactor", _wrap_iODEJointState_GetFudgeFactor},
 {"cspacec::iODEJointState_GetBounce", _wrap_iODEJointState_GetBounce},
 {"cspacec::iODEJointState_GetCFM", _wrap_iODEJointState_GetCFM},
@@ -272864,31 +271472,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEJointState_GetStopCFM", _wrap_iODEJointState_GetStopCFM},
 {"cspacec::iODEJointState_GetSuspensionERP", _wrap_iODEJointState_GetSuspensionERP},
 {"cspacec::iODEJointState_GetSuspensionCFM", _wrap_iODEJointState_GetSuspensionCFM},
-{"cspacec::iODEJointState_GetLoStop2", _wrap_iODEJointState_GetLoStop2},
-{"cspacec::iODEJointState_GetHiStop2", _wrap_iODEJointState_GetHiStop2},
-{"cspacec::iODEJointState_GetVel2", _wrap_iODEJointState_GetVel2},
-{"cspacec::iODEJointState_GetFMax2", _wrap_iODEJointState_GetFMax2},
-{"cspacec::iODEJointState_GetFudgeFactor2", _wrap_iODEJointState_GetFudgeFactor2},
-{"cspacec::iODEJointState_GetBounce2", _wrap_iODEJointState_GetBounce2},
-{"cspacec::iODEJointState_GetCFM2", _wrap_iODEJointState_GetCFM2},
-{"cspacec::iODEJointState_GetStopERP2", _wrap_iODEJointState_GetStopERP2},
-{"cspacec::iODEJointState_GetStopCFM2", _wrap_iODEJointState_GetStopCFM2},
-{"cspacec::iODEJointState_GetSuspensionERP2", _wrap_iODEJointState_GetSuspensionERP2},
-{"cspacec::iODEJointState_GetSuspensionCFM2", _wrap_iODEJointState_GetSuspensionCFM2},
-{"cspacec::iODEJointState_GetLoStop3", _wrap_iODEJointState_GetLoStop3},
-{"cspacec::iODEJointState_GetHiStop3", _wrap_iODEJointState_GetHiStop3},
-{"cspacec::iODEJointState_GetVel3", _wrap_iODEJointState_GetVel3},
-{"cspacec::iODEJointState_GetFMax3", _wrap_iODEJointState_GetFMax3},
-{"cspacec::iODEJointState_GetFudgeFactor3", _wrap_iODEJointState_GetFudgeFactor3},
-{"cspacec::iODEJointState_GetBounce3", _wrap_iODEJointState_GetBounce3},
-{"cspacec::iODEJointState_GetCFM3", _wrap_iODEJointState_GetCFM3},
-{"cspacec::iODEJointState_GetStopERP3", _wrap_iODEJointState_GetStopERP3},
-{"cspacec::iODEJointState_GetStopCFM3", _wrap_iODEJointState_GetStopCFM3},
-{"cspacec::iODEJointState_GetSuspensionERP3", _wrap_iODEJointState_GetSuspensionERP3},
-{"cspacec::iODEJointState_GetSuspensionCFM3", _wrap_iODEJointState_GetSuspensionCFM3},
-{"cspacec::iODEJointState_SetHinge2Axis1", _wrap_iODEJointState_SetHinge2Axis1},
-{"cspacec::iODEJointState_SetHinge2Axis2", _wrap_iODEJointState_SetHinge2Axis2},
-{"cspacec::iODEJointState_SetHinge2Anchor", _wrap_iODEJointState_SetHinge2Anchor},
 {"cspacec::delete_iODEJointState", _wrap_delete_iODEJointState},
 {"cspacec::iODEJointState_scfGetVersion", _wrap_iODEJointState_scfGetVersion},
 {"cspacec::iODEGeneralJointState_SetLoStop", _wrap_iODEGeneralJointState_SetLoStop},
