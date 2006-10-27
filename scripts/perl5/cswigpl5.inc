@@ -250393,7 +250393,7 @@ XS(_wrap_iODEJointState_SetSuspensionCFM) {
 }
 
 
-XS(_wrap_iODEJointState_GetLowStop) {
+XS(_wrap_iODEJointState_GetLoStop) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
     csVector3 result;
@@ -250403,14 +250403,14 @@ XS(_wrap_iODEJointState_GetLowStop) {
     dXSARGS;
     
     if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetLowStop(self);");
+      SWIG_croak("Usage: iODEJointState_GetLoStop(self);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetLowStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetLoStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (arg1)->GetLowStop();
+    result = (arg1)->GetLoStop();
     ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -250421,7 +250421,7 @@ XS(_wrap_iODEJointState_GetLowStop) {
 }
 
 
-XS(_wrap_iODEJointState_GetHighStop) {
+XS(_wrap_iODEJointState_GetHiStop) {
   {
     iODEJointState *arg1 = (iODEJointState *) 0 ;
     csVector3 result;
@@ -250431,14 +250431,14 @@ XS(_wrap_iODEJointState_GetHighStop) {
     dXSARGS;
     
     if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iODEJointState_GetHighStop(self);");
+      SWIG_croak("Usage: iODEJointState_GetHiStop(self);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEJointState, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetHighStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEJointState_GetHiStop" "', argument " "1"" of type '" "iODEJointState *""'"); 
     }
     arg1 = reinterpret_cast< iODEJointState * >(argp1);
-    result = (arg1)->GetHighStop();
+    result = (arg1)->GetHiStop();
     ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -286192,8 +286192,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEJointState_SetStopCFM", _wrap_iODEJointState_SetStopCFM},
 {"cspacec::iODEJointState_SetSuspensionERP", _wrap_iODEJointState_SetSuspensionERP},
 {"cspacec::iODEJointState_SetSuspensionCFM", _wrap_iODEJointState_SetSuspensionCFM},
-{"cspacec::iODEJointState_GetLowStop", _wrap_iODEJointState_GetLowStop},
-{"cspacec::iODEJointState_GetHighStop", _wrap_iODEJointState_GetHighStop},
+{"cspacec::iODEJointState_GetLoStop", _wrap_iODEJointState_GetLoStop},
+{"cspacec::iODEJointState_GetHiStop", _wrap_iODEJointState_GetHiStop},
 {"cspacec::iODEJointState_GetVel", _wrap_iODEJointState_GetVel},
 {"cspacec::iODEJointState_GetMaxForce", _wrap_iODEJointState_GetMaxForce},
 {"cspacec::iODEJointState_GetFudgeFactor", _wrap_iODEJointState_GetFudgeFactor},
