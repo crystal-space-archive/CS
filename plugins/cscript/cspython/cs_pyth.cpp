@@ -128132,6 +128132,36 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iParticleSystem_Advance(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iParticleSystem *arg1 = (iParticleSystem *) 0 ;
+  csTicks arg2 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  unsigned int val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iParticleSystem_Advance",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iParticleSystem, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystem_Advance" "', argument " "1"" of type '" "iParticleSystem *""'"); 
+  }
+  arg1 = reinterpret_cast< iParticleSystem * >(argp1);
+  ecode2 = SWIG_AsVal_unsigned_SS_int(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleSystem_Advance" "', argument " "2"" of type '" "csTicks""'");
+  } 
+  arg2 = static_cast< csTicks >(val2);
+  (arg1)->Advance(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_delete_iParticleSystem(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iParticleSystem *arg1 = (iParticleSystem *) 0 ;
@@ -224724,6 +224754,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iParticleSystem_GetParticle", _wrap_iParticleSystem_GetParticle, METH_VARARGS, NULL},
 	 { (char *)"iParticleSystem_GetParticleAux", _wrap_iParticleSystem_GetParticleAux, METH_VARARGS, NULL},
 	 { (char *)"iParticleSystem_LockForExternalControl", _wrap_iParticleSystem_LockForExternalControl, METH_VARARGS, NULL},
+	 { (char *)"iParticleSystem_Advance", _wrap_iParticleSystem_Advance, METH_VARARGS, NULL},
 	 { (char *)"delete_iParticleSystem", _wrap_delete_iParticleSystem, METH_VARARGS, NULL},
 	 { (char *)"iParticleSystem_scfGetVersion", _wrap_iParticleSystem_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iParticleSystem_swigregister", iParticleSystem_swigregister, METH_VARARGS, NULL},

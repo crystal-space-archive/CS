@@ -167957,6 +167957,43 @@ XS(_wrap_iParticleSystem_LockForExternalControl) {
 }
 
 
+XS(_wrap_iParticleSystem_Advance) {
+  {
+    iParticleSystem *arg1 = (iParticleSystem *) 0 ;
+    csTicks arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleSystem_Advance(self,time);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleSystem_Advance" "', argument " "1"" of type '" "iParticleSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleSystem * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleSystem_Advance" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    (arg1)->Advance(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iParticleSystem) {
   {
     iParticleSystem *arg1 = (iParticleSystem *) 0 ;
@@ -299073,6 +299110,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleSystem_GetParticle", _wrap_iParticleSystem_GetParticle},
 {"cspacec::iParticleSystem_GetParticleAux", _wrap_iParticleSystem_GetParticleAux},
 {"cspacec::iParticleSystem_LockForExternalControl", _wrap_iParticleSystem_LockForExternalControl},
+{"cspacec::iParticleSystem_Advance", _wrap_iParticleSystem_Advance},
 {"cspacec::delete_iParticleSystem", _wrap_delete_iParticleSystem},
 {"cspacec::iParticleSystem_scfGetVersion", _wrap_iParticleSystem_scfGetVersion},
 {"cspacec::iParticleBuiltinEmitterBase_SetPosition", _wrap_iParticleBuiltinEmitterBase_SetPosition},
