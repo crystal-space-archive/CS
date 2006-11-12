@@ -121878,7 +121878,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iLoader_LoadSoundWrapper(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iLoader_LoadSoundWrapper__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iLoader *arg1 = (iLoader *) 0 ;
   char *arg2 = (char *) 0 ;
@@ -121929,6 +121929,109 @@ SWIGINTERN PyObject *_wrap_iLoader_LoadSoundWrapper(PyObject *SWIGUNUSEDPARM(sel
 fail:
   if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
   if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iLoader_LoadSoundWrapper__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iLoader *arg1 = (iLoader *) 0 ;
+  char *arg2 = (char *) 0 ;
+  char *arg3 = (char *) 0 ;
+  iSndSysWrapper *result = 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  int res2 ;
+  char *buf2 = 0 ;
+  int alloc2 = 0 ;
+  int res3 ;
+  char *buf3 = 0 ;
+  int alloc3 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOO:iLoader_LoadSoundWrapper",&obj0,&obj1,&obj2)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_LoadSoundWrapper" "', argument " "1"" of type '" "iLoader *""'"); 
+  }
+  arg1 = reinterpret_cast< iLoader * >(argp1);
+  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_LoadSoundWrapper" "', argument " "2"" of type '" "char const *""'");
+  }
+  arg2 = buf2;
+  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_LoadSoundWrapper" "', argument " "3"" of type '" "char const *""'");
+  }
+  arg3 = buf3;
+  result = (iSndSysWrapper *)(arg1)->LoadSoundWrapper((char const *)arg2,(char const *)arg3);
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSndSysWrapper, 0 |  0 );
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+  return resultobj;
+fail:
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iLoader_LoadSoundWrapper(PyObject *self, PyObject *args) {
+  int argc;
+  PyObject *argv[5];
+  int ii;
+  
+  if (!PyTuple_Check(args)) SWIG_fail;
+  argc = PyObject_Length(args);
+  for (ii = 0; (ii < argc) && (ii < 4); ii++) {
+    argv[ii] = PyTuple_GET_ITEM(args,ii);
+  }
+  if (argc == 3) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iLoader, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        int res = SWIG_AsCharPtrAndSize(argv[2], 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          return _wrap_iLoader_LoadSoundWrapper__SWIG_1(self, args);
+        }
+      }
+    }
+  }
+  if (argc == 4) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iLoader, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        int res = SWIG_AsCharPtrAndSize(argv[2], 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          {
+            int res = SWIG_AsVal_int(argv[3], NULL);
+            _v = SWIG_CheckState(res);
+          }
+          if (_v) {
+            return _wrap_iLoader_LoadSoundWrapper__SWIG_0(self, args);
+          }
+        }
+      }
+    }
+  }
+  
+fail:
+  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iLoader_LoadSoundWrapper'");
   return NULL;
 }
 
@@ -129582,6 +129685,58 @@ SWIGINTERN PyObject *_wrap_iSndSysWrapper_SetStream(PyObject *SWIGUNUSEDPARM(sel
   }
   arg2 = reinterpret_cast< iSndSysStream * >(argp2);
   (arg1)->SetStream(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSndSysWrapper_GetData(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSndSysWrapper *arg1 = (iSndSysWrapper *) 0 ;
+  iSndSysData *result = 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iSndSysWrapper_GetData",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSndSysWrapper, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysWrapper_GetData" "', argument " "1"" of type '" "iSndSysWrapper *""'"); 
+  }
+  arg1 = reinterpret_cast< iSndSysWrapper * >(argp1);
+  result = (iSndSysData *)(arg1)->GetData();
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSndSysData, 0 |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSndSysWrapper_SetData(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSndSysWrapper *arg1 = (iSndSysWrapper *) 0 ;
+  iSndSysData *arg2 = (iSndSysData *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iSndSysWrapper_SetData",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSndSysWrapper, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysWrapper_SetData" "', argument " "1"" of type '" "iSndSysWrapper *""'"); 
+  }
+  arg1 = reinterpret_cast< iSndSysWrapper * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iSndSysData, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysWrapper_SetData" "', argument " "2"" of type '" "iSndSysData *""'"); 
+  }
+  arg2 = reinterpret_cast< iSndSysData * >(argp2);
+  (arg1)->SetData(arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -213493,6 +213648,8 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSndSysWrapper_QueryObject", _wrap_iSndSysWrapper_QueryObject, METH_VARARGS, NULL},
 	 { (char *)"iSndSysWrapper_GetStream", _wrap_iSndSysWrapper_GetStream, METH_VARARGS, NULL},
 	 { (char *)"iSndSysWrapper_SetStream", _wrap_iSndSysWrapper_SetStream, METH_VARARGS, NULL},
+	 { (char *)"iSndSysWrapper_GetData", _wrap_iSndSysWrapper_GetData, METH_VARARGS, NULL},
+	 { (char *)"iSndSysWrapper_SetData", _wrap_iSndSysWrapper_SetData, METH_VARARGS, NULL},
 	 { (char *)"delete_iSndSysWrapper", _wrap_delete_iSndSysWrapper, METH_VARARGS, NULL},
 	 { (char *)"iSndSysWrapper_scfGetVersion", _wrap_iSndSysWrapper_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iSndSysWrapper_swigregister", iSndSysWrapper_swigregister, METH_VARARGS, NULL},

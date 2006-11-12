@@ -160437,7 +160437,7 @@ XS(_wrap_iLoader_LoadSoundStream) {
 }
 
 
-XS(_wrap_iLoader_LoadSoundWrapper) {
+XS(_wrap_iLoader_LoadSoundWrapper__SWIG_0) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -160494,6 +160494,160 @@ XS(_wrap_iLoader_LoadSoundWrapper) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iLoader_LoadSoundWrapper__SWIG_1) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    char *arg2 = (char *) 0 ;
+    char *arg3 = (char *) 0 ;
+    iSndSysWrapper *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int res3 ;
+    char *buf3 = 0 ;
+    int alloc3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iLoader_LoadSoundWrapper(self,name,fname);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_LoadSoundWrapper" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_LoadSoundWrapper" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = buf2;
+    res3 = SWIG_AsCharPtrAndSize(ST(2), &buf3, NULL, &alloc3);
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_LoadSoundWrapper" "', argument " "3"" of type '" "char const *""'");
+    }
+    arg3 = buf3;
+    result = (iSndSysWrapper *)(arg1)->LoadSoundWrapper((char const *)arg2,(char const *)arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSndSysWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_LoadSoundWrapper) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(2), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 4) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(2), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadSoundWrapper__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadSoundWrapper__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iLoader_LoadSoundWrapper'");
+  XSRETURN(0);
 }
 
 
@@ -171009,6 +171163,71 @@ XS(_wrap_iSndSysWrapper_SetStream) {
     }
     arg2 = reinterpret_cast< iSndSysStream * >(argp2);
     (arg1)->SetStream(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysWrapper_GetData) {
+  {
+    iSndSysWrapper *arg1 = (iSndSysWrapper *) 0 ;
+    iSndSysData *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysWrapper_GetData(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysWrapper_GetData" "', argument " "1"" of type '" "iSndSysWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysWrapper * >(argp1);
+    result = (iSndSysData *)(arg1)->GetData();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSndSysData, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysWrapper_SetData) {
+  {
+    iSndSysWrapper *arg1 = (iSndSysWrapper *) 0 ;
+    iSndSysData *arg2 = (iSndSysData *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysWrapper_SetData(self,data);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysWrapper_SetData" "', argument " "1"" of type '" "iSndSysWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iSndSysData, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysWrapper_SetData" "', argument " "2"" of type '" "iSndSysData *""'"); 
+    }
+    arg2 = reinterpret_cast< iSndSysData * >(argp2);
+    (arg1)->SetData(arg2);
     
     
     
@@ -284401,6 +284620,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysWrapper_QueryObject", _wrap_iSndSysWrapper_QueryObject},
 {"cspacec::iSndSysWrapper_GetStream", _wrap_iSndSysWrapper_GetStream},
 {"cspacec::iSndSysWrapper_SetStream", _wrap_iSndSysWrapper_SetStream},
+{"cspacec::iSndSysWrapper_GetData", _wrap_iSndSysWrapper_GetData},
+{"cspacec::iSndSysWrapper_SetData", _wrap_iSndSysWrapper_SetData},
 {"cspacec::delete_iSndSysWrapper", _wrap_delete_iSndSysWrapper},
 {"cspacec::iSndSysWrapper_scfGetVersion", _wrap_iSndSysWrapper_scfGetVersion},
 {"cspacec::iSndSysManager_CreateSound", _wrap_iSndSysManager_CreateSound},
