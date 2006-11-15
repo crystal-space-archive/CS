@@ -15892,7 +15892,7 @@ fail:
 SWIGINTERN PyObject *_wrap_csVector3_DominantAxis(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csVector3 *arg1 = (csVector3 *) 0 ;
-  size_t result;
+  int result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -15903,8 +15903,8 @@ SWIGINTERN PyObject *_wrap_csVector3_DominantAxis(PyObject *SWIGUNUSEDPARM(self)
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector3_DominantAxis" "', argument " "1"" of type '" "csVector3 const *""'"); 
   }
   arg1 = reinterpret_cast< csVector3 * >(argp1);
-  result = ((csVector3 const *)arg1)->DominantAxis();
-  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
+  result = (int)((csVector3 const *)arg1)->DominantAxis();
+  resultobj = SWIG_From_int(static_cast< int >(result));
   return resultobj;
 fail:
   return NULL;
@@ -43792,11 +43792,11 @@ fail:
 SWIGINTERN PyObject *_wrap_csBox3_Min__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csBox3 *arg1 = (csBox3 *) 0 ;
-  int arg2 ;
+  size_t arg2 ;
   float result;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  int val2 ;
+  size_t val2 ;
   int ecode2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
@@ -43807,11 +43807,11 @@ SWIGINTERN PyObject *_wrap_csBox3_Min__SWIG_0(PyObject *SWIGUNUSEDPARM(self), Py
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_Min" "', argument " "1"" of type '" "csBox3 const *""'"); 
   }
   arg1 = reinterpret_cast< csBox3 * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
+  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
   if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_Min" "', argument " "2"" of type '" "int""'");
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_Min" "', argument " "2"" of type '" "size_t""'");
   } 
-  arg2 = static_cast< int >(val2);
+  arg2 = static_cast< size_t >(val2);
   result = (float)((csBox3 const *)arg1)->Min(arg2);
   resultobj = SWIG_From_float(static_cast< float >(result));
   return resultobj;
@@ -43823,11 +43823,11 @@ fail:
 SWIGINTERN PyObject *_wrap_csBox3_Max__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csBox3 *arg1 = (csBox3 *) 0 ;
-  int arg2 ;
+  size_t arg2 ;
   float result;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  int val2 ;
+  size_t val2 ;
   int ecode2 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
@@ -43838,11 +43838,11 @@ SWIGINTERN PyObject *_wrap_csBox3_Max__SWIG_0(PyObject *SWIGUNUSEDPARM(self), Py
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_Max" "', argument " "1"" of type '" "csBox3 const *""'"); 
   }
   arg1 = reinterpret_cast< csBox3 * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
+  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
   if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_Max" "', argument " "2"" of type '" "int""'");
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_Max" "', argument " "2"" of type '" "size_t""'");
   } 
-  arg2 = static_cast< int >(val2);
+  arg2 = static_cast< size_t >(val2);
   result = (float)((csBox3 const *)arg1)->Max(arg2);
   resultobj = SWIG_From_float(static_cast< float >(result));
   return resultobj;
@@ -43902,7 +43902,7 @@ SWIGINTERN PyObject *_wrap_csBox3_Min(PyObject *self, PyObject *args) {
     _v = SWIG_CheckState(res);
     if (_v) {
       {
-        int res = SWIG_AsVal_int(argv[1], NULL);
+        int res = SWIG_AsVal_size_t(argv[1], NULL);
         _v = SWIG_CheckState(res);
       }
       if (_v) {
@@ -43968,7 +43968,7 @@ SWIGINTERN PyObject *_wrap_csBox3_Max(PyObject *self, PyObject *args) {
     _v = SWIG_CheckState(res);
     if (_v) {
       {
-        int res = SWIG_AsVal_int(argv[1], NULL);
+        int res = SWIG_AsVal_size_t(argv[1], NULL);
         _v = SWIG_CheckState(res);
       }
       if (_v) {
@@ -45888,11 +45888,11 @@ fail:
 SWIGINTERN PyObject *_wrap_csBox3_SetMin(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csBox3 *arg1 = (csBox3 *) 0 ;
-  int arg2 ;
+  size_t arg2 ;
   float arg3 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  int val2 ;
+  size_t val2 ;
   int ecode2 = 0 ;
   float val3 ;
   int ecode3 = 0 ;
@@ -45906,11 +45906,11 @@ SWIGINTERN PyObject *_wrap_csBox3_SetMin(PyObject *SWIGUNUSEDPARM(self), PyObjec
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_SetMin" "', argument " "1"" of type '" "csBox3 *""'"); 
   }
   arg1 = reinterpret_cast< csBox3 * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
+  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
   if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_SetMin" "', argument " "2"" of type '" "int""'");
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_SetMin" "', argument " "2"" of type '" "size_t""'");
   } 
-  arg2 = static_cast< int >(val2);
+  arg2 = static_cast< size_t >(val2);
   ecode3 = SWIG_AsVal_float(obj2, &val3);
   if (!SWIG_IsOK(ecode3)) {
     SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csBox3_SetMin" "', argument " "3"" of type '" "float""'");
@@ -45927,11 +45927,11 @@ fail:
 SWIGINTERN PyObject *_wrap_csBox3_SetMax(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csBox3 *arg1 = (csBox3 *) 0 ;
-  int arg2 ;
+  size_t arg2 ;
   float arg3 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
-  int val2 ;
+  size_t val2 ;
   int ecode2 = 0 ;
   float val3 ;
   int ecode3 = 0 ;
@@ -45945,11 +45945,11 @@ SWIGINTERN PyObject *_wrap_csBox3_SetMax(PyObject *SWIGUNUSEDPARM(self), PyObjec
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_SetMax" "', argument " "1"" of type '" "csBox3 *""'"); 
   }
   arg1 = reinterpret_cast< csBox3 * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
+  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
   if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_SetMax" "', argument " "2"" of type '" "int""'");
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_SetMax" "', argument " "2"" of type '" "size_t""'");
   } 
-  arg2 = static_cast< int >(val2);
+  arg2 = static_cast< size_t >(val2);
   ecode3 = SWIG_AsVal_float(obj2, &val3);
   if (!SWIG_IsOK(ecode3)) {
     SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csBox3_SetMax" "', argument " "3"" of type '" "float""'");
@@ -45957,6 +45957,68 @@ SWIGINTERN PyObject *_wrap_csBox3_SetMax(PyObject *SWIGUNUSEDPARM(self), PyObjec
   arg3 = static_cast< float >(val3);
   (arg1)->SetMax(arg2,arg3);
   resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_csBox3_GetMin(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csBox3 *arg1 = (csBox3 *) 0 ;
+  size_t arg2 ;
+  float result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  size_t val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:csBox3_GetMin",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csBox3, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_GetMin" "', argument " "1"" of type '" "csBox3 *""'"); 
+  }
+  arg1 = reinterpret_cast< csBox3 * >(argp1);
+  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_GetMin" "', argument " "2"" of type '" "size_t""'");
+  } 
+  arg2 = static_cast< size_t >(val2);
+  result = (float)(arg1)->GetMin(arg2);
+  resultobj = SWIG_From_float(static_cast< float >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_csBox3_GetMax(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csBox3 *arg1 = (csBox3 *) 0 ;
+  size_t arg2 ;
+  float result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  size_t val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:csBox3_GetMax",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csBox3, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_GetMax" "', argument " "1"" of type '" "csBox3 *""'"); 
+  }
+  arg1 = reinterpret_cast< csBox3 * >(argp1);
+  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_GetMax" "', argument " "2"" of type '" "size_t""'");
+  } 
+  arg2 = static_cast< size_t >(val2);
+  result = (float)(arg1)->GetMax(arg2);
+  resultobj = SWIG_From_float(static_cast< float >(result));
   return resultobj;
 fail:
   return NULL;
@@ -223526,6 +223588,8 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csBox3_Set", _wrap_csBox3_Set, METH_VARARGS, NULL},
 	 { (char *)"csBox3_SetMin", _wrap_csBox3_SetMin, METH_VARARGS, NULL},
 	 { (char *)"csBox3_SetMax", _wrap_csBox3_SetMax, METH_VARARGS, NULL},
+	 { (char *)"csBox3_GetMin", _wrap_csBox3_GetMin, METH_VARARGS, NULL},
+	 { (char *)"csBox3_GetMax", _wrap_csBox3_GetMax, METH_VARARGS, NULL},
 	 { (char *)"csBox3_Description", _wrap_csBox3_Description, METH_VARARGS, NULL},
 	 { (char *)"csBox3_Split", _wrap_csBox3_Split, METH_VARARGS, NULL},
 	 { (char *)"csBox3_TestSplit", _wrap_csBox3_TestSplit, METH_VARARGS, NULL},

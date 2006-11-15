@@ -20961,7 +20961,7 @@ XS(_wrap_csVector3_UnitAxisClamped) {
 XS(_wrap_csVector3_DominantAxis) {
   {
     csVector3 *arg1 = (csVector3 *) 0 ;
-    size_t result;
+    int result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -20975,8 +20975,8 @@ XS(_wrap_csVector3_DominantAxis) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector3_DominantAxis" "', argument " "1"" of type '" "csVector3 const *""'"); 
     }
     arg1 = reinterpret_cast< csVector3 * >(argp1);
-    result = ((csVector3 const *)arg1)->DominantAxis();
-    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    result = (int)((csVector3 const *)arg1)->DominantAxis();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -60966,11 +60966,11 @@ XS(_wrap_csBox3_MaxZ) {
 XS(_wrap_csBox3_Min__SWIG_0) {
   {
     csBox3 *arg1 = (csBox3 *) 0 ;
-    int arg2 ;
+    size_t arg2 ;
     float result;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    int val2 ;
+    size_t val2 ;
     int ecode2 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -60983,11 +60983,11 @@ XS(_wrap_csBox3_Min__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_Min" "', argument " "1"" of type '" "csBox3 const *""'"); 
     }
     arg1 = reinterpret_cast< csBox3 * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_Min" "', argument " "2"" of type '" "int""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_Min" "', argument " "2"" of type '" "size_t""'");
     } 
-    arg2 = static_cast< int >(val2);
+    arg2 = static_cast< size_t >(val2);
     result = (float)((csBox3 const *)arg1)->Min(arg2);
     ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
     
@@ -61004,11 +61004,11 @@ XS(_wrap_csBox3_Min__SWIG_0) {
 XS(_wrap_csBox3_Max__SWIG_0) {
   {
     csBox3 *arg1 = (csBox3 *) 0 ;
-    int arg2 ;
+    size_t arg2 ;
     float result;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    int val2 ;
+    size_t val2 ;
     int ecode2 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -61021,11 +61021,11 @@ XS(_wrap_csBox3_Max__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_Max" "', argument " "1"" of type '" "csBox3 const *""'"); 
     }
     arg1 = reinterpret_cast< csBox3 * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_Max" "', argument " "2"" of type '" "int""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_Max" "', argument " "2"" of type '" "size_t""'");
     } 
-    arg2 = static_cast< int >(val2);
+    arg2 = static_cast< size_t >(val2);
     result = (float)((csBox3 const *)arg1)->Max(arg2);
     ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
     
@@ -61113,7 +61113,7 @@ XS(_wrap_csBox3_Min) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -61216,7 +61216,7 @@ XS(_wrap_csBox3_Max) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -63854,11 +63854,11 @@ XS(_wrap_csBox3_Set) {
 XS(_wrap_csBox3_SetMin) {
   {
     csBox3 *arg1 = (csBox3 *) 0 ;
-    int arg2 ;
+    size_t arg2 ;
     float arg3 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    int val2 ;
+    size_t val2 ;
     int ecode2 = 0 ;
     float val3 ;
     int ecode3 = 0 ;
@@ -63873,11 +63873,11 @@ XS(_wrap_csBox3_SetMin) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_SetMin" "', argument " "1"" of type '" "csBox3 *""'"); 
     }
     arg1 = reinterpret_cast< csBox3 * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_SetMin" "', argument " "2"" of type '" "int""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_SetMin" "', argument " "2"" of type '" "size_t""'");
     } 
-    arg2 = static_cast< int >(val2);
+    arg2 = static_cast< size_t >(val2);
     ecode3 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csBox3_SetMin" "', argument " "3"" of type '" "float""'");
@@ -63901,11 +63901,11 @@ XS(_wrap_csBox3_SetMin) {
 XS(_wrap_csBox3_SetMax) {
   {
     csBox3 *arg1 = (csBox3 *) 0 ;
-    int arg2 ;
+    size_t arg2 ;
     float arg3 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    int val2 ;
+    size_t val2 ;
     int ecode2 = 0 ;
     float val3 ;
     int ecode3 = 0 ;
@@ -63920,11 +63920,11 @@ XS(_wrap_csBox3_SetMax) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_SetMax" "', argument " "1"" of type '" "csBox3 *""'"); 
     }
     arg1 = reinterpret_cast< csBox3 * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_SetMax" "', argument " "2"" of type '" "int""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_SetMax" "', argument " "2"" of type '" "size_t""'");
     } 
-    arg2 = static_cast< int >(val2);
+    arg2 = static_cast< size_t >(val2);
     ecode3 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csBox3_SetMax" "', argument " "3"" of type '" "float""'");
@@ -63938,6 +63938,82 @@ XS(_wrap_csBox3_SetMax) {
     XSRETURN(argvi);
   fail:
     
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csBox3_GetMin) {
+  {
+    csBox3 *arg1 = (csBox3 *) 0 ;
+    size_t arg2 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csBox3_GetMin(self,idx);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csBox3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_GetMin" "', argument " "1"" of type '" "csBox3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csBox3 * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_GetMin" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (float)(arg1)->GetMin(arg2);
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csBox3_GetMax) {
+  {
+    csBox3 *arg1 = (csBox3 *) 0 ;
+    size_t arg2 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csBox3_GetMax(self,idx);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csBox3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox3_GetMax" "', argument " "1"" of type '" "csBox3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csBox3 * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csBox3_GetMax" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (float)(arg1)->GetMax(arg2);
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
     
     
     SWIG_croak_null();
@@ -298400,6 +298476,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csBox3_Set", _wrap_csBox3_Set},
 {"cspacec::csBox3_SetMin", _wrap_csBox3_SetMin},
 {"cspacec::csBox3_SetMax", _wrap_csBox3_SetMax},
+{"cspacec::csBox3_GetMin", _wrap_csBox3_GetMin},
+{"cspacec::csBox3_GetMax", _wrap_csBox3_GetMax},
 {"cspacec::csBox3_Description", _wrap_csBox3_Description},
 {"cspacec::csBox3_Split", _wrap_csBox3_Split},
 {"cspacec::csBox3_TestSplit", _wrap_csBox3_TestSplit},
