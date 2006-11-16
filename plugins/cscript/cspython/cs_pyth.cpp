@@ -4831,27 +4831,12 @@ SWIGINTERN PyObject *iGraphics2D__PerformExtension(iGraphics2D *self,char const 
     }
   return PyInt_FromLong(0);
   }
-SWIGINTERN void csSimpleRenderMesh_SetWithGemeshFactory(csSimpleRenderMesh *self,iGeneralFactoryState *factory){
+SWIGINTERN void csSimpleRenderMesh_SetWithGenmeshFactory(csSimpleRenderMesh *self,iGeneralFactoryState *factory){
     self->vertices = factory->GetVertices(); 
     self->vertexCount = factory->GetVertexCount(); 
     self->indices = (uint *)factory->GetTriangles();
     self->indexCount = factory->GetTriangleCount()*3; 
     self->texcoords = factory->GetTexels();
-  }
-SWIGINTERN void csSimpleRenderMesh_SetWithBox(csSimpleRenderMesh *self,csBox3 &box){
-    csDirtyAccessArray<csVector3> mesh_vertices;
-    csDirtyAccessArray<csVector2> mesh_texels;
-    csDirtyAccessArray<csVector3> mesh_normals;
-    csDirtyAccessArray<csTriangle> mesh_triangles;
-
-    csPrimitives::GenerateBox (box, mesh_vertices, mesh_texels,
-        mesh_normals, mesh_triangles);
-
-    self->vertices = mesh_vertices.GetArray(); 
-    self->vertexCount = mesh_vertices.Length(); 
-    self->indices = (uint *)mesh_triangles.GetArray();
-    self->indexCount = mesh_triangles.Length()*3; 
-    self->texcoords = mesh_texels.GetArray();
   }
 SWIGINTERN void delete_iGraphics3D(iGraphics3D *self){ if (self) self->DecRef(); }
 SWIGINTERN int iGraphics3D_scfGetVersion(){ return scfInterfaceTraits<iGraphics3D>::GetVersion(); }
@@ -173870,7 +173855,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_csSimpleRenderMesh_SetWithGemeshFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_csSimpleRenderMesh_SetWithGenmeshFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csSimpleRenderMesh *arg1 = (csSimpleRenderMesh *) 0 ;
   iGeneralFactoryState *arg2 = (iGeneralFactoryState *) 0 ;
@@ -173881,51 +173866,18 @@ SWIGINTERN PyObject *_wrap_csSimpleRenderMesh_SetWithGemeshFactory(PyObject *SWI
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   
-  if (!PyArg_ParseTuple(args,(char *)"OO:csSimpleRenderMesh_SetWithGemeshFactory",&obj0,&obj1)) SWIG_fail;
+  if (!PyArg_ParseTuple(args,(char *)"OO:csSimpleRenderMesh_SetWithGenmeshFactory",&obj0,&obj1)) SWIG_fail;
   res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csSimpleRenderMesh, 0 |  0 );
   if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSimpleRenderMesh_SetWithGemeshFactory" "', argument " "1"" of type '" "csSimpleRenderMesh *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSimpleRenderMesh_SetWithGenmeshFactory" "', argument " "1"" of type '" "csSimpleRenderMesh *""'"); 
   }
   arg1 = reinterpret_cast< csSimpleRenderMesh * >(argp1);
   res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iGeneralFactoryState, 0 |  0 );
   if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSimpleRenderMesh_SetWithGemeshFactory" "', argument " "2"" of type '" "iGeneralFactoryState *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSimpleRenderMesh_SetWithGenmeshFactory" "', argument " "2"" of type '" "iGeneralFactoryState *""'"); 
   }
   arg2 = reinterpret_cast< iGeneralFactoryState * >(argp2);
-  csSimpleRenderMesh_SetWithGemeshFactory(arg1,arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_csSimpleRenderMesh_SetWithBox(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  csSimpleRenderMesh *arg1 = (csSimpleRenderMesh *) 0 ;
-  csBox3 *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:csSimpleRenderMesh_SetWithBox",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csSimpleRenderMesh, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSimpleRenderMesh_SetWithBox" "', argument " "1"" of type '" "csSimpleRenderMesh *""'"); 
-  }
-  arg1 = reinterpret_cast< csSimpleRenderMesh * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csBox3,  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSimpleRenderMesh_SetWithBox" "', argument " "2"" of type '" "csBox3 &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSimpleRenderMesh_SetWithBox" "', argument " "2"" of type '" "csBox3 &""'"); 
-  }
-  arg2 = reinterpret_cast< csBox3 * >(argp2);
-  csSimpleRenderMesh_SetWithBox(arg1,*arg2);
+  csSimpleRenderMesh_SetWithGenmeshFactory(arg1,arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -226868,8 +226820,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csSimpleRenderMesh_object2world_set", _wrap_csSimpleRenderMesh_object2world_set, METH_VARARGS, NULL},
 	 { (char *)"csSimpleRenderMesh_object2world_get", _wrap_csSimpleRenderMesh_object2world_get, METH_VARARGS, NULL},
 	 { (char *)"new_csSimpleRenderMesh", _wrap_new_csSimpleRenderMesh, METH_VARARGS, NULL},
-	 { (char *)"csSimpleRenderMesh_SetWithGemeshFactory", _wrap_csSimpleRenderMesh_SetWithGemeshFactory, METH_VARARGS, NULL},
-	 { (char *)"csSimpleRenderMesh_SetWithBox", _wrap_csSimpleRenderMesh_SetWithBox, METH_VARARGS, NULL},
+	 { (char *)"csSimpleRenderMesh_SetWithGenmeshFactory", _wrap_csSimpleRenderMesh_SetWithGenmeshFactory, METH_VARARGS, NULL},
 	 { (char *)"delete_csSimpleRenderMesh", _wrap_delete_csSimpleRenderMesh, METH_VARARGS, NULL},
 	 { (char *)"csSimpleRenderMesh_swigregister", csSimpleRenderMesh_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iGraphics3D_Open", _wrap_iGraphics3D_Open, METH_VARARGS, NULL},
