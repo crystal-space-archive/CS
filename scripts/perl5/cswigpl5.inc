@@ -3402,6 +3402,8 @@ SWIGINTERN int iKeyboardDriver_scfGetVersion(){ return scfInterfaceTraits<iKeybo
 SWIGINTERN bool iKeyboardDriver_GetKeyState__SWIG_1(iKeyboardDriver *self,char const *key){ return self->GetKeyState ((int) key[0]); }
 SWIGINTERN void delete_iMouseDriver(iMouseDriver *self){ if (self) self->DecRef(); }
 SWIGINTERN int iMouseDriver_scfGetVersion(){ return scfInterfaceTraits<iMouseDriver>::GetVersion(); }
+SWIGINTERN void delete_iJoystickDriver(iJoystickDriver *self){ if (self) self->DecRef(); }
+SWIGINTERN int iJoystickDriver_scfGetVersion(){ return scfInterfaceTraits<iJoystickDriver>::GetVersion(); }
 SWIGINTERN void delete_iConfigFile(iConfigFile *self){ if (self) self->DecRef(); }
 SWIGINTERN int iConfigFile_scfGetVersion(){ return scfInterfaceTraits<iConfigFile>::GetVersion(); }
 SWIGINTERN void delete_iConfigIterator(iConfigIterator *self){ if (self) self->DecRef(); }
@@ -212084,13 +212086,31 @@ XS(_wrap_delete_iJoystickDriver) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iJoystickDriver" "', argument " "1"" of type '" "iJoystickDriver *""'"); 
     }
     arg1 = reinterpret_cast< iJoystickDriver * >(argp1);
-    delete arg1;
+    delete_iJoystickDriver(arg1);
     
     
     
     XSRETURN(argvi);
   fail:
     
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iJoystickDriver_scfGetVersion) {
+  {
+    int result;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iJoystickDriver_scfGetVersion();");
+    }
+    result = (int)iJoystickDriver_scfGetVersion();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
     SWIG_croak_null();
   }
 }
@@ -301127,6 +301147,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iJoystickDriver_DoButton", _wrap_iJoystickDriver_DoButton},
 {"cspacec::iJoystickDriver_DoMotion", _wrap_iJoystickDriver_DoMotion},
 {"cspacec::delete_iJoystickDriver", _wrap_delete_iJoystickDriver},
+{"cspacec::iJoystickDriver_scfGetVersion", _wrap_iJoystickDriver_scfGetVersion},
 {"cspacec::iConfigFile_GetFileName", _wrap_iConfigFile_GetFileName},
 {"cspacec::iConfigFile_GetVFS", _wrap_iConfigFile_GetVFS},
 {"cspacec::iConfigFile_SetFileName", _wrap_iConfigFile_SetFileName},

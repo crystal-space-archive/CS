@@ -4769,6 +4769,8 @@ SWIGINTERN int iKeyboardDriver_scfGetVersion(){ return scfInterfaceTraits<iKeybo
 SWIGINTERN bool iKeyboardDriver_GetKeyState__SWIG_1(iKeyboardDriver *self,char const *key){ return self->GetKeyState ((int) key[0]); }
 SWIGINTERN void delete_iMouseDriver(iMouseDriver *self){ if (self) self->DecRef(); }
 SWIGINTERN int iMouseDriver_scfGetVersion(){ return scfInterfaceTraits<iMouseDriver>::GetVersion(); }
+SWIGINTERN void delete_iJoystickDriver(iJoystickDriver *self){ if (self) self->DecRef(); }
+SWIGINTERN int iJoystickDriver_scfGetVersion(){ return scfInterfaceTraits<iJoystickDriver>::GetVersion(); }
 SWIGINTERN void delete_iConfigFile(iConfigFile *self){ if (self) self->DecRef(); }
 SWIGINTERN int iConfigFile_scfGetVersion(){ return scfInterfaceTraits<iConfigFile>::GetVersion(); }
 SWIGINTERN void delete_iConfigIterator(iConfigIterator *self){ if (self) self->DecRef(); }
@@ -161747,9 +161749,22 @@ SWIGINTERN PyObject *_wrap_delete_iJoystickDriver(PyObject *SWIGUNUSEDPARM(self)
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iJoystickDriver" "', argument " "1"" of type '" "iJoystickDriver *""'"); 
   }
   arg1 = reinterpret_cast< iJoystickDriver * >(argp1);
-  delete arg1;
+  delete_iJoystickDriver(arg1);
   
   resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iJoystickDriver_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  int result;
+  
+  if (!PyArg_ParseTuple(args,(char *)":iJoystickDriver_scfGetVersion")) SWIG_fail;
+  result = (int)iJoystickDriver_scfGetVersion();
+  resultobj = SWIG_From_int(static_cast< int >(result));
   return resultobj;
 fail:
   return NULL;
@@ -226515,6 +226530,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iJoystickDriver_DoButton", _wrap_iJoystickDriver_DoButton, METH_VARARGS, NULL},
 	 { (char *)"iJoystickDriver_DoMotion", _wrap_iJoystickDriver_DoMotion, METH_VARARGS, NULL},
 	 { (char *)"delete_iJoystickDriver", _wrap_delete_iJoystickDriver, METH_VARARGS, NULL},
+	 { (char *)"iJoystickDriver_scfGetVersion", _wrap_iJoystickDriver_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iJoystickDriver_swigregister", iJoystickDriver_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iConfigFile_GetFileName", _wrap_iConfigFile_GetFileName, METH_VARARGS, NULL},
 	 { (char *)"iConfigFile_GetVFS", _wrap_iConfigFile_GetVFS, METH_VARARGS, NULL},
