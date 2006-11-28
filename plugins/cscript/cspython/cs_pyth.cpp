@@ -4963,7 +4963,7 @@ csWrapPtr CS_QUERY_REGISTRY_TAG_INTERFACE (iObjectRegistry *reg,
   return csWrapPtr (iface, iface_ver, b);
 }
 
-csWrapPtr SCF_QUERY_INTERFACE (iBase *obj, const char *iface, int iface_ver)
+csWrapPtr scfQueryInterface<const char *iface, int iface_ver> (iBase *obj)
 {
   // This call to QueryInterface ensures that IncRef is called and that
   // the object supports the interface.  However, for type safety and
@@ -221614,7 +221614,7 @@ SWIGINTERN PyObject *csPrimitives_swigregister(PyObject *SWIGUNUSEDPARM(self), P
   return SWIG_Py_Void();
 }
 
-SWIGINTERN PyObject *_wrap_CS_QUERY_REGISTRY(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_csQueryRegistry<PyObject *args> (PyObject *SWIGUNUSEDPARM(self)) {
   PyObject *resultobj = 0;
   iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
   char *arg2 = (char *) 0 ;
@@ -221641,7 +221641,7 @@ SWIGINTERN PyObject *_wrap_CS_QUERY_REGISTRY(PyObject *SWIGUNUSEDPARM(self), PyO
     arg3 = PyInt_AsLong(pyver);
     Py_XDECREF(pyver);
   }
-  result = CS_QUERY_REGISTRY(arg1,(char const *)arg2,arg3);
+  result = csQueryRegistry<(char const *> (arg1)arg2,arg3);
   {
     resultobj = _csWrapPtr_to_Python(result);
   }
@@ -221700,7 +221700,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_SCF_QUERY_INTERFACE(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_scfQueryInterface<PyObject *args> (PyObject *SWIGUNUSEDPARM(self)) {
   PyObject *resultobj = 0;
   iBase *arg1 = (iBase *) 0 ;
   char *arg2 = (char *) 0 ;
@@ -221727,7 +221727,7 @@ SWIGINTERN PyObject *_wrap_SCF_QUERY_INTERFACE(PyObject *SWIGUNUSEDPARM(self), P
     arg3 = PyInt_AsLong(pyver);
     Py_XDECREF(pyver);
   }
-  result = SCF_QUERY_INTERFACE(arg1,(char const *)arg2,arg3);
+  result = scfQueryInterface<(char const *> (arg1)arg2,arg3);
   {
     resultobj = _csWrapPtr_to_Python(result);
   }
