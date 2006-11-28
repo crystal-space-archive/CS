@@ -221072,36 +221072,94 @@ XS(_wrap_iShaderCompiler_GetName) {
 XS(_wrap_iShaderCompiler_CompileShader__SWIG_0) {
   {
     iShaderCompiler *arg1 = (iShaderCompiler *) 0 ;
-    iDocumentNode *arg2 = (iDocumentNode *) 0 ;
-    int arg3 ;
+    iLoaderContext *arg2 = (iLoaderContext *) 0 ;
+    iDocumentNode *arg3 = (iDocumentNode *) 0 ;
+    int arg4 ;
     SwigValueWrapper<csPtr<iShader > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
     int res2 = 0 ;
-    int val3 ;
-    int ecode3 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iShaderCompiler_CompileShader(self,templ,forcepriority);");
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iShaderCompiler_CompileShader(self,ldr_context,templ,forcepriority);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderCompiler, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderCompiler_CompileShader" "', argument " "1"" of type '" "iShaderCompiler *""'"); 
     }
     arg1 = reinterpret_cast< iShaderCompiler * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iLoaderContext, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderCompiler_CompileShader" "', argument " "2"" of type '" "iDocumentNode *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderCompiler_CompileShader" "', argument " "2"" of type '" "iLoaderContext *""'"); 
     }
-    arg2 = reinterpret_cast< iDocumentNode * >(argp2);
-    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iShaderCompiler_CompileShader" "', argument " "3"" of type '" "int""'");
+    arg2 = reinterpret_cast< iLoaderContext * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShaderCompiler_CompileShader" "', argument " "3"" of type '" "iDocumentNode *""'"); 
+    }
+    arg3 = reinterpret_cast< iDocumentNode * >(argp3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iShaderCompiler_CompileShader" "', argument " "4"" of type '" "int""'");
     } 
-    arg3 = static_cast< int >(val3);
+    arg4 = static_cast< int >(val4);
+    result = (arg1)->CompileShader(arg2,arg3,arg4);
+    ST(argvi) = SWIG_NewPointerObj((new csPtr<iShader >(static_cast< const csPtr<iShader >& >(result))), SWIGTYPE_p_csPtrTiShader_t, SWIG_POINTER_OWN | 0); argvi++ ;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderCompiler_CompileShader__SWIG_1) {
+  {
+    iShaderCompiler *arg1 = (iShaderCompiler *) 0 ;
+    iLoaderContext *arg2 = (iLoaderContext *) 0 ;
+    iDocumentNode *arg3 = (iDocumentNode *) 0 ;
+    SwigValueWrapper<csPtr<iShader > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iShaderCompiler_CompileShader(self,ldr_context,templ);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderCompiler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderCompiler_CompileShader" "', argument " "1"" of type '" "iShaderCompiler *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderCompiler * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iLoaderContext, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderCompiler_CompileShader" "', argument " "2"" of type '" "iLoaderContext *""'"); 
+    }
+    arg2 = reinterpret_cast< iLoaderContext * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShaderCompiler_CompileShader" "', argument " "3"" of type '" "iDocumentNode *""'"); 
+    }
+    arg3 = reinterpret_cast< iDocumentNode * >(argp3);
     result = (arg1)->CompileShader(arg2,arg3);
     ST(argvi) = SWIG_NewPointerObj((new csPtr<iShader >(static_cast< const csPtr<iShader >& >(result))), SWIGTYPE_p_csPtrTiShader_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
@@ -221117,51 +221175,13 @@ XS(_wrap_iShaderCompiler_CompileShader__SWIG_0) {
 }
 
 
-XS(_wrap_iShaderCompiler_CompileShader__SWIG_1) {
-  {
-    iShaderCompiler *arg1 = (iShaderCompiler *) 0 ;
-    iDocumentNode *arg2 = (iDocumentNode *) 0 ;
-    SwigValueWrapper<csPtr<iShader > > result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iShaderCompiler_CompileShader(self,templ);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderCompiler, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderCompiler_CompileShader" "', argument " "1"" of type '" "iShaderCompiler *""'"); 
-    }
-    arg1 = reinterpret_cast< iShaderCompiler * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iDocumentNode, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderCompiler_CompileShader" "', argument " "2"" of type '" "iDocumentNode *""'"); 
-    }
-    arg2 = reinterpret_cast< iDocumentNode * >(argp2);
-    result = (arg1)->CompileShader(arg2);
-    ST(argvi) = SWIG_NewPointerObj((new csPtr<iShader >(static_cast< const csPtr<iShader >& >(result))), SWIGTYPE_p_csPtrTiShader_t, SWIG_POINTER_OWN | 0); argvi++ ;
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iShaderCompiler_CompileShader) {
   dXSARGS;
   
   {
     unsigned long _index = 0;
     SWIG_TypeRank _rank = 0; 
-    if (items == 2) {
+    if (items == 3) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -221177,7 +221197,16 @@ XS(_wrap_iShaderCompiler_CompileShader) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iLoaderContext, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iDocumentNode, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -221191,7 +221220,7 @@ XS(_wrap_iShaderCompiler_CompileShader) {
     }
   check_1:
     
-    if (items == 3) {
+    if (items == 4) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -221207,7 +221236,16 @@ XS(_wrap_iShaderCompiler_CompileShader) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iLoaderContext, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iDocumentNode, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -221216,7 +221254,7 @@ XS(_wrap_iShaderCompiler_CompileShader) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
