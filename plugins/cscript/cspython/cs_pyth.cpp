@@ -4963,7 +4963,7 @@ csWrapPtr CS_QUERY_REGISTRY_TAG_INTERFACE (iObjectRegistry *reg,
   return csWrapPtr (iface, iface_ver, b);
 }
 
-csWrapPtr scfQueryInterface<const char *iface, int iface_ver> (iBase *obj)
+csWrapPtr SCF_QUERY_INTERFACE (iBase *obj, const char *iface, int iface_ver)
 {
   // This call to QueryInterface ensures that IncRef is called and that
   // the object supports the interface.  However, for type safety and
@@ -9675,6 +9675,28 @@ fail:
 
 SWIGINTERN PyObject *_wrap_new_csColor__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
+  float arg1 ;
+  csColor *result = 0 ;
+  float val1 ;
+  int ecode1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:new_csColor",&obj0)) SWIG_fail;
+  ecode1 = SWIG_AsVal_float(obj0, &val1);
+  if (!SWIG_IsOK(ecode1)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csColor" "', argument " "1"" of type '" "float""'");
+  } 
+  arg1 = static_cast< float >(val1);
+  result = (csColor *)new csColor(arg1);
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColor, SWIG_POINTER_NEW |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_new_csColor__SWIG_3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
   csColor *arg1 = 0 ;
   csColor *result = 0 ;
   void *argp1 = 0 ;
@@ -9715,6 +9737,16 @@ SWIGINTERN PyObject *_wrap_new_csColor(PyObject *self, PyObject *args) {
     int _v;
     int res = SWIG_ConvertPtr(argv[0], 0, SWIGTYPE_p_csColor, 0);
     _v = SWIG_CheckState(res);
+    if (_v) {
+      return _wrap_new_csColor__SWIG_3(self, args);
+    }
+  }
+  if (argc == 1) {
+    int _v;
+    {
+      int res = SWIG_AsVal_float(argv[0], NULL);
+      _v = SWIG_CheckState(res);
+    }
     if (_v) {
       return _wrap_new_csColor__SWIG_2(self, args);
     }
@@ -9949,6 +9981,28 @@ SWIGINTERN PyObject *_wrap_csColor_ClampDown(PyObject *SWIGUNUSEDPARM(self), PyO
   arg1 = reinterpret_cast< csColor * >(argp1);
   (arg1)->ClampDown();
   resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_csColor_IsBlack(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csColor *arg1 = (csColor *) 0 ;
+  bool result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:csColor_IsBlack",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csColor, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csColor_IsBlack" "', argument " "1"" of type '" "csColor const *""'"); 
+  }
+  arg1 = reinterpret_cast< csColor * >(argp1);
+  result = (bool)((csColor const *)arg1)->IsBlack();
+  resultobj = SWIG_From_bool(static_cast< bool >(result));
   return resultobj;
 fail:
   return NULL;
@@ -148540,6 +148594,46 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_CS_QUERY_REGISTRY_TAG_is_deprecated(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
+  char *arg2 = (char *) 0 ;
+  SwigValueWrapper<csPtr<iBase > > result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  int res2 ;
+  char *buf2 = 0 ;
+  int alloc2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:CS_QUERY_REGISTRY_TAG_is_deprecated",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "CS_QUERY_REGISTRY_TAG_is_deprecated" "', argument " "1"" of type '" "iObjectRegistry *""'"); 
+  }
+  arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
+  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "CS_QUERY_REGISTRY_TAG_is_deprecated" "', argument " "2"" of type '" "char const *""'");
+  }
+  arg2 = buf2;
+  result = CS_QUERY_REGISTRY_TAG_is_deprecated(arg1,(char const *)arg2);
+  {
+    /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+    csRef<iBase> ref((csPtr<iBase>&)result); /* explicit cast */
+    resultobj = _csRef_to_Python(csRef<iBase>(
+        (iBase *)ref), (void *)(iBase *)ref, "iBase" " *");
+    /*@SWIG@*/
+  }
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return resultobj;
+fail:
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iVirtualClock_Advance(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iVirtualClock *arg1 = (iVirtualClock *) 0 ;
@@ -221614,7 +221708,7 @@ SWIGINTERN PyObject *csPrimitives_swigregister(PyObject *SWIGUNUSEDPARM(self), P
   return SWIG_Py_Void();
 }
 
-SWIGINTERN PyObject *_wrap_csQueryRegistry<PyObject *args> (PyObject *SWIGUNUSEDPARM(self)) {
+SWIGINTERN PyObject *_wrap_CS_QUERY_REGISTRY(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
   char *arg2 = (char *) 0 ;
@@ -221641,7 +221735,7 @@ SWIGINTERN PyObject *_wrap_csQueryRegistry<PyObject *args> (PyObject *SWIGUNUSED
     arg3 = PyInt_AsLong(pyver);
     Py_XDECREF(pyver);
   }
-  result = csQueryRegistry<(char const *> (arg1)arg2,arg3);
+  result = CS_QUERY_REGISTRY(arg1,(char const *)arg2,arg3);
   {
     resultobj = _csWrapPtr_to_Python(result);
   }
@@ -221700,7 +221794,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_scfQueryInterface<PyObject *args> (PyObject *SWIGUNUSEDPARM(self)) {
+SWIGINTERN PyObject *_wrap_SCF_QUERY_INTERFACE(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iBase *arg1 = (iBase *) 0 ;
   char *arg2 = (char *) 0 ;
@@ -221727,7 +221821,7 @@ SWIGINTERN PyObject *_wrap_scfQueryInterface<PyObject *args> (PyObject *SWIGUNUS
     arg3 = PyInt_AsLong(pyver);
     Py_XDECREF(pyver);
   }
-  result = scfQueryInterface<(char const *> (arg1)arg2,arg3);
+  result = SCF_QUERY_INTERFACE(arg1,(char const *)arg2,arg3);
   {
     resultobj = _csWrapPtr_to_Python(result);
   }
@@ -222841,6 +222935,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csColor_Set", _wrap_csColor_Set, METH_VARARGS, NULL},
 	 { (char *)"csColor_Clamp", _wrap_csColor_Clamp, METH_VARARGS, NULL},
 	 { (char *)"csColor_ClampDown", _wrap_csColor_ClampDown, METH_VARARGS, NULL},
+	 { (char *)"csColor_IsBlack", _wrap_csColor_IsBlack, METH_VARARGS, NULL},
 	 { (char *)"csColor_assign", _wrap_csColor_assign, METH_VARARGS, NULL},
 	 { (char *)"csColor___iadd__", _wrap_csColor___iadd__, METH_VARARGS, NULL},
 	 { (char *)"csColor___isub__", _wrap_csColor___isub__, METH_VARARGS, NULL},
@@ -226268,6 +226363,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"delete_iObjectRegistryIterator", _wrap_delete_iObjectRegistryIterator, METH_VARARGS, NULL},
 	 { (char *)"iObjectRegistryIterator_swigregister", iObjectRegistryIterator_swigregister, METH_VARARGS, NULL},
 	 { (char *)"csQueryRegistryTag", _wrap_csQueryRegistryTag, METH_VARARGS, NULL},
+	 { (char *)"CS_QUERY_REGISTRY_TAG_is_deprecated", _wrap_CS_QUERY_REGISTRY_TAG_is_deprecated, METH_VARARGS, NULL},
 	 { (char *)"iVirtualClock_Advance", _wrap_iVirtualClock_Advance, METH_VARARGS, NULL},
 	 { (char *)"iVirtualClock_Suspend", _wrap_iVirtualClock_Suspend, METH_VARARGS, NULL},
 	 { (char *)"iVirtualClock_Resume", _wrap_iVirtualClock_Resume, METH_VARARGS, NULL},

@@ -10268,6 +10268,34 @@ XS(_wrap_new_csColor__SWIG_1) {
 
 XS(_wrap_new_csColor__SWIG_2) {
   {
+    float arg1 ;
+    csColor *result = 0 ;
+    float val1 ;
+    int ecode1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: new_csColor(v);");
+    }
+    ecode1 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
+    if (!SWIG_IsOK(ecode1)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csColor" "', argument " "1"" of type '" "float""'");
+    } 
+    arg1 = static_cast< float >(val1);
+    result = (csColor *)new csColor(arg1);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColor, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_new_csColor__SWIG_3) {
+  {
     csColor *arg1 = 0 ;
     csColor *result = 0 ;
     void *argp1 ;
@@ -10332,7 +10360,7 @@ XS(_wrap_new_csColor) {
     }
   check_2:
     
-    if (items == 3) {
+    if (items == 1) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -10347,13 +10375,35 @@ XS(_wrap_new_csColor) {
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
       {
         {
           int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
-      if (!_v) goto check_3;
+      if (!_v) goto check_4;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
@@ -10363,24 +10413,26 @@ XS(_wrap_new_csColor) {
           _v = SWIG_CheckState(res);
         }
       }
-      if (!_v) goto check_3;
+      if (!_v) goto check_4;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 3;
+        _rank = _ranki; _index = 4;
         if (_rank == _rankm) goto dispatch;
       }
     }
-  check_3:
+  check_4:
     
   dispatch:
     switch(_index) {
     case 1:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColor__SWIG_0); return;
     case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColor__SWIG_2); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColor__SWIG_3); return;
     case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColor__SWIG_2); return;
+    case 4:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColor__SWIG_1); return;
     }
   }
@@ -10663,6 +10715,34 @@ XS(_wrap_csColor_ClampDown) {
     arg1 = reinterpret_cast< csColor * >(argp1);
     (arg1)->ClampDown();
     
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csColor_IsBlack) {
+  {
+    csColor *arg1 = (csColor *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csColor_IsBlack(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csColor, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csColor_IsBlack" "', argument " "1"" of type '" "csColor const *""'"); 
+    }
+    arg1 = reinterpret_cast< csColor * >(argp1);
+    result = (bool)((csColor const *)arg1)->IsBlack();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -195000,6 +195080,62 @@ XS(_wrap_csQueryRegistryTag) {
 }
 
 
+XS(_wrap_CS_QUERY_REGISTRY_TAG_is_deprecated) {
+  {
+    iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
+    char *arg2 = (char *) 0 ;
+    SwigValueWrapper<csPtr<iBase > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: CS_QUERY_REGISTRY_TAG_is_deprecated(Reg,Tag);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "CS_QUERY_REGISTRY_TAG_is_deprecated" "', argument " "1"" of type '" "iObjectRegistry *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "CS_QUERY_REGISTRY_TAG_is_deprecated" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = buf2;
+    result = CS_QUERY_REGISTRY_TAG_is_deprecated(arg1,(char const *)arg2);
+    {
+      csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
+      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+      if (rf.IsValid ())
+      {
+        rf->IncRef ();
+        SV* rv = sv_newmortal();
+        SWIG_MakePtr(rv, (iBase*)rf, SWIG_TypeQuery("cspace::""iBase"), 0);
+        ST(argvi) = rv;
+      }
+      else
+      {
+        SvREFCNT_inc (& PL_sv_undef);
+        ST(argvi) = & PL_sv_undef;
+      }
+      argvi++;
+      /*@SWIG@*/
+    }
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iVirtualClock_Advance) {
   {
     iVirtualClock *arg1 = (iVirtualClock *) 0 ;
@@ -297790,6 +297926,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csColor_Set", _wrap_csColor_Set},
 {"cspacec::csColor_Clamp", _wrap_csColor_Clamp},
 {"cspacec::csColor_ClampDown", _wrap_csColor_ClampDown},
+{"cspacec::csColor_IsBlack", _wrap_csColor_IsBlack},
 {"cspacec::csColor___copy__", _wrap_csColor___copy__},
 {"cspacec::csColor___add_ass__", _wrap_csColor___add_ass__},
 {"cspacec::csColor___subtr_ass__", _wrap_csColor___subtr_ass__},
@@ -300922,6 +301059,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iObjectRegistryIterator_Next", _wrap_iObjectRegistryIterator_Next},
 {"cspacec::delete_iObjectRegistryIterator", _wrap_delete_iObjectRegistryIterator},
 {"cspacec::csQueryRegistryTag", _wrap_csQueryRegistryTag},
+{"cspacec::CS_QUERY_REGISTRY_TAG_is_deprecated", _wrap_CS_QUERY_REGISTRY_TAG_is_deprecated},
 {"cspacec::iVirtualClock_Advance", _wrap_iVirtualClock_Advance},
 {"cspacec::iVirtualClock_Suspend", _wrap_iVirtualClock_Suspend},
 {"cspacec::iVirtualClock_Resume", _wrap_iVirtualClock_Resume},
