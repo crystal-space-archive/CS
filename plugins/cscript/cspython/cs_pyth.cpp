@@ -179040,6 +179040,27 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iShaderManager_UnregisterShaders(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iShaderManager *arg1 = (iShaderManager *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iShaderManager_UnregisterShaders",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_UnregisterShaders" "', argument " "1"" of type '" "iShaderManager *""'"); 
+  }
+  arg1 = reinterpret_cast< iShaderManager * >(argp1);
+  (arg1)->UnregisterShaders();
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iShaderManager_GetShader(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iShaderManager *arg1 = (iShaderManager *) 0 ;
@@ -179159,6 +179180,145 @@ SWIGINTERN PyObject *_wrap_iShaderManager_GetCompiler(PyObject *SWIGUNUSEDPARM(s
   return resultobj;
 fail:
   if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iShaderManager_RegisterShaderVariableAccessor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iShaderManager *arg1 = (iShaderManager *) 0 ;
+  char *arg2 = (char *) 0 ;
+  iShaderVariableAccessor *arg3 = (iShaderVariableAccessor *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  int res2 ;
+  char *buf2 = 0 ;
+  int alloc2 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOO:iShaderManager_RegisterShaderVariableAccessor",&obj0,&obj1,&obj2)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_RegisterShaderVariableAccessor" "', argument " "1"" of type '" "iShaderManager *""'"); 
+  }
+  arg1 = reinterpret_cast< iShaderManager * >(argp1);
+  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_RegisterShaderVariableAccessor" "', argument " "2"" of type '" "char const *""'");
+  }
+  arg2 = buf2;
+  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iShaderVariableAccessor, 0 |  0 );
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShaderManager_RegisterShaderVariableAccessor" "', argument " "3"" of type '" "iShaderVariableAccessor *""'"); 
+  }
+  arg3 = reinterpret_cast< iShaderVariableAccessor * >(argp3);
+  (arg1)->RegisterShaderVariableAccessor((char const *)arg2,arg3);
+  resultobj = SWIG_Py_Void();
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return resultobj;
+fail:
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iShaderManager_UnregisterShaderVariableAccessor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iShaderManager *arg1 = (iShaderManager *) 0 ;
+  char *arg2 = (char *) 0 ;
+  iShaderVariableAccessor *arg3 = (iShaderVariableAccessor *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  int res2 ;
+  char *buf2 = 0 ;
+  int alloc2 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOO:iShaderManager_UnregisterShaderVariableAccessor",&obj0,&obj1,&obj2)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_UnregisterShaderVariableAccessor" "', argument " "1"" of type '" "iShaderManager *""'"); 
+  }
+  arg1 = reinterpret_cast< iShaderManager * >(argp1);
+  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_UnregisterShaderVariableAccessor" "', argument " "2"" of type '" "char const *""'");
+  }
+  arg2 = buf2;
+  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iShaderVariableAccessor, 0 |  0 );
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShaderManager_UnregisterShaderVariableAccessor" "', argument " "3"" of type '" "iShaderVariableAccessor *""'"); 
+  }
+  arg3 = reinterpret_cast< iShaderVariableAccessor * >(argp3);
+  (arg1)->UnregisterShaderVariableAccessor((char const *)arg2,arg3);
+  resultobj = SWIG_Py_Void();
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return resultobj;
+fail:
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iShaderManager_GetShaderVariableAccessor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iShaderManager *arg1 = (iShaderManager *) 0 ;
+  char *arg2 = (char *) 0 ;
+  iShaderVariableAccessor *result = 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  int res2 ;
+  char *buf2 = 0 ;
+  int alloc2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iShaderManager_GetShaderVariableAccessor",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_GetShaderVariableAccessor" "', argument " "1"" of type '" "iShaderManager *""'"); 
+  }
+  arg1 = reinterpret_cast< iShaderManager * >(argp1);
+  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_GetShaderVariableAccessor" "', argument " "2"" of type '" "char const *""'");
+  }
+  arg2 = buf2;
+  result = (iShaderVariableAccessor *)(arg1)->GetShaderVariableAccessor((char const *)arg2);
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShaderVariableAccessor, 0 |  0 );
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return resultobj;
+fail:
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iShaderManager_UnregisterShaderVariableAcessors(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iShaderManager *arg1 = (iShaderManager *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iShaderManager_UnregisterShaderVariableAcessors",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_UnregisterShaderVariableAcessors" "', argument " "1"" of type '" "iShaderManager *""'"); 
+  }
+  arg1 = reinterpret_cast< iShaderManager * >(argp1);
+  (arg1)->UnregisterShaderVariableAcessors();
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
   return NULL;
 }
 
@@ -227337,10 +227497,15 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iShaderVariableContext_swigregister", iShaderVariableContext_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iShaderManager_RegisterShader", _wrap_iShaderManager_RegisterShader, METH_VARARGS, NULL},
 	 { (char *)"iShaderManager_UnregisterShader", _wrap_iShaderManager_UnregisterShader, METH_VARARGS, NULL},
+	 { (char *)"iShaderManager_UnregisterShaders", _wrap_iShaderManager_UnregisterShaders, METH_VARARGS, NULL},
 	 { (char *)"iShaderManager_GetShader", _wrap_iShaderManager_GetShader, METH_VARARGS, NULL},
 	 { (char *)"iShaderManager_GetShaders", _wrap_iShaderManager_GetShaders, METH_VARARGS, NULL},
 	 { (char *)"iShaderManager_RegisterCompiler", _wrap_iShaderManager_RegisterCompiler, METH_VARARGS, NULL},
 	 { (char *)"iShaderManager_GetCompiler", _wrap_iShaderManager_GetCompiler, METH_VARARGS, NULL},
+	 { (char *)"iShaderManager_RegisterShaderVariableAccessor", _wrap_iShaderManager_RegisterShaderVariableAccessor, METH_VARARGS, NULL},
+	 { (char *)"iShaderManager_UnregisterShaderVariableAccessor", _wrap_iShaderManager_UnregisterShaderVariableAccessor, METH_VARARGS, NULL},
+	 { (char *)"iShaderManager_GetShaderVariableAccessor", _wrap_iShaderManager_GetShaderVariableAccessor, METH_VARARGS, NULL},
+	 { (char *)"iShaderManager_UnregisterShaderVariableAcessors", _wrap_iShaderManager_UnregisterShaderVariableAcessors, METH_VARARGS, NULL},
 	 { (char *)"iShaderManager_GetShaderVariableStack", _wrap_iShaderManager_GetShaderVariableStack, METH_VARARGS, NULL},
 	 { (char *)"iShaderManager_SetTagOptions", _wrap_iShaderManager_SetTagOptions, METH_VARARGS, NULL},
 	 { (char *)"iShaderManager_GetTagOptions", _wrap_iShaderManager_GetTagOptions, METH_VARARGS, NULL},

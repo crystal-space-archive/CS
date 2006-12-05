@@ -234181,6 +234181,33 @@ XS(_wrap_iShaderManager_UnregisterShader) {
 }
 
 
+XS(_wrap_iShaderManager_UnregisterShaders) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iShaderManager_UnregisterShaders(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_UnregisterShaders" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    (arg1)->UnregisterShaders();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iShaderManager_GetShader) {
   {
     iShaderManager *arg1 = (iShaderManager *) 0 ;
@@ -234322,6 +234349,168 @@ XS(_wrap_iShaderManager_GetCompiler) {
   fail:
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_RegisterShaderVariableAccessor) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iShaderVariableAccessor *arg3 = (iShaderVariableAccessor *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iShaderManager_RegisterShaderVariableAccessor(self,name,accessor);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_RegisterShaderVariableAccessor" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_RegisterShaderVariableAccessor" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = buf2;
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iShaderVariableAccessor, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShaderManager_RegisterShaderVariableAccessor" "', argument " "3"" of type '" "iShaderVariableAccessor *""'"); 
+    }
+    arg3 = reinterpret_cast< iShaderVariableAccessor * >(argp3);
+    (arg1)->RegisterShaderVariableAccessor((char const *)arg2,arg3);
+    
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_UnregisterShaderVariableAccessor) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iShaderVariableAccessor *arg3 = (iShaderVariableAccessor *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iShaderManager_UnregisterShaderVariableAccessor(self,name,accessor);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_UnregisterShaderVariableAccessor" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_UnregisterShaderVariableAccessor" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = buf2;
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iShaderVariableAccessor, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShaderManager_UnregisterShaderVariableAccessor" "', argument " "3"" of type '" "iShaderVariableAccessor *""'"); 
+    }
+    arg3 = reinterpret_cast< iShaderVariableAccessor * >(argp3);
+    (arg1)->UnregisterShaderVariableAccessor((char const *)arg2,arg3);
+    
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_GetShaderVariableAccessor) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iShaderVariableAccessor *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShaderManager_GetShaderVariableAccessor(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_GetShaderVariableAccessor" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_GetShaderVariableAccessor" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = buf2;
+    result = (iShaderVariableAccessor *)(arg1)->GetShaderVariableAccessor((char const *)arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShaderVariableAccessor, 0 | SWIG_SHADOW); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_UnregisterShaderVariableAcessors) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iShaderManager_UnregisterShaderVariableAcessors(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_UnregisterShaderVariableAcessors" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    (arg1)->UnregisterShaderVariableAcessors();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     SWIG_croak_null();
   }
 }
@@ -302030,10 +302219,15 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iShaderVariableContext_scfGetVersion", _wrap_iShaderVariableContext_scfGetVersion},
 {"cspacec::iShaderManager_RegisterShader", _wrap_iShaderManager_RegisterShader},
 {"cspacec::iShaderManager_UnregisterShader", _wrap_iShaderManager_UnregisterShader},
+{"cspacec::iShaderManager_UnregisterShaders", _wrap_iShaderManager_UnregisterShaders},
 {"cspacec::iShaderManager_GetShader", _wrap_iShaderManager_GetShader},
 {"cspacec::iShaderManager_GetShaders", _wrap_iShaderManager_GetShaders},
 {"cspacec::iShaderManager_RegisterCompiler", _wrap_iShaderManager_RegisterCompiler},
 {"cspacec::iShaderManager_GetCompiler", _wrap_iShaderManager_GetCompiler},
+{"cspacec::iShaderManager_RegisterShaderVariableAccessor", _wrap_iShaderManager_RegisterShaderVariableAccessor},
+{"cspacec::iShaderManager_UnregisterShaderVariableAccessor", _wrap_iShaderManager_UnregisterShaderVariableAccessor},
+{"cspacec::iShaderManager_GetShaderVariableAccessor", _wrap_iShaderManager_GetShaderVariableAccessor},
+{"cspacec::iShaderManager_UnregisterShaderVariableAcessors", _wrap_iShaderManager_UnregisterShaderVariableAcessors},
 {"cspacec::iShaderManager_GetShaderVariableStack", _wrap_iShaderManager_GetShaderVariableStack},
 {"cspacec::iShaderManager_SetTagOptions", _wrap_iShaderManager_SetTagOptions},
 {"cspacec::iShaderManager_GetTagOptions", _wrap_iShaderManager_GetTagOptions},
