@@ -53500,6 +53500,73 @@ XS(_wrap_new_csQuaternion) {
 }
 
 
+XS(_wrap_csQuaternion_Set) {
+  {
+    csQuaternion *arg1 = (csQuaternion *) 0 ;
+    float arg2 ;
+    float arg3 ;
+    float arg4 ;
+    float arg5 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    float val3 ;
+    int ecode3 = 0 ;
+    float val4 ;
+    int ecode4 = 0 ;
+    float val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: csQuaternion_Set(self,x,y,z,w);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csQuaternion, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csQuaternion_Set" "', argument " "1"" of type '" "csQuaternion *""'"); 
+    }
+    arg1 = reinterpret_cast< csQuaternion * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csQuaternion_Set" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    ecode3 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csQuaternion_Set" "', argument " "3"" of type '" "float""'");
+    } 
+    arg3 = static_cast< float >(val3);
+    ecode4 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csQuaternion_Set" "', argument " "4"" of type '" "float""'");
+    } 
+    arg4 = static_cast< float >(val4);
+    ecode5 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csQuaternion_Set" "', argument " "5"" of type '" "float""'");
+    } 
+    arg5 = static_cast< float >(val5);
+    (arg1)->Set(arg2,arg3,arg4,arg5);
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csQuaternion_SetIdentity) {
   {
     csQuaternion *arg1 = (csQuaternion *) 0 ;
@@ -73305,6 +73372,47 @@ XS(_wrap_csShaderVariable_GetValue__SWIG_9) {
 XS(_wrap_csShaderVariable_GetValue__SWIG_10) {
   {
     csShaderVariable *arg1 = (csShaderVariable *) 0 ;
+    csQuaternion *arg2 = 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csShaderVariable_GetValue(self,value);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csShaderVariable, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariable_GetValue" "', argument " "1"" of type '" "csShaderVariable *""'"); 
+    }
+    arg1 = reinterpret_cast< csShaderVariable * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csQuaternion,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csShaderVariable_GetValue" "', argument " "2"" of type '" "csQuaternion &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csShaderVariable_GetValue" "', argument " "2"" of type '" "csQuaternion &""'"); 
+    }
+    arg2 = reinterpret_cast< csQuaternion * >(argp2);
+    result = (bool)(arg1)->GetValue(*arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csShaderVariable_GetValue__SWIG_11) {
+  {
+    csShaderVariable *arg1 = (csShaderVariable *) 0 ;
     csMatrix3 *arg2 = 0 ;
     bool result;
     void *argp1 = 0 ;
@@ -73343,7 +73451,7 @@ XS(_wrap_csShaderVariable_GetValue__SWIG_10) {
 }
 
 
-XS(_wrap_csShaderVariable_GetValue__SWIG_11) {
+XS(_wrap_csShaderVariable_GetValue__SWIG_12) {
   {
     csShaderVariable *arg1 = (csShaderVariable *) 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -73706,7 +73814,7 @@ XS(_wrap_csShaderVariable_GetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_11;
@@ -73736,7 +73844,7 @@ XS(_wrap_csShaderVariable_GetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_12;
@@ -73749,6 +73857,36 @@ XS(_wrap_csShaderVariable_GetValue) {
       }
     }
   check_12:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csShaderVariable, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_13;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_13;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 13;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_13:
     
   dispatch:
     switch(_index) {
@@ -73776,6 +73914,8 @@ XS(_wrap_csShaderVariable_GetValue) {
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_GetValue__SWIG_10); return;
     case 12:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_GetValue__SWIG_11); return;
+    case 13:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_GetValue__SWIG_12); return;
     }
   }
   
@@ -74182,6 +74322,47 @@ XS(_wrap_csShaderVariable_SetValue__SWIG_9) {
 XS(_wrap_csShaderVariable_SetValue__SWIG_10) {
   {
     csShaderVariable *arg1 = (csShaderVariable *) 0 ;
+    csQuaternion *arg2 = 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csShaderVariable_SetValue(self,value);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csShaderVariable, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariable_SetValue" "', argument " "1"" of type '" "csShaderVariable *""'"); 
+    }
+    arg1 = reinterpret_cast< csShaderVariable * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csQuaternion,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csShaderVariable_SetValue" "', argument " "2"" of type '" "csQuaternion const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csShaderVariable_SetValue" "', argument " "2"" of type '" "csQuaternion const &""'"); 
+    }
+    arg2 = reinterpret_cast< csQuaternion * >(argp2);
+    result = (bool)(arg1)->SetValue((csQuaternion const &)*arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csShaderVariable_SetValue__SWIG_11) {
+  {
+    csShaderVariable *arg1 = (csShaderVariable *) 0 ;
     csMatrix3 *arg2 = 0 ;
     bool result;
     void *argp1 = 0 ;
@@ -74220,7 +74401,7 @@ XS(_wrap_csShaderVariable_SetValue__SWIG_10) {
 }
 
 
-XS(_wrap_csShaderVariable_SetValue__SWIG_11) {
+XS(_wrap_csShaderVariable_SetValue__SWIG_12) {
   {
     csShaderVariable *arg1 = (csShaderVariable *) 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -74523,7 +74704,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_9;
@@ -74553,7 +74734,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_10;
@@ -74582,10 +74763,9 @@ XS(_wrap_csShaderVariable_SetValue) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_11;
       _ranki += _v*_pi;
@@ -74614,7 +74794,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -74628,6 +74808,37 @@ XS(_wrap_csShaderVariable_SetValue) {
       }
     }
   check_12:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csShaderVariable, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_13;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_13;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 13;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_13:
     
   dispatch:
     switch(_index) {
@@ -74652,8 +74863,10 @@ XS(_wrap_csShaderVariable_SetValue) {
     case 10:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_11); return;
     case 11:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_0); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_12); return;
     case 12:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_0); return;
+    case 13:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_1); return;
     }
   }
@@ -238175,9 +238388,10 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_0) {
     iTextureManager *arg1 = (iTextureManager *) 0 ;
     int arg2 ;
     int arg3 ;
-    char *arg4 = (char *) 0 ;
-    int arg5 ;
-    iString *arg6 = (iString *) 0 ;
+    csImageType arg4 ;
+    char *arg5 = (char *) 0 ;
+    int arg6 ;
+    iString *arg7 = (iString *) 0 ;
     SwigValueWrapper<csPtr<iTextureHandle > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -238185,18 +238399,20 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_0) {
     int ecode2 = 0 ;
     int val3 ;
     int ecode3 = 0 ;
-    int res4 ;
-    char *buf4 = 0 ;
-    int alloc4 = 0 ;
-    int val5 ;
-    int ecode5 = 0 ;
-    void *argp6 = 0 ;
-    int res6 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int res5 ;
+    char *buf5 = 0 ;
+    int alloc5 = 0 ;
+    int val6 ;
+    int ecode6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 6) || (items > 6)) {
-      SWIG_croak("Usage: iTextureManager_CreateTexture(self,w,h,format,flags,fail_reason);");
+    if ((items < 7) || (items > 7)) {
+      SWIG_croak("Usage: iTextureManager_CreateTexture(self,w,h,imagetype,format,flags,fail_reason);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTextureManager, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -238213,22 +238429,27 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iTextureManager_CreateTexture" "', argument " "3"" of type '" "int""'");
     } 
     arg3 = static_cast< int >(val3);
-    res4 = SWIG_AsCharPtrAndSize(ST(3), &buf4, NULL, &alloc4);
-    if (!SWIG_IsOK(res4)) {
-      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iTextureManager_CreateTexture" "', argument " "4"" of type '" "char const *""'");
-    }
-    arg4 = buf4;
-    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
-    if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iTextureManager_CreateTexture" "', argument " "5"" of type '" "int""'");
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iTextureManager_CreateTexture" "', argument " "4"" of type '" "csImageType""'");
     } 
-    arg5 = static_cast< int >(val5);
-    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iString, 0 |  0 );
-    if (!SWIG_IsOK(res6)) {
-      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iTextureManager_CreateTexture" "', argument " "6"" of type '" "iString *""'"); 
+    arg4 = static_cast< csImageType >(val4);
+    res5 = SWIG_AsCharPtrAndSize(ST(4), &buf5, NULL, &alloc5);
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iTextureManager_CreateTexture" "', argument " "5"" of type '" "char const *""'");
     }
-    arg6 = reinterpret_cast< iString * >(argp6);
-    result = (arg1)->CreateTexture(arg2,arg3,(char const *)arg4,arg5,arg6);
+    arg5 = buf5;
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iTextureManager_CreateTexture" "', argument " "6"" of type '" "int""'");
+    } 
+    arg6 = static_cast< int >(val6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iString, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iTextureManager_CreateTexture" "', argument " "7"" of type '" "iString *""'"); 
+    }
+    arg7 = reinterpret_cast< iString * >(argp7);
+    result = (arg1)->CreateTexture(arg2,arg3,arg4,(char const *)arg5,arg6,arg7);
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
@@ -238250,7 +238471,8 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_0) {
     
     
     
-    if (alloc4 == SWIG_NEWOBJ) delete[] buf4;
+    
+    if (alloc5 == SWIG_NEWOBJ) delete[] buf5;
     
     
     XSRETURN(argvi);
@@ -238258,7 +238480,8 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_0) {
     
     
     
-    if (alloc4 == SWIG_NEWOBJ) delete[] buf4;
+    
+    if (alloc5 == SWIG_NEWOBJ) delete[] buf5;
     
     
     SWIG_croak_null();
@@ -238271,8 +238494,9 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_1) {
     iTextureManager *arg1 = (iTextureManager *) 0 ;
     int arg2 ;
     int arg3 ;
-    char *arg4 = (char *) 0 ;
-    int arg5 ;
+    csImageType arg4 ;
+    char *arg5 = (char *) 0 ;
+    int arg6 ;
     SwigValueWrapper<csPtr<iTextureHandle > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -238280,16 +238504,18 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_1) {
     int ecode2 = 0 ;
     int val3 ;
     int ecode3 = 0 ;
-    int res4 ;
-    char *buf4 = 0 ;
-    int alloc4 = 0 ;
-    int val5 ;
-    int ecode5 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int res5 ;
+    char *buf5 = 0 ;
+    int alloc5 = 0 ;
+    int val6 ;
+    int ecode6 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 5) || (items > 5)) {
-      SWIG_croak("Usage: iTextureManager_CreateTexture(self,w,h,format,flags);");
+    if ((items < 6) || (items > 6)) {
+      SWIG_croak("Usage: iTextureManager_CreateTexture(self,w,h,imagetype,format,flags);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTextureManager, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -238306,17 +238532,22 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iTextureManager_CreateTexture" "', argument " "3"" of type '" "int""'");
     } 
     arg3 = static_cast< int >(val3);
-    res4 = SWIG_AsCharPtrAndSize(ST(3), &buf4, NULL, &alloc4);
-    if (!SWIG_IsOK(res4)) {
-      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iTextureManager_CreateTexture" "', argument " "4"" of type '" "char const *""'");
-    }
-    arg4 = buf4;
-    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
-    if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iTextureManager_CreateTexture" "', argument " "5"" of type '" "int""'");
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iTextureManager_CreateTexture" "', argument " "4"" of type '" "csImageType""'");
     } 
-    arg5 = static_cast< int >(val5);
-    result = (arg1)->CreateTexture(arg2,arg3,(char const *)arg4,arg5);
+    arg4 = static_cast< csImageType >(val4);
+    res5 = SWIG_AsCharPtrAndSize(ST(4), &buf5, NULL, &alloc5);
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iTextureManager_CreateTexture" "', argument " "5"" of type '" "char const *""'");
+    }
+    arg5 = buf5;
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iTextureManager_CreateTexture" "', argument " "6"" of type '" "int""'");
+    } 
+    arg6 = static_cast< int >(val6);
+    result = (arg1)->CreateTexture(arg2,arg3,arg4,(char const *)arg5,arg6);
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
@@ -238338,14 +238569,16 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_1) {
     
     
     
-    if (alloc4 == SWIG_NEWOBJ) delete[] buf4;
+    
+    if (alloc5 == SWIG_NEWOBJ) delete[] buf5;
     
     XSRETURN(argvi);
   fail:
     
     
     
-    if (alloc4 == SWIG_NEWOBJ) delete[] buf4;
+    
+    if (alloc5 == SWIG_NEWOBJ) delete[] buf5;
     
     SWIG_croak_null();
   }
@@ -238358,7 +238591,7 @@ XS(_wrap_iTextureManager_CreateTexture) {
   {
     unsigned long _index = 0;
     SWIG_TypeRank _rank = 0; 
-    if (items == 5) {
+    if (items == 6) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -238393,7 +238626,17 @@ XS(_wrap_iTextureManager_CreateTexture) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        int res = SWIG_AsCharPtrAndSize(ST(3), 0, NULL, 0);
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(4), 0, NULL, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -238402,7 +238645,7 @@ XS(_wrap_iTextureManager_CreateTexture) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -238417,7 +238660,7 @@ XS(_wrap_iTextureManager_CreateTexture) {
     }
   check_1:
     
-    if (items == 6) {
+    if (items == 7) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -238452,7 +238695,17 @@ XS(_wrap_iTextureManager_CreateTexture) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        int res = SWIG_AsCharPtrAndSize(ST(3), 0, NULL, 0);
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(4), 0, NULL, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -238461,7 +238714,7 @@ XS(_wrap_iTextureManager_CreateTexture) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -238471,7 +238724,7 @@ XS(_wrap_iTextureManager_CreateTexture) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iString, 0);
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iString, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -242341,6 +242594,34 @@ XS(_wrap_csImageMemory_GetDepth) {
     arg1 = reinterpret_cast< csImageMemory * >(argp1);
     result = (int)((csImageMemory const *)arg1)->GetDepth();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csImageMemory_GetRawFormat) {
+  {
+    csImageMemory *arg1 = (csImageMemory *) 0 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csImageMemory_GetRawFormat(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csImageMemory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_GetRawFormat" "', argument " "1"" of type '" "csImageMemory const *""'"); 
+    }
+    arg1 = reinterpret_cast< csImageMemory * >(argp1);
+    result = (char *)((csImageMemory const *)arg1)->GetRawFormat();
+    ST(argvi) = SWIG_FromCharPtr(result); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -299601,6 +299882,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csRectRegion_RectAt", _wrap_csRectRegion_RectAt},
 {"cspacec::csRectRegion_MakeEmpty", _wrap_csRectRegion_MakeEmpty},
 {"cspacec::new_csQuaternion", _wrap_new_csQuaternion},
+{"cspacec::csQuaternion_Set", _wrap_csQuaternion_Set},
 {"cspacec::csQuaternion_SetIdentity", _wrap_csQuaternion_SetIdentity},
 {"cspacec::csQuaternion___add_ass__", _wrap_csQuaternion___add_ass__},
 {"cspacec::csQuaternion___subtr_ass__", _wrap_csQuaternion___subtr_ass__},
@@ -302998,6 +303280,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csImageMemory_GetWidth", _wrap_csImageMemory_GetWidth},
 {"cspacec::csImageMemory_GetHeight", _wrap_csImageMemory_GetHeight},
 {"cspacec::csImageMemory_GetDepth", _wrap_csImageMemory_GetDepth},
+{"cspacec::csImageMemory_GetRawFormat", _wrap_csImageMemory_GetRawFormat},
 {"cspacec::csImageMemory_GetFormat", _wrap_csImageMemory_GetFormat},
 {"cspacec::csImageMemory_GetPalette", _wrap_csImageMemory_GetPalette},
 {"cspacec::csImageMemory_GetAlpha", _wrap_csImageMemory_GetAlpha},
