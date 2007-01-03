@@ -328,6 +328,9 @@
 			<File
 				RelativePath="..\..\plugins\mesh\genmesh\animpdl\gmeshanimpdl.csplugin">
 			</File>
+			<File
+				RelativePath="..\..\plugins\mesh\genmesh\animpdl\gmeshanimpdl.tok">
+			</File>
 		</Filter>
 	</Files>
 	<Globals>
