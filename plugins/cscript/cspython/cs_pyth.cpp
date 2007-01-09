@@ -31158,6 +31158,43 @@ fail:
 
 SWIGINTERN PyObject *_wrap_csIntersect3_SegmentPlane__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
+  csPlane3 *arg1 = 0 ;
+  csSegment3 *arg2 = 0 ;
+  bool result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:csIntersect3_SegmentPlane",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1, SWIGTYPE_p_csPlane3,  0  | 0);
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csIntersect3_SegmentPlane" "', argument " "1"" of type '" "csPlane3 const &""'"); 
+  }
+  if (!argp1) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect3_SegmentPlane" "', argument " "1"" of type '" "csPlane3 const &""'"); 
+  }
+  arg1 = reinterpret_cast< csPlane3 * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csSegment3,  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntersect3_SegmentPlane" "', argument " "2"" of type '" "csSegment3 &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect3_SegmentPlane" "', argument " "2"" of type '" "csSegment3 &""'"); 
+  }
+  arg2 = reinterpret_cast< csSegment3 * >(argp2);
+  result = (bool)csIntersect3::SegmentPlane((csPlane3 const &)*arg1,*arg2);
+  resultobj = SWIG_From_bool(static_cast< bool >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_csIntersect3_SegmentPlane__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
   csVector3 *arg1 = 0 ;
   csVector3 *arg2 = 0 ;
   csPlane3 *arg3 = 0 ;
@@ -31237,6 +31274,19 @@ SWIGINTERN PyObject *_wrap_csIntersect3_SegmentPlane(PyObject *self, PyObject *a
   for (ii = 0; (ii < argc) && (ii < 5); ii++) {
     argv[ii] = PyTuple_GET_ITEM(args,ii);
   }
+  if (argc == 2) {
+    int _v;
+    int res = SWIG_ConvertPtr(argv[0], 0, SWIGTYPE_p_csPlane3, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_csSegment3, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        return _wrap_csIntersect3_SegmentPlane__SWIG_1(self, args);
+      }
+    }
+  }
   if (argc == 4) {
     int _v;
     int res = SWIG_ConvertPtr(argv[0], 0, SWIGTYPE_p_csVector3, 0);
@@ -31252,7 +31302,7 @@ SWIGINTERN PyObject *_wrap_csIntersect3_SegmentPlane(PyObject *self, PyObject *a
           int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_csVector3, 0);
           _v = SWIG_CheckState(res);
           if (_v) {
-            return _wrap_csIntersect3_SegmentPlane__SWIG_1(self, args);
+            return _wrap_csIntersect3_SegmentPlane__SWIG_2(self, args);
           }
         }
       }
