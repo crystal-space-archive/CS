@@ -3108,7 +3108,7 @@ SWIGINTERN csVector2 csVector2_operator_Sa___SWIG_1(csVector2 const *self,csVect
 SWIGINTERN csVector2 csVector2_operator_Ss_(csVector2 const *self,csVector2 const &v){ return *self - v; }
 SWIGINTERN float csVector2_operator_Sm___SWIG_0(csVector2 const *self,csVector2 const &v){ return *self * v; }
 SWIGINTERN csVector2 csVector2_operator_Sm___SWIG_1(csVector2 const *self,float f){ return *self * f; }
-SWIGINTERN csVector2 csVector2_operator_Sd_(csVector2 const *self,float f){ return *self * f; }
+SWIGINTERN csVector2 csVector2_operator_Sd_(csVector2 const *self,float f){ return *self / f; }
 SWIGINTERN bool csVector2_operator_Se__Se_(csVector2 const *self,csVector2 const &v){ return *self == v; }
 SWIGINTERN bool csVector2_operator_SN__Se_(csVector2 const *self,csVector2 const &v){ return *self != v; }
 SWIGINTERN bool csVector2_operator_Sl_(csVector2 const *self,float f){ return *self < f; }
@@ -3124,7 +3124,7 @@ SWIGINTERN csVector3 csVector3_operator_Sa___SWIG_1(csVector3 const *self,csVect
 SWIGINTERN csVector3 csVector3_operator_Ss_(csVector3 const *self,csVector3 const &v){ return *self - v; }
 SWIGINTERN float csVector3_operator_Sm___SWIG_0(csVector3 const *self,csVector3 const &v){ return *self * v; }
 SWIGINTERN csVector3 csVector3_operator_Sm___SWIG_1(csVector3 const *self,float f){ return *self * f; }
-SWIGINTERN csVector3 csVector3_operator_Sd___SWIG_0(csVector3 const *self,float f){ return *self * f; }
+SWIGINTERN csVector3 csVector3_operator_Sd___SWIG_0(csVector3 const *self,float f){ return *self / f; }
 SWIGINTERN bool csVector3_operator_Se__Se_(csVector3 const *self,csVector3 const &v){ return *self == v; }
 SWIGINTERN bool csVector3_operator_SN__Se_(csVector3 const *self,csVector3 const &v){ return *self != v; }
 SWIGINTERN bool csVector3_operator_Sl_(csVector3 const *self,float f){ return *self < f; }
@@ -3148,7 +3148,7 @@ SWIGINTERN csVector4 csVector4_operator_Sa_(csVector4 const *self,csVector4 cons
 SWIGINTERN csVector4 csVector4_operator_Ss_(csVector4 const *self,csVector4 const &v){ return *self - v; }
 SWIGINTERN float csVector4_operator_Sm___SWIG_0(csVector4 const *self,csVector4 const &v){ return *self * v; }
 SWIGINTERN csVector4 csVector4_operator_Sm___SWIG_1(csVector4 const *self,float f){ return *self * f; }
-SWIGINTERN csVector4 csVector4_operator_Sd_(csVector4 const *self,float f){ return *self * f; }
+SWIGINTERN csVector4 csVector4_operator_Sd_(csVector4 const *self,float f){ return *self / f; }
 SWIGINTERN bool csVector4_operator_Se__Se_(csVector4 const *self,csVector4 const &v){ return *self == v; }
 SWIGINTERN bool csVector4_operator_SN__Se_(csVector4 const *self,csVector4 const &v){ return *self != v; }
 SWIGINTERN bool csVector4_operator_Sl_(csVector4 const *self,float f){ return *self < f; }
@@ -298923,6 +298923,128 @@ XS(_wrap_csMemoryPen_WriteBoxed) {
 }
 
 
+XS(_wrap_CSKEY_SHIFT_NUM) {
+  {
+    int arg1 ;
+    int result;
+    int val1 ;
+    int ecode1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: CSKEY_SHIFT_NUM(n);");
+    }
+    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
+    if (!SWIG_IsOK(ecode1)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "CSKEY_SHIFT_NUM" "', argument " "1"" of type '" "int""'");
+    } 
+    arg1 = static_cast< int >(val1);
+    result = (int)CSKEY_SHIFT_NUM(arg1);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_CSKEY_SPECIAL) {
+  {
+    int arg1 ;
+    int result;
+    int val1 ;
+    int ecode1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: CSKEY_SPECIAL(n);");
+    }
+    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
+    if (!SWIG_IsOK(ecode1)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "CSKEY_SPECIAL" "', argument " "1"" of type '" "int""'");
+    } 
+    arg1 = static_cast< int >(val1);
+    result = (int)CSKEY_SPECIAL(arg1);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_CSKEY_SPECIAL_NUM) {
+  {
+    int arg1 ;
+    int result;
+    int val1 ;
+    int ecode1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: CSKEY_SPECIAL_NUM(code);");
+    }
+    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
+    if (!SWIG_IsOK(ecode1)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "CSKEY_SPECIAL_NUM" "', argument " "1"" of type '" "int""'");
+    } 
+    arg1 = static_cast< int >(val1);
+    result = (int)CSKEY_SPECIAL_NUM(arg1);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_CSKEY_MODIFIER) {
+  {
+    int arg1 ;
+    int arg2 ;
+    int result;
+    int val1 ;
+    int ecode1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: CSKEY_MODIFIER(type,num);");
+    }
+    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
+    if (!SWIG_IsOK(ecode1)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "CSKEY_MODIFIER" "', argument " "1"" of type '" "int""'");
+    } 
+    arg1 = static_cast< int >(val1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "CSKEY_MODIFIER" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    result = (int)CSKEY_MODIFIER(arg1,arg2);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_CS_IS_KEYBOARD_EVENT) {
   {
     iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
@@ -314943,6 +315065,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csMemoryPen_DrawTriangle", _wrap_csMemoryPen_DrawTriangle},
 {"cspacec::csMemoryPen_Write", _wrap_csMemoryPen_Write},
 {"cspacec::csMemoryPen_WriteBoxed", _wrap_csMemoryPen_WriteBoxed},
+{"cspacec::CSKEY_SHIFT_NUM", _wrap_CSKEY_SHIFT_NUM},
+{"cspacec::CSKEY_SPECIAL", _wrap_CSKEY_SPECIAL},
+{"cspacec::CSKEY_SPECIAL_NUM", _wrap_CSKEY_SPECIAL_NUM},
+{"cspacec::CSKEY_MODIFIER", _wrap_CSKEY_MODIFIER},
 {"cspacec::CS_IS_KEYBOARD_EVENT", _wrap_CS_IS_KEYBOARD_EVENT},
 {"cspacec::CS_IS_MOUSE_EVENT", _wrap_CS_IS_MOUSE_EVENT},
 {"cspacec::CS_IS_JOYSTICK_EVENT", _wrap_CS_IS_JOYSTICK_EVENT},
