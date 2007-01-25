@@ -53861,39 +53861,6 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_csShaderVariableArray_DeleteFast(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iArrayChangeAll<csShaderVariable * > *arg1 = (iArrayChangeAll<csShaderVariable * > *) 0 ;
-  csShaderVariable **arg2 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  csShaderVariable *temp2 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:csShaderVariableArray_DeleteFast",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariableArray_DeleteFast" "', argument " "1"" of type '" "iArrayChangeAll<csShaderVariable * > *""'"); 
-  }
-  arg1 = reinterpret_cast< iArrayChangeAll<csShaderVariable * > * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csShaderVariable, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csShaderVariableArray_DeleteFast" "', argument " "2"" of type '" "csShaderVariable *""'"); 
-  }
-  temp2 = reinterpret_cast< csShaderVariable * >(argp2);
-  arg2 = &temp2;
-  result = (bool)(arg1)->DeleteFast((csShaderVariable *const &)*arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
 SWIGINTERN PyObject *_wrap_delete_csShaderVariableArray(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iArrayChangeAll<csShaderVariable * > *arg1 = (iArrayChangeAll<csShaderVariable * > *) 0 ;
@@ -113954,40 +113921,6 @@ SWIGINTERN PyObject *_wrap_csSprite2DVertexArrayChangeAll_Delete(PyObject *SWIGU
   }
   arg2 = reinterpret_cast< csSprite2DVertex * >(argp2);
   result = (bool)(arg1)->Delete((csSprite2DVertex const &)*arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_csSprite2DVertexArrayChangeAll_DeleteFast(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iArrayChangeAll<csSprite2DVertex > *arg1 = (iArrayChangeAll<csSprite2DVertex > *) 0 ;
-  csSprite2DVertex *arg2 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:csSprite2DVertexArrayChangeAll_DeleteFast",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iArrayChangeAllTcsSprite2DVertex_t, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSprite2DVertexArrayChangeAll_DeleteFast" "', argument " "1"" of type '" "iArrayChangeAll<csSprite2DVertex > *""'"); 
-  }
-  arg1 = reinterpret_cast< iArrayChangeAll<csSprite2DVertex > * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csSprite2DVertex,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSprite2DVertexArrayChangeAll_DeleteFast" "', argument " "2"" of type '" "csSprite2DVertex const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSprite2DVertexArrayChangeAll_DeleteFast" "', argument " "2"" of type '" "csSprite2DVertex const &""'"); 
-  }
-  arg2 = reinterpret_cast< csSprite2DVertex * >(argp2);
-  result = (bool)(arg1)->DeleteFast((csSprite2DVertex const &)*arg2);
   resultobj = SWIG_From_bool(static_cast< bool >(result));
   return resultobj;
 fail:
@@ -236348,7 +236281,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csShaderVariableArray_DeleteIndex", _wrap_csShaderVariableArray_DeleteIndex, METH_VARARGS, NULL},
 	 { (char *)"csShaderVariableArray_DeleteIndexFast", _wrap_csShaderVariableArray_DeleteIndexFast, METH_VARARGS, NULL},
 	 { (char *)"csShaderVariableArray_Delete", _wrap_csShaderVariableArray_Delete, METH_VARARGS, NULL},
-	 { (char *)"csShaderVariableArray_DeleteFast", _wrap_csShaderVariableArray_DeleteFast, METH_VARARGS, NULL},
 	 { (char *)"delete_csShaderVariableArray", _wrap_delete_csShaderVariableArray, METH_VARARGS, NULL},
 	 { (char *)"csShaderVariableArray_swigregister", csShaderVariableArray_swigregister, METH_VARARGS, NULL},
 	 { (char *)"csDefaultRunLoop", _wrap_csDefaultRunLoop, METH_VARARGS, NULL},
@@ -238064,7 +237996,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csSprite2DVertexArrayChangeAll_DeleteIndex", _wrap_csSprite2DVertexArrayChangeAll_DeleteIndex, METH_VARARGS, NULL},
 	 { (char *)"csSprite2DVertexArrayChangeAll_DeleteIndexFast", _wrap_csSprite2DVertexArrayChangeAll_DeleteIndexFast, METH_VARARGS, NULL},
 	 { (char *)"csSprite2DVertexArrayChangeAll_Delete", _wrap_csSprite2DVertexArrayChangeAll_Delete, METH_VARARGS, NULL},
-	 { (char *)"csSprite2DVertexArrayChangeAll_DeleteFast", _wrap_csSprite2DVertexArrayChangeAll_DeleteFast, METH_VARARGS, NULL},
 	 { (char *)"delete_csSprite2DVertexArrayChangeAll", _wrap_delete_csSprite2DVertexArrayChangeAll, METH_VARARGS, NULL},
 	 { (char *)"csSprite2DVertexArrayChangeAll_swigregister", csSprite2DVertexArrayChangeAll_swigregister, METH_VARARGS, NULL},
 	 { (char *)"csSprite2DVertex_pos_set", _wrap_csSprite2DVertex_pos_set, METH_VARARGS, NULL},

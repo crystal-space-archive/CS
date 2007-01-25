@@ -76909,46 +76909,6 @@ XS(_wrap_csShaderVariableArray_Delete) {
 }
 
 
-XS(_wrap_csShaderVariableArray_DeleteFast) {
-  {
-    iArrayChangeAll<csShaderVariable * > *arg1 = (iArrayChangeAll<csShaderVariable * > *) 0 ;
-    csShaderVariable **arg2 = 0 ;
-    bool result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    csShaderVariable *temp2 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: csShaderVariableArray_DeleteFast(self,item);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariableArray_DeleteFast" "', argument " "1"" of type '" "iArrayChangeAll<csShaderVariable * > *""'"); 
-    }
-    arg1 = reinterpret_cast< iArrayChangeAll<csShaderVariable * > * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csShaderVariable, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csShaderVariableArray_DeleteFast" "', argument " "2"" of type '" "csShaderVariable *""'"); 
-    }
-    temp2 = reinterpret_cast< csShaderVariable * >(argp2);
-    arg2 = &temp2;
-    result = (bool)(arg1)->DeleteFast((csShaderVariable *const &)*arg2);
-    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_delete_csShaderVariableArray) {
   {
     iArrayChangeAll<csShaderVariable * > *arg1 = (iArrayChangeAll<csShaderVariable * > *) 0 ;
@@ -149405,47 +149365,6 @@ XS(_wrap_csSprite2DVertexArrayChangeAll_Delete) {
     }
     arg2 = reinterpret_cast< csSprite2DVertex * >(argp2);
     result = (bool)(arg1)->Delete((csSprite2DVertex const &)*arg2);
-    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_csSprite2DVertexArrayChangeAll_DeleteFast) {
-  {
-    iArrayChangeAll<csSprite2DVertex > *arg1 = (iArrayChangeAll<csSprite2DVertex > *) 0 ;
-    csSprite2DVertex *arg2 = 0 ;
-    bool result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: csSprite2DVertexArrayChangeAll_DeleteFast(self,item);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeAllTcsSprite2DVertex_t, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSprite2DVertexArrayChangeAll_DeleteFast" "', argument " "1"" of type '" "iArrayChangeAll<csSprite2DVertex > *""'"); 
-    }
-    arg1 = reinterpret_cast< iArrayChangeAll<csSprite2DVertex > * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csSprite2DVertex,  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSprite2DVertexArrayChangeAll_DeleteFast" "', argument " "2"" of type '" "csSprite2DVertex const &""'"); 
-    }
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSprite2DVertexArrayChangeAll_DeleteFast" "', argument " "2"" of type '" "csSprite2DVertex const &""'"); 
-    }
-    arg2 = reinterpret_cast< csSprite2DVertex * >(argp2);
-    result = (bool)(arg1)->DeleteFast((csSprite2DVertex const &)*arg2);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -314762,7 +314681,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csShaderVariableArray_DeleteIndex", _wrap_csShaderVariableArray_DeleteIndex},
 {"cspacec::csShaderVariableArray_DeleteIndexFast", _wrap_csShaderVariableArray_DeleteIndexFast},
 {"cspacec::csShaderVariableArray_Delete", _wrap_csShaderVariableArray_Delete},
-{"cspacec::csShaderVariableArray_DeleteFast", _wrap_csShaderVariableArray_DeleteFast},
 {"cspacec::delete_csShaderVariableArray", _wrap_delete_csShaderVariableArray},
 {"cspacec::csDefaultRunLoop", _wrap_csDefaultRunLoop},
 {"cspacec::csPlatformStartup", _wrap_csPlatformStartup},
@@ -316294,7 +316212,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csSprite2DVertexArrayChangeAll_DeleteIndex", _wrap_csSprite2DVertexArrayChangeAll_DeleteIndex},
 {"cspacec::csSprite2DVertexArrayChangeAll_DeleteIndexFast", _wrap_csSprite2DVertexArrayChangeAll_DeleteIndexFast},
 {"cspacec::csSprite2DVertexArrayChangeAll_Delete", _wrap_csSprite2DVertexArrayChangeAll_Delete},
-{"cspacec::csSprite2DVertexArrayChangeAll_DeleteFast", _wrap_csSprite2DVertexArrayChangeAll_DeleteFast},
 {"cspacec::delete_csSprite2DVertexArrayChangeAll", _wrap_delete_csSprite2DVertexArrayChangeAll},
 {"cspacec::csSprite2DVertex_pos_set", _wrap_csSprite2DVertex_pos_set},
 {"cspacec::csSprite2DVertex_pos_get", _wrap_csSprite2DVertex_pos_get},
