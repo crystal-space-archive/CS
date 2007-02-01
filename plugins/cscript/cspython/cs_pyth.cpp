@@ -192180,6 +192180,34 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_csImageMemory_GetRawData(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csImageMemory *arg1 = (csImageMemory *) 0 ;
+  SwigValueWrapper<csRef<iDataBuffer > > result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:csImageMemory_GetRawData",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csImageMemory, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_GetRawData" "', argument " "1"" of type '" "csImageMemory const *""'"); 
+  }
+  arg1 = reinterpret_cast< csImageMemory * >(argp1);
+  result = ((csImageMemory const *)arg1)->GetRawData();
+  {
+    /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+    csRef<iDataBuffer> ref((csRef<iDataBuffer>&)result); /* explicit cast */
+    resultobj = _csRef_to_Python(csRef<iBase>(
+        (iDataBuffer *)ref), (void *)(iDataBuffer *)ref, "iDataBuffer" " *");
+    /*@SWIG@*/
+  }
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_csImageMemory_GetFormat(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csImageMemory *arg1 = (csImageMemory *) 0 ;
@@ -239874,6 +239902,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csImageMemory_GetHeight", _wrap_csImageMemory_GetHeight, METH_VARARGS, NULL},
 	 { (char *)"csImageMemory_GetDepth", _wrap_csImageMemory_GetDepth, METH_VARARGS, NULL},
 	 { (char *)"csImageMemory_GetRawFormat", _wrap_csImageMemory_GetRawFormat, METH_VARARGS, NULL},
+	 { (char *)"csImageMemory_GetRawData", _wrap_csImageMemory_GetRawData, METH_VARARGS, NULL},
 	 { (char *)"csImageMemory_GetFormat", _wrap_csImageMemory_GetFormat, METH_VARARGS, NULL},
 	 { (char *)"csImageMemory_GetPalette", _wrap_csImageMemory_GetPalette, METH_VARARGS, NULL},
 	 { (char *)"csImageMemory_GetAlpha", _wrap_csImageMemory_GetAlpha, METH_VARARGS, NULL},

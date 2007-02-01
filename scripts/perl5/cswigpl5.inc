@@ -250601,6 +250601,51 @@ XS(_wrap_csImageMemory_GetRawFormat) {
 }
 
 
+XS(_wrap_csImageMemory_GetRawData) {
+  {
+    csImageMemory *arg1 = (csImageMemory *) 0 ;
+    SwigValueWrapper<csRef<iDataBuffer > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csImageMemory_GetRawData(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csImageMemory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_GetRawData" "', argument " "1"" of type '" "csImageMemory const *""'"); 
+    }
+    arg1 = reinterpret_cast< csImageMemory * >(argp1);
+    result = ((csImageMemory const *)arg1)->GetRawData();
+    {
+      csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
+      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+      if (rf.IsValid ())
+      {
+        rf->IncRef ();
+        SV* rv = sv_newmortal();
+        SWIG_MakePtr(rv, (iDataBuffer*)rf, SWIG_TypeQuery("cspace::""iDataBuffer"), 0);
+        ST(argvi) = rv;
+      }
+      else
+      {
+        SvREFCNT_inc (& PL_sv_undef);
+        ST(argvi) = & PL_sv_undef;
+      }
+      argvi++;
+      /*@SWIG@*/
+    }
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csImageMemory_GetFormat) {
   {
     csImageMemory *arg1 = (csImageMemory *) 0 ;
@@ -317933,6 +317978,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csImageMemory_GetHeight", _wrap_csImageMemory_GetHeight},
 {"cspacec::csImageMemory_GetDepth", _wrap_csImageMemory_GetDepth},
 {"cspacec::csImageMemory_GetRawFormat", _wrap_csImageMemory_GetRawFormat},
+{"cspacec::csImageMemory_GetRawData", _wrap_csImageMemory_GetRawData},
 {"cspacec::csImageMemory_GetFormat", _wrap_csImageMemory_GetFormat},
 {"cspacec::csImageMemory_GetPalette", _wrap_csImageMemory_GetPalette},
 {"cspacec::csImageMemory_GetAlpha", _wrap_csImageMemory_GetAlpha},
