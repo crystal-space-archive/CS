@@ -86915,104 +86915,6 @@ static PyObject *_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_1(PyObject *, Py
 }
 
 
-static PyObject *_wrap_iGeneralMeshCommonState_AddSubMesh(PyObject *self, PyObject *args) {
-    int argc;
-    PyObject *argv[6];
-    int ii;
-    
-    argc = PyObject_Length(args);
-    for (ii = 0; (ii < argc) && (ii < 5); ii++) {
-        argv[ii] = PyTuple_GetItem(args,ii);
-    }
-    if (argc == 4) {
-        int _v;
-        {
-            void *ptr;
-            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
-                _v = 0;
-                PyErr_Clear();
-            } else {
-                _v = 1;
-            }
-        }
-        if (_v) {
-            {
-                void *ptr;
-                if (SWIG_ConvertPtr(argv[1], &ptr, SWIGTYPE_p_unsigned_int, 0) == -1) {
-                    _v = 0;
-                    PyErr_Clear();
-                } else {
-                    _v = 1;
-                }
-            }
-            if (_v) {
-                _v = SWIG_Check_int(argv[2]);
-                if (_v) {
-                    {
-                        void *ptr;
-                        if (SWIG_ConvertPtr(argv[3], &ptr, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
-                            _v = 0;
-                            PyErr_Clear();
-                        } else {
-                            _v = 1;
-                        }
-                    }
-                    if (_v) {
-                        return _wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_0(self,args);
-                    }
-                }
-            }
-        }
-    }
-    if (argc == 5) {
-        int _v;
-        {
-            void *ptr;
-            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
-                _v = 0;
-                PyErr_Clear();
-            } else {
-                _v = 1;
-            }
-        }
-        if (_v) {
-            {
-                void *ptr;
-                if (SWIG_ConvertPtr(argv[1], &ptr, SWIGTYPE_p_unsigned_int, 0) == -1) {
-                    _v = 0;
-                    PyErr_Clear();
-                } else {
-                    _v = 1;
-                }
-            }
-            if (_v) {
-                _v = SWIG_Check_int(argv[2]);
-                if (_v) {
-                    {
-                        void *ptr;
-                        if (SWIG_ConvertPtr(argv[3], &ptr, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
-                            _v = 0;
-                            PyErr_Clear();
-                        } else {
-                            _v = 1;
-                        }
-                    }
-                    if (_v) {
-                        _v = SWIG_Check_unsigned_SS_int(argv[4]);
-                        if (_v) {
-                            return _wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_1(self,args);
-                        }
-                    }
-                }
-            }
-        }
-    }
-    
-    PyErr_SetString(PyExc_NotImplementedError,"No matching function for overloaded 'iGeneralMeshCommonState_AddSubMesh'");
-    return NULL;
-}
-
-
 static PyObject *_wrap_iGeneralMeshCommonState_AddRenderBuffer(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
@@ -87145,6 +87047,425 @@ static PyObject *_wrap_iGeneralMeshCommonState_GetRenderBufferName(PyObject *, P
 }
 
 
+static PyObject *_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_2(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    iRenderBuffer *arg2 = (iRenderBuffer *) 0 ;
+    iMaterialWrapper *arg3 = (iMaterialWrapper *) 0 ;
+    char *arg4 = (char *) 0 ;
+    uint arg5 ;
+    bool result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    PyObject * obj2 = 0 ;
+    PyObject * obj3 = 0 ;
+    PyObject * obj4 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OOOOO:iGeneralMeshCommonState_AddSubMesh",&obj0,&obj1,&obj2,&obj3,&obj4)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshCommonState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_iRenderBuffer, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(2)) SWIG_fail;
+    SWIG_Python_ConvertPtr(obj2, (void **)&arg3, SWIGTYPE_p_iMaterialWrapper, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(3)) SWIG_fail;
+    if (!SWIG_AsCharPtr(obj3, (char**)&arg4)) {
+        SWIG_arg_fail(4);SWIG_fail;
+    }
+    {
+        arg5 = (uint)(SWIG_As_unsigned_SS_int(obj4)); 
+        if (SWIG_arg_fail(5)) SWIG_fail;
+    }
+    result = (bool)(arg1)->AddSubMesh(arg2,arg3,(char const *)arg4,arg5);
+    
+    {
+        resultobj = SWIG_From_bool((bool)(result)); 
+    }
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_3(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    iRenderBuffer *arg2 = (iRenderBuffer *) 0 ;
+    iMaterialWrapper *arg3 = (iMaterialWrapper *) 0 ;
+    char *arg4 = (char *) 0 ;
+    bool result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    PyObject * obj2 = 0 ;
+    PyObject * obj3 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OOOO:iGeneralMeshCommonState_AddSubMesh",&obj0,&obj1,&obj2,&obj3)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshCommonState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    SWIG_Python_ConvertPtr(obj1, (void **)&arg2, SWIGTYPE_p_iRenderBuffer, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(2)) SWIG_fail;
+    SWIG_Python_ConvertPtr(obj2, (void **)&arg3, SWIGTYPE_p_iMaterialWrapper, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(3)) SWIG_fail;
+    if (!SWIG_AsCharPtr(obj3, (char**)&arg4)) {
+        SWIG_arg_fail(4);SWIG_fail;
+    }
+    result = (bool)(arg1)->AddSubMesh(arg2,arg3,(char const *)arg4);
+    
+    {
+        resultobj = SWIG_From_bool((bool)(result)); 
+    }
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshCommonState_AddSubMesh(PyObject *self, PyObject *args) {
+    int argc;
+    PyObject *argv[6];
+    int ii;
+    
+    argc = PyObject_Length(args);
+    for (ii = 0; (ii < argc) && (ii < 5); ii++) {
+        argv[ii] = PyTuple_GetItem(args,ii);
+    }
+    if (argc == 4) {
+        int _v;
+        {
+            void *ptr;
+            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
+                _v = 0;
+                PyErr_Clear();
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *ptr;
+                if (SWIG_ConvertPtr(argv[1], &ptr, SWIGTYPE_p_unsigned_int, 0) == -1) {
+                    _v = 0;
+                    PyErr_Clear();
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                _v = SWIG_Check_int(argv[2]);
+                if (_v) {
+                    {
+                        void *ptr;
+                        if (SWIG_ConvertPtr(argv[3], &ptr, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
+                            _v = 0;
+                            PyErr_Clear();
+                        } else {
+                            _v = 1;
+                        }
+                    }
+                    if (_v) {
+                        return _wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_0(self,args);
+                    }
+                }
+            }
+        }
+    }
+    if (argc == 4) {
+        int _v;
+        {
+            void *ptr;
+            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
+                _v = 0;
+                PyErr_Clear();
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *ptr;
+                if (SWIG_ConvertPtr(argv[1], &ptr, SWIGTYPE_p_iRenderBuffer, 0) == -1) {
+                    _v = 0;
+                    PyErr_Clear();
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                {
+                    void *ptr;
+                    if (SWIG_ConvertPtr(argv[2], &ptr, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
+                        _v = 0;
+                        PyErr_Clear();
+                    } else {
+                        _v = 1;
+                    }
+                }
+                if (_v) {
+                    _v = SWIG_AsCharPtr(argv[3], (char **)(0));
+                    if (_v) {
+                        return _wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_3(self,args);
+                    }
+                }
+            }
+        }
+    }
+    if (argc == 5) {
+        int _v;
+        {
+            void *ptr;
+            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
+                _v = 0;
+                PyErr_Clear();
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *ptr;
+                if (SWIG_ConvertPtr(argv[1], &ptr, SWIGTYPE_p_iRenderBuffer, 0) == -1) {
+                    _v = 0;
+                    PyErr_Clear();
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                {
+                    void *ptr;
+                    if (SWIG_ConvertPtr(argv[2], &ptr, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
+                        _v = 0;
+                        PyErr_Clear();
+                    } else {
+                        _v = 1;
+                    }
+                }
+                if (_v) {
+                    _v = SWIG_AsCharPtr(argv[3], (char **)(0));
+                    if (_v) {
+                        _v = SWIG_Check_unsigned_SS_int(argv[4]);
+                        if (_v) {
+                            return _wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_2(self,args);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (argc == 5) {
+        int _v;
+        {
+            void *ptr;
+            if (SWIG_ConvertPtr(argv[0], &ptr, SWIGTYPE_p_iGeneralMeshCommonState, 0) == -1) {
+                _v = 0;
+                PyErr_Clear();
+            } else {
+                _v = 1;
+            }
+        }
+        if (_v) {
+            {
+                void *ptr;
+                if (SWIG_ConvertPtr(argv[1], &ptr, SWIGTYPE_p_unsigned_int, 0) == -1) {
+                    _v = 0;
+                    PyErr_Clear();
+                } else {
+                    _v = 1;
+                }
+            }
+            if (_v) {
+                _v = SWIG_Check_int(argv[2]);
+                if (_v) {
+                    {
+                        void *ptr;
+                        if (SWIG_ConvertPtr(argv[3], &ptr, SWIGTYPE_p_iMaterialWrapper, 0) == -1) {
+                            _v = 0;
+                            PyErr_Clear();
+                        } else {
+                            _v = 1;
+                        }
+                    }
+                    if (_v) {
+                        _v = SWIG_Check_unsigned_SS_int(argv[4]);
+                        if (_v) {
+                            return _wrap_iGeneralMeshCommonState_AddSubMesh__SWIG_1(self,args);
+                        }
+                    }
+                }
+            }
+        }
+    }
+    
+    PyErr_SetString(PyExc_NotImplementedError,"No matching function for overloaded 'iGeneralMeshCommonState_AddSubMesh'");
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshCommonState_FindSubMesh(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    char *arg2 = (char *) 0 ;
+    size_t result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:iGeneralMeshCommonState_FindSubMesh",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshCommonState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    if (!SWIG_AsCharPtr(obj1, (char**)&arg2)) {
+        SWIG_arg_fail(2);SWIG_fail;
+    }
+    result = ((iGeneralMeshCommonState const *)arg1)->FindSubMesh((char const *)arg2);
+    
+    {
+        resultobj = SWIG_From_unsigned_SS_long((unsigned long)(result)); 
+    }
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshCommonState_DeleteSubMesh(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    size_t arg2 ;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:iGeneralMeshCommonState_DeleteSubMesh",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshCommonState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    {
+        arg2 = (size_t)(SWIG_As_unsigned_SS_long(obj1)); 
+        if (SWIG_arg_fail(2)) SWIG_fail;
+    }
+    (arg1)->DeleteSubMesh(arg2);
+    
+    Py_INCREF(Py_None); resultobj = Py_None;
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshCommonState_GetSubMeshCount(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    size_t result;
+    PyObject * obj0 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"O:iGeneralMeshCommonState_GetSubMeshCount",&obj0)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshCommonState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    result = ((iGeneralMeshCommonState const *)arg1)->GetSubMeshCount();
+    
+    {
+        resultobj = SWIG_From_unsigned_SS_long((unsigned long)(result)); 
+    }
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshCommonState_GetSubMeshIndices(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    size_t arg2 ;
+    iRenderBuffer *result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:iGeneralMeshCommonState_GetSubMeshIndices",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshCommonState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    {
+        arg2 = (size_t)(SWIG_As_unsigned_SS_long(obj1)); 
+        if (SWIG_arg_fail(2)) SWIG_fail;
+    }
+    result = (iRenderBuffer *)((iGeneralMeshCommonState const *)arg1)->GetSubMeshIndices(arg2);
+    
+    resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_iRenderBuffer, 0);
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshCommonState_GetSubMeshMaterial(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    size_t arg2 ;
+    iMaterialWrapper *result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:iGeneralMeshCommonState_GetSubMeshMaterial",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshCommonState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    {
+        arg2 = (size_t)(SWIG_As_unsigned_SS_long(obj1)); 
+        if (SWIG_arg_fail(2)) SWIG_fail;
+    }
+    result = (iMaterialWrapper *)((iGeneralMeshCommonState const *)arg1)->GetSubMeshMaterial(arg2);
+    
+    resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_iMaterialWrapper, 0);
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshCommonState_GetSubMeshName(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    size_t arg2 ;
+    char *result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:iGeneralMeshCommonState_GetSubMeshName",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshCommonState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    {
+        arg2 = (size_t)(SWIG_As_unsigned_SS_long(obj1)); 
+        if (SWIG_arg_fail(2)) SWIG_fail;
+    }
+    result = (char *)((iGeneralMeshCommonState const *)arg1)->GetSubMeshName(arg2);
+    
+    resultobj = SWIG_FromCharPtr(result);
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshCommonState_GetSubMeshMixmode(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    size_t arg2 ;
+    uint result;
+    PyObject * obj0 = 0 ;
+    PyObject * obj1 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"OO:iGeneralMeshCommonState_GetSubMeshMixmode",&obj0,&obj1)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshCommonState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    {
+        arg2 = (size_t)(SWIG_As_unsigned_SS_long(obj1)); 
+        if (SWIG_arg_fail(2)) SWIG_fail;
+    }
+    result = (uint)((iGeneralMeshCommonState const *)arg1)->GetSubMeshMixmode(arg2);
+    
+    {
+        resultobj = SWIG_From_unsigned_SS_int((unsigned int)(result)); 
+    }
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
 static PyObject *_wrap_delete_iGeneralMeshCommonState(PyObject *, PyObject *args) {
     PyObject *resultobj;
     iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
@@ -87202,6 +87523,23 @@ static PyObject *_wrap_iGeneralMeshState_GetAnimationControl(PyObject *, PyObjec
     result = (iGenMeshAnimationControl *)((iGeneralMeshState const *)arg1)->GetAnimationControl();
     
     resultobj = SWIG_NewPointerObj((void*)(result), SWIGTYPE_p_iGenMeshAnimationControl, 0);
+    return resultobj;
+    fail:
+    return NULL;
+}
+
+
+static PyObject *_wrap_iGeneralMeshState_CopySubMeshesFromFactory(PyObject *, PyObject *args) {
+    PyObject *resultobj;
+    iGeneralMeshState *arg1 = (iGeneralMeshState *) 0 ;
+    PyObject * obj0 = 0 ;
+    
+    if(!PyArg_ParseTuple(args,(char *)"O:iGeneralMeshState_CopySubMeshesFromFactory",&obj0)) goto fail;
+    SWIG_Python_ConvertPtr(obj0, (void **)&arg1, SWIGTYPE_p_iGeneralMeshState, SWIG_POINTER_EXCEPTION | 0);
+    if (SWIG_arg_fail(1)) SWIG_fail;
+    (arg1)->CopySubMeshesFromFactory();
+    
+    Py_INCREF(Py_None); resultobj = Py_None;
     return resultobj;
     fail:
     return NULL;
@@ -182503,16 +182841,24 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iGeneralMeshCommonState_SetShadowReceiving", _wrap_iGeneralMeshCommonState_SetShadowReceiving, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshCommonState_IsShadowReceiving", _wrap_iGeneralMeshCommonState_IsShadowReceiving, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshCommonState_ClearSubMeshes", _wrap_iGeneralMeshCommonState_ClearSubMeshes, METH_VARARGS, NULL},
-	 { (char *)"iGeneralMeshCommonState_AddSubMesh", _wrap_iGeneralMeshCommonState_AddSubMesh, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshCommonState_AddRenderBuffer", _wrap_iGeneralMeshCommonState_AddRenderBuffer, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshCommonState_RemoveRenderBuffer", _wrap_iGeneralMeshCommonState_RemoveRenderBuffer, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshCommonState_GetRenderBufferCount", _wrap_iGeneralMeshCommonState_GetRenderBufferCount, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshCommonState_GetRenderBuffer", _wrap_iGeneralMeshCommonState_GetRenderBuffer, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshCommonState_GetRenderBufferName", _wrap_iGeneralMeshCommonState_GetRenderBufferName, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshCommonState_AddSubMesh", _wrap_iGeneralMeshCommonState_AddSubMesh, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshCommonState_FindSubMesh", _wrap_iGeneralMeshCommonState_FindSubMesh, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshCommonState_DeleteSubMesh", _wrap_iGeneralMeshCommonState_DeleteSubMesh, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshCommonState_GetSubMeshCount", _wrap_iGeneralMeshCommonState_GetSubMeshCount, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshCommonState_GetSubMeshIndices", _wrap_iGeneralMeshCommonState_GetSubMeshIndices, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshCommonState_GetSubMeshMaterial", _wrap_iGeneralMeshCommonState_GetSubMeshMaterial, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshCommonState_GetSubMeshName", _wrap_iGeneralMeshCommonState_GetSubMeshName, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshCommonState_GetSubMeshMixmode", _wrap_iGeneralMeshCommonState_GetSubMeshMixmode, METH_VARARGS, NULL},
 	 { (char *)"delete_iGeneralMeshCommonState", _wrap_delete_iGeneralMeshCommonState, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshCommonState_swigregister", iGeneralMeshCommonState_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshState_SetAnimationControl", _wrap_iGeneralMeshState_SetAnimationControl, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshState_GetAnimationControl", _wrap_iGeneralMeshState_GetAnimationControl, METH_VARARGS, NULL},
+	 { (char *)"iGeneralMeshState_CopySubMeshesFromFactory", _wrap_iGeneralMeshState_CopySubMeshesFromFactory, METH_VARARGS, NULL},
 	 { (char *)"delete_iGeneralMeshState", _wrap_delete_iGeneralMeshState, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshState_scfGetVersion", _wrap_iGeneralMeshState_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshState_swigregister", iGeneralMeshState_swigregister, METH_VARARGS, NULL},
@@ -190138,6 +190484,9 @@ SWIGEXPORT(void) SWIG_init(void) {
     }
     {
         PyDict_SetItemString(d,"CS_VATTRIB_GENERIC_LAST", SWIG_From_int((int)((100+15)))); 
+    }
+    {
+        PyDict_SetItemString(d,"CS_VATTRIB_UNUSED", SWIG_From_int((int)(CS_VATTRIB_UNUSED))); 
     }
     {
         PyDict_SetItemString(d,"CS_VATTRIB_INVALID", SWIG_From_int((int)(CS_VATTRIB_INVALID))); 
