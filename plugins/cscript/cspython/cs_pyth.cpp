@@ -4963,7 +4963,7 @@ csWrapPtr CS_QUERY_REGISTRY_TAG_INTERFACE (iObjectRegistry *reg,
   return csWrapPtr (iface, iface_ver, b);
 }
 
-csWrapPtr SCF_QUERY_INTERFACE (iBase *obj, const char *iface, int iface_ver)
+csWrapPtr scfQueryInterface<const char *iface, int iface_ver> (iBase *obj)
 {
   // This call to QueryInterface ensures that IncRef is called and that
   // the object supports the interface.  However, for type safety and
@@ -179855,36 +179855,45 @@ fail:
 SWIGINTERN PyObject *_wrap_iShaderCompiler_CompileShader__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iShaderCompiler *arg1 = (iShaderCompiler *) 0 ;
-  iDocumentNode *arg2 = (iDocumentNode *) 0 ;
-  int arg3 ;
+  iLoaderContext *arg2 = (iLoaderContext *) 0 ;
+  iDocumentNode *arg3 = (iDocumentNode *) 0 ;
+  int arg4 ;
   SwigValueWrapper<csPtr<iShader > > result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   void *argp2 = 0 ;
   int res2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
+  int val4 ;
+  int ecode4 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   PyObject * obj2 = 0 ;
+  PyObject * obj3 = 0 ;
   
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iShaderCompiler_CompileShader",&obj0,&obj1,&obj2)) SWIG_fail;
+  if (!PyArg_ParseTuple(args,(char *)"OOOO:iShaderCompiler_CompileShader",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
   res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iShaderCompiler, 0 |  0 );
   if (!SWIG_IsOK(res1)) {
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderCompiler_CompileShader" "', argument " "1"" of type '" "iShaderCompiler *""'"); 
   }
   arg1 = reinterpret_cast< iShaderCompiler * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iLoaderContext, 0 |  0 );
   if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderCompiler_CompileShader" "', argument " "2"" of type '" "iDocumentNode *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderCompiler_CompileShader" "', argument " "2"" of type '" "iLoaderContext *""'"); 
   }
-  arg2 = reinterpret_cast< iDocumentNode * >(argp2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iShaderCompiler_CompileShader" "', argument " "3"" of type '" "int""'");
+  arg2 = reinterpret_cast< iLoaderContext * >(argp2);
+  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShaderCompiler_CompileShader" "', argument " "3"" of type '" "iDocumentNode *""'"); 
+  }
+  arg3 = reinterpret_cast< iDocumentNode * >(argp3);
+  ecode4 = SWIG_AsVal_int(obj3, &val4);
+  if (!SWIG_IsOK(ecode4)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iShaderCompiler_CompileShader" "', argument " "4"" of type '" "int""'");
   } 
-  arg3 = static_cast< int >(val3);
-  result = (arg1)->CompileShader(arg2,arg3);
+  arg4 = static_cast< int >(val4);
+  result = (arg1)->CompileShader(arg2,arg3,arg4);
   resultobj = SWIG_NewPointerObj((new csPtr<iShader >(static_cast< const csPtr<iShader >& >(result))), SWIGTYPE_p_csPtrTiShader_t, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
@@ -179895,27 +179904,36 @@ fail:
 SWIGINTERN PyObject *_wrap_iShaderCompiler_CompileShader__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iShaderCompiler *arg1 = (iShaderCompiler *) 0 ;
-  iDocumentNode *arg2 = (iDocumentNode *) 0 ;
+  iLoaderContext *arg2 = (iLoaderContext *) 0 ;
+  iDocumentNode *arg3 = (iDocumentNode *) 0 ;
   SwigValueWrapper<csPtr<iShader > > result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   void *argp2 = 0 ;
   int res2 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
   
-  if (!PyArg_ParseTuple(args,(char *)"OO:iShaderCompiler_CompileShader",&obj0,&obj1)) SWIG_fail;
+  if (!PyArg_ParseTuple(args,(char *)"OOO:iShaderCompiler_CompileShader",&obj0,&obj1,&obj2)) SWIG_fail;
   res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iShaderCompiler, 0 |  0 );
   if (!SWIG_IsOK(res1)) {
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderCompiler_CompileShader" "', argument " "1"" of type '" "iShaderCompiler *""'"); 
   }
   arg1 = reinterpret_cast< iShaderCompiler * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iLoaderContext, 0 |  0 );
   if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderCompiler_CompileShader" "', argument " "2"" of type '" "iDocumentNode *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderCompiler_CompileShader" "', argument " "2"" of type '" "iLoaderContext *""'"); 
   }
-  arg2 = reinterpret_cast< iDocumentNode * >(argp2);
-  result = (arg1)->CompileShader(arg2);
+  arg2 = reinterpret_cast< iLoaderContext * >(argp2);
+  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShaderCompiler_CompileShader" "', argument " "3"" of type '" "iDocumentNode *""'"); 
+  }
+  arg3 = reinterpret_cast< iDocumentNode * >(argp3);
+  result = (arg1)->CompileShader(arg2,arg3);
   resultobj = SWIG_NewPointerObj((new csPtr<iShader >(static_cast< const csPtr<iShader >& >(result))), SWIGTYPE_p_csPtrTiShader_t, SWIG_POINTER_OWN |  0 );
   return resultobj;
 fail:
@@ -179925,27 +179943,13 @@ fail:
 
 SWIGINTERN PyObject *_wrap_iShaderCompiler_CompileShader(PyObject *self, PyObject *args) {
   int argc;
-  PyObject *argv[4];
+  PyObject *argv[5];
   int ii;
   
   if (!PyTuple_Check(args)) SWIG_fail;
   argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
+  for (ii = 0; (ii < argc) && (ii < 4); ii++) {
     argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iShaderCompiler, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iDocumentNode, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iShaderCompiler_CompileShader__SWIG_1(self, args);
-      }
-    }
   }
   if (argc == 3) {
     int _v;
@@ -179954,15 +179958,39 @@ SWIGINTERN PyObject *_wrap_iShaderCompiler_CompileShader(PyObject *self, PyObjec
     _v = SWIG_CheckState(res);
     if (_v) {
       void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iDocumentNode, 0);
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iLoaderContext, 0);
       _v = SWIG_CheckState(res);
       if (_v) {
-        {
-          int res = SWIG_AsVal_int(argv[2], NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
         if (_v) {
-          return _wrap_iShaderCompiler_CompileShader__SWIG_0(self, args);
+          return _wrap_iShaderCompiler_CompileShader__SWIG_1(self, args);
+        }
+      }
+    }
+  }
+  if (argc == 4) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iShaderCompiler, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iLoaderContext, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          {
+            int res = SWIG_AsVal_int(argv[3], NULL);
+            _v = SWIG_CheckState(res);
+          }
+          if (_v) {
+            return _wrap_iShaderCompiler_CompileShader__SWIG_0(self, args);
+          }
         }
       }
     }
@@ -221586,7 +221614,7 @@ SWIGINTERN PyObject *csPrimitives_swigregister(PyObject *SWIGUNUSEDPARM(self), P
   return SWIG_Py_Void();
 }
 
-SWIGINTERN PyObject *_wrap_CS_QUERY_REGISTRY(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_csQueryRegistry<PyObject *args> (PyObject *SWIGUNUSEDPARM(self)) {
   PyObject *resultobj = 0;
   iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
   char *arg2 = (char *) 0 ;
@@ -221613,7 +221641,7 @@ SWIGINTERN PyObject *_wrap_CS_QUERY_REGISTRY(PyObject *SWIGUNUSEDPARM(self), PyO
     arg3 = PyInt_AsLong(pyver);
     Py_XDECREF(pyver);
   }
-  result = CS_QUERY_REGISTRY(arg1,(char const *)arg2,arg3);
+  result = csQueryRegistry<(char const *> (arg1)arg2,arg3);
   {
     resultobj = _csWrapPtr_to_Python(result);
   }
@@ -221672,7 +221700,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_SCF_QUERY_INTERFACE(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_scfQueryInterface<PyObject *args> (PyObject *SWIGUNUSEDPARM(self)) {
   PyObject *resultobj = 0;
   iBase *arg1 = (iBase *) 0 ;
   char *arg2 = (char *) 0 ;
@@ -221699,7 +221727,7 @@ SWIGINTERN PyObject *_wrap_SCF_QUERY_INTERFACE(PyObject *SWIGUNUSEDPARM(self), P
     arg3 = PyInt_AsLong(pyver);
     Py_XDECREF(pyver);
   }
-  result = SCF_QUERY_INTERFACE(arg1,(char const *)arg2,arg3);
+  result = scfQueryInterface<(char const *> (arg1)arg2,arg3);
   {
     resultobj = _csWrapPtr_to_Python(result);
   }
