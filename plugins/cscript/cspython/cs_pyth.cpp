@@ -4003,7 +4003,7 @@ SWIG_AsCharPtrAndSize(PyObject *obj, char** cptr, size_t* psize, int *alloc)
 
 
 
-PyObject *
+CS_EXPORT_SYM PyObject *
 _csRef_to_Python (const csRef<iBase> & ref, void * ptr, const char * name)
 {
   if (!ref.IsValid())
@@ -5169,7 +5169,7 @@ extern "C" {
 #endif
 
 // Not `static' because it is published for use by other clients in same DLL.
-PyObject* csWrapTypedObject(void* objectptr, const char *typetag,
+CS_EXPORT_SYM PyObject* csWrapTypedObject(void* objectptr, const char *typetag,
   int own)
 {
   swig_type_info *ti = SWIG_TypeQuery (typetag);
