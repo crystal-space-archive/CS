@@ -94151,7 +94151,7 @@ XS(_wrap_iDecalTemplate_HasBottomClipping) {
 XS(_wrap_iDecalTemplate_GetBottomClippingScale) {
   {
     iDecalTemplate *arg1 = (iDecalTemplate *) 0 ;
-    bool result;
+    float result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -94165,8 +94165,8 @@ XS(_wrap_iDecalTemplate_GetBottomClippingScale) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDecalTemplate_GetBottomClippingScale" "', argument " "1"" of type '" "iDecalTemplate const *""'"); 
     }
     arg1 = reinterpret_cast< iDecalTemplate * >(argp1);
-    result = (bool)((iDecalTemplate const *)arg1)->GetBottomClippingScale();
-    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    result = (float)((iDecalTemplate const *)arg1)->GetBottomClippingScale();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:

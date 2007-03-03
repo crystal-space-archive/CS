@@ -67699,7 +67699,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iDecalTemplate_GetBottomClippingScale(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iDecalTemplate *arg1 = (iDecalTemplate *) 0 ;
-  bool result;
+  float result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -67710,8 +67710,8 @@ SWIGINTERN PyObject *_wrap_iDecalTemplate_GetBottomClippingScale(PyObject *SWIGU
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDecalTemplate_GetBottomClippingScale" "', argument " "1"" of type '" "iDecalTemplate const *""'"); 
   }
   arg1 = reinterpret_cast< iDecalTemplate * >(argp1);
-  result = (bool)((iDecalTemplate const *)arg1)->GetBottomClippingScale();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
+  result = (float)((iDecalTemplate const *)arg1)->GetBottomClippingScale();
+  resultobj = SWIG_From_float(static_cast< float >(result));
   return resultobj;
 fail:
   return NULL;
