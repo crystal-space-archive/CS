@@ -144683,7 +144683,7 @@ XS(_wrap_iSkeletonBone_GetParent) {
 XS(_wrap_iSkeletonBone_GetChildrenCount) {
   {
     iSkeletonBone *arg1 = (iSkeletonBone *) 0 ;
-    int result;
+    size_t result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -144697,8 +144697,8 @@ XS(_wrap_iSkeletonBone_GetChildrenCount) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonBone_GetChildrenCount" "', argument " "1"" of type '" "iSkeletonBone *""'"); 
     }
     arg1 = reinterpret_cast< iSkeletonBone * >(argp1);
-    result = (int)(arg1)->GetChildrenCount();
-    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    result = (arg1)->GetChildrenCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -149249,7 +149249,7 @@ XS(_wrap_iSkeletonBoneFactory_GetParent) {
 XS(_wrap_iSkeletonBoneFactory_GetChildrenCount) {
   {
     iSkeletonBoneFactory *arg1 = (iSkeletonBoneFactory *) 0 ;
-    int result;
+    size_t result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -149263,8 +149263,8 @@ XS(_wrap_iSkeletonBoneFactory_GetChildrenCount) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonBoneFactory_GetChildrenCount" "', argument " "1"" of type '" "iSkeletonBoneFactory *""'"); 
     }
     arg1 = reinterpret_cast< iSkeletonBoneFactory * >(argp1);
-    result = (int)(arg1)->GetChildrenCount();
-    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    result = (arg1)->GetChildrenCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -163567,6 +163567,51 @@ XS(_wrap_iSpriteCal3DState_GetCoreMeshShaderVarContext) {
   fail:
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSpriteCal3DState_GetSkeleton) {
+  {
+    iSpriteCal3DState *arg1 = (iSpriteCal3DState *) 0 ;
+    SwigValueWrapper<csPtr<iSkeleton > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSpriteCal3DState_GetSkeleton(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSpriteCal3DState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSpriteCal3DState_GetSkeleton" "', argument " "1"" of type '" "iSpriteCal3DState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSpriteCal3DState * >(argp1);
+    result = (arg1)->GetSkeleton();
+    {
+      csRef<iSkeleton> rf ((csPtr<iSkeleton>&)result); /* explicit cast */
+      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+      if (rf.IsValid ())
+      {
+        rf->IncRef ();
+        SV* rv = sv_newmortal();
+        SWIG_MakePtr(rv, (iSkeleton*)rf, SWIG_TypeQuery("cspace::""iSkeleton"), 0);
+        ST(argvi) = rv;
+      }
+      else
+      {
+        SvREFCNT_inc (& PL_sv_undef);
+        ST(argvi) = & PL_sv_undef;
+      }
+      argvi++;
+      /*@SWIG@*/
+    }
+    
+    XSRETURN(argvi);
+  fail:
+    
     SWIG_croak_null();
   }
 }
@@ -319401,6 +319446,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSpriteCal3DState_SetAnimTimeUpdateHandler", _wrap_iSpriteCal3DState_SetAnimTimeUpdateHandler},
 {"cspacec::iSpriteCal3DState_SetUserData", _wrap_iSpriteCal3DState_SetUserData},
 {"cspacec::iSpriteCal3DState_GetCoreMeshShaderVarContext", _wrap_iSpriteCal3DState_GetCoreMeshShaderVarContext},
+{"cspacec::iSpriteCal3DState_GetSkeleton", _wrap_iSpriteCal3DState_GetSkeleton},
 {"cspacec::iSpriteCal3DState_GetCal3DModel", _wrap_iSpriteCal3DState_GetCal3DModel},
 {"cspacec::delete_iSpriteCal3DState", _wrap_delete_iSpriteCal3DState},
 {"cspacec::iSpriteCal3DState_scfGetVersion", _wrap_iSpriteCal3DState_scfGetVersion},

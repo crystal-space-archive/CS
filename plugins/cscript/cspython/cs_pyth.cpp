@@ -109960,7 +109960,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iSkeletonBone_GetChildrenCount(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeletonBone *arg1 = (iSkeletonBone *) 0 ;
-  int result;
+  size_t result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -109971,8 +109971,8 @@ SWIGINTERN PyObject *_wrap_iSkeletonBone_GetChildrenCount(PyObject *SWIGUNUSEDPA
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonBone_GetChildrenCount" "', argument " "1"" of type '" "iSkeletonBone *""'"); 
   }
   arg1 = reinterpret_cast< iSkeletonBone * >(argp1);
-  result = (int)(arg1)->GetChildrenCount();
-  resultobj = SWIG_From_int(static_cast< int >(result));
+  result = (arg1)->GetChildrenCount();
+  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
   return resultobj;
 fail:
   return NULL;
@@ -113720,7 +113720,7 @@ fail:
 SWIGINTERN PyObject *_wrap_iSkeletonBoneFactory_GetChildrenCount(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeletonBoneFactory *arg1 = (iSkeletonBoneFactory *) 0 ;
-  int result;
+  size_t result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   PyObject * obj0 = 0 ;
@@ -113731,8 +113731,8 @@ SWIGINTERN PyObject *_wrap_iSkeletonBoneFactory_GetChildrenCount(PyObject *SWIGU
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonBoneFactory_GetChildrenCount" "', argument " "1"" of type '" "iSkeletonBoneFactory *""'"); 
   }
   arg1 = reinterpret_cast< iSkeletonBoneFactory * >(argp1);
-  result = (int)(arg1)->GetChildrenCount();
-  resultobj = SWIG_From_int(static_cast< int >(result));
+  result = (arg1)->GetChildrenCount();
+  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
   return resultobj;
 fail:
   return NULL;
@@ -125088,6 +125088,34 @@ SWIGINTERN PyObject *_wrap_iSpriteCal3DState_GetCoreMeshShaderVarContext(PyObjec
   return resultobj;
 fail:
   if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSpriteCal3DState_GetSkeleton(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSpriteCal3DState *arg1 = (iSpriteCal3DState *) 0 ;
+  SwigValueWrapper<csPtr<iSkeleton > > result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iSpriteCal3DState_GetSkeleton",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSpriteCal3DState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSpriteCal3DState_GetSkeleton" "', argument " "1"" of type '" "iSpriteCal3DState *""'"); 
+  }
+  arg1 = reinterpret_cast< iSpriteCal3DState * >(argp1);
+  result = (arg1)->GetSkeleton();
+  {
+    /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+    csRef<iSkeleton> ref((csPtr<iSkeleton>&)result); /* explicit cast */
+    resultobj = _csRef_to_Python(csRef<iBase>(
+        (iSkeleton *)ref), (void *)(iSkeleton *)ref, "iSkeleton" " *");
+    /*@SWIG@*/
+  }
+  return resultobj;
+fail:
   return NULL;
 }
 
@@ -240482,6 +240510,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSpriteCal3DState_SetAnimTimeUpdateHandler", _wrap_iSpriteCal3DState_SetAnimTimeUpdateHandler, METH_VARARGS, NULL},
 	 { (char *)"iSpriteCal3DState_SetUserData", _wrap_iSpriteCal3DState_SetUserData, METH_VARARGS, NULL},
 	 { (char *)"iSpriteCal3DState_GetCoreMeshShaderVarContext", _wrap_iSpriteCal3DState_GetCoreMeshShaderVarContext, METH_VARARGS, NULL},
+	 { (char *)"iSpriteCal3DState_GetSkeleton", _wrap_iSpriteCal3DState_GetSkeleton, METH_VARARGS, NULL},
 	 { (char *)"iSpriteCal3DState_GetCal3DModel", _wrap_iSpriteCal3DState_GetCal3DModel, METH_VARARGS, NULL},
 	 { (char *)"delete_iSpriteCal3DState", _wrap_delete_iSpriteCal3DState, METH_VARARGS, NULL},
 	 { (char *)"iSpriteCal3DState_scfGetVersion", _wrap_iSpriteCal3DState_scfGetVersion, METH_VARARGS, NULL},
