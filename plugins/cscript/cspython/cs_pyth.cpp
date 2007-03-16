@@ -110765,6 +110765,7 @@ SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetKeyFrameData(PyObject *
   csVector3 *arg4 = 0 ;
   csQuaternion *arg5 = 0 ;
   bool *arg6 = 0 ;
+  bool result;
   void *argp1 = 0 ;
   int res1 = 0 ;
   void *argp2 = 0 ;
@@ -110827,8 +110828,8 @@ SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetKeyFrameData(PyObject *
     SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSkeletonAnimationKeyFrame_GetKeyFrameData" "', argument " "6"" of type '" "bool &""'"); 
   }
   arg6 = reinterpret_cast< bool * >(argp6);
-  (arg1)->GetKeyFrameData(arg2,*arg3,*arg4,*arg5,*arg6);
-  resultobj = SWIG_Py_Void();
+  result = (bool)(arg1)->GetKeyFrameData(arg2,*arg3,*arg4,*arg5,*arg6);
+  resultobj = SWIG_From_bool(static_cast< bool >(result));
   return resultobj;
 fail:
   return NULL;

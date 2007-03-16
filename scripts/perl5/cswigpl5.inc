@@ -145684,6 +145684,7 @@ XS(_wrap_iSkeletonAnimationKeyFrame_GetKeyFrameData) {
     csVector3 *arg4 = 0 ;
     csQuaternion *arg5 = 0 ;
     bool *arg6 = 0 ;
+    bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
@@ -145744,8 +145745,8 @@ XS(_wrap_iSkeletonAnimationKeyFrame_GetKeyFrameData) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSkeletonAnimationKeyFrame_GetKeyFrameData" "', argument " "6"" of type '" "bool &""'"); 
     }
     arg6 = reinterpret_cast< bool * >(argp6);
-    (arg1)->GetKeyFrameData(arg2,*arg3,*arg4,*arg5,*arg6);
-    
+    result = (bool)(arg1)->GetKeyFrameData(arg2,*arg3,*arg4,*arg5,*arg6);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
     
