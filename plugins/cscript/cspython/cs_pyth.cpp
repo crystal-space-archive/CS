@@ -2502,1148 +2502,1077 @@ SWIG_Python_MustGetPtr(PyObject *obj, swig_type_info *ty, int argnum, int flags)
 #define SWIGTYPE_p__csMouseCursorID swig_types[20]
 #define SWIGTYPE_p__csMouseEventType swig_types[21]
 #define SWIGTYPE_p__csPyEventHandler swig_types[22]
-#define SWIGTYPE_p_awsConnectionNode swig_types[23]
-#define SWIGTYPE_p_basetype swig_types[24]
-#define SWIGTYPE_p_bool swig_types[25]
-#define SWIGTYPE_p_char swig_types[26]
-#define SWIGTYPE_p_csAlphaMode swig_types[27]
-#define SWIGTYPE_p_csArrayCapacityDefault swig_types[28]
-#define SWIGTYPE_p_csArrayCapacityLinearTcsArrayThresholdVariable_t swig_types[29]
-#define SWIGTYPE_p_csArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[30]
-#define SWIGTYPE_p_csArrayTcsArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_csArrayElementHandlerTcsArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[31]
-#define SWIGTYPE_p_csArrayTcsArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_csArrayElementHandlerTcsArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[32]
-#define SWIGTYPE_p_csArrayTcsImageIOFileFormatDescription_const_p_csArrayElementHandlerTcsImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[33]
-#define SWIGTYPE_p_csArrayTcsIntersectingTriangle_csArrayElementHandlerTcsIntersectingTriangle_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[34]
-#define SWIGTYPE_p_csArrayTcsMeshedPolygon_csArrayElementHandlerTcsMeshedPolygon_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[35]
-#define SWIGTYPE_p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[36]
-#define SWIGTYPE_p_csArrayTcsShaderVariable_p_csArrayElementHandlerTcsShaderVariable_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[37]
-#define SWIGTYPE_p_csArrayTcsVector2_csArrayElementHandlerTcsVector2_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[38]
-#define SWIGTYPE_p_csArrayTcsVector3_csArrayElementHandlerTcsVector3_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[39]
-#define SWIGTYPE_p_csArrayThresholdVariable swig_types[40]
-#define SWIGTYPE_p_csArrayTiImage_p_csArrayElementHandlerTiImage_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[41]
-#define SWIGTYPE_p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[42]
-#define SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[43]
-#define SWIGTYPE_p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[44]
-#define SWIGTYPE_p_csBSpline swig_types[45]
-#define SWIGTYPE_p_csBitmapMetrics swig_types[46]
-#define SWIGTYPE_p_csBox2 swig_types[47]
-#define SWIGTYPE_p_csBox3 swig_types[48]
-#define SWIGTYPE_p_csCatmullRomSpline swig_types[49]
-#define SWIGTYPE_p_csColliderActor swig_types[50]
-#define SWIGTYPE_p_csColliderHelper swig_types[51]
-#define SWIGTYPE_p_csColliderWrapper swig_types[52]
-#define SWIGTYPE_p_csCollisionPair swig_types[53]
-#define SWIGTYPE_p_csColor swig_types[54]
-#define SWIGTYPE_p_csColor4 swig_types[55]
-#define SWIGTYPE_p_csCommandEventData swig_types[56]
-#define SWIGTYPE_p_csCommandEventHelper swig_types[57]
-#define SWIGTYPE_p_csCommandLineHelper swig_types[58]
-#define SWIGTYPE_p_csCompressVertex swig_types[59]
-#define SWIGTYPE_p_csConfigFile swig_types[60]
-#define SWIGTYPE_p_csCoreRenderMesh swig_types[61]
-#define SWIGTYPE_p_csCubicSpline swig_types[62]
-#define SWIGTYPE_p_csDVector3 swig_types[63]
-#define SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t swig_types[64]
-#define SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t swig_types[65]
-#define SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t swig_types[66]
-#define SWIGTYPE_p_csEllipsoid swig_types[67]
-#define SWIGTYPE_p_csEngineTools swig_types[68]
-#define SWIGTYPE_p_csEvent swig_types[69]
-#define SWIGTYPE_p_csEventNameRegistry swig_types[70]
-#define SWIGTYPE_p_csFileTime swig_types[71]
-#define SWIGTYPE_p_csFlags swig_types[72]
-#define SWIGTYPE_p_csFog swig_types[73]
-#define SWIGTYPE_p_csFrustum swig_types[74]
-#define SWIGTYPE_p_csFrustumContext swig_types[75]
-#define SWIGTYPE_p_csGeomDebugHelper swig_types[76]
-#define SWIGTYPE_p_csGlyphMetrics swig_types[77]
-#define SWIGTYPE_p_csGraphics3DCaps swig_types[78]
-#define SWIGTYPE_p_csHandlerID swig_types[79]
-#define SWIGTYPE_p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t swig_types[80]
-#define SWIGTYPE_p_csHitBeamResult swig_types[81]
-#define SWIGTYPE_p_csImageArea swig_types[82]
-#define SWIGTYPE_p_csImageBase swig_types[83]
-#define SWIGTYPE_p_csImageIOFileFormatDescription swig_types[84]
-#define SWIGTYPE_p_csImageMemory swig_types[85]
-#define SWIGTYPE_p_csInitializer swig_types[86]
-#define SWIGTYPE_p_csInputEventHelper swig_types[87]
-#define SWIGTYPE_p_csIntersect2 swig_types[88]
-#define SWIGTYPE_p_csIntersect3 swig_types[89]
-#define SWIGTYPE_p_csIntersectingTriangle swig_types[90]
-#define SWIGTYPE_p_csJoystickEventData swig_types[91]
-#define SWIGTYPE_p_csJoystickEventHelper swig_types[92]
-#define SWIGTYPE_p_csKeyEventData swig_types[93]
-#define SWIGTYPE_p_csKeyEventHelper swig_types[94]
-#define SWIGTYPE_p_csListenerProperties swig_types[95]
-#define SWIGTYPE_p_csMath2 swig_types[96]
-#define SWIGTYPE_p_csMath3 swig_types[97]
-#define SWIGTYPE_p_csMatrix2 swig_types[98]
-#define SWIGTYPE_p_csMatrix3 swig_types[99]
-#define SWIGTYPE_p_csMemoryPen swig_types[100]
-#define SWIGTYPE_p_csMeshedPolygon swig_types[101]
-#define SWIGTYPE_p_csMouseEventData swig_types[102]
-#define SWIGTYPE_p_csMouseEventHelper swig_types[103]
-#define SWIGTYPE_p_csOBB swig_types[104]
-#define SWIGTYPE_p_csObject swig_types[105]
-#define SWIGTYPE_p_csOrthoTransform swig_types[106]
-#define SWIGTYPE_p_csParticle swig_types[107]
-#define SWIGTYPE_p_csParticleAux swig_types[108]
-#define SWIGTYPE_p_csParticleBuffer swig_types[109]
-#define SWIGTYPE_p_csPath swig_types[110]
-#define SWIGTYPE_p_csPen swig_types[111]
-#define SWIGTYPE_p_csPixelCoord swig_types[112]
-#define SWIGTYPE_p_csPixelFormat swig_types[113]
-#define SWIGTYPE_p_csPixmap swig_types[114]
-#define SWIGTYPE_p_csPlane2 swig_types[115]
-#define SWIGTYPE_p_csPlane3 swig_types[116]
-#define SWIGTYPE_p_csPluginRequest swig_types[117]
-#define SWIGTYPE_p_csPoly2D swig_types[118]
-#define SWIGTYPE_p_csPoly2DFactory swig_types[119]
-#define SWIGTYPE_p_csPoly3D swig_types[120]
-#define SWIGTYPE_p_csPolygonMesh swig_types[121]
-#define SWIGTYPE_p_csPolygonMeshBox swig_types[122]
-#define SWIGTYPE_p_csPolygonMeshEdge swig_types[123]
-#define SWIGTYPE_p_csPolygonMeshTools swig_types[124]
-#define SWIGTYPE_p_csPolygonRange swig_types[125]
-#define SWIGTYPE_p_csPrimitives swig_types[126]
-#define SWIGTYPE_p_csPtrTcsFrustum_t swig_types[127]
-#define SWIGTYPE_p_csPtrTiBase_t swig_types[128]
-#define SWIGTYPE_p_csPtrTiEngineSequenceParameters_t swig_types[129]
-#define SWIGTYPE_p_csPtrTiEventOutlet_t swig_types[130]
-#define SWIGTYPE_p_csPtrTiGenMeshAnimationControlFactory_t swig_types[131]
-#define SWIGTYPE_p_csPtrTiGenMeshAnimationControl_t swig_types[132]
-#define SWIGTYPE_p_csPtrTiKeyComposer_t swig_types[133]
-#define SWIGTYPE_p_csPtrTiLightIterator_t swig_types[134]
-#define SWIGTYPE_p_csPtrTiLightingProcessData_t swig_types[135]
-#define SWIGTYPE_p_csPtrTiLoaderContext_t swig_types[136]
-#define SWIGTYPE_p_csPtrTiLoaderStatus_t swig_types[137]
-#define SWIGTYPE_p_csPtrTiObjectIterator_t swig_types[138]
-#define SWIGTYPE_p_csPtrTiObjectRegistryIterator_t swig_types[139]
-#define SWIGTYPE_p_csPtrTiObjectWatcher_t swig_types[140]
-#define SWIGTYPE_p_csPtrTiParameterESM_t swig_types[141]
-#define SWIGTYPE_p_csPtrTiParticleBuiltinEffectorVelocityField_t swig_types[142]
-#define SWIGTYPE_p_csPtrTiPluginIterator_t swig_types[143]
-#define SWIGTYPE_p_csPtrTiPolygonHandle_t swig_types[144]
-#define SWIGTYPE_p_csPtrTiRendererLightmap_t swig_types[145]
-#define SWIGTYPE_p_csPtrTiRigidBody_t swig_types[146]
-#define SWIGTYPE_p_csPtrTiSectorIterator_t swig_types[147]
-#define SWIGTYPE_p_csPtrTiSequenceTrigger_t swig_types[148]
-#define SWIGTYPE_p_csPtrTiSequenceWrapper_t swig_types[149]
-#define SWIGTYPE_p_csPtrTiShaderPriorityList_t swig_types[150]
-#define SWIGTYPE_p_csPtrTiShadowBlockList_t swig_types[151]
-#define SWIGTYPE_p_csPtrTiSuperLightmap_t swig_types[152]
-#define SWIGTYPE_p_csPtrTiVisibilityObjectIterator_t swig_types[153]
-#define SWIGTYPE_p_csQuaternion swig_types[154]
-#define SWIGTYPE_p_csRGBcolor swig_types[155]
-#define SWIGTYPE_p_csRGBpixel swig_types[156]
-#define SWIGTYPE_p_csRadixSorter swig_types[157]
-#define SWIGTYPE_p_csRandomGen swig_types[158]
-#define SWIGTYPE_p_csRect swig_types[159]
-#define SWIGTYPE_p_csRectRegion swig_types[160]
-#define SWIGTYPE_p_csRefArrayTcsShaderVariable_t swig_types[161]
-#define SWIGTYPE_p_csRefArrayTiAwsKey_t swig_types[162]
-#define SWIGTYPE_p_csRefArrayTiObject_t swig_types[163]
-#define SWIGTYPE_p_csRefArrayTiSceneNode_t swig_types[164]
-#define SWIGTYPE_p_csRefArrayTiShader_t swig_types[165]
-#define SWIGTYPE_p_csRefCount swig_types[166]
-#define SWIGTYPE_p_csRefTiBase_t swig_types[167]
-#define SWIGTYPE_p_csRefTiDocumentAttribute_t swig_types[168]
-#define SWIGTYPE_p_csRefTiDocumentNodeIterator_t swig_types[169]
-#define SWIGTYPE_p_csRefTiDocumentNode_t swig_types[170]
-#define SWIGTYPE_p_csRefTiDynamicsSystemCollider_t swig_types[171]
-#define SWIGTYPE_p_csRefTiEventAttributeIterator_t swig_types[172]
-#define SWIGTYPE_p_csRefTiEventHandlerRegistry_t swig_types[173]
-#define SWIGTYPE_p_csRefTiEventHandler_t swig_types[174]
-#define SWIGTYPE_p_csRefTiEventNameRegistry_t swig_types[175]
-#define SWIGTYPE_p_csRefTiEvent_t swig_types[176]
-#define SWIGTYPE_p_csRefTiGeneralFactoryState_t swig_types[177]
-#define SWIGTYPE_p_csRefTiImage_t swig_types[178]
-#define SWIGTYPE_p_csRefTiRenderBuffer_t swig_types[179]
-#define SWIGTYPE_p_csRefTiRigidBody_t swig_types[180]
-#define SWIGTYPE_p_csRefTiScriptObject_t swig_types[181]
-#define SWIGTYPE_p_csRefTiString_t swig_types[182]
-#define SWIGTYPE_p_csRefTiTextureHandle_t swig_types[183]
-#define SWIGTYPE_p_csRenderBufferHolder swig_types[184]
-#define SWIGTYPE_p_csRenderBufferName swig_types[185]
-#define SWIGTYPE_p_csRenderMesh swig_types[186]
-#define SWIGTYPE_p_csRenderMeshList swig_types[187]
-#define SWIGTYPE_p_csRenderMeshModes swig_types[188]
-#define SWIGTYPE_p_csReporterHelper swig_types[189]
-#define SWIGTYPE_p_csReversibleTransform swig_types[190]
-#define SWIGTYPE_p_csScreenBoxResult swig_types[191]
-#define SWIGTYPE_p_csScreenTargetResult swig_types[192]
-#define SWIGTYPE_p_csSectorHitBeamResult swig_types[193]
-#define SWIGTYPE_p_csSegment2 swig_types[194]
-#define SWIGTYPE_p_csSegment3 swig_types[195]
-#define SWIGTYPE_p_csSetTcsPtrKeyTiMeshWrapper_t_CS__Memory__AllocatorMalloc_t swig_types[196]
-#define SWIGTYPE_p_csSetTunsigned_long_CS__Memory__AllocatorMalloc_t swig_types[197]
-#define SWIGTYPE_p_csShaderMetadata swig_types[198]
-#define SWIGTYPE_p_csShaderTagPresence swig_types[199]
-#define SWIGTYPE_p_csShaderVariable swig_types[200]
-#define SWIGTYPE_p_csShortestDistanceResult swig_types[201]
-#define SWIGTYPE_p_csSimplePixmap swig_types[202]
-#define SWIGTYPE_p_csSimpleRenderMesh swig_types[203]
-#define SWIGTYPE_p_csSndSysRendererSoftware swig_types[204]
-#define SWIGTYPE_p_csSndSysSoundFormat swig_types[205]
-#define SWIGTYPE_p_csSourceParameters3D swig_types[206]
-#define SWIGTYPE_p_csSphere swig_types[207]
-#define SWIGTYPE_p_csSpline swig_types[208]
-#define SWIGTYPE_p_csSprite2DVertex swig_types[209]
-#define SWIGTYPE_p_csSpriteCal3DActiveAnim swig_types[210]
-#define SWIGTYPE_p_csSquaredDist swig_types[211]
-#define SWIGTYPE_p_csStrKey swig_types[212]
-#define SWIGTYPE_p_csString swig_types[213]
-#define SWIGTYPE_p_csStringArray swig_types[214]
-#define SWIGTYPE_p_csStringBase swig_types[215]
-#define SWIGTYPE_p_csStringFastT36_t swig_types[216]
-#define SWIGTYPE_p_csStringSet swig_types[217]
-#define SWIGTYPE_p_csTinyDocumentSystem swig_types[218]
-#define SWIGTYPE_p_csTraceBeamResult swig_types[219]
-#define SWIGTYPE_p_csTransform swig_types[220]
-#define SWIGTYPE_p_csTriangle swig_types[221]
-#define SWIGTYPE_p_csTriangleMinMax swig_types[222]
-#define SWIGTYPE_p_csVector2 swig_types[223]
-#define SWIGTYPE_p_csVector3 swig_types[224]
-#define SWIGTYPE_p_csVector3Array swig_types[225]
-#define SWIGTYPE_p_csVector4 swig_types[226]
-#define SWIGTYPE_p_csVector4TTfloat_t swig_types[227]
-#define SWIGTYPE_p_csVertexAttrib swig_types[228]
-#define SWIGTYPE_p_csVertexStatus swig_types[229]
-#define SWIGTYPE_p_csView swig_types[230]
-#define SWIGTYPE_p_csWrapPtr swig_types[231]
-#define SWIGTYPE_p_csXRotMatrix3 swig_types[232]
-#define SWIGTYPE_p_csXScaleMatrix3 swig_types[233]
-#define SWIGTYPE_p_csYRotMatrix3 swig_types[234]
-#define SWIGTYPE_p_csYScaleMatrix3 swig_types[235]
-#define SWIGTYPE_p_csZRotMatrix3 swig_types[236]
-#define SWIGTYPE_p_csZScaleMatrix3 swig_types[237]
-#define SWIGTYPE_p_double swig_types[238]
-#define SWIGTYPE_p_f_p_iBase__p__csPyEventHandler swig_types[239]
-#define SWIGTYPE_p_f_p_iBase__p_csColliderWrapper swig_types[240]
-#define SWIGTYPE_p_f_p_iBase__p_csConfigFile swig_types[241]
-#define SWIGTYPE_p_f_p_iBase__p_csImageBase swig_types[242]
-#define SWIGTYPE_p_f_p_iBase__p_csImageMemory swig_types[243]
-#define SWIGTYPE_p_f_p_iBase__p_csObject swig_types[244]
-#define SWIGTYPE_p_f_p_iBase__p_csPath swig_types[245]
-#define SWIGTYPE_p_f_p_iBase__p_csPolygonMesh swig_types[246]
-#define SWIGTYPE_p_f_p_iBase__p_csPolygonMeshBox swig_types[247]
-#define SWIGTYPE_p_f_p_iBase__p_iAnimTimeUpdateHandler swig_types[248]
-#define SWIGTYPE_p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t swig_types[249]
-#define SWIGTYPE_p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t swig_types[250]
-#define SWIGTYPE_p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[251]
-#define SWIGTYPE_p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[252]
-#define SWIGTYPE_p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[253]
-#define SWIGTYPE_p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[254]
-#define SWIGTYPE_p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t swig_types[255]
-#define SWIGTYPE_p_f_p_iBase__p_iAws swig_types[256]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsComponent swig_types[257]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsComponentFactory swig_types[258]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsComponentNode swig_types[259]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsConnectionKey swig_types[260]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsConnectionNodeFactory swig_types[261]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsFloatKey swig_types[262]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsIntKey swig_types[263]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsKey swig_types[264]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsKeyContainer swig_types[265]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsKeyFactory swig_types[266]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsLayoutManager swig_types[267]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsPointKey swig_types[268]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsPrefManager swig_types[269]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsRGBKey swig_types[270]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsRectKey swig_types[271]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsSink swig_types[272]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsSinkManager swig_types[273]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsSlot swig_types[274]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsSource swig_types[275]
-#define SWIGTYPE_p_f_p_iBase__p_iAwsStringKey swig_types[276]
-#define SWIGTYPE_p_f_p_iBase__p_iBase swig_types[277]
-#define SWIGTYPE_p_f_p_iBase__p_iBinaryLoaderPlugin swig_types[278]
-#define SWIGTYPE_p_f_p_iBase__p_iBodyGroup swig_types[279]
-#define SWIGTYPE_p_f_p_iBase__p_iCacheManager swig_types[280]
-#define SWIGTYPE_p_f_p_iBase__p_iCamera swig_types[281]
-#define SWIGTYPE_p_f_p_iBase__p_iCameraPosition swig_types[282]
-#define SWIGTYPE_p_f_p_iBase__p_iCameraPositionList swig_types[283]
-#define SWIGTYPE_p_f_p_iBase__p_iCameraSectorListener swig_types[284]
-#define SWIGTYPE_p_f_p_iBase__p_iClipper2D swig_types[285]
-#define SWIGTYPE_p_f_p_iBase__p_iCollideSystem swig_types[286]
-#define SWIGTYPE_p_f_p_iBase__p_iCollider swig_types[287]
-#define SWIGTYPE_p_f_p_iBase__p_iColoredVertices swig_types[288]
-#define SWIGTYPE_p_f_p_iBase__p_iCommandLineParser swig_types[289]
-#define SWIGTYPE_p_f_p_iBase__p_iComponent swig_types[290]
-#define SWIGTYPE_p_f_p_iBase__p_iConfigFile swig_types[291]
-#define SWIGTYPE_p_f_p_iBase__p_iConfigIterator swig_types[292]
-#define SWIGTYPE_p_f_p_iBase__p_iConfigManager swig_types[293]
-#define SWIGTYPE_p_f_p_iBase__p_iConsoleOutput swig_types[294]
-#define SWIGTYPE_p_f_p_iBase__p_iConsoleWatcher swig_types[295]
-#define SWIGTYPE_p_f_p_iBase__p_iDataBuffer swig_types[296]
-#define SWIGTYPE_p_f_p_iBase__p_iDebugHelper swig_types[297]
-#define SWIGTYPE_p_f_p_iBase__p_iDecalManager swig_types[298]
-#define SWIGTYPE_p_f_p_iBase__p_iDecalTemplate swig_types[299]
-#define SWIGTYPE_p_f_p_iBase__p_iDocument swig_types[300]
-#define SWIGTYPE_p_f_p_iBase__p_iDocumentAttribute swig_types[301]
-#define SWIGTYPE_p_f_p_iBase__p_iDocumentAttributeIterator swig_types[302]
-#define SWIGTYPE_p_f_p_iBase__p_iDocumentNode swig_types[303]
-#define SWIGTYPE_p_f_p_iBase__p_iDocumentNodeIterator swig_types[304]
-#define SWIGTYPE_p_f_p_iBase__p_iDocumentSystem swig_types[305]
-#define SWIGTYPE_p_f_p_iBase__p_iDynamicSystem swig_types[306]
-#define SWIGTYPE_p_f_p_iBase__p_iDynamics swig_types[307]
-#define SWIGTYPE_p_f_p_iBase__p_iDynamicsColliderCollisionCallback swig_types[308]
-#define SWIGTYPE_p_f_p_iBase__p_iDynamicsCollisionCallback swig_types[309]
-#define SWIGTYPE_p_f_p_iBase__p_iDynamicsMoveCallback swig_types[310]
-#define SWIGTYPE_p_f_p_iBase__p_iDynamicsStepCallback swig_types[311]
-#define SWIGTYPE_p_f_p_iBase__p_iDynamicsSystemCollider swig_types[312]
-#define SWIGTYPE_p_f_p_iBase__p_iEngine swig_types[313]
-#define SWIGTYPE_p_f_p_iBase__p_iEngineFrameCallback swig_types[314]
-#define SWIGTYPE_p_f_p_iBase__p_iEngineSectorCallback swig_types[315]
-#define SWIGTYPE_p_f_p_iBase__p_iEngineSequenceManager swig_types[316]
-#define SWIGTYPE_p_f_p_iBase__p_iEngineSequenceParameters swig_types[317]
-#define SWIGTYPE_p_f_p_iBase__p_iEvent swig_types[318]
-#define SWIGTYPE_p_f_p_iBase__p_iEventAttributeIterator swig_types[319]
-#define SWIGTYPE_p_f_p_iBase__p_iEventCord swig_types[320]
-#define SWIGTYPE_p_f_p_iBase__p_iEventHandler swig_types[321]
-#define SWIGTYPE_p_f_p_iBase__p_iEventNameRegistry swig_types[322]
-#define SWIGTYPE_p_f_p_iBase__p_iEventOutlet swig_types[323]
-#define SWIGTYPE_p_f_p_iBase__p_iEventPlug swig_types[324]
-#define SWIGTYPE_p_f_p_iBase__p_iEventQueue swig_types[325]
-#define SWIGTYPE_p_f_p_iBase__p_iFactory swig_types[326]
-#define SWIGTYPE_p_f_p_iBase__p_iFile swig_types[327]
-#define SWIGTYPE_p_f_p_iBase__p_iFont swig_types[328]
-#define SWIGTYPE_p_f_p_iBase__p_iFontDeleteNotify swig_types[329]
-#define SWIGTYPE_p_f_p_iBase__p_iFontServer swig_types[330]
-#define SWIGTYPE_p_f_p_iBase__p_iFrustumView swig_types[331]
-#define SWIGTYPE_p_f_p_iBase__p_iFrustumViewUserdata swig_types[332]
-#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControl swig_types[333]
-#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControlFactory swig_types[334]
-#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControlType swig_types[335]
-#define SWIGTYPE_p_f_p_iBase__p_iGenMeshSkeletonControlState swig_types[336]
-#define SWIGTYPE_p_f_p_iBase__p_iGeneralFactoryState swig_types[337]
-#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshCommonState swig_types[338]
-#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshState swig_types[339]
-#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshSubMesh swig_types[340]
-#define SWIGTYPE_p_f_p_iBase__p_iGraphics2D swig_types[341]
-#define SWIGTYPE_p_f_p_iBase__p_iGraphics3D swig_types[342]
-#define SWIGTYPE_p_f_p_iBase__p_iHalo swig_types[343]
-#define SWIGTYPE_p_f_p_iBase__p_iImage swig_types[344]
-#define SWIGTYPE_p_f_p_iBase__p_iImageIO swig_types[345]
-#define SWIGTYPE_p_f_p_iBase__p_iJoint swig_types[346]
-#define SWIGTYPE_p_f_p_iBase__p_iJoystickDriver swig_types[347]
-#define SWIGTYPE_p_f_p_iBase__p_iKeyComposer swig_types[348]
-#define SWIGTYPE_p_f_p_iBase__p_iKeyboardDriver swig_types[349]
-#define SWIGTYPE_p_f_p_iBase__p_iLight swig_types[350]
-#define SWIGTYPE_p_f_p_iBase__p_iLightCallback swig_types[351]
-#define SWIGTYPE_p_f_p_iBase__p_iLightIterator swig_types[352]
-#define SWIGTYPE_p_f_p_iBase__p_iLightList swig_types[353]
-#define SWIGTYPE_p_f_p_iBase__p_iLightVisibleCallback swig_types[354]
-#define SWIGTYPE_p_f_p_iBase__p_iLightingProcessData swig_types[355]
-#define SWIGTYPE_p_f_p_iBase__p_iLightingProcessInfo swig_types[356]
-#define SWIGTYPE_p_f_p_iBase__p_iLoader swig_types[357]
-#define SWIGTYPE_p_f_p_iBase__p_iLoaderPlugin swig_types[358]
-#define SWIGTYPE_p_f_p_iBase__p_iLoaderStatus swig_types[359]
-#define SWIGTYPE_p_f_p_iBase__p_iMapNode swig_types[360]
-#define SWIGTYPE_p_f_p_iBase__p_iMaterial swig_types[361]
-#define SWIGTYPE_p_f_p_iBase__p_iMaterialEngine swig_types[362]
-#define SWIGTYPE_p_f_p_iBase__p_iMaterialList swig_types[363]
-#define SWIGTYPE_p_f_p_iBase__p_iMaterialWrapper swig_types[364]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshDrawCallback swig_types[365]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshFactoryList swig_types[366]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshFactoryWrapper swig_types[367]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshList swig_types[368]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshObject swig_types[369]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectDrawCallback swig_types[370]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectFactory swig_types[371]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectType swig_types[372]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshWrapper swig_types[373]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshWrapperIterator swig_types[374]
-#define SWIGTYPE_p_f_p_iBase__p_iMissingLoaderData swig_types[375]
-#define SWIGTYPE_p_f_p_iBase__p_iMouseDriver swig_types[376]
-#define SWIGTYPE_p_f_p_iBase__p_iMovable swig_types[377]
-#define SWIGTYPE_p_f_p_iBase__p_iMovableListener swig_types[378]
-#define SWIGTYPE_p_f_p_iBase__p_iMovieRecorder swig_types[379]
-#define SWIGTYPE_p_f_p_iBase__p_iNativeWindow swig_types[380]
-#define SWIGTYPE_p_f_p_iBase__p_iNativeWindowManager swig_types[381]
-#define SWIGTYPE_p_f_p_iBase__p_iODEAMotorJoint swig_types[382]
-#define SWIGTYPE_p_f_p_iBase__p_iODEBallJoint swig_types[383]
-#define SWIGTYPE_p_f_p_iBase__p_iODEDynamicState swig_types[384]
-#define SWIGTYPE_p_f_p_iBase__p_iODEDynamicSystemState swig_types[385]
-#define SWIGTYPE_p_f_p_iBase__p_iODEFrameUpdateCallback swig_types[386]
-#define SWIGTYPE_p_f_p_iBase__p_iODEGeneralJointState swig_types[387]
-#define SWIGTYPE_p_f_p_iBase__p_iODEHinge2Joint swig_types[388]
-#define SWIGTYPE_p_f_p_iBase__p_iODEHingeJoint swig_types[389]
-#define SWIGTYPE_p_f_p_iBase__p_iODEJointState swig_types[390]
-#define SWIGTYPE_p_f_p_iBase__p_iODESliderJoint swig_types[391]
-#define SWIGTYPE_p_f_p_iBase__p_iODEUniversalJoint swig_types[392]
-#define SWIGTYPE_p_f_p_iBase__p_iObject swig_types[393]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectIterator swig_types[394]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectModel swig_types[395]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectModelListener swig_types[396]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectNameChangeListener swig_types[397]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectRegistry swig_types[398]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectRegistryIterator swig_types[399]
-#define SWIGTYPE_p_f_p_iBase__p_iOffscreenCanvasCallback swig_types[400]
-#define SWIGTYPE_p_f_p_iBase__p_iParameterESM swig_types[401]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorFactory swig_types[402]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorForce swig_types[403]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorLinColor swig_types[404]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField swig_types[405]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterBase swig_types[406]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterBox swig_types[407]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterCone swig_types[408]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterCylinder swig_types[409]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterFactory swig_types[410]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterSphere swig_types[411]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleEffector swig_types[412]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleEmitter swig_types[413]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleSystem swig_types[414]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleSystemBase swig_types[415]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleSystemFactory swig_types[416]
-#define SWIGTYPE_p_f_p_iBase__p_iPath swig_types[417]
-#define SWIGTYPE_p_f_p_iBase__p_iPluginIterator swig_types[418]
-#define SWIGTYPE_p_f_p_iBase__p_iPluginManager swig_types[419]
-#define SWIGTYPE_p_f_p_iBase__p_iPolygonHandle swig_types[420]
-#define SWIGTYPE_p_f_p_iBase__p_iPolygonMesh swig_types[421]
-#define SWIGTYPE_p_f_p_iBase__p_iPortal swig_types[422]
-#define SWIGTYPE_p_f_p_iBase__p_iPortalCallback swig_types[423]
-#define SWIGTYPE_p_f_p_iBase__p_iPortalContainer swig_types[424]
-#define SWIGTYPE_p_f_p_iBase__p_iRegion swig_types[425]
-#define SWIGTYPE_p_f_p_iBase__p_iRegionList swig_types[426]
-#define SWIGTYPE_p_f_p_iBase__p_iRendererLightmap swig_types[427]
-#define SWIGTYPE_p_f_p_iBase__p_iReporter swig_types[428]
-#define SWIGTYPE_p_f_p_iBase__p_iReporterIterator swig_types[429]
-#define SWIGTYPE_p_f_p_iBase__p_iReporterListener swig_types[430]
-#define SWIGTYPE_p_f_p_iBase__p_iRigidBody swig_types[431]
-#define SWIGTYPE_p_f_p_iBase__p_iSCF swig_types[432]
-#define SWIGTYPE_p_f_p_iBase__p_iSaver swig_types[433]
-#define SWIGTYPE_p_f_p_iBase__p_iSceneNode swig_types[434]
-#define SWIGTYPE_p_f_p_iBase__p_iSceneNodeArray swig_types[435]
-#define SWIGTYPE_p_f_p_iBase__p_iScript swig_types[436]
-#define SWIGTYPE_p_f_p_iBase__p_iScriptObject swig_types[437]
-#define SWIGTYPE_p_f_p_iBase__p_iSector swig_types[438]
-#define SWIGTYPE_p_f_p_iBase__p_iSectorCallback swig_types[439]
-#define SWIGTYPE_p_f_p_iBase__p_iSectorIterator swig_types[440]
-#define SWIGTYPE_p_f_p_iBase__p_iSectorList swig_types[441]
-#define SWIGTYPE_p_f_p_iBase__p_iSectorMeshCallback swig_types[442]
-#define SWIGTYPE_p_f_p_iBase__p_iSequenceTimedOperation swig_types[443]
-#define SWIGTYPE_p_f_p_iBase__p_iSequenceTrigger swig_types[444]
-#define SWIGTYPE_p_f_p_iBase__p_iSequenceWrapper swig_types[445]
-#define SWIGTYPE_p_f_p_iBase__p_iShader swig_types[446]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderCompiler swig_types[447]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderManager swig_types[448]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderPriorityList swig_types[449]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderVarStack swig_types[450]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderVariableAccessor swig_types[451]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderVariableContext swig_types[452]
-#define SWIGTYPE_p_f_p_iBase__p_iSimpleFormerState swig_types[453]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeleton swig_types[454]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimation swig_types[455]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationCallback swig_types[456]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationKeyFrame swig_types[457]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBone swig_types[458]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneFactory swig_types[459]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneRagdollInfo swig_types[460]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneUpdateCallback swig_types[461]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonFactory swig_types[462]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonGraveyard swig_types[463]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonSocket swig_types[464]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonSocketFactory swig_types[465]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonUpdateCallback swig_types[466]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysData swig_types[467]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysListener swig_types[468]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysLoader swig_types[469]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysManager swig_types[470]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysRenderer swig_types[471]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysRendererCallback swig_types[472]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysRendererSoftware swig_types[473]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareDriver swig_types[474]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareFilter3D swig_types[475]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareOutputFilter swig_types[476]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSource swig_types[477]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSourceSoftware swig_types[478]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSourceSoftware3D swig_types[479]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysStream swig_types[480]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysStreamCallback swig_types[481]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysWrapper swig_types[482]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite2DFactoryState swig_types[483]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite2DState swig_types[484]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite2DUVAnimation swig_types[485]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite2DUVAnimationFrame swig_types[486]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite3DFactoryState swig_types[487]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite3DState swig_types[488]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteAction swig_types[489]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DFactoryState swig_types[490]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DSocket swig_types[491]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DState swig_types[492]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteFrame swig_types[493]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteSocket swig_types[494]
-#define SWIGTYPE_p_f_p_iBase__p_iStandardReporterListener swig_types[495]
-#define SWIGTYPE_p_f_p_iBase__p_iString swig_types[496]
-#define SWIGTYPE_p_f_p_iBase__p_iStringArray swig_types[497]
-#define SWIGTYPE_p_f_p_iBase__p_iStringSet swig_types[498]
-#define SWIGTYPE_p_f_p_iBase__p_iSuperLightmap swig_types[499]
-#define SWIGTYPE_p_f_p_iBase__p_iTerraFormer swig_types[500]
-#define SWIGTYPE_p_f_p_iBase__p_iTerraSampler swig_types[501]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainFactoryState swig_types[502]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainObjectState swig_types[503]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureCallback swig_types[504]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureHandle swig_types[505]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureList swig_types[506]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureManager swig_types[507]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureWrapper swig_types[508]
-#define SWIGTYPE_p_f_p_iBase__p_iThingEnvironment swig_types[509]
-#define SWIGTYPE_p_f_p_iBase__p_iThingFactoryState swig_types[510]
-#define SWIGTYPE_p_f_p_iBase__p_iThingState swig_types[511]
-#define SWIGTYPE_p_f_p_iBase__p_iVFS swig_types[512]
-#define SWIGTYPE_p_f_p_iBase__p_iView swig_types[513]
-#define SWIGTYPE_p_f_p_iBase__p_iVirtualClock swig_types[514]
-#define SWIGTYPE_p_f_p_iBase__p_iVisibilityCuller swig_types[515]
-#define SWIGTYPE_p_f_p_iBase__p_iVisibilityCullerListener swig_types[516]
-#define SWIGTYPE_p_f_p_iBase__p_iVisibilityObject swig_types[517]
-#define SWIGTYPE_p_f_p_iBase__p_iVisibilityObjectIterator swig_types[518]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_t swig_types[519]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[520]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t swig_types[521]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsObject_iObject_t swig_types[522]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t swig_types[523]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t swig_types[524]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t swig_types[525]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[526]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[527]
-#define SWIGTYPE_p_f_p_iMeshWrapper_p_iFrustumView_bool__void swig_types[528]
-#define SWIGTYPE_p_f_unsigned_long_int_p_iAwsSource__void swig_types[529]
-#define SWIGTYPE_p_f_unsigned_long_p_void_p_iAwsSource__void swig_types[530]
-#define SWIGTYPE_p_float swig_types[531]
-#define SWIGTYPE_p_iAnimTimeUpdateHandler swig_types[532]
-#define SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[533]
-#define SWIGTYPE_p_iArrayChangeAllTcsSprite2DVertex_t swig_types[534]
-#define SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[535]
-#define SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[536]
-#define SWIGTYPE_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[537]
-#define SWIGTYPE_p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[538]
-#define SWIGTYPE_p_iArrayReadOnlyTiSceneNode_p_t swig_types[539]
-#define SWIGTYPE_p_iAws swig_types[540]
-#define SWIGTYPE_p_iAwsCanvas swig_types[541]
-#define SWIGTYPE_p_iAwsComponent swig_types[542]
-#define SWIGTYPE_p_iAwsComponentFactory swig_types[543]
-#define SWIGTYPE_p_iAwsComponentNode swig_types[544]
-#define SWIGTYPE_p_iAwsConnectionKey swig_types[545]
-#define SWIGTYPE_p_iAwsConnectionNodeFactory swig_types[546]
-#define SWIGTYPE_p_iAwsFloatKey swig_types[547]
-#define SWIGTYPE_p_iAwsIntKey swig_types[548]
-#define SWIGTYPE_p_iAwsKey swig_types[549]
-#define SWIGTYPE_p_iAwsKeyContainer swig_types[550]
-#define SWIGTYPE_p_iAwsKeyFactory swig_types[551]
-#define SWIGTYPE_p_iAwsLayoutManager swig_types[552]
-#define SWIGTYPE_p_iAwsParmList swig_types[553]
-#define SWIGTYPE_p_iAwsPointKey swig_types[554]
-#define SWIGTYPE_p_iAwsPrefManager swig_types[555]
-#define SWIGTYPE_p_iAwsRGBKey swig_types[556]
-#define SWIGTYPE_p_iAwsRGBKey__RGB swig_types[557]
-#define SWIGTYPE_p_iAwsRectKey swig_types[558]
-#define SWIGTYPE_p_iAwsSink swig_types[559]
-#define SWIGTYPE_p_iAwsSinkManager swig_types[560]
-#define SWIGTYPE_p_iAwsSlot swig_types[561]
-#define SWIGTYPE_p_iAwsSource swig_types[562]
-#define SWIGTYPE_p_iAwsStringKey swig_types[563]
-#define SWIGTYPE_p_iBase swig_types[564]
-#define SWIGTYPE_p_iBaseHalo swig_types[565]
-#define SWIGTYPE_p_iBinaryLoaderPlugin swig_types[566]
-#define SWIGTYPE_p_iBodyGroup swig_types[567]
-#define SWIGTYPE_p_iCacheManager swig_types[568]
-#define SWIGTYPE_p_iCamera swig_types[569]
-#define SWIGTYPE_p_iCameraPosition swig_types[570]
-#define SWIGTYPE_p_iCameraPositionList swig_types[571]
-#define SWIGTYPE_p_iCameraSectorListener swig_types[572]
-#define SWIGTYPE_p_iClipper2D swig_types[573]
-#define SWIGTYPE_p_iCollideSystem swig_types[574]
-#define SWIGTYPE_p_iCollider swig_types[575]
-#define SWIGTYPE_p_iColoredVertices swig_types[576]
-#define SWIGTYPE_p_iCommandLineParser swig_types[577]
-#define SWIGTYPE_p_iComponent swig_types[578]
-#define SWIGTYPE_p_iConfigFile swig_types[579]
-#define SWIGTYPE_p_iConfigIterator swig_types[580]
-#define SWIGTYPE_p_iConfigManager swig_types[581]
-#define SWIGTYPE_p_iConsoleOutput swig_types[582]
-#define SWIGTYPE_p_iConsoleWatcher swig_types[583]
-#define SWIGTYPE_p_iCrossHalo swig_types[584]
-#define SWIGTYPE_p_iDataBuffer swig_types[585]
-#define SWIGTYPE_p_iDebugHelper swig_types[586]
-#define SWIGTYPE_p_iDecal swig_types[587]
-#define SWIGTYPE_p_iDecalBuilder swig_types[588]
-#define SWIGTYPE_p_iDecalManager swig_types[589]
-#define SWIGTYPE_p_iDecalTemplate swig_types[590]
-#define SWIGTYPE_p_iDocument swig_types[591]
-#define SWIGTYPE_p_iDocumentAttribute swig_types[592]
-#define SWIGTYPE_p_iDocumentAttributeIterator swig_types[593]
-#define SWIGTYPE_p_iDocumentNode swig_types[594]
-#define SWIGTYPE_p_iDocumentNodeIterator swig_types[595]
-#define SWIGTYPE_p_iDocumentSystem swig_types[596]
-#define SWIGTYPE_p_iDynamicSystem swig_types[597]
-#define SWIGTYPE_p_iDynamics swig_types[598]
-#define SWIGTYPE_p_iDynamicsColliderCollisionCallback swig_types[599]
-#define SWIGTYPE_p_iDynamicsCollisionCallback swig_types[600]
-#define SWIGTYPE_p_iDynamicsMoveCallback swig_types[601]
-#define SWIGTYPE_p_iDynamicsStepCallback swig_types[602]
-#define SWIGTYPE_p_iDynamicsSystemCollider swig_types[603]
-#define SWIGTYPE_p_iEngine swig_types[604]
-#define SWIGTYPE_p_iEngineFrameCallback swig_types[605]
-#define SWIGTYPE_p_iEngineSectorCallback swig_types[606]
-#define SWIGTYPE_p_iEngineSequenceManager swig_types[607]
-#define SWIGTYPE_p_iEngineSequenceParameters swig_types[608]
-#define SWIGTYPE_p_iEvent swig_types[609]
-#define SWIGTYPE_p_iEventAttributeIterator swig_types[610]
-#define SWIGTYPE_p_iEventCord swig_types[611]
-#define SWIGTYPE_p_iEventHandler swig_types[612]
-#define SWIGTYPE_p_iEventNameRegistry swig_types[613]
-#define SWIGTYPE_p_iEventOutlet swig_types[614]
-#define SWIGTYPE_p_iEventPlug swig_types[615]
-#define SWIGTYPE_p_iEventQueue swig_types[616]
-#define SWIGTYPE_p_iFactory swig_types[617]
-#define SWIGTYPE_p_iFile swig_types[618]
-#define SWIGTYPE_p_iFlareHalo swig_types[619]
-#define SWIGTYPE_p_iFont swig_types[620]
-#define SWIGTYPE_p_iFontDeleteNotify swig_types[621]
-#define SWIGTYPE_p_iFontServer swig_types[622]
-#define SWIGTYPE_p_iFrustumView swig_types[623]
-#define SWIGTYPE_p_iFrustumViewUserdata swig_types[624]
-#define SWIGTYPE_p_iGenMeshAnimationControl swig_types[625]
-#define SWIGTYPE_p_iGenMeshAnimationControlFactory swig_types[626]
-#define SWIGTYPE_p_iGenMeshAnimationControlType swig_types[627]
-#define SWIGTYPE_p_iGenMeshSkeletonControlState swig_types[628]
-#define SWIGTYPE_p_iGeneralFactoryState swig_types[629]
-#define SWIGTYPE_p_iGeneralMeshCommonState swig_types[630]
-#define SWIGTYPE_p_iGeneralMeshState swig_types[631]
-#define SWIGTYPE_p_iGeneralMeshSubMesh swig_types[632]
-#define SWIGTYPE_p_iGraphics2D swig_types[633]
-#define SWIGTYPE_p_iGraphics3D swig_types[634]
-#define SWIGTYPE_p_iHalo swig_types[635]
-#define SWIGTYPE_p_iImage swig_types[636]
-#define SWIGTYPE_p_iImageIO swig_types[637]
-#define SWIGTYPE_p_iJoint swig_types[638]
-#define SWIGTYPE_p_iJoystickDriver swig_types[639]
-#define SWIGTYPE_p_iKeyComposer swig_types[640]
-#define SWIGTYPE_p_iKeyboardDriver swig_types[641]
-#define SWIGTYPE_p_iLODControl swig_types[642]
-#define SWIGTYPE_p_iLight swig_types[643]
-#define SWIGTYPE_p_iLightCallback swig_types[644]
-#define SWIGTYPE_p_iLightIterator swig_types[645]
-#define SWIGTYPE_p_iLightList swig_types[646]
-#define SWIGTYPE_p_iLightVisibleCallback swig_types[647]
-#define SWIGTYPE_p_iLightingInfo swig_types[648]
-#define SWIGTYPE_p_iLightingProcessData swig_types[649]
-#define SWIGTYPE_p_iLightingProcessInfo swig_types[650]
-#define SWIGTYPE_p_iLoader swig_types[651]
-#define SWIGTYPE_p_iLoaderContext swig_types[652]
-#define SWIGTYPE_p_iLoaderPlugin swig_types[653]
-#define SWIGTYPE_p_iLoaderStatus swig_types[654]
-#define SWIGTYPE_p_iMapNode swig_types[655]
-#define SWIGTYPE_p_iMaterial swig_types[656]
-#define SWIGTYPE_p_iMaterialEngine swig_types[657]
-#define SWIGTYPE_p_iMaterialList swig_types[658]
-#define SWIGTYPE_p_iMaterialWrapper swig_types[659]
-#define SWIGTYPE_p_iMeshDrawCallback swig_types[660]
-#define SWIGTYPE_p_iMeshFactoryList swig_types[661]
-#define SWIGTYPE_p_iMeshFactoryWrapper swig_types[662]
-#define SWIGTYPE_p_iMeshGenerator swig_types[663]
-#define SWIGTYPE_p_iMeshList swig_types[664]
-#define SWIGTYPE_p_iMeshObject swig_types[665]
-#define SWIGTYPE_p_iMeshObjectDrawCallback swig_types[666]
-#define SWIGTYPE_p_iMeshObjectFactory swig_types[667]
-#define SWIGTYPE_p_iMeshObjectType swig_types[668]
-#define SWIGTYPE_p_iMeshWrapper swig_types[669]
-#define SWIGTYPE_p_iMeshWrapperIterator swig_types[670]
-#define SWIGTYPE_p_iMissingLoaderData swig_types[671]
-#define SWIGTYPE_p_iMouseDriver swig_types[672]
-#define SWIGTYPE_p_iMovable swig_types[673]
-#define SWIGTYPE_p_iMovableListener swig_types[674]
-#define SWIGTYPE_p_iMovieRecorder swig_types[675]
-#define SWIGTYPE_p_iNativeWindow swig_types[676]
-#define SWIGTYPE_p_iNativeWindowManager swig_types[677]
-#define SWIGTYPE_p_iNovaHalo swig_types[678]
-#define SWIGTYPE_p_iODEAMotorJoint swig_types[679]
-#define SWIGTYPE_p_iODEBallJoint swig_types[680]
-#define SWIGTYPE_p_iODEDynamicState swig_types[681]
-#define SWIGTYPE_p_iODEDynamicSystemState swig_types[682]
-#define SWIGTYPE_p_iODEFrameUpdateCallback swig_types[683]
-#define SWIGTYPE_p_iODEGeneralJointState swig_types[684]
-#define SWIGTYPE_p_iODEHinge2Joint swig_types[685]
-#define SWIGTYPE_p_iODEHingeJoint swig_types[686]
-#define SWIGTYPE_p_iODEJointState swig_types[687]
-#define SWIGTYPE_p_iODESliderJoint swig_types[688]
-#define SWIGTYPE_p_iODEUniversalJoint swig_types[689]
-#define SWIGTYPE_p_iObject swig_types[690]
-#define SWIGTYPE_p_iObjectIterator swig_types[691]
-#define SWIGTYPE_p_iObjectModel swig_types[692]
-#define SWIGTYPE_p_iObjectModelListener swig_types[693]
-#define SWIGTYPE_p_iObjectNameChangeListener swig_types[694]
-#define SWIGTYPE_p_iObjectRegistry swig_types[695]
-#define SWIGTYPE_p_iObjectRegistryIterator swig_types[696]
-#define SWIGTYPE_p_iOffscreenCanvasCallback swig_types[697]
-#define SWIGTYPE_p_iParameterESM swig_types[698]
-#define SWIGTYPE_p_iParticleBuiltinEffectorFactory swig_types[699]
-#define SWIGTYPE_p_iParticleBuiltinEffectorForce swig_types[700]
-#define SWIGTYPE_p_iParticleBuiltinEffectorLinColor swig_types[701]
-#define SWIGTYPE_p_iParticleBuiltinEffectorVelocityField swig_types[702]
-#define SWIGTYPE_p_iParticleBuiltinEmitterBase swig_types[703]
-#define SWIGTYPE_p_iParticleBuiltinEmitterBox swig_types[704]
-#define SWIGTYPE_p_iParticleBuiltinEmitterCone swig_types[705]
-#define SWIGTYPE_p_iParticleBuiltinEmitterCylinder swig_types[706]
-#define SWIGTYPE_p_iParticleBuiltinEmitterFactory swig_types[707]
-#define SWIGTYPE_p_iParticleBuiltinEmitterSphere swig_types[708]
-#define SWIGTYPE_p_iParticleEffector swig_types[709]
-#define SWIGTYPE_p_iParticleEmitter swig_types[710]
-#define SWIGTYPE_p_iParticleSystem swig_types[711]
-#define SWIGTYPE_p_iParticleSystemBase swig_types[712]
-#define SWIGTYPE_p_iParticleSystemFactory swig_types[713]
-#define SWIGTYPE_p_iPath swig_types[714]
-#define SWIGTYPE_p_iPen swig_types[715]
-#define SWIGTYPE_p_iPluginIterator swig_types[716]
-#define SWIGTYPE_p_iPluginManager swig_types[717]
-#define SWIGTYPE_p_iPolygonHandle swig_types[718]
-#define SWIGTYPE_p_iPolygonMesh swig_types[719]
-#define SWIGTYPE_p_iPortal swig_types[720]
-#define SWIGTYPE_p_iPortalCallback swig_types[721]
-#define SWIGTYPE_p_iPortalContainer swig_types[722]
-#define SWIGTYPE_p_iProgressMeter swig_types[723]
-#define SWIGTYPE_p_iRegion swig_types[724]
-#define SWIGTYPE_p_iRegionList swig_types[725]
-#define SWIGTYPE_p_iRenderBuffer swig_types[726]
-#define SWIGTYPE_p_iRenderLoop swig_types[727]
-#define SWIGTYPE_p_iRenderLoopManager swig_types[728]
-#define SWIGTYPE_p_iRenderView swig_types[729]
-#define SWIGTYPE_p_iRendererLightmap swig_types[730]
-#define SWIGTYPE_p_iReporter swig_types[731]
-#define SWIGTYPE_p_iReporterIterator swig_types[732]
-#define SWIGTYPE_p_iReporterListener swig_types[733]
-#define SWIGTYPE_p_iRigidBody swig_types[734]
-#define SWIGTYPE_p_iSCF swig_types[735]
-#define SWIGTYPE_p_iSaver swig_types[736]
-#define SWIGTYPE_p_iSceneNode swig_types[737]
-#define SWIGTYPE_p_iSceneNodeArray swig_types[738]
-#define SWIGTYPE_p_iScript swig_types[739]
-#define SWIGTYPE_p_iScriptObject swig_types[740]
-#define SWIGTYPE_p_iSector swig_types[741]
-#define SWIGTYPE_p_iSectorCallback swig_types[742]
-#define SWIGTYPE_p_iSectorIterator swig_types[743]
-#define SWIGTYPE_p_iSectorList swig_types[744]
-#define SWIGTYPE_p_iSectorMeshCallback swig_types[745]
-#define SWIGTYPE_p_iSequence swig_types[746]
-#define SWIGTYPE_p_iSequenceManager swig_types[747]
-#define SWIGTYPE_p_iSequenceTimedOperation swig_types[748]
-#define SWIGTYPE_p_iSequenceTrigger swig_types[749]
-#define SWIGTYPE_p_iSequenceWrapper swig_types[750]
-#define SWIGTYPE_p_iShader swig_types[751]
-#define SWIGTYPE_p_iShaderCompiler swig_types[752]
-#define SWIGTYPE_p_iShaderManager swig_types[753]
-#define SWIGTYPE_p_iShaderPriorityList swig_types[754]
-#define SWIGTYPE_p_iShaderVarStack swig_types[755]
-#define SWIGTYPE_p_iShaderVariableAccessor swig_types[756]
-#define SWIGTYPE_p_iShaderVariableContext swig_types[757]
-#define SWIGTYPE_p_iShadowBlockList swig_types[758]
-#define SWIGTYPE_p_iShadowCaster swig_types[759]
-#define SWIGTYPE_p_iShadowReceiver swig_types[760]
-#define SWIGTYPE_p_iSharedVariable swig_types[761]
-#define SWIGTYPE_p_iSharedVariableList swig_types[762]
-#define SWIGTYPE_p_iSimpleFormerState swig_types[763]
-#define SWIGTYPE_p_iSkeleton swig_types[764]
-#define SWIGTYPE_p_iSkeletonAnimation swig_types[765]
-#define SWIGTYPE_p_iSkeletonAnimationCallback swig_types[766]
-#define SWIGTYPE_p_iSkeletonAnimationKeyFrame swig_types[767]
-#define SWIGTYPE_p_iSkeletonBone swig_types[768]
-#define SWIGTYPE_p_iSkeletonBoneFactory swig_types[769]
-#define SWIGTYPE_p_iSkeletonBoneRagdollInfo swig_types[770]
-#define SWIGTYPE_p_iSkeletonBoneUpdateCallback swig_types[771]
-#define SWIGTYPE_p_iSkeletonFactory swig_types[772]
-#define SWIGTYPE_p_iSkeletonGraveyard swig_types[773]
-#define SWIGTYPE_p_iSkeletonSocket swig_types[774]
-#define SWIGTYPE_p_iSkeletonSocketFactory swig_types[775]
-#define SWIGTYPE_p_iSkeletonUpdateCallback swig_types[776]
-#define SWIGTYPE_p_iSndSysData swig_types[777]
-#define SWIGTYPE_p_iSndSysListener swig_types[778]
-#define SWIGTYPE_p_iSndSysLoader swig_types[779]
-#define SWIGTYPE_p_iSndSysManager swig_types[780]
-#define SWIGTYPE_p_iSndSysRenderer swig_types[781]
-#define SWIGTYPE_p_iSndSysRendererCallback swig_types[782]
-#define SWIGTYPE_p_iSndSysRendererSoftware swig_types[783]
-#define SWIGTYPE_p_iSndSysSoftwareDriver swig_types[784]
-#define SWIGTYPE_p_iSndSysSoftwareFilter3D swig_types[785]
-#define SWIGTYPE_p_iSndSysSoftwareFilter3DProperties swig_types[786]
-#define SWIGTYPE_p_iSndSysSoftwareOutputFilter swig_types[787]
-#define SWIGTYPE_p_iSndSysSource swig_types[788]
-#define SWIGTYPE_p_iSndSysSourceSoftware swig_types[789]
-#define SWIGTYPE_p_iSndSysSourceSoftware3D swig_types[790]
-#define SWIGTYPE_p_iSndSysStream swig_types[791]
-#define SWIGTYPE_p_iSndSysStreamCallback swig_types[792]
-#define SWIGTYPE_p_iSndSysWrapper swig_types[793]
-#define SWIGTYPE_p_iSprite2DFactoryState swig_types[794]
-#define SWIGTYPE_p_iSprite2DState swig_types[795]
-#define SWIGTYPE_p_iSprite2DUVAnimation swig_types[796]
-#define SWIGTYPE_p_iSprite2DUVAnimationFrame swig_types[797]
-#define SWIGTYPE_p_iSprite3DFactoryState swig_types[798]
-#define SWIGTYPE_p_iSprite3DState swig_types[799]
-#define SWIGTYPE_p_iSpriteAction swig_types[800]
-#define SWIGTYPE_p_iSpriteCal3DFactoryState swig_types[801]
-#define SWIGTYPE_p_iSpriteCal3DSocket swig_types[802]
-#define SWIGTYPE_p_iSpriteCal3DState swig_types[803]
-#define SWIGTYPE_p_iSpriteFrame swig_types[804]
-#define SWIGTYPE_p_iSpriteSocket swig_types[805]
-#define SWIGTYPE_p_iStandardReporterListener swig_types[806]
-#define SWIGTYPE_p_iStreamSource swig_types[807]
-#define SWIGTYPE_p_iString swig_types[808]
-#define SWIGTYPE_p_iStringArray swig_types[809]
-#define SWIGTYPE_p_iStringSet swig_types[810]
-#define SWIGTYPE_p_iSuperLightmap swig_types[811]
-#define SWIGTYPE_p_iTerraFormer swig_types[812]
-#define SWIGTYPE_p_iTerraSampler swig_types[813]
-#define SWIGTYPE_p_iTerrainFactoryState swig_types[814]
-#define SWIGTYPE_p_iTerrainObjectState swig_types[815]
-#define SWIGTYPE_p_iTerrainSystem swig_types[816]
-#define SWIGTYPE_p_iTextureCallback swig_types[817]
-#define SWIGTYPE_p_iTextureHandle swig_types[818]
-#define SWIGTYPE_p_iTextureList swig_types[819]
-#define SWIGTYPE_p_iTextureManager swig_types[820]
-#define SWIGTYPE_p_iTextureWrapper swig_types[821]
-#define SWIGTYPE_p_iThingEnvironment swig_types[822]
-#define SWIGTYPE_p_iThingFactoryState swig_types[823]
-#define SWIGTYPE_p_iThingState swig_types[824]
-#define SWIGTYPE_p_iVFS swig_types[825]
-#define SWIGTYPE_p_iVerbosityManager swig_types[826]
-#define SWIGTYPE_p_iView swig_types[827]
-#define SWIGTYPE_p_iVirtualClock swig_types[828]
-#define SWIGTYPE_p_iVisibilityCuller swig_types[829]
-#define SWIGTYPE_p_iVisibilityCullerListener swig_types[830]
-#define SWIGTYPE_p_iVisibilityObject swig_types[831]
-#define SWIGTYPE_p_iVisibilityObjectIterator swig_types[832]
-#define SWIGTYPE_p_int swig_types[833]
-#define SWIGTYPE_p_int16_t swig_types[834]
-#define SWIGTYPE_p_int32_t swig_types[835]
-#define SWIGTYPE_p_int64_t swig_types[836]
-#define SWIGTYPE_p_int8_t swig_types[837]
-#define SWIGTYPE_p_int_least64_t swig_types[838]
-#define SWIGTYPE_p_p__csPyEventHandler swig_types[839]
-#define SWIGTYPE_p_p_char swig_types[840]
-#define SWIGTYPE_p_p_csColliderWrapper swig_types[841]
-#define SWIGTYPE_p_p_csConfigFile swig_types[842]
-#define SWIGTYPE_p_p_csImageBase swig_types[843]
-#define SWIGTYPE_p_p_csImageIOFileFormatDescription swig_types[844]
-#define SWIGTYPE_p_p_csImageMemory swig_types[845]
-#define SWIGTYPE_p_p_csMeshedPolygon swig_types[846]
-#define SWIGTYPE_p_p_csObject swig_types[847]
-#define SWIGTYPE_p_p_csOrthoTransform swig_types[848]
-#define SWIGTYPE_p_p_csPath swig_types[849]
-#define SWIGTYPE_p_p_csPlane3 swig_types[850]
-#define SWIGTYPE_p_p_csPolygonMesh swig_types[851]
-#define SWIGTYPE_p_p_csPolygonMeshBox swig_types[852]
-#define SWIGTYPE_p_p_csRenderMesh swig_types[853]
-#define SWIGTYPE_p_p_csReversibleTransform swig_types[854]
-#define SWIGTYPE_p_p_csShaderVariable swig_types[855]
-#define SWIGTYPE_p_p_csTriangle swig_types[856]
-#define SWIGTYPE_p_p_csTriangleMinMax swig_types[857]
-#define SWIGTYPE_p_p_csVector3 swig_types[858]
-#define SWIGTYPE_p_p_iAnimTimeUpdateHandler swig_types[859]
-#define SWIGTYPE_p_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[860]
-#define SWIGTYPE_p_p_iArrayChangeAllTcsSprite2DVertex_t swig_types[861]
-#define SWIGTYPE_p_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[862]
-#define SWIGTYPE_p_p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[863]
-#define SWIGTYPE_p_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[864]
-#define SWIGTYPE_p_p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[865]
-#define SWIGTYPE_p_p_iArrayReadOnlyTiSceneNode_p_t swig_types[866]
-#define SWIGTYPE_p_p_iAws swig_types[867]
-#define SWIGTYPE_p_p_iAwsComponent swig_types[868]
-#define SWIGTYPE_p_p_iAwsComponentFactory swig_types[869]
-#define SWIGTYPE_p_p_iAwsComponentNode swig_types[870]
-#define SWIGTYPE_p_p_iAwsConnectionKey swig_types[871]
-#define SWIGTYPE_p_p_iAwsConnectionNodeFactory swig_types[872]
-#define SWIGTYPE_p_p_iAwsFloatKey swig_types[873]
-#define SWIGTYPE_p_p_iAwsIntKey swig_types[874]
-#define SWIGTYPE_p_p_iAwsKey swig_types[875]
-#define SWIGTYPE_p_p_iAwsKeyContainer swig_types[876]
-#define SWIGTYPE_p_p_iAwsKeyFactory swig_types[877]
-#define SWIGTYPE_p_p_iAwsLayoutManager swig_types[878]
-#define SWIGTYPE_p_p_iAwsPointKey swig_types[879]
-#define SWIGTYPE_p_p_iAwsPrefManager swig_types[880]
-#define SWIGTYPE_p_p_iAwsRGBKey swig_types[881]
-#define SWIGTYPE_p_p_iAwsRectKey swig_types[882]
-#define SWIGTYPE_p_p_iAwsSink swig_types[883]
-#define SWIGTYPE_p_p_iAwsSinkManager swig_types[884]
-#define SWIGTYPE_p_p_iAwsSlot swig_types[885]
-#define SWIGTYPE_p_p_iAwsSource swig_types[886]
-#define SWIGTYPE_p_p_iAwsStringKey swig_types[887]
-#define SWIGTYPE_p_p_iBase swig_types[888]
-#define SWIGTYPE_p_p_iBinaryLoaderPlugin swig_types[889]
-#define SWIGTYPE_p_p_iBodyGroup swig_types[890]
-#define SWIGTYPE_p_p_iCacheManager swig_types[891]
-#define SWIGTYPE_p_p_iCamera swig_types[892]
-#define SWIGTYPE_p_p_iCameraPosition swig_types[893]
-#define SWIGTYPE_p_p_iCameraPositionList swig_types[894]
-#define SWIGTYPE_p_p_iCameraSectorListener swig_types[895]
-#define SWIGTYPE_p_p_iClipper2D swig_types[896]
-#define SWIGTYPE_p_p_iCollideSystem swig_types[897]
-#define SWIGTYPE_p_p_iCollider swig_types[898]
-#define SWIGTYPE_p_p_iColoredVertices swig_types[899]
-#define SWIGTYPE_p_p_iCommandLineParser swig_types[900]
-#define SWIGTYPE_p_p_iComponent swig_types[901]
-#define SWIGTYPE_p_p_iConfigFile swig_types[902]
-#define SWIGTYPE_p_p_iConfigIterator swig_types[903]
-#define SWIGTYPE_p_p_iConfigManager swig_types[904]
-#define SWIGTYPE_p_p_iConsoleOutput swig_types[905]
-#define SWIGTYPE_p_p_iConsoleWatcher swig_types[906]
-#define SWIGTYPE_p_p_iDataBuffer swig_types[907]
-#define SWIGTYPE_p_p_iDebugHelper swig_types[908]
-#define SWIGTYPE_p_p_iDecalManager swig_types[909]
-#define SWIGTYPE_p_p_iDecalTemplate swig_types[910]
-#define SWIGTYPE_p_p_iDocument swig_types[911]
-#define SWIGTYPE_p_p_iDocumentAttribute swig_types[912]
-#define SWIGTYPE_p_p_iDocumentAttributeIterator swig_types[913]
-#define SWIGTYPE_p_p_iDocumentNode swig_types[914]
-#define SWIGTYPE_p_p_iDocumentNodeIterator swig_types[915]
-#define SWIGTYPE_p_p_iDocumentSystem swig_types[916]
-#define SWIGTYPE_p_p_iDynamicSystem swig_types[917]
-#define SWIGTYPE_p_p_iDynamics swig_types[918]
-#define SWIGTYPE_p_p_iDynamicsColliderCollisionCallback swig_types[919]
-#define SWIGTYPE_p_p_iDynamicsCollisionCallback swig_types[920]
-#define SWIGTYPE_p_p_iDynamicsMoveCallback swig_types[921]
-#define SWIGTYPE_p_p_iDynamicsStepCallback swig_types[922]
-#define SWIGTYPE_p_p_iDynamicsSystemCollider swig_types[923]
-#define SWIGTYPE_p_p_iEngine swig_types[924]
-#define SWIGTYPE_p_p_iEngineFrameCallback swig_types[925]
-#define SWIGTYPE_p_p_iEngineSectorCallback swig_types[926]
-#define SWIGTYPE_p_p_iEngineSequenceManager swig_types[927]
-#define SWIGTYPE_p_p_iEngineSequenceParameters swig_types[928]
-#define SWIGTYPE_p_p_iEvent swig_types[929]
-#define SWIGTYPE_p_p_iEventAttributeIterator swig_types[930]
-#define SWIGTYPE_p_p_iEventCord swig_types[931]
-#define SWIGTYPE_p_p_iEventHandler swig_types[932]
-#define SWIGTYPE_p_p_iEventNameRegistry swig_types[933]
-#define SWIGTYPE_p_p_iEventOutlet swig_types[934]
-#define SWIGTYPE_p_p_iEventPlug swig_types[935]
-#define SWIGTYPE_p_p_iEventQueue swig_types[936]
-#define SWIGTYPE_p_p_iFactory swig_types[937]
-#define SWIGTYPE_p_p_iFile swig_types[938]
-#define SWIGTYPE_p_p_iFont swig_types[939]
-#define SWIGTYPE_p_p_iFontDeleteNotify swig_types[940]
-#define SWIGTYPE_p_p_iFontServer swig_types[941]
-#define SWIGTYPE_p_p_iFrustumView swig_types[942]
-#define SWIGTYPE_p_p_iFrustumViewUserdata swig_types[943]
-#define SWIGTYPE_p_p_iGenMeshAnimationControl swig_types[944]
-#define SWIGTYPE_p_p_iGenMeshAnimationControlFactory swig_types[945]
-#define SWIGTYPE_p_p_iGenMeshAnimationControlType swig_types[946]
-#define SWIGTYPE_p_p_iGenMeshSkeletonControlState swig_types[947]
-#define SWIGTYPE_p_p_iGeneralFactoryState swig_types[948]
-#define SWIGTYPE_p_p_iGeneralMeshCommonState swig_types[949]
-#define SWIGTYPE_p_p_iGeneralMeshState swig_types[950]
-#define SWIGTYPE_p_p_iGeneralMeshSubMesh swig_types[951]
-#define SWIGTYPE_p_p_iGraphics2D swig_types[952]
-#define SWIGTYPE_p_p_iGraphics3D swig_types[953]
-#define SWIGTYPE_p_p_iHalo swig_types[954]
-#define SWIGTYPE_p_p_iImage swig_types[955]
-#define SWIGTYPE_p_p_iImageIO swig_types[956]
-#define SWIGTYPE_p_p_iJoint swig_types[957]
-#define SWIGTYPE_p_p_iJoystickDriver swig_types[958]
-#define SWIGTYPE_p_p_iKeyComposer swig_types[959]
-#define SWIGTYPE_p_p_iKeyboardDriver swig_types[960]
-#define SWIGTYPE_p_p_iLight swig_types[961]
-#define SWIGTYPE_p_p_iLightCallback swig_types[962]
-#define SWIGTYPE_p_p_iLightIterator swig_types[963]
-#define SWIGTYPE_p_p_iLightList swig_types[964]
-#define SWIGTYPE_p_p_iLightVisibleCallback swig_types[965]
-#define SWIGTYPE_p_p_iLightingProcessData swig_types[966]
-#define SWIGTYPE_p_p_iLightingProcessInfo swig_types[967]
-#define SWIGTYPE_p_p_iLoader swig_types[968]
-#define SWIGTYPE_p_p_iLoaderPlugin swig_types[969]
-#define SWIGTYPE_p_p_iLoaderStatus swig_types[970]
-#define SWIGTYPE_p_p_iMapNode swig_types[971]
-#define SWIGTYPE_p_p_iMaterial swig_types[972]
-#define SWIGTYPE_p_p_iMaterialEngine swig_types[973]
-#define SWIGTYPE_p_p_iMaterialList swig_types[974]
-#define SWIGTYPE_p_p_iMaterialWrapper swig_types[975]
-#define SWIGTYPE_p_p_iMeshDrawCallback swig_types[976]
-#define SWIGTYPE_p_p_iMeshFactoryList swig_types[977]
-#define SWIGTYPE_p_p_iMeshFactoryWrapper swig_types[978]
-#define SWIGTYPE_p_p_iMeshList swig_types[979]
-#define SWIGTYPE_p_p_iMeshObject swig_types[980]
-#define SWIGTYPE_p_p_iMeshObjectDrawCallback swig_types[981]
-#define SWIGTYPE_p_p_iMeshObjectFactory swig_types[982]
-#define SWIGTYPE_p_p_iMeshObjectType swig_types[983]
-#define SWIGTYPE_p_p_iMeshWrapper swig_types[984]
-#define SWIGTYPE_p_p_iMeshWrapperIterator swig_types[985]
-#define SWIGTYPE_p_p_iMissingLoaderData swig_types[986]
-#define SWIGTYPE_p_p_iMouseDriver swig_types[987]
-#define SWIGTYPE_p_p_iMovable swig_types[988]
-#define SWIGTYPE_p_p_iMovableListener swig_types[989]
-#define SWIGTYPE_p_p_iMovieRecorder swig_types[990]
-#define SWIGTYPE_p_p_iNativeWindow swig_types[991]
-#define SWIGTYPE_p_p_iNativeWindowManager swig_types[992]
-#define SWIGTYPE_p_p_iODEAMotorJoint swig_types[993]
-#define SWIGTYPE_p_p_iODEBallJoint swig_types[994]
-#define SWIGTYPE_p_p_iODEDynamicState swig_types[995]
-#define SWIGTYPE_p_p_iODEDynamicSystemState swig_types[996]
-#define SWIGTYPE_p_p_iODEFrameUpdateCallback swig_types[997]
-#define SWIGTYPE_p_p_iODEGeneralJointState swig_types[998]
-#define SWIGTYPE_p_p_iODEHinge2Joint swig_types[999]
-#define SWIGTYPE_p_p_iODEHingeJoint swig_types[1000]
-#define SWIGTYPE_p_p_iODEJointState swig_types[1001]
-#define SWIGTYPE_p_p_iODESliderJoint swig_types[1002]
-#define SWIGTYPE_p_p_iODEUniversalJoint swig_types[1003]
-#define SWIGTYPE_p_p_iObject swig_types[1004]
-#define SWIGTYPE_p_p_iObjectIterator swig_types[1005]
-#define SWIGTYPE_p_p_iObjectModel swig_types[1006]
-#define SWIGTYPE_p_p_iObjectModelListener swig_types[1007]
-#define SWIGTYPE_p_p_iObjectNameChangeListener swig_types[1008]
-#define SWIGTYPE_p_p_iObjectRegistry swig_types[1009]
-#define SWIGTYPE_p_p_iObjectRegistryIterator swig_types[1010]
-#define SWIGTYPE_p_p_iOffscreenCanvasCallback swig_types[1011]
-#define SWIGTYPE_p_p_iParameterESM swig_types[1012]
-#define SWIGTYPE_p_p_iParticleBuiltinEffectorFactory swig_types[1013]
-#define SWIGTYPE_p_p_iParticleBuiltinEffectorForce swig_types[1014]
-#define SWIGTYPE_p_p_iParticleBuiltinEffectorLinColor swig_types[1015]
-#define SWIGTYPE_p_p_iParticleBuiltinEffectorVelocityField swig_types[1016]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterBase swig_types[1017]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterBox swig_types[1018]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterCone swig_types[1019]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterCylinder swig_types[1020]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterFactory swig_types[1021]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterSphere swig_types[1022]
-#define SWIGTYPE_p_p_iParticleEffector swig_types[1023]
-#define SWIGTYPE_p_p_iParticleEmitter swig_types[1024]
-#define SWIGTYPE_p_p_iParticleSystem swig_types[1025]
-#define SWIGTYPE_p_p_iParticleSystemBase swig_types[1026]
-#define SWIGTYPE_p_p_iParticleSystemFactory swig_types[1027]
-#define SWIGTYPE_p_p_iPath swig_types[1028]
-#define SWIGTYPE_p_p_iPluginIterator swig_types[1029]
-#define SWIGTYPE_p_p_iPluginManager swig_types[1030]
-#define SWIGTYPE_p_p_iPolygonHandle swig_types[1031]
-#define SWIGTYPE_p_p_iPolygonMesh swig_types[1032]
-#define SWIGTYPE_p_p_iPortal swig_types[1033]
-#define SWIGTYPE_p_p_iPortalCallback swig_types[1034]
-#define SWIGTYPE_p_p_iPortalContainer swig_types[1035]
-#define SWIGTYPE_p_p_iRegion swig_types[1036]
-#define SWIGTYPE_p_p_iRegionList swig_types[1037]
-#define SWIGTYPE_p_p_iRenderBuffer swig_types[1038]
-#define SWIGTYPE_p_p_iRendererLightmap swig_types[1039]
-#define SWIGTYPE_p_p_iReporter swig_types[1040]
-#define SWIGTYPE_p_p_iReporterIterator swig_types[1041]
-#define SWIGTYPE_p_p_iReporterListener swig_types[1042]
-#define SWIGTYPE_p_p_iRigidBody swig_types[1043]
-#define SWIGTYPE_p_p_iSCF swig_types[1044]
-#define SWIGTYPE_p_p_iSaver swig_types[1045]
-#define SWIGTYPE_p_p_iSceneNode swig_types[1046]
-#define SWIGTYPE_p_p_iSceneNodeArray swig_types[1047]
-#define SWIGTYPE_p_p_iScript swig_types[1048]
-#define SWIGTYPE_p_p_iScriptObject swig_types[1049]
-#define SWIGTYPE_p_p_iSector swig_types[1050]
-#define SWIGTYPE_p_p_iSectorCallback swig_types[1051]
-#define SWIGTYPE_p_p_iSectorIterator swig_types[1052]
-#define SWIGTYPE_p_p_iSectorList swig_types[1053]
-#define SWIGTYPE_p_p_iSectorMeshCallback swig_types[1054]
-#define SWIGTYPE_p_p_iSequenceTimedOperation swig_types[1055]
-#define SWIGTYPE_p_p_iSequenceTrigger swig_types[1056]
-#define SWIGTYPE_p_p_iSequenceWrapper swig_types[1057]
-#define SWIGTYPE_p_p_iShader swig_types[1058]
-#define SWIGTYPE_p_p_iShaderCompiler swig_types[1059]
-#define SWIGTYPE_p_p_iShaderManager swig_types[1060]
-#define SWIGTYPE_p_p_iShaderPriorityList swig_types[1061]
-#define SWIGTYPE_p_p_iShaderVarStack swig_types[1062]
-#define SWIGTYPE_p_p_iShaderVariableAccessor swig_types[1063]
-#define SWIGTYPE_p_p_iShaderVariableContext swig_types[1064]
-#define SWIGTYPE_p_p_iSimpleFormerState swig_types[1065]
-#define SWIGTYPE_p_p_iSkeleton swig_types[1066]
-#define SWIGTYPE_p_p_iSkeletonAnimation swig_types[1067]
-#define SWIGTYPE_p_p_iSkeletonAnimationCallback swig_types[1068]
-#define SWIGTYPE_p_p_iSkeletonAnimationKeyFrame swig_types[1069]
-#define SWIGTYPE_p_p_iSkeletonBone swig_types[1070]
-#define SWIGTYPE_p_p_iSkeletonBoneFactory swig_types[1071]
-#define SWIGTYPE_p_p_iSkeletonBoneRagdollInfo swig_types[1072]
-#define SWIGTYPE_p_p_iSkeletonBoneUpdateCallback swig_types[1073]
-#define SWIGTYPE_p_p_iSkeletonFactory swig_types[1074]
-#define SWIGTYPE_p_p_iSkeletonGraveyard swig_types[1075]
-#define SWIGTYPE_p_p_iSkeletonSocket swig_types[1076]
-#define SWIGTYPE_p_p_iSkeletonSocketFactory swig_types[1077]
-#define SWIGTYPE_p_p_iSkeletonUpdateCallback swig_types[1078]
-#define SWIGTYPE_p_p_iSndSysData swig_types[1079]
-#define SWIGTYPE_p_p_iSndSysListener swig_types[1080]
-#define SWIGTYPE_p_p_iSndSysLoader swig_types[1081]
-#define SWIGTYPE_p_p_iSndSysManager swig_types[1082]
-#define SWIGTYPE_p_p_iSndSysRenderer swig_types[1083]
-#define SWIGTYPE_p_p_iSndSysRendererCallback swig_types[1084]
-#define SWIGTYPE_p_p_iSndSysRendererSoftware swig_types[1085]
-#define SWIGTYPE_p_p_iSndSysSoftwareDriver swig_types[1086]
-#define SWIGTYPE_p_p_iSndSysSoftwareFilter3D swig_types[1087]
-#define SWIGTYPE_p_p_iSndSysSoftwareOutputFilter swig_types[1088]
-#define SWIGTYPE_p_p_iSndSysSource swig_types[1089]
-#define SWIGTYPE_p_p_iSndSysSourceSoftware swig_types[1090]
-#define SWIGTYPE_p_p_iSndSysSourceSoftware3D swig_types[1091]
-#define SWIGTYPE_p_p_iSndSysStream swig_types[1092]
-#define SWIGTYPE_p_p_iSndSysStreamCallback swig_types[1093]
-#define SWIGTYPE_p_p_iSndSysWrapper swig_types[1094]
-#define SWIGTYPE_p_p_iSprite2DFactoryState swig_types[1095]
-#define SWIGTYPE_p_p_iSprite2DState swig_types[1096]
-#define SWIGTYPE_p_p_iSprite2DUVAnimation swig_types[1097]
-#define SWIGTYPE_p_p_iSprite2DUVAnimationFrame swig_types[1098]
-#define SWIGTYPE_p_p_iSprite3DFactoryState swig_types[1099]
-#define SWIGTYPE_p_p_iSprite3DState swig_types[1100]
-#define SWIGTYPE_p_p_iSpriteAction swig_types[1101]
-#define SWIGTYPE_p_p_iSpriteCal3DFactoryState swig_types[1102]
-#define SWIGTYPE_p_p_iSpriteCal3DSocket swig_types[1103]
-#define SWIGTYPE_p_p_iSpriteCal3DState swig_types[1104]
-#define SWIGTYPE_p_p_iSpriteFrame swig_types[1105]
-#define SWIGTYPE_p_p_iSpriteSocket swig_types[1106]
-#define SWIGTYPE_p_p_iStandardReporterListener swig_types[1107]
-#define SWIGTYPE_p_p_iString swig_types[1108]
-#define SWIGTYPE_p_p_iStringArray swig_types[1109]
-#define SWIGTYPE_p_p_iStringSet swig_types[1110]
-#define SWIGTYPE_p_p_iSuperLightmap swig_types[1111]
-#define SWIGTYPE_p_p_iTerraFormer swig_types[1112]
-#define SWIGTYPE_p_p_iTerraSampler swig_types[1113]
-#define SWIGTYPE_p_p_iTerrainFactoryState swig_types[1114]
-#define SWIGTYPE_p_p_iTerrainObjectState swig_types[1115]
-#define SWIGTYPE_p_p_iTextureCallback swig_types[1116]
-#define SWIGTYPE_p_p_iTextureHandle swig_types[1117]
-#define SWIGTYPE_p_p_iTextureList swig_types[1118]
-#define SWIGTYPE_p_p_iTextureManager swig_types[1119]
-#define SWIGTYPE_p_p_iTextureWrapper swig_types[1120]
-#define SWIGTYPE_p_p_iThingEnvironment swig_types[1121]
-#define SWIGTYPE_p_p_iThingFactoryState swig_types[1122]
-#define SWIGTYPE_p_p_iThingState swig_types[1123]
-#define SWIGTYPE_p_p_iVFS swig_types[1124]
-#define SWIGTYPE_p_p_iView swig_types[1125]
-#define SWIGTYPE_p_p_iVirtualClock swig_types[1126]
-#define SWIGTYPE_p_p_iVisibilityCuller swig_types[1127]
-#define SWIGTYPE_p_p_iVisibilityCullerListener swig_types[1128]
-#define SWIGTYPE_p_p_iVisibilityObject swig_types[1129]
-#define SWIGTYPE_p_p_iVisibilityObjectIterator swig_types[1130]
-#define SWIGTYPE_p_p_int swig_types[1131]
-#define SWIGTYPE_p_p_scfImplementation1T_csPyEventHandler_iEventHandler_t swig_types[1132]
-#define SWIGTYPE_p_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1133]
-#define SWIGTYPE_p_p_scfImplementation1TcsImageBase_iImage_t swig_types[1134]
-#define SWIGTYPE_p_p_scfImplementation1TcsObject_iObject_t swig_types[1135]
-#define SWIGTYPE_p_p_scfImplementation1TcsPath_iPath_t swig_types[1136]
-#define SWIGTYPE_p_p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t swig_types[1137]
-#define SWIGTYPE_p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t swig_types[1138]
-#define SWIGTYPE_p_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1139]
-#define SWIGTYPE_p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1140]
-#define SWIGTYPE_p_p_void swig_types[1141]
-#define SWIGTYPE_p_scfImplementation1T_csPyEventHandler_iEventHandler_t swig_types[1142]
-#define SWIGTYPE_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1143]
-#define SWIGTYPE_p_scfImplementation1TcsImageBase_iImage_t swig_types[1144]
-#define SWIGTYPE_p_scfImplementation1TcsObject_iObject_t swig_types[1145]
-#define SWIGTYPE_p_scfImplementation1TcsPath_iPath_t swig_types[1146]
-#define SWIGTYPE_p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t swig_types[1147]
-#define SWIGTYPE_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t swig_types[1148]
-#define SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1149]
-#define SWIGTYPE_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1150]
-#define SWIGTYPE_p_size_t swig_types[1151]
-#define SWIGTYPE_p_uint16_t swig_types[1152]
-#define SWIGTYPE_p_uint32_t swig_types[1153]
-#define SWIGTYPE_p_uint64_t swig_types[1154]
-#define SWIGTYPE_p_uint8_t swig_types[1155]
-#define SWIGTYPE_p_uint_least64_t swig_types[1156]
-#define SWIGTYPE_p_unsigned_char swig_types[1157]
-#define SWIGTYPE_p_unsigned_int swig_types[1158]
-#define SWIGTYPE_p_unsigned_long swig_types[1159]
-#define SWIGTYPE_p_utf32_char swig_types[1160]
-#define SWIGTYPE_p_void swig_types[1161]
-#define SWIGTYPE_p_wchar_t swig_types[1162]
-static swig_type_info *swig_types[1164];
-static swig_module_info swig_module = {swig_types, 1163, 0, 0, 0, 0};
+#define SWIGTYPE_p_basetype swig_types[23]
+#define SWIGTYPE_p_bool swig_types[24]
+#define SWIGTYPE_p_char swig_types[25]
+#define SWIGTYPE_p_csAlphaMode swig_types[26]
+#define SWIGTYPE_p_csArrayCapacityDefault swig_types[27]
+#define SWIGTYPE_p_csArrayCapacityLinearTcsArrayThresholdVariable_t swig_types[28]
+#define SWIGTYPE_p_csArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[29]
+#define SWIGTYPE_p_csArrayTcsArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_csArrayElementHandlerTcsArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[30]
+#define SWIGTYPE_p_csArrayTcsArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_csArrayElementHandlerTcsArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[31]
+#define SWIGTYPE_p_csArrayTcsImageIOFileFormatDescription_const_p_csArrayElementHandlerTcsImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[32]
+#define SWIGTYPE_p_csArrayTcsIntersectingTriangle_csArrayElementHandlerTcsIntersectingTriangle_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[33]
+#define SWIGTYPE_p_csArrayTcsMeshedPolygon_csArrayElementHandlerTcsMeshedPolygon_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[34]
+#define SWIGTYPE_p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[35]
+#define SWIGTYPE_p_csArrayTcsShaderVariable_p_csArrayElementHandlerTcsShaderVariable_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[36]
+#define SWIGTYPE_p_csArrayTcsVector2_csArrayElementHandlerTcsVector2_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[37]
+#define SWIGTYPE_p_csArrayTcsVector3_csArrayElementHandlerTcsVector3_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[38]
+#define SWIGTYPE_p_csArrayThresholdVariable swig_types[39]
+#define SWIGTYPE_p_csArrayTiImage_p_csArrayElementHandlerTiImage_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[40]
+#define SWIGTYPE_p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[41]
+#define SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[42]
+#define SWIGTYPE_p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[43]
+#define SWIGTYPE_p_csBSpline swig_types[44]
+#define SWIGTYPE_p_csBitmapMetrics swig_types[45]
+#define SWIGTYPE_p_csBox2 swig_types[46]
+#define SWIGTYPE_p_csBox3 swig_types[47]
+#define SWIGTYPE_p_csCatmullRomSpline swig_types[48]
+#define SWIGTYPE_p_csColliderActor swig_types[49]
+#define SWIGTYPE_p_csColliderHelper swig_types[50]
+#define SWIGTYPE_p_csColliderWrapper swig_types[51]
+#define SWIGTYPE_p_csCollisionPair swig_types[52]
+#define SWIGTYPE_p_csColor swig_types[53]
+#define SWIGTYPE_p_csColor4 swig_types[54]
+#define SWIGTYPE_p_csCommandEventData swig_types[55]
+#define SWIGTYPE_p_csCommandEventHelper swig_types[56]
+#define SWIGTYPE_p_csCommandLineHelper swig_types[57]
+#define SWIGTYPE_p_csCompressVertex swig_types[58]
+#define SWIGTYPE_p_csConfigFile swig_types[59]
+#define SWIGTYPE_p_csCoreRenderMesh swig_types[60]
+#define SWIGTYPE_p_csCubicSpline swig_types[61]
+#define SWIGTYPE_p_csDVector3 swig_types[62]
+#define SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t swig_types[63]
+#define SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t swig_types[64]
+#define SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t swig_types[65]
+#define SWIGTYPE_p_csEllipsoid swig_types[66]
+#define SWIGTYPE_p_csEngineTools swig_types[67]
+#define SWIGTYPE_p_csEvent swig_types[68]
+#define SWIGTYPE_p_csEventNameRegistry swig_types[69]
+#define SWIGTYPE_p_csFileTime swig_types[70]
+#define SWIGTYPE_p_csFlags swig_types[71]
+#define SWIGTYPE_p_csFog swig_types[72]
+#define SWIGTYPE_p_csFrustum swig_types[73]
+#define SWIGTYPE_p_csFrustumContext swig_types[74]
+#define SWIGTYPE_p_csGeomDebugHelper swig_types[75]
+#define SWIGTYPE_p_csGlyphMetrics swig_types[76]
+#define SWIGTYPE_p_csGraphics3DCaps swig_types[77]
+#define SWIGTYPE_p_csHandlerID swig_types[78]
+#define SWIGTYPE_p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t swig_types[79]
+#define SWIGTYPE_p_csHitBeamResult swig_types[80]
+#define SWIGTYPE_p_csImageArea swig_types[81]
+#define SWIGTYPE_p_csImageBase swig_types[82]
+#define SWIGTYPE_p_csImageIOFileFormatDescription swig_types[83]
+#define SWIGTYPE_p_csImageMemory swig_types[84]
+#define SWIGTYPE_p_csInitializer swig_types[85]
+#define SWIGTYPE_p_csInputEventHelper swig_types[86]
+#define SWIGTYPE_p_csIntersect2 swig_types[87]
+#define SWIGTYPE_p_csIntersect3 swig_types[88]
+#define SWIGTYPE_p_csIntersectingTriangle swig_types[89]
+#define SWIGTYPE_p_csJoystickEventData swig_types[90]
+#define SWIGTYPE_p_csJoystickEventHelper swig_types[91]
+#define SWIGTYPE_p_csKeyEventData swig_types[92]
+#define SWIGTYPE_p_csKeyEventHelper swig_types[93]
+#define SWIGTYPE_p_csListenerProperties swig_types[94]
+#define SWIGTYPE_p_csMath2 swig_types[95]
+#define SWIGTYPE_p_csMath3 swig_types[96]
+#define SWIGTYPE_p_csMatrix2 swig_types[97]
+#define SWIGTYPE_p_csMatrix3 swig_types[98]
+#define SWIGTYPE_p_csMemoryPen swig_types[99]
+#define SWIGTYPE_p_csMeshedPolygon swig_types[100]
+#define SWIGTYPE_p_csMouseEventData swig_types[101]
+#define SWIGTYPE_p_csMouseEventHelper swig_types[102]
+#define SWIGTYPE_p_csOBB swig_types[103]
+#define SWIGTYPE_p_csObject swig_types[104]
+#define SWIGTYPE_p_csOrthoTransform swig_types[105]
+#define SWIGTYPE_p_csParticle swig_types[106]
+#define SWIGTYPE_p_csParticleAux swig_types[107]
+#define SWIGTYPE_p_csParticleBuffer swig_types[108]
+#define SWIGTYPE_p_csPath swig_types[109]
+#define SWIGTYPE_p_csPen swig_types[110]
+#define SWIGTYPE_p_csPixelCoord swig_types[111]
+#define SWIGTYPE_p_csPixelFormat swig_types[112]
+#define SWIGTYPE_p_csPixmap swig_types[113]
+#define SWIGTYPE_p_csPlane2 swig_types[114]
+#define SWIGTYPE_p_csPlane3 swig_types[115]
+#define SWIGTYPE_p_csPluginRequest swig_types[116]
+#define SWIGTYPE_p_csPoly2D swig_types[117]
+#define SWIGTYPE_p_csPoly2DFactory swig_types[118]
+#define SWIGTYPE_p_csPoly3D swig_types[119]
+#define SWIGTYPE_p_csPolygonMesh swig_types[120]
+#define SWIGTYPE_p_csPolygonMeshBox swig_types[121]
+#define SWIGTYPE_p_csPolygonMeshEdge swig_types[122]
+#define SWIGTYPE_p_csPolygonMeshTools swig_types[123]
+#define SWIGTYPE_p_csPolygonRange swig_types[124]
+#define SWIGTYPE_p_csPrimitives swig_types[125]
+#define SWIGTYPE_p_csPtrTcsFrustum_t swig_types[126]
+#define SWIGTYPE_p_csPtrTiBase_t swig_types[127]
+#define SWIGTYPE_p_csPtrTiEngineSequenceParameters_t swig_types[128]
+#define SWIGTYPE_p_csPtrTiEventOutlet_t swig_types[129]
+#define SWIGTYPE_p_csPtrTiGenMeshAnimationControlFactory_t swig_types[130]
+#define SWIGTYPE_p_csPtrTiGenMeshAnimationControl_t swig_types[131]
+#define SWIGTYPE_p_csPtrTiKeyComposer_t swig_types[132]
+#define SWIGTYPE_p_csPtrTiLightIterator_t swig_types[133]
+#define SWIGTYPE_p_csPtrTiLightingProcessData_t swig_types[134]
+#define SWIGTYPE_p_csPtrTiLoaderContext_t swig_types[135]
+#define SWIGTYPE_p_csPtrTiLoaderStatus_t swig_types[136]
+#define SWIGTYPE_p_csPtrTiObjectIterator_t swig_types[137]
+#define SWIGTYPE_p_csPtrTiObjectRegistryIterator_t swig_types[138]
+#define SWIGTYPE_p_csPtrTiObjectWatcher_t swig_types[139]
+#define SWIGTYPE_p_csPtrTiParameterESM_t swig_types[140]
+#define SWIGTYPE_p_csPtrTiParticleBuiltinEffectorVelocityField_t swig_types[141]
+#define SWIGTYPE_p_csPtrTiPluginIterator_t swig_types[142]
+#define SWIGTYPE_p_csPtrTiPolygonHandle_t swig_types[143]
+#define SWIGTYPE_p_csPtrTiRendererLightmap_t swig_types[144]
+#define SWIGTYPE_p_csPtrTiRigidBody_t swig_types[145]
+#define SWIGTYPE_p_csPtrTiSectorIterator_t swig_types[146]
+#define SWIGTYPE_p_csPtrTiSequenceTrigger_t swig_types[147]
+#define SWIGTYPE_p_csPtrTiSequenceWrapper_t swig_types[148]
+#define SWIGTYPE_p_csPtrTiShaderPriorityList_t swig_types[149]
+#define SWIGTYPE_p_csPtrTiShadowBlockList_t swig_types[150]
+#define SWIGTYPE_p_csPtrTiSuperLightmap_t swig_types[151]
+#define SWIGTYPE_p_csPtrTiVisibilityObjectIterator_t swig_types[152]
+#define SWIGTYPE_p_csQuaternion swig_types[153]
+#define SWIGTYPE_p_csRGBcolor swig_types[154]
+#define SWIGTYPE_p_csRGBpixel swig_types[155]
+#define SWIGTYPE_p_csRadixSorter swig_types[156]
+#define SWIGTYPE_p_csRandomGen swig_types[157]
+#define SWIGTYPE_p_csRect swig_types[158]
+#define SWIGTYPE_p_csRectRegion swig_types[159]
+#define SWIGTYPE_p_csRefArrayTcsShaderVariable_t swig_types[160]
+#define SWIGTYPE_p_csRefArrayTiObject_t swig_types[161]
+#define SWIGTYPE_p_csRefArrayTiSceneNode_t swig_types[162]
+#define SWIGTYPE_p_csRefArrayTiShader_t swig_types[163]
+#define SWIGTYPE_p_csRefCount swig_types[164]
+#define SWIGTYPE_p_csRefTiBase_t swig_types[165]
+#define SWIGTYPE_p_csRefTiDocumentAttribute_t swig_types[166]
+#define SWIGTYPE_p_csRefTiDocumentNodeIterator_t swig_types[167]
+#define SWIGTYPE_p_csRefTiDocumentNode_t swig_types[168]
+#define SWIGTYPE_p_csRefTiDynamicsSystemCollider_t swig_types[169]
+#define SWIGTYPE_p_csRefTiEventAttributeIterator_t swig_types[170]
+#define SWIGTYPE_p_csRefTiEventHandlerRegistry_t swig_types[171]
+#define SWIGTYPE_p_csRefTiEventHandler_t swig_types[172]
+#define SWIGTYPE_p_csRefTiEventNameRegistry_t swig_types[173]
+#define SWIGTYPE_p_csRefTiEvent_t swig_types[174]
+#define SWIGTYPE_p_csRefTiGeneralFactoryState_t swig_types[175]
+#define SWIGTYPE_p_csRefTiImage_t swig_types[176]
+#define SWIGTYPE_p_csRefTiRenderBuffer_t swig_types[177]
+#define SWIGTYPE_p_csRefTiRigidBody_t swig_types[178]
+#define SWIGTYPE_p_csRefTiScriptObject_t swig_types[179]
+#define SWIGTYPE_p_csRefTiString_t swig_types[180]
+#define SWIGTYPE_p_csRefTiTextureHandle_t swig_types[181]
+#define SWIGTYPE_p_csRenderBufferHolder swig_types[182]
+#define SWIGTYPE_p_csRenderBufferName swig_types[183]
+#define SWIGTYPE_p_csRenderMesh swig_types[184]
+#define SWIGTYPE_p_csRenderMeshList swig_types[185]
+#define SWIGTYPE_p_csRenderMeshModes swig_types[186]
+#define SWIGTYPE_p_csReporterHelper swig_types[187]
+#define SWIGTYPE_p_csReversibleTransform swig_types[188]
+#define SWIGTYPE_p_csScreenBoxResult swig_types[189]
+#define SWIGTYPE_p_csScreenTargetResult swig_types[190]
+#define SWIGTYPE_p_csSectorHitBeamResult swig_types[191]
+#define SWIGTYPE_p_csSegment2 swig_types[192]
+#define SWIGTYPE_p_csSegment3 swig_types[193]
+#define SWIGTYPE_p_csSetTcsPtrKeyTiMeshWrapper_t_CS__Memory__AllocatorMalloc_t swig_types[194]
+#define SWIGTYPE_p_csSetTunsigned_long_CS__Memory__AllocatorMalloc_t swig_types[195]
+#define SWIGTYPE_p_csShaderMetadata swig_types[196]
+#define SWIGTYPE_p_csShaderTagPresence swig_types[197]
+#define SWIGTYPE_p_csShaderVariable swig_types[198]
+#define SWIGTYPE_p_csShortestDistanceResult swig_types[199]
+#define SWIGTYPE_p_csSimplePixmap swig_types[200]
+#define SWIGTYPE_p_csSimpleRenderMesh swig_types[201]
+#define SWIGTYPE_p_csSndSysRendererSoftware swig_types[202]
+#define SWIGTYPE_p_csSndSysSoundFormat swig_types[203]
+#define SWIGTYPE_p_csSourceParameters3D swig_types[204]
+#define SWIGTYPE_p_csSphere swig_types[205]
+#define SWIGTYPE_p_csSpline swig_types[206]
+#define SWIGTYPE_p_csSprite2DVertex swig_types[207]
+#define SWIGTYPE_p_csSpriteCal3DActiveAnim swig_types[208]
+#define SWIGTYPE_p_csSquaredDist swig_types[209]
+#define SWIGTYPE_p_csStrKey swig_types[210]
+#define SWIGTYPE_p_csString swig_types[211]
+#define SWIGTYPE_p_csStringArray swig_types[212]
+#define SWIGTYPE_p_csStringBase swig_types[213]
+#define SWIGTYPE_p_csStringFastT36_t swig_types[214]
+#define SWIGTYPE_p_csStringSet swig_types[215]
+#define SWIGTYPE_p_csTinyDocumentSystem swig_types[216]
+#define SWIGTYPE_p_csTraceBeamResult swig_types[217]
+#define SWIGTYPE_p_csTransform swig_types[218]
+#define SWIGTYPE_p_csTriangle swig_types[219]
+#define SWIGTYPE_p_csTriangleMinMax swig_types[220]
+#define SWIGTYPE_p_csVector2 swig_types[221]
+#define SWIGTYPE_p_csVector3 swig_types[222]
+#define SWIGTYPE_p_csVector3Array swig_types[223]
+#define SWIGTYPE_p_csVector4 swig_types[224]
+#define SWIGTYPE_p_csVector4TTfloat_t swig_types[225]
+#define SWIGTYPE_p_csVertexAttrib swig_types[226]
+#define SWIGTYPE_p_csVertexStatus swig_types[227]
+#define SWIGTYPE_p_csView swig_types[228]
+#define SWIGTYPE_p_csWrapPtr swig_types[229]
+#define SWIGTYPE_p_csXRotMatrix3 swig_types[230]
+#define SWIGTYPE_p_csXScaleMatrix3 swig_types[231]
+#define SWIGTYPE_p_csYRotMatrix3 swig_types[232]
+#define SWIGTYPE_p_csYScaleMatrix3 swig_types[233]
+#define SWIGTYPE_p_csZRotMatrix3 swig_types[234]
+#define SWIGTYPE_p_csZScaleMatrix3 swig_types[235]
+#define SWIGTYPE_p_double swig_types[236]
+#define SWIGTYPE_p_f_p_iBase__p__csPyEventHandler swig_types[237]
+#define SWIGTYPE_p_f_p_iBase__p_csColliderWrapper swig_types[238]
+#define SWIGTYPE_p_f_p_iBase__p_csConfigFile swig_types[239]
+#define SWIGTYPE_p_f_p_iBase__p_csImageBase swig_types[240]
+#define SWIGTYPE_p_f_p_iBase__p_csImageMemory swig_types[241]
+#define SWIGTYPE_p_f_p_iBase__p_csObject swig_types[242]
+#define SWIGTYPE_p_f_p_iBase__p_csPath swig_types[243]
+#define SWIGTYPE_p_f_p_iBase__p_csPolygonMesh swig_types[244]
+#define SWIGTYPE_p_f_p_iBase__p_csPolygonMeshBox swig_types[245]
+#define SWIGTYPE_p_f_p_iBase__p_iAnimTimeUpdateHandler swig_types[246]
+#define SWIGTYPE_p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t swig_types[247]
+#define SWIGTYPE_p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t swig_types[248]
+#define SWIGTYPE_p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[249]
+#define SWIGTYPE_p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[250]
+#define SWIGTYPE_p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[251]
+#define SWIGTYPE_p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[252]
+#define SWIGTYPE_p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t swig_types[253]
+#define SWIGTYPE_p_f_p_iBase__p_iBase swig_types[254]
+#define SWIGTYPE_p_f_p_iBase__p_iBinaryLoaderPlugin swig_types[255]
+#define SWIGTYPE_p_f_p_iBase__p_iBodyGroup swig_types[256]
+#define SWIGTYPE_p_f_p_iBase__p_iCacheManager swig_types[257]
+#define SWIGTYPE_p_f_p_iBase__p_iCamera swig_types[258]
+#define SWIGTYPE_p_f_p_iBase__p_iCameraPosition swig_types[259]
+#define SWIGTYPE_p_f_p_iBase__p_iCameraPositionList swig_types[260]
+#define SWIGTYPE_p_f_p_iBase__p_iCameraSectorListener swig_types[261]
+#define SWIGTYPE_p_f_p_iBase__p_iClipper2D swig_types[262]
+#define SWIGTYPE_p_f_p_iBase__p_iCollideSystem swig_types[263]
+#define SWIGTYPE_p_f_p_iBase__p_iCollider swig_types[264]
+#define SWIGTYPE_p_f_p_iBase__p_iColoredVertices swig_types[265]
+#define SWIGTYPE_p_f_p_iBase__p_iCommandLineParser swig_types[266]
+#define SWIGTYPE_p_f_p_iBase__p_iComponent swig_types[267]
+#define SWIGTYPE_p_f_p_iBase__p_iConfigFile swig_types[268]
+#define SWIGTYPE_p_f_p_iBase__p_iConfigIterator swig_types[269]
+#define SWIGTYPE_p_f_p_iBase__p_iConfigManager swig_types[270]
+#define SWIGTYPE_p_f_p_iBase__p_iConsoleOutput swig_types[271]
+#define SWIGTYPE_p_f_p_iBase__p_iConsoleWatcher swig_types[272]
+#define SWIGTYPE_p_f_p_iBase__p_iDataBuffer swig_types[273]
+#define SWIGTYPE_p_f_p_iBase__p_iDebugHelper swig_types[274]
+#define SWIGTYPE_p_f_p_iBase__p_iDecalManager swig_types[275]
+#define SWIGTYPE_p_f_p_iBase__p_iDecalTemplate swig_types[276]
+#define SWIGTYPE_p_f_p_iBase__p_iDocument swig_types[277]
+#define SWIGTYPE_p_f_p_iBase__p_iDocumentAttribute swig_types[278]
+#define SWIGTYPE_p_f_p_iBase__p_iDocumentAttributeIterator swig_types[279]
+#define SWIGTYPE_p_f_p_iBase__p_iDocumentNode swig_types[280]
+#define SWIGTYPE_p_f_p_iBase__p_iDocumentNodeIterator swig_types[281]
+#define SWIGTYPE_p_f_p_iBase__p_iDocumentSystem swig_types[282]
+#define SWIGTYPE_p_f_p_iBase__p_iDynamicSystem swig_types[283]
+#define SWIGTYPE_p_f_p_iBase__p_iDynamics swig_types[284]
+#define SWIGTYPE_p_f_p_iBase__p_iDynamicsColliderCollisionCallback swig_types[285]
+#define SWIGTYPE_p_f_p_iBase__p_iDynamicsCollisionCallback swig_types[286]
+#define SWIGTYPE_p_f_p_iBase__p_iDynamicsMoveCallback swig_types[287]
+#define SWIGTYPE_p_f_p_iBase__p_iDynamicsStepCallback swig_types[288]
+#define SWIGTYPE_p_f_p_iBase__p_iDynamicsSystemCollider swig_types[289]
+#define SWIGTYPE_p_f_p_iBase__p_iEngine swig_types[290]
+#define SWIGTYPE_p_f_p_iBase__p_iEngineFrameCallback swig_types[291]
+#define SWIGTYPE_p_f_p_iBase__p_iEngineSectorCallback swig_types[292]
+#define SWIGTYPE_p_f_p_iBase__p_iEngineSequenceManager swig_types[293]
+#define SWIGTYPE_p_f_p_iBase__p_iEngineSequenceParameters swig_types[294]
+#define SWIGTYPE_p_f_p_iBase__p_iEvent swig_types[295]
+#define SWIGTYPE_p_f_p_iBase__p_iEventAttributeIterator swig_types[296]
+#define SWIGTYPE_p_f_p_iBase__p_iEventCord swig_types[297]
+#define SWIGTYPE_p_f_p_iBase__p_iEventHandler swig_types[298]
+#define SWIGTYPE_p_f_p_iBase__p_iEventNameRegistry swig_types[299]
+#define SWIGTYPE_p_f_p_iBase__p_iEventOutlet swig_types[300]
+#define SWIGTYPE_p_f_p_iBase__p_iEventPlug swig_types[301]
+#define SWIGTYPE_p_f_p_iBase__p_iEventQueue swig_types[302]
+#define SWIGTYPE_p_f_p_iBase__p_iFactory swig_types[303]
+#define SWIGTYPE_p_f_p_iBase__p_iFile swig_types[304]
+#define SWIGTYPE_p_f_p_iBase__p_iFont swig_types[305]
+#define SWIGTYPE_p_f_p_iBase__p_iFontDeleteNotify swig_types[306]
+#define SWIGTYPE_p_f_p_iBase__p_iFontServer swig_types[307]
+#define SWIGTYPE_p_f_p_iBase__p_iFrustumView swig_types[308]
+#define SWIGTYPE_p_f_p_iBase__p_iFrustumViewUserdata swig_types[309]
+#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControl swig_types[310]
+#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControlFactory swig_types[311]
+#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControlType swig_types[312]
+#define SWIGTYPE_p_f_p_iBase__p_iGenMeshSkeletonControlState swig_types[313]
+#define SWIGTYPE_p_f_p_iBase__p_iGeneralFactoryState swig_types[314]
+#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshCommonState swig_types[315]
+#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshState swig_types[316]
+#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshSubMesh swig_types[317]
+#define SWIGTYPE_p_f_p_iBase__p_iGraphics2D swig_types[318]
+#define SWIGTYPE_p_f_p_iBase__p_iGraphics3D swig_types[319]
+#define SWIGTYPE_p_f_p_iBase__p_iHalo swig_types[320]
+#define SWIGTYPE_p_f_p_iBase__p_iImage swig_types[321]
+#define SWIGTYPE_p_f_p_iBase__p_iImageIO swig_types[322]
+#define SWIGTYPE_p_f_p_iBase__p_iJoint swig_types[323]
+#define SWIGTYPE_p_f_p_iBase__p_iJoystickDriver swig_types[324]
+#define SWIGTYPE_p_f_p_iBase__p_iKeyComposer swig_types[325]
+#define SWIGTYPE_p_f_p_iBase__p_iKeyboardDriver swig_types[326]
+#define SWIGTYPE_p_f_p_iBase__p_iLight swig_types[327]
+#define SWIGTYPE_p_f_p_iBase__p_iLightCallback swig_types[328]
+#define SWIGTYPE_p_f_p_iBase__p_iLightIterator swig_types[329]
+#define SWIGTYPE_p_f_p_iBase__p_iLightList swig_types[330]
+#define SWIGTYPE_p_f_p_iBase__p_iLightVisibleCallback swig_types[331]
+#define SWIGTYPE_p_f_p_iBase__p_iLightingProcessData swig_types[332]
+#define SWIGTYPE_p_f_p_iBase__p_iLightingProcessInfo swig_types[333]
+#define SWIGTYPE_p_f_p_iBase__p_iLoader swig_types[334]
+#define SWIGTYPE_p_f_p_iBase__p_iLoaderPlugin swig_types[335]
+#define SWIGTYPE_p_f_p_iBase__p_iLoaderStatus swig_types[336]
+#define SWIGTYPE_p_f_p_iBase__p_iMapNode swig_types[337]
+#define SWIGTYPE_p_f_p_iBase__p_iMaterial swig_types[338]
+#define SWIGTYPE_p_f_p_iBase__p_iMaterialEngine swig_types[339]
+#define SWIGTYPE_p_f_p_iBase__p_iMaterialList swig_types[340]
+#define SWIGTYPE_p_f_p_iBase__p_iMaterialWrapper swig_types[341]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshDrawCallback swig_types[342]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshFactoryList swig_types[343]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshFactoryWrapper swig_types[344]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshList swig_types[345]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshObject swig_types[346]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectDrawCallback swig_types[347]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectFactory swig_types[348]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectType swig_types[349]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshWrapper swig_types[350]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshWrapperIterator swig_types[351]
+#define SWIGTYPE_p_f_p_iBase__p_iMissingLoaderData swig_types[352]
+#define SWIGTYPE_p_f_p_iBase__p_iMouseDriver swig_types[353]
+#define SWIGTYPE_p_f_p_iBase__p_iMovable swig_types[354]
+#define SWIGTYPE_p_f_p_iBase__p_iMovableListener swig_types[355]
+#define SWIGTYPE_p_f_p_iBase__p_iMovieRecorder swig_types[356]
+#define SWIGTYPE_p_f_p_iBase__p_iNativeWindow swig_types[357]
+#define SWIGTYPE_p_f_p_iBase__p_iNativeWindowManager swig_types[358]
+#define SWIGTYPE_p_f_p_iBase__p_iODEAMotorJoint swig_types[359]
+#define SWIGTYPE_p_f_p_iBase__p_iODEBallJoint swig_types[360]
+#define SWIGTYPE_p_f_p_iBase__p_iODEDynamicState swig_types[361]
+#define SWIGTYPE_p_f_p_iBase__p_iODEDynamicSystemState swig_types[362]
+#define SWIGTYPE_p_f_p_iBase__p_iODEFrameUpdateCallback swig_types[363]
+#define SWIGTYPE_p_f_p_iBase__p_iODEGeneralJointState swig_types[364]
+#define SWIGTYPE_p_f_p_iBase__p_iODEHinge2Joint swig_types[365]
+#define SWIGTYPE_p_f_p_iBase__p_iODEHingeJoint swig_types[366]
+#define SWIGTYPE_p_f_p_iBase__p_iODEJointState swig_types[367]
+#define SWIGTYPE_p_f_p_iBase__p_iODESliderJoint swig_types[368]
+#define SWIGTYPE_p_f_p_iBase__p_iODEUniversalJoint swig_types[369]
+#define SWIGTYPE_p_f_p_iBase__p_iObject swig_types[370]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectIterator swig_types[371]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectModel swig_types[372]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectModelListener swig_types[373]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectNameChangeListener swig_types[374]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectRegistry swig_types[375]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectRegistryIterator swig_types[376]
+#define SWIGTYPE_p_f_p_iBase__p_iOffscreenCanvasCallback swig_types[377]
+#define SWIGTYPE_p_f_p_iBase__p_iParameterESM swig_types[378]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorFactory swig_types[379]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorForce swig_types[380]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorLinColor swig_types[381]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField swig_types[382]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterBase swig_types[383]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterBox swig_types[384]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterCone swig_types[385]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterCylinder swig_types[386]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterFactory swig_types[387]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterSphere swig_types[388]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleEffector swig_types[389]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleEmitter swig_types[390]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleSystem swig_types[391]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleSystemBase swig_types[392]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleSystemFactory swig_types[393]
+#define SWIGTYPE_p_f_p_iBase__p_iPath swig_types[394]
+#define SWIGTYPE_p_f_p_iBase__p_iPluginIterator swig_types[395]
+#define SWIGTYPE_p_f_p_iBase__p_iPluginManager swig_types[396]
+#define SWIGTYPE_p_f_p_iBase__p_iPolygonHandle swig_types[397]
+#define SWIGTYPE_p_f_p_iBase__p_iPolygonMesh swig_types[398]
+#define SWIGTYPE_p_f_p_iBase__p_iPortal swig_types[399]
+#define SWIGTYPE_p_f_p_iBase__p_iPortalCallback swig_types[400]
+#define SWIGTYPE_p_f_p_iBase__p_iPortalContainer swig_types[401]
+#define SWIGTYPE_p_f_p_iBase__p_iRegion swig_types[402]
+#define SWIGTYPE_p_f_p_iBase__p_iRegionList swig_types[403]
+#define SWIGTYPE_p_f_p_iBase__p_iRendererLightmap swig_types[404]
+#define SWIGTYPE_p_f_p_iBase__p_iReporter swig_types[405]
+#define SWIGTYPE_p_f_p_iBase__p_iReporterIterator swig_types[406]
+#define SWIGTYPE_p_f_p_iBase__p_iReporterListener swig_types[407]
+#define SWIGTYPE_p_f_p_iBase__p_iRigidBody swig_types[408]
+#define SWIGTYPE_p_f_p_iBase__p_iSCF swig_types[409]
+#define SWIGTYPE_p_f_p_iBase__p_iSaver swig_types[410]
+#define SWIGTYPE_p_f_p_iBase__p_iSceneNode swig_types[411]
+#define SWIGTYPE_p_f_p_iBase__p_iSceneNodeArray swig_types[412]
+#define SWIGTYPE_p_f_p_iBase__p_iScript swig_types[413]
+#define SWIGTYPE_p_f_p_iBase__p_iScriptObject swig_types[414]
+#define SWIGTYPE_p_f_p_iBase__p_iSector swig_types[415]
+#define SWIGTYPE_p_f_p_iBase__p_iSectorCallback swig_types[416]
+#define SWIGTYPE_p_f_p_iBase__p_iSectorIterator swig_types[417]
+#define SWIGTYPE_p_f_p_iBase__p_iSectorList swig_types[418]
+#define SWIGTYPE_p_f_p_iBase__p_iSectorMeshCallback swig_types[419]
+#define SWIGTYPE_p_f_p_iBase__p_iSequenceTimedOperation swig_types[420]
+#define SWIGTYPE_p_f_p_iBase__p_iSequenceTrigger swig_types[421]
+#define SWIGTYPE_p_f_p_iBase__p_iSequenceWrapper swig_types[422]
+#define SWIGTYPE_p_f_p_iBase__p_iShader swig_types[423]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderCompiler swig_types[424]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderManager swig_types[425]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderPriorityList swig_types[426]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderVarStack swig_types[427]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderVariableAccessor swig_types[428]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderVariableContext swig_types[429]
+#define SWIGTYPE_p_f_p_iBase__p_iSimpleFormerState swig_types[430]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeleton swig_types[431]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimation swig_types[432]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationCallback swig_types[433]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationKeyFrame swig_types[434]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBone swig_types[435]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneFactory swig_types[436]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneRagdollInfo swig_types[437]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneUpdateCallback swig_types[438]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonFactory swig_types[439]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonGraveyard swig_types[440]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonSocket swig_types[441]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonSocketFactory swig_types[442]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonUpdateCallback swig_types[443]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysData swig_types[444]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysListener swig_types[445]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysLoader swig_types[446]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysManager swig_types[447]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysRenderer swig_types[448]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysRendererCallback swig_types[449]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysRendererSoftware swig_types[450]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareDriver swig_types[451]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareFilter3D swig_types[452]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareOutputFilter swig_types[453]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSource swig_types[454]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSourceSoftware swig_types[455]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSourceSoftware3D swig_types[456]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysStream swig_types[457]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysStreamCallback swig_types[458]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysWrapper swig_types[459]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite2DFactoryState swig_types[460]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite2DState swig_types[461]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite2DUVAnimation swig_types[462]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite2DUVAnimationFrame swig_types[463]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite3DFactoryState swig_types[464]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite3DState swig_types[465]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteAction swig_types[466]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DFactoryState swig_types[467]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DSocket swig_types[468]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DState swig_types[469]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteFrame swig_types[470]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteSocket swig_types[471]
+#define SWIGTYPE_p_f_p_iBase__p_iStandardReporterListener swig_types[472]
+#define SWIGTYPE_p_f_p_iBase__p_iString swig_types[473]
+#define SWIGTYPE_p_f_p_iBase__p_iStringArray swig_types[474]
+#define SWIGTYPE_p_f_p_iBase__p_iStringSet swig_types[475]
+#define SWIGTYPE_p_f_p_iBase__p_iSuperLightmap swig_types[476]
+#define SWIGTYPE_p_f_p_iBase__p_iTerraFormer swig_types[477]
+#define SWIGTYPE_p_f_p_iBase__p_iTerraSampler swig_types[478]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainFactoryState swig_types[479]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainObjectState swig_types[480]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureCallback swig_types[481]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureHandle swig_types[482]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureList swig_types[483]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureManager swig_types[484]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureWrapper swig_types[485]
+#define SWIGTYPE_p_f_p_iBase__p_iThingEnvironment swig_types[486]
+#define SWIGTYPE_p_f_p_iBase__p_iThingFactoryState swig_types[487]
+#define SWIGTYPE_p_f_p_iBase__p_iThingState swig_types[488]
+#define SWIGTYPE_p_f_p_iBase__p_iVFS swig_types[489]
+#define SWIGTYPE_p_f_p_iBase__p_iView swig_types[490]
+#define SWIGTYPE_p_f_p_iBase__p_iVirtualClock swig_types[491]
+#define SWIGTYPE_p_f_p_iBase__p_iVisibilityCuller swig_types[492]
+#define SWIGTYPE_p_f_p_iBase__p_iVisibilityCullerListener swig_types[493]
+#define SWIGTYPE_p_f_p_iBase__p_iVisibilityObject swig_types[494]
+#define SWIGTYPE_p_f_p_iBase__p_iVisibilityObjectIterator swig_types[495]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_t swig_types[496]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[497]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t swig_types[498]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsObject_iObject_t swig_types[499]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t swig_types[500]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t swig_types[501]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t swig_types[502]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[503]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[504]
+#define SWIGTYPE_p_f_p_iMeshWrapper_p_iFrustumView_bool__void swig_types[505]
+#define SWIGTYPE_p_float swig_types[506]
+#define SWIGTYPE_p_iAnimTimeUpdateHandler swig_types[507]
+#define SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[508]
+#define SWIGTYPE_p_iArrayChangeAllTcsSprite2DVertex_t swig_types[509]
+#define SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[510]
+#define SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[511]
+#define SWIGTYPE_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[512]
+#define SWIGTYPE_p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[513]
+#define SWIGTYPE_p_iArrayReadOnlyTiSceneNode_p_t swig_types[514]
+#define SWIGTYPE_p_iBase swig_types[515]
+#define SWIGTYPE_p_iBaseHalo swig_types[516]
+#define SWIGTYPE_p_iBinaryLoaderPlugin swig_types[517]
+#define SWIGTYPE_p_iBodyGroup swig_types[518]
+#define SWIGTYPE_p_iCacheManager swig_types[519]
+#define SWIGTYPE_p_iCamera swig_types[520]
+#define SWIGTYPE_p_iCameraPosition swig_types[521]
+#define SWIGTYPE_p_iCameraPositionList swig_types[522]
+#define SWIGTYPE_p_iCameraSectorListener swig_types[523]
+#define SWIGTYPE_p_iClipper2D swig_types[524]
+#define SWIGTYPE_p_iCollideSystem swig_types[525]
+#define SWIGTYPE_p_iCollider swig_types[526]
+#define SWIGTYPE_p_iColoredVertices swig_types[527]
+#define SWIGTYPE_p_iCommandLineParser swig_types[528]
+#define SWIGTYPE_p_iComponent swig_types[529]
+#define SWIGTYPE_p_iConfigFile swig_types[530]
+#define SWIGTYPE_p_iConfigIterator swig_types[531]
+#define SWIGTYPE_p_iConfigManager swig_types[532]
+#define SWIGTYPE_p_iConsoleOutput swig_types[533]
+#define SWIGTYPE_p_iConsoleWatcher swig_types[534]
+#define SWIGTYPE_p_iCrossHalo swig_types[535]
+#define SWIGTYPE_p_iDataBuffer swig_types[536]
+#define SWIGTYPE_p_iDebugHelper swig_types[537]
+#define SWIGTYPE_p_iDecal swig_types[538]
+#define SWIGTYPE_p_iDecalBuilder swig_types[539]
+#define SWIGTYPE_p_iDecalManager swig_types[540]
+#define SWIGTYPE_p_iDecalTemplate swig_types[541]
+#define SWIGTYPE_p_iDocument swig_types[542]
+#define SWIGTYPE_p_iDocumentAttribute swig_types[543]
+#define SWIGTYPE_p_iDocumentAttributeIterator swig_types[544]
+#define SWIGTYPE_p_iDocumentNode swig_types[545]
+#define SWIGTYPE_p_iDocumentNodeIterator swig_types[546]
+#define SWIGTYPE_p_iDocumentSystem swig_types[547]
+#define SWIGTYPE_p_iDynamicSystem swig_types[548]
+#define SWIGTYPE_p_iDynamics swig_types[549]
+#define SWIGTYPE_p_iDynamicsColliderCollisionCallback swig_types[550]
+#define SWIGTYPE_p_iDynamicsCollisionCallback swig_types[551]
+#define SWIGTYPE_p_iDynamicsMoveCallback swig_types[552]
+#define SWIGTYPE_p_iDynamicsStepCallback swig_types[553]
+#define SWIGTYPE_p_iDynamicsSystemCollider swig_types[554]
+#define SWIGTYPE_p_iEngine swig_types[555]
+#define SWIGTYPE_p_iEngineFrameCallback swig_types[556]
+#define SWIGTYPE_p_iEngineSectorCallback swig_types[557]
+#define SWIGTYPE_p_iEngineSequenceManager swig_types[558]
+#define SWIGTYPE_p_iEngineSequenceParameters swig_types[559]
+#define SWIGTYPE_p_iEvent swig_types[560]
+#define SWIGTYPE_p_iEventAttributeIterator swig_types[561]
+#define SWIGTYPE_p_iEventCord swig_types[562]
+#define SWIGTYPE_p_iEventHandler swig_types[563]
+#define SWIGTYPE_p_iEventNameRegistry swig_types[564]
+#define SWIGTYPE_p_iEventOutlet swig_types[565]
+#define SWIGTYPE_p_iEventPlug swig_types[566]
+#define SWIGTYPE_p_iEventQueue swig_types[567]
+#define SWIGTYPE_p_iFactory swig_types[568]
+#define SWIGTYPE_p_iFile swig_types[569]
+#define SWIGTYPE_p_iFlareHalo swig_types[570]
+#define SWIGTYPE_p_iFont swig_types[571]
+#define SWIGTYPE_p_iFontDeleteNotify swig_types[572]
+#define SWIGTYPE_p_iFontServer swig_types[573]
+#define SWIGTYPE_p_iFrustumView swig_types[574]
+#define SWIGTYPE_p_iFrustumViewUserdata swig_types[575]
+#define SWIGTYPE_p_iGenMeshAnimationControl swig_types[576]
+#define SWIGTYPE_p_iGenMeshAnimationControlFactory swig_types[577]
+#define SWIGTYPE_p_iGenMeshAnimationControlType swig_types[578]
+#define SWIGTYPE_p_iGenMeshSkeletonControlState swig_types[579]
+#define SWIGTYPE_p_iGeneralFactoryState swig_types[580]
+#define SWIGTYPE_p_iGeneralMeshCommonState swig_types[581]
+#define SWIGTYPE_p_iGeneralMeshState swig_types[582]
+#define SWIGTYPE_p_iGeneralMeshSubMesh swig_types[583]
+#define SWIGTYPE_p_iGraphics2D swig_types[584]
+#define SWIGTYPE_p_iGraphics3D swig_types[585]
+#define SWIGTYPE_p_iHalo swig_types[586]
+#define SWIGTYPE_p_iImage swig_types[587]
+#define SWIGTYPE_p_iImageIO swig_types[588]
+#define SWIGTYPE_p_iJoint swig_types[589]
+#define SWIGTYPE_p_iJoystickDriver swig_types[590]
+#define SWIGTYPE_p_iKeyComposer swig_types[591]
+#define SWIGTYPE_p_iKeyboardDriver swig_types[592]
+#define SWIGTYPE_p_iLODControl swig_types[593]
+#define SWIGTYPE_p_iLight swig_types[594]
+#define SWIGTYPE_p_iLightCallback swig_types[595]
+#define SWIGTYPE_p_iLightIterator swig_types[596]
+#define SWIGTYPE_p_iLightList swig_types[597]
+#define SWIGTYPE_p_iLightVisibleCallback swig_types[598]
+#define SWIGTYPE_p_iLightingInfo swig_types[599]
+#define SWIGTYPE_p_iLightingProcessData swig_types[600]
+#define SWIGTYPE_p_iLightingProcessInfo swig_types[601]
+#define SWIGTYPE_p_iLoader swig_types[602]
+#define SWIGTYPE_p_iLoaderContext swig_types[603]
+#define SWIGTYPE_p_iLoaderPlugin swig_types[604]
+#define SWIGTYPE_p_iLoaderStatus swig_types[605]
+#define SWIGTYPE_p_iMapNode swig_types[606]
+#define SWIGTYPE_p_iMaterial swig_types[607]
+#define SWIGTYPE_p_iMaterialEngine swig_types[608]
+#define SWIGTYPE_p_iMaterialList swig_types[609]
+#define SWIGTYPE_p_iMaterialWrapper swig_types[610]
+#define SWIGTYPE_p_iMeshDrawCallback swig_types[611]
+#define SWIGTYPE_p_iMeshFactoryList swig_types[612]
+#define SWIGTYPE_p_iMeshFactoryWrapper swig_types[613]
+#define SWIGTYPE_p_iMeshGenerator swig_types[614]
+#define SWIGTYPE_p_iMeshList swig_types[615]
+#define SWIGTYPE_p_iMeshObject swig_types[616]
+#define SWIGTYPE_p_iMeshObjectDrawCallback swig_types[617]
+#define SWIGTYPE_p_iMeshObjectFactory swig_types[618]
+#define SWIGTYPE_p_iMeshObjectType swig_types[619]
+#define SWIGTYPE_p_iMeshWrapper swig_types[620]
+#define SWIGTYPE_p_iMeshWrapperIterator swig_types[621]
+#define SWIGTYPE_p_iMissingLoaderData swig_types[622]
+#define SWIGTYPE_p_iMouseDriver swig_types[623]
+#define SWIGTYPE_p_iMovable swig_types[624]
+#define SWIGTYPE_p_iMovableListener swig_types[625]
+#define SWIGTYPE_p_iMovieRecorder swig_types[626]
+#define SWIGTYPE_p_iNativeWindow swig_types[627]
+#define SWIGTYPE_p_iNativeWindowManager swig_types[628]
+#define SWIGTYPE_p_iNovaHalo swig_types[629]
+#define SWIGTYPE_p_iODEAMotorJoint swig_types[630]
+#define SWIGTYPE_p_iODEBallJoint swig_types[631]
+#define SWIGTYPE_p_iODEDynamicState swig_types[632]
+#define SWIGTYPE_p_iODEDynamicSystemState swig_types[633]
+#define SWIGTYPE_p_iODEFrameUpdateCallback swig_types[634]
+#define SWIGTYPE_p_iODEGeneralJointState swig_types[635]
+#define SWIGTYPE_p_iODEHinge2Joint swig_types[636]
+#define SWIGTYPE_p_iODEHingeJoint swig_types[637]
+#define SWIGTYPE_p_iODEJointState swig_types[638]
+#define SWIGTYPE_p_iODESliderJoint swig_types[639]
+#define SWIGTYPE_p_iODEUniversalJoint swig_types[640]
+#define SWIGTYPE_p_iObject swig_types[641]
+#define SWIGTYPE_p_iObjectIterator swig_types[642]
+#define SWIGTYPE_p_iObjectModel swig_types[643]
+#define SWIGTYPE_p_iObjectModelListener swig_types[644]
+#define SWIGTYPE_p_iObjectNameChangeListener swig_types[645]
+#define SWIGTYPE_p_iObjectRegistry swig_types[646]
+#define SWIGTYPE_p_iObjectRegistryIterator swig_types[647]
+#define SWIGTYPE_p_iOffscreenCanvasCallback swig_types[648]
+#define SWIGTYPE_p_iParameterESM swig_types[649]
+#define SWIGTYPE_p_iParticleBuiltinEffectorFactory swig_types[650]
+#define SWIGTYPE_p_iParticleBuiltinEffectorForce swig_types[651]
+#define SWIGTYPE_p_iParticleBuiltinEffectorLinColor swig_types[652]
+#define SWIGTYPE_p_iParticleBuiltinEffectorVelocityField swig_types[653]
+#define SWIGTYPE_p_iParticleBuiltinEmitterBase swig_types[654]
+#define SWIGTYPE_p_iParticleBuiltinEmitterBox swig_types[655]
+#define SWIGTYPE_p_iParticleBuiltinEmitterCone swig_types[656]
+#define SWIGTYPE_p_iParticleBuiltinEmitterCylinder swig_types[657]
+#define SWIGTYPE_p_iParticleBuiltinEmitterFactory swig_types[658]
+#define SWIGTYPE_p_iParticleBuiltinEmitterSphere swig_types[659]
+#define SWIGTYPE_p_iParticleEffector swig_types[660]
+#define SWIGTYPE_p_iParticleEmitter swig_types[661]
+#define SWIGTYPE_p_iParticleSystem swig_types[662]
+#define SWIGTYPE_p_iParticleSystemBase swig_types[663]
+#define SWIGTYPE_p_iParticleSystemFactory swig_types[664]
+#define SWIGTYPE_p_iPath swig_types[665]
+#define SWIGTYPE_p_iPen swig_types[666]
+#define SWIGTYPE_p_iPluginIterator swig_types[667]
+#define SWIGTYPE_p_iPluginManager swig_types[668]
+#define SWIGTYPE_p_iPolygonHandle swig_types[669]
+#define SWIGTYPE_p_iPolygonMesh swig_types[670]
+#define SWIGTYPE_p_iPortal swig_types[671]
+#define SWIGTYPE_p_iPortalCallback swig_types[672]
+#define SWIGTYPE_p_iPortalContainer swig_types[673]
+#define SWIGTYPE_p_iProgressMeter swig_types[674]
+#define SWIGTYPE_p_iRegion swig_types[675]
+#define SWIGTYPE_p_iRegionList swig_types[676]
+#define SWIGTYPE_p_iRenderBuffer swig_types[677]
+#define SWIGTYPE_p_iRenderLoop swig_types[678]
+#define SWIGTYPE_p_iRenderLoopManager swig_types[679]
+#define SWIGTYPE_p_iRenderView swig_types[680]
+#define SWIGTYPE_p_iRendererLightmap swig_types[681]
+#define SWIGTYPE_p_iReporter swig_types[682]
+#define SWIGTYPE_p_iReporterIterator swig_types[683]
+#define SWIGTYPE_p_iReporterListener swig_types[684]
+#define SWIGTYPE_p_iRigidBody swig_types[685]
+#define SWIGTYPE_p_iSCF swig_types[686]
+#define SWIGTYPE_p_iSaver swig_types[687]
+#define SWIGTYPE_p_iSceneNode swig_types[688]
+#define SWIGTYPE_p_iSceneNodeArray swig_types[689]
+#define SWIGTYPE_p_iScript swig_types[690]
+#define SWIGTYPE_p_iScriptObject swig_types[691]
+#define SWIGTYPE_p_iSector swig_types[692]
+#define SWIGTYPE_p_iSectorCallback swig_types[693]
+#define SWIGTYPE_p_iSectorIterator swig_types[694]
+#define SWIGTYPE_p_iSectorList swig_types[695]
+#define SWIGTYPE_p_iSectorMeshCallback swig_types[696]
+#define SWIGTYPE_p_iSequence swig_types[697]
+#define SWIGTYPE_p_iSequenceManager swig_types[698]
+#define SWIGTYPE_p_iSequenceTimedOperation swig_types[699]
+#define SWIGTYPE_p_iSequenceTrigger swig_types[700]
+#define SWIGTYPE_p_iSequenceWrapper swig_types[701]
+#define SWIGTYPE_p_iShader swig_types[702]
+#define SWIGTYPE_p_iShaderCompiler swig_types[703]
+#define SWIGTYPE_p_iShaderManager swig_types[704]
+#define SWIGTYPE_p_iShaderPriorityList swig_types[705]
+#define SWIGTYPE_p_iShaderVarStack swig_types[706]
+#define SWIGTYPE_p_iShaderVariableAccessor swig_types[707]
+#define SWIGTYPE_p_iShaderVariableContext swig_types[708]
+#define SWIGTYPE_p_iShadowBlockList swig_types[709]
+#define SWIGTYPE_p_iShadowCaster swig_types[710]
+#define SWIGTYPE_p_iShadowReceiver swig_types[711]
+#define SWIGTYPE_p_iSharedVariable swig_types[712]
+#define SWIGTYPE_p_iSharedVariableList swig_types[713]
+#define SWIGTYPE_p_iSimpleFormerState swig_types[714]
+#define SWIGTYPE_p_iSkeleton swig_types[715]
+#define SWIGTYPE_p_iSkeletonAnimation swig_types[716]
+#define SWIGTYPE_p_iSkeletonAnimationCallback swig_types[717]
+#define SWIGTYPE_p_iSkeletonAnimationKeyFrame swig_types[718]
+#define SWIGTYPE_p_iSkeletonBone swig_types[719]
+#define SWIGTYPE_p_iSkeletonBoneFactory swig_types[720]
+#define SWIGTYPE_p_iSkeletonBoneRagdollInfo swig_types[721]
+#define SWIGTYPE_p_iSkeletonBoneUpdateCallback swig_types[722]
+#define SWIGTYPE_p_iSkeletonFactory swig_types[723]
+#define SWIGTYPE_p_iSkeletonGraveyard swig_types[724]
+#define SWIGTYPE_p_iSkeletonSocket swig_types[725]
+#define SWIGTYPE_p_iSkeletonSocketFactory swig_types[726]
+#define SWIGTYPE_p_iSkeletonUpdateCallback swig_types[727]
+#define SWIGTYPE_p_iSndSysData swig_types[728]
+#define SWIGTYPE_p_iSndSysListener swig_types[729]
+#define SWIGTYPE_p_iSndSysLoader swig_types[730]
+#define SWIGTYPE_p_iSndSysManager swig_types[731]
+#define SWIGTYPE_p_iSndSysRenderer swig_types[732]
+#define SWIGTYPE_p_iSndSysRendererCallback swig_types[733]
+#define SWIGTYPE_p_iSndSysRendererSoftware swig_types[734]
+#define SWIGTYPE_p_iSndSysSoftwareDriver swig_types[735]
+#define SWIGTYPE_p_iSndSysSoftwareFilter3D swig_types[736]
+#define SWIGTYPE_p_iSndSysSoftwareFilter3DProperties swig_types[737]
+#define SWIGTYPE_p_iSndSysSoftwareOutputFilter swig_types[738]
+#define SWIGTYPE_p_iSndSysSource swig_types[739]
+#define SWIGTYPE_p_iSndSysSourceSoftware swig_types[740]
+#define SWIGTYPE_p_iSndSysSourceSoftware3D swig_types[741]
+#define SWIGTYPE_p_iSndSysStream swig_types[742]
+#define SWIGTYPE_p_iSndSysStreamCallback swig_types[743]
+#define SWIGTYPE_p_iSndSysWrapper swig_types[744]
+#define SWIGTYPE_p_iSprite2DFactoryState swig_types[745]
+#define SWIGTYPE_p_iSprite2DState swig_types[746]
+#define SWIGTYPE_p_iSprite2DUVAnimation swig_types[747]
+#define SWIGTYPE_p_iSprite2DUVAnimationFrame swig_types[748]
+#define SWIGTYPE_p_iSprite3DFactoryState swig_types[749]
+#define SWIGTYPE_p_iSprite3DState swig_types[750]
+#define SWIGTYPE_p_iSpriteAction swig_types[751]
+#define SWIGTYPE_p_iSpriteCal3DFactoryState swig_types[752]
+#define SWIGTYPE_p_iSpriteCal3DSocket swig_types[753]
+#define SWIGTYPE_p_iSpriteCal3DState swig_types[754]
+#define SWIGTYPE_p_iSpriteFrame swig_types[755]
+#define SWIGTYPE_p_iSpriteSocket swig_types[756]
+#define SWIGTYPE_p_iStandardReporterListener swig_types[757]
+#define SWIGTYPE_p_iStreamSource swig_types[758]
+#define SWIGTYPE_p_iString swig_types[759]
+#define SWIGTYPE_p_iStringArray swig_types[760]
+#define SWIGTYPE_p_iStringSet swig_types[761]
+#define SWIGTYPE_p_iSuperLightmap swig_types[762]
+#define SWIGTYPE_p_iTerraFormer swig_types[763]
+#define SWIGTYPE_p_iTerraSampler swig_types[764]
+#define SWIGTYPE_p_iTerrainFactoryState swig_types[765]
+#define SWIGTYPE_p_iTerrainObjectState swig_types[766]
+#define SWIGTYPE_p_iTerrainSystem swig_types[767]
+#define SWIGTYPE_p_iTextureCallback swig_types[768]
+#define SWIGTYPE_p_iTextureHandle swig_types[769]
+#define SWIGTYPE_p_iTextureList swig_types[770]
+#define SWIGTYPE_p_iTextureManager swig_types[771]
+#define SWIGTYPE_p_iTextureWrapper swig_types[772]
+#define SWIGTYPE_p_iThingEnvironment swig_types[773]
+#define SWIGTYPE_p_iThingFactoryState swig_types[774]
+#define SWIGTYPE_p_iThingState swig_types[775]
+#define SWIGTYPE_p_iVFS swig_types[776]
+#define SWIGTYPE_p_iVerbosityManager swig_types[777]
+#define SWIGTYPE_p_iView swig_types[778]
+#define SWIGTYPE_p_iVirtualClock swig_types[779]
+#define SWIGTYPE_p_iVisibilityCuller swig_types[780]
+#define SWIGTYPE_p_iVisibilityCullerListener swig_types[781]
+#define SWIGTYPE_p_iVisibilityObject swig_types[782]
+#define SWIGTYPE_p_iVisibilityObjectIterator swig_types[783]
+#define SWIGTYPE_p_int swig_types[784]
+#define SWIGTYPE_p_int16_t swig_types[785]
+#define SWIGTYPE_p_int64_t swig_types[786]
+#define SWIGTYPE_p_int8_t swig_types[787]
+#define SWIGTYPE_p_int_least64_t swig_types[788]
+#define SWIGTYPE_p_p__csPyEventHandler swig_types[789]
+#define SWIGTYPE_p_p_char swig_types[790]
+#define SWIGTYPE_p_p_csColliderWrapper swig_types[791]
+#define SWIGTYPE_p_p_csConfigFile swig_types[792]
+#define SWIGTYPE_p_p_csImageBase swig_types[793]
+#define SWIGTYPE_p_p_csImageIOFileFormatDescription swig_types[794]
+#define SWIGTYPE_p_p_csImageMemory swig_types[795]
+#define SWIGTYPE_p_p_csMeshedPolygon swig_types[796]
+#define SWIGTYPE_p_p_csObject swig_types[797]
+#define SWIGTYPE_p_p_csOrthoTransform swig_types[798]
+#define SWIGTYPE_p_p_csPath swig_types[799]
+#define SWIGTYPE_p_p_csPlane3 swig_types[800]
+#define SWIGTYPE_p_p_csPolygonMesh swig_types[801]
+#define SWIGTYPE_p_p_csPolygonMeshBox swig_types[802]
+#define SWIGTYPE_p_p_csRenderMesh swig_types[803]
+#define SWIGTYPE_p_p_csReversibleTransform swig_types[804]
+#define SWIGTYPE_p_p_csShaderVariable swig_types[805]
+#define SWIGTYPE_p_p_csTriangle swig_types[806]
+#define SWIGTYPE_p_p_csTriangleMinMax swig_types[807]
+#define SWIGTYPE_p_p_csVector3 swig_types[808]
+#define SWIGTYPE_p_p_iAnimTimeUpdateHandler swig_types[809]
+#define SWIGTYPE_p_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[810]
+#define SWIGTYPE_p_p_iArrayChangeAllTcsSprite2DVertex_t swig_types[811]
+#define SWIGTYPE_p_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[812]
+#define SWIGTYPE_p_p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[813]
+#define SWIGTYPE_p_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[814]
+#define SWIGTYPE_p_p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[815]
+#define SWIGTYPE_p_p_iArrayReadOnlyTiSceneNode_p_t swig_types[816]
+#define SWIGTYPE_p_p_iBase swig_types[817]
+#define SWIGTYPE_p_p_iBinaryLoaderPlugin swig_types[818]
+#define SWIGTYPE_p_p_iBodyGroup swig_types[819]
+#define SWIGTYPE_p_p_iCacheManager swig_types[820]
+#define SWIGTYPE_p_p_iCamera swig_types[821]
+#define SWIGTYPE_p_p_iCameraPosition swig_types[822]
+#define SWIGTYPE_p_p_iCameraPositionList swig_types[823]
+#define SWIGTYPE_p_p_iCameraSectorListener swig_types[824]
+#define SWIGTYPE_p_p_iClipper2D swig_types[825]
+#define SWIGTYPE_p_p_iCollideSystem swig_types[826]
+#define SWIGTYPE_p_p_iCollider swig_types[827]
+#define SWIGTYPE_p_p_iColoredVertices swig_types[828]
+#define SWIGTYPE_p_p_iCommandLineParser swig_types[829]
+#define SWIGTYPE_p_p_iComponent swig_types[830]
+#define SWIGTYPE_p_p_iConfigFile swig_types[831]
+#define SWIGTYPE_p_p_iConfigIterator swig_types[832]
+#define SWIGTYPE_p_p_iConfigManager swig_types[833]
+#define SWIGTYPE_p_p_iConsoleOutput swig_types[834]
+#define SWIGTYPE_p_p_iConsoleWatcher swig_types[835]
+#define SWIGTYPE_p_p_iDataBuffer swig_types[836]
+#define SWIGTYPE_p_p_iDebugHelper swig_types[837]
+#define SWIGTYPE_p_p_iDecalManager swig_types[838]
+#define SWIGTYPE_p_p_iDecalTemplate swig_types[839]
+#define SWIGTYPE_p_p_iDocument swig_types[840]
+#define SWIGTYPE_p_p_iDocumentAttribute swig_types[841]
+#define SWIGTYPE_p_p_iDocumentAttributeIterator swig_types[842]
+#define SWIGTYPE_p_p_iDocumentNode swig_types[843]
+#define SWIGTYPE_p_p_iDocumentNodeIterator swig_types[844]
+#define SWIGTYPE_p_p_iDocumentSystem swig_types[845]
+#define SWIGTYPE_p_p_iDynamicSystem swig_types[846]
+#define SWIGTYPE_p_p_iDynamics swig_types[847]
+#define SWIGTYPE_p_p_iDynamicsColliderCollisionCallback swig_types[848]
+#define SWIGTYPE_p_p_iDynamicsCollisionCallback swig_types[849]
+#define SWIGTYPE_p_p_iDynamicsMoveCallback swig_types[850]
+#define SWIGTYPE_p_p_iDynamicsStepCallback swig_types[851]
+#define SWIGTYPE_p_p_iDynamicsSystemCollider swig_types[852]
+#define SWIGTYPE_p_p_iEngine swig_types[853]
+#define SWIGTYPE_p_p_iEngineFrameCallback swig_types[854]
+#define SWIGTYPE_p_p_iEngineSectorCallback swig_types[855]
+#define SWIGTYPE_p_p_iEngineSequenceManager swig_types[856]
+#define SWIGTYPE_p_p_iEngineSequenceParameters swig_types[857]
+#define SWIGTYPE_p_p_iEvent swig_types[858]
+#define SWIGTYPE_p_p_iEventAttributeIterator swig_types[859]
+#define SWIGTYPE_p_p_iEventCord swig_types[860]
+#define SWIGTYPE_p_p_iEventHandler swig_types[861]
+#define SWIGTYPE_p_p_iEventNameRegistry swig_types[862]
+#define SWIGTYPE_p_p_iEventOutlet swig_types[863]
+#define SWIGTYPE_p_p_iEventPlug swig_types[864]
+#define SWIGTYPE_p_p_iEventQueue swig_types[865]
+#define SWIGTYPE_p_p_iFactory swig_types[866]
+#define SWIGTYPE_p_p_iFile swig_types[867]
+#define SWIGTYPE_p_p_iFont swig_types[868]
+#define SWIGTYPE_p_p_iFontDeleteNotify swig_types[869]
+#define SWIGTYPE_p_p_iFontServer swig_types[870]
+#define SWIGTYPE_p_p_iFrustumView swig_types[871]
+#define SWIGTYPE_p_p_iFrustumViewUserdata swig_types[872]
+#define SWIGTYPE_p_p_iGenMeshAnimationControl swig_types[873]
+#define SWIGTYPE_p_p_iGenMeshAnimationControlFactory swig_types[874]
+#define SWIGTYPE_p_p_iGenMeshAnimationControlType swig_types[875]
+#define SWIGTYPE_p_p_iGenMeshSkeletonControlState swig_types[876]
+#define SWIGTYPE_p_p_iGeneralFactoryState swig_types[877]
+#define SWIGTYPE_p_p_iGeneralMeshCommonState swig_types[878]
+#define SWIGTYPE_p_p_iGeneralMeshState swig_types[879]
+#define SWIGTYPE_p_p_iGeneralMeshSubMesh swig_types[880]
+#define SWIGTYPE_p_p_iGraphics2D swig_types[881]
+#define SWIGTYPE_p_p_iGraphics3D swig_types[882]
+#define SWIGTYPE_p_p_iHalo swig_types[883]
+#define SWIGTYPE_p_p_iImage swig_types[884]
+#define SWIGTYPE_p_p_iImageIO swig_types[885]
+#define SWIGTYPE_p_p_iJoint swig_types[886]
+#define SWIGTYPE_p_p_iJoystickDriver swig_types[887]
+#define SWIGTYPE_p_p_iKeyComposer swig_types[888]
+#define SWIGTYPE_p_p_iKeyboardDriver swig_types[889]
+#define SWIGTYPE_p_p_iLight swig_types[890]
+#define SWIGTYPE_p_p_iLightCallback swig_types[891]
+#define SWIGTYPE_p_p_iLightIterator swig_types[892]
+#define SWIGTYPE_p_p_iLightList swig_types[893]
+#define SWIGTYPE_p_p_iLightVisibleCallback swig_types[894]
+#define SWIGTYPE_p_p_iLightingProcessData swig_types[895]
+#define SWIGTYPE_p_p_iLightingProcessInfo swig_types[896]
+#define SWIGTYPE_p_p_iLoader swig_types[897]
+#define SWIGTYPE_p_p_iLoaderPlugin swig_types[898]
+#define SWIGTYPE_p_p_iLoaderStatus swig_types[899]
+#define SWIGTYPE_p_p_iMapNode swig_types[900]
+#define SWIGTYPE_p_p_iMaterial swig_types[901]
+#define SWIGTYPE_p_p_iMaterialEngine swig_types[902]
+#define SWIGTYPE_p_p_iMaterialList swig_types[903]
+#define SWIGTYPE_p_p_iMaterialWrapper swig_types[904]
+#define SWIGTYPE_p_p_iMeshDrawCallback swig_types[905]
+#define SWIGTYPE_p_p_iMeshFactoryList swig_types[906]
+#define SWIGTYPE_p_p_iMeshFactoryWrapper swig_types[907]
+#define SWIGTYPE_p_p_iMeshList swig_types[908]
+#define SWIGTYPE_p_p_iMeshObject swig_types[909]
+#define SWIGTYPE_p_p_iMeshObjectDrawCallback swig_types[910]
+#define SWIGTYPE_p_p_iMeshObjectFactory swig_types[911]
+#define SWIGTYPE_p_p_iMeshObjectType swig_types[912]
+#define SWIGTYPE_p_p_iMeshWrapper swig_types[913]
+#define SWIGTYPE_p_p_iMeshWrapperIterator swig_types[914]
+#define SWIGTYPE_p_p_iMissingLoaderData swig_types[915]
+#define SWIGTYPE_p_p_iMouseDriver swig_types[916]
+#define SWIGTYPE_p_p_iMovable swig_types[917]
+#define SWIGTYPE_p_p_iMovableListener swig_types[918]
+#define SWIGTYPE_p_p_iMovieRecorder swig_types[919]
+#define SWIGTYPE_p_p_iNativeWindow swig_types[920]
+#define SWIGTYPE_p_p_iNativeWindowManager swig_types[921]
+#define SWIGTYPE_p_p_iODEAMotorJoint swig_types[922]
+#define SWIGTYPE_p_p_iODEBallJoint swig_types[923]
+#define SWIGTYPE_p_p_iODEDynamicState swig_types[924]
+#define SWIGTYPE_p_p_iODEDynamicSystemState swig_types[925]
+#define SWIGTYPE_p_p_iODEFrameUpdateCallback swig_types[926]
+#define SWIGTYPE_p_p_iODEGeneralJointState swig_types[927]
+#define SWIGTYPE_p_p_iODEHinge2Joint swig_types[928]
+#define SWIGTYPE_p_p_iODEHingeJoint swig_types[929]
+#define SWIGTYPE_p_p_iODEJointState swig_types[930]
+#define SWIGTYPE_p_p_iODESliderJoint swig_types[931]
+#define SWIGTYPE_p_p_iODEUniversalJoint swig_types[932]
+#define SWIGTYPE_p_p_iObject swig_types[933]
+#define SWIGTYPE_p_p_iObjectIterator swig_types[934]
+#define SWIGTYPE_p_p_iObjectModel swig_types[935]
+#define SWIGTYPE_p_p_iObjectModelListener swig_types[936]
+#define SWIGTYPE_p_p_iObjectNameChangeListener swig_types[937]
+#define SWIGTYPE_p_p_iObjectRegistry swig_types[938]
+#define SWIGTYPE_p_p_iObjectRegistryIterator swig_types[939]
+#define SWIGTYPE_p_p_iOffscreenCanvasCallback swig_types[940]
+#define SWIGTYPE_p_p_iParameterESM swig_types[941]
+#define SWIGTYPE_p_p_iParticleBuiltinEffectorFactory swig_types[942]
+#define SWIGTYPE_p_p_iParticleBuiltinEffectorForce swig_types[943]
+#define SWIGTYPE_p_p_iParticleBuiltinEffectorLinColor swig_types[944]
+#define SWIGTYPE_p_p_iParticleBuiltinEffectorVelocityField swig_types[945]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterBase swig_types[946]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterBox swig_types[947]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterCone swig_types[948]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterCylinder swig_types[949]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterFactory swig_types[950]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterSphere swig_types[951]
+#define SWIGTYPE_p_p_iParticleEffector swig_types[952]
+#define SWIGTYPE_p_p_iParticleEmitter swig_types[953]
+#define SWIGTYPE_p_p_iParticleSystem swig_types[954]
+#define SWIGTYPE_p_p_iParticleSystemBase swig_types[955]
+#define SWIGTYPE_p_p_iParticleSystemFactory swig_types[956]
+#define SWIGTYPE_p_p_iPath swig_types[957]
+#define SWIGTYPE_p_p_iPluginIterator swig_types[958]
+#define SWIGTYPE_p_p_iPluginManager swig_types[959]
+#define SWIGTYPE_p_p_iPolygonHandle swig_types[960]
+#define SWIGTYPE_p_p_iPolygonMesh swig_types[961]
+#define SWIGTYPE_p_p_iPortal swig_types[962]
+#define SWIGTYPE_p_p_iPortalCallback swig_types[963]
+#define SWIGTYPE_p_p_iPortalContainer swig_types[964]
+#define SWIGTYPE_p_p_iRegion swig_types[965]
+#define SWIGTYPE_p_p_iRegionList swig_types[966]
+#define SWIGTYPE_p_p_iRenderBuffer swig_types[967]
+#define SWIGTYPE_p_p_iRendererLightmap swig_types[968]
+#define SWIGTYPE_p_p_iReporter swig_types[969]
+#define SWIGTYPE_p_p_iReporterIterator swig_types[970]
+#define SWIGTYPE_p_p_iReporterListener swig_types[971]
+#define SWIGTYPE_p_p_iRigidBody swig_types[972]
+#define SWIGTYPE_p_p_iSCF swig_types[973]
+#define SWIGTYPE_p_p_iSaver swig_types[974]
+#define SWIGTYPE_p_p_iSceneNode swig_types[975]
+#define SWIGTYPE_p_p_iSceneNodeArray swig_types[976]
+#define SWIGTYPE_p_p_iScript swig_types[977]
+#define SWIGTYPE_p_p_iScriptObject swig_types[978]
+#define SWIGTYPE_p_p_iSector swig_types[979]
+#define SWIGTYPE_p_p_iSectorCallback swig_types[980]
+#define SWIGTYPE_p_p_iSectorIterator swig_types[981]
+#define SWIGTYPE_p_p_iSectorList swig_types[982]
+#define SWIGTYPE_p_p_iSectorMeshCallback swig_types[983]
+#define SWIGTYPE_p_p_iSequenceTimedOperation swig_types[984]
+#define SWIGTYPE_p_p_iSequenceTrigger swig_types[985]
+#define SWIGTYPE_p_p_iSequenceWrapper swig_types[986]
+#define SWIGTYPE_p_p_iShader swig_types[987]
+#define SWIGTYPE_p_p_iShaderCompiler swig_types[988]
+#define SWIGTYPE_p_p_iShaderManager swig_types[989]
+#define SWIGTYPE_p_p_iShaderPriorityList swig_types[990]
+#define SWIGTYPE_p_p_iShaderVarStack swig_types[991]
+#define SWIGTYPE_p_p_iShaderVariableAccessor swig_types[992]
+#define SWIGTYPE_p_p_iShaderVariableContext swig_types[993]
+#define SWIGTYPE_p_p_iSimpleFormerState swig_types[994]
+#define SWIGTYPE_p_p_iSkeleton swig_types[995]
+#define SWIGTYPE_p_p_iSkeletonAnimation swig_types[996]
+#define SWIGTYPE_p_p_iSkeletonAnimationCallback swig_types[997]
+#define SWIGTYPE_p_p_iSkeletonAnimationKeyFrame swig_types[998]
+#define SWIGTYPE_p_p_iSkeletonBone swig_types[999]
+#define SWIGTYPE_p_p_iSkeletonBoneFactory swig_types[1000]
+#define SWIGTYPE_p_p_iSkeletonBoneRagdollInfo swig_types[1001]
+#define SWIGTYPE_p_p_iSkeletonBoneUpdateCallback swig_types[1002]
+#define SWIGTYPE_p_p_iSkeletonFactory swig_types[1003]
+#define SWIGTYPE_p_p_iSkeletonGraveyard swig_types[1004]
+#define SWIGTYPE_p_p_iSkeletonSocket swig_types[1005]
+#define SWIGTYPE_p_p_iSkeletonSocketFactory swig_types[1006]
+#define SWIGTYPE_p_p_iSkeletonUpdateCallback swig_types[1007]
+#define SWIGTYPE_p_p_iSndSysData swig_types[1008]
+#define SWIGTYPE_p_p_iSndSysListener swig_types[1009]
+#define SWIGTYPE_p_p_iSndSysLoader swig_types[1010]
+#define SWIGTYPE_p_p_iSndSysManager swig_types[1011]
+#define SWIGTYPE_p_p_iSndSysRenderer swig_types[1012]
+#define SWIGTYPE_p_p_iSndSysRendererCallback swig_types[1013]
+#define SWIGTYPE_p_p_iSndSysRendererSoftware swig_types[1014]
+#define SWIGTYPE_p_p_iSndSysSoftwareDriver swig_types[1015]
+#define SWIGTYPE_p_p_iSndSysSoftwareFilter3D swig_types[1016]
+#define SWIGTYPE_p_p_iSndSysSoftwareOutputFilter swig_types[1017]
+#define SWIGTYPE_p_p_iSndSysSource swig_types[1018]
+#define SWIGTYPE_p_p_iSndSysSourceSoftware swig_types[1019]
+#define SWIGTYPE_p_p_iSndSysSourceSoftware3D swig_types[1020]
+#define SWIGTYPE_p_p_iSndSysStream swig_types[1021]
+#define SWIGTYPE_p_p_iSndSysStreamCallback swig_types[1022]
+#define SWIGTYPE_p_p_iSndSysWrapper swig_types[1023]
+#define SWIGTYPE_p_p_iSprite2DFactoryState swig_types[1024]
+#define SWIGTYPE_p_p_iSprite2DState swig_types[1025]
+#define SWIGTYPE_p_p_iSprite2DUVAnimation swig_types[1026]
+#define SWIGTYPE_p_p_iSprite2DUVAnimationFrame swig_types[1027]
+#define SWIGTYPE_p_p_iSprite3DFactoryState swig_types[1028]
+#define SWIGTYPE_p_p_iSprite3DState swig_types[1029]
+#define SWIGTYPE_p_p_iSpriteAction swig_types[1030]
+#define SWIGTYPE_p_p_iSpriteCal3DFactoryState swig_types[1031]
+#define SWIGTYPE_p_p_iSpriteCal3DSocket swig_types[1032]
+#define SWIGTYPE_p_p_iSpriteCal3DState swig_types[1033]
+#define SWIGTYPE_p_p_iSpriteFrame swig_types[1034]
+#define SWIGTYPE_p_p_iSpriteSocket swig_types[1035]
+#define SWIGTYPE_p_p_iStandardReporterListener swig_types[1036]
+#define SWIGTYPE_p_p_iString swig_types[1037]
+#define SWIGTYPE_p_p_iStringArray swig_types[1038]
+#define SWIGTYPE_p_p_iStringSet swig_types[1039]
+#define SWIGTYPE_p_p_iSuperLightmap swig_types[1040]
+#define SWIGTYPE_p_p_iTerraFormer swig_types[1041]
+#define SWIGTYPE_p_p_iTerraSampler swig_types[1042]
+#define SWIGTYPE_p_p_iTerrainFactoryState swig_types[1043]
+#define SWIGTYPE_p_p_iTerrainObjectState swig_types[1044]
+#define SWIGTYPE_p_p_iTextureCallback swig_types[1045]
+#define SWIGTYPE_p_p_iTextureHandle swig_types[1046]
+#define SWIGTYPE_p_p_iTextureList swig_types[1047]
+#define SWIGTYPE_p_p_iTextureManager swig_types[1048]
+#define SWIGTYPE_p_p_iTextureWrapper swig_types[1049]
+#define SWIGTYPE_p_p_iThingEnvironment swig_types[1050]
+#define SWIGTYPE_p_p_iThingFactoryState swig_types[1051]
+#define SWIGTYPE_p_p_iThingState swig_types[1052]
+#define SWIGTYPE_p_p_iVFS swig_types[1053]
+#define SWIGTYPE_p_p_iView swig_types[1054]
+#define SWIGTYPE_p_p_iVirtualClock swig_types[1055]
+#define SWIGTYPE_p_p_iVisibilityCuller swig_types[1056]
+#define SWIGTYPE_p_p_iVisibilityCullerListener swig_types[1057]
+#define SWIGTYPE_p_p_iVisibilityObject swig_types[1058]
+#define SWIGTYPE_p_p_iVisibilityObjectIterator swig_types[1059]
+#define SWIGTYPE_p_p_int swig_types[1060]
+#define SWIGTYPE_p_p_scfImplementation1T_csPyEventHandler_iEventHandler_t swig_types[1061]
+#define SWIGTYPE_p_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1062]
+#define SWIGTYPE_p_p_scfImplementation1TcsImageBase_iImage_t swig_types[1063]
+#define SWIGTYPE_p_p_scfImplementation1TcsObject_iObject_t swig_types[1064]
+#define SWIGTYPE_p_p_scfImplementation1TcsPath_iPath_t swig_types[1065]
+#define SWIGTYPE_p_p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t swig_types[1066]
+#define SWIGTYPE_p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t swig_types[1067]
+#define SWIGTYPE_p_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1068]
+#define SWIGTYPE_p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1069]
+#define SWIGTYPE_p_p_void swig_types[1070]
+#define SWIGTYPE_p_scfImplementation1T_csPyEventHandler_iEventHandler_t swig_types[1071]
+#define SWIGTYPE_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1072]
+#define SWIGTYPE_p_scfImplementation1TcsImageBase_iImage_t swig_types[1073]
+#define SWIGTYPE_p_scfImplementation1TcsObject_iObject_t swig_types[1074]
+#define SWIGTYPE_p_scfImplementation1TcsPath_iPath_t swig_types[1075]
+#define SWIGTYPE_p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t swig_types[1076]
+#define SWIGTYPE_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t swig_types[1077]
+#define SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1078]
+#define SWIGTYPE_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1079]
+#define SWIGTYPE_p_size_t swig_types[1080]
+#define SWIGTYPE_p_uint16_t swig_types[1081]
+#define SWIGTYPE_p_uint32_t swig_types[1082]
+#define SWIGTYPE_p_uint64_t swig_types[1083]
+#define SWIGTYPE_p_uint8_t swig_types[1084]
+#define SWIGTYPE_p_uint_least64_t swig_types[1085]
+#define SWIGTYPE_p_unsigned_char swig_types[1086]
+#define SWIGTYPE_p_unsigned_int swig_types[1087]
+#define SWIGTYPE_p_unsigned_long swig_types[1088]
+#define SWIGTYPE_p_utf32_char swig_types[1089]
+#define SWIGTYPE_p_void swig_types[1090]
+#define SWIGTYPE_p_wchar_t swig_types[1091]
+static swig_type_info *swig_types[1093];
+static swig_module_info swig_module = {swig_types, 1092, 0, 0, 0, 0};
 #define SWIG_TypeQuery(name) SWIG_TypeQueryModule(&swig_module, &swig_module, name)
 #define SWIG_MangledTypeQuery(name) SWIG_MangledTypeQueryModule(&swig_module, &swig_module, name)
 
@@ -4480,8 +4409,6 @@ SWIGINTERN PyObject *csShaderVariable_GetValue__SWIG_13(csShaderVariable *self){
 /*@SWIG@*/;
 		return obj;
 	}
-SWIGINTERN void delete_iAwsKey(iAwsKey *self){ if (self) self->DecRef(); }
-SWIGINTERN int iAwsKey_scfGetVersion(){ return scfInterfaceTraits<iAwsKey>::GetVersion(); }
 
 SWIGINTERN int
 SWIG_AsVal_unsigned_SS_int (PyObject * obj, unsigned int *val)
@@ -4498,9 +4425,6 @@ SWIG_AsVal_unsigned_SS_int (PyObject * obj, unsigned int *val)
   return res;
 }
 
-SWIGINTERN void delete_iAws(iAws *self){ if (self) self->DecRef(); }
-SWIGINTERN int iAws_scfGetVersion(){ return scfInterfaceTraits<iAws>::GetVersion(); }
-SWIGINTERN bool iAws_SetupCanvas__SWIG_3(iAws *self,iGraphics2D *g2d=0,iGraphics3D *g3d=0){ return self->SetupCanvas(0, g2d, g3d); }
 SWIGINTERN void delete_iDecalTemplate(iDecalTemplate *self){ if (self) self->DecRef(); }
 SWIGINTERN int iDecalTemplate_scfGetVersion(){ return scfInterfaceTraits<iDecalTemplate>::GetVersion(); }
 SWIGINTERN void delete_iDecalManager(iDecalManager *self){ if (self) self->DecRef(); }
@@ -56094,10629 +56018,6 @@ SWIGINTERN PyObject *csPluginRequestArray_swigregister(PyObject *SWIGUNUSEDPARM(
   PyObject *obj;
   if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
   SWIG_TypeNewClientData(SWIGTYPE_p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN int aws_debug_set(PyObject *) {
-  SWIG_Error(SWIG_AttributeError,"Variable aws_debug is read-only.");
-  return 1;
-}
-
-
-SWIGINTERN PyObject *aws_debug_get(void) {
-  PyObject *pyobj = 0;
-  
-  pyobj = SWIG_From_bool(static_cast< bool >(aws_debug));
-  return pyobj;
-}
-
-
-SWIGINTERN int AWSF_AlwaysEraseWindows_set(PyObject *) {
-  SWIG_Error(SWIG_AttributeError,"Variable AWSF_AlwaysEraseWindows is read-only.");
-  return 1;
-}
-
-
-SWIGINTERN PyObject *AWSF_AlwaysEraseWindows_get(void) {
-  PyObject *pyobj = 0;
-  
-  pyobj = SWIG_From_int(static_cast< int >(AWSF_AlwaysEraseWindows));
-  return pyobj;
-}
-
-
-SWIGINTERN int AWSF_AlwaysRedrawWindows_set(PyObject *) {
-  SWIG_Error(SWIG_AttributeError,"Variable AWSF_AlwaysRedrawWindows is read-only.");
-  return 1;
-}
-
-
-SWIGINTERN PyObject *AWSF_AlwaysRedrawWindows_get(void) {
-  PyObject *pyobj = 0;
-  
-  pyobj = SWIG_From_int(static_cast< int >(AWSF_AlwaysRedrawWindows));
-  return pyobj;
-}
-
-
-SWIGINTERN int AWSF_RaiseOnMouseOver_set(PyObject *) {
-  SWIG_Error(SWIG_AttributeError,"Variable AWSF_RaiseOnMouseOver is read-only.");
-  return 1;
-}
-
-
-SWIGINTERN PyObject *AWSF_RaiseOnMouseOver_get(void) {
-  PyObject *pyobj = 0;
-  
-  pyobj = SWIG_From_int(static_cast< int >(AWSF_RaiseOnMouseOver));
-  return pyobj;
-}
-
-
-SWIGINTERN int AWSF_KeyboardControl_set(PyObject *) {
-  SWIG_Error(SWIG_AttributeError,"Variable AWSF_KeyboardControl is read-only.");
-  return 1;
-}
-
-
-SWIGINTERN PyObject *AWSF_KeyboardControl_get(void) {
-  PyObject *pyobj = 0;
-  
-  pyobj = SWIG_From_int(static_cast< int >(AWSF_KeyboardControl));
-  return pyobj;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKey_Type(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKey *arg1 = (iAwsKey *) 0 ;
-  uint8 result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsKey_Type",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKey_Type" "', argument " "1"" of type '" "iAwsKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKey * >(argp1);
-  result = ((iAwsKey const *)arg1)->Type();
-  resultobj = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKey_Name(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKey *arg1 = (iAwsKey *) 0 ;
-  unsigned long result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsKey_Name",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKey_Name" "', argument " "1"" of type '" "iAwsKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKey * >(argp1);
-  result = (unsigned long)((iAwsKey const *)arg1)->Name();
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKey *arg1 = (iAwsKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsKey",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKey, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsKey" "', argument " "1"" of type '" "iAwsKey *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKey * >(argp1);
-  delete_iAwsKey(arg1);
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKey_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  int result;
-  
-  if (!PyArg_ParseTuple(args,(char *)":iAwsKey_scfGetVersion")) SWIG_fail;
-  result = (int)iAwsKey_scfGetVersion();
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsKey_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsKey, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsIntKey_Value(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsIntKey *arg1 = (iAwsIntKey *) 0 ;
-  int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsIntKey_Value",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsIntKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsIntKey_Value" "', argument " "1"" of type '" "iAwsIntKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsIntKey * >(argp1);
-  result = (int)((iAwsIntKey const *)arg1)->Value();
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsIntKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsIntKey *arg1 = (iAwsIntKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsIntKey",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsIntKey, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsIntKey" "', argument " "1"" of type '" "iAwsIntKey *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsIntKey * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsIntKey_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsIntKey, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsFloatKey_Value(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsFloatKey *arg1 = (iAwsFloatKey *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsFloatKey_Value",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsFloatKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsFloatKey_Value" "', argument " "1"" of type '" "iAwsFloatKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsFloatKey * >(argp1);
-  result = (float)((iAwsFloatKey const *)arg1)->Value();
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsFloatKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsFloatKey *arg1 = (iAwsFloatKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsFloatKey",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsFloatKey, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsFloatKey" "', argument " "1"" of type '" "iAwsFloatKey *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsFloatKey * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsFloatKey_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsFloatKey, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsStringKey_Value(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsStringKey *arg1 = (iAwsStringKey *) 0 ;
-  iString *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsStringKey_Value",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsStringKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsStringKey_Value" "', argument " "1"" of type '" "iAwsStringKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsStringKey * >(argp1);
-  result = (iString *)((iAwsStringKey const *)arg1)->Value();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iString, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsStringKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsStringKey *arg1 = (iAwsStringKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsStringKey",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsStringKey, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsStringKey" "', argument " "1"" of type '" "iAwsStringKey *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsStringKey * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsStringKey_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsStringKey, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsRectKey_Value(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsRectKey *arg1 = (iAwsRectKey *) 0 ;
-  csRect result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsRectKey_Value",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsRectKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsRectKey_Value" "', argument " "1"" of type '" "iAwsRectKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsRectKey * >(argp1);
-  result = ((iAwsRectKey const *)arg1)->Value();
-  resultobj = SWIG_NewPointerObj((new csRect(static_cast< const csRect& >(result))), SWIGTYPE_p_csRect, SWIG_POINTER_OWN |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsRectKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsRectKey *arg1 = (iAwsRectKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsRectKey",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsRectKey, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsRectKey" "', argument " "1"" of type '" "iAwsRectKey *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsRectKey * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsRectKey_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsRectKey, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsRGBKey_Value(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsRGBKey *arg1 = (iAwsRGBKey *) 0 ;
-  iAwsRGBKey::RGB *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsRGBKey_Value",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsRGBKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsRGBKey_Value" "', argument " "1"" of type '" "iAwsRGBKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsRGBKey * >(argp1);
-  {
-    iAwsRGBKey::RGB const &_result_ref = ((iAwsRGBKey const *)arg1)->Value();
-    result = (iAwsRGBKey::RGB *) &_result_ref;
-  }
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsRGBKey__RGB, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsRGBKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsRGBKey *arg1 = (iAwsRGBKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsRGBKey",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsRGBKey, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsRGBKey" "', argument " "1"" of type '" "iAwsRGBKey *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsRGBKey * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsRGBKey_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsRGBKey, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsPointKey_Value(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPointKey *arg1 = (iAwsPointKey *) 0 ;
-  csVector2 result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsPointKey_Value",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPointKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPointKey_Value" "', argument " "1"" of type '" "iAwsPointKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPointKey * >(argp1);
-  result = ((iAwsPointKey const *)arg1)->Value();
-  resultobj = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsPointKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPointKey *arg1 = (iAwsPointKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsPointKey",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPointKey, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsPointKey" "', argument " "1"" of type '" "iAwsPointKey *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPointKey * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsPointKey_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsPointKey, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsConnectionKey_Sink(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsConnectionKey *arg1 = (iAwsConnectionKey *) 0 ;
-  iAwsSink *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsConnectionKey_Sink",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsConnectionKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsConnectionKey_Sink" "', argument " "1"" of type '" "iAwsConnectionKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsConnectionKey * >(argp1);
-  result = (iAwsSink *)((iAwsConnectionKey const *)arg1)->Sink();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsSink, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsConnectionKey_Trigger(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsConnectionKey *arg1 = (iAwsConnectionKey *) 0 ;
-  unsigned long result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsConnectionKey_Trigger",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsConnectionKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsConnectionKey_Trigger" "', argument " "1"" of type '" "iAwsConnectionKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsConnectionKey * >(argp1);
-  result = (unsigned long)((iAwsConnectionKey const *)arg1)->Trigger();
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsConnectionKey_Signal(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsConnectionKey *arg1 = (iAwsConnectionKey *) 0 ;
-  unsigned long result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsConnectionKey_Signal",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsConnectionKey, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsConnectionKey_Signal" "', argument " "1"" of type '" "iAwsConnectionKey const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsConnectionKey * >(argp1);
-  result = (unsigned long)((iAwsConnectionKey const *)arg1)->Signal();
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsConnectionKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsConnectionKey *arg1 = (iAwsConnectionKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsConnectionKey",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsConnectionKey, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsConnectionKey" "', argument " "1"" of type '" "iAwsConnectionKey *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsConnectionKey * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsConnectionKey_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsConnectionKey, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Find__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  iString *arg2 = (iString *) 0 ;
-  iAwsKey *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyContainer_Find",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Find" "', argument " "1"" of type '" "iAwsKeyContainer const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iString, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyContainer_Find" "', argument " "2"" of type '" "iString *""'"); 
-  }
-  arg2 = reinterpret_cast< iString * >(argp2);
-  result = (iAwsKey *)((iAwsKeyContainer const *)arg1)->Find(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsKey, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Find__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsKey *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyContainer_Find",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Find" "', argument " "1"" of type '" "iAwsKeyContainer const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyContainer_Find" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iAwsKey *)((iAwsKeyContainer const *)arg1)->Find((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsKey, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Find__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  unsigned long arg2 ;
-  iAwsKey *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyContainer_Find",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Find" "', argument " "1"" of type '" "iAwsKeyContainer const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsKeyContainer_Find" "', argument " "2"" of type '" "unsigned long""'");
-  } 
-  arg2 = static_cast< unsigned long >(val2);
-  result = (iAwsKey *)((iAwsKeyContainer const *)arg1)->Find(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsKey, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Find(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[3];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 2); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsKeyContainer, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iString, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsKeyContainer_Find__SWIG_0(self, args);
-      }
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsKeyContainer, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      {
-        int res = SWIG_AsVal_unsigned_SS_long(argv[1], NULL);
-        _v = SWIG_CheckState(res);
-      }
-      if (_v) {
-        return _wrap_iAwsKeyContainer_Find__SWIG_2(self, args);
-      }
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsKeyContainer, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsKeyContainer_Find__SWIG_1(self, args);
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsKeyContainer_Find'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Children(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  csRefArray<iAwsKey > *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsKeyContainer_Children",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Children" "', argument " "1"" of type '" "iAwsKeyContainer const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  {
-    csRefArray<iAwsKey > const &_result_ref = ((iAwsKeyContainer const *)arg1)->Children();
-    result = (csRefArray<iAwsKey > *) &_result_ref;
-  }
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csRefArrayTiAwsKey_t, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Add(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  iAwsKey *arg2 = (iAwsKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyContainer_Add",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Add" "', argument " "1"" of type '" "iAwsKeyContainer *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsKey, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyContainer_Add" "', argument " "2"" of type '" "iAwsKey *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsKey * >(argp2);
-  (arg1)->Add(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_GetAt(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  int arg2 ;
-  iAwsKey *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyContainer_GetAt",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_GetAt" "', argument " "1"" of type '" "iAwsKeyContainer const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsKeyContainer_GetAt" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  result = (iAwsKey *)((iAwsKeyContainer const *)arg1)->GetAt(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsKey, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Length(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsKeyContainer_Length",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Length" "', argument " "1"" of type '" "iAwsKeyContainer const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  result = (int)((iAwsKeyContainer const *)arg1)->Length();
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Remove__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  iString *arg2 = (iString *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyContainer_Remove",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Remove" "', argument " "1"" of type '" "iAwsKeyContainer *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iString, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyContainer_Remove" "', argument " "2"" of type '" "iString *""'"); 
-  }
-  arg2 = reinterpret_cast< iString * >(argp2);
-  (arg1)->Remove(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Remove__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  char *arg2 = (char *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyContainer_Remove",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Remove" "', argument " "1"" of type '" "iAwsKeyContainer *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyContainer_Remove" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  (arg1)->Remove((char const *)arg2);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Remove__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  iAwsKey *arg2 = (iAwsKey *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyContainer_Remove",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Remove" "', argument " "1"" of type '" "iAwsKeyContainer *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsKey, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyContainer_Remove" "', argument " "2"" of type '" "iAwsKey *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsKey * >(argp2);
-  (arg1)->Remove(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Remove(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[3];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 2); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsKeyContainer, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iString, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsKeyContainer_Remove__SWIG_0(self, args);
-      }
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsKeyContainer, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iAwsKey, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsKeyContainer_Remove__SWIG_2(self, args);
-      }
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsKeyContainer, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsKeyContainer_Remove__SWIG_1(self, args);
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsKeyContainer_Remove'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_RemoveAll(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsKeyContainer_RemoveAll",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_RemoveAll" "', argument " "1"" of type '" "iAwsKeyContainer *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  (arg1)->RemoveAll();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyContainer_Consume(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  iAwsKeyContainer *arg2 = (iAwsKeyContainer *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyContainer_Consume",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyContainer_Consume" "', argument " "1"" of type '" "iAwsKeyContainer *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyContainer_Consume" "', argument " "2"" of type '" "iAwsKeyContainer *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsKeyContainer * >(argp2);
-  (arg1)->Consume(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsKeyContainer(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyContainer *arg1 = (iAwsKeyContainer *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsKeyContainer",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyContainer, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsKeyContainer" "', argument " "1"" of type '" "iAwsKeyContainer *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyContainer * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsKeyContainer_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsKeyContainer, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsComponentNode_ComponentTypeName(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponentNode *arg1 = (iAwsComponentNode *) 0 ;
-  iString *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponentNode_ComponentTypeName",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponentNode_ComponentTypeName" "', argument " "1"" of type '" "iAwsComponentNode const *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponentNode * >(argp1);
-  result = (iString *)((iAwsComponentNode const *)arg1)->ComponentTypeName();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iString, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsComponentNode(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponentNode *arg1 = (iAwsComponentNode *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsComponentNode",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponentNode, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsComponentNode" "', argument " "1"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponentNode * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsComponentNode_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsComponentNode, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAws_GetPrefMgr(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsPrefManager *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GetPrefMgr",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GetPrefMgr" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iAwsPrefManager *)(arg1)->GetPrefMgr();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GetSinkMgr(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsSinkManager *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GetSinkMgr",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GetSinkMgr" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iAwsSinkManager *)(arg1)->GetSinkMgr();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsSinkManager, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetPrefMgr(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsPrefManager *arg2 = (iAwsPrefManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_SetPrefMgr",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetPrefMgr" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_SetPrefMgr" "', argument " "2"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsPrefManager * >(argp2);
-  (arg1)->SetPrefMgr(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GetStringTable(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iStringSet *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GetStringTable",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GetStringTable" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iStringSet *)(arg1)->GetStringTable();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iStringSet, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_RegisterComponentFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponentFactory *arg2 = (iAwsComponentFactory *) 0 ;
-  char *arg3 = (char *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAws_RegisterComponentFactory",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_RegisterComponentFactory" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponentFactory, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_RegisterComponentFactory" "', argument " "2"" of type '" "iAwsComponentFactory *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponentFactory * >(argp2);
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAws_RegisterComponentFactory" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  (arg1)->RegisterComponentFactory(arg2,(char const *)arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_FindComponentFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsComponentFactory *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_FindComponentFactory",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_FindComponentFactory" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_FindComponentFactory" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iAwsComponentFactory *)(arg1)->FindComponentFactory((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponentFactory, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GetTopComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GetTopComponent",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GetTopComponent" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iAwsComponent *)(arg1)->GetTopComponent();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetTopComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_SetTopComponent",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetTopComponent" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_SetTopComponent" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->SetTopComponent(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GetFocusedComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GetFocusedComponent",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GetFocusedComponent" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iAwsComponent *)(arg1)->GetFocusedComponent();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetFocusedComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_SetFocusedComponent",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetFocusedComponent" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_SetFocusedComponent" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->SetFocusedComponent(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GetKeyboardFocusedComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GetKeyboardFocusedComponent",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GetKeyboardFocusedComponent" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iAwsComponent *)(arg1)->GetKeyboardFocusedComponent();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_ComponentAt(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAws_ComponentAt",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_ComponentAt" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_ComponentAt" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAws_ComponentAt" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  result = (iAwsComponent *)(arg1)->ComponentAt(arg2,arg3);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseInComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAws_MouseInComponent",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseInComponent" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_MouseInComponent" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAws_MouseInComponent" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  result = (bool)(arg1)->MouseInComponent(arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_Print__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iGraphics3D *arg2 = (iGraphics3D *) 0 ;
-  uint8 arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  void *argp3 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAws_Print",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_Print" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iGraphics3D, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_Print" "', argument " "2"" of type '" "iGraphics3D *""'"); 
-  }
-  arg2 = reinterpret_cast< iGraphics3D * >(argp2);
-  {
-    res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_uint8_t,  0  | 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAws_Print" "', argument " "3"" of type '" "uint8""'"); 
-    }  
-    if (!argp3) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAws_Print" "', argument " "3"" of type '" "uint8""'");
-    } else {
-      uint8 * temp = reinterpret_cast< uint8 * >(argp3);
-      arg3 = *temp;
-      if (SWIG_IsNewObj(res3)) delete temp;
-    }
-  }
-  (arg1)->Print(arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_Print__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iGraphics3D *arg2 = (iGraphics3D *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_Print",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_Print" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iGraphics3D, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_Print" "', argument " "2"" of type '" "iGraphics3D *""'"); 
-  }
-  arg2 = reinterpret_cast< iGraphics3D * >(argp2);
-  (arg1)->Print(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_Print(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[4];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iGraphics3D, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAws_Print__SWIG_1(self, args);
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iGraphics3D, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        int res = SWIG_ConvertPtr(argv[2], 0, SWIGTYPE_p_uint8_t, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAws_Print__SWIG_0(self, args);
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAws_Print'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_Redraw(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_Redraw",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_Redraw" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  (arg1)->Redraw();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_Mark(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csRect *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_Mark",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_Mark" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csRect,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_Mark" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAws_Mark" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  arg2 = reinterpret_cast< csRect * >(argp2);
-  (arg1)->Mark((csRect const &)*arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_Unmark(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csRect *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_Unmark",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_Unmark" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csRect,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_Unmark" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAws_Unmark" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  arg2 = reinterpret_cast< csRect * >(argp2);
-  (arg1)->Unmark((csRect const &)*arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_Erase(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csRect *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_Erase",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_Erase" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csRect,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_Erase" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAws_Erase" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  arg2 = reinterpret_cast< csRect * >(argp2);
-  (arg1)->Erase((csRect const &)*arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MaskEraser(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csRect *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_MaskEraser",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MaskEraser" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csRect,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_MaskEraser" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAws_MaskEraser" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  arg2 = reinterpret_cast< csRect * >(argp2);
-  (arg1)->MaskEraser((csRect const &)*arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_InvalidateUpdateStore(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_InvalidateUpdateStore",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_InvalidateUpdateStore" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  (arg1)->InvalidateUpdateStore();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_CaptureMouse(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_CaptureMouse",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_CaptureMouse" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_CaptureMouse" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->CaptureMouse(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_ReleaseMouse(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_ReleaseMouse",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_ReleaseMouse" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  (arg1)->ReleaseMouse();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetModal(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_SetModal",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetModal" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_SetModal" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->SetModal(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_UnSetModal(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_UnSetModal",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_UnSetModal" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  (arg1)->UnSetModal();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_HandleEvent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iEvent *arg2 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_HandleEvent",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_HandleEvent" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_iEvent,  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_HandleEvent" "', argument " "2"" of type '" "iEvent &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAws_HandleEvent" "', argument " "2"" of type '" "iEvent &""'"); 
-  }
-  arg2 = reinterpret_cast< iEvent * >(argp2);
-  result = (bool)(arg1)->HandleEvent(*arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetupCanvas__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsCanvas *arg2 = (iAwsCanvas *) 0 ;
-  iGraphics2D *arg3 = (iGraphics2D *) 0 ;
-  iGraphics3D *arg4 = (iGraphics3D *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAws_SetupCanvas",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetupCanvas" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsCanvas, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_SetupCanvas" "', argument " "2"" of type '" "iAwsCanvas *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsCanvas * >(argp2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iGraphics2D, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAws_SetupCanvas" "', argument " "3"" of type '" "iGraphics2D *""'"); 
-  }
-  arg3 = reinterpret_cast< iGraphics2D * >(argp3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4,SWIGTYPE_p_iGraphics3D, 0 |  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAws_SetupCanvas" "', argument " "4"" of type '" "iGraphics3D *""'"); 
-  }
-  arg4 = reinterpret_cast< iGraphics3D * >(argp4);
-  result = (bool)(arg1)->SetupCanvas(arg2,arg3,arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetupCanvas__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsCanvas *arg2 = (iAwsCanvas *) 0 ;
-  iGraphics2D *arg3 = (iGraphics2D *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAws_SetupCanvas",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetupCanvas" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsCanvas, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_SetupCanvas" "', argument " "2"" of type '" "iAwsCanvas *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsCanvas * >(argp2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iGraphics2D, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAws_SetupCanvas" "', argument " "3"" of type '" "iGraphics2D *""'"); 
-  }
-  arg3 = reinterpret_cast< iGraphics2D * >(argp3);
-  result = (bool)(arg1)->SetupCanvas(arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetupCanvas__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsCanvas *arg2 = (iAwsCanvas *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_SetupCanvas",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetupCanvas" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsCanvas, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_SetupCanvas" "', argument " "2"" of type '" "iAwsCanvas *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsCanvas * >(argp2);
-  result = (bool)(arg1)->SetupCanvas(arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GetCanvas(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsCanvas *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GetCanvas",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GetCanvas" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iAwsCanvas *)(arg1)->GetCanvas();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsCanvas, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_G2D(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iGraphics2D *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_G2D",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_G2D" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iGraphics2D *)(arg1)->G2D();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iGraphics2D, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_G3D(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iGraphics3D *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_G3D",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_G3D" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iGraphics3D *)(arg1)->G3D();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iGraphics3D, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_CreateWindowFrom(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_CreateWindowFrom",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_CreateWindowFrom" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_CreateWindowFrom" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iAwsComponent *)(arg1)->CreateWindowFrom((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_CreateEmbeddableComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_CreateEmbeddableComponent",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_CreateEmbeddableComponent" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_CreateEmbeddableComponent" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  result = (iAwsComponent *)(arg1)->CreateEmbeddableComponent(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_CreateParmList(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsParmList *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_CreateParmList",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_CreateParmList" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iAwsParmList *)(arg1)->CreateParmList();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsParmList, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_CreateTransition__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  unsigned int arg3 ;
-  csTicks arg4 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  unsigned int val3 ;
-  int ecode3 = 0 ;
-  unsigned int val4 ;
-  int ecode4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAws_CreateTransition",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_CreateTransition" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_CreateTransition" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  ecode3 = SWIG_AsVal_unsigned_SS_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAws_CreateTransition" "', argument " "3"" of type '" "unsigned int""'");
-  } 
-  arg3 = static_cast< unsigned int >(val3);
-  ecode4 = SWIG_AsVal_unsigned_SS_int(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAws_CreateTransition" "', argument " "4"" of type '" "csTicks""'");
-  } 
-  arg4 = static_cast< csTicks >(val4);
-  (arg1)->CreateTransition(arg2,arg3,arg4);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_CreateTransition__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  unsigned int arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  unsigned int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAws_CreateTransition",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_CreateTransition" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_CreateTransition" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  ecode3 = SWIG_AsVal_unsigned_SS_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAws_CreateTransition" "', argument " "3"" of type '" "unsigned int""'");
-  } 
-  arg3 = static_cast< unsigned int >(val3);
-  (arg1)->CreateTransition(arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_CreateTransition(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[5];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 4); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        {
-          int res = SWIG_AsVal_unsigned_SS_int(argv[2], NULL);
-          _v = SWIG_CheckState(res);
-        }
-        if (_v) {
-          return _wrap_iAws_CreateTransition__SWIG_1(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 4) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        {
-          int res = SWIG_AsVal_unsigned_SS_int(argv[2], NULL);
-          _v = SWIG_CheckState(res);
-        }
-        if (_v) {
-          {
-            int res = SWIG_AsVal_unsigned_SS_int(argv[3], NULL);
-            _v = SWIG_CheckState(res);
-          }
-          if (_v) {
-            return _wrap_iAws_CreateTransition__SWIG_0(self, args);
-          }
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAws_CreateTransition'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_CreateTransitionEx(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  unsigned int arg3 ;
-  csTicks arg4 ;
-  csRect *arg5 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  unsigned int val3 ;
-  int ecode3 = 0 ;
-  unsigned int val4 ;
-  int ecode4 = 0 ;
-  void *argp5 = 0 ;
-  int res5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOO:iAws_CreateTransitionEx",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_CreateTransitionEx" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_CreateTransitionEx" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  ecode3 = SWIG_AsVal_unsigned_SS_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAws_CreateTransitionEx" "', argument " "3"" of type '" "unsigned int""'");
-  } 
-  arg3 = static_cast< unsigned int >(val3);
-  ecode4 = SWIG_AsVal_unsigned_SS_int(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAws_CreateTransitionEx" "', argument " "4"" of type '" "csTicks""'");
-  } 
-  arg4 = static_cast< csTicks >(val4);
-  res5 = SWIG_ConvertPtr(obj4, &argp5, SWIGTYPE_p_csRect,  0 );
-  if (!SWIG_IsOK(res5)) {
-    SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iAws_CreateTransitionEx" "', argument " "5"" of type '" "csRect &""'"); 
-  }
-  if (!argp5) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAws_CreateTransitionEx" "', argument " "5"" of type '" "csRect &""'"); 
-  }
-  arg5 = reinterpret_cast< csRect * >(argp5);
-  (arg1)->CreateTransitionEx(arg2,arg3,arg4,*arg5);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetFlag(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  unsigned int arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_SetFlag",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetFlag" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_SetFlag" "', argument " "2"" of type '" "unsigned int""'");
-  } 
-  arg2 = static_cast< unsigned int >(val2);
-  (arg1)->SetFlag(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_ClearFlag(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  unsigned int arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_ClearFlag",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_ClearFlag" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_ClearFlag" "', argument " "2"" of type '" "unsigned int""'");
-  } 
-  arg2 = static_cast< unsigned int >(val2);
-  (arg1)->ClearFlag(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GetFlags(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  unsigned int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GetFlags",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GetFlags" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (unsigned int)(arg1)->GetFlags();
-  resultobj = SWIG_From_unsigned_SS_int(static_cast< unsigned int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GetObjectRegistry(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iObjectRegistry *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GetObjectRegistry",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GetObjectRegistry" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (iObjectRegistry *)(arg1)->GetObjectRegistry();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iObjectRegistry, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_AllWindowsHidden(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_AllWindowsHidden",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_AllWindowsHidden" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (bool)(arg1)->AllWindowsHidden();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_ComponentIsInTransition(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_ComponentIsInTransition",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_ComponentIsInTransition" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_ComponentIsInTransition" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  result = (bool)(arg1)->ComponentIsInTransition(arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_ComponentDestroyed(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_ComponentDestroyed",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_ComponentDestroyed" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_ComponentDestroyed" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->ComponentDestroyed(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_DeleteMarkedComponents(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_DeleteMarkedComponents",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_DeleteMarkedComponents" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  (arg1)->DeleteMarkedComponents();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MarkToDeleteRecursively(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_MarkToDeleteRecursively",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MarkToDeleteRecursively" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_MarkToDeleteRecursively" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->MarkToDeleteRecursively(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_PreProcess_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_PreProcess_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_PreProcess_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_PreProcess_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->PreProcess = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_PreProcess_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_PreProcess_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_PreProcess_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->PreProcess);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseDown_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_MouseDown_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseDown_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_MouseDown_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->MouseDown = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseDown_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_MouseDown_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseDown_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->MouseDown);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseUp_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_MouseUp_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseUp_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_MouseUp_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->MouseUp = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseUp_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_MouseUp_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseUp_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->MouseUp);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseClick_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_MouseClick_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseClick_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_MouseClick_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->MouseClick = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseClick_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_MouseClick_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseClick_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->MouseClick);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseMove_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_MouseMove_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseMove_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_MouseMove_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->MouseMove = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseMove_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_MouseMove_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseMove_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->MouseMove);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_KeyboardDown_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_KeyboardDown_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_KeyboardDown_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_KeyboardDown_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->KeyboardDown = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_KeyboardDown_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_KeyboardDown_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_KeyboardDown_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->KeyboardDown);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_KeyboardUp_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_KeyboardUp_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_KeyboardUp_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_KeyboardUp_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->KeyboardUp = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_KeyboardUp_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_KeyboardUp_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_KeyboardUp_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->KeyboardUp);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseEnter_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_MouseEnter_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseEnter_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_MouseEnter_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->MouseEnter = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseEnter_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_MouseEnter_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseEnter_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->MouseEnter);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseExit_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_MouseExit_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseExit_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_MouseExit_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->MouseExit = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_MouseExit_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_MouseExit_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_MouseExit_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->MouseExit);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_LoseFocus_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_LoseFocus_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_LoseFocus_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_LoseFocus_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->LoseFocus = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_LoseFocus_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_LoseFocus_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_LoseFocus_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->LoseFocus);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GainFocus_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_GainFocus_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GainFocus_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_GainFocus_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->GainFocus = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GainFocus_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GainFocus_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GainFocus_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->GainFocus);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GroupOff_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_GroupOff_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GroupOff_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_GroupOff_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->GroupOff = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_GroupOff_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_GroupOff_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_GroupOff_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->GroupOff);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_FrameStart_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_FrameStart_set",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_FrameStart_set" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAws_FrameStart_set" "', argument " "2"" of type '" "csEventID""'");
-  } 
-  arg2 = static_cast< csEventID >(val2);
-  if (arg1) (arg1)->FrameStart = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_FrameStart_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  csEventID result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_FrameStart_get",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_FrameStart_get" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (csEventID) ((arg1)->FrameStart);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAws(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAws",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAws" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  delete_iAws(arg1);
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  int result;
-  
-  if (!PyArg_ParseTuple(args,(char *)":iAws_scfGetVersion")) SWIG_fail;
-  result = (int)iAws_scfGetVersion();
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetupCanvas__SWIG_3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iGraphics2D *arg2 = (iGraphics2D *) 0 ;
-  iGraphics3D *arg3 = (iGraphics3D *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAws_SetupCanvas",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetupCanvas" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iGraphics2D, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_SetupCanvas" "', argument " "2"" of type '" "iGraphics2D *""'"); 
-  }
-  arg2 = reinterpret_cast< iGraphics2D * >(argp2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iGraphics3D, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAws_SetupCanvas" "', argument " "3"" of type '" "iGraphics3D *""'"); 
-  }
-  arg3 = reinterpret_cast< iGraphics3D * >(argp3);
-  result = (bool)iAws_SetupCanvas__SWIG_3(arg1,arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetupCanvas__SWIG_4(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  iGraphics2D *arg2 = (iGraphics2D *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAws_SetupCanvas",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetupCanvas" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iGraphics2D, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAws_SetupCanvas" "', argument " "2"" of type '" "iGraphics2D *""'"); 
-  }
-  arg2 = reinterpret_cast< iGraphics2D * >(argp2);
-  result = (bool)iAws_SetupCanvas__SWIG_3(arg1,arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetupCanvas__SWIG_5(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAws *arg1 = (iAws *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAws_SetupCanvas",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAws_SetupCanvas" "', argument " "1"" of type '" "iAws *""'"); 
-  }
-  arg1 = reinterpret_cast< iAws * >(argp1);
-  result = (bool)iAws_SetupCanvas__SWIG_3(arg1);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAws_SetupCanvas(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[5];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 4); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 1) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      return _wrap_iAws_SetupCanvas__SWIG_5(self, args);
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iGraphics2D, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAws_SetupCanvas__SWIG_4(self, args);
-      }
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iAwsCanvas, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAws_SetupCanvas__SWIG_2(self, args);
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iAwsCanvas, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iGraphics2D, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAws_SetupCanvas__SWIG_1(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iGraphics2D, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iGraphics3D, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAws_SetupCanvas__SWIG_3(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 4) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAws, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iAwsCanvas, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iGraphics2D, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          void *vptr = 0;
-          int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_iGraphics3D, 0);
-          _v = SWIG_CheckState(res);
-          if (_v) {
-            return _wrap_iAws_SetupCanvas__SWIG_0(self, args);
-          }
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAws_SetupCanvas'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAws_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAws, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_Setup(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iObjectRegistry *arg2 = (iObjectRegistry *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_Setup",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_Setup" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_Setup" "', argument " "2"" of type '" "iObjectRegistry *""'"); 
-  }
-  arg2 = reinterpret_cast< iObjectRegistry * >(argp2);
-  result = (bool)(arg1)->Setup(arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_Load(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_Load",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_Load" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_Load" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (bool)(arg1)->Load((char const *)arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_NameToId(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  unsigned long result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_NameToId",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_NameToId" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_NameToId" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (unsigned long)(arg1)->NameToId((char const *)arg2);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_SelectDefaultSkin(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_SelectDefaultSkin",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_SelectDefaultSkin" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_SelectDefaultSkin" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (bool)(arg1)->SelectDefaultSkin((char const *)arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupIntKey__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  int *arg3 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int temp3 ;
-  int res3 = SWIG_TMPOBJ ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  arg3 = &temp3;
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_LookupIntKey",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupIntKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_LookupIntKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (bool)(arg1)->LookupIntKey((char const *)arg2,*arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (SWIG_IsTmpObj(res3)) {
-    resultobj = SWIG_Python_AppendOutput(resultobj, SWIG_From_int((*arg3)));
-  } else {
-    int new_flags = SWIG_IsNewObj(res3) ? (SWIG_POINTER_OWN |  0 ) :  0 ;
-    resultobj = SWIG_Python_AppendOutput(resultobj, SWIG_NewPointerObj((void*)(arg3), SWIGTYPE_p_int, new_flags));
-  }
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupIntKey__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  unsigned long arg2 ;
-  int *arg3 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  int temp3 ;
-  int res3 = SWIG_TMPOBJ ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  arg3 = &temp3;
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_LookupIntKey",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupIntKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsPrefManager_LookupIntKey" "', argument " "2"" of type '" "unsigned long""'");
-  } 
-  arg2 = static_cast< unsigned long >(val2);
-  result = (bool)(arg1)->LookupIntKey(arg2,*arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (SWIG_IsTmpObj(res3)) {
-    resultobj = SWIG_Python_AppendOutput(resultobj, SWIG_From_int((*arg3)));
-  } else {
-    int new_flags = SWIG_IsNewObj(res3) ? (SWIG_POINTER_OWN |  0 ) :  0 ;
-    resultobj = SWIG_Python_AppendOutput(resultobj, SWIG_NewPointerObj((void*)(arg3), SWIGTYPE_p_int, new_flags));
-  }
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupIntKey(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[3];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 2); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      {
-        int res = SWIG_AsVal_unsigned_SS_long(argv[1], NULL);
-        _v = SWIG_CheckState(res);
-      }
-      if (_v) {
-        return _wrap_iAwsPrefManager_LookupIntKey__SWIG_1(self, args);
-      }
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsPrefManager_LookupIntKey__SWIG_0(self, args);
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsPrefManager_LookupIntKey'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupStringKey__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iString **arg3 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_LookupStringKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupStringKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_LookupStringKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_p_iString,  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_LookupStringKey" "', argument " "3"" of type '" "iString *&""'"); 
-  }
-  if (!argp3) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupStringKey" "', argument " "3"" of type '" "iString *&""'"); 
-  }
-  arg3 = reinterpret_cast< iString ** >(argp3);
-  result = (bool)(arg1)->LookupStringKey((char const *)arg2,*arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupStringKey__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  unsigned long arg2 ;
-  iString **arg3 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_LookupStringKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupStringKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsPrefManager_LookupStringKey" "', argument " "2"" of type '" "unsigned long""'");
-  } 
-  arg2 = static_cast< unsigned long >(val2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_p_iString,  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_LookupStringKey" "', argument " "3"" of type '" "iString *&""'"); 
-  }
-  if (!argp3) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupStringKey" "', argument " "3"" of type '" "iString *&""'"); 
-  }
-  arg3 = reinterpret_cast< iString ** >(argp3);
-  result = (bool)(arg1)->LookupStringKey(arg2,*arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupStringKey(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[4];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      {
-        int res = SWIG_AsVal_unsigned_SS_long(argv[1], NULL);
-        _v = SWIG_CheckState(res);
-      }
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_p_iString, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsPrefManager_LookupStringKey__SWIG_1(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_p_iString, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsPrefManager_LookupStringKey__SWIG_0(self, args);
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsPrefManager_LookupStringKey'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupRectKey__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  csRect *arg3 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_LookupRectKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupRectKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_LookupRectKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csRect,  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_LookupRectKey" "', argument " "3"" of type '" "csRect &""'"); 
-  }
-  if (!argp3) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupRectKey" "', argument " "3"" of type '" "csRect &""'"); 
-  }
-  arg3 = reinterpret_cast< csRect * >(argp3);
-  result = (bool)(arg1)->LookupRectKey((char const *)arg2,*arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupRectKey__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  unsigned long arg2 ;
-  csRect *arg3 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_LookupRectKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupRectKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsPrefManager_LookupRectKey" "', argument " "2"" of type '" "unsigned long""'");
-  } 
-  arg2 = static_cast< unsigned long >(val2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csRect,  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_LookupRectKey" "', argument " "3"" of type '" "csRect &""'"); 
-  }
-  if (!argp3) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupRectKey" "', argument " "3"" of type '" "csRect &""'"); 
-  }
-  arg3 = reinterpret_cast< csRect * >(argp3);
-  result = (bool)(arg1)->LookupRectKey(arg2,*arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupRectKey(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[4];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      {
-        int res = SWIG_AsVal_unsigned_SS_long(argv[1], NULL);
-        _v = SWIG_CheckState(res);
-      }
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csRect, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsPrefManager_LookupRectKey__SWIG_1(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csRect, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsPrefManager_LookupRectKey__SWIG_0(self, args);
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsPrefManager_LookupRectKey'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupRGBKey__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  unsigned char *arg3 = 0 ;
-  unsigned char *arg4 = 0 ;
-  unsigned char *arg5 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  void *argp5 = 0 ;
-  int res5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOO:iAwsPrefManager_LookupRGBKey",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_unsigned_char,  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "3"" of type '" "unsigned char &""'"); 
-  }
-  if (!argp3) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "3"" of type '" "unsigned char &""'"); 
-  }
-  arg3 = reinterpret_cast< unsigned char * >(argp3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4, SWIGTYPE_p_unsigned_char,  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "4"" of type '" "unsigned char &""'"); 
-  }
-  if (!argp4) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "4"" of type '" "unsigned char &""'"); 
-  }
-  arg4 = reinterpret_cast< unsigned char * >(argp4);
-  res5 = SWIG_ConvertPtr(obj4, &argp5, SWIGTYPE_p_unsigned_char,  0 );
-  if (!SWIG_IsOK(res5)) {
-    SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "5"" of type '" "unsigned char &""'"); 
-  }
-  if (!argp5) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "5"" of type '" "unsigned char &""'"); 
-  }
-  arg5 = reinterpret_cast< unsigned char * >(argp5);
-  result = (bool)(arg1)->LookupRGBKey((char const *)arg2,*arg3,*arg4,*arg5);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupRGBKey__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  unsigned long arg2 ;
-  unsigned char *arg3 = 0 ;
-  unsigned char *arg4 = 0 ;
-  unsigned char *arg5 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  void *argp5 = 0 ;
-  int res5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOO:iAwsPrefManager_LookupRGBKey",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "2"" of type '" "unsigned long""'");
-  } 
-  arg2 = static_cast< unsigned long >(val2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_unsigned_char,  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "3"" of type '" "unsigned char &""'"); 
-  }
-  if (!argp3) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "3"" of type '" "unsigned char &""'"); 
-  }
-  arg3 = reinterpret_cast< unsigned char * >(argp3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4, SWIGTYPE_p_unsigned_char,  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "4"" of type '" "unsigned char &""'"); 
-  }
-  if (!argp4) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "4"" of type '" "unsigned char &""'"); 
-  }
-  arg4 = reinterpret_cast< unsigned char * >(argp4);
-  res5 = SWIG_ConvertPtr(obj4, &argp5, SWIGTYPE_p_unsigned_char,  0 );
-  if (!SWIG_IsOK(res5)) {
-    SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "5"" of type '" "unsigned char &""'"); 
-  }
-  if (!argp5) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupRGBKey" "', argument " "5"" of type '" "unsigned char &""'"); 
-  }
-  arg5 = reinterpret_cast< unsigned char * >(argp5);
-  result = (bool)(arg1)->LookupRGBKey(arg2,*arg3,*arg4,*arg5);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupRGBKey(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[6];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 5); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 5) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      {
-        int res = SWIG_AsVal_unsigned_SS_long(argv[1], NULL);
-        _v = SWIG_CheckState(res);
-      }
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_unsigned_char, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          void *vptr = 0;
-          int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_unsigned_char, 0);
-          _v = SWIG_CheckState(res);
-          if (_v) {
-            void *vptr = 0;
-            int res = SWIG_ConvertPtr(argv[4], &vptr, SWIGTYPE_p_unsigned_char, 0);
-            _v = SWIG_CheckState(res);
-            if (_v) {
-              return _wrap_iAwsPrefManager_LookupRGBKey__SWIG_1(self, args);
-            }
-          }
-        }
-      }
-    }
-  }
-  if (argc == 5) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_unsigned_char, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          void *vptr = 0;
-          int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_unsigned_char, 0);
-          _v = SWIG_CheckState(res);
-          if (_v) {
-            void *vptr = 0;
-            int res = SWIG_ConvertPtr(argv[4], &vptr, SWIGTYPE_p_unsigned_char, 0);
-            _v = SWIG_CheckState(res);
-            if (_v) {
-              return _wrap_iAwsPrefManager_LookupRGBKey__SWIG_0(self, args);
-            }
-          }
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsPrefManager_LookupRGBKey'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupPointKey__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  csVector2 *arg3 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_LookupPointKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupPointKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_LookupPointKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csVector2,  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_LookupPointKey" "', argument " "3"" of type '" "csVector2 &""'"); 
-  }
-  if (!argp3) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupPointKey" "', argument " "3"" of type '" "csVector2 &""'"); 
-  }
-  arg3 = reinterpret_cast< csVector2 * >(argp3);
-  result = (bool)(arg1)->LookupPointKey((char const *)arg2,*arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupPointKey__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  unsigned long arg2 ;
-  csVector2 *arg3 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_LookupPointKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_LookupPointKey" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsPrefManager_LookupPointKey" "', argument " "2"" of type '" "unsigned long""'");
-  } 
-  arg2 = static_cast< unsigned long >(val2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csVector2,  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_LookupPointKey" "', argument " "3"" of type '" "csVector2 &""'"); 
-  }
-  if (!argp3) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_LookupPointKey" "', argument " "3"" of type '" "csVector2 &""'"); 
-  }
-  arg3 = reinterpret_cast< csVector2 * >(argp3);
-  result = (bool)(arg1)->LookupPointKey(arg2,*arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_LookupPointKey(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[4];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      {
-        int res = SWIG_AsVal_unsigned_SS_long(argv[1], NULL);
-        _v = SWIG_CheckState(res);
-      }
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csVector2, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsPrefManager_LookupPointKey__SWIG_1(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csVector2, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsPrefManager_LookupPointKey__SWIG_0(self, args);
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsPrefManager_LookupPointKey'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetInt(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iAwsComponentNode *arg2 = (iAwsComponentNode *) 0 ;
-  char *arg3 = (char *) 0 ;
-  int *arg4 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  int temp4 ;
-  int res4 = SWIG_TMPOBJ ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  arg4 = &temp4;
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_GetInt",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetInt" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetInt" "', argument " "2"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponentNode * >(argp2);
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_GetInt" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  result = (bool)(arg1)->GetInt(arg2,(char const *)arg3,*arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (SWIG_IsTmpObj(res4)) {
-    resultobj = SWIG_Python_AppendOutput(resultobj, SWIG_From_int((*arg4)));
-  } else {
-    int new_flags = SWIG_IsNewObj(res4) ? (SWIG_POINTER_OWN |  0 ) :  0 ;
-    resultobj = SWIG_Python_AppendOutput(resultobj, SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_int, new_flags));
-  }
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetFloat(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iAwsComponentNode *arg2 = (iAwsComponentNode *) 0 ;
-  char *arg3 = (char *) 0 ;
-  float *arg4 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsPrefManager_GetFloat",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetFloat" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetFloat" "', argument " "2"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponentNode * >(argp2);
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_GetFloat" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  res4 = SWIG_ConvertPtr(obj3, &argp4, SWIGTYPE_p_float,  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAwsPrefManager_GetFloat" "', argument " "4"" of type '" "float &""'"); 
-  }
-  if (!argp4) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_GetFloat" "', argument " "4"" of type '" "float &""'"); 
-  }
-  arg4 = reinterpret_cast< float * >(argp4);
-  result = (bool)(arg1)->GetFloat(arg2,(char const *)arg3,*arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetRect(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iAwsComponentNode *arg2 = (iAwsComponentNode *) 0 ;
-  char *arg3 = (char *) 0 ;
-  csRect *arg4 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsPrefManager_GetRect",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetRect" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetRect" "', argument " "2"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponentNode * >(argp2);
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_GetRect" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  res4 = SWIG_ConvertPtr(obj3, &argp4, SWIGTYPE_p_csRect,  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAwsPrefManager_GetRect" "', argument " "4"" of type '" "csRect &""'"); 
-  }
-  if (!argp4) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_GetRect" "', argument " "4"" of type '" "csRect &""'"); 
-  }
-  arg4 = reinterpret_cast< csRect * >(argp4);
-  result = (bool)(arg1)->GetRect(arg2,(char const *)arg3,*arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetString(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iAwsComponentNode *arg2 = (iAwsComponentNode *) 0 ;
-  char *arg3 = (char *) 0 ;
-  iString *arg4 = (iString *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsPrefManager_GetString",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetString" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetString" "', argument " "2"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponentNode * >(argp2);
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_GetString" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  res4 = SWIG_ConvertPtr(obj3, &argp4,SWIGTYPE_p_iString, 0 |  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAwsPrefManager_GetString" "', argument " "4"" of type '" "iString *""'"); 
-  }
-  arg4 = reinterpret_cast< iString * >(argp4);
-  result = (bool)(arg1)->GetString(arg2,(char const *)arg3,arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetRGB(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iAwsComponentNode *arg2 = (iAwsComponentNode *) 0 ;
-  char *arg3 = (char *) 0 ;
-  unsigned char *arg4 = 0 ;
-  unsigned char *arg5 = 0 ;
-  unsigned char *arg6 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  void *argp5 = 0 ;
-  int res5 = 0 ;
-  void *argp6 = 0 ;
-  int res6 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  PyObject * obj5 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOOO:iAwsPrefManager_GetRGB",&obj0,&obj1,&obj2,&obj3,&obj4,&obj5)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetRGB" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetRGB" "', argument " "2"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponentNode * >(argp2);
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_GetRGB" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  res4 = SWIG_ConvertPtr(obj3, &argp4, SWIGTYPE_p_unsigned_char,  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAwsPrefManager_GetRGB" "', argument " "4"" of type '" "unsigned char &""'"); 
-  }
-  if (!argp4) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_GetRGB" "', argument " "4"" of type '" "unsigned char &""'"); 
-  }
-  arg4 = reinterpret_cast< unsigned char * >(argp4);
-  res5 = SWIG_ConvertPtr(obj4, &argp5, SWIGTYPE_p_unsigned_char,  0 );
-  if (!SWIG_IsOK(res5)) {
-    SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iAwsPrefManager_GetRGB" "', argument " "5"" of type '" "unsigned char &""'"); 
-  }
-  if (!argp5) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_GetRGB" "', argument " "5"" of type '" "unsigned char &""'"); 
-  }
-  arg5 = reinterpret_cast< unsigned char * >(argp5);
-  res6 = SWIG_ConvertPtr(obj5, &argp6, SWIGTYPE_p_unsigned_char,  0 );
-  if (!SWIG_IsOK(res6)) {
-    SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iAwsPrefManager_GetRGB" "', argument " "6"" of type '" "unsigned char &""'"); 
-  }
-  if (!argp6) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsPrefManager_GetRGB" "', argument " "6"" of type '" "unsigned char &""'"); 
-  }
-  arg6 = reinterpret_cast< unsigned char * >(argp6);
-  result = (bool)(arg1)->GetRGB(arg2,(char const *)arg3,*arg4,*arg5,*arg6);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_FindWindowDef(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsComponentNode *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_FindWindowDef",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_FindWindowDef" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_FindWindowDef" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iAwsComponentNode *)(arg1)->FindWindowDef((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_FindSkinDef(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsKeyContainer *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_FindSkinDef",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_FindSkinDef" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_FindSkinDef" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iAwsKeyContainer *)(arg1)->FindSkinDef((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsKeyContainer, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_RemoveWindowDef(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_RemoveWindowDef",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_RemoveWindowDef" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_RemoveWindowDef" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (bool)(arg1)->RemoveWindowDef((char const *)arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_RemoveAllWindowDefs(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsPrefManager_RemoveAllWindowDefs",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_RemoveAllWindowDefs" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  (arg1)->RemoveAllWindowDefs();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_RemoveSkinDef(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_RemoveSkinDef",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_RemoveSkinDef" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_RemoveSkinDef" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (bool)(arg1)->RemoveSkinDef((char const *)arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_RemoveAllSkinDefs(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsPrefManager_RemoveAllSkinDefs",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_RemoveAllSkinDefs" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  (arg1)->RemoveAllSkinDefs();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_SetColor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_SetColor",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_SetColor" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsPrefManager_SetColor" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsPrefManager_SetColor" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  (arg1)->SetColor(arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetColor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  int arg2 ;
-  int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_GetColor",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetColor" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsPrefManager_GetColor" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  result = (int)(arg1)->GetColor(arg2);
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_FindColor(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  unsigned char arg2 ;
-  unsigned char arg3 ;
-  unsigned char arg4 ;
-  int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned char val2 ;
-  int ecode2 = 0 ;
-  unsigned char val3 ;
-  int ecode3 = 0 ;
-  unsigned char val4 ;
-  int ecode4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsPrefManager_FindColor",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_FindColor" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_char(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsPrefManager_FindColor" "', argument " "2"" of type '" "unsigned char""'");
-  } 
-  arg2 = static_cast< unsigned char >(val2);
-  ecode3 = SWIG_AsVal_unsigned_SS_char(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsPrefManager_FindColor" "', argument " "3"" of type '" "unsigned char""'");
-  } 
-  arg3 = static_cast< unsigned char >(val3);
-  ecode4 = SWIG_AsVal_unsigned_SS_char(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsPrefManager_FindColor" "', argument " "4"" of type '" "unsigned char""'");
-  } 
-  arg4 = static_cast< unsigned char >(val4);
-  result = (int)(arg1)->FindColor(arg2,arg3,arg4);
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetDefaultFont(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iFont *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsPrefManager_GetDefaultFont",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetDefaultFont" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  result = (iFont *)(arg1)->GetDefaultFont();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iFont, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetFont(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iFont *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_GetFont",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetFont" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetFont" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iFont *)(arg1)->GetFont((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iFont, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetTexture__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  char *arg3 = (char *) 0 ;
-  iTextureHandle *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_GetTexture",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetTexture" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetTexture" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_GetTexture" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  result = (iTextureHandle *)(arg1)->GetTexture((char const *)arg2,(char const *)arg3);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTextureHandle, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetTexture__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iTextureHandle *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_GetTexture",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetTexture" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetTexture" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iTextureHandle *)(arg1)->GetTexture((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTextureHandle, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetTexture__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  char *arg3 = (char *) 0 ;
-  unsigned char arg4 ;
-  unsigned char arg5 ;
-  unsigned char arg6 ;
-  iTextureHandle *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  unsigned char val4 ;
-  int ecode4 = 0 ;
-  unsigned char val5 ;
-  int ecode5 = 0 ;
-  unsigned char val6 ;
-  int ecode6 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  PyObject * obj5 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOOO:iAwsPrefManager_GetTexture",&obj0,&obj1,&obj2,&obj3,&obj4,&obj5)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetTexture" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetTexture" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsPrefManager_GetTexture" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  ecode4 = SWIG_AsVal_unsigned_SS_char(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsPrefManager_GetTexture" "', argument " "4"" of type '" "unsigned char""'");
-  } 
-  arg4 = static_cast< unsigned char >(val4);
-  ecode5 = SWIG_AsVal_unsigned_SS_char(obj4, &val5);
-  if (!SWIG_IsOK(ecode5)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iAwsPrefManager_GetTexture" "', argument " "5"" of type '" "unsigned char""'");
-  } 
-  arg5 = static_cast< unsigned char >(val5);
-  ecode6 = SWIG_AsVal_unsigned_SS_char(obj5, &val6);
-  if (!SWIG_IsOK(ecode6)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iAwsPrefManager_GetTexture" "', argument " "6"" of type '" "unsigned char""'");
-  } 
-  arg6 = static_cast< unsigned char >(val6);
-  result = (iTextureHandle *)(arg1)->GetTexture((char const *)arg2,(char const *)arg3,arg4,arg5,arg6);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTextureHandle, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetTexture(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[7];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 6); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsPrefManager_GetTexture__SWIG_1(self, args);
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        int res = SWIG_AsCharPtrAndSize(argv[2], 0, NULL, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsPrefManager_GetTexture__SWIG_0(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 6) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsPrefManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        int res = SWIG_AsCharPtrAndSize(argv[2], 0, NULL, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          {
-            int res = SWIG_AsVal_unsigned_SS_char(argv[3], NULL);
-            _v = SWIG_CheckState(res);
-          }
-          if (_v) {
-            {
-              int res = SWIG_AsVal_unsigned_SS_char(argv[4], NULL);
-              _v = SWIG_CheckState(res);
-            }
-            if (_v) {
-              {
-                int res = SWIG_AsVal_unsigned_SS_char(argv[5], NULL);
-                _v = SWIG_CheckState(res);
-              }
-              if (_v) {
-                return _wrap_iAwsPrefManager_GetTexture__SWIG_2(self, args);
-              }
-            }
-          }
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsPrefManager_GetTexture'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_SetTextureManager(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iTextureManager *arg2 = (iTextureManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_SetTextureManager",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_SetTextureManager" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iTextureManager, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_SetTextureManager" "', argument " "2"" of type '" "iTextureManager *""'"); 
-  }
-  arg2 = reinterpret_cast< iTextureManager * >(argp2);
-  (arg1)->SetTextureManager(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_SetFontServer(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iFontServer *arg2 = (iFontServer *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_SetFontServer",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_SetFontServer" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iFontServer, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_SetFontServer" "', argument " "2"" of type '" "iFontServer *""'"); 
-  }
-  arg2 = reinterpret_cast< iFontServer * >(argp2);
-  (arg1)->SetFontServer(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_SetDefaultFont(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iFont *arg2 = (iFont *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_SetDefaultFont",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_SetDefaultFont" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iFont, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_SetDefaultFont" "', argument " "2"" of type '" "iFont *""'"); 
-  }
-  arg2 = reinterpret_cast< iFont * >(argp2);
-  (arg1)->SetDefaultFont(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_SetWindowMgr(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iAws *arg2 = (iAws *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_SetWindowMgr",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_SetWindowMgr" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_SetWindowMgr" "', argument " "2"" of type '" "iAws *""'"); 
-  }
-  arg2 = reinterpret_cast< iAws * >(argp2);
-  (arg1)->SetWindowMgr(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_SetupPalette(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsPrefManager_SetupPalette",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_SetupPalette" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  (arg1)->SetupPalette();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_RegisterConstant(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  int arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsPrefManager_RegisterConstant",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_RegisterConstant" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_RegisterConstant" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsPrefManager_RegisterConstant" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  (arg1)->RegisterConstant((char const *)arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_ConstantExists(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_ConstantExists",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_ConstantExists" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_ConstantExists" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (bool)(arg1)->ConstantExists((char const *)arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetConstantValue(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_GetConstantValue",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetConstantValue" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_GetConstantValue" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (int)(arg1)->GetConstantValue((char const *)arg2);
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_CreateKeyFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iAwsKeyFactory *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsPrefManager_CreateKeyFactory",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_CreateKeyFactory" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  result = (iAwsKeyFactory *)(arg1)->CreateKeyFactory();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_CreateConnectionNodeFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  iAwsConnectionNodeFactory *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsPrefManager_CreateConnectionNodeFactory",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_CreateConnectionNodeFactory" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  result = (iAwsConnectionNodeFactory *)(arg1)->CreateConnectionNodeFactory();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsConnectionNodeFactory, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_AddCustomStringProperty(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsPrefManager_AddCustomStringProperty",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_AddCustomStringProperty" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsPrefManager_AddCustomStringProperty" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  (arg1)->AddCustomStringProperty((char const *)arg2);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsPrefManager_GetCustomStringProperties(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  csStringArray *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsPrefManager_GetCustomStringProperties",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsPrefManager_GetCustomStringProperties" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  {
-    csStringArray const &_result_ref = (arg1)->GetCustomStringProperties();
-    result = (csStringArray *) &_result_ref;
-  }
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csStringArray, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsPrefManager(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsPrefManager *arg1 = (iAwsPrefManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsPrefManager",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsPrefManager, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsPrefManager" "', argument " "1"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsPrefManager * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsPrefManager_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsPrefManager, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsSinkManager_Setup(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSinkManager *arg1 = (iAwsSinkManager *) 0 ;
-  iObjectRegistry *arg2 = (iObjectRegistry *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsSinkManager_Setup",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSinkManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSinkManager_Setup" "', argument " "1"" of type '" "iAwsSinkManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSinkManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSinkManager_Setup" "', argument " "2"" of type '" "iObjectRegistry *""'"); 
-  }
-  arg2 = reinterpret_cast< iObjectRegistry * >(argp2);
-  result = (bool)(arg1)->Setup(arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSinkManager_RegisterSink(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSinkManager *arg1 = (iAwsSinkManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsSink *arg3 = (iAwsSink *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsSinkManager_RegisterSink",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSinkManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSinkManager_RegisterSink" "', argument " "1"" of type '" "iAwsSinkManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSinkManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSinkManager_RegisterSink" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsSinkManager_RegisterSink" "', argument " "3"" of type '" "iAwsSink *""'"); 
-  }
-  arg3 = reinterpret_cast< iAwsSink * >(argp3);
-  (arg1)->RegisterSink((char const *)arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSinkManager_RemoveSink(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSinkManager *arg1 = (iAwsSinkManager *) 0 ;
-  iAwsSink *arg2 = (iAwsSink *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsSinkManager_RemoveSink",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSinkManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSinkManager_RemoveSink" "', argument " "1"" of type '" "iAwsSinkManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSinkManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSinkManager_RemoveSink" "', argument " "2"" of type '" "iAwsSink *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsSink * >(argp2);
-  result = (bool)(arg1)->RemoveSink(arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSinkManager_FindSink(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSinkManager *arg1 = (iAwsSinkManager *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsSink *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsSinkManager_FindSink",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSinkManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSinkManager_FindSink" "', argument " "1"" of type '" "iAwsSinkManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSinkManager * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSinkManager_FindSink" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iAwsSink *)(arg1)->FindSink((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSinkManager_CreateSink__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSinkManager *arg1 = (iAwsSinkManager *) 0 ;
-  intptr_t arg2 ;
-  iAwsSink *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsSinkManager_CreateSink",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSinkManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSinkManager_CreateSink" "', argument " "1"" of type '" "iAwsSinkManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSinkManager * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsSinkManager_CreateSink" "', argument " "2"" of type '" "intptr_t""'");
-  } 
-  arg2 = static_cast< intptr_t >(val2);
-  result = (iAwsSink *)(arg1)->CreateSink(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsSink, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSinkManager_CreateSink__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSinkManager *arg1 = (iAwsSinkManager *) 0 ;
-  void *arg2 = (void *) 0 ;
-  iAwsSink *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsSinkManager_CreateSink",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSinkManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSinkManager_CreateSink" "', argument " "1"" of type '" "iAwsSinkManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSinkManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1,SWIG_as_voidptrptr(&arg2), 0, 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSinkManager_CreateSink" "', argument " "2"" of type '" "void *""'"); 
-  }
-  result = (iAwsSink *)(arg1)->CreateSink(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsSink, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSinkManager_CreateSink(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[3];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 2); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsSinkManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *ptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &ptr, 0, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsSinkManager_CreateSink__SWIG_1(self, args);
-      }
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsSinkManager, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      {
-        int res = SWIG_AsVal_int(argv[1], NULL);
-        _v = SWIG_CheckState(res);
-      }
-      if (_v) {
-        return _wrap_iAwsSinkManager_CreateSink__SWIG_0(self, args);
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsSinkManager_CreateSink'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSinkManager_CreateSlot(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSinkManager *arg1 = (iAwsSinkManager *) 0 ;
-  iAwsSlot *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsSinkManager_CreateSlot",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSinkManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSinkManager_CreateSlot" "', argument " "1"" of type '" "iAwsSinkManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSinkManager * >(argp1);
-  result = (iAwsSlot *)(arg1)->CreateSlot();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsSlot, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsSinkManager(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSinkManager *arg1 = (iAwsSinkManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsSinkManager",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSinkManager, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsSinkManager" "', argument " "1"" of type '" "iAwsSinkManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSinkManager * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsSinkManager_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsSinkManager, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsSink_GetTriggerID(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSink *arg1 = (iAwsSink *) 0 ;
-  char *arg2 = (char *) 0 ;
-  unsigned long result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsSink_GetTriggerID",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSink_GetTriggerID" "', argument " "1"" of type '" "iAwsSink *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSink * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSink_GetTriggerID" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (unsigned long)(arg1)->GetTriggerID((char const *)arg2);
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSink_HandleTrigger(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSink *arg1 = (iAwsSink *) 0 ;
-  int arg2 ;
-  iAwsSource *arg3 = (iAwsSource *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsSink_HandleTrigger",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSink_HandleTrigger" "', argument " "1"" of type '" "iAwsSink *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSink * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsSink_HandleTrigger" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iAwsSource, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsSink_HandleTrigger" "', argument " "3"" of type '" "iAwsSource *""'"); 
-  }
-  arg3 = reinterpret_cast< iAwsSource * >(argp3);
-  (arg1)->HandleTrigger(arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSink_RegisterTrigger__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSink *arg1 = (iAwsSink *) 0 ;
-  char *arg2 = (char *) 0 ;
-  void (*arg3)(unsigned long,intptr_t,iAwsSource *) = (void (*)(unsigned long,intptr_t,iAwsSource *)) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsSink_RegisterTrigger",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSink_RegisterTrigger" "', argument " "1"" of type '" "iAwsSink *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSink * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSink_RegisterTrigger" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  {
-    int res = SWIG_ConvertFunctionPtr(obj2, (void**)(&arg3), SWIGTYPE_p_f_unsigned_long_int_p_iAwsSource__void);
-    if (!SWIG_IsOK(res)) {
-      SWIG_exception_fail(SWIG_ArgError(res), "in method '" "iAwsSink_RegisterTrigger" "', argument " "3"" of type '" "void (*)(unsigned long,intptr_t,iAwsSource *)""'"); 
-    }
-  }
-  (arg1)->RegisterTrigger((char const *)arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSink_RegisterTrigger__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSink *arg1 = (iAwsSink *) 0 ;
-  char *arg2 = (char *) 0 ;
-  void (*arg3)(unsigned long,void *,iAwsSource *) = (void (*)(unsigned long,void *,iAwsSource *)) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsSink_RegisterTrigger",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSink_RegisterTrigger" "', argument " "1"" of type '" "iAwsSink *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSink * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSink_RegisterTrigger" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  {
-    int res = SWIG_ConvertFunctionPtr(obj2, (void**)(&arg3), SWIGTYPE_p_f_unsigned_long_p_void_p_iAwsSource__void);
-    if (!SWIG_IsOK(res)) {
-      SWIG_exception_fail(SWIG_ArgError(res), "in method '" "iAwsSink_RegisterTrigger" "', argument " "3"" of type '" "void (*)(unsigned long,void *,iAwsSource *)""'"); 
-    }
-  }
-  (arg1)->RegisterTrigger((char const *)arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSink_RegisterTrigger(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[4];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsSink, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *ptr = 0;
-        int res = SWIG_ConvertFunctionPtr(argv[2], &ptr, SWIGTYPE_p_f_unsigned_long_int_p_iAwsSource__void);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsSink_RegisterTrigger__SWIG_0(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsSink, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *ptr = 0;
-        int res = SWIG_ConvertFunctionPtr(argv[2], &ptr, SWIGTYPE_p_f_unsigned_long_p_void_p_iAwsSource__void);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsSink_RegisterTrigger__SWIG_1(self, args);
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsSink_RegisterTrigger'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSink_GetError(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSink *arg1 = (iAwsSink *) 0 ;
-  unsigned int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsSink_GetError",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSink_GetError" "', argument " "1"" of type '" "iAwsSink *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSink * >(argp1);
-  result = (unsigned int)(arg1)->GetError();
-  resultobj = SWIG_From_unsigned_SS_int(static_cast< unsigned int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsSink(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSink *arg1 = (iAwsSink *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsSink",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSink, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsSink" "', argument " "1"" of type '" "iAwsSink *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSink * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsSink_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsSink, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsSource_WindowManager(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSource *arg1 = (iAwsSource *) 0 ;
-  iAws *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsSource_WindowManager",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSource, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSource_WindowManager" "', argument " "1"" of type '" "iAwsSource *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSource * >(argp1);
-  result = (iAws *)(arg1)->WindowManager();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAws, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSource_GetComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSource *arg1 = (iAwsSource *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsSource_GetComponent",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSource, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSource_GetComponent" "', argument " "1"" of type '" "iAwsSource *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSource * >(argp1);
-  result = (iAwsComponent *)(arg1)->GetComponent();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSource_RegisterSlot(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSource *arg1 = (iAwsSource *) 0 ;
-  iAwsSlot *arg2 = (iAwsSlot *) 0 ;
-  unsigned long arg3 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  unsigned long val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsSource_RegisterSlot",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSource, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSource_RegisterSlot" "', argument " "1"" of type '" "iAwsSource *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSource * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsSlot, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSource_RegisterSlot" "', argument " "2"" of type '" "iAwsSlot *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsSlot * >(argp2);
-  ecode3 = SWIG_AsVal_unsigned_SS_long(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsSource_RegisterSlot" "', argument " "3"" of type '" "unsigned long""'");
-  } 
-  arg3 = static_cast< unsigned long >(val3);
-  result = (bool)(arg1)->RegisterSlot(arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSource_UnregisterSlot(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSource *arg1 = (iAwsSource *) 0 ;
-  iAwsSlot *arg2 = (iAwsSlot *) 0 ;
-  unsigned long arg3 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  unsigned long val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsSource_UnregisterSlot",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSource, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSource_UnregisterSlot" "', argument " "1"" of type '" "iAwsSource *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSource * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsSlot, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSource_UnregisterSlot" "', argument " "2"" of type '" "iAwsSlot *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsSlot * >(argp2);
-  ecode3 = SWIG_AsVal_unsigned_SS_long(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsSource_UnregisterSlot" "', argument " "3"" of type '" "unsigned long""'");
-  } 
-  arg3 = static_cast< unsigned long >(val3);
-  result = (bool)(arg1)->UnregisterSlot(arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSource_Broadcast(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSource *arg1 = (iAwsSource *) 0 ;
-  uint32 arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsSource_Broadcast",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSource, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSource_Broadcast" "', argument " "1"" of type '" "iAwsSource *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSource * >(argp1);
-  {
-    res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_uint32_t,  0  | 0);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSource_Broadcast" "', argument " "2"" of type '" "uint32""'"); 
-    }  
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsSource_Broadcast" "', argument " "2"" of type '" "uint32""'");
-    } else {
-      uint32 * temp = reinterpret_cast< uint32 * >(argp2);
-      arg2 = *temp;
-      if (SWIG_IsNewObj(res2)) delete temp;
-    }
-  }
-  (arg1)->Broadcast(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsSource(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSource *arg1 = (iAwsSource *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsSource",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSource, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsSource" "', argument " "1"" of type '" "iAwsSource *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSource * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsSource_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsSource, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsSlot_Connect(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSlot *arg1 = (iAwsSlot *) 0 ;
-  iAwsSource *arg2 = (iAwsSource *) 0 ;
-  unsigned long arg3 ;
-  iAwsSink *arg4 = (iAwsSink *) 0 ;
-  unsigned long arg5 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  unsigned long val3 ;
-  int ecode3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  unsigned long val5 ;
-  int ecode5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOO:iAwsSlot_Connect",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSlot, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSlot_Connect" "', argument " "1"" of type '" "iAwsSlot *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSlot * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsSource, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSlot_Connect" "', argument " "2"" of type '" "iAwsSource *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsSource * >(argp2);
-  ecode3 = SWIG_AsVal_unsigned_SS_long(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsSlot_Connect" "', argument " "3"" of type '" "unsigned long""'");
-  } 
-  arg3 = static_cast< unsigned long >(val3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAwsSlot_Connect" "', argument " "4"" of type '" "iAwsSink *""'"); 
-  }
-  arg4 = reinterpret_cast< iAwsSink * >(argp4);
-  ecode5 = SWIG_AsVal_unsigned_SS_long(obj4, &val5);
-  if (!SWIG_IsOK(ecode5)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iAwsSlot_Connect" "', argument " "5"" of type '" "unsigned long""'");
-  } 
-  arg5 = static_cast< unsigned long >(val5);
-  (arg1)->Connect(arg2,arg3,arg4,arg5);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSlot_Disconnect(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSlot *arg1 = (iAwsSlot *) 0 ;
-  iAwsSource *arg2 = (iAwsSource *) 0 ;
-  unsigned long arg3 ;
-  iAwsSink *arg4 = (iAwsSink *) 0 ;
-  unsigned long arg5 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  unsigned long val3 ;
-  int ecode3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  unsigned long val5 ;
-  int ecode5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOO:iAwsSlot_Disconnect",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSlot, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSlot_Disconnect" "', argument " "1"" of type '" "iAwsSlot *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSlot * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsSource, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSlot_Disconnect" "', argument " "2"" of type '" "iAwsSource *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsSource * >(argp2);
-  ecode3 = SWIG_AsVal_unsigned_SS_long(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsSlot_Disconnect" "', argument " "3"" of type '" "unsigned long""'");
-  } 
-  arg3 = static_cast< unsigned long >(val3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAwsSlot_Disconnect" "', argument " "4"" of type '" "iAwsSink *""'"); 
-  }
-  arg4 = reinterpret_cast< iAwsSink * >(argp4);
-  ecode5 = SWIG_AsVal_unsigned_SS_long(obj4, &val5);
-  if (!SWIG_IsOK(ecode5)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iAwsSlot_Disconnect" "', argument " "5"" of type '" "unsigned long""'");
-  } 
-  arg5 = static_cast< unsigned long >(val5);
-  (arg1)->Disconnect(arg2,arg3,arg4,arg5);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsSlot_Emit(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSlot *arg1 = (iAwsSlot *) 0 ;
-  iAwsSource *arg2 = 0 ;
-  unsigned long arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  unsigned long val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsSlot_Emit",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSlot, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsSlot_Emit" "', argument " "1"" of type '" "iAwsSlot *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSlot * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_iAwsSource,  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsSlot_Emit" "', argument " "2"" of type '" "iAwsSource &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsSlot_Emit" "', argument " "2"" of type '" "iAwsSource &""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsSource * >(argp2);
-  ecode3 = SWIG_AsVal_unsigned_SS_long(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsSlot_Emit" "', argument " "3"" of type '" "unsigned long""'");
-  } 
-  arg3 = static_cast< unsigned long >(val3);
-  (arg1)->Emit(*arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsSlot(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsSlot *arg1 = (iAwsSlot *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsSlot",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsSlot, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsSlot" "', argument " "1"" of type '" "iAwsSlot *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsSlot * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsSlot_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsSlot, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsLayoutManager_SetOwner(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsLayoutManager *arg1 = (iAwsLayoutManager *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsLayoutManager_SetOwner",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsLayoutManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsLayoutManager_SetOwner" "', argument " "1"" of type '" "iAwsLayoutManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsLayoutManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsLayoutManager_SetOwner" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->SetOwner(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsLayoutManager_AddComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsLayoutManager *arg1 = (iAwsLayoutManager *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  iAwsComponentNode *arg3 = (iAwsComponentNode *) 0 ;
-  csRect result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsLayoutManager_AddComponent",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsLayoutManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsLayoutManager_AddComponent" "', argument " "1"" of type '" "iAwsLayoutManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsLayoutManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsLayoutManager_AddComponent" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsLayoutManager_AddComponent" "', argument " "3"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg3 = reinterpret_cast< iAwsComponentNode * >(argp3);
-  result = (arg1)->AddComponent(arg2,arg3);
-  resultobj = SWIG_NewPointerObj((new csRect(static_cast< const csRect& >(result))), SWIGTYPE_p_csRect, SWIG_POINTER_OWN |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsLayoutManager_RemoveComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsLayoutManager *arg1 = (iAwsLayoutManager *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsLayoutManager_RemoveComponent",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsLayoutManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsLayoutManager_RemoveComponent" "', argument " "1"" of type '" "iAwsLayoutManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsLayoutManager * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsLayoutManager_RemoveComponent" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->RemoveComponent(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsLayoutManager_LayoutComponents(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsLayoutManager *arg1 = (iAwsLayoutManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsLayoutManager_LayoutComponents",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsLayoutManager, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsLayoutManager_LayoutComponents" "', argument " "1"" of type '" "iAwsLayoutManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsLayoutManager * >(argp1);
-  (arg1)->LayoutComponents();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsLayoutManager(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsLayoutManager *arg1 = (iAwsLayoutManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsLayoutManager",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsLayoutManager, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsLayoutManager" "', argument " "1"" of type '" "iAwsLayoutManager *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsLayoutManager * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsLayoutManager_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsLayoutManager, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Create(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAws *arg2 = (iAws *) 0 ;
-  iAwsComponent *arg3 = (iAwsComponent *) 0 ;
-  iAwsComponentNode *arg4 = (iAwsComponentNode *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsComponent_Create",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Create" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_Create" "', argument " "2"" of type '" "iAws *""'"); 
-  }
-  arg2 = reinterpret_cast< iAws * >(argp2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsComponent_Create" "', argument " "3"" of type '" "iAwsComponent *""'"); 
-  }
-  arg3 = reinterpret_cast< iAwsComponent * >(argp3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAwsComponent_Create" "', argument " "4"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg4 = reinterpret_cast< iAwsComponentNode * >(argp4);
-  result = (bool)(arg1)->Create(arg2,arg3,arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Setup(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAws *arg2 = (iAws *) 0 ;
-  iAwsComponentNode *arg3 = (iAwsComponentNode *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_Setup",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Setup" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAws, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_Setup" "', argument " "2"" of type '" "iAws *""'"); 
-  }
-  arg2 = reinterpret_cast< iAws * >(argp2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsComponent_Setup" "', argument " "3"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg3 = reinterpret_cast< iAwsComponentNode * >(argp3);
-  result = (bool)(arg1)->Setup(arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_HandleEvent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iEvent *arg2 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_HandleEvent",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_HandleEvent" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_iEvent,  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_HandleEvent" "', argument " "2"" of type '" "iEvent &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsComponent_HandleEvent" "', argument " "2"" of type '" "iEvent &""'"); 
-  }
-  arg2 = reinterpret_cast< iEvent * >(argp2);
-  result = (bool)(arg1)->HandleEvent(*arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetProperty__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  char *arg2 = (char *) 0 ;
-  intptr_t *arg3 = (intptr_t *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_GetProperty",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_GetProperty" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_GetProperty" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_int, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsComponent_GetProperty" "', argument " "3"" of type '" "intptr_t *""'"); 
-  }
-  arg3 = reinterpret_cast< intptr_t * >(argp3);
-  result = (bool)(arg1)->GetProperty((char const *)arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetProperty__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  char *arg2 = (char *) 0 ;
-  void **arg3 = (void **) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_GetProperty",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_GetProperty" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_GetProperty" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_p_void, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsComponent_GetProperty" "', argument " "3"" of type '" "void **""'"); 
-  }
-  arg3 = reinterpret_cast< void ** >(argp3);
-  result = (bool)(arg1)->GetProperty((char const *)arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetProperty(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[4];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_int, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsComponent_GetProperty__SWIG_0(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_p_void, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsComponent_GetProperty__SWIG_1(self, args);
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsComponent_GetProperty'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetProperty__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  char *arg2 = (char *) 0 ;
-  intptr_t arg3 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_SetProperty",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetProperty" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_SetProperty" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_SetProperty" "', argument " "3"" of type '" "intptr_t""'");
-  } 
-  arg3 = static_cast< intptr_t >(val3);
-  result = (bool)(arg1)->SetProperty((char const *)arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetProperty__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  char *arg2 = (char *) 0 ;
-  void *arg3 = (void *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int res3 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_SetProperty",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetProperty" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_SetProperty" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2,SWIG_as_voidptrptr(&arg3), 0, 0);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsComponent_SetProperty" "', argument " "3"" of type '" "void *""'"); 
-  }
-  result = (bool)(arg1)->SetProperty((char const *)arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetProperty(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[4];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *ptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &ptr, 0, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsComponent_SetProperty__SWIG_1(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        {
-          int res = SWIG_AsVal_int(argv[2], NULL);
-          _v = SWIG_CheckState(res);
-        }
-        if (_v) {
-          return _wrap_iAwsComponent_SetProperty__SWIG_0(self, args);
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsComponent_SetProperty'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Execute__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsParmList *arg3 = (iAwsParmList *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_Execute",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Execute" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_Execute" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iAwsParmList, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsComponent_Execute" "', argument " "3"" of type '" "iAwsParmList *""'"); 
-  }
-  arg3 = reinterpret_cast< iAwsParmList * >(argp3);
-  result = (bool)(arg1)->Execute((char const *)arg2,arg3);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Execute__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  char *arg2 = (char *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_Execute",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Execute" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_Execute" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (bool)(arg1)->Execute((char const *)arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Execute(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[4];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsComponent_Execute__SWIG_1(self, args);
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iAwsParmList, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iAwsComponent_Execute__SWIG_0(self, args);
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsComponent_Execute'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Invalidate__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Invalidate",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Invalidate" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->Invalidate();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Invalidate__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_Invalidate",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Invalidate" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  {
-    res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csRect,  0  | 0);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_Invalidate" "', argument " "2"" of type '" "csRect""'"); 
-    }  
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsComponent_Invalidate" "', argument " "2"" of type '" "csRect""'");
-    } else {
-      csRect * temp = reinterpret_cast< csRect * >(argp2);
-      arg2 = *temp;
-      if (SWIG_IsNewObj(res2)) delete temp;
-    }
-  }
-  (arg1)->Invalidate(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Invalidate(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[3];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 2); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 1) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      return _wrap_iAwsComponent_Invalidate__SWIG_0(self, args);
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iAwsComponent, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      int res = SWIG_ConvertPtr(argv[1], 0, SWIGTYPE_p_csRect, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iAwsComponent_Invalidate__SWIG_1(self, args);
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iAwsComponent_Invalidate'");
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Frame(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Frame",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Frame" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (arg1)->Frame();
-  resultobj = SWIG_NewPointerObj((new csRect(static_cast< const csRect& >(result))), SWIGTYPE_p_csRect, SWIG_POINTER_OWN |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_ClientFrame(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_ClientFrame",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_ClientFrame" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (arg1)->ClientFrame();
-  resultobj = SWIG_NewPointerObj((new csRect(static_cast< const csRect& >(result))), SWIGTYPE_p_csRect, SWIG_POINTER_OWN |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Type(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  char *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Type",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Type" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (char *)(arg1)->Type();
-  resultobj = SWIG_FromCharPtr(result);
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetFlag(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  unsigned int arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetFlag",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetFlag" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_SetFlag" "', argument " "2"" of type '" "unsigned int""'");
-  } 
-  arg2 = static_cast< unsigned int >(val2);
-  (arg1)->SetFlag(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_ClearFlag(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  unsigned int arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_ClearFlag",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_ClearFlag" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_ClearFlag" "', argument " "2"" of type '" "unsigned int""'");
-  } 
-  arg2 = static_cast< unsigned int >(val2);
-  (arg1)->ClearFlag(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Flags(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  unsigned int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Flags",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Flags" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (unsigned int)(arg1)->Flags();
-  resultobj = SWIG_From_unsigned_SS_int(static_cast< unsigned int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_WindowManager(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAws *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_WindowManager",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_WindowManager" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (iAws *)(arg1)->WindowManager();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAws, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Parent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Parent",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Parent" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (iAwsComponent *)(arg1)->Parent();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Window(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Window",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Window" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (iAwsComponent *)(arg1)->Window();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Layout(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsLayoutManager *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Layout",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Layout" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (iAwsLayoutManager *)(arg1)->Layout();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsLayoutManager, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetParent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetParent",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetParent" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_SetParent" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->SetParent(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetLayout(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsLayoutManager *arg2 = (iAwsLayoutManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetLayout",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetLayout" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsLayoutManager, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_SetLayout" "', argument " "2"" of type '" "iAwsLayoutManager *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsLayoutManager * >(argp2);
-  (arg1)->SetLayout(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_AddToLayout(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  iAwsComponentNode *arg3 = (iAwsComponentNode *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_AddToLayout",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_AddToLayout" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_AddToLayout" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsComponent_AddToLayout" "', argument " "3"" of type '" "iAwsComponentNode *""'"); 
-  }
-  arg3 = reinterpret_cast< iAwsComponentNode * >(argp3);
-  (arg1)->AddToLayout(arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_getPreferredSize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_getPreferredSize",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_getPreferredSize" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (arg1)->getPreferredSize();
-  resultobj = SWIG_NewPointerObj((new csRect(static_cast< const csRect& >(result))), SWIGTYPE_p_csRect, SWIG_POINTER_OWN |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_setPreferredSize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_setPreferredSize",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_setPreferredSize" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csRect,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_setPreferredSize" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsComponent_setPreferredSize" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  arg2 = reinterpret_cast< csRect * >(argp2);
-  (arg1)->setPreferredSize((csRect const &)*arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_clearPreferredSize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_clearPreferredSize",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_clearPreferredSize" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->clearPreferredSize();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_getMinimumSize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_getMinimumSize",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_getMinimumSize" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (arg1)->getMinimumSize();
-  resultobj = SWIG_NewPointerObj((new csRect(static_cast< const csRect& >(result))), SWIGTYPE_p_csRect, SWIG_POINTER_OWN |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_getInsets(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_getInsets",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_getInsets" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (arg1)->getInsets();
-  resultobj = SWIG_NewPointerObj((new csRect(static_cast< const csRect& >(result))), SWIGTYPE_p_csRect, SWIG_POINTER_OWN |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Overlaps(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect *arg2 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_Overlaps",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Overlaps" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csRect,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_Overlaps" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsComponent_Overlaps" "', argument " "2"" of type '" "csRect const &""'"); 
-  }
-  arg2 = reinterpret_cast< csRect * >(argp2);
-  result = (bool)(arg1)->Overlaps((csRect const &)*arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_isHidden(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_isHidden",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_isHidden" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->isHidden();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetFocusable(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  bool val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetFocusable",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetFocusable" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_bool(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_SetFocusable" "', argument " "2"" of type '" "bool""'");
-  } 
-  arg2 = static_cast< bool >(val2);
-  (arg1)->SetFocusable(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Focusable(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Focusable",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Focusable" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->Focusable();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_isFocused(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_isFocused",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_isFocused" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->isFocused();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_IsMaximized(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_IsMaximized",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_IsMaximized" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->IsMaximized();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Hide(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Hide",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Hide" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->Hide();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Show(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Show",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Show" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->Show();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetFocus(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_SetFocus",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetFocus" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->SetFocus();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_UnsetFocus(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_UnsetFocus",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_UnsetFocus" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->UnsetFocus();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Move(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_Move",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Move" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_Move" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_Move" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  (arg1)->Move(arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_MoveTo(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_MoveTo",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_MoveTo" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_MoveTo" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_MoveTo" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  (arg1)->MoveTo(arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Resize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_Resize",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Resize" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_Resize" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_Resize" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  (arg1)->Resize(arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_ResizeTo(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_ResizeTo",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_ResizeTo" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  {
-    res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csRect,  0  | 0);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_ResizeTo" "', argument " "2"" of type '" "csRect""'"); 
-    }  
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsComponent_ResizeTo" "', argument " "2"" of type '" "csRect""'");
-    } else {
-      csRect * temp = reinterpret_cast< csRect * >(argp2);
-      arg2 = *temp;
-      if (SWIG_IsNewObj(res2)) delete temp;
-    }
-  }
-  (arg1)->ResizeTo(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Maximize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Maximize",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Maximize" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->Maximize();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_UnMaximize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_UnMaximize",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_UnMaximize" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->UnMaximize();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_LayoutChildren(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_LayoutChildren",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_LayoutChildren" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->LayoutChildren();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_isDeaf(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_isDeaf",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_isDeaf" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->isDeaf();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetDeaf(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  bool val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetDeaf",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetDeaf" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_bool(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_SetDeaf" "', argument " "2"" of type '" "bool""'");
-  } 
-  arg2 = static_cast< bool >(val2);
-  (arg1)->SetDeaf(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetID(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  unsigned long result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_GetID",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_GetID" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (unsigned long)(arg1)->GetID();
-  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetID(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  unsigned long arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned long val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetID",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetID" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_SetID" "', argument " "2"" of type '" "unsigned long""'");
-  } 
-  arg2 = static_cast< unsigned long >(val2);
-  (arg1)->SetID(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_FindChild(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_FindChild",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_FindChild" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_FindChild" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iAwsComponent *)(arg1)->FindChild((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_DoFindChild(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  unsigned int arg2 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_DoFindChild",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_DoFindChild" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_DoFindChild" "', argument " "2"" of type '" "unsigned int""'");
-  } 
-  arg2 = static_cast< unsigned int >(val2);
-  result = (iAwsComponent *)(arg1)->DoFindChild(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_ChildAt(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponent_ChildAt",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_ChildAt" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_ChildAt" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_ChildAt" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  result = (iAwsComponent *)(arg1)->ChildAt(arg2,arg3);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_AddChild(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_AddChild",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_AddChild" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_AddChild" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->AddChild(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_RemoveChild(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_RemoveChild",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_RemoveChild" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_RemoveChild" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->RemoveChild(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetChildCount(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_GetChildCount",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_GetChildCount" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (int)(arg1)->GetChildCount();
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetTopChild(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_GetTopChild",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_GetTopChild" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (iAwsComponent *)(arg1)->GetTopChild();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_ComponentAbove(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_ComponentAbove",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_ComponentAbove" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (iAwsComponent *)(arg1)->ComponentAbove();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_ComponentBelow(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_ComponentBelow",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_ComponentBelow" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (iAwsComponent *)(arg1)->ComponentBelow();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetComponentAbove(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetComponentAbove",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetComponentAbove" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_SetComponentAbove" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->SetComponentAbove(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetComponentBelow(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetComponentBelow",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetComponentBelow" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_SetComponentBelow" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->SetComponentBelow(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_AddToTabOrder(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_AddToTabOrder",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_AddToTabOrder" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_AddToTabOrder" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  result = (bool)(arg1)->AddToTabOrder(arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_TabNext(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_TabNext",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_TabNext" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_TabNext" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  result = (iAwsComponent *)(arg1)->TabNext(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_TabPrev(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_TabPrev",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_TabPrev" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_TabPrev" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  result = (iAwsComponent *)(arg1)->TabPrev(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetTabLength(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_GetTabLength",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_GetTabLength" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (int)(arg1)->GetTabLength();
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetTabComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_GetTabComponent",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_GetTabComponent" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_GetTabComponent" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  result = (iAwsComponent *)(arg1)->GetTabComponent(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetFirstFocusableChild(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_GetFirstFocusableChild",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_GetFirstFocusableChild" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_GetFirstFocusableChild" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  result = (iAwsComponent *)(arg1)->GetFirstFocusableChild(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Raise(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Raise",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Raise" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->Raise();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Lower(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Lower",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Lower" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->Lower();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_HasChildren(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_HasChildren",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_HasChildren" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->HasChildren();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetRedrawTag(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  unsigned int arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  unsigned int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetRedrawTag",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetRedrawTag" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_unsigned_SS_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_SetRedrawTag" "', argument " "2"" of type '" "unsigned int""'");
-  } 
-  arg2 = static_cast< unsigned int >(val2);
-  (arg1)->SetRedrawTag(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_RedrawTag(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  unsigned int result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_RedrawTag",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_RedrawTag" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (unsigned int)(arg1)->RedrawTag();
-  resultobj = SWIG_From_unsigned_SS_int(static_cast< unsigned int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnDraw(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csRect arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_OnDraw",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnDraw" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  {
-    res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csRect,  0  | 0);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_OnDraw" "', argument " "2"" of type '" "csRect""'"); 
-    }  
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsComponent_OnDraw" "', argument " "2"" of type '" "csRect""'");
-    } else {
-      csRect * temp = reinterpret_cast< csRect * >(argp2);
-      arg2 = *temp;
-      if (SWIG_IsNewObj(res2)) delete temp;
-    }
-  }
-  (arg1)->OnDraw(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnMouseDown(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  int arg4 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  int val4 ;
-  int ecode4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsComponent_OnMouseDown",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnMouseDown" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_OnMouseDown" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_OnMouseDown" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  ecode4 = SWIG_AsVal_int(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsComponent_OnMouseDown" "', argument " "4"" of type '" "int""'");
-  } 
-  arg4 = static_cast< int >(val4);
-  result = (bool)(arg1)->OnMouseDown(arg2,arg3,arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnMouseUp(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  int arg4 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  int val4 ;
-  int ecode4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsComponent_OnMouseUp",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnMouseUp" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_OnMouseUp" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_OnMouseUp" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  ecode4 = SWIG_AsVal_int(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsComponent_OnMouseUp" "', argument " "4"" of type '" "int""'");
-  } 
-  arg4 = static_cast< int >(val4);
-  result = (bool)(arg1)->OnMouseUp(arg2,arg3,arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnMouseMove(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  int arg4 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  int val4 ;
-  int ecode4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsComponent_OnMouseMove",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnMouseMove" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_OnMouseMove" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_OnMouseMove" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  ecode4 = SWIG_AsVal_int(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsComponent_OnMouseMove" "', argument " "4"" of type '" "int""'");
-  } 
-  arg4 = static_cast< int >(val4);
-  result = (bool)(arg1)->OnMouseMove(arg2,arg3,arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnMouseClick(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  int arg4 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  int val4 ;
-  int ecode4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsComponent_OnMouseClick",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnMouseClick" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_OnMouseClick" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_OnMouseClick" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  ecode4 = SWIG_AsVal_int(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsComponent_OnMouseClick" "', argument " "4"" of type '" "int""'");
-  } 
-  arg4 = static_cast< int >(val4);
-  result = (bool)(arg1)->OnMouseClick(arg2,arg3,arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnMouseDoubleClick(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  int arg2 ;
-  int arg3 ;
-  int arg4 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  int val4 ;
-  int ecode4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iAwsComponent_OnMouseDoubleClick",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnMouseDoubleClick" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAwsComponent_OnMouseDoubleClick" "', argument " "2"" of type '" "int""'");
-  } 
-  arg2 = static_cast< int >(val2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponent_OnMouseDoubleClick" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  ecode4 = SWIG_AsVal_int(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsComponent_OnMouseDoubleClick" "', argument " "4"" of type '" "int""'");
-  } 
-  arg4 = static_cast< int >(val4);
-  result = (bool)(arg1)->OnMouseDoubleClick(arg2,arg3,arg4);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnMouseExit(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnMouseExit",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnMouseExit" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->OnMouseExit();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnMouseEnter(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnMouseEnter",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnMouseEnter" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->OnMouseEnter();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnKeyboard(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  csKeyEventData *arg2 = 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_OnKeyboard",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnKeyboard" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csKeyEventData,  0  | 0);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_OnKeyboard" "', argument " "2"" of type '" "csKeyEventData const &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsComponent_OnKeyboard" "', argument " "2"" of type '" "csKeyEventData const &""'"); 
-  }
-  arg2 = reinterpret_cast< csKeyEventData * >(argp2);
-  result = (bool)(arg1)->OnKeyboard((csKeyEventData const &)*arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnLostFocus(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnLostFocus",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnLostFocus" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->OnLostFocus();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnGainFocus(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnGainFocus",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnGainFocus" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->OnGainFocus();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnFrame(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnFrame",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnFrame" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->OnFrame();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnAdded(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnAdded",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnAdded" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->OnAdded();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnResized(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnResized",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnResized" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->OnResized();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnChildMoved(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnChildMoved",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnChildMoved" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->OnChildMoved();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnRaise(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnRaise",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnRaise" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->OnRaise();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnLower(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnLower",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnLower" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->OnLower();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnChildHide(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnChildHide",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnChildHide" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->OnChildHide();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnChildShow(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnChildShow",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnChildShow" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->OnChildShow();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnSetFocus(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnSetFocus",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnSetFocus" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->OnSetFocus();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_OnUnsetFocus(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_OnUnsetFocus",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_OnUnsetFocus" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->OnUnsetFocus();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_Unlink(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_Unlink",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_Unlink" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->Unlink();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_LinkAbove(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_LinkAbove",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_LinkAbove" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_LinkAbove" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->LinkAbove(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_LinkBelow(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_LinkBelow",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_LinkBelow" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_LinkBelow" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->LinkBelow(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_SetTopChild(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  iAwsComponent *arg2 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponent_SetTopChild",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_SetTopChild" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponent_SetTopChild" "', argument " "2"" of type '" "iAwsComponent *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsComponent * >(argp2);
-  (arg1)->SetTopChild(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_MarkToDelete(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_MarkToDelete",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_MarkToDelete" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  (arg1)->MarkToDelete();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponent_GetMarkToDelete(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponent_GetMarkToDelete",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponent_GetMarkToDelete" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  result = (bool)(arg1)->GetMarkToDelete();
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsComponent(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponent *arg1 = (iAwsComponent *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsComponent",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponent, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsComponent" "', argument " "1"" of type '" "iAwsComponent *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponent * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsComponent_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsComponent, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsComponentFactory_Create(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponentFactory *arg1 = (iAwsComponentFactory *) 0 ;
-  iAwsComponent *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsComponentFactory_Create",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponentFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponentFactory_Create" "', argument " "1"" of type '" "iAwsComponentFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponentFactory * >(argp1);
-  result = (iAwsComponent *)(arg1)->Create();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponent, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponentFactory_Register(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponentFactory *arg1 = (iAwsComponentFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsComponentFactory_Register",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponentFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponentFactory_Register" "', argument " "1"" of type '" "iAwsComponentFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponentFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponentFactory_Register" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  (arg1)->Register((char const *)arg2);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsComponentFactory_RegisterConstant(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponentFactory *arg1 = (iAwsComponentFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  int arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsComponentFactory_RegisterConstant",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponentFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsComponentFactory_RegisterConstant" "', argument " "1"" of type '" "iAwsComponentFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponentFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsComponentFactory_RegisterConstant" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsComponentFactory_RegisterConstant" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  (arg1)->RegisterConstant((char const *)arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsComponentFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsComponentFactory *arg1 = (iAwsComponentFactory *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsComponentFactory",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsComponentFactory, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsComponentFactory" "', argument " "1"" of type '" "iAwsComponentFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsComponentFactory * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsComponentFactory_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsComponentFactory, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_Initialize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  char *arg3 = (char *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsKeyFactory_Initialize",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_Initialize" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_Initialize" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsKeyFactory_Initialize" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  (arg1)->Initialize((char const *)arg2,(char const *)arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_AddToWindowList(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  iAwsPrefManager *arg2 = (iAwsPrefManager *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyFactory_AddToWindowList",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_AddToWindowList" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsPrefManager, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_AddToWindowList" "', argument " "2"" of type '" "iAwsPrefManager *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsPrefManager * >(argp2);
-  (arg1)->AddToWindowList(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_AddFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  iAwsKeyFactory *arg2 = (iAwsKeyFactory *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyFactory_AddFactory",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_AddFactory" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_AddFactory" "', argument " "2"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsKeyFactory * >(argp2);
-  (arg1)->AddFactory(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_AddIntKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  int arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsKeyFactory_AddIntKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_AddIntKey" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_AddIntKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsKeyFactory_AddIntKey" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  (arg1)->AddIntKey((char const *)arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_AddStringKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  char *arg3 = (char *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  int res3 ;
-  char *buf3 = 0 ;
-  int alloc3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsKeyFactory_AddStringKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_AddStringKey" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_AddStringKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_AsCharPtrAndSize(obj2, &buf3, NULL, &alloc3);
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsKeyFactory_AddStringKey" "', argument " "3"" of type '" "char const *""'");
-  }
-  arg3 = buf3;
-  (arg1)->AddStringKey((char const *)arg2,(char const *)arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_AddRectKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  csRect arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsKeyFactory_AddRectKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_AddRectKey" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_AddRectKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  {
-    res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csRect,  0  | 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsKeyFactory_AddRectKey" "', argument " "3"" of type '" "csRect""'"); 
-    }  
-    if (!argp3) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsKeyFactory_AddRectKey" "', argument " "3"" of type '" "csRect""'");
-    } else {
-      csRect * temp = reinterpret_cast< csRect * >(argp3);
-      arg3 = *temp;
-      if (SWIG_IsNewObj(res3)) delete temp;
-    }
-  }
-  (arg1)->AddRectKey((char const *)arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_AddRGBKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  unsigned char arg3 ;
-  unsigned char arg4 ;
-  unsigned char arg5 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  unsigned char val3 ;
-  int ecode3 = 0 ;
-  unsigned char val4 ;
-  int ecode4 = 0 ;
-  unsigned char val5 ;
-  int ecode5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOO:iAwsKeyFactory_AddRGBKey",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_AddRGBKey" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_AddRGBKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  ecode3 = SWIG_AsVal_unsigned_SS_char(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAwsKeyFactory_AddRGBKey" "', argument " "3"" of type '" "unsigned char""'");
-  } 
-  arg3 = static_cast< unsigned char >(val3);
-  ecode4 = SWIG_AsVal_unsigned_SS_char(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsKeyFactory_AddRGBKey" "', argument " "4"" of type '" "unsigned char""'");
-  } 
-  arg4 = static_cast< unsigned char >(val4);
-  ecode5 = SWIG_AsVal_unsigned_SS_char(obj4, &val5);
-  if (!SWIG_IsOK(ecode5)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iAwsKeyFactory_AddRGBKey" "', argument " "5"" of type '" "unsigned char""'");
-  } 
-  arg5 = static_cast< unsigned char >(val5);
-  (arg1)->AddRGBKey((char const *)arg2,arg3,arg4,arg5);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_AddPointKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  csVector2 arg3 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 ;
-  int res3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iAwsKeyFactory_AddPointKey",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_AddPointKey" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_AddPointKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  {
-    res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csVector2,  0  | 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsKeyFactory_AddPointKey" "', argument " "3"" of type '" "csVector2""'"); 
-    }  
-    if (!argp3) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAwsKeyFactory_AddPointKey" "', argument " "3"" of type '" "csVector2""'");
-    } else {
-      csVector2 * temp = reinterpret_cast< csVector2 * >(argp3);
-      arg3 = *temp;
-      if (SWIG_IsNewObj(res3)) delete temp;
-    }
-  }
-  (arg1)->AddPointKey((char const *)arg2,arg3);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_AddConnectionKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsSink *arg3 = (iAwsSink *) 0 ;
-  unsigned long arg4 ;
-  unsigned long arg5 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  unsigned long val4 ;
-  int ecode4 = 0 ;
-  unsigned long val5 ;
-  int ecode5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOO:iAwsKeyFactory_AddConnectionKey",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_AddConnectionKey" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_AddConnectionKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsKeyFactory_AddConnectionKey" "', argument " "3"" of type '" "iAwsSink *""'"); 
-  }
-  arg3 = reinterpret_cast< iAwsSink * >(argp3);
-  ecode4 = SWIG_AsVal_unsigned_SS_long(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsKeyFactory_AddConnectionKey" "', argument " "4"" of type '" "unsigned long""'");
-  } 
-  arg4 = static_cast< unsigned long >(val4);
-  ecode5 = SWIG_AsVal_unsigned_SS_long(obj4, &val5);
-  if (!SWIG_IsOK(ecode5)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iAwsKeyFactory_AddConnectionKey" "', argument " "5"" of type '" "unsigned long""'");
-  } 
-  arg5 = static_cast< unsigned long >(val5);
-  (arg1)->AddConnectionKey((char const *)arg2,arg3,arg4,arg5);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_AddConnectionNode(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  iAwsConnectionNodeFactory *arg2 = (iAwsConnectionNodeFactory *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iAwsKeyFactory_AddConnectionNode",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_AddConnectionNode" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iAwsConnectionNodeFactory, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsKeyFactory_AddConnectionNode" "', argument " "2"" of type '" "iAwsConnectionNodeFactory *""'"); 
-  }
-  arg2 = reinterpret_cast< iAwsConnectionNodeFactory * >(argp2);
-  (arg1)->AddConnectionNode(arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsKeyFactory_GetThisNode(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  iAwsComponentNode *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsKeyFactory_GetThisNode",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsKeyFactory_GetThisNode" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  result = (iAwsComponentNode *)(arg1)->GetThisNode();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAwsComponentNode, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsKeyFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsKeyFactory *arg1 = (iAwsKeyFactory *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsKeyFactory",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsKeyFactory, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsKeyFactory" "', argument " "1"" of type '" "iAwsKeyFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsKeyFactory * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsKeyFactory_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsKeyFactory, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
-SWIGINTERN PyObject *_wrap_iAwsConnectionNodeFactory_Initialize(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsConnectionNodeFactory *arg1 = (iAwsConnectionNodeFactory *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsConnectionNodeFactory_Initialize",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsConnectionNodeFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsConnectionNodeFactory_Initialize" "', argument " "1"" of type '" "iAwsConnectionNodeFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsConnectionNodeFactory * >(argp1);
-  (arg1)->Initialize();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsConnectionNodeFactory_AddConnectionKey(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsConnectionNodeFactory *arg1 = (iAwsConnectionNodeFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iAwsSink *arg3 = (iAwsSink *) 0 ;
-  unsigned long arg4 ;
-  unsigned long arg5 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  unsigned long val4 ;
-  int ecode4 = 0 ;
-  unsigned long val5 ;
-  int ecode5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOO:iAwsConnectionNodeFactory_AddConnectionKey",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsConnectionNodeFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsConnectionNodeFactory_AddConnectionKey" "', argument " "1"" of type '" "iAwsConnectionNodeFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsConnectionNodeFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAwsConnectionNodeFactory_AddConnectionKey" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iAwsSink, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAwsConnectionNodeFactory_AddConnectionKey" "', argument " "3"" of type '" "iAwsSink *""'"); 
-  }
-  arg3 = reinterpret_cast< iAwsSink * >(argp3);
-  ecode4 = SWIG_AsVal_unsigned_SS_long(obj3, &val4);
-  if (!SWIG_IsOK(ecode4)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAwsConnectionNodeFactory_AddConnectionKey" "', argument " "4"" of type '" "unsigned long""'");
-  } 
-  arg4 = static_cast< unsigned long >(val4);
-  ecode5 = SWIG_AsVal_unsigned_SS_long(obj4, &val5);
-  if (!SWIG_IsOK(ecode5)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iAwsConnectionNodeFactory_AddConnectionKey" "', argument " "5"" of type '" "unsigned long""'");
-  } 
-  arg5 = static_cast< unsigned long >(val5);
-  (arg1)->AddConnectionKey((char const *)arg2,arg3,arg4,arg5);
-  resultobj = SWIG_Py_Void();
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iAwsConnectionNodeFactory_GetThisNode(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsConnectionNodeFactory *arg1 = (iAwsConnectionNodeFactory *) 0 ;
-  awsConnectionNode *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iAwsConnectionNodeFactory_GetThisNode",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsConnectionNodeFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAwsConnectionNodeFactory_GetThisNode" "', argument " "1"" of type '" "iAwsConnectionNodeFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsConnectionNodeFactory * >(argp1);
-  result = (awsConnectionNode *)(arg1)->GetThisNode();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_awsConnectionNode, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_iAwsConnectionNodeFactory(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iAwsConnectionNodeFactory *arg1 = (iAwsConnectionNodeFactory *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:delete_iAwsConnectionNodeFactory",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iAwsConnectionNodeFactory, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iAwsConnectionNodeFactory" "', argument " "1"" of type '" "iAwsConnectionNodeFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iAwsConnectionNodeFactory * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *iAwsConnectionNodeFactory_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_ParseTuple(args,(char*)"O|swigregister", &obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_iAwsConnectionNodeFactory, SWIG_NewClientData(obj));
   return SWIG_Py_Void();
 }
 
@@ -145980,7 +135281,7 @@ SWIGINTERN PyObject *_wrap_iSndSysSoftwareFilter3DProperties_clean_buffer_set(Py
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSoftwareFilter3DProperties_clean_buffer_set" "', argument " "1"" of type '" "iSndSysSoftwareFilter3DProperties *""'"); 
   }
   arg1 = reinterpret_cast< iSndSysSoftwareFilter3DProperties * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int32_t, SWIG_POINTER_DISOWN |  0 );
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int, SWIG_POINTER_DISOWN |  0 );
   if (!SWIG_IsOK(res2)) {
     SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysSoftwareFilter3DProperties_clean_buffer_set" "', argument " "2"" of type '" "csSoundSample *""'"); 
   }
@@ -146009,7 +135310,7 @@ SWIGINTERN PyObject *_wrap_iSndSysSoftwareFilter3DProperties_clean_buffer_get(Py
   }
   arg1 = reinterpret_cast< iSndSysSoftwareFilter3DProperties * >(argp1);
   result = (csSoundSample *) ((arg1)->clean_buffer);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int32_t, 0 |  0 );
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int, 0 |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -146033,7 +135334,7 @@ SWIGINTERN PyObject *_wrap_iSndSysSoftwareFilter3DProperties_work_buffer_set(PyO
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSoftwareFilter3DProperties_work_buffer_set" "', argument " "1"" of type '" "iSndSysSoftwareFilter3DProperties *""'"); 
   }
   arg1 = reinterpret_cast< iSndSysSoftwareFilter3DProperties * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int32_t, SWIG_POINTER_DISOWN |  0 );
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int, SWIG_POINTER_DISOWN |  0 );
   if (!SWIG_IsOK(res2)) {
     SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysSoftwareFilter3DProperties_work_buffer_set" "', argument " "2"" of type '" "csSoundSample *""'"); 
   }
@@ -146062,7 +135363,7 @@ SWIGINTERN PyObject *_wrap_iSndSysSoftwareFilter3DProperties_work_buffer_get(PyO
   }
   arg1 = reinterpret_cast< iSndSysSoftwareFilter3DProperties * >(argp1);
   result = (csSoundSample *) ((arg1)->work_buffer);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int32_t, 0 |  0 );
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int, 0 |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -146900,7 +136201,7 @@ SWIGINTERN PyObject *_wrap_iSndSysSoftwareOutputFilter_DeliverData(PyObject *SWI
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSoftwareOutputFilter_DeliverData" "', argument " "1"" of type '" "iSndSysSoftwareOutputFilter *""'"); 
   }
   arg1 = reinterpret_cast< iSndSysSoftwareOutputFilter * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int32_t, 0 |  0 );
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res2)) {
     SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysSoftwareOutputFilter_DeliverData" "', argument " "2"" of type '" "csSoundSample const *""'"); 
   }
@@ -148122,7 +137423,7 @@ SWIGINTERN PyObject *_wrap_iSndSysSourceSoftware_MergeIntoBuffer(PyObject *SWIGU
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSourceSoftware_MergeIntoBuffer" "', argument " "1"" of type '" "iSndSysSourceSoftware *""'"); 
   }
   arg1 = reinterpret_cast< iSndSysSourceSoftware * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int32_t, 0 |  0 );
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res2)) {
     SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysSourceSoftware_MergeIntoBuffer" "', argument " "2"" of type '" "csSoundSample *""'"); 
   }
@@ -156260,7 +145561,7 @@ SWIGINTERN PyObject *_wrap_csMouseEventData_axes_set(PyObject *SWIGUNUSEDPARM(se
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMouseEventData_axes_set" "', argument " "1"" of type '" "csMouseEventData *""'"); 
   }
   arg1 = reinterpret_cast< csMouseEventData * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int32_t, 0 |  0 );
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res2)) {
     SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csMouseEventData_axes_set" "', argument " "2"" of type '" "int32 [8]""'"); 
   } 
@@ -156295,7 +145596,7 @@ SWIGINTERN PyObject *_wrap_csMouseEventData_axes_get(PyObject *SWIGUNUSEDPARM(se
   }
   arg1 = reinterpret_cast< csMouseEventData * >(argp1);
   result = (int32 *)(int32 *) ((arg1)->axes);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int32_t, 0 |  0 );
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int, 0 |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -156581,7 +145882,7 @@ SWIGINTERN PyObject *_wrap_csJoystickEventData_axes_set(PyObject *SWIGUNUSEDPARM
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csJoystickEventData_axes_set" "', argument " "1"" of type '" "csJoystickEventData *""'"); 
   }
   arg1 = reinterpret_cast< csJoystickEventData * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int32_t, 0 |  0 );
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res2)) {
     SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csJoystickEventData_axes_set" "', argument " "2"" of type '" "int32 [8]""'"); 
   } 
@@ -156616,7 +145917,7 @@ SWIGINTERN PyObject *_wrap_csJoystickEventData_axes_get(PyObject *SWIGUNUSEDPARM
   }
   arg1 = reinterpret_cast< csJoystickEventData * >(argp1);
   result = (int32 *)(int32 *) ((arg1)->axes);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int32_t, 0 |  0 );
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int, 0 |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -157437,8 +146738,8 @@ SWIGINTERN PyObject *_wrap_iEvent_AddInt32(PyObject *SWIGUNUSEDPARM(self), PyObj
   int res2 ;
   char *buf2 = 0 ;
   int alloc2 = 0 ;
-  void *argp3 ;
-  int res3 = 0 ;
+  int val3 ;
+  int ecode3 = 0 ;
   PyObject * obj0 = 0 ;
   PyObject * obj1 = 0 ;
   PyObject * obj2 = 0 ;
@@ -157454,19 +146755,11 @@ SWIGINTERN PyObject *_wrap_iEvent_AddInt32(PyObject *SWIGUNUSEDPARM(self), PyObj
     SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEvent_AddInt32" "', argument " "2"" of type '" "char const *""'");
   }
   arg2 = buf2;
-  {
-    res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_int32_t,  0  | 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iEvent_AddInt32" "', argument " "3"" of type '" "int32""'"); 
-    }  
-    if (!argp3) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iEvent_AddInt32" "', argument " "3"" of type '" "int32""'");
-    } else {
-      int32 * temp = reinterpret_cast< int32 * >(argp3);
-      arg3 = *temp;
-      if (SWIG_IsNewObj(res3)) delete temp;
-    }
-  }
+  ecode3 = SWIG_AsVal_int(obj2, &val3);
+  if (!SWIG_IsOK(ecode3)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iEvent_AddInt32" "', argument " "3"" of type '" "int32""'");
+  } 
+  arg3 = static_cast< int32 >(val3);
   result = (bool)(arg1)->Add((char const *)arg2,arg3);
   resultobj = SWIG_From_bool(static_cast< bool >(result));
   if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
@@ -158281,7 +147574,7 @@ SWIGINTERN PyObject *_wrap_iEvent_RetrieveInt32(PyObject *SWIGUNUSEDPARM(self), 
     SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEvent_RetrieveInt32" "', argument " "2"" of type '" "char const *""'");
   }
   arg2 = buf2;
-  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_int32_t,  0 );
+  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_int,  0 );
   if (!SWIG_IsOK(res3)) {
     SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iEvent_RetrieveInt32" "', argument " "3"" of type '" "int32 &""'"); 
   }
@@ -159603,7 +148896,7 @@ SWIGINTERN PyObject *_wrap_iEventOutlet_Joystick(PyObject *SWIGUNUSEDPARM(self),
     SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iEventOutlet_Joystick" "', argument " "4"" of type '" "bool""'");
   } 
   arg4 = static_cast< bool >(val4);
-  res5 = SWIG_ConvertPtr(obj4, &argp5,SWIGTYPE_p_int32_t, 0 |  0 );
+  res5 = SWIG_ConvertPtr(obj4, &argp5,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res5)) {
     SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iEventOutlet_Joystick" "', argument " "5"" of type '" "int32 const *""'"); 
   }
@@ -160723,7 +150016,7 @@ SWIGINTERN PyObject *_wrap_csMouseEventHelper_NewEvent__SWIG_2(PyObject *SWIGUNU
     SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csMouseEventHelper_NewEvent" "', argument " "5"" of type '" "csMouseEventType""'");
   } 
   arg5 = static_cast< csMouseEventType >(val5);
-  res6 = SWIG_ConvertPtr(obj5, &argp6,SWIGTYPE_p_int32_t, 0 |  0 );
+  res6 = SWIG_ConvertPtr(obj5, &argp6,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res6)) {
     SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csMouseEventHelper_NewEvent" "', argument " "6"" of type '" "int32 const *""'"); 
   }
@@ -160790,7 +150083,7 @@ SWIGINTERN PyObject *_wrap_csMouseEventHelper_NewEvent__SWIG_2(PyObject *SWIGUNU
       if (SWIG_IsNewObj(res12)) delete temp;
     }
   }
-  result = (csEvent *)csMouseEventHelper::NewEvent(*arg1,arg2,arg3,arg4,arg5,(int32_t const *)arg6,arg7,arg8,arg9,arg10,arg11,arg12);
+  result = (csEvent *)csMouseEventHelper::NewEvent(*arg1,arg2,arg3,arg4,arg5,(int const *)arg6,arg7,arg8,arg9,arg10,arg11,arg12);
   resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csEvent, 0 |  0 );
   return resultobj;
 fail:
@@ -160896,7 +150189,7 @@ SWIGINTERN PyObject *_wrap_csMouseEventHelper_NewEvent(PyObject *self, PyObject 
             }
             if (_v) {
               void *vptr = 0;
-              int res = SWIG_ConvertPtr(argv[5], &vptr, SWIGTYPE_p_int32_t, 0);
+              int res = SWIG_ConvertPtr(argv[5], &vptr, SWIGTYPE_p_int, 0);
               _v = SWIG_CheckState(res);
               if (_v) {
                 int res = SWIG_ConvertPtr(argv[6], 0, SWIGTYPE_p_uint8_t, 0);
@@ -161531,7 +150824,7 @@ SWIGINTERN PyObject *_wrap_csJoystickEventHelper_NewEvent__SWIG_1(PyObject *SWIG
     SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "4"" of type '" "int""'");
   } 
   arg4 = static_cast< int >(val4);
-  res5 = SWIG_ConvertPtr(obj4, &argp5,SWIGTYPE_p_int32_t, 0 |  0 );
+  res5 = SWIG_ConvertPtr(obj4, &argp5,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res5)) {
     SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "5"" of type '" "int32 const *""'"); 
   }
@@ -161598,7 +150891,7 @@ SWIGINTERN PyObject *_wrap_csJoystickEventHelper_NewEvent__SWIG_1(PyObject *SWIG
       if (SWIG_IsNewObj(res11)) delete temp;
     }
   }
-  result = (csEvent *)csJoystickEventHelper::NewEvent(*arg1,arg2,arg3,arg4,(int32_t const *)arg5,arg6,arg7,arg8,arg9,arg10,arg11);
+  result = (csEvent *)csJoystickEventHelper::NewEvent(*arg1,arg2,arg3,arg4,(int const *)arg5,arg6,arg7,arg8,arg9,arg10,arg11);
   resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csEvent, 0 |  0 );
   return resultobj;
 fail:
@@ -161638,7 +150931,7 @@ SWIGINTERN PyObject *_wrap_csJoystickEventHelper_NewEvent(PyObject *self, PyObje
           }
           if (_v) {
             void *vptr = 0;
-            int res = SWIG_ConvertPtr(argv[4], &vptr, SWIGTYPE_p_int32_t, 0);
+            int res = SWIG_ConvertPtr(argv[4], &vptr, SWIGTYPE_p_int, 0);
             _v = SWIG_CheckState(res);
             if (_v) {
               int res = SWIG_ConvertPtr(argv[5], 0, SWIGTYPE_p_uint8_t, 0);
@@ -167781,7 +157074,7 @@ SWIGINTERN PyObject *_wrap_iMouseDriver_GetLast__SWIG_1(PyObject *SWIGUNUSEDPARM
   } 
   arg2 = static_cast< uint >(val2);
   result = (int32 *)((iMouseDriver const *)arg1)->GetLast(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int32_t, 0 |  0 );
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int, 0 |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -168013,7 +157306,7 @@ SWIGINTERN PyObject *_wrap_iMouseDriver_DoButton__SWIG_0(PyObject *SWIGUNUSEDPAR
     SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iMouseDriver_DoButton" "', argument " "4"" of type '" "bool""'");
   } 
   arg4 = static_cast< bool >(val4);
-  res5 = SWIG_ConvertPtr(obj4, &argp5,SWIGTYPE_p_int32_t, 0 |  0 );
+  res5 = SWIG_ConvertPtr(obj4, &argp5,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res5)) {
     SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iMouseDriver_DoButton" "', argument " "5"" of type '" "int32 const *""'"); 
   }
@@ -168153,7 +157446,7 @@ SWIGINTERN PyObject *_wrap_iMouseDriver_DoButton(PyObject *self, PyObject *args)
           }
           if (_v) {
             void *vptr = 0;
-            int res = SWIG_ConvertPtr(argv[4], &vptr, SWIGTYPE_p_int32_t, 0);
+            int res = SWIG_ConvertPtr(argv[4], &vptr, SWIGTYPE_p_int, 0);
             _v = SWIG_CheckState(res);
             if (_v) {
               {
@@ -168206,7 +157499,7 @@ SWIGINTERN PyObject *_wrap_iMouseDriver_DoMotion__SWIG_0(PyObject *SWIGUNUSEDPAR
     SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iMouseDriver_DoMotion" "', argument " "2"" of type '" "uint""'");
   } 
   arg2 = static_cast< uint >(val2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_int32_t, 0 |  0 );
+  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res3)) {
     SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iMouseDriver_DoMotion" "', argument " "3"" of type '" "int32 const *""'"); 
   }
@@ -168306,7 +157599,7 @@ SWIGINTERN PyObject *_wrap_iMouseDriver_DoMotion(PyObject *self, PyObject *args)
       }
       if (_v) {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_int32_t, 0);
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_int, 0);
         _v = SWIG_CheckState(res);
         if (_v) {
           {
@@ -168476,7 +157769,7 @@ SWIGINTERN PyObject *_wrap_iJoystickDriver_GetLast__SWIG_0(PyObject *SWIGUNUSEDP
   } 
   arg2 = static_cast< uint >(val2);
   result = (int32 *)((iJoystickDriver const *)arg1)->GetLast(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int32_t, 0 |  0 );
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_int, 0 |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -168664,7 +157957,7 @@ SWIGINTERN PyObject *_wrap_iJoystickDriver_DoButton(PyObject *SWIGUNUSEDPARM(sel
     SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iJoystickDriver_DoButton" "', argument " "4"" of type '" "bool""'");
   } 
   arg4 = static_cast< bool >(val4);
-  res5 = SWIG_ConvertPtr(obj4, &argp5,SWIGTYPE_p_int32_t, 0 |  0 );
+  res5 = SWIG_ConvertPtr(obj4, &argp5,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res5)) {
     SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iJoystickDriver_DoButton" "', argument " "5"" of type '" "int32 const *""'"); 
   }
@@ -168712,7 +158005,7 @@ SWIGINTERN PyObject *_wrap_iJoystickDriver_DoMotion(PyObject *SWIGUNUSEDPARM(sel
     SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iJoystickDriver_DoMotion" "', argument " "2"" of type '" "uint""'");
   } 
   arg2 = static_cast< uint >(val2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_int32_t, 0 |  0 );
+  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res3)) {
     SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iJoystickDriver_DoMotion" "', argument " "3"" of type '" "int32 const *""'"); 
   }
@@ -176980,7 +166273,7 @@ SWIGINTERN PyObject *_wrap_csRadixSorter_Sort__SWIG_1(PyObject *SWIGUNUSEDPARM(s
     SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csRadixSorter_Sort" "', argument " "1"" of type '" "csRadixSorter *""'"); 
   }
   arg1 = reinterpret_cast< csRadixSorter * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int32_t, 0 |  0 );
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_int, 0 |  0 );
   if (!SWIG_IsOK(res2)) {
     SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csRadixSorter_Sort" "', argument " "2"" of type '" "int32 *""'"); 
   }
@@ -177074,7 +166367,7 @@ SWIGINTERN PyObject *_wrap_csRadixSorter_Sort(PyObject *self, PyObject *args) {
     _v = SWIG_CheckState(res);
     if (_v) {
       void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_int32_t, 0);
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_int, 0);
       _v = SWIG_CheckState(res);
       if (_v) {
         {
@@ -238877,311 +228170,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csPluginRequestArray_GetAllocator", _wrap_csPluginRequestArray_GetAllocator, METH_VARARGS, NULL},
 	 { (char *)"csPluginRequestArray_Length", _wrap_csPluginRequestArray_Length, METH_VARARGS, NULL},
 	 { (char *)"csPluginRequestArray_swigregister", csPluginRequestArray_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsKey_Type", _wrap_iAwsKey_Type, METH_VARARGS, NULL},
-	 { (char *)"iAwsKey_Name", _wrap_iAwsKey_Name, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsKey", _wrap_delete_iAwsKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsKey_scfGetVersion", _wrap_iAwsKey_scfGetVersion, METH_VARARGS, NULL},
-	 { (char *)"iAwsKey_swigregister", iAwsKey_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsIntKey_Value", _wrap_iAwsIntKey_Value, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsIntKey", _wrap_delete_iAwsIntKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsIntKey_swigregister", iAwsIntKey_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsFloatKey_Value", _wrap_iAwsFloatKey_Value, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsFloatKey", _wrap_delete_iAwsFloatKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsFloatKey_swigregister", iAwsFloatKey_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsStringKey_Value", _wrap_iAwsStringKey_Value, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsStringKey", _wrap_delete_iAwsStringKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsStringKey_swigregister", iAwsStringKey_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsRectKey_Value", _wrap_iAwsRectKey_Value, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsRectKey", _wrap_delete_iAwsRectKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsRectKey_swigregister", iAwsRectKey_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsRGBKey_Value", _wrap_iAwsRGBKey_Value, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsRGBKey", _wrap_delete_iAwsRGBKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsRGBKey_swigregister", iAwsRGBKey_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsPointKey_Value", _wrap_iAwsPointKey_Value, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsPointKey", _wrap_delete_iAwsPointKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsPointKey_swigregister", iAwsPointKey_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsConnectionKey_Sink", _wrap_iAwsConnectionKey_Sink, METH_VARARGS, NULL},
-	 { (char *)"iAwsConnectionKey_Trigger", _wrap_iAwsConnectionKey_Trigger, METH_VARARGS, NULL},
-	 { (char *)"iAwsConnectionKey_Signal", _wrap_iAwsConnectionKey_Signal, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsConnectionKey", _wrap_delete_iAwsConnectionKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsConnectionKey_swigregister", iAwsConnectionKey_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyContainer_Find", _wrap_iAwsKeyContainer_Find, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyContainer_Children", _wrap_iAwsKeyContainer_Children, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyContainer_Add", _wrap_iAwsKeyContainer_Add, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyContainer_GetAt", _wrap_iAwsKeyContainer_GetAt, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyContainer_Length", _wrap_iAwsKeyContainer_Length, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyContainer_Remove", _wrap_iAwsKeyContainer_Remove, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyContainer_RemoveAll", _wrap_iAwsKeyContainer_RemoveAll, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyContainer_Consume", _wrap_iAwsKeyContainer_Consume, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsKeyContainer", _wrap_delete_iAwsKeyContainer, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyContainer_swigregister", iAwsKeyContainer_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponentNode_ComponentTypeName", _wrap_iAwsComponentNode_ComponentTypeName, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsComponentNode", _wrap_delete_iAwsComponentNode, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponentNode_swigregister", iAwsComponentNode_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAws_GetPrefMgr", _wrap_iAws_GetPrefMgr, METH_VARARGS, NULL},
-	 { (char *)"iAws_GetSinkMgr", _wrap_iAws_GetSinkMgr, METH_VARARGS, NULL},
-	 { (char *)"iAws_SetPrefMgr", _wrap_iAws_SetPrefMgr, METH_VARARGS, NULL},
-	 { (char *)"iAws_GetStringTable", _wrap_iAws_GetStringTable, METH_VARARGS, NULL},
-	 { (char *)"iAws_RegisterComponentFactory", _wrap_iAws_RegisterComponentFactory, METH_VARARGS, NULL},
-	 { (char *)"iAws_FindComponentFactory", _wrap_iAws_FindComponentFactory, METH_VARARGS, NULL},
-	 { (char *)"iAws_GetTopComponent", _wrap_iAws_GetTopComponent, METH_VARARGS, NULL},
-	 { (char *)"iAws_SetTopComponent", _wrap_iAws_SetTopComponent, METH_VARARGS, NULL},
-	 { (char *)"iAws_GetFocusedComponent", _wrap_iAws_GetFocusedComponent, METH_VARARGS, NULL},
-	 { (char *)"iAws_SetFocusedComponent", _wrap_iAws_SetFocusedComponent, METH_VARARGS, NULL},
-	 { (char *)"iAws_GetKeyboardFocusedComponent", _wrap_iAws_GetKeyboardFocusedComponent, METH_VARARGS, NULL},
-	 { (char *)"iAws_ComponentAt", _wrap_iAws_ComponentAt, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseInComponent", _wrap_iAws_MouseInComponent, METH_VARARGS, NULL},
-	 { (char *)"iAws_Print", _wrap_iAws_Print, METH_VARARGS, NULL},
-	 { (char *)"iAws_Redraw", _wrap_iAws_Redraw, METH_VARARGS, NULL},
-	 { (char *)"iAws_Mark", _wrap_iAws_Mark, METH_VARARGS, NULL},
-	 { (char *)"iAws_Unmark", _wrap_iAws_Unmark, METH_VARARGS, NULL},
-	 { (char *)"iAws_Erase", _wrap_iAws_Erase, METH_VARARGS, NULL},
-	 { (char *)"iAws_MaskEraser", _wrap_iAws_MaskEraser, METH_VARARGS, NULL},
-	 { (char *)"iAws_InvalidateUpdateStore", _wrap_iAws_InvalidateUpdateStore, METH_VARARGS, NULL},
-	 { (char *)"iAws_CaptureMouse", _wrap_iAws_CaptureMouse, METH_VARARGS, NULL},
-	 { (char *)"iAws_ReleaseMouse", _wrap_iAws_ReleaseMouse, METH_VARARGS, NULL},
-	 { (char *)"iAws_SetModal", _wrap_iAws_SetModal, METH_VARARGS, NULL},
-	 { (char *)"iAws_UnSetModal", _wrap_iAws_UnSetModal, METH_VARARGS, NULL},
-	 { (char *)"iAws_HandleEvent", _wrap_iAws_HandleEvent, METH_VARARGS, NULL},
-	 { (char *)"iAws_GetCanvas", _wrap_iAws_GetCanvas, METH_VARARGS, NULL},
-	 { (char *)"iAws_G2D", _wrap_iAws_G2D, METH_VARARGS, NULL},
-	 { (char *)"iAws_G3D", _wrap_iAws_G3D, METH_VARARGS, NULL},
-	 { (char *)"iAws_CreateWindowFrom", _wrap_iAws_CreateWindowFrom, METH_VARARGS, NULL},
-	 { (char *)"iAws_CreateEmbeddableComponent", _wrap_iAws_CreateEmbeddableComponent, METH_VARARGS, NULL},
-	 { (char *)"iAws_CreateParmList", _wrap_iAws_CreateParmList, METH_VARARGS, NULL},
-	 { (char *)"iAws_CreateTransition", _wrap_iAws_CreateTransition, METH_VARARGS, NULL},
-	 { (char *)"iAws_CreateTransitionEx", _wrap_iAws_CreateTransitionEx, METH_VARARGS, NULL},
-	 { (char *)"iAws_SetFlag", _wrap_iAws_SetFlag, METH_VARARGS, NULL},
-	 { (char *)"iAws_ClearFlag", _wrap_iAws_ClearFlag, METH_VARARGS, NULL},
-	 { (char *)"iAws_GetFlags", _wrap_iAws_GetFlags, METH_VARARGS, NULL},
-	 { (char *)"iAws_GetObjectRegistry", _wrap_iAws_GetObjectRegistry, METH_VARARGS, NULL},
-	 { (char *)"iAws_AllWindowsHidden", _wrap_iAws_AllWindowsHidden, METH_VARARGS, NULL},
-	 { (char *)"iAws_ComponentIsInTransition", _wrap_iAws_ComponentIsInTransition, METH_VARARGS, NULL},
-	 { (char *)"iAws_ComponentDestroyed", _wrap_iAws_ComponentDestroyed, METH_VARARGS, NULL},
-	 { (char *)"iAws_DeleteMarkedComponents", _wrap_iAws_DeleteMarkedComponents, METH_VARARGS, NULL},
-	 { (char *)"iAws_MarkToDeleteRecursively", _wrap_iAws_MarkToDeleteRecursively, METH_VARARGS, NULL},
-	 { (char *)"iAws_PreProcess_set", _wrap_iAws_PreProcess_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_PreProcess_get", _wrap_iAws_PreProcess_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseDown_set", _wrap_iAws_MouseDown_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseDown_get", _wrap_iAws_MouseDown_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseUp_set", _wrap_iAws_MouseUp_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseUp_get", _wrap_iAws_MouseUp_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseClick_set", _wrap_iAws_MouseClick_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseClick_get", _wrap_iAws_MouseClick_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseMove_set", _wrap_iAws_MouseMove_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseMove_get", _wrap_iAws_MouseMove_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_KeyboardDown_set", _wrap_iAws_KeyboardDown_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_KeyboardDown_get", _wrap_iAws_KeyboardDown_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_KeyboardUp_set", _wrap_iAws_KeyboardUp_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_KeyboardUp_get", _wrap_iAws_KeyboardUp_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseEnter_set", _wrap_iAws_MouseEnter_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseEnter_get", _wrap_iAws_MouseEnter_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseExit_set", _wrap_iAws_MouseExit_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_MouseExit_get", _wrap_iAws_MouseExit_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_LoseFocus_set", _wrap_iAws_LoseFocus_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_LoseFocus_get", _wrap_iAws_LoseFocus_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_GainFocus_set", _wrap_iAws_GainFocus_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_GainFocus_get", _wrap_iAws_GainFocus_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_GroupOff_set", _wrap_iAws_GroupOff_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_GroupOff_get", _wrap_iAws_GroupOff_get, METH_VARARGS, NULL},
-	 { (char *)"iAws_FrameStart_set", _wrap_iAws_FrameStart_set, METH_VARARGS, NULL},
-	 { (char *)"iAws_FrameStart_get", _wrap_iAws_FrameStart_get, METH_VARARGS, NULL},
-	 { (char *)"delete_iAws", _wrap_delete_iAws, METH_VARARGS, NULL},
-	 { (char *)"iAws_scfGetVersion", _wrap_iAws_scfGetVersion, METH_VARARGS, NULL},
-	 { (char *)"iAws_SetupCanvas", _wrap_iAws_SetupCanvas, METH_VARARGS, NULL},
-	 { (char *)"iAws_swigregister", iAws_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_Setup", _wrap_iAwsPrefManager_Setup, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_Load", _wrap_iAwsPrefManager_Load, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_NameToId", _wrap_iAwsPrefManager_NameToId, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_SelectDefaultSkin", _wrap_iAwsPrefManager_SelectDefaultSkin, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_LookupIntKey", _wrap_iAwsPrefManager_LookupIntKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_LookupStringKey", _wrap_iAwsPrefManager_LookupStringKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_LookupRectKey", _wrap_iAwsPrefManager_LookupRectKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_LookupRGBKey", _wrap_iAwsPrefManager_LookupRGBKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_LookupPointKey", _wrap_iAwsPrefManager_LookupPointKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetInt", _wrap_iAwsPrefManager_GetInt, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetFloat", _wrap_iAwsPrefManager_GetFloat, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetRect", _wrap_iAwsPrefManager_GetRect, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetString", _wrap_iAwsPrefManager_GetString, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetRGB", _wrap_iAwsPrefManager_GetRGB, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_FindWindowDef", _wrap_iAwsPrefManager_FindWindowDef, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_FindSkinDef", _wrap_iAwsPrefManager_FindSkinDef, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_RemoveWindowDef", _wrap_iAwsPrefManager_RemoveWindowDef, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_RemoveAllWindowDefs", _wrap_iAwsPrefManager_RemoveAllWindowDefs, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_RemoveSkinDef", _wrap_iAwsPrefManager_RemoveSkinDef, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_RemoveAllSkinDefs", _wrap_iAwsPrefManager_RemoveAllSkinDefs, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_SetColor", _wrap_iAwsPrefManager_SetColor, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetColor", _wrap_iAwsPrefManager_GetColor, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_FindColor", _wrap_iAwsPrefManager_FindColor, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetDefaultFont", _wrap_iAwsPrefManager_GetDefaultFont, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetFont", _wrap_iAwsPrefManager_GetFont, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetTexture", _wrap_iAwsPrefManager_GetTexture, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_SetTextureManager", _wrap_iAwsPrefManager_SetTextureManager, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_SetFontServer", _wrap_iAwsPrefManager_SetFontServer, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_SetDefaultFont", _wrap_iAwsPrefManager_SetDefaultFont, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_SetWindowMgr", _wrap_iAwsPrefManager_SetWindowMgr, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_SetupPalette", _wrap_iAwsPrefManager_SetupPalette, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_RegisterConstant", _wrap_iAwsPrefManager_RegisterConstant, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_ConstantExists", _wrap_iAwsPrefManager_ConstantExists, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetConstantValue", _wrap_iAwsPrefManager_GetConstantValue, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_CreateKeyFactory", _wrap_iAwsPrefManager_CreateKeyFactory, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_CreateConnectionNodeFactory", _wrap_iAwsPrefManager_CreateConnectionNodeFactory, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_AddCustomStringProperty", _wrap_iAwsPrefManager_AddCustomStringProperty, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_GetCustomStringProperties", _wrap_iAwsPrefManager_GetCustomStringProperties, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsPrefManager", _wrap_delete_iAwsPrefManager, METH_VARARGS, NULL},
-	 { (char *)"iAwsPrefManager_swigregister", iAwsPrefManager_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsSinkManager_Setup", _wrap_iAwsSinkManager_Setup, METH_VARARGS, NULL},
-	 { (char *)"iAwsSinkManager_RegisterSink", _wrap_iAwsSinkManager_RegisterSink, METH_VARARGS, NULL},
-	 { (char *)"iAwsSinkManager_RemoveSink", _wrap_iAwsSinkManager_RemoveSink, METH_VARARGS, NULL},
-	 { (char *)"iAwsSinkManager_FindSink", _wrap_iAwsSinkManager_FindSink, METH_VARARGS, NULL},
-	 { (char *)"iAwsSinkManager_CreateSink", _wrap_iAwsSinkManager_CreateSink, METH_VARARGS, NULL},
-	 { (char *)"iAwsSinkManager_CreateSlot", _wrap_iAwsSinkManager_CreateSlot, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsSinkManager", _wrap_delete_iAwsSinkManager, METH_VARARGS, NULL},
-	 { (char *)"iAwsSinkManager_swigregister", iAwsSinkManager_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsSink_GetTriggerID", _wrap_iAwsSink_GetTriggerID, METH_VARARGS, NULL},
-	 { (char *)"iAwsSink_HandleTrigger", _wrap_iAwsSink_HandleTrigger, METH_VARARGS, NULL},
-	 { (char *)"iAwsSink_RegisterTrigger", _wrap_iAwsSink_RegisterTrigger, METH_VARARGS, NULL},
-	 { (char *)"iAwsSink_GetError", _wrap_iAwsSink_GetError, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsSink", _wrap_delete_iAwsSink, METH_VARARGS, NULL},
-	 { (char *)"iAwsSink_swigregister", iAwsSink_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsSource_WindowManager", _wrap_iAwsSource_WindowManager, METH_VARARGS, NULL},
-	 { (char *)"iAwsSource_GetComponent", _wrap_iAwsSource_GetComponent, METH_VARARGS, NULL},
-	 { (char *)"iAwsSource_RegisterSlot", _wrap_iAwsSource_RegisterSlot, METH_VARARGS, NULL},
-	 { (char *)"iAwsSource_UnregisterSlot", _wrap_iAwsSource_UnregisterSlot, METH_VARARGS, NULL},
-	 { (char *)"iAwsSource_Broadcast", _wrap_iAwsSource_Broadcast, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsSource", _wrap_delete_iAwsSource, METH_VARARGS, NULL},
-	 { (char *)"iAwsSource_swigregister", iAwsSource_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsSlot_Connect", _wrap_iAwsSlot_Connect, METH_VARARGS, NULL},
-	 { (char *)"iAwsSlot_Disconnect", _wrap_iAwsSlot_Disconnect, METH_VARARGS, NULL},
-	 { (char *)"iAwsSlot_Emit", _wrap_iAwsSlot_Emit, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsSlot", _wrap_delete_iAwsSlot, METH_VARARGS, NULL},
-	 { (char *)"iAwsSlot_swigregister", iAwsSlot_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsLayoutManager_SetOwner", _wrap_iAwsLayoutManager_SetOwner, METH_VARARGS, NULL},
-	 { (char *)"iAwsLayoutManager_AddComponent", _wrap_iAwsLayoutManager_AddComponent, METH_VARARGS, NULL},
-	 { (char *)"iAwsLayoutManager_RemoveComponent", _wrap_iAwsLayoutManager_RemoveComponent, METH_VARARGS, NULL},
-	 { (char *)"iAwsLayoutManager_LayoutComponents", _wrap_iAwsLayoutManager_LayoutComponents, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsLayoutManager", _wrap_delete_iAwsLayoutManager, METH_VARARGS, NULL},
-	 { (char *)"iAwsLayoutManager_swigregister", iAwsLayoutManager_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Create", _wrap_iAwsComponent_Create, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Setup", _wrap_iAwsComponent_Setup, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_HandleEvent", _wrap_iAwsComponent_HandleEvent, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_GetProperty", _wrap_iAwsComponent_GetProperty, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetProperty", _wrap_iAwsComponent_SetProperty, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Execute", _wrap_iAwsComponent_Execute, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Invalidate", _wrap_iAwsComponent_Invalidate, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Frame", _wrap_iAwsComponent_Frame, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_ClientFrame", _wrap_iAwsComponent_ClientFrame, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Type", _wrap_iAwsComponent_Type, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetFlag", _wrap_iAwsComponent_SetFlag, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_ClearFlag", _wrap_iAwsComponent_ClearFlag, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Flags", _wrap_iAwsComponent_Flags, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_WindowManager", _wrap_iAwsComponent_WindowManager, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Parent", _wrap_iAwsComponent_Parent, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Window", _wrap_iAwsComponent_Window, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Layout", _wrap_iAwsComponent_Layout, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetParent", _wrap_iAwsComponent_SetParent, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetLayout", _wrap_iAwsComponent_SetLayout, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_AddToLayout", _wrap_iAwsComponent_AddToLayout, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_getPreferredSize", _wrap_iAwsComponent_getPreferredSize, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_setPreferredSize", _wrap_iAwsComponent_setPreferredSize, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_clearPreferredSize", _wrap_iAwsComponent_clearPreferredSize, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_getMinimumSize", _wrap_iAwsComponent_getMinimumSize, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_getInsets", _wrap_iAwsComponent_getInsets, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Overlaps", _wrap_iAwsComponent_Overlaps, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_isHidden", _wrap_iAwsComponent_isHidden, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetFocusable", _wrap_iAwsComponent_SetFocusable, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Focusable", _wrap_iAwsComponent_Focusable, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_isFocused", _wrap_iAwsComponent_isFocused, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_IsMaximized", _wrap_iAwsComponent_IsMaximized, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Hide", _wrap_iAwsComponent_Hide, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Show", _wrap_iAwsComponent_Show, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetFocus", _wrap_iAwsComponent_SetFocus, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_UnsetFocus", _wrap_iAwsComponent_UnsetFocus, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Move", _wrap_iAwsComponent_Move, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_MoveTo", _wrap_iAwsComponent_MoveTo, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Resize", _wrap_iAwsComponent_Resize, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_ResizeTo", _wrap_iAwsComponent_ResizeTo, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Maximize", _wrap_iAwsComponent_Maximize, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_UnMaximize", _wrap_iAwsComponent_UnMaximize, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_LayoutChildren", _wrap_iAwsComponent_LayoutChildren, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_isDeaf", _wrap_iAwsComponent_isDeaf, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetDeaf", _wrap_iAwsComponent_SetDeaf, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_GetID", _wrap_iAwsComponent_GetID, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetID", _wrap_iAwsComponent_SetID, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_FindChild", _wrap_iAwsComponent_FindChild, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_DoFindChild", _wrap_iAwsComponent_DoFindChild, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_ChildAt", _wrap_iAwsComponent_ChildAt, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_AddChild", _wrap_iAwsComponent_AddChild, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_RemoveChild", _wrap_iAwsComponent_RemoveChild, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_GetChildCount", _wrap_iAwsComponent_GetChildCount, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_GetTopChild", _wrap_iAwsComponent_GetTopChild, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_ComponentAbove", _wrap_iAwsComponent_ComponentAbove, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_ComponentBelow", _wrap_iAwsComponent_ComponentBelow, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetComponentAbove", _wrap_iAwsComponent_SetComponentAbove, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetComponentBelow", _wrap_iAwsComponent_SetComponentBelow, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_AddToTabOrder", _wrap_iAwsComponent_AddToTabOrder, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_TabNext", _wrap_iAwsComponent_TabNext, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_TabPrev", _wrap_iAwsComponent_TabPrev, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_GetTabLength", _wrap_iAwsComponent_GetTabLength, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_GetTabComponent", _wrap_iAwsComponent_GetTabComponent, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_GetFirstFocusableChild", _wrap_iAwsComponent_GetFirstFocusableChild, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Raise", _wrap_iAwsComponent_Raise, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Lower", _wrap_iAwsComponent_Lower, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_HasChildren", _wrap_iAwsComponent_HasChildren, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetRedrawTag", _wrap_iAwsComponent_SetRedrawTag, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_RedrawTag", _wrap_iAwsComponent_RedrawTag, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnDraw", _wrap_iAwsComponent_OnDraw, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnMouseDown", _wrap_iAwsComponent_OnMouseDown, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnMouseUp", _wrap_iAwsComponent_OnMouseUp, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnMouseMove", _wrap_iAwsComponent_OnMouseMove, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnMouseClick", _wrap_iAwsComponent_OnMouseClick, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnMouseDoubleClick", _wrap_iAwsComponent_OnMouseDoubleClick, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnMouseExit", _wrap_iAwsComponent_OnMouseExit, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnMouseEnter", _wrap_iAwsComponent_OnMouseEnter, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnKeyboard", _wrap_iAwsComponent_OnKeyboard, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnLostFocus", _wrap_iAwsComponent_OnLostFocus, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnGainFocus", _wrap_iAwsComponent_OnGainFocus, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnFrame", _wrap_iAwsComponent_OnFrame, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnAdded", _wrap_iAwsComponent_OnAdded, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnResized", _wrap_iAwsComponent_OnResized, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnChildMoved", _wrap_iAwsComponent_OnChildMoved, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnRaise", _wrap_iAwsComponent_OnRaise, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnLower", _wrap_iAwsComponent_OnLower, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnChildHide", _wrap_iAwsComponent_OnChildHide, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnChildShow", _wrap_iAwsComponent_OnChildShow, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnSetFocus", _wrap_iAwsComponent_OnSetFocus, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_OnUnsetFocus", _wrap_iAwsComponent_OnUnsetFocus, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_Unlink", _wrap_iAwsComponent_Unlink, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_LinkAbove", _wrap_iAwsComponent_LinkAbove, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_LinkBelow", _wrap_iAwsComponent_LinkBelow, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_SetTopChild", _wrap_iAwsComponent_SetTopChild, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_MarkToDelete", _wrap_iAwsComponent_MarkToDelete, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_GetMarkToDelete", _wrap_iAwsComponent_GetMarkToDelete, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsComponent", _wrap_delete_iAwsComponent, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponent_swigregister", iAwsComponent_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponentFactory_Create", _wrap_iAwsComponentFactory_Create, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponentFactory_Register", _wrap_iAwsComponentFactory_Register, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponentFactory_RegisterConstant", _wrap_iAwsComponentFactory_RegisterConstant, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsComponentFactory", _wrap_delete_iAwsComponentFactory, METH_VARARGS, NULL},
-	 { (char *)"iAwsComponentFactory_swigregister", iAwsComponentFactory_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_Initialize", _wrap_iAwsKeyFactory_Initialize, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_AddToWindowList", _wrap_iAwsKeyFactory_AddToWindowList, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_AddFactory", _wrap_iAwsKeyFactory_AddFactory, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_AddIntKey", _wrap_iAwsKeyFactory_AddIntKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_AddStringKey", _wrap_iAwsKeyFactory_AddStringKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_AddRectKey", _wrap_iAwsKeyFactory_AddRectKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_AddRGBKey", _wrap_iAwsKeyFactory_AddRGBKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_AddPointKey", _wrap_iAwsKeyFactory_AddPointKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_AddConnectionKey", _wrap_iAwsKeyFactory_AddConnectionKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_AddConnectionNode", _wrap_iAwsKeyFactory_AddConnectionNode, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_GetThisNode", _wrap_iAwsKeyFactory_GetThisNode, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsKeyFactory", _wrap_delete_iAwsKeyFactory, METH_VARARGS, NULL},
-	 { (char *)"iAwsKeyFactory_swigregister", iAwsKeyFactory_swigregister, METH_VARARGS, NULL},
-	 { (char *)"iAwsConnectionNodeFactory_Initialize", _wrap_iAwsConnectionNodeFactory_Initialize, METH_VARARGS, NULL},
-	 { (char *)"iAwsConnectionNodeFactory_AddConnectionKey", _wrap_iAwsConnectionNodeFactory_AddConnectionKey, METH_VARARGS, NULL},
-	 { (char *)"iAwsConnectionNodeFactory_GetThisNode", _wrap_iAwsConnectionNodeFactory_GetThisNode, METH_VARARGS, NULL},
-	 { (char *)"delete_iAwsConnectionNodeFactory", _wrap_delete_iAwsConnectionNodeFactory, METH_VARARGS, NULL},
-	 { (char *)"iAwsConnectionNodeFactory_swigregister", iAwsConnectionNodeFactory_swigregister, METH_VARARGS, NULL},
 	 { (char *)"csVertexStatus_Type_set", _wrap_csVertexStatus_Type_set, METH_VARARGS, NULL},
 	 { (char *)"csVertexStatus_Type_get", _wrap_csVertexStatus_Type_get, METH_VARARGS, NULL},
 	 { (char *)"csVertexStatus_Vertex_set", _wrap_csVertexStatus_Vertex_set, METH_VARARGS, NULL},
@@ -243507,9 +232495,6 @@ static void *_p_csStringTo_p_csStringBase(void *x) {
 static void *_p_csShaderVariableTo_p_csRefCount(void *x) {
     return (void *)((csRefCount *)  ((csShaderVariable *) x));
 }
-static void *_p_p_iAwsRGBKeyTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsKey *) ((iAwsRGBKey **) x));
-}
 static void *_p_p_iEventTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iEvent **) x));
 }
@@ -243573,9 +232558,6 @@ static void *_p_p_iParameterESMTo_p_p_iBase(void *x) {
 static void *_p_p_iSndSysSoftwareOutputFilterTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSndSysSoftwareOutputFilter **) x));
 }
-static void *_p_p_iAwsIntKeyTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsKey *) ((iAwsIntKey **) x));
-}
 static void *_p_p_iParticleBuiltinEmitterCylinderTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iParticleEmitter *)(iParticleBuiltinEmitterBase *) ((iParticleBuiltinEmitterCylinder **) x));
 }
@@ -243600,11 +232582,8 @@ static void *_p_p_iODEJointStateTo_p_p_iBase(void *x) {
 static void *_p_p_iODEGeneralJointStateTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iODEGeneralJointState **) x));
 }
-static void *_p_p_iMeshFactoryWrapperTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iMeshFactoryWrapper **) x));
-}
-static void *_p_p_iMeshWrapperTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iMeshWrapper **) x));
+static void *_p_p_iSndSysWrapperTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysWrapper **) x));
 }
 static void *_p_p_iTextureWrapperTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iTextureWrapper **) x));
@@ -243612,11 +232591,14 @@ static void *_p_p_iTextureWrapperTo_p_p_iBase(void *x) {
 static void *_p_p_iMaterialWrapperTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iMaterialWrapper **) x));
 }
+static void *_p_p_iMeshWrapperTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iMeshWrapper **) x));
+}
+static void *_p_p_iMeshFactoryWrapperTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iMeshFactoryWrapper **) x));
+}
 static void *_p_p_iStringTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iString **) x));
-}
-static void *_p_p_iSndSysWrapperTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSndSysWrapper **) x));
 }
 static void *_p_p_iSequenceWrapperTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSequenceWrapper **) x));
@@ -243642,11 +232624,11 @@ static void *_p_p_iSprite2DUVAnimationTo_p_p_iBase(void *x) {
 static void *_p_p_iSkeletonAnimationTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSkeletonAnimation **) x));
 }
-static void *_p_p_iPolygonMeshTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iPolygonMesh **) x));
-}
 static void *_p_p_csPolygonMeshTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iPolygonMesh *)(scfImplementation1<csPolygonMesh,iPolygonMesh > *) ((csPolygonMesh **) x));
+}
+static void *_p_p_iPolygonMeshTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iPolygonMesh **) x));
 }
 static void *_p_p_iTerrainFactoryStateTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iTerrainFactoryState **) x));
@@ -243717,17 +232699,17 @@ static void *_p_p_iReporterTo_p_p_iBase(void *x) {
 static void *_p_p_iPathTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iPath **) x));
 }
-static void *_p_p_iVisibilityObjectIteratorTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iVisibilityObjectIterator **) x));
-}
-static void *_p_p_iMeshWrapperIteratorTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iMeshWrapperIterator **) x));
-}
 static void *_p_p_iLightIteratorTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iLightIterator **) x));
 }
 static void *_p_p_iSectorIteratorTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSectorIterator **) x));
+}
+static void *_p_p_iMeshWrapperIteratorTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iMeshWrapperIterator **) x));
+}
+static void *_p_p_iVisibilityObjectIteratorTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iVisibilityObjectIterator **) x));
 }
 static void *_p_p_iObjectIteratorTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iObjectIterator **) x));
@@ -243765,11 +232747,8 @@ static void *_p_p_iObjectRegistryTo_p_p_iBase(void *x) {
 static void *_p_p_iEventNameRegistryTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iEventNameRegistry **) x));
 }
-static void *_p_p_iVisibilityCullerListenerTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iVisibilityCullerListener **) x));
-}
-static void *_p_p_iMovableListenerTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iMovableListener **) x));
+static void *_p_p_iSndSysListenerTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysListener **) x));
 }
 static void *_p_p_iObjectModelListenerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iObjectModelListener **) x));
@@ -243777,8 +232756,11 @@ static void *_p_p_iObjectModelListenerTo_p_p_iBase(void *x) {
 static void *_p_p_iCameraSectorListenerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iCameraSectorListener **) x));
 }
-static void *_p_p_iSndSysListenerTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSndSysListener **) x));
+static void *_p_p_iMovableListenerTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iMovableListener **) x));
+}
+static void *_p_p_iVisibilityCullerListenerTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iVisibilityCullerListener **) x));
 }
 static void *_p_p_iObjectNameChangeListenerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iObjectNameChangeListener **) x));
@@ -243792,14 +232774,14 @@ static void *_p_p_iReporterListenerTo_p_p_iBase(void *x) {
 static void *_p_p_iStandardReporterListenerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iStandardReporterListener **) x));
 }
-static void *_p_p_iSprite2DUVAnimationFrameTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSprite2DUVAnimationFrame **) x));
+static void *_p_p_iSndSysRendererSoftwareTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysRendererSoftware **) x));
 }
 static void *_p_p_iSndSysSourceSoftwareTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iSndSysSource *) ((iSndSysSourceSoftware **) x));
 }
-static void *_p_p_iSndSysRendererSoftwareTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSndSysRendererSoftware **) x));
+static void *_p_p_iSprite2DUVAnimationFrameTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSprite2DUVAnimationFrame **) x));
 }
 static void *_p_p_iDecalTemplateTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iDecalTemplate **) x));
@@ -243819,9 +232801,6 @@ static void *_p_p_iSequenceTriggerTo_p_p_iBase(void *x) {
 static void *_p_p_iPortalContainerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iPortalContainer **) x));
 }
-static void *_p_p_iAwsKeyContainerTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsKey *) ((iAwsKeyContainer **) x));
-}
 static void *_p_p_iODESliderJointTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iODEGeneralJointState *) ((iODESliderJoint **) x));
 }
@@ -243831,17 +232810,23 @@ static void *_p_p_iODEAMotorJointTo_p_p_iBase(void *x) {
 static void *_p_p_iODEHinge2JointTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iODEGeneralJointState *) ((iODEHinge2Joint **) x));
 }
-static void *_p_p_iRegionListTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iRegionList **) x));
-}
 static void *_p_p_iCameraPositionListTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iCameraPositionList **) x));
+}
+static void *_p_p_iRegionListTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iRegionList **) x));
 }
 static void *_p_p_iSpriteActionTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSpriteAction **) x));
 }
 static void *_p_p_iLightListTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iLightList **) x));
+}
+static void *_p_p_iSndSysRendererCallbackTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysRendererCallback **) x));
+}
+static void *_p_p_iSndSysStreamCallbackTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysStreamCallback **) x));
 }
 static void *_p_p_iMeshObjectDrawCallbackTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iMeshObjectDrawCallback **) x));
@@ -243855,20 +232840,17 @@ static void *_p_p_iSkeletonAnimationCallbackTo_p_p_iBase(void *x) {
 static void *_p_p_iSkeletonBoneUpdateCallbackTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSkeletonBoneUpdateCallback **) x));
 }
-static void *_p_p_iPortalCallbackTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iPortalCallback **) x));
-}
-static void *_p_p_iLightCallbackTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iLightCallback **) x));
-}
-static void *_p_p_iSectorCallbackTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSectorCallback **) x));
+static void *_p_p_iLightVisibleCallbackTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iLightVisibleCallback **) x));
 }
 static void *_p_p_iSectorMeshCallbackTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSectorMeshCallback **) x));
 }
-static void *_p_p_iLightVisibleCallbackTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iLightVisibleCallback **) x));
+static void *_p_p_iSectorCallbackTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSectorCallback **) x));
+}
+static void *_p_p_iLightCallbackTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iLightCallback **) x));
 }
 static void *_p_p_iEngineFrameCallbackTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iEngineFrameCallback **) x));
@@ -243882,14 +232864,11 @@ static void *_p_p_iTextureCallbackTo_p_p_iBase(void *x) {
 static void *_p_p_iMeshDrawCallbackTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iMeshDrawCallback **) x));
 }
+static void *_p_p_iPortalCallbackTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iPortalCallback **) x));
+}
 static void *_p_p_iVisibilityObjectTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iVisibilityObject **) x));
-}
-static void *_p_p_iSndSysStreamCallbackTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSndSysStreamCallback **) x));
-}
-static void *_p_p_iSndSysRendererCallbackTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSndSysRendererCallback **) x));
 }
 static void *_p_p_iObjectTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iObject **) x));
@@ -244023,9 +233002,6 @@ static void *_p_p_iEventQueueTo_p_p_iBase(void *x) {
 static void *_p_p_iRigidBodyTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iRigidBody **) x));
 }
-static void *_p_p_iAwsComponentNodeTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsKey *)(iAwsKeyContainer *) ((iAwsComponentNode **) x));
-}
 static void *_p_p_iEventOutletTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iEventOutlet **) x));
 }
@@ -244065,14 +233041,8 @@ static void *_p_p__csPyEventHandlerTo_p_p_iBase(void *x) {
 static void *_p_p_iPortalTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iPortal **) x));
 }
-static void *_p_p_iAwsTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAws **) x));
-}
 static void *_p_p_iEngineSequenceParametersTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iEngineSequenceParameters **) x));
-}
-static void *_p_p_iAwsKeyTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsKey **) x));
 }
 static void *_p_p_scfImplementation1TcsImageBase_iImage_tTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iImage *) ((scfImplementation1<csImageBase,iImage > **) x));
@@ -244101,9 +233071,6 @@ static void *_p_p_iKeyComposerTo_p_p_iBase(void *x) {
 static void *_p_p_iMaterialListTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iMaterialList **) x));
 }
-static void *_p_p_iAwsRectKeyTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsKey *) ((iAwsRectKey **) x));
-}
 static void *_p_p_iParticleBuiltinEffectorVelocityFieldTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iParticleEffector *) ((iParticleBuiltinEffectorVelocityField **) x));
 }
@@ -244122,20 +233089,11 @@ static void *_p_p_iParticleBuiltinEmitterConeTo_p_p_iBase(void *x) {
 static void *_p_p_iSndSysRendererTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSndSysRenderer **) x));
 }
-static void *_p_p_iAwsComponentTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsSource *) ((iAwsComponent **) x));
-}
 static void *_p_p_iComponentTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iComponent **) x));
 }
-static void *_p_p_iAwsStringKeyTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsKey *) ((iAwsStringKey **) x));
-}
 static void *_p_p_iGenMeshSkeletonControlStateTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iGenMeshSkeletonControlState **) x));
-}
-static void *_p_p_iAwsSourceTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsSource **) x));
 }
 static void *_p_p_iSndSysSourceTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSndSysSource **) x));
@@ -244145,6 +233103,9 @@ static void *_p_p_iParticleBuiltinEffectorForceTo_p_p_iBase(void *x) {
 }
 static void *_p_p_iVFSTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iVFS **) x));
+}
+static void *_p_p_iSndSysSoftwareDriverTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysSoftwareDriver **) x));
 }
 static void *_p_p_iParticleBuiltinEffectorFactoryTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iParticleBuiltinEffectorFactory **) x));
@@ -244170,20 +233131,8 @@ static void *_p_p_iSkeletonBoneFactoryTo_p_p_iBase(void *x) {
 static void *_p_p_iGenMeshAnimationControlFactoryTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iGenMeshAnimationControlFactory **) x));
 }
-static void *_p_p_iAwsConnectionNodeFactoryTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsConnectionNodeFactory **) x));
-}
-static void *_p_p_iAwsKeyFactoryTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsKeyFactory **) x));
-}
-static void *_p_p_iAwsComponentFactoryTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsComponentFactory **) x));
-}
 static void *_p_p_iFactoryTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iFactory **) x));
-}
-static void *_p_p_iSndSysSoftwareDriverTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSndSysSoftwareDriver **) x));
 }
 static void *_p_p_iMouseDriverTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iMouseDriver **) x));
@@ -244191,17 +233140,14 @@ static void *_p_p_iMouseDriverTo_p_p_iBase(void *x) {
 static void *_p_p_iJoystickDriverTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iJoystickDriver **) x));
 }
+static void *_p_p_iSndSysLoaderTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysLoader **) x));
+}
 static void *_p_p_iLoaderTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iLoader **) x));
 }
 static void *_p_p_iFrustumViewUserdataTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iFrustumViewUserdata **) x));
-}
-static void *_p_p_iAwsSinkTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsSink **) x));
-}
-static void *_p_p_iSndSysLoaderTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSndSysLoader **) x));
 }
 static void *_p_p_iShaderTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iShaderVariableContext *) ((iShader **) x));
@@ -244227,9 +233173,6 @@ static void *_p_p_iFontDeleteNotifyTo_p_p_iBase(void *x) {
 static void *_p_p_iThingStateTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iThingState **) x));
 }
-static void *_p_p_iAwsFloatKeyTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsKey *) ((iAwsFloatKey **) x));
-}
 static void *_p_p_iJointTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iJoint **) x));
 }
@@ -244253,9 +233196,6 @@ static void *_p_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_p_iBase(void *x) {
 }
 static void *_p_p_iSkeletonBoneTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSkeletonBone **) x));
-}
-static void *_p_p_iAwsSlotTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsSlot **) x));
 }
 static void *_p_p_iArrayReadOnlyTiSceneNode_p_tTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iArrayReadOnly<iSceneNode * > **) x));
@@ -244296,9 +233236,6 @@ static void *_p_p_iPolygonHandleTo_p_p_iBase(void *x) {
 static void *_p_p_iObjectModelTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iObjectModel **) x));
 }
-static void *_p_p_iAwsConnectionKeyTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsKey *) ((iAwsConnectionKey **) x));
-}
 static void *_p_p_scfImplementation1T_csPyEventHandler_iEventHandler_tTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iEventHandler *) ((scfImplementation1<_csPyEventHandler,iEventHandler > **) x));
 }
@@ -244323,23 +233260,14 @@ static void *_p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterf
 static void *_p_p_iColoredVerticesTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *)(iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices **) x));
 }
-static void *_p_p_iDecalManagerTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iDecalManager **) x));
-}
-static void *_p_p_iAwsLayoutManagerTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsLayoutManager **) x));
-}
-static void *_p_p_iAwsSinkManagerTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsSinkManager **) x));
-}
-static void *_p_p_iAwsPrefManagerTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iAwsPrefManager **) x));
+static void *_p_p_iCacheManagerTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iCacheManager **) x));
 }
 static void *_p_p_iSndSysManagerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSndSysManager **) x));
 }
-static void *_p_p_iCacheManagerTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iCacheManager **) x));
+static void *_p_p_iDecalManagerTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iDecalManager **) x));
 }
 static void *_p_p_iPluginManagerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iPluginManager **) x));
@@ -244359,9 +233287,6 @@ static void *_p_p_iTextureManagerTo_p_p_iBase(void *x) {
 static void *_p_p_iEngineSequenceManagerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iEngineSequenceManager **) x));
 }
-static void *_p_p_iAwsPointKeyTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iAwsKey *) ((iAwsPointKey **) x));
-}
 static void *_p_p_iScriptTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iScript **) x));
 }
@@ -244370,9 +233295,6 @@ static void *_p_p_iSndSysDataTo_p_p_iBase(void *x) {
 }
 static void *_p_p_iEventCordTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iEventCord **) x));
-}
-static void *_p_f_p_iBase__p_iAwsRGBKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsRGBKey *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iEventTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iEvent *(*)(iBase *)) x));
@@ -244437,9 +233359,6 @@ static void *_p_f_p_iBase__p_iParameterESMTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iSndSysSoftwareOutputFilterTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareOutputFilter *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsIntKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsIntKey *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iParticleBuiltinEmitterCylinderTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iParticleEmitter *)(iParticleBuiltinEmitterBase *) ((iParticleBuiltinEmitterCylinder *(*)(iBase *)) x));
 }
@@ -244464,11 +233383,8 @@ static void *_p_f_p_iBase__p_iODEJointStateTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iODEGeneralJointStateTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iODEGeneralJointState *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iMeshFactoryWrapperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshFactoryWrapper *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshWrapperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshWrapper *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iSndSysWrapperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysWrapper *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iTextureWrapperTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iTextureWrapper *(*)(iBase *)) x));
@@ -244476,11 +233392,14 @@ static void *_p_f_p_iBase__p_iTextureWrapperTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iMaterialWrapperTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iMaterialWrapper *(*)(iBase *)) x));
 }
+static void *_p_f_p_iBase__p_iMeshWrapperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshWrapper *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshFactoryWrapperTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshFactoryWrapper *(*)(iBase *)) x));
+}
 static void *_p_f_p_iBase__p_iStringTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iString *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysWrapperTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysWrapper *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iSequenceWrapperTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSequenceWrapper *(*)(iBase *)) x));
@@ -244506,11 +233425,11 @@ static void *_p_f_p_iBase__p_iSprite2DUVAnimationTo_p_f_p_iBase__p_iBase(void *x
 static void *_p_f_p_iBase__p_iSkeletonAnimationTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSkeletonAnimation *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iPolygonMeshTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPolygonMesh *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_csPolygonMeshTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iPolygonMesh *)(scfImplementation1<csPolygonMesh,iPolygonMesh > *) ((csPolygonMesh *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iPolygonMeshTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPolygonMesh *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iTerrainFactoryStateTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iTerrainFactoryState *(*)(iBase *)) x));
@@ -244581,17 +233500,17 @@ static void *_p_f_p_iBase__p_iReporterTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iPathTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iPath *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iVisibilityObjectIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iVisibilityObjectIterator *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMeshWrapperIteratorTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMeshWrapperIterator *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iLightIteratorTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iLightIterator *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iSectorIteratorTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSectorIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iMeshWrapperIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMeshWrapperIterator *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iVisibilityObjectIteratorTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iVisibilityObjectIterator *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iObjectIteratorTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iObjectIterator *(*)(iBase *)) x));
@@ -244629,11 +233548,8 @@ static void *_p_f_p_iBase__p_iObjectRegistryTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iEventNameRegistryTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iEventNameRegistry *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iVisibilityCullerListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iVisibilityCullerListener *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iMovableListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iMovableListener *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iSndSysListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysListener *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iObjectModelListenerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iObjectModelListener *(*)(iBase *)) x));
@@ -244641,8 +233557,11 @@ static void *_p_f_p_iBase__p_iObjectModelListenerTo_p_f_p_iBase__p_iBase(void *x
 static void *_p_f_p_iBase__p_iCameraSectorListenerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iCameraSectorListener *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iSndSysListenerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysListener *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iMovableListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iMovableListener *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iVisibilityCullerListenerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iVisibilityCullerListener *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iObjectNameChangeListenerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iObjectNameChangeListener *(*)(iBase *)) x));
@@ -244656,14 +233575,14 @@ static void *_p_f_p_iBase__p_iReporterListenerTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iStandardReporterListenerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iStandardReporterListener *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iSprite2DUVAnimationFrameTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSprite2DUVAnimationFrame *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iSndSysRendererSoftwareTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysRendererSoftware *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iSndSysSourceSoftwareTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iSndSysSource *) ((iSndSysSourceSoftware *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iSndSysRendererSoftwareTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysRendererSoftware *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iSprite2DUVAnimationFrameTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSprite2DUVAnimationFrame *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iDecalTemplateTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iDecalTemplate *(*)(iBase *)) x));
@@ -244683,9 +233602,6 @@ static void *_p_f_p_iBase__p_iSequenceTriggerTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iPortalContainerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iPortalContainer *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsKeyContainerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsKeyContainer *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iODESliderJointTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODESliderJoint *(*)(iBase *)) x));
 }
@@ -244695,17 +233611,23 @@ static void *_p_f_p_iBase__p_iODEAMotorJointTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iODEHinge2JointTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iODEGeneralJointState *) ((iODEHinge2Joint *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iRegionListTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iRegionList *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iCameraPositionListTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iCameraPositionList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iRegionListTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iRegionList *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iSpriteActionTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSpriteAction *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iLightListTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iLightList *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysRendererCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysRendererCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysStreamCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysStreamCallback *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iMeshObjectDrawCallbackTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iMeshObjectDrawCallback *(*)(iBase *)) x));
@@ -244719,20 +233641,17 @@ static void *_p_f_p_iBase__p_iSkeletonAnimationCallbackTo_p_f_p_iBase__p_iBase(v
 static void *_p_f_p_iBase__p_iSkeletonBoneUpdateCallbackTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSkeletonBoneUpdateCallback *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iPortalCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iPortalCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iLightCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLightCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSectorCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSectorCallback *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iLightVisibleCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLightVisibleCallback *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iSectorMeshCallbackTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSectorMeshCallback *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iLightVisibleCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iLightVisibleCallback *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iSectorCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSectorCallback *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iLightCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iLightCallback *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iEngineFrameCallbackTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iEngineFrameCallback *(*)(iBase *)) x));
@@ -244746,14 +233665,11 @@ static void *_p_f_p_iBase__p_iTextureCallbackTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iMeshDrawCallbackTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iMeshDrawCallback *(*)(iBase *)) x));
 }
+static void *_p_f_p_iBase__p_iPortalCallbackTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iPortalCallback *(*)(iBase *)) x));
+}
 static void *_p_f_p_iBase__p_iVisibilityObjectTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iVisibilityObject *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysStreamCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysStreamCallback *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysRendererCallbackTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysRendererCallback *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iObjectTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iObject *(*)(iBase *)) x));
@@ -244887,9 +233803,6 @@ static void *_p_f_p_iBase__p_iEventQueueTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iRigidBodyTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iRigidBody *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsComponentNodeTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *)(iAwsKeyContainer *) ((iAwsComponentNode *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iEventOutletTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iEventOutlet *(*)(iBase *)) x));
 }
@@ -244929,14 +233842,8 @@ static void *_p_f_p_iBase__p__csPyEventHandlerTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iPortalTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iPortal *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAws *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iEngineSequenceParametersTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iEngineSequenceParameters *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsKey *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_tTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iImage *) ((scfImplementation1<csImageBase,iImage > *(*)(iBase *)) x));
@@ -244965,9 +233872,6 @@ static void *_p_f_p_iBase__p_iKeyComposerTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iMaterialListTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iMaterialList *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsRectKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsRectKey *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iParticleBuiltinEffectorVelocityFieldTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iParticleEffector *) ((iParticleBuiltinEffectorVelocityField *(*)(iBase *)) x));
 }
@@ -244986,20 +233890,11 @@ static void *_p_f_p_iBase__p_iParticleBuiltinEmitterConeTo_p_f_p_iBase__p_iBase(
 static void *_p_f_p_iBase__p_iSndSysRendererTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSndSysRenderer *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsComponentTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsSource *) ((iAwsComponent *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iComponentTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iComponent *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsStringKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsStringKey *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iGenMeshSkeletonControlStateTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iGenMeshSkeletonControlState *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsSourceTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsSource *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iSndSysSourceTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSndSysSource *(*)(iBase *)) x));
@@ -245009,6 +233904,9 @@ static void *_p_f_p_iBase__p_iParticleBuiltinEffectorForceTo_p_f_p_iBase__p_iBas
 }
 static void *_p_f_p_iBase__p_iVFSTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iVFS *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSoftwareDriverTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareDriver *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iParticleBuiltinEffectorFactoryTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iParticleBuiltinEffectorFactory *(*)(iBase *)) x));
@@ -245034,20 +233932,8 @@ static void *_p_f_p_iBase__p_iSkeletonBoneFactoryTo_p_f_p_iBase__p_iBase(void *x
 static void *_p_f_p_iBase__p_iGenMeshAnimationControlFactoryTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iGenMeshAnimationControlFactory *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsConnectionNodeFactoryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsConnectionNodeFactory *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsKeyFactoryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsKeyFactory *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsComponentFactoryTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsComponentFactory *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iFactoryTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iFactory *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysSoftwareDriverTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareDriver *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iMouseDriverTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iMouseDriver *(*)(iBase *)) x));
@@ -245055,17 +233941,14 @@ static void *_p_f_p_iBase__p_iMouseDriverTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iJoystickDriverTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iJoystickDriver *(*)(iBase *)) x));
 }
+static void *_p_f_p_iBase__p_iSndSysLoaderTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysLoader *(*)(iBase *)) x));
+}
 static void *_p_f_p_iBase__p_iLoaderTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iLoader *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iFrustumViewUserdataTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iFrustumViewUserdata *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsSinkTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsSink *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iSndSysLoaderTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysLoader *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iShaderTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iShaderVariableContext *) ((iShader *(*)(iBase *)) x));
@@ -245091,9 +233974,6 @@ static void *_p_f_p_iBase__p_iFontDeleteNotifyTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iThingStateTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iThingState *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsFloatKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsFloatKey *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iJointTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iJoint *(*)(iBase *)) x));
 }
@@ -245117,9 +233997,6 @@ static void *_p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_tTo_p_f_p_iBase_
 }
 static void *_p_f_p_iBase__p_iSkeletonBoneTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSkeletonBone *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsSlotTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsSlot *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_tTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iArrayReadOnly<iSceneNode * > *(*)(iBase *)) x));
@@ -245160,9 +234037,6 @@ static void *_p_f_p_iBase__p_iPolygonHandleTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iObjectModelTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iObjectModel *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsConnectionKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsConnectionKey *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_tTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iEventHandler *) ((scfImplementation1<_csPyEventHandler,iEventHandler > *(*)(iBase *)) x));
 }
@@ -245187,23 +234061,14 @@ static void *_p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_sc
 static void *_p_f_p_iBase__p_iColoredVerticesTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *)(iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iDecalManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iDecalManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsLayoutManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsLayoutManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsSinkManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsSinkManager *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iAwsPrefManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iAwsPrefManager *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iCacheManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iCacheManager *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iSndSysManagerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSndSysManager *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iCacheManagerTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iCacheManager *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iDecalManagerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iDecalManager *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iPluginManagerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iPluginManager *(*)(iBase *)) x));
@@ -245223,9 +234088,6 @@ static void *_p_f_p_iBase__p_iTextureManagerTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iEngineSequenceManagerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iEngineSequenceManager *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iAwsPointKeyTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iAwsKey *) ((iAwsPointKey *(*)(iBase *)) x));
-}
 static void *_p_f_p_iBase__p_iScriptTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iScript *(*)(iBase *)) x));
 }
@@ -245234,9 +234096,6 @@ static void *_p_f_p_iBase__p_iSndSysDataTo_p_f_p_iBase__p_iBase(void *x) {
 }
 static void *_p_f_p_iBase__p_iEventCordTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iEventCord *(*)(iBase *)) x));
-}
-static void *_p_iAwsRGBKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsRGBKey *) x));
 }
 static void *_p_iEventTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iEvent *) x));
@@ -245301,9 +234160,6 @@ static void *_p_iParameterESMTo_p_iBase(void *x) {
 static void *_p_iSndSysSoftwareOutputFilterTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSndSysSoftwareOutputFilter *) x));
 }
-static void *_p_iAwsIntKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsIntKey *) x));
-}
 static void *_p_iParticleBuiltinEmitterCylinderTo_p_iBase(void *x) {
     return (void *)((iBase *) (iParticleEmitter *)(iParticleBuiltinEmitterBase *) ((iParticleBuiltinEmitterCylinder *) x));
 }
@@ -245328,11 +234184,8 @@ static void *_p_iODEJointStateTo_p_iBase(void *x) {
 static void *_p_iODEGeneralJointStateTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iODEGeneralJointState *) x));
 }
-static void *_p_iMeshFactoryWrapperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshFactoryWrapper *) x));
-}
-static void *_p_iMeshWrapperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshWrapper *) x));
+static void *_p_iSndSysWrapperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysWrapper *) x));
 }
 static void *_p_iTextureWrapperTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iTextureWrapper *) x));
@@ -245340,11 +234193,14 @@ static void *_p_iTextureWrapperTo_p_iBase(void *x) {
 static void *_p_iMaterialWrapperTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iMaterialWrapper *) x));
 }
+static void *_p_iMeshWrapperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshWrapper *) x));
+}
+static void *_p_iMeshFactoryWrapperTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshFactoryWrapper *) x));
+}
 static void *_p_iStringTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iString *) x));
-}
-static void *_p_iSndSysWrapperTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysWrapper *) x));
 }
 static void *_p_iSequenceWrapperTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSequenceWrapper *) x));
@@ -245370,11 +234226,11 @@ static void *_p_iSprite2DUVAnimationTo_p_iBase(void *x) {
 static void *_p_iSkeletonAnimationTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSkeletonAnimation *) x));
 }
-static void *_p_iPolygonMeshTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPolygonMesh *) x));
-}
 static void *_p_csPolygonMeshTo_p_iBase(void *x) {
     return (void *)((iBase *) (iPolygonMesh *)(scfImplementation1<csPolygonMesh,iPolygonMesh > *) ((csPolygonMesh *) x));
+}
+static void *_p_iPolygonMeshTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPolygonMesh *) x));
 }
 static void *_p_iTerrainFactoryStateTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iTerrainFactoryState *) x));
@@ -245445,17 +234301,17 @@ static void *_p_iReporterTo_p_iBase(void *x) {
 static void *_p_iPathTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iPath *) x));
 }
-static void *_p_iVisibilityObjectIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iVisibilityObjectIterator *) x));
-}
-static void *_p_iMeshWrapperIteratorTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMeshWrapperIterator *) x));
-}
 static void *_p_iLightIteratorTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iLightIterator *) x));
 }
 static void *_p_iSectorIteratorTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSectorIterator *) x));
+}
+static void *_p_iMeshWrapperIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMeshWrapperIterator *) x));
+}
+static void *_p_iVisibilityObjectIteratorTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iVisibilityObjectIterator *) x));
 }
 static void *_p_iObjectIteratorTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iObjectIterator *) x));
@@ -245493,11 +234349,8 @@ static void *_p_iObjectRegistryTo_p_iBase(void *x) {
 static void *_p_iEventNameRegistryTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iEventNameRegistry *) x));
 }
-static void *_p_iVisibilityCullerListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iVisibilityCullerListener *) x));
-}
-static void *_p_iMovableListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iMovableListener *) x));
+static void *_p_iSndSysListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysListener *) x));
 }
 static void *_p_iObjectModelListenerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iObjectModelListener *) x));
@@ -245505,8 +234358,11 @@ static void *_p_iObjectModelListenerTo_p_iBase(void *x) {
 static void *_p_iCameraSectorListenerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iCameraSectorListener *) x));
 }
-static void *_p_iSndSysListenerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysListener *) x));
+static void *_p_iMovableListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iMovableListener *) x));
+}
+static void *_p_iVisibilityCullerListenerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iVisibilityCullerListener *) x));
 }
 static void *_p_iObjectNameChangeListenerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iObjectNameChangeListener *) x));
@@ -245520,14 +234376,14 @@ static void *_p_iReporterListenerTo_p_iBase(void *x) {
 static void *_p_iStandardReporterListenerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iStandardReporterListener *) x));
 }
-static void *_p_iSprite2DUVAnimationFrameTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSprite2DUVAnimationFrame *) x));
+static void *_p_iSndSysRendererSoftwareTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysRendererSoftware *) x));
 }
 static void *_p_iSndSysSourceSoftwareTo_p_iBase(void *x) {
     return (void *)((iBase *) (iSndSysSource *) ((iSndSysSourceSoftware *) x));
 }
-static void *_p_iSndSysRendererSoftwareTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysRendererSoftware *) x));
+static void *_p_iSprite2DUVAnimationFrameTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSprite2DUVAnimationFrame *) x));
 }
 static void *_p_iDecalTemplateTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iDecalTemplate *) x));
@@ -245547,9 +234403,6 @@ static void *_p_iSequenceTriggerTo_p_iBase(void *x) {
 static void *_p_iPortalContainerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iPortalContainer *) x));
 }
-static void *_p_iAwsKeyContainerTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsKeyContainer *) x));
-}
 static void *_p_iODESliderJointTo_p_iBase(void *x) {
     return (void *)((iBase *) (iODEGeneralJointState *) ((iODESliderJoint *) x));
 }
@@ -245559,17 +234412,23 @@ static void *_p_iODEAMotorJointTo_p_iBase(void *x) {
 static void *_p_iODEHinge2JointTo_p_iBase(void *x) {
     return (void *)((iBase *) (iODEGeneralJointState *) ((iODEHinge2Joint *) x));
 }
-static void *_p_iRegionListTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iRegionList *) x));
-}
 static void *_p_iCameraPositionListTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iCameraPositionList *) x));
+}
+static void *_p_iRegionListTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iRegionList *) x));
 }
 static void *_p_iSpriteActionTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSpriteAction *) x));
 }
 static void *_p_iLightListTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iLightList *) x));
+}
+static void *_p_iSndSysRendererCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysRendererCallback *) x));
+}
+static void *_p_iSndSysStreamCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysStreamCallback *) x));
 }
 static void *_p_iMeshObjectDrawCallbackTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iMeshObjectDrawCallback *) x));
@@ -245583,20 +234442,17 @@ static void *_p_iSkeletonAnimationCallbackTo_p_iBase(void *x) {
 static void *_p_iSkeletonBoneUpdateCallbackTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSkeletonBoneUpdateCallback *) x));
 }
-static void *_p_iPortalCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iPortalCallback *) x));
-}
-static void *_p_iLightCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLightCallback *) x));
-}
-static void *_p_iSectorCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSectorCallback *) x));
+static void *_p_iLightVisibleCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLightVisibleCallback *) x));
 }
 static void *_p_iSectorMeshCallbackTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSectorMeshCallback *) x));
 }
-static void *_p_iLightVisibleCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iLightVisibleCallback *) x));
+static void *_p_iSectorCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSectorCallback *) x));
+}
+static void *_p_iLightCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iLightCallback *) x));
 }
 static void *_p_iEngineFrameCallbackTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iEngineFrameCallback *) x));
@@ -245610,14 +234466,11 @@ static void *_p_iTextureCallbackTo_p_iBase(void *x) {
 static void *_p_iMeshDrawCallbackTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iMeshDrawCallback *) x));
 }
+static void *_p_iPortalCallbackTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iPortalCallback *) x));
+}
 static void *_p_iVisibilityObjectTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iVisibilityObject *) x));
-}
-static void *_p_iSndSysStreamCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysStreamCallback *) x));
-}
-static void *_p_iSndSysRendererCallbackTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysRendererCallback *) x));
 }
 static void *_p_iObjectTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iObject *) x));
@@ -245751,9 +234604,6 @@ static void *_p_iEventQueueTo_p_iBase(void *x) {
 static void *_p_iRigidBodyTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iRigidBody *) x));
 }
-static void *_p_iAwsComponentNodeTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *)(iAwsKeyContainer *) ((iAwsComponentNode *) x));
-}
 static void *_p_iEventOutletTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iEventOutlet *) x));
 }
@@ -245793,14 +234643,8 @@ static void *_p__csPyEventHandlerTo_p_iBase(void *x) {
 static void *_p_iPortalTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iPortal *) x));
 }
-static void *_p_iAwsTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAws *) x));
-}
 static void *_p_iEngineSequenceParametersTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iEngineSequenceParameters *) x));
-}
-static void *_p_iAwsKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsKey *) x));
 }
 static void *_p_scfImplementation1TcsImageBase_iImage_tTo_p_iBase(void *x) {
     return (void *)((iBase *) (iImage *) ((scfImplementation1<csImageBase,iImage > *) x));
@@ -245829,9 +234673,6 @@ static void *_p_iKeyComposerTo_p_iBase(void *x) {
 static void *_p_iMaterialListTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iMaterialList *) x));
 }
-static void *_p_iAwsRectKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsRectKey *) x));
-}
 static void *_p_iParticleBuiltinEffectorVelocityFieldTo_p_iBase(void *x) {
     return (void *)((iBase *) (iParticleEffector *) ((iParticleBuiltinEffectorVelocityField *) x));
 }
@@ -245850,20 +234691,11 @@ static void *_p_iParticleBuiltinEmitterConeTo_p_iBase(void *x) {
 static void *_p_iSndSysRendererTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSndSysRenderer *) x));
 }
-static void *_p_iAwsComponentTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsSource *) ((iAwsComponent *) x));
-}
 static void *_p_iComponentTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iComponent *) x));
 }
-static void *_p_iAwsStringKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsStringKey *) x));
-}
 static void *_p_iGenMeshSkeletonControlStateTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iGenMeshSkeletonControlState *) x));
-}
-static void *_p_iAwsSourceTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsSource *) x));
 }
 static void *_p_iSndSysSourceTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSndSysSource *) x));
@@ -245873,6 +234705,9 @@ static void *_p_iParticleBuiltinEffectorForceTo_p_iBase(void *x) {
 }
 static void *_p_iVFSTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iVFS *) x));
+}
+static void *_p_iSndSysSoftwareDriverTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSoftwareDriver *) x));
 }
 static void *_p_iParticleBuiltinEffectorFactoryTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iParticleBuiltinEffectorFactory *) x));
@@ -245898,20 +234733,8 @@ static void *_p_iSkeletonBoneFactoryTo_p_iBase(void *x) {
 static void *_p_iGenMeshAnimationControlFactoryTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iGenMeshAnimationControlFactory *) x));
 }
-static void *_p_iAwsConnectionNodeFactoryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsConnectionNodeFactory *) x));
-}
-static void *_p_iAwsKeyFactoryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsKeyFactory *) x));
-}
-static void *_p_iAwsComponentFactoryTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsComponentFactory *) x));
-}
 static void *_p_iFactoryTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iFactory *) x));
-}
-static void *_p_iSndSysSoftwareDriverTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysSoftwareDriver *) x));
 }
 static void *_p_iMouseDriverTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iMouseDriver *) x));
@@ -245919,17 +234742,14 @@ static void *_p_iMouseDriverTo_p_iBase(void *x) {
 static void *_p_iJoystickDriverTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iJoystickDriver *) x));
 }
+static void *_p_iSndSysLoaderTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysLoader *) x));
+}
 static void *_p_iLoaderTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iLoader *) x));
 }
 static void *_p_iFrustumViewUserdataTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iFrustumViewUserdata *) x));
-}
-static void *_p_iAwsSinkTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsSink *) x));
-}
-static void *_p_iSndSysLoaderTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysLoader *) x));
 }
 static void *_p_iShaderTo_p_iBase(void *x) {
     return (void *)((iBase *) (iShaderVariableContext *) ((iShader *) x));
@@ -245955,9 +234775,6 @@ static void *_p_iFontDeleteNotifyTo_p_iBase(void *x) {
 static void *_p_iThingStateTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iThingState *) x));
 }
-static void *_p_iAwsFloatKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsFloatKey *) x));
-}
 static void *_p_iJointTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iJoint *) x));
 }
@@ -245981,9 +234798,6 @@ static void *_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iBase(void *x) {
 }
 static void *_p_iSkeletonBoneTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSkeletonBone *) x));
-}
-static void *_p_iAwsSlotTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsSlot *) x));
 }
 static void *_p_iArrayReadOnlyTiSceneNode_p_tTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iArrayReadOnly<iSceneNode * > *) x));
@@ -246024,9 +234838,6 @@ static void *_p_iPolygonHandleTo_p_iBase(void *x) {
 static void *_p_iObjectModelTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iObjectModel *) x));
 }
-static void *_p_iAwsConnectionKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsConnectionKey *) x));
-}
 static void *_p_scfImplementation1T_csPyEventHandler_iEventHandler_tTo_p_iBase(void *x) {
     return (void *)((iBase *) (iEventHandler *) ((scfImplementation1<_csPyEventHandler,iEventHandler > *) x));
 }
@@ -246051,23 +234862,14 @@ static void *_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfac
 static void *_p_iColoredVerticesTo_p_iBase(void *x) {
     return (void *)((iBase *) (iArrayReadOnly<csSprite2DVertex > *)(iArrayChangeElements<csSprite2DVertex > *)(iArrayChangeAll<csSprite2DVertex > *) ((iColoredVertices *) x));
 }
-static void *_p_iDecalManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iDecalManager *) x));
-}
-static void *_p_iAwsLayoutManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsLayoutManager *) x));
-}
-static void *_p_iAwsSinkManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsSinkManager *) x));
-}
-static void *_p_iAwsPrefManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iAwsPrefManager *) x));
+static void *_p_iCacheManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iCacheManager *) x));
 }
 static void *_p_iSndSysManagerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSndSysManager *) x));
 }
-static void *_p_iCacheManagerTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iCacheManager *) x));
+static void *_p_iDecalManagerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iDecalManager *) x));
 }
 static void *_p_iPluginManagerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iPluginManager *) x));
@@ -246086,9 +234888,6 @@ static void *_p_iTextureManagerTo_p_iBase(void *x) {
 }
 static void *_p_iEngineSequenceManagerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iEngineSequenceManager *) x));
-}
-static void *_p_iAwsPointKeyTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iAwsKey *) ((iAwsPointKey *) x));
 }
 static void *_p_iScriptTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iScript *) x));
@@ -246285,9 +235084,6 @@ static void *_p_csConfigFileTo_p_iConfigFile(void *x) {
 static void *_p_csConfigFileTo_p_scfImplementation1TcsConfigFile_iConfigFile_t(void *x) {
     return (void *)((scfImplementation1<csConfigFile,iConfigFile > *)  ((csConfigFile *) x));
 }
-static void *_p_iAwsComponentNodeTo_p_iAwsKeyContainer(void *x) {
-    return (void *)((iAwsKeyContainer *)  ((iAwsComponentNode *) x));
-}
 static void *_p_csColliderWrapperTo_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t(void *x) {
     return (void *)((scfImplementationExt1<csColliderWrapper,csObject,scfFakeInterface<csColliderWrapper > > *)  ((csColliderWrapper *) x));
 }
@@ -246296,33 +235092,6 @@ static void *_p_csStringTo_p_csStringFastT36_t(void *x) {
 }
 static void *_p_csArrayCapacityDefaultTo_p_csArrayCapacityLinearTcsArrayThresholdVariable_t(void *x) {
     return (void *)((csArrayCapacityLinear<csArrayThresholdVariable > *)  ((csArrayCapacityDefault *) x));
-}
-static void *_p_iAwsRectKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsRectKey *) x));
-}
-static void *_p_iAwsConnectionKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsConnectionKey *) x));
-}
-static void *_p_iAwsPointKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsPointKey *) x));
-}
-static void *_p_iAwsIntKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsIntKey *) x));
-}
-static void *_p_iAwsStringKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsStringKey *) x));
-}
-static void *_p_iAwsRGBKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsRGBKey *) x));
-}
-static void *_p_iAwsKeyContainerTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsKeyContainer *) x));
-}
-static void *_p_iAwsComponentNodeTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *) (iAwsKeyContainer *) ((iAwsComponentNode *) x));
-}
-static void *_p_iAwsFloatKeyTo_p_iAwsKey(void *x) {
-    return (void *)((iAwsKey *)  ((iAwsFloatKey *) x));
 }
 static void *_p_iParticleBuiltinEmitterConeTo_p_iParticleBuiltinEmitterBase(void *x) {
     return (void *)((iParticleBuiltinEmitterBase *)  ((iParticleBuiltinEmitterCone *) x));
@@ -246344,9 +235113,6 @@ static void *_p_csImageMemoryTo_p_scfImplementation1TcsImageBase_iImage_t(void *
 }
 static void *_p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_scfImplementation1TcsImageBase_iImage_t(void *x) {
     return (void *)((scfImplementation1<csImageBase,iImage > *) (csImageBase *) ((scfImplementationExt0<csImageMemory,csImageBase > *) x));
-}
-static void *_p_iAwsComponentTo_p_iAwsSource(void *x) {
-    return (void *)((iAwsSource *)  ((iAwsComponent *) x));
 }
 static void *_p_iSndSysSourceSoftware3DTo_p_iSndSysSource(void *x) {
     return (void *)((iSndSysSource *) (iSndSysSourceSoftware *) ((iSndSysSourceSoftware3D *) x));
@@ -246470,7 +235236,6 @@ static swig_type_info _swigt__p__csKeyModifiers = {"_p__csKeyModifiers", "_csKey
 static swig_type_info _swigt__p__csMouseCursorID = {"_p__csMouseCursorID", "enum _csMouseCursorID *|csMouseCursorID *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p__csMouseEventType = {"_p__csMouseEventType", "enum _csMouseEventType *|csMouseEventType *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p__csPyEventHandler = {"_p__csPyEventHandler", "_csPyEventHandler *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_awsConnectionNode = {"_p_awsConnectionNode", "awsConnectionNode *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_basetype = {"_p_basetype", "basetype *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_bool = {"_p_bool", "bool *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_char = {"_p_char", "char *", 0, 0, (void*)0, 0};
@@ -246609,7 +235374,6 @@ static swig_type_info _swigt__p_csRandomGen = {"_p_csRandomGen", "csRandomGen *"
 static swig_type_info _swigt__p_csRect = {"_p_csRect", "csRect *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRectRegion = {"_p_csRectRegion", "csRectRegion *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRefArrayTcsShaderVariable_t = {"_p_csRefArrayTcsShaderVariable_t", "csRefArray<csShaderVariable > *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_csRefArrayTiAwsKey_t = {"_p_csRefArrayTiAwsKey_t", "csRefArray<iAwsKey > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRefArrayTiObject_t = {"_p_csRefArrayTiObject_t", "csRefArray<iObject > *|csObjectContainer *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRefArrayTiSceneNode_t = {"_p_csRefArrayTiSceneNode_t", "csRefArray<iSceneNode > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRefArrayTiShader_t = {"_p_csRefArrayTiShader_t", "csRefArray<iShader > *", 0, 0, (void*)0, 0};
@@ -246688,7 +235452,6 @@ static swig_type_info _swigt__p_csZScaleMatrix3 = {"_p_csZScaleMatrix3", "csZSca
 static swig_type_info _swigt__p_double = {"_p_double", "double *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iBase = {"_p_f_p_iBase__p_iBase", "iBase *(*)(iBase *)|scfFactoryFunc", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t = {"_p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsRGBKey = {"_p_f_p_iBase__p_iAwsRGBKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iRendererLightmap = {"_p_f_p_iBase__p_iRendererLightmap", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSuperLightmap = {"_p_f_p_iBase__p_iSuperLightmap", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iConsoleOutput = {"_p_f_p_iBase__p_iConsoleOutput", 0, 0, 0, 0, 0};
@@ -246711,7 +235474,6 @@ static swig_type_info _swigt__p_f_p_iBase__p_iGeneralMeshState = {"_p_f_p_iBase_
 static swig_type_info _swigt__p_f_p_iBase__p_iDynamics = {"_p_f_p_iBase__p_iDynamics", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParameterESM = {"_p_f_p_iBase__p_iParameterESM", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSoftwareOutputFilter = {"_p_f_p_iBase__p_iSndSysSoftwareOutputFilter", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsIntKey = {"_p_f_p_iBase__p_iAwsIntKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCylinder = {"_p_f_p_iBase__p_iParticleBuiltinEmitterCylinder", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iODEDynamicSystemState = {"_p_f_p_iBase__p_iODEDynamicSystemState", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMeshList = {"_p_f_p_iBase__p_iMeshList", 0, 0, 0, 0, 0};
@@ -246722,10 +235484,10 @@ static swig_type_info _swigt__p_f_p_iBase__p_iODEJointState = {"_p_f_p_iBase__p_
 static swig_type_info _swigt__p_f_p_iBase__p_iODEGeneralJointState = {"_p_f_p_iBase__p_iODEGeneralJointState", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t = {"_p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMeshWrapper = {"_p_f_p_iBase__p_iMeshWrapper", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iMeshFactoryWrapper = {"_p_f_p_iBase__p_iMeshFactoryWrapper", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iTextureWrapper = {"_p_f_p_iBase__p_iTextureWrapper", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMaterialWrapper = {"_p_f_p_iBase__p_iMaterialWrapper", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iTextureWrapper = {"_p_f_p_iBase__p_iTextureWrapper", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSndSysWrapper = {"_p_f_p_iBase__p_iSndSysWrapper", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iMeshFactoryWrapper = {"_p_f_p_iBase__p_iMeshFactoryWrapper", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSequenceWrapper = {"_p_f_p_iBase__p_iSequenceWrapper", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_csColliderWrapper = {"_p_f_p_iBase__p_csColliderWrapper", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iString = {"_p_f_p_iBase__p_iString", 0, 0, 0, 0, 0};
@@ -246736,8 +235498,8 @@ static swig_type_info _swigt__p_f_p_iBase__p_iMaterial = {"_p_f_p_iBase__p_iMate
 static swig_type_info _swigt__p_f_p_iBase__p_iSprite2DUVAnimation = {"_p_f_p_iBase__p_iSprite2DUVAnimation", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonAnimation = {"_p_f_p_iBase__p_iSkeletonAnimation", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t = {"_p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iPolygonMesh = {"_p_f_p_iBase__p_iPolygonMesh", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_csPolygonMesh = {"_p_f_p_iBase__p_csPolygonMesh", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iPolygonMesh = {"_p_f_p_iBase__p_iPolygonMesh", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iTerrainFactoryState = {"_p_f_p_iBase__p_iTerrainFactoryState", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iThingFactoryState = {"_p_f_p_iBase__p_iThingFactoryState", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSpriteCal3DFactoryState = {"_p_f_p_iBase__p_iSpriteCal3DFactoryState", 0, 0, 0, 0, 0};
@@ -246760,34 +235522,34 @@ static swig_type_info _swigt__p_f_p_iBase__p_csPolygonMeshBox = {"_p_f_p_iBase__
 static swig_type_info _swigt__p_f_p_iBase__p_iStringArray = {"_p_f_p_iBase__p_iStringArray", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iReporter = {"_p_f_p_iBase__p_iReporter", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t = {"_p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iLightIterator = {"_p_f_p_iBase__p_iLightIterator", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iMeshWrapperIterator = {"_p_f_p_iBase__p_iMeshWrapperIterator", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iVisibilityObjectIterator = {"_p_f_p_iBase__p_iVisibilityObjectIterator", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSectorIterator = {"_p_f_p_iBase__p_iSectorIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iObjectIterator = {"_p_f_p_iBase__p_iObjectIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iVisibilityObjectIterator = {"_p_f_p_iBase__p_iVisibilityObjectIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iMeshWrapperIterator = {"_p_f_p_iBase__p_iMeshWrapperIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSectorIterator = {"_p_f_p_iBase__p_iSectorIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iLightIterator = {"_p_f_p_iBase__p_iLightIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iObjectRegistryIterator = {"_p_f_p_iBase__p_iObjectRegistryIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEventAttributeIterator = {"_p_f_p_iBase__p_iEventAttributeIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iPluginIterator = {"_p_f_p_iBase__p_iPluginIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iConfigIterator = {"_p_f_p_iBase__p_iConfigIterator", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iDocumentAttributeIterator = {"_p_f_p_iBase__p_iDocumentAttributeIterator", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iDocumentNodeIterator = {"_p_f_p_iBase__p_iDocumentNodeIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iReporterIterator = {"_p_f_p_iBase__p_iReporterIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iDocumentNodeIterator = {"_p_f_p_iBase__p_iDocumentNodeIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iDocumentAttributeIterator = {"_p_f_p_iBase__p_iDocumentAttributeIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMapNode = {"_p_f_p_iBase__p_iMapNode", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iGenMeshAnimationControl = {"_p_f_p_iBase__p_iGenMeshAnimationControl", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iObjectRegistry = {"_p_f_p_iBase__p_iObjectRegistry", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEventNameRegistry = {"_p_f_p_iBase__p_iEventNameRegistry", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iVisibilityCullerListener = {"_p_f_p_iBase__p_iVisibilityCullerListener", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iMovableListener = {"_p_f_p_iBase__p_iMovableListener", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysListener = {"_p_f_p_iBase__p_iSndSysListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iObjectModelListener = {"_p_f_p_iBase__p_iObjectModelListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iCameraSectorListener = {"_p_f_p_iBase__p_iCameraSectorListener", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSndSysListener = {"_p_f_p_iBase__p_iSndSysListener", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iMovableListener = {"_p_f_p_iBase__p_iMovableListener", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iVisibilityCullerListener = {"_p_f_p_iBase__p_iVisibilityCullerListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iObjectNameChangeListener = {"_p_f_p_iBase__p_iObjectNameChangeListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iReporterListener = {"_p_f_p_iBase__p_iReporterListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iStandardReporterListener = {"_p_f_p_iBase__p_iStandardReporterListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iDocumentSystem = {"_p_f_p_iBase__p_iDocumentSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_csPath = {"_p_f_p_iBase__p_csPath", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSourceSoftware = {"_p_f_p_iBase__p_iSndSysSourceSoftware", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSndSysRendererSoftware = {"_p_f_p_iBase__p_iSndSysRendererSoftware", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSourceSoftware = {"_p_f_p_iBase__p_iSndSysSourceSoftware", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSprite2DUVAnimationFrame = {"_p_f_p_iBase__p_iSprite2DUVAnimationFrame", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iTerraFormer = {"_p_f_p_iBase__p_iTerraFormer", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_t = {"_p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_t", 0, 0, 0, 0, 0};
@@ -246796,31 +235558,30 @@ static swig_type_info _swigt__p_f_p_iBase__p_iSkeleton = {"_p_f_p_iBase__p_iSkel
 static swig_type_info _swigt__p_f_p_iBase__p_iSector = {"_p_f_p_iBase__p_iSector", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSequenceTrigger = {"_p_f_p_iBase__p_iSequenceTrigger", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iPortalContainer = {"_p_f_p_iBase__p_iPortalContainer", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsKeyContainer = {"_p_f_p_iBase__p_iAwsKeyContainer", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iODESliderJoint = {"_p_f_p_iBase__p_iODESliderJoint", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iODEAMotorJoint = {"_p_f_p_iBase__p_iODEAMotorJoint", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iODEHinge2Joint = {"_p_f_p_iBase__p_iODEHinge2Joint", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iRegionList = {"_p_f_p_iBase__p_iRegionList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iCameraPositionList = {"_p_f_p_iBase__p_iCameraPositionList", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iRegionList = {"_p_f_p_iBase__p_iRegionList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField = {"_p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSpriteAction = {"_p_f_p_iBase__p_iSpriteAction", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iLightList = {"_p_f_p_iBase__p_iLightList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iFile = {"_p_f_p_iBase__p_iFile", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysRendererCallback = {"_p_f_p_iBase__p_iSndSysRendererCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysStreamCallback = {"_p_f_p_iBase__p_iSndSysStreamCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMeshObjectDrawCallback = {"_p_f_p_iBase__p_iMeshObjectDrawCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonUpdateCallback = {"_p_f_p_iBase__p_iSkeletonUpdateCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonAnimationCallback = {"_p_f_p_iBase__p_iSkeletonAnimationCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonBoneUpdateCallback = {"_p_f_p_iBase__p_iSkeletonBoneUpdateCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iPortalCallback = {"_p_f_p_iBase__p_iPortalCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iLightCallback = {"_p_f_p_iBase__p_iLightCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSectorCallback = {"_p_f_p_iBase__p_iSectorCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSectorMeshCallback = {"_p_f_p_iBase__p_iSectorMeshCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iLightVisibleCallback = {"_p_f_p_iBase__p_iLightVisibleCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSectorMeshCallback = {"_p_f_p_iBase__p_iSectorMeshCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSectorCallback = {"_p_f_p_iBase__p_iSectorCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iLightCallback = {"_p_f_p_iBase__p_iLightCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEngineFrameCallback = {"_p_f_p_iBase__p_iEngineFrameCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEngineSectorCallback = {"_p_f_p_iBase__p_iEngineSectorCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iTextureCallback = {"_p_f_p_iBase__p_iTextureCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMeshDrawCallback = {"_p_f_p_iBase__p_iMeshDrawCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSndSysStreamCallback = {"_p_f_p_iBase__p_iSndSysStreamCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSndSysRendererCallback = {"_p_f_p_iBase__p_iSndSysRendererCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iPortalCallback = {"_p_f_p_iBase__p_iPortalCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iOffscreenCanvasCallback = {"_p_f_p_iBase__p_iOffscreenCanvasCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iDynamicsStepCallback = {"_p_f_p_iBase__p_iDynamicsStepCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iDynamicsMoveCallback = {"_p_f_p_iBase__p_iDynamicsMoveCallback", 0, 0, 0, 0, 0};
@@ -246842,12 +235603,11 @@ static swig_type_info _swigt__p_f_p_iBase__p_iSprite2DState = {"_p_f_p_iBase__p_
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEmitterSphere = {"_p_f_p_iBase__p_iParticleBuiltinEmitterSphere", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iThingEnvironment = {"_p_f_p_iBase__p_iThingEnvironment", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMovable = {"_p_f_p_iBase__p_iMovable", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAws = {"_p_f_p_iBase__p_iAws", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSceneNodeArray = {"_p_f_p_iBase__p_iSceneNodeArray", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iShaderVariableContext = {"_p_f_p_iBase__p_iShaderVariableContext", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSectorList = {"_p_f_p_iBase__p_iSectorList", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iDynamicSystem = {"_p_f_p_iBase__p_iDynamicSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iCollideSystem = {"_p_f_p_iBase__p_iCollideSystem", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iDynamicSystem = {"_p_f_p_iBase__p_iDynamicSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleSystem = {"_p_f_p_iBase__p_iParticleSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSoftwareFilter3D = {"_p_f_p_iBase__p_iSndSysSoftwareFilter3D", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t = {"_p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t", 0, 0, 0, 0, 0};
@@ -246866,7 +235626,6 @@ static swig_type_info _swigt__p_f_p_iBase__p_csConfigFile = {"_p_f_p_iBase__p_cs
 static swig_type_info _swigt__p_f_p_iBase__p_iEventQueue = {"_p_f_p_iBase__p_iEventQueue", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iVFS = {"_p_f_p_iBase__p_iVFS", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iRigidBody = {"_p_f_p_iBase__p_iRigidBody", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsComponentNode = {"_p_f_p_iBase__p_iAwsComponentNode", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEventOutlet = {"_p_f_p_iBase__p_iEventOutlet", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iDocumentNode = {"_p_f_p_iBase__p_iDocumentNode", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t = {"_p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t", 0, 0, 0, 0, 0};
@@ -246884,28 +235643,24 @@ static swig_type_info _swigt__p_f_p_iBase__p_csImageBase = {"_p_f_p_iBase__p_csI
 static swig_type_info _swigt__p_f_p_iBase__p__csPyEventHandler = {"_p_f_p_iBase__p__csPyEventHandler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iPortal = {"_p_f_p_iBase__p_iPortal", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEngineSequenceParameters = {"_p_f_p_iBase__p_iEngineSequenceParameters", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsKey = {"_p_f_p_iBase__p_iAwsKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iView = {"_p_f_p_iBase__p_iView", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t = {"_p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iGenMeshAnimationControlType = {"_p_f_p_iBase__p_iGenMeshAnimationControlType", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iKeyComposer = {"_p_f_p_iBase__p_iKeyComposer", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t = {"_p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMaterialList = {"_p_f_p_iBase__p_iMaterialList", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsRectKey = {"_p_f_p_iBase__p_iAwsRectKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iLightingProcessInfo = {"_p_f_p_iBase__p_iLightingProcessInfo", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iJoint = {"_p_f_p_iBase__p_iJoint", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSpriteSocket = {"_p_f_p_iBase__p_iSpriteSocket", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBase = {"_p_f_p_iBase__p_iParticleBuiltinEmitterBase", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCone = {"_p_f_p_iBase__p_iParticleBuiltinEmitterCone", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSndSysRenderer = {"_p_f_p_iBase__p_iSndSysRenderer", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsComponent = {"_p_f_p_iBase__p_iAwsComponent", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iComponent = {"_p_f_p_iBase__p_iComponent", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iLight = {"_p_f_p_iBase__p_iLight", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsStringKey = {"_p_f_p_iBase__p_iAwsStringKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iGenMeshSkeletonControlState = {"_p_f_p_iBase__p_iGenMeshSkeletonControlState", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsSource = {"_p_f_p_iBase__p_iAwsSource", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSource = {"_p_f_p_iBase__p_iSndSysSource", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEffectorForce = {"_p_f_p_iBase__p_iParticleBuiltinEffectorForce", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSoftwareDriver = {"_p_f_p_iBase__p_iSndSysSoftwareDriver", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEffectorFactory = {"_p_f_p_iBase__p_iParticleBuiltinEffectorFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEmitterFactory = {"_p_f_p_iBase__p_iParticleBuiltinEmitterFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleSystemFactory = {"_p_f_p_iBase__p_iParticleSystemFactory", 0, 0, 0, 0, 0};
@@ -246914,18 +235669,13 @@ static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonFactory = {"_p_f_p_iBase__
 static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonSocketFactory = {"_p_f_p_iBase__p_iSkeletonSocketFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonBoneFactory = {"_p_f_p_iBase__p_iSkeletonBoneFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iGenMeshAnimationControlFactory = {"_p_f_p_iBase__p_iGenMeshAnimationControlFactory", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsConnectionNodeFactory = {"_p_f_p_iBase__p_iAwsConnectionNodeFactory", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsKeyFactory = {"_p_f_p_iBase__p_iAwsKeyFactory", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsComponentFactory = {"_p_f_p_iBase__p_iAwsComponentFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iFactory = {"_p_f_p_iBase__p_iFactory", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSoftwareDriver = {"_p_f_p_iBase__p_iSndSysSoftwareDriver", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMouseDriver = {"_p_f_p_iBase__p_iMouseDriver", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iJoystickDriver = {"_p_f_p_iBase__p_iJoystickDriver", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t = {"_p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysLoader = {"_p_f_p_iBase__p_iSndSysLoader", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iLoader = {"_p_f_p_iBase__p_iLoader", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iFrustumViewUserdata = {"_p_f_p_iBase__p_iFrustumViewUserdata", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsSink = {"_p_f_p_iBase__p_iAwsSink", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSndSysLoader = {"_p_f_p_iBase__p_iSndSysLoader", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iShader = {"_p_f_p_iBase__p_iShader", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iTextureList = {"_p_f_p_iBase__p_iTextureList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iNativeWindow = {"_p_f_p_iBase__p_iNativeWindow", 0, 0, 0, 0, 0};
@@ -246934,12 +235684,10 @@ static swig_type_info _swigt__p_f_p_iBase__p_scfImplementation1TcsConfigFile_iCo
 static swig_type_info _swigt__p_f_p_iBase__p_iSpriteFrame = {"_p_f_p_iBase__p_iSpriteFrame", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iFontDeleteNotify = {"_p_f_p_iBase__p_iFontDeleteNotify", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iThingState = {"_p_f_p_iBase__p_iThingState", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsFloatKey = {"_p_f_p_iBase__p_iAwsFloatKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iShaderVariableAccessor = {"_p_f_p_iBase__p_iShaderVariableAccessor", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iTerraSampler = {"_p_f_p_iBase__p_iTerraSampler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEvent = {"_p_f_p_iBase__p_iEvent", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonBone = {"_p_f_p_iBase__p_iSkeletonBone", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsSlot = {"_p_f_p_iBase__p_iAwsSlot", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSceneNode = {"_p_f_p_iBase__p_iSceneNode", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonAnimationKeyFrame = {"_p_f_p_iBase__p_iSkeletonAnimationKeyFrame", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEffectorLinColor = {"_p_f_p_iBase__p_iParticleBuiltinEffectorLinColor", 0, 0, 0, 0, 0};
@@ -246951,33 +235699,26 @@ static swig_type_info _swigt__p_f_p_iBase__p_iDynamicsSystemCollider = {"_p_f_p_
 static swig_type_info _swigt__p_f_p_iBase__p_iODEUniversalJoint = {"_p_f_p_iBase__p_iODEUniversalJoint", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iPolygonHandle = {"_p_f_p_iBase__p_iPolygonHandle", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iObjectModel = {"_p_f_p_iBase__p_iObjectModel", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsConnectionKey = {"_p_f_p_iBase__p_iAwsConnectionKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSkeletonBoneRagdollInfo = {"_p_f_p_iBase__p_iSkeletonBoneRagdollInfo", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMissingLoaderData = {"_p_f_p_iBase__p_iMissingLoaderData", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iRegion = {"_p_f_p_iBase__p_iRegion", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iStringSet = {"_p_f_p_iBase__p_iStringSet", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iColoredVertices = {"_p_f_p_iBase__p_iColoredVertices", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iDecalManager = {"_p_f_p_iBase__p_iDecalManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsLayoutManager = {"_p_f_p_iBase__p_iAwsLayoutManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsSinkManager = {"_p_f_p_iBase__p_iAwsSinkManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsPrefManager = {"_p_f_p_iBase__p_iAwsPrefManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iSndSysManager = {"_p_f_p_iBase__p_iSndSysManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iCacheManager = {"_p_f_p_iBase__p_iCacheManager", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysManager = {"_p_f_p_iBase__p_iSndSysManager", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iDecalManager = {"_p_f_p_iBase__p_iDecalManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iPluginManager = {"_p_f_p_iBase__p_iPluginManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iConfigManager = {"_p_f_p_iBase__p_iConfigManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iNativeWindowManager = {"_p_f_p_iBase__p_iNativeWindowManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iShaderManager = {"_p_f_p_iBase__p_iShaderManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iTextureManager = {"_p_f_p_iBase__p_iTextureManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEngineSequenceManager = {"_p_f_p_iBase__p_iEngineSequenceManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iAwsPointKey = {"_p_f_p_iBase__p_iAwsPointKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iScript = {"_p_f_p_iBase__p_iScript", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSaver = {"_p_f_p_iBase__p_iSaver", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t = {"_p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSndSysData = {"_p_f_p_iBase__p_iSndSysData", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEventCord = {"_p_f_p_iBase__p_iEventCord", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iMeshWrapper_p_iFrustumView_bool__void = {"_p_f_p_iMeshWrapper_p_iFrustumView_bool__void", "void (*)(iMeshWrapper *,iFrustumView *,bool)|csFrustumViewObjectFunc *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_f_unsigned_long_int_p_iAwsSource__void = {"_p_f_unsigned_long_int_p_iAwsSource__void", "void (*)(unsigned long,int,iAwsSource *)|void (*)(unsigned long,intptr_t,iAwsSource *)", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_f_unsigned_long_p_void_p_iAwsSource__void = {"_p_f_unsigned_long_p_void_p_iAwsSource__void", "void (*)(unsigned long,void *,iAwsSource *)", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_float = {"_p_float", "float *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iAnimTimeUpdateHandler = {"_p_iAnimTimeUpdateHandler", "iAnimTimeUpdateHandler *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iArrayChangeAllTcsShaderVariable_p_t = {"_p_iArrayChangeAllTcsShaderVariable_p_t", "iArrayChangeAll<csShaderVariable * > *", 0, 0, (void*)0, 0};
@@ -246987,30 +235728,6 @@ static swig_type_info _swigt__p_iArrayChangeElementsTcsSprite2DVertex_t = {"_p_i
 static swig_type_info _swigt__p_iArrayReadOnlyTcsShaderVariable_p_t = {"_p_iArrayReadOnlyTcsShaderVariable_p_t", "iArrayReadOnly<csShaderVariable * > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iArrayReadOnlyTcsSprite2DVertex_t = {"_p_iArrayReadOnlyTcsSprite2DVertex_t", "iArrayReadOnly<csSprite2DVertex > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iArrayReadOnlyTiSceneNode_p_t = {"_p_iArrayReadOnlyTiSceneNode_p_t", "iArrayReadOnly<iSceneNode * > *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAws = {"_p_iAws", "iAws *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsCanvas = {"_p_iAwsCanvas", "iAwsCanvas *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsComponent = {"_p_iAwsComponent", "iAwsComponent *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsComponentFactory = {"_p_iAwsComponentFactory", "iAwsComponentFactory *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsComponentNode = {"_p_iAwsComponentNode", "iAwsComponentNode *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsConnectionKey = {"_p_iAwsConnectionKey", "iAwsConnectionKey *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsConnectionNodeFactory = {"_p_iAwsConnectionNodeFactory", "iAwsConnectionNodeFactory *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsFloatKey = {"_p_iAwsFloatKey", "iAwsFloatKey *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsIntKey = {"_p_iAwsIntKey", "iAwsIntKey *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsKey = {"_p_iAwsKey", "iAwsKey *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsKeyContainer = {"_p_iAwsKeyContainer", "iAwsKeyContainer *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsKeyFactory = {"_p_iAwsKeyFactory", "iAwsKeyFactory *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsLayoutManager = {"_p_iAwsLayoutManager", "iAwsLayoutManager *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsParmList = {"_p_iAwsParmList", "iAwsParmList *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsPointKey = {"_p_iAwsPointKey", "iAwsPointKey *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsPrefManager = {"_p_iAwsPrefManager", "iAwsPrefManager *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsRGBKey = {"_p_iAwsRGBKey", "iAwsRGBKey *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsRGBKey__RGB = {"_p_iAwsRGBKey__RGB", "iAwsRGBKey::RGB *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsRectKey = {"_p_iAwsRectKey", "iAwsRectKey *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsSink = {"_p_iAwsSink", "iAwsSink *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsSinkManager = {"_p_iAwsSinkManager", "iAwsSinkManager *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsSlot = {"_p_iAwsSlot", "iAwsSlot *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsSource = {"_p_iAwsSource", "iAwsSource *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iAwsStringKey = {"_p_iAwsStringKey", "iAwsStringKey *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iBase = {"_p_iBase", "iBase *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iBaseHalo = {"_p_iBaseHalo", "iBaseHalo *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iBinaryLoaderPlugin = {"_p_iBinaryLoaderPlugin", "iBinaryLoaderPlugin *", 0, 0, (void*)0, 0};
@@ -247282,7 +235999,6 @@ static swig_type_info _swigt__p_iVisibilityObject = {"_p_iVisibilityObject", "iV
 static swig_type_info _swigt__p_iVisibilityObjectIterator = {"_p_iVisibilityObjectIterator", "iVisibilityObjectIterator *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_int = {"_p_int", "int *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_int16_t = {"_p_int16_t", "int16_t *|int16 *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_int32_t = {"_p_int32_t", "int32_t *|int32 *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_int64_t = {"_p_int64_t", "int64_t *|int64 *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_int8_t = {"_p_int8_t", "int8_t *|int8 *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_int_least64_t = {"_p_int_least64_t", "int_least64_t *|longlong *", 0, 0, (void*)0, 0};
@@ -247298,7 +236014,6 @@ static swig_type_info _swigt__p_p_csTriangle = {"_p_p_csTriangle", "csTriangle *
 static swig_type_info _swigt__p_p_csTriangleMinMax = {"_p_p_csTriangleMinMax", "csTriangleMinMax **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_csVector3 = {"_p_p_csVector3", "csVector3 **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_iBase = {"_p_p_iBase", "iBase **", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_p_iAwsRGBKey = {"_p_p_iAwsRGBKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iRendererLightmap = {"_p_p_iRendererLightmap", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSuperLightmap = {"_p_p_iSuperLightmap", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iConsoleOutput = {"_p_p_iConsoleOutput", 0, 0, 0, 0, 0};
@@ -247323,18 +236038,18 @@ static swig_type_info _swigt__p_p_iSndSysSoftwareOutputFilter = {"_p_p_iSndSysSo
 static swig_type_info _swigt__p_p_iArrayChangeAllTcsShaderVariable_p_t = {"_p_p_iArrayChangeAllTcsShaderVariable_p_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iArrayChangeElementsTcsShaderVariable_p_t = {"_p_p_iArrayChangeElementsTcsShaderVariable_p_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iArrayReadOnlyTcsShaderVariable_p_t = {"_p_p_iArrayReadOnlyTcsShaderVariable_p_t", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsIntKey = {"_p_p_iAwsIntKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEmitterCylinder = {"_p_p_iParticleBuiltinEmitterCylinder", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iODEDynamicSystemState = {"_p_p_iODEDynamicSystemState", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMeshList = {"_p_p_iMeshList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEventPlug = {"_p_p_iEventPlug", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEmitterBox = {"_p_p_iParticleBuiltinEmitterBox", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iODEGeneralJointState = {"_p_p_iODEGeneralJointState", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iODEJointState = {"_p_p_iODEJointState", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iMeshFactoryWrapper = {"_p_p_iMeshFactoryWrapper", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iODEGeneralJointState = {"_p_p_iODEGeneralJointState", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSndSysWrapper = {"_p_p_iSndSysWrapper", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iMeshFactoryWrapper = {"_p_p_iMeshFactoryWrapper", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSequenceWrapper = {"_p_p_iSequenceWrapper", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_csColliderWrapper = {"_p_p_csColliderWrapper", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iString = {"_p_p_iString", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iConsoleWatcher = {"_p_p_iConsoleWatcher", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEngine = {"_p_p_iEngine", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSimpleFormerState = {"_p_p_iSimpleFormerState", 0, 0, 0, 0, 0};
@@ -247342,8 +236057,8 @@ static swig_type_info _swigt__p_p_iMaterial = {"_p_p_iMaterial", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSprite2DUVAnimation = {"_p_p_iSprite2DUVAnimation", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSkeletonAnimation = {"_p_p_iSkeletonAnimation", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_scfImplementation1TcsPath_iPath_t = {"_p_p_scfImplementation1TcsPath_iPath_t", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iPolygonMesh = {"_p_p_iPolygonMesh", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_csPolygonMesh = {"_p_p_csPolygonMesh", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iPolygonMesh = {"_p_p_iPolygonMesh", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t = {"_p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iTerrainFactoryState = {"_p_p_iTerrainFactoryState", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iThingFactoryState = {"_p_p_iThingFactoryState", 0, 0, 0, 0, 0};
@@ -247367,11 +236082,11 @@ static swig_type_info _swigt__p_p_iFontServer = {"_p_p_iFontServer", 0, 0, 0, 0,
 static swig_type_info _swigt__p_p_csPolygonMeshBox = {"_p_p_csPolygonMeshBox", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iStringArray = {"_p_p_iStringArray", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iReporter = {"_p_p_iReporter", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iLightIterator = {"_p_p_iLightIterator", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iMeshWrapperIterator = {"_p_p_iMeshWrapperIterator", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iVisibilityObjectIterator = {"_p_p_iVisibilityObjectIterator", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSectorIterator = {"_p_p_iSectorIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iObjectIterator = {"_p_p_iObjectIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iVisibilityObjectIterator = {"_p_p_iVisibilityObjectIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iMeshWrapperIterator = {"_p_p_iMeshWrapperIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSectorIterator = {"_p_p_iSectorIterator", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iLightIterator = {"_p_p_iLightIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iObjectRegistryIterator = {"_p_p_iObjectRegistryIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEventAttributeIterator = {"_p_p_iEventAttributeIterator", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iPluginIterator = {"_p_p_iPluginIterator", 0, 0, 0, 0, 0};
@@ -247383,48 +236098,47 @@ static swig_type_info _swigt__p_p_iMapNode = {"_p_p_iMapNode", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iGenMeshAnimationControl = {"_p_p_iGenMeshAnimationControl", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iObjectRegistry = {"_p_p_iObjectRegistry", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEventNameRegistry = {"_p_p_iEventNameRegistry", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iVisibilityCullerListener = {"_p_p_iVisibilityCullerListener", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iMovableListener = {"_p_p_iMovableListener", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysListener = {"_p_p_iSndSysListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iObjectModelListener = {"_p_p_iObjectModelListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iCameraSectorListener = {"_p_p_iCameraSectorListener", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSndSysListener = {"_p_p_iSndSysListener", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iMovableListener = {"_p_p_iMovableListener", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iVisibilityCullerListener = {"_p_p_iVisibilityCullerListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iObjectNameChangeListener = {"_p_p_iObjectNameChangeListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iReporterListener = {"_p_p_iReporterListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iStandardReporterListener = {"_p_p_iStandardReporterListener", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iDocumentSystem = {"_p_p_iDocumentSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_csPath = {"_p_p_csPath", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSndSysSourceSoftware = {"_p_p_iSndSysSourceSoftware", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSndSysRendererSoftware = {"_p_p_iSndSysRendererSoftware", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysSourceSoftware = {"_p_p_iSndSysSourceSoftware", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSprite2DUVAnimationFrame = {"_p_p_iSprite2DUVAnimationFrame", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iTerraFormer = {"_p_p_iTerraFormer", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iDecalTemplate = {"_p_p_iDecalTemplate", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSkeleton = {"_p_p_iSkeleton", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSequenceTrigger = {"_p_p_iSequenceTrigger", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iPortalContainer = {"_p_p_iPortalContainer", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsKeyContainer = {"_p_p_iAwsKeyContainer", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iODESliderJoint = {"_p_p_iODESliderJoint", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iODEAMotorJoint = {"_p_p_iODEAMotorJoint", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iODEHinge2Joint = {"_p_p_iODEHinge2Joint", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iRegionList = {"_p_p_iRegionList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iCameraPositionList = {"_p_p_iCameraPositionList", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iRegionList = {"_p_p_iRegionList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSpriteAction = {"_p_p_iSpriteAction", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iLightList = {"_p_p_iLightList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iFile = {"_p_p_iFile", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysRendererCallback = {"_p_p_iSndSysRendererCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysStreamCallback = {"_p_p_iSndSysStreamCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMeshObjectDrawCallback = {"_p_p_iMeshObjectDrawCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSkeletonUpdateCallback = {"_p_p_iSkeletonUpdateCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSkeletonAnimationCallback = {"_p_p_iSkeletonAnimationCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSkeletonBoneUpdateCallback = {"_p_p_iSkeletonBoneUpdateCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iPortalCallback = {"_p_p_iPortalCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iLightCallback = {"_p_p_iLightCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSectorCallback = {"_p_p_iSectorCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSectorMeshCallback = {"_p_p_iSectorMeshCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iLightVisibleCallback = {"_p_p_iLightVisibleCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSectorMeshCallback = {"_p_p_iSectorMeshCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSectorCallback = {"_p_p_iSectorCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iLightCallback = {"_p_p_iLightCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEngineFrameCallback = {"_p_p_iEngineFrameCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEngineSectorCallback = {"_p_p_iEngineSectorCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iTextureCallback = {"_p_p_iTextureCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMeshDrawCallback = {"_p_p_iMeshDrawCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSndSysStreamCallback = {"_p_p_iSndSysStreamCallback", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSndSysRendererCallback = {"_p_p_iSndSysRendererCallback", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iPortalCallback = {"_p_p_iPortalCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iOffscreenCanvasCallback = {"_p_p_iOffscreenCanvasCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iDynamicsStepCallback = {"_p_p_iDynamicsStepCallback", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iDynamicsMoveCallback = {"_p_p_iDynamicsMoveCallback", 0, 0, 0, 0, 0};
@@ -247446,13 +236160,12 @@ static swig_type_info _swigt__p_p_iSprite2DState = {"_p_p_iSprite2DState", 0, 0,
 static swig_type_info _swigt__p_p_iParticleBuiltinEmitterSphere = {"_p_p_iParticleBuiltinEmitterSphere", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iThingEnvironment = {"_p_p_iThingEnvironment", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMovable = {"_p_p_iMovable", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAws = {"_p_p_iAws", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSceneNodeArray = {"_p_p_iSceneNodeArray", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iShaderVariableContext = {"_p_p_iShaderVariableContext", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSectorList = {"_p_p_iSectorList", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iDynamicSystem = {"_p_p_iDynamicSystem", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iCollideSystem = {"_p_p_iCollideSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleSystem = {"_p_p_iParticleSystem", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iCollideSystem = {"_p_p_iCollideSystem", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iDynamicSystem = {"_p_p_iDynamicSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSndSysSoftwareFilter3D = {"_p_p_iSndSysSoftwareFilter3D", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iShaderCompiler = {"_p_p_iShaderCompiler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iLightingProcessData = {"_p_p_iLightingProcessData", 0, 0, 0, 0, 0};
@@ -247471,7 +236184,6 @@ static swig_type_info _swigt__p_p_iEventQueue = {"_p_p_iEventQueue", 0, 0, 0, 0,
 static swig_type_info _swigt__p_p_iVFS = {"_p_p_iVFS", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iRigidBody = {"_p_p_iRigidBody", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_scfImplementation1TcsImageBase_iImage_t = {"_p_p_scfImplementation1TcsImageBase_iImage_t", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsComponentNode = {"_p_p_iAwsComponentNode", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEventOutlet = {"_p_p_iEventOutlet", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iDocumentNode = {"_p_p_iDocumentNode", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iArrayChangeAllTcsSprite2DVertex_t = {"_p_p_iArrayChangeAllTcsSprite2DVertex_t", 0, 0, 0, 0, 0};
@@ -247489,13 +236201,11 @@ static swig_type_info _swigt__p_p_csImageBase = {"_p_p_csImageBase", 0, 0, 0, 0,
 static swig_type_info _swigt__p_p__csPyEventHandler = {"_p_p__csPyEventHandler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEngineSequenceParameters = {"_p_p_iEngineSequenceParameters", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t = {"_p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsKey = {"_p_p_iAwsKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iView = {"_p_p_iView", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iGenMeshAnimationControlType = {"_p_p_iGenMeshAnimationControlType", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iKeyComposer = {"_p_p_iKeyComposer", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iArrayReadOnlyTiSceneNode_p_t = {"_p_p_iArrayReadOnlyTiSceneNode_p_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMaterialList = {"_p_p_iMaterialList", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsRectKey = {"_p_p_iAwsRectKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEffectorVelocityField = {"_p_p_iParticleBuiltinEffectorVelocityField", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iLightingProcessInfo = {"_p_p_iLightingProcessInfo", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iJoint = {"_p_p_iJoint", 0, 0, 0, 0, 0};
@@ -247503,13 +236213,11 @@ static swig_type_info _swigt__p_p_iSpriteSocket = {"_p_p_iSpriteSocket", 0, 0, 0
 static swig_type_info _swigt__p_p_iParticleBuiltinEmitterBase = {"_p_p_iParticleBuiltinEmitterBase", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEmitterCone = {"_p_p_iParticleBuiltinEmitterCone", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSndSysRenderer = {"_p_p_iSndSysRenderer", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsComponent = {"_p_p_iAwsComponent", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iComponent = {"_p_p_iComponent", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsStringKey = {"_p_p_iAwsStringKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iGenMeshSkeletonControlState = {"_p_p_iGenMeshSkeletonControlState", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsSource = {"_p_p_iAwsSource", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSndSysSource = {"_p_p_iSndSysSource", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEffectorForce = {"_p_p_iParticleBuiltinEffectorForce", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysSoftwareDriver = {"_p_p_iSndSysSoftwareDriver", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEffectorFactory = {"_p_p_iParticleBuiltinEffectorFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEmitterFactory = {"_p_p_iParticleBuiltinEmitterFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleSystemFactory = {"_p_p_iParticleSystemFactory", 0, 0, 0, 0, 0};
@@ -247518,17 +236226,12 @@ static swig_type_info _swigt__p_p_iSkeletonFactory = {"_p_p_iSkeletonFactory", 0
 static swig_type_info _swigt__p_p_iSkeletonSocketFactory = {"_p_p_iSkeletonSocketFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSkeletonBoneFactory = {"_p_p_iSkeletonBoneFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iGenMeshAnimationControlFactory = {"_p_p_iGenMeshAnimationControlFactory", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsConnectionNodeFactory = {"_p_p_iAwsConnectionNodeFactory", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsKeyFactory = {"_p_p_iAwsKeyFactory", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsComponentFactory = {"_p_p_iAwsComponentFactory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iFactory = {"_p_p_iFactory", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSndSysSoftwareDriver = {"_p_p_iSndSysSoftwareDriver", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMouseDriver = {"_p_p_iMouseDriver", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iJoystickDriver = {"_p_p_iJoystickDriver", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysLoader = {"_p_p_iSndSysLoader", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iLoader = {"_p_p_iLoader", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iFrustumViewUserdata = {"_p_p_iFrustumViewUserdata", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsSink = {"_p_p_iAwsSink", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSndSysLoader = {"_p_p_iSndSysLoader", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_scfImplementationExt0TcsImageMemory_csImageBase_t = {"_p_p_scfImplementationExt0TcsImageMemory_csImageBase_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iShader = {"_p_p_iShader", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iTextureList = {"_p_p_iTextureList", 0, 0, 0, 0, 0};
@@ -247537,12 +236240,10 @@ static swig_type_info _swigt__p_p_iParticleSystemBase = {"_p_p_iParticleSystemBa
 static swig_type_info _swigt__p_p_iSpriteFrame = {"_p_p_iSpriteFrame", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iFontDeleteNotify = {"_p_p_iFontDeleteNotify", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iThingState = {"_p_p_iThingState", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsFloatKey = {"_p_p_iAwsFloatKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iShaderVariableAccessor = {"_p_p_iShaderVariableAccessor", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iTerraSampler = {"_p_p_iTerraSampler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEvent = {"_p_p_iEvent", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSkeletonBone = {"_p_p_iSkeletonBone", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsSlot = {"_p_p_iAwsSlot", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_scfImplementation1TcsConfigFile_iConfigFile_t = {"_p_p_scfImplementation1TcsConfigFile_iConfigFile_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSkeletonAnimationKeyFrame = {"_p_p_iSkeletonAnimationKeyFrame", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEffectorLinColor = {"_p_p_iParticleBuiltinEffectorLinColor", 0, 0, 0, 0, 0};
@@ -247553,25 +236254,20 @@ static swig_type_info _swigt__p_p_iDynamicsSystemCollider = {"_p_p_iDynamicsSyst
 static swig_type_info _swigt__p_p_iODEUniversalJoint = {"_p_p_iODEUniversalJoint", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iPolygonHandle = {"_p_p_iPolygonHandle", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iObjectModel = {"_p_p_iObjectModel", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsConnectionKey = {"_p_p_iAwsConnectionKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSkeletonBoneRagdollInfo = {"_p_p_iSkeletonBoneRagdollInfo", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMissingLoaderData = {"_p_p_iMissingLoaderData", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iRegion = {"_p_p_iRegion", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iStringSet = {"_p_p_iStringSet", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iColoredVertices = {"_p_p_iColoredVertices", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iDecalManager = {"_p_p_iDecalManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsLayoutManager = {"_p_p_iAwsLayoutManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsSinkManager = {"_p_p_iAwsSinkManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsPrefManager = {"_p_p_iAwsPrefManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iSndSysManager = {"_p_p_iSndSysManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iCacheManager = {"_p_p_iCacheManager", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysManager = {"_p_p_iSndSysManager", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iDecalManager = {"_p_p_iDecalManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iPluginManager = {"_p_p_iPluginManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iConfigManager = {"_p_p_iConfigManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iNativeWindowManager = {"_p_p_iNativeWindowManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iShaderManager = {"_p_p_iShaderManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iTextureManager = {"_p_p_iTextureManager", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEngineSequenceManager = {"_p_p_iEngineSequenceManager", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iAwsPointKey = {"_p_p_iAwsPointKey", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iScript = {"_p_p_iScript", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSaver = {"_p_p_iSaver", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSndSysData = {"_p_p_iSndSysData", 0, 0, 0, 0, 0};
@@ -247584,7 +236280,6 @@ static swig_type_info _swigt__p_p_iPortal = {"_p_p_iPortal", "iPortal **", 0, 0,
 static swig_type_info _swigt__p_p_iRenderBuffer = {"_p_p_iRenderBuffer", "iRenderBuffer **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_iSceneNode = {"_p_p_iSceneNode", "iSceneNode **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_iSector = {"_p_p_iSector", "iSector **", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_p_iString = {"_p_p_iString", "iString **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_iTextureHandle = {"_p_p_iTextureHandle", "iTextureHandle **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_iTextureWrapper = {"_p_p_iTextureWrapper", "iTextureWrapper **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_int = {"_p_p_int", "int **", 0, 0, (void*)0, 0};
@@ -247635,7 +236330,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p__csMouseCursorID,
   &_swigt__p__csMouseEventType,
   &_swigt__p__csPyEventHandler,
-  &_swigt__p_awsConnectionNode,
   &_swigt__p_basetype,
   &_swigt__p_bool,
   &_swigt__p_char,
@@ -247774,7 +236468,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_csRect,
   &_swigt__p_csRectRegion,
   &_swigt__p_csRefArrayTcsShaderVariable_t,
-  &_swigt__p_csRefArrayTiAwsKey_t,
   &_swigt__p_csRefArrayTiObject_t,
   &_swigt__p_csRefArrayTiSceneNode_t,
   &_swigt__p_csRefArrayTiShader_t,
@@ -247868,27 +236561,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t,
   &_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_t,
   &_swigt__p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t,
-  &_swigt__p_f_p_iBase__p_iAws,
-  &_swigt__p_f_p_iBase__p_iAwsComponent,
-  &_swigt__p_f_p_iBase__p_iAwsComponentFactory,
-  &_swigt__p_f_p_iBase__p_iAwsComponentNode,
-  &_swigt__p_f_p_iBase__p_iAwsConnectionKey,
-  &_swigt__p_f_p_iBase__p_iAwsConnectionNodeFactory,
-  &_swigt__p_f_p_iBase__p_iAwsFloatKey,
-  &_swigt__p_f_p_iBase__p_iAwsIntKey,
-  &_swigt__p_f_p_iBase__p_iAwsKey,
-  &_swigt__p_f_p_iBase__p_iAwsKeyContainer,
-  &_swigt__p_f_p_iBase__p_iAwsKeyFactory,
-  &_swigt__p_f_p_iBase__p_iAwsLayoutManager,
-  &_swigt__p_f_p_iBase__p_iAwsPointKey,
-  &_swigt__p_f_p_iBase__p_iAwsPrefManager,
-  &_swigt__p_f_p_iBase__p_iAwsRGBKey,
-  &_swigt__p_f_p_iBase__p_iAwsRectKey,
-  &_swigt__p_f_p_iBase__p_iAwsSink,
-  &_swigt__p_f_p_iBase__p_iAwsSinkManager,
-  &_swigt__p_f_p_iBase__p_iAwsSlot,
-  &_swigt__p_f_p_iBase__p_iAwsSource,
-  &_swigt__p_f_p_iBase__p_iAwsStringKey,
   &_swigt__p_f_p_iBase__p_iBase,
   &_swigt__p_f_p_iBase__p_iBinaryLoaderPlugin,
   &_swigt__p_f_p_iBase__p_iBodyGroup,
@@ -248141,8 +236813,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t,
   &_swigt__p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t,
   &_swigt__p_f_p_iMeshWrapper_p_iFrustumView_bool__void,
-  &_swigt__p_f_unsigned_long_int_p_iAwsSource__void,
-  &_swigt__p_f_unsigned_long_p_void_p_iAwsSource__void,
   &_swigt__p_float,
   &_swigt__p_iAnimTimeUpdateHandler,
   &_swigt__p_iArrayChangeAllTcsShaderVariable_p_t,
@@ -248152,30 +236822,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_iArrayReadOnlyTcsShaderVariable_p_t,
   &_swigt__p_iArrayReadOnlyTcsSprite2DVertex_t,
   &_swigt__p_iArrayReadOnlyTiSceneNode_p_t,
-  &_swigt__p_iAws,
-  &_swigt__p_iAwsCanvas,
-  &_swigt__p_iAwsComponent,
-  &_swigt__p_iAwsComponentFactory,
-  &_swigt__p_iAwsComponentNode,
-  &_swigt__p_iAwsConnectionKey,
-  &_swigt__p_iAwsConnectionNodeFactory,
-  &_swigt__p_iAwsFloatKey,
-  &_swigt__p_iAwsIntKey,
-  &_swigt__p_iAwsKey,
-  &_swigt__p_iAwsKeyContainer,
-  &_swigt__p_iAwsKeyFactory,
-  &_swigt__p_iAwsLayoutManager,
-  &_swigt__p_iAwsParmList,
-  &_swigt__p_iAwsPointKey,
-  &_swigt__p_iAwsPrefManager,
-  &_swigt__p_iAwsRGBKey,
-  &_swigt__p_iAwsRGBKey__RGB,
-  &_swigt__p_iAwsRectKey,
-  &_swigt__p_iAwsSink,
-  &_swigt__p_iAwsSinkManager,
-  &_swigt__p_iAwsSlot,
-  &_swigt__p_iAwsSource,
-  &_swigt__p_iAwsStringKey,
   &_swigt__p_iBase,
   &_swigt__p_iBaseHalo,
   &_swigt__p_iBinaryLoaderPlugin,
@@ -248447,7 +237093,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_iVisibilityObjectIterator,
   &_swigt__p_int,
   &_swigt__p_int16_t,
-  &_swigt__p_int32_t,
   &_swigt__p_int64_t,
   &_swigt__p_int8_t,
   &_swigt__p_int_least64_t,
@@ -248479,27 +237124,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_p_iArrayReadOnlyTcsShaderVariable_p_t,
   &_swigt__p_p_iArrayReadOnlyTcsSprite2DVertex_t,
   &_swigt__p_p_iArrayReadOnlyTiSceneNode_p_t,
-  &_swigt__p_p_iAws,
-  &_swigt__p_p_iAwsComponent,
-  &_swigt__p_p_iAwsComponentFactory,
-  &_swigt__p_p_iAwsComponentNode,
-  &_swigt__p_p_iAwsConnectionKey,
-  &_swigt__p_p_iAwsConnectionNodeFactory,
-  &_swigt__p_p_iAwsFloatKey,
-  &_swigt__p_p_iAwsIntKey,
-  &_swigt__p_p_iAwsKey,
-  &_swigt__p_p_iAwsKeyContainer,
-  &_swigt__p_p_iAwsKeyFactory,
-  &_swigt__p_p_iAwsLayoutManager,
-  &_swigt__p_p_iAwsPointKey,
-  &_swigt__p_p_iAwsPrefManager,
-  &_swigt__p_p_iAwsRGBKey,
-  &_swigt__p_p_iAwsRectKey,
-  &_swigt__p_p_iAwsSink,
-  &_swigt__p_p_iAwsSinkManager,
-  &_swigt__p_p_iAwsSlot,
-  &_swigt__p_p_iAwsSource,
-  &_swigt__p_p_iAwsStringKey,
   &_swigt__p_p_iBase,
   &_swigt__p_p_iBinaryLoaderPlugin,
   &_swigt__p_p_iBodyGroup,
@@ -248800,7 +237424,6 @@ static swig_cast_info _swigc__p__csKeyModifiers[] = {  {&_swigt__p__csKeyModifie
 static swig_cast_info _swigc__p__csMouseCursorID[] = {  {&_swigt__p__csMouseCursorID, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p__csMouseEventType[] = {  {&_swigt__p__csMouseEventType, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p__csPyEventHandler[] = {  {&_swigt__p__csPyEventHandler, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_awsConnectionNode[] = {  {&_swigt__p_awsConnectionNode, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_basetype[] = {  {&_swigt__p_basetype, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_bool[] = {  {&_swigt__p_bool, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_char[] = {  {&_swigt__p_char, 0, 0, 0},{0, 0, 0, 0}};
@@ -248939,7 +237562,6 @@ static swig_cast_info _swigc__p_csRandomGen[] = {  {&_swigt__p_csRandomGen, 0, 0
 static swig_cast_info _swigc__p_csRect[] = {  {&_swigt__p_csRect, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRectRegion[] = {  {&_swigt__p_csRectRegion, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRefArrayTcsShaderVariable_t[] = {  {&_swigt__p_csRefArrayTcsShaderVariable_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_csRefArrayTiAwsKey_t[] = {  {&_swigt__p_csRefArrayTiAwsKey_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRefArrayTiObject_t[] = {  {&_swigt__p_csRefArrayTiObject_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRefArrayTiSceneNode_t[] = {  {&_swigt__p_csRefArrayTiSceneNode_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRefArrayTiShader_t[] = {  {&_swigt__p_csRefArrayTiShader_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -249017,7 +237639,6 @@ static swig_cast_info _swigc__p_csZRotMatrix3[] = {  {&_swigt__p_csZRotMatrix3, 
 static swig_cast_info _swigc__p_csZScaleMatrix3[] = {  {&_swigt__p_csZScaleMatrix3, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_double[] = {  {&_swigt__p_double, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t[] = {{&_swigt__p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsRGBKey[] = {{&_swigt__p_f_p_iBase__p_iAwsRGBKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iRendererLightmap[] = {{&_swigt__p_f_p_iBase__p_iRendererLightmap, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSuperLightmap[] = {{&_swigt__p_f_p_iBase__p_iSuperLightmap, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iConsoleOutput[] = {{&_swigt__p_f_p_iBase__p_iConsoleOutput, 0, 0, 0},{0, 0, 0, 0}};
@@ -249040,7 +237661,6 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iGeneralMeshState[] = {{&_swigt__p_
 static swig_cast_info _swigc__p_f_p_iBase__p_iDynamics[] = {{&_swigt__p_f_p_iBase__p_iDynamics, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParameterESM[] = {{&_swigt__p_f_p_iBase__p_iParameterESM, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSoftwareOutputFilter[] = {{&_swigt__p_f_p_iBase__p_iSndSysSoftwareOutputFilter, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsIntKey[] = {{&_swigt__p_f_p_iBase__p_iAwsIntKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEmitterCylinder[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCylinder, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iODEDynamicSystemState[] = {{&_swigt__p_f_p_iBase__p_iODEDynamicSystemState, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMeshList[] = {{&_swigt__p_f_p_iBase__p_iMeshList, 0, 0, 0},{0, 0, 0, 0}};
@@ -249051,10 +237671,10 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iODEJointState[] = {{&_swigt__p_f_p
 static swig_cast_info _swigc__p_f_p_iBase__p_iODEGeneralJointState[] = {{&_swigt__p_f_p_iBase__p_iODEGeneralJointState, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t[] = {{&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMeshWrapper[] = {{&_swigt__p_f_p_iBase__p_iMeshWrapper, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iMeshFactoryWrapper[] = {{&_swigt__p_f_p_iBase__p_iMeshFactoryWrapper, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iTextureWrapper[] = {{&_swigt__p_f_p_iBase__p_iTextureWrapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMaterialWrapper[] = {{&_swigt__p_f_p_iBase__p_iMaterialWrapper, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iTextureWrapper[] = {{&_swigt__p_f_p_iBase__p_iTextureWrapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysWrapper[] = {{&_swigt__p_f_p_iBase__p_iSndSysWrapper, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iMeshFactoryWrapper[] = {{&_swigt__p_f_p_iBase__p_iMeshFactoryWrapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSequenceWrapper[] = {{&_swigt__p_f_p_iBase__p_iSequenceWrapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_csColliderWrapper[] = {{&_swigt__p_f_p_iBase__p_csColliderWrapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iString[] = {{&_swigt__p_f_p_iBase__p_iString, 0, 0, 0},{0, 0, 0, 0}};
@@ -249065,8 +237685,8 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iMaterial[] = {{&_swigt__p_f_p_iBas
 static swig_cast_info _swigc__p_f_p_iBase__p_iSprite2DUVAnimation[] = {{&_swigt__p_f_p_iBase__p_iSprite2DUVAnimation, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonAnimation[] = {{&_swigt__p_f_p_iBase__p_iSkeletonAnimation, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t[] = {{&_swigt__p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iPolygonMesh[] = {{&_swigt__p_f_p_iBase__p_iPolygonMesh, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_csPolygonMesh[] = {{&_swigt__p_f_p_iBase__p_csPolygonMesh, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iPolygonMesh[] = {{&_swigt__p_f_p_iBase__p_iPolygonMesh, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iTerrainFactoryState[] = {{&_swigt__p_f_p_iBase__p_iTerrainFactoryState, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iThingFactoryState[] = {{&_swigt__p_f_p_iBase__p_iThingFactoryState, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSpriteCal3DFactoryState[] = {{&_swigt__p_f_p_iBase__p_iSpriteCal3DFactoryState, 0, 0, 0},{0, 0, 0, 0}};
@@ -249089,34 +237709,34 @@ static swig_cast_info _swigc__p_f_p_iBase__p_csPolygonMeshBox[] = {{&_swigt__p_f
 static swig_cast_info _swigc__p_f_p_iBase__p_iStringArray[] = {{&_swigt__p_f_p_iBase__p_iStringArray, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iReporter[] = {{&_swigt__p_f_p_iBase__p_iReporter, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t[] = {{&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iLightIterator[] = {{&_swigt__p_f_p_iBase__p_iLightIterator, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iMeshWrapperIterator[] = {{&_swigt__p_f_p_iBase__p_iMeshWrapperIterator, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iVisibilityObjectIterator[] = {{&_swigt__p_f_p_iBase__p_iVisibilityObjectIterator, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSectorIterator[] = {{&_swigt__p_f_p_iBase__p_iSectorIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iObjectIterator[] = {{&_swigt__p_f_p_iBase__p_iObjectIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iVisibilityObjectIterator[] = {{&_swigt__p_f_p_iBase__p_iVisibilityObjectIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iMeshWrapperIterator[] = {{&_swigt__p_f_p_iBase__p_iMeshWrapperIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSectorIterator[] = {{&_swigt__p_f_p_iBase__p_iSectorIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iLightIterator[] = {{&_swigt__p_f_p_iBase__p_iLightIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iObjectRegistryIterator[] = {{&_swigt__p_f_p_iBase__p_iObjectRegistryIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEventAttributeIterator[] = {{&_swigt__p_f_p_iBase__p_iEventAttributeIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iPluginIterator[] = {{&_swigt__p_f_p_iBase__p_iPluginIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iConfigIterator[] = {{&_swigt__p_f_p_iBase__p_iConfigIterator, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iDocumentAttributeIterator[] = {{&_swigt__p_f_p_iBase__p_iDocumentAttributeIterator, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iDocumentNodeIterator[] = {{&_swigt__p_f_p_iBase__p_iDocumentNodeIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iReporterIterator[] = {{&_swigt__p_f_p_iBase__p_iReporterIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iDocumentNodeIterator[] = {{&_swigt__p_f_p_iBase__p_iDocumentNodeIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iDocumentAttributeIterator[] = {{&_swigt__p_f_p_iBase__p_iDocumentAttributeIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMapNode[] = {{&_swigt__p_f_p_iBase__p_iMapNode, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iGenMeshAnimationControl[] = {{&_swigt__p_f_p_iBase__p_iGenMeshAnimationControl, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iObjectRegistry[] = {{&_swigt__p_f_p_iBase__p_iObjectRegistry, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEventNameRegistry[] = {{&_swigt__p_f_p_iBase__p_iEventNameRegistry, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iVisibilityCullerListener[] = {{&_swigt__p_f_p_iBase__p_iVisibilityCullerListener, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iMovableListener[] = {{&_swigt__p_f_p_iBase__p_iMovableListener, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysListener[] = {{&_swigt__p_f_p_iBase__p_iSndSysListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iObjectModelListener[] = {{&_swigt__p_f_p_iBase__p_iObjectModelListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iCameraSectorListener[] = {{&_swigt__p_f_p_iBase__p_iCameraSectorListener, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysListener[] = {{&_swigt__p_f_p_iBase__p_iSndSysListener, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iMovableListener[] = {{&_swigt__p_f_p_iBase__p_iMovableListener, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iVisibilityCullerListener[] = {{&_swigt__p_f_p_iBase__p_iVisibilityCullerListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iObjectNameChangeListener[] = {{&_swigt__p_f_p_iBase__p_iObjectNameChangeListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iReporterListener[] = {{&_swigt__p_f_p_iBase__p_iReporterListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iStandardReporterListener[] = {{&_swigt__p_f_p_iBase__p_iStandardReporterListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iDocumentSystem[] = {{&_swigt__p_f_p_iBase__p_iDocumentSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_csPath[] = {{&_swigt__p_f_p_iBase__p_csPath, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSourceSoftware[] = {{&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysRendererSoftware[] = {{&_swigt__p_f_p_iBase__p_iSndSysRendererSoftware, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSourceSoftware[] = {{&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSprite2DUVAnimationFrame[] = {{&_swigt__p_f_p_iBase__p_iSprite2DUVAnimationFrame, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iTerraFormer[] = {{&_swigt__p_f_p_iBase__p_iTerraFormer, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_t[] = {{&_swigt__p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -249125,31 +237745,30 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iSkeleton[] = {{&_swigt__p_f_p_iBas
 static swig_cast_info _swigc__p_f_p_iBase__p_iSector[] = {{&_swigt__p_f_p_iBase__p_iSector, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSequenceTrigger[] = {{&_swigt__p_f_p_iBase__p_iSequenceTrigger, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iPortalContainer[] = {{&_swigt__p_f_p_iBase__p_iPortalContainer, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsKeyContainer[] = {{&_swigt__p_f_p_iBase__p_iAwsKeyContainer, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iODESliderJoint[] = {{&_swigt__p_f_p_iBase__p_iODESliderJoint, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iODEAMotorJoint[] = {{&_swigt__p_f_p_iBase__p_iODEAMotorJoint, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iODEHinge2Joint[] = {{&_swigt__p_f_p_iBase__p_iODEHinge2Joint, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iRegionList[] = {{&_swigt__p_f_p_iBase__p_iRegionList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iCameraPositionList[] = {{&_swigt__p_f_p_iBase__p_iCameraPositionList, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iRegionList[] = {{&_swigt__p_f_p_iBase__p_iRegionList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSpriteAction[] = {{&_swigt__p_f_p_iBase__p_iSpriteAction, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iLightList[] = {{&_swigt__p_f_p_iBase__p_iLightList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iFile[] = {{&_swigt__p_f_p_iBase__p_iFile, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysRendererCallback[] = {{&_swigt__p_f_p_iBase__p_iSndSysRendererCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysStreamCallback[] = {{&_swigt__p_f_p_iBase__p_iSndSysStreamCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMeshObjectDrawCallback[] = {{&_swigt__p_f_p_iBase__p_iMeshObjectDrawCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonUpdateCallback[] = {{&_swigt__p_f_p_iBase__p_iSkeletonUpdateCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonAnimationCallback[] = {{&_swigt__p_f_p_iBase__p_iSkeletonAnimationCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonBoneUpdateCallback[] = {{&_swigt__p_f_p_iBase__p_iSkeletonBoneUpdateCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iPortalCallback[] = {{&_swigt__p_f_p_iBase__p_iPortalCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iLightCallback[] = {{&_swigt__p_f_p_iBase__p_iLightCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSectorCallback[] = {{&_swigt__p_f_p_iBase__p_iSectorCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSectorMeshCallback[] = {{&_swigt__p_f_p_iBase__p_iSectorMeshCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iLightVisibleCallback[] = {{&_swigt__p_f_p_iBase__p_iLightVisibleCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSectorMeshCallback[] = {{&_swigt__p_f_p_iBase__p_iSectorMeshCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSectorCallback[] = {{&_swigt__p_f_p_iBase__p_iSectorCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iLightCallback[] = {{&_swigt__p_f_p_iBase__p_iLightCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEngineFrameCallback[] = {{&_swigt__p_f_p_iBase__p_iEngineFrameCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEngineSectorCallback[] = {{&_swigt__p_f_p_iBase__p_iEngineSectorCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iTextureCallback[] = {{&_swigt__p_f_p_iBase__p_iTextureCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMeshDrawCallback[] = {{&_swigt__p_f_p_iBase__p_iMeshDrawCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysStreamCallback[] = {{&_swigt__p_f_p_iBase__p_iSndSysStreamCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysRendererCallback[] = {{&_swigt__p_f_p_iBase__p_iSndSysRendererCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iPortalCallback[] = {{&_swigt__p_f_p_iBase__p_iPortalCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iOffscreenCanvasCallback[] = {{&_swigt__p_f_p_iBase__p_iOffscreenCanvasCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iDynamicsStepCallback[] = {{&_swigt__p_f_p_iBase__p_iDynamicsStepCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iDynamicsMoveCallback[] = {{&_swigt__p_f_p_iBase__p_iDynamicsMoveCallback, 0, 0, 0},{0, 0, 0, 0}};
@@ -249171,12 +237790,11 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iSprite2DState[] = {{&_swigt__p_f_p
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEmitterSphere[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterSphere, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iThingEnvironment[] = {{&_swigt__p_f_p_iBase__p_iThingEnvironment, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMovable[] = {{&_swigt__p_f_p_iBase__p_iMovable, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAws[] = {{&_swigt__p_f_p_iBase__p_iAws, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSceneNodeArray[] = {{&_swigt__p_f_p_iBase__p_iSceneNodeArray, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iShaderVariableContext[] = {{&_swigt__p_f_p_iBase__p_iShaderVariableContext, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSectorList[] = {{&_swigt__p_f_p_iBase__p_iSectorList, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iDynamicSystem[] = {{&_swigt__p_f_p_iBase__p_iDynamicSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iCollideSystem[] = {{&_swigt__p_f_p_iBase__p_iCollideSystem, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iDynamicSystem[] = {{&_swigt__p_f_p_iBase__p_iDynamicSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleSystem[] = {{&_swigt__p_f_p_iBase__p_iParticleSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSoftwareFilter3D[] = {{&_swigt__p_f_p_iBase__p_iSndSysSoftwareFilter3D, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t[] = {{&_swigt__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -249195,7 +237813,6 @@ static swig_cast_info _swigc__p_f_p_iBase__p_csConfigFile[] = {{&_swigt__p_f_p_i
 static swig_cast_info _swigc__p_f_p_iBase__p_iEventQueue[] = {{&_swigt__p_f_p_iBase__p_iEventQueue, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iVFS[] = {{&_swigt__p_f_p_iBase__p_iVFS, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iRigidBody[] = {{&_swigt__p_f_p_iBase__p_iRigidBody, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsComponentNode[] = {{&_swigt__p_f_p_iBase__p_iAwsComponentNode, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEventOutlet[] = {{&_swigt__p_f_p_iBase__p_iEventOutlet, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iDocumentNode[] = {{&_swigt__p_f_p_iBase__p_iDocumentNode, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t[] = {{&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -249213,28 +237830,24 @@ static swig_cast_info _swigc__p_f_p_iBase__p_csImageBase[] = {{&_swigt__p_f_p_iB
 static swig_cast_info _swigc__p_f_p_iBase__p__csPyEventHandler[] = {{&_swigt__p_f_p_iBase__p__csPyEventHandler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iPortal[] = {{&_swigt__p_f_p_iBase__p_iPortal, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEngineSequenceParameters[] = {{&_swigt__p_f_p_iBase__p_iEngineSequenceParameters, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsKey[] = {{&_swigt__p_f_p_iBase__p_iAwsKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iView[] = {{&_swigt__p_f_p_iBase__p_iView, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t[] = {{&_swigt__p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iGenMeshAnimationControlType[] = {{&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlType, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iKeyComposer[] = {{&_swigt__p_f_p_iBase__p_iKeyComposer, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t[] = {{&_swigt__p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMaterialList[] = {{&_swigt__p_f_p_iBase__p_iMaterialList, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsRectKey[] = {{&_swigt__p_f_p_iBase__p_iAwsRectKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iLightingProcessInfo[] = {{&_swigt__p_f_p_iBase__p_iLightingProcessInfo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iJoint[] = {{&_swigt__p_f_p_iBase__p_iJoint, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSpriteSocket[] = {{&_swigt__p_f_p_iBase__p_iSpriteSocket, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEmitterBase[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBase, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEmitterCone[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCone, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysRenderer[] = {{&_swigt__p_f_p_iBase__p_iSndSysRenderer, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsComponent[] = {{&_swigt__p_f_p_iBase__p_iAwsComponent, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iComponent[] = {{&_swigt__p_f_p_iBase__p_iComponent, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iLight[] = {{&_swigt__p_f_p_iBase__p_iLight, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsStringKey[] = {{&_swigt__p_f_p_iBase__p_iAwsStringKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iGenMeshSkeletonControlState[] = {{&_swigt__p_f_p_iBase__p_iGenMeshSkeletonControlState, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsSource[] = {{&_swigt__p_f_p_iBase__p_iAwsSource, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSource[] = {{&_swigt__p_f_p_iBase__p_iSndSysSource, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEffectorForce[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorForce, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSoftwareDriver[] = {{&_swigt__p_f_p_iBase__p_iSndSysSoftwareDriver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEffectorFactory[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEmitterFactory[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleSystemFactory[] = {{&_swigt__p_f_p_iBase__p_iParticleSystemFactory, 0, 0, 0},{0, 0, 0, 0}};
@@ -249243,18 +237856,13 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonFactory[] = {{&_swigt__p_f
 static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonSocketFactory[] = {{&_swigt__p_f_p_iBase__p_iSkeletonSocketFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonBoneFactory[] = {{&_swigt__p_f_p_iBase__p_iSkeletonBoneFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iGenMeshAnimationControlFactory[] = {{&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsConnectionNodeFactory[] = {{&_swigt__p_f_p_iBase__p_iAwsConnectionNodeFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsKeyFactory[] = {{&_swigt__p_f_p_iBase__p_iAwsKeyFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsComponentFactory[] = {{&_swigt__p_f_p_iBase__p_iAwsComponentFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iFactory[] = {{&_swigt__p_f_p_iBase__p_iFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSoftwareDriver[] = {{&_swigt__p_f_p_iBase__p_iSndSysSoftwareDriver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMouseDriver[] = {{&_swigt__p_f_p_iBase__p_iMouseDriver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iJoystickDriver[] = {{&_swigt__p_f_p_iBase__p_iJoystickDriver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t[] = {{&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysLoader[] = {{&_swigt__p_f_p_iBase__p_iSndSysLoader, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iLoader[] = {{&_swigt__p_f_p_iBase__p_iLoader, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iFrustumViewUserdata[] = {{&_swigt__p_f_p_iBase__p_iFrustumViewUserdata, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsSink[] = {{&_swigt__p_f_p_iBase__p_iAwsSink, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysLoader[] = {{&_swigt__p_f_p_iBase__p_iSndSysLoader, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iShader[] = {{&_swigt__p_f_p_iBase__p_iShader, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iTextureList[] = {{&_swigt__p_f_p_iBase__p_iTextureList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iNativeWindow[] = {{&_swigt__p_f_p_iBase__p_iNativeWindow, 0, 0, 0},{0, 0, 0, 0}};
@@ -249263,12 +237871,10 @@ static swig_cast_info _swigc__p_f_p_iBase__p_scfImplementation1TcsConfigFile_iCo
 static swig_cast_info _swigc__p_f_p_iBase__p_iSpriteFrame[] = {{&_swigt__p_f_p_iBase__p_iSpriteFrame, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iFontDeleteNotify[] = {{&_swigt__p_f_p_iBase__p_iFontDeleteNotify, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iThingState[] = {{&_swigt__p_f_p_iBase__p_iThingState, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsFloatKey[] = {{&_swigt__p_f_p_iBase__p_iAwsFloatKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iShaderVariableAccessor[] = {{&_swigt__p_f_p_iBase__p_iShaderVariableAccessor, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iTerraSampler[] = {{&_swigt__p_f_p_iBase__p_iTerraSampler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEvent[] = {{&_swigt__p_f_p_iBase__p_iEvent, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonBone[] = {{&_swigt__p_f_p_iBase__p_iSkeletonBone, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsSlot[] = {{&_swigt__p_f_p_iBase__p_iAwsSlot, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSceneNode[] = {{&_swigt__p_f_p_iBase__p_iSceneNode, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonAnimationKeyFrame[] = {{&_swigt__p_f_p_iBase__p_iSkeletonAnimationKeyFrame, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEffectorLinColor[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorLinColor, 0, 0, 0},{0, 0, 0, 0}};
@@ -249280,34 +237886,27 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iDynamicsSystemCollider[] = {{&_swi
 static swig_cast_info _swigc__p_f_p_iBase__p_iODEUniversalJoint[] = {{&_swigt__p_f_p_iBase__p_iODEUniversalJoint, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iPolygonHandle[] = {{&_swigt__p_f_p_iBase__p_iPolygonHandle, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iObjectModel[] = {{&_swigt__p_f_p_iBase__p_iObjectModel, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsConnectionKey[] = {{&_swigt__p_f_p_iBase__p_iAwsConnectionKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSkeletonBoneRagdollInfo[] = {{&_swigt__p_f_p_iBase__p_iSkeletonBoneRagdollInfo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMissingLoaderData[] = {{&_swigt__p_f_p_iBase__p_iMissingLoaderData, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iRegion[] = {{&_swigt__p_f_p_iBase__p_iRegion, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iStringSet[] = {{&_swigt__p_f_p_iBase__p_iStringSet, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iColoredVertices[] = {{&_swigt__p_f_p_iBase__p_iColoredVertices, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iDecalManager[] = {{&_swigt__p_f_p_iBase__p_iDecalManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsLayoutManager[] = {{&_swigt__p_f_p_iBase__p_iAwsLayoutManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsSinkManager[] = {{&_swigt__p_f_p_iBase__p_iAwsSinkManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsPrefManager[] = {{&_swigt__p_f_p_iBase__p_iAwsPrefManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysManager[] = {{&_swigt__p_f_p_iBase__p_iSndSysManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iCacheManager[] = {{&_swigt__p_f_p_iBase__p_iCacheManager, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysManager[] = {{&_swigt__p_f_p_iBase__p_iSndSysManager, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iDecalManager[] = {{&_swigt__p_f_p_iBase__p_iDecalManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iPluginManager[] = {{&_swigt__p_f_p_iBase__p_iPluginManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iConfigManager[] = {{&_swigt__p_f_p_iBase__p_iConfigManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iNativeWindowManager[] = {{&_swigt__p_f_p_iBase__p_iNativeWindowManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iShaderManager[] = {{&_swigt__p_f_p_iBase__p_iShaderManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iTextureManager[] = {{&_swigt__p_f_p_iBase__p_iTextureManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEngineSequenceManager[] = {{&_swigt__p_f_p_iBase__p_iEngineSequenceManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iAwsPointKey[] = {{&_swigt__p_f_p_iBase__p_iAwsPointKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iScript[] = {{&_swigt__p_f_p_iBase__p_iScript, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSaver[] = {{&_swigt__p_f_p_iBase__p_iSaver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t[] = {{&_swigt__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysData[] = {{&_swigt__p_f_p_iBase__p_iSndSysData, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEventCord[] = {{&_swigt__p_f_p_iBase__p_iEventCord, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iBase[] = {  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t, _p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsRGBKey, _p_f_p_iBase__p_iAwsRGBKeyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRendererLightmap, _p_f_p_iBase__p_iRendererLightmapTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSuperLightmap, _p_f_p_iBase__p_iSuperLightmapTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConsoleOutput, _p_f_p_iBase__p_iConsoleOutputTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainObjectState, _p_f_p_iBase__p_iTerrainObjectStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iClipper2D, _p_f_p_iBase__p_iClipper2DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleEffector, _p_f_p_iBase__p_iParticleEffectorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDebugHelper, _p_f_p_iBase__p_iDebugHelperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEDynamicState, _p_f_p_iBase__p_iODEDynamicStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentAttribute, _p_f_p_iBase__p_iDocumentAttributeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEHingeJoint, _p_f_p_iBase__p_iODEHingeJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialEngine, _p_f_p_iBase__p_iMaterialEngineTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iImageIO, _p_f_p_iBase__p_iImageIOTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPath, _p_f_p_iBase__p_iPathTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSCF, _p_f_p_iBase__p_iSCFTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoaderStatus, _p_f_p_iBase__p_iLoaderStatusTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEBallJoint, _p_f_p_iBase__p_iODEBallJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureHandle, _p_f_p_iBase__p_iTextureHandleTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshState, _p_f_p_iBase__p_iGeneralMeshStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamics, _p_f_p_iBase__p_iDynamicsTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParameterESM, _p_f_p_iBase__p_iParameterESMTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareOutputFilter, _p_f_p_iBase__p_iSndSysSoftwareOutputFilterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsIntKey, _p_f_p_iBase__p_iAwsIntKeyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCylinder, _p_f_p_iBase__p_iParticleBuiltinEmitterCylinderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEDynamicSystemState, _p_f_p_iBase__p_iODEDynamicSystemStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshList, _p_f_p_iBase__p_iMeshListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventPlug, _p_f_p_iBase__p_iEventPlugTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBox, _p_f_p_iBase__p_iParticleBuiltinEmitterBoxTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEJointState, _p_f_p_iBase__p_iODEJointStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEGeneralJointState, _p_f_p_iBase__p_iODEGeneralJointStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshWrapper, _p_f_p_iBase__p_iMeshWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshFactoryWrapper, _p_f_p_iBase__p_iMeshFactoryWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureWrapper, _p_f_p_iBase__p_iTextureWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialWrapper, _p_f_p_iBase__p_iMaterialWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysWrapper, _p_f_p_iBase__p_iSndSysWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceWrapper, _p_f_p_iBase__p_iSequenceWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csColliderWrapper, _p_f_p_iBase__p_csColliderWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iString, _p_f_p_iBase__p_iStringTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConsoleWatcher, _p_f_p_iBase__p_iConsoleWatcherTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngine, _p_f_p_iBase__p_iEngineTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSimpleFormerState, _p_f_p_iBase__p_iSimpleFormerStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterial, _p_f_p_iBase__p_iMaterialTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DUVAnimation, _p_f_p_iBase__p_iSprite2DUVAnimationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimation, _p_f_p_iBase__p_iSkeletonAnimationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t, _p_f_p_iBase__p_scfImplementation1TcsPath_iPath_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPolygonMesh, _p_f_p_iBase__p_iPolygonMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csPolygonMesh, _p_f_p_iBase__p_csPolygonMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainFactoryState, _p_f_p_iBase__p_iTerrainFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingFactoryState, _p_f_p_iBase__p_iThingFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DFactoryState, _p_f_p_iBase__p_iSpriteCal3DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite3DFactoryState, _p_f_p_iBase__p_iSprite3DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DFactoryState, _p_f_p_iBase__p_iSprite2DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralFactoryState, _p_f_p_iBase__p_iGeneralFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleEmitter, _p_f_p_iBase__p_iParticleEmitterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGraphics2D, _p_f_p_iBase__p_iGraphics2DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocument, _p_f_p_iBase__p_iDocumentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderPriorityList, _p_f_p_iBase__p_iShaderPriorityListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware3D, _p_f_p_iBase__p_iSndSysSourceSoftware3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDataBuffer, _p_f_p_iBase__p_iDataBufferTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObject, _p_f_p_iBase__p_iMeshObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScriptObject, _p_f_p_iBase__p_iScriptObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonGraveyard, _p_f_p_iBase__p_iSkeletonGraveyardTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceTimedOperation, _p_f_p_iBase__p_iSequenceTimedOperationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iHalo, _p_f_p_iBase__p_iHaloTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFontServer, _p_f_p_iBase__p_iFontServerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csPolygonMeshBox, _p_f_p_iBase__p_csPolygonMeshBoxTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStringArray, _p_f_p_iBase__p_iStringArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporter, _p_f_p_iBase__p_iReporterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightIterator, _p_f_p_iBase__p_iLightIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshWrapperIterator, _p_f_p_iBase__p_iMeshWrapperIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityObjectIterator, _p_f_p_iBase__p_iVisibilityObjectIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorIterator, _p_f_p_iBase__p_iSectorIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectIterator, _p_f_p_iBase__p_iObjectIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectRegistryIterator, _p_f_p_iBase__p_iObjectRegistryIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventAttributeIterator, _p_f_p_iBase__p_iEventAttributeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPluginIterator, _p_f_p_iBase__p_iPluginIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigIterator, _p_f_p_iBase__p_iConfigIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentAttributeIterator, _p_f_p_iBase__p_iDocumentAttributeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentNodeIterator, _p_f_p_iBase__p_iDocumentNodeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporterIterator, _p_f_p_iBase__p_iReporterIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMapNode, _p_f_p_iBase__p_iMapNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControl, _p_f_p_iBase__p_iGenMeshAnimationControlTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectRegistry, _p_f_p_iBase__p_iObjectRegistryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventNameRegistry, _p_f_p_iBase__p_iEventNameRegistryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityCullerListener, _p_f_p_iBase__p_iVisibilityCullerListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovableListener, _p_f_p_iBase__p_iMovableListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectModelListener, _p_f_p_iBase__p_iObjectModelListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraSectorListener, _p_f_p_iBase__p_iCameraSectorListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysListener, _p_f_p_iBase__p_iSndSysListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectNameChangeListener, _p_f_p_iBase__p_iObjectNameChangeListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporterListener, _p_f_p_iBase__p_iReporterListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStandardReporterListener, _p_f_p_iBase__p_iStandardReporterListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentSystem, _p_f_p_iBase__p_iDocumentSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csPath, _p_f_p_iBase__p_csPathTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware, _p_f_p_iBase__p_iSndSysSourceSoftwareTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRendererSoftware, _p_f_p_iBase__p_iSndSysRendererSoftwareTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DUVAnimationFrame, _p_f_p_iBase__p_iSprite2DUVAnimationFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerraFormer, _p_f_p_iBase__p_iTerraFormerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_t, _p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDecalTemplate, _p_f_p_iBase__p_iDecalTemplateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeleton, _p_f_p_iBase__p_iSkeletonTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSector, _p_f_p_iBase__p_iSectorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceTrigger, _p_f_p_iBase__p_iSequenceTriggerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortalContainer, _p_f_p_iBase__p_iPortalContainerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsKeyContainer, _p_f_p_iBase__p_iAwsKeyContainerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODESliderJoint, _p_f_p_iBase__p_iODESliderJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEAMotorJoint, _p_f_p_iBase__p_iODEAMotorJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEHinge2Joint, _p_f_p_iBase__p_iODEHinge2JointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRegionList, _p_f_p_iBase__p_iRegionListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraPositionList, _p_f_p_iBase__p_iCameraPositionListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField, _p_f_p_iBase__p_iParticleBuiltinEffectorVelocityFieldTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteAction, _p_f_p_iBase__p_iSpriteActionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBase, 0, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightList, _p_f_p_iBase__p_iLightListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFile, _p_f_p_iBase__p_iFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectDrawCallback, _p_f_p_iBase__p_iMeshObjectDrawCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonUpdateCallback, _p_f_p_iBase__p_iSkeletonUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationCallback, _p_f_p_iBase__p_iSkeletonAnimationCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneUpdateCallback, _p_f_p_iBase__p_iSkeletonBoneUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortalCallback, _p_f_p_iBase__p_iPortalCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightCallback, _p_f_p_iBase__p_iLightCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorCallback, _p_f_p_iBase__p_iSectorCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorMeshCallback, _p_f_p_iBase__p_iSectorMeshCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightVisibleCallback, _p_f_p_iBase__p_iLightVisibleCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineFrameCallback, _p_f_p_iBase__p_iEngineFrameCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSectorCallback, _p_f_p_iBase__p_iEngineSectorCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureCallback, _p_f_p_iBase__p_iTextureCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshDrawCallback, _p_f_p_iBase__p_iMeshDrawCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysStreamCallback, _p_f_p_iBase__p_iSndSysStreamCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRendererCallback, _p_f_p_iBase__p_iSndSysRendererCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iOffscreenCanvasCallback, _p_f_p_iBase__p_iOffscreenCanvasCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsStepCallback, _p_f_p_iBase__p_iDynamicsStepCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsMoveCallback, _p_f_p_iBase__p_iDynamicsMoveCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsCollisionCallback, _p_f_p_iBase__p_iDynamicsCollisionCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsColliderCollisionCallback, _p_f_p_iBase__p_iDynamicsColliderCollisionCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEFrameUpdateCallback, _p_f_p_iBase__p_iODEFrameUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityObject, _p_f_p_iBase__p_iVisibilityObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObject, _p_f_p_iBase__p_iObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csObject, _p_f_p_iBase__p_csObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCamera, _p_f_p_iBase__p_iCameraTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCommandLineParser, _p_f_p_iBase__p_iCommandLineParserTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshFactoryList, _p_f_p_iBase__p_iMeshFactoryListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGraphics3D, _p_f_p_iBase__p_iGraphics3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csImageMemory, _p_f_p_iBase__p_csImageMemoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVirtualClock, _p_f_p_iBase__p_iVirtualClockTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectType, _p_f_p_iBase__p_iMeshObjectTypeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovieRecorder, _p_f_p_iBase__p_iMovieRecorderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DState, _p_f_p_iBase__p_iSprite2DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterSphere, _p_f_p_iBase__p_iParticleBuiltinEmitterSphereTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingEnvironment, _p_f_p_iBase__p_iThingEnvironmentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovable, _p_f_p_iBase__p_iMovableTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAws, _p_f_p_iBase__p_iAwsTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSceneNodeArray, _p_f_p_iBase__p_iSceneNodeArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVariableContext, _p_f_p_iBase__p_iShaderVariableContextTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorList, _p_f_p_iBase__p_iSectorListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicSystem, _p_f_p_iBase__p_iDynamicSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCollideSystem, _p_f_p_iBase__p_iCollideSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystem, _p_f_p_iBase__p_iParticleSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareFilter3D, _p_f_p_iBase__p_iSndSysSoftwareFilter3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t, _p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderCompiler, _p_f_p_iBase__p_iShaderCompilerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightingProcessData, _p_f_p_iBase__p_iLightingProcessDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraPosition, _p_f_p_iBase__p_iCameraPositionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBinaryLoaderPlugin, _p_f_p_iBase__p_iBinaryLoaderPluginTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoaderPlugin, _p_f_p_iBase__p_iLoaderPluginTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DSocket, _p_f_p_iBase__p_iSpriteCal3DSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonSocket, _p_f_p_iBase__p_iSkeletonSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysStream, _p_f_p_iBase__p_iSndSysStreamTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityCuller, _p_f_p_iBase__p_iVisibilityCullerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshCommonState, _p_f_p_iBase__p_iGeneralMeshCommonStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigFile, _p_f_p_iBase__p_iConfigFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csConfigFile, _p_f_p_iBase__p_csConfigFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventQueue, _p_f_p_iBase__p_iEventQueueTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVFS, _p_f_p_iBase__p_iVFSTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRigidBody, _p_f_p_iBase__p_iRigidBodyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsComponentNode, _p_f_p_iBase__p_iAwsComponentNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventOutlet, _p_f_p_iBase__p_iEventOutletTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentNode, _p_f_p_iBase__p_iDocumentNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFont, _p_f_p_iBase__p_iFontTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DState, _p_f_p_iBase__p_iSpriteCal3DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite3DState, _p_f_p_iBase__p_iSprite3DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iKeyboardDriver, _p_f_p_iBase__p_iKeyboardDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBodyGroup, _p_f_p_iBase__p_iBodyGroupTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsObject_iObject_t, _p_f_p_iBase__p_scfImplementation1TcsObject_iObject_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFrustumView, _p_f_p_iBase__p_iFrustumViewTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAnimTimeUpdateHandler, _p_f_p_iBase__p_iAnimTimeUpdateHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventHandler, _p_f_p_iBase__p_iEventHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csImageBase, _p_f_p_iBase__p_csImageBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p__csPyEventHandler, _p_f_p_iBase__p__csPyEventHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortal, _p_f_p_iBase__p_iPortalTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSequenceParameters, _p_f_p_iBase__p_iEngineSequenceParametersTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsKey, _p_f_p_iBase__p_iAwsKeyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iView, _p_f_p_iBase__p_iViewTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t, _p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlType, _p_f_p_iBase__p_iGenMeshAnimationControlTypeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iKeyComposer, _p_f_p_iBase__p_iKeyComposerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t, _p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialList, _p_f_p_iBase__p_iMaterialListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsRectKey, _p_f_p_iBase__p_iAwsRectKeyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightingProcessInfo, _p_f_p_iBase__p_iLightingProcessInfoTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iJoint, _p_f_p_iBase__p_iJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteSocket, _p_f_p_iBase__p_iSpriteSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBase, _p_f_p_iBase__p_iParticleBuiltinEmitterBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCone, _p_f_p_iBase__p_iParticleBuiltinEmitterConeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRenderer, _p_f_p_iBase__p_iSndSysRendererTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsComponent, _p_f_p_iBase__p_iAwsComponentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iComponent, _p_f_p_iBase__p_iComponentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLight, _p_f_p_iBase__p_iLightTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsStringKey, _p_f_p_iBase__p_iAwsStringKeyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshSkeletonControlState, _p_f_p_iBase__p_iGenMeshSkeletonControlStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsSource, _p_f_p_iBase__p_iAwsSourceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSource, _p_f_p_iBase__p_iSndSysSourceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorForce, _p_f_p_iBase__p_iParticleBuiltinEffectorForceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorFactory, _p_f_p_iBase__p_iParticleBuiltinEffectorFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterFactory, _p_f_p_iBase__p_iParticleBuiltinEmitterFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystemFactory, _p_f_p_iBase__p_iParticleSystemFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectFactory, _p_f_p_iBase__p_iMeshObjectFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonFactory, _p_f_p_iBase__p_iSkeletonFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonSocketFactory, _p_f_p_iBase__p_iSkeletonSocketFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneFactory, _p_f_p_iBase__p_iSkeletonBoneFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlFactory, _p_f_p_iBase__p_iGenMeshAnimationControlFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsConnectionNodeFactory, _p_f_p_iBase__p_iAwsConnectionNodeFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsKeyFactory, _p_f_p_iBase__p_iAwsKeyFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsComponentFactory, _p_f_p_iBase__p_iAwsComponentFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFactory, _p_f_p_iBase__p_iFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareDriver, _p_f_p_iBase__p_iSndSysSoftwareDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMouseDriver, _p_f_p_iBase__p_iMouseDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iJoystickDriver, _p_f_p_iBase__p_iJoystickDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoader, _p_f_p_iBase__p_iLoaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFrustumViewUserdata, _p_f_p_iBase__p_iFrustumViewUserdataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsSink, _p_f_p_iBase__p_iAwsSinkTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysLoader, _p_f_p_iBase__p_iSndSysLoaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShader, _p_f_p_iBase__p_iShaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureList, _p_f_p_iBase__p_iTextureListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iNativeWindow, _p_f_p_iBase__p_iNativeWindowTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystemBase, _p_f_p_iBase__p_iParticleSystemBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteFrame, _p_f_p_iBase__p_iSpriteFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFontDeleteNotify, _p_f_p_iBase__p_iFontDeleteNotifyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingState, _p_f_p_iBase__p_iThingStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsFloatKey, _p_f_p_iBase__p_iAwsFloatKeyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVariableAccessor, _p_f_p_iBase__p_iShaderVariableAccessorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerraSampler, _p_f_p_iBase__p_iTerraSamplerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEvent, _p_f_p_iBase__p_iEventTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBone, _p_f_p_iBase__p_iSkeletonBoneTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsSlot, _p_f_p_iBase__p_iAwsSlotTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSceneNode, _p_f_p_iBase__p_iSceneNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationKeyFrame, _p_f_p_iBase__p_iSkeletonAnimationKeyFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorLinColor, _p_f_p_iBase__p_iParticleBuiltinEffectorLinColorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVarStack, _p_f_p_iBase__p_iShaderVarStackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshSubMesh, _p_f_p_iBase__p_iGeneralMeshSubMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iImage, _p_f_p_iBase__p_iImageTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCollider, _p_f_p_iBase__p_iColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsSystemCollider, _p_f_p_iBase__p_iDynamicsSystemColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEUniversalJoint, _p_f_p_iBase__p_iODEUniversalJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPolygonHandle, _p_f_p_iBase__p_iPolygonHandleTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectModel, _p_f_p_iBase__p_iObjectModelTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsConnectionKey, _p_f_p_iBase__p_iAwsConnectionKeyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneRagdollInfo, _p_f_p_iBase__p_iSkeletonBoneRagdollInfoTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMissingLoaderData, _p_f_p_iBase__p_iMissingLoaderDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRegion, _p_f_p_iBase__p_iRegionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStringSet, _p_f_p_iBase__p_iStringSetTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iColoredVertices, _p_f_p_iBase__p_iColoredVerticesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDecalManager, _p_f_p_iBase__p_iDecalManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsLayoutManager, _p_f_p_iBase__p_iAwsLayoutManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsSinkManager, _p_f_p_iBase__p_iAwsSinkManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsPrefManager, _p_f_p_iBase__p_iAwsPrefManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysManager, _p_f_p_iBase__p_iSndSysManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCacheManager, _p_f_p_iBase__p_iCacheManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPluginManager, _p_f_p_iBase__p_iPluginManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigManager, _p_f_p_iBase__p_iConfigManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iNativeWindowManager, _p_f_p_iBase__p_iNativeWindowManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderManager, _p_f_p_iBase__p_iShaderManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureManager, _p_f_p_iBase__p_iTextureManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSequenceManager, _p_f_p_iBase__p_iEngineSequenceManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAwsPointKey, _p_f_p_iBase__p_iAwsPointKeyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScript, _p_f_p_iBase__p_iScriptTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSaver, _p_f_p_iBase__p_iSaverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysData, _p_f_p_iBase__p_iSndSysDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventCord, _p_f_p_iBase__p_iEventCordTo_p_f_p_iBase__p_iBase, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iBase[] = {  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t, _p_f_p_iBase__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRendererLightmap, _p_f_p_iBase__p_iRendererLightmapTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSuperLightmap, _p_f_p_iBase__p_iSuperLightmapTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConsoleOutput, _p_f_p_iBase__p_iConsoleOutputTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainObjectState, _p_f_p_iBase__p_iTerrainObjectStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iClipper2D, _p_f_p_iBase__p_iClipper2DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleEffector, _p_f_p_iBase__p_iParticleEffectorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDebugHelper, _p_f_p_iBase__p_iDebugHelperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEDynamicState, _p_f_p_iBase__p_iODEDynamicStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentAttribute, _p_f_p_iBase__p_iDocumentAttributeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEHingeJoint, _p_f_p_iBase__p_iODEHingeJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialEngine, _p_f_p_iBase__p_iMaterialEngineTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iImageIO, _p_f_p_iBase__p_iImageIOTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPath, _p_f_p_iBase__p_iPathTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSCF, _p_f_p_iBase__p_iSCFTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoaderStatus, _p_f_p_iBase__p_iLoaderStatusTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEBallJoint, _p_f_p_iBase__p_iODEBallJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureHandle, _p_f_p_iBase__p_iTextureHandleTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshState, _p_f_p_iBase__p_iGeneralMeshStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamics, _p_f_p_iBase__p_iDynamicsTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParameterESM, _p_f_p_iBase__p_iParameterESMTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareOutputFilter, _p_f_p_iBase__p_iSndSysSoftwareOutputFilterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCylinder, _p_f_p_iBase__p_iParticleBuiltinEmitterCylinderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEDynamicSystemState, _p_f_p_iBase__p_iODEDynamicSystemStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshList, _p_f_p_iBase__p_iMeshListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventPlug, _p_f_p_iBase__p_iEventPlugTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBox, _p_f_p_iBase__p_iParticleBuiltinEmitterBoxTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEJointState, _p_f_p_iBase__p_iODEJointStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEGeneralJointState, _p_f_p_iBase__p_iODEGeneralJointStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshWrapper, _p_f_p_iBase__p_iMeshWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialWrapper, _p_f_p_iBase__p_iMaterialWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureWrapper, _p_f_p_iBase__p_iTextureWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysWrapper, _p_f_p_iBase__p_iSndSysWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshFactoryWrapper, _p_f_p_iBase__p_iMeshFactoryWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceWrapper, _p_f_p_iBase__p_iSequenceWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csColliderWrapper, _p_f_p_iBase__p_csColliderWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iString, _p_f_p_iBase__p_iStringTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConsoleWatcher, _p_f_p_iBase__p_iConsoleWatcherTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngine, _p_f_p_iBase__p_iEngineTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSimpleFormerState, _p_f_p_iBase__p_iSimpleFormerStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterial, _p_f_p_iBase__p_iMaterialTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DUVAnimation, _p_f_p_iBase__p_iSprite2DUVAnimationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimation, _p_f_p_iBase__p_iSkeletonAnimationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t, _p_f_p_iBase__p_scfImplementation1TcsPath_iPath_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csPolygonMesh, _p_f_p_iBase__p_csPolygonMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPolygonMesh, _p_f_p_iBase__p_iPolygonMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainFactoryState, _p_f_p_iBase__p_iTerrainFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingFactoryState, _p_f_p_iBase__p_iThingFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DFactoryState, _p_f_p_iBase__p_iSpriteCal3DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite3DFactoryState, _p_f_p_iBase__p_iSprite3DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DFactoryState, _p_f_p_iBase__p_iSprite2DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralFactoryState, _p_f_p_iBase__p_iGeneralFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleEmitter, _p_f_p_iBase__p_iParticleEmitterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGraphics2D, _p_f_p_iBase__p_iGraphics2DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocument, _p_f_p_iBase__p_iDocumentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderPriorityList, _p_f_p_iBase__p_iShaderPriorityListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware3D, _p_f_p_iBase__p_iSndSysSourceSoftware3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDataBuffer, _p_f_p_iBase__p_iDataBufferTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObject, _p_f_p_iBase__p_iMeshObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScriptObject, _p_f_p_iBase__p_iScriptObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonGraveyard, _p_f_p_iBase__p_iSkeletonGraveyardTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceTimedOperation, _p_f_p_iBase__p_iSequenceTimedOperationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iHalo, _p_f_p_iBase__p_iHaloTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFontServer, _p_f_p_iBase__p_iFontServerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csPolygonMeshBox, _p_f_p_iBase__p_csPolygonMeshBoxTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStringArray, _p_f_p_iBase__p_iStringArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporter, _p_f_p_iBase__p_iReporterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectIterator, _p_f_p_iBase__p_iObjectIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityObjectIterator, _p_f_p_iBase__p_iVisibilityObjectIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshWrapperIterator, _p_f_p_iBase__p_iMeshWrapperIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorIterator, _p_f_p_iBase__p_iSectorIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightIterator, _p_f_p_iBase__p_iLightIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectRegistryIterator, _p_f_p_iBase__p_iObjectRegistryIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventAttributeIterator, _p_f_p_iBase__p_iEventAttributeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPluginIterator, _p_f_p_iBase__p_iPluginIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigIterator, _p_f_p_iBase__p_iConfigIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporterIterator, _p_f_p_iBase__p_iReporterIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentNodeIterator, _p_f_p_iBase__p_iDocumentNodeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentAttributeIterator, _p_f_p_iBase__p_iDocumentAttributeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMapNode, _p_f_p_iBase__p_iMapNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControl, _p_f_p_iBase__p_iGenMeshAnimationControlTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectRegistry, _p_f_p_iBase__p_iObjectRegistryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventNameRegistry, _p_f_p_iBase__p_iEventNameRegistryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysListener, _p_f_p_iBase__p_iSndSysListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectModelListener, _p_f_p_iBase__p_iObjectModelListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraSectorListener, _p_f_p_iBase__p_iCameraSectorListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovableListener, _p_f_p_iBase__p_iMovableListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityCullerListener, _p_f_p_iBase__p_iVisibilityCullerListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectNameChangeListener, _p_f_p_iBase__p_iObjectNameChangeListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporterListener, _p_f_p_iBase__p_iReporterListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStandardReporterListener, _p_f_p_iBase__p_iStandardReporterListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentSystem, _p_f_p_iBase__p_iDocumentSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csPath, _p_f_p_iBase__p_csPathTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRendererSoftware, _p_f_p_iBase__p_iSndSysRendererSoftwareTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware, _p_f_p_iBase__p_iSndSysSourceSoftwareTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DUVAnimationFrame, _p_f_p_iBase__p_iSprite2DUVAnimationFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerraFormer, _p_f_p_iBase__p_iTerraFormerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_t, _p_f_p_iBase__p_scfImplementation1T_csPyEventHandler_iEventHandler_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDecalTemplate, _p_f_p_iBase__p_iDecalTemplateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeleton, _p_f_p_iBase__p_iSkeletonTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSector, _p_f_p_iBase__p_iSectorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceTrigger, _p_f_p_iBase__p_iSequenceTriggerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortalContainer, _p_f_p_iBase__p_iPortalContainerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODESliderJoint, _p_f_p_iBase__p_iODESliderJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEAMotorJoint, _p_f_p_iBase__p_iODEAMotorJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEHinge2Joint, _p_f_p_iBase__p_iODEHinge2JointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraPositionList, _p_f_p_iBase__p_iCameraPositionListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRegionList, _p_f_p_iBase__p_iRegionListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField, _p_f_p_iBase__p_iParticleBuiltinEffectorVelocityFieldTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteAction, _p_f_p_iBase__p_iSpriteActionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBase, 0, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightList, _p_f_p_iBase__p_iLightListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFile, _p_f_p_iBase__p_iFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRendererCallback, _p_f_p_iBase__p_iSndSysRendererCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysStreamCallback, _p_f_p_iBase__p_iSndSysStreamCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectDrawCallback, _p_f_p_iBase__p_iMeshObjectDrawCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonUpdateCallback, _p_f_p_iBase__p_iSkeletonUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationCallback, _p_f_p_iBase__p_iSkeletonAnimationCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneUpdateCallback, _p_f_p_iBase__p_iSkeletonBoneUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightVisibleCallback, _p_f_p_iBase__p_iLightVisibleCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorMeshCallback, _p_f_p_iBase__p_iSectorMeshCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorCallback, _p_f_p_iBase__p_iSectorCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightCallback, _p_f_p_iBase__p_iLightCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineFrameCallback, _p_f_p_iBase__p_iEngineFrameCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSectorCallback, _p_f_p_iBase__p_iEngineSectorCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureCallback, _p_f_p_iBase__p_iTextureCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshDrawCallback, _p_f_p_iBase__p_iMeshDrawCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortalCallback, _p_f_p_iBase__p_iPortalCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iOffscreenCanvasCallback, _p_f_p_iBase__p_iOffscreenCanvasCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsStepCallback, _p_f_p_iBase__p_iDynamicsStepCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsMoveCallback, _p_f_p_iBase__p_iDynamicsMoveCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsCollisionCallback, _p_f_p_iBase__p_iDynamicsCollisionCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsColliderCollisionCallback, _p_f_p_iBase__p_iDynamicsColliderCollisionCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEFrameUpdateCallback, _p_f_p_iBase__p_iODEFrameUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityObject, _p_f_p_iBase__p_iVisibilityObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObject, _p_f_p_iBase__p_iObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csObject, _p_f_p_iBase__p_csObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCamera, _p_f_p_iBase__p_iCameraTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCommandLineParser, _p_f_p_iBase__p_iCommandLineParserTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshFactoryList, _p_f_p_iBase__p_iMeshFactoryListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGraphics3D, _p_f_p_iBase__p_iGraphics3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csImageMemory, _p_f_p_iBase__p_csImageMemoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVirtualClock, _p_f_p_iBase__p_iVirtualClockTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectType, _p_f_p_iBase__p_iMeshObjectTypeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovieRecorder, _p_f_p_iBase__p_iMovieRecorderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DState, _p_f_p_iBase__p_iSprite2DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterSphere, _p_f_p_iBase__p_iParticleBuiltinEmitterSphereTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingEnvironment, _p_f_p_iBase__p_iThingEnvironmentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovable, _p_f_p_iBase__p_iMovableTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSceneNodeArray, _p_f_p_iBase__p_iSceneNodeArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVariableContext, _p_f_p_iBase__p_iShaderVariableContextTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorList, _p_f_p_iBase__p_iSectorListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCollideSystem, _p_f_p_iBase__p_iCollideSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicSystem, _p_f_p_iBase__p_iDynamicSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystem, _p_f_p_iBase__p_iParticleSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareFilter3D, _p_f_p_iBase__p_iSndSysSoftwareFilter3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t, _p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderCompiler, _p_f_p_iBase__p_iShaderCompilerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightingProcessData, _p_f_p_iBase__p_iLightingProcessDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraPosition, _p_f_p_iBase__p_iCameraPositionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBinaryLoaderPlugin, _p_f_p_iBase__p_iBinaryLoaderPluginTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoaderPlugin, _p_f_p_iBase__p_iLoaderPluginTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DSocket, _p_f_p_iBase__p_iSpriteCal3DSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonSocket, _p_f_p_iBase__p_iSkeletonSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysStream, _p_f_p_iBase__p_iSndSysStreamTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityCuller, _p_f_p_iBase__p_iVisibilityCullerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshCommonState, _p_f_p_iBase__p_iGeneralMeshCommonStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigFile, _p_f_p_iBase__p_iConfigFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csConfigFile, _p_f_p_iBase__p_csConfigFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventQueue, _p_f_p_iBase__p_iEventQueueTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVFS, _p_f_p_iBase__p_iVFSTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRigidBody, _p_f_p_iBase__p_iRigidBodyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventOutlet, _p_f_p_iBase__p_iEventOutletTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentNode, _p_f_p_iBase__p_iDocumentNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFont, _p_f_p_iBase__p_iFontTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DState, _p_f_p_iBase__p_iSpriteCal3DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite3DState, _p_f_p_iBase__p_iSprite3DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iKeyboardDriver, _p_f_p_iBase__p_iKeyboardDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBodyGroup, _p_f_p_iBase__p_iBodyGroupTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsObject_iObject_t, _p_f_p_iBase__p_scfImplementation1TcsObject_iObject_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFrustumView, _p_f_p_iBase__p_iFrustumViewTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAnimTimeUpdateHandler, _p_f_p_iBase__p_iAnimTimeUpdateHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventHandler, _p_f_p_iBase__p_iEventHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csImageBase, _p_f_p_iBase__p_csImageBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p__csPyEventHandler, _p_f_p_iBase__p__csPyEventHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortal, _p_f_p_iBase__p_iPortalTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSequenceParameters, _p_f_p_iBase__p_iEngineSequenceParametersTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iView, _p_f_p_iBase__p_iViewTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t, _p_f_p_iBase__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlType, _p_f_p_iBase__p_iGenMeshAnimationControlTypeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iKeyComposer, _p_f_p_iBase__p_iKeyComposerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t, _p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialList, _p_f_p_iBase__p_iMaterialListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightingProcessInfo, _p_f_p_iBase__p_iLightingProcessInfoTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iJoint, _p_f_p_iBase__p_iJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteSocket, _p_f_p_iBase__p_iSpriteSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBase, _p_f_p_iBase__p_iParticleBuiltinEmitterBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCone, _p_f_p_iBase__p_iParticleBuiltinEmitterConeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRenderer, _p_f_p_iBase__p_iSndSysRendererTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iComponent, _p_f_p_iBase__p_iComponentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLight, _p_f_p_iBase__p_iLightTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshSkeletonControlState, _p_f_p_iBase__p_iGenMeshSkeletonControlStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSource, _p_f_p_iBase__p_iSndSysSourceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorForce, _p_f_p_iBase__p_iParticleBuiltinEffectorForceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareDriver, _p_f_p_iBase__p_iSndSysSoftwareDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorFactory, _p_f_p_iBase__p_iParticleBuiltinEffectorFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterFactory, _p_f_p_iBase__p_iParticleBuiltinEmitterFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystemFactory, _p_f_p_iBase__p_iParticleSystemFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectFactory, _p_f_p_iBase__p_iMeshObjectFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonFactory, _p_f_p_iBase__p_iSkeletonFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonSocketFactory, _p_f_p_iBase__p_iSkeletonSocketFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneFactory, _p_f_p_iBase__p_iSkeletonBoneFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlFactory, _p_f_p_iBase__p_iGenMeshAnimationControlFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFactory, _p_f_p_iBase__p_iFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMouseDriver, _p_f_p_iBase__p_iMouseDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iJoystickDriver, _p_f_p_iBase__p_iJoystickDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysLoader, _p_f_p_iBase__p_iSndSysLoaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoader, _p_f_p_iBase__p_iLoaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFrustumViewUserdata, _p_f_p_iBase__p_iFrustumViewUserdataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShader, _p_f_p_iBase__p_iShaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureList, _p_f_p_iBase__p_iTextureListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iNativeWindow, _p_f_p_iBase__p_iNativeWindowTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystemBase, _p_f_p_iBase__p_iParticleSystemBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteFrame, _p_f_p_iBase__p_iSpriteFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFontDeleteNotify, _p_f_p_iBase__p_iFontDeleteNotifyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingState, _p_f_p_iBase__p_iThingStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVariableAccessor, _p_f_p_iBase__p_iShaderVariableAccessorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerraSampler, _p_f_p_iBase__p_iTerraSamplerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEvent, _p_f_p_iBase__p_iEventTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBone, _p_f_p_iBase__p_iSkeletonBoneTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSceneNode, _p_f_p_iBase__p_iSceneNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationKeyFrame, _p_f_p_iBase__p_iSkeletonAnimationKeyFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorLinColor, _p_f_p_iBase__p_iParticleBuiltinEffectorLinColorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVarStack, _p_f_p_iBase__p_iShaderVarStackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshSubMesh, _p_f_p_iBase__p_iGeneralMeshSubMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iImage, _p_f_p_iBase__p_iImageTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCollider, _p_f_p_iBase__p_iColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsSystemCollider, _p_f_p_iBase__p_iDynamicsSystemColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEUniversalJoint, _p_f_p_iBase__p_iODEUniversalJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPolygonHandle, _p_f_p_iBase__p_iPolygonHandleTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectModel, _p_f_p_iBase__p_iObjectModelTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneRagdollInfo, _p_f_p_iBase__p_iSkeletonBoneRagdollInfoTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMissingLoaderData, _p_f_p_iBase__p_iMissingLoaderDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRegion, _p_f_p_iBase__p_iRegionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStringSet, _p_f_p_iBase__p_iStringSetTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iColoredVertices, _p_f_p_iBase__p_iColoredVerticesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCacheManager, _p_f_p_iBase__p_iCacheManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysManager, _p_f_p_iBase__p_iSndSysManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDecalManager, _p_f_p_iBase__p_iDecalManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPluginManager, _p_f_p_iBase__p_iPluginManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigManager, _p_f_p_iBase__p_iConfigManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iNativeWindowManager, _p_f_p_iBase__p_iNativeWindowManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderManager, _p_f_p_iBase__p_iShaderManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureManager, _p_f_p_iBase__p_iTextureManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSequenceManager, _p_f_p_iBase__p_iEngineSequenceManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScript, _p_f_p_iBase__p_iScriptTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSaver, _p_f_p_iBase__p_iSaverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysData, _p_f_p_iBase__p_iSndSysDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventCord, _p_f_p_iBase__p_iEventCordTo_p_f_p_iBase__p_iBase, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iMeshWrapper_p_iFrustumView_bool__void[] = {  {&_swigt__p_f_p_iMeshWrapper_p_iFrustumView_bool__void, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_unsigned_long_int_p_iAwsSource__void[] = {  {&_swigt__p_f_unsigned_long_int_p_iAwsSource__void, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_unsigned_long_p_void_p_iAwsSource__void[] = {  {&_swigt__p_f_unsigned_long_p_void_p_iAwsSource__void, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_float[] = {  {&_swigt__p_float, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iAnimTimeUpdateHandler[] = {  {&_swigt__p_iAnimTimeUpdateHandler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iArrayChangeAllTcsShaderVariable_p_t[] = {  {&_swigt__p_iArrayChangeAllTcsShaderVariable_p_t, 0, 0, 0},  {&_swigt__p_iShaderVarStack, _p_iShaderVarStackTo_p_iArrayChangeAllTcsShaderVariable_p_t, 0, 0},{0, 0, 0, 0}};
@@ -249317,31 +237916,7 @@ static swig_cast_info _swigc__p_iArrayChangeElementsTcsSprite2DVertex_t[] = {  {
 static swig_cast_info _swigc__p_iArrayReadOnlyTcsShaderVariable_p_t[] = {  {&_swigt__p_iArrayReadOnlyTcsShaderVariable_p_t, 0, 0, 0},  {&_swigt__p_iShaderVarStack, _p_iShaderVarStackTo_p_iArrayReadOnlyTcsShaderVariable_p_t, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsShaderVariable_p_t, _p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_iArrayReadOnlyTcsShaderVariable_p_t, 0, 0},  {&_swigt__p_iArrayChangeAllTcsShaderVariable_p_t, _p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iArrayReadOnlyTcsShaderVariable_p_t, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iArrayReadOnlyTcsSprite2DVertex_t[] = {  {&_swigt__p_iArrayReadOnlyTcsSprite2DVertex_t, 0, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iArrayReadOnlyTcsSprite2DVertex_t, 0, 0},  {&_swigt__p_iArrayChangeAllTcsSprite2DVertex_t, _p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iArrayReadOnlyTcsSprite2DVertex_t, 0, 0},  {&_swigt__p_iColoredVertices, _p_iColoredVerticesTo_p_iArrayReadOnlyTcsSprite2DVertex_t, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iArrayReadOnlyTiSceneNode_p_t[] = {  {&_swigt__p_iArrayReadOnlyTiSceneNode_p_t, 0, 0, 0},  {&_swigt__p_iSceneNodeArray, _p_iSceneNodeArrayTo_p_iArrayReadOnlyTiSceneNode_p_t, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAws[] = {  {&_swigt__p_iAws, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsCanvas[] = {  {&_swigt__p_iAwsCanvas, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsComponent[] = {  {&_swigt__p_iAwsComponent, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsComponentFactory[] = {  {&_swigt__p_iAwsComponentFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsComponentNode[] = {  {&_swigt__p_iAwsComponentNode, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsConnectionKey[] = {  {&_swigt__p_iAwsConnectionKey, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsConnectionNodeFactory[] = {  {&_swigt__p_iAwsConnectionNodeFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsFloatKey[] = {  {&_swigt__p_iAwsFloatKey, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsIntKey[] = {  {&_swigt__p_iAwsIntKey, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsKey[] = {  {&_swigt__p_iAwsRectKey, _p_iAwsRectKeyTo_p_iAwsKey, 0, 0},  {&_swigt__p_iAwsKey, 0, 0, 0},  {&_swigt__p_iAwsConnectionKey, _p_iAwsConnectionKeyTo_p_iAwsKey, 0, 0},  {&_swigt__p_iAwsPointKey, _p_iAwsPointKeyTo_p_iAwsKey, 0, 0},  {&_swigt__p_iAwsIntKey, _p_iAwsIntKeyTo_p_iAwsKey, 0, 0},  {&_swigt__p_iAwsStringKey, _p_iAwsStringKeyTo_p_iAwsKey, 0, 0},  {&_swigt__p_iAwsRGBKey, _p_iAwsRGBKeyTo_p_iAwsKey, 0, 0},  {&_swigt__p_iAwsKeyContainer, _p_iAwsKeyContainerTo_p_iAwsKey, 0, 0},  {&_swigt__p_iAwsComponentNode, _p_iAwsComponentNodeTo_p_iAwsKey, 0, 0},  {&_swigt__p_iAwsFloatKey, _p_iAwsFloatKeyTo_p_iAwsKey, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsKeyContainer[] = {  {&_swigt__p_iAwsKeyContainer, 0, 0, 0},  {&_swigt__p_iAwsComponentNode, _p_iAwsComponentNodeTo_p_iAwsKeyContainer, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsKeyFactory[] = {  {&_swigt__p_iAwsKeyFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsLayoutManager[] = {  {&_swigt__p_iAwsLayoutManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsParmList[] = {  {&_swigt__p_iAwsParmList, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsPointKey[] = {  {&_swigt__p_iAwsPointKey, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsPrefManager[] = {  {&_swigt__p_iAwsPrefManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsRGBKey[] = {  {&_swigt__p_iAwsRGBKey, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsRGBKey__RGB[] = {  {&_swigt__p_iAwsRGBKey__RGB, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsRectKey[] = {  {&_swigt__p_iAwsRectKey, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsSink[] = {  {&_swigt__p_iAwsSink, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsSinkManager[] = {  {&_swigt__p_iAwsSinkManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsSlot[] = {  {&_swigt__p_iAwsSlot, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsSource[] = {  {&_swigt__p_iAwsComponent, _p_iAwsComponentTo_p_iAwsSource, 0, 0},  {&_swigt__p_iAwsSource, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iAwsStringKey[] = {  {&_swigt__p_iAwsStringKey, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iBase[] = {  {&_swigt__p_iAwsRGBKey, _p_iAwsRGBKeyTo_p_iBase, 0, 0},  {&_swigt__p_iRendererLightmap, _p_iRendererLightmapTo_p_iBase, 0, 0},  {&_swigt__p_iSuperLightmap, _p_iSuperLightmapTo_p_iBase, 0, 0},  {&_swigt__p_iConsoleOutput, _p_iConsoleOutputTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainObjectState, _p_iTerrainObjectStateTo_p_iBase, 0, 0},  {&_swigt__p_iClipper2D, _p_iClipper2DTo_p_iBase, 0, 0},  {&_swigt__p_iParticleEffector, _p_iParticleEffectorTo_p_iBase, 0, 0},  {&_swigt__p_iDebugHelper, _p_iDebugHelperTo_p_iBase, 0, 0},  {&_swigt__p_iODEDynamicState, _p_iODEDynamicStateTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentAttribute, _p_iDocumentAttributeTo_p_iBase, 0, 0},  {&_swigt__p_iODEHingeJoint, _p_iODEHingeJointTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialEngine, _p_iMaterialEngineTo_p_iBase, 0, 0},  {&_swigt__p_iImageIO, _p_iImageIOTo_p_iBase, 0, 0},  {&_swigt__p_iPath, _p_iPathTo_p_iBase, 0, 0},  {&_swigt__p_iSCF, _p_iSCFTo_p_iBase, 0, 0},  {&_swigt__p_iLoaderStatus, _p_iLoaderStatusTo_p_iBase, 0, 0},  {&_swigt__p_iODEBallJoint, _p_iODEBallJointTo_p_iBase, 0, 0},  {&_swigt__p_iTextureHandle, _p_iTextureHandleTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshState, _p_iGeneralMeshStateTo_p_iBase, 0, 0},  {&_swigt__p_iDynamics, _p_iDynamicsTo_p_iBase, 0, 0},  {&_swigt__p_iParameterESM, _p_iParameterESMTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareOutputFilter, _p_iSndSysSoftwareOutputFilterTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsShaderVariable_p_t, _p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsShaderVariable_p_t, _p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsShaderVariable_p_t, _p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iAwsIntKey, _p_iAwsIntKeyTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterCylinder, _p_iParticleBuiltinEmitterCylinderTo_p_iBase, 0, 0},  {&_swigt__p_iODEDynamicSystemState, _p_iODEDynamicSystemStateTo_p_iBase, 0, 0},  {&_swigt__p_iMeshList, _p_iMeshListTo_p_iBase, 0, 0},  {&_swigt__p_iEventPlug, _p_iEventPlugTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterBox, _p_iParticleBuiltinEmitterBoxTo_p_iBase, 0, 0},  {&_swigt__p_iODEGeneralJointState, _p_iODEGeneralJointStateTo_p_iBase, 0, 0},  {&_swigt__p_iODEJointState, _p_iODEJointStateTo_p_iBase, 0, 0},  {&_swigt__p_iMeshWrapper, _p_iMeshWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMeshFactoryWrapper, _p_iMeshFactoryWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iTextureWrapper, _p_iTextureWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialWrapper, _p_iMaterialWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysWrapper, _p_iSndSysWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceWrapper, _p_iSequenceWrapperTo_p_iBase, 0, 0},  {&_swigt__p_csColliderWrapper, _p_csColliderWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iString, _p_iStringTo_p_iBase, 0, 0},  {&_swigt__p_iConsoleWatcher, _p_iConsoleWatcherTo_p_iBase, 0, 0},  {&_swigt__p_iEngine, _p_iEngineTo_p_iBase, 0, 0},  {&_swigt__p_iSimpleFormerState, _p_iSimpleFormerStateTo_p_iBase, 0, 0},  {&_swigt__p_iMaterial, _p_iMaterialTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DUVAnimation, _p_iSprite2DUVAnimationTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimation, _p_iSkeletonAnimationTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsPath_iPath_t, _p_scfImplementation1TcsPath_iPath_tTo_p_iBase, 0, 0},  {&_swigt__p_iPolygonMesh, _p_iPolygonMeshTo_p_iBase, 0, 0},  {&_swigt__p_csPolygonMesh, _p_csPolygonMeshTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainFactoryState, _p_iTerrainFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iThingFactoryState, _p_iThingFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DFactoryState, _p_iSpriteCal3DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite3DFactoryState, _p_iSprite3DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DFactoryState, _p_iSprite2DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralFactoryState, _p_iGeneralFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iParticleEmitter, _p_iParticleEmitterTo_p_iBase, 0, 0},  {&_swigt__p_iGraphics2D, _p_iGraphics2DTo_p_iBase, 0, 0},  {&_swigt__p_iDocument, _p_iDocumentTo_p_iBase, 0, 0},  {&_swigt__p_iShaderPriorityList, _p_iShaderPriorityListTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSourceSoftware3D, _p_iSndSysSourceSoftware3DTo_p_iBase, 0, 0},  {&_swigt__p_iDataBuffer, _p_iDataBufferTo_p_iBase, 0, 0},  {&_swigt__p_iScriptObject, _p_iScriptObjectTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObject, _p_iMeshObjectTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonGraveyard, _p_iSkeletonGraveyardTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceTimedOperation, _p_iSequenceTimedOperationTo_p_iBase, 0, 0},  {&_swigt__p_iHalo, _p_iHaloTo_p_iBase, 0, 0},  {&_swigt__p_iFontServer, _p_iFontServerTo_p_iBase, 0, 0},  {&_swigt__p_csPolygonMeshBox, _p_csPolygonMeshBoxTo_p_iBase, 0, 0},  {&_swigt__p_iStringArray, _p_iStringArrayTo_p_iBase, 0, 0},  {&_swigt__p_iReporter, _p_iReporterTo_p_iBase, 0, 0},  {&_swigt__p_iLightIterator, _p_iLightIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iMeshWrapperIterator, _p_iMeshWrapperIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityObjectIterator, _p_iVisibilityObjectIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iSectorIterator, _p_iSectorIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iObjectIterator, _p_iObjectIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iObjectRegistryIterator, _p_iObjectRegistryIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iEventAttributeIterator, _p_iEventAttributeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iPluginIterator, _p_iPluginIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iConfigIterator, _p_iConfigIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentAttributeIterator, _p_iDocumentAttributeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentNodeIterator, _p_iDocumentNodeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iReporterIterator, _p_iReporterIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iMapNode, _p_iMapNodeTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControl, _p_iGenMeshAnimationControlTo_p_iBase, 0, 0},  {&_swigt__p_iObjectRegistry, _p_iObjectRegistryTo_p_iBase, 0, 0},  {&_swigt__p_iEventNameRegistry, _p_iEventNameRegistryTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityCullerListener, _p_iVisibilityCullerListenerTo_p_iBase, 0, 0},  {&_swigt__p_iMovableListener, _p_iMovableListenerTo_p_iBase, 0, 0},  {&_swigt__p_iObjectModelListener, _p_iObjectModelListenerTo_p_iBase, 0, 0},  {&_swigt__p_iCameraSectorListener, _p_iCameraSectorListenerTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysListener, _p_iSndSysListenerTo_p_iBase, 0, 0},  {&_swigt__p_iObjectNameChangeListener, _p_iObjectNameChangeListenerTo_p_iBase, 0, 0},  {&_swigt__p_iReporterListener, _p_iReporterListenerTo_p_iBase, 0, 0},  {&_swigt__p_iStandardReporterListener, _p_iStandardReporterListenerTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentSystem, _p_iDocumentSystemTo_p_iBase, 0, 0},  {&_swigt__p_csPath, _p_csPathTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSourceSoftware, _p_iSndSysSourceSoftwareTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRendererSoftware, _p_iSndSysRendererSoftwareTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DUVAnimationFrame, _p_iSprite2DUVAnimationFrameTo_p_iBase, 0, 0},  {&_swigt__p_iTerraFormer, _p_iTerraFormerTo_p_iBase, 0, 0},  {&_swigt__p_iDecalTemplate, _p_iDecalTemplateTo_p_iBase, 0, 0},  {&_swigt__p_iSkeleton, _p_iSkeletonTo_p_iBase, 0, 0},  {&_swigt__p_iSector, _p_iSectorTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceTrigger, _p_iSequenceTriggerTo_p_iBase, 0, 0},  {&_swigt__p_iPortalContainer, _p_iPortalContainerTo_p_iBase, 0, 0},  {&_swigt__p_iAwsKeyContainer, _p_iAwsKeyContainerTo_p_iBase, 0, 0},  {&_swigt__p_iODESliderJoint, _p_iODESliderJointTo_p_iBase, 0, 0},  {&_swigt__p_iODEAMotorJoint, _p_iODEAMotorJointTo_p_iBase, 0, 0},  {&_swigt__p_iODEHinge2Joint, _p_iODEHinge2JointTo_p_iBase, 0, 0},  {&_swigt__p_iRegionList, _p_iRegionListTo_p_iBase, 0, 0},  {&_swigt__p_iCameraPositionList, _p_iCameraPositionListTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteAction, _p_iSpriteActionTo_p_iBase, 0, 0},  {&_swigt__p_iBase, 0, 0, 0},  {&_swigt__p_iLightList, _p_iLightListTo_p_iBase, 0, 0},  {&_swigt__p_iFile, _p_iFileTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1T_csPyEventHandler_iEventHandler_t, _p_scfImplementation1T_csPyEventHandler_iEventHandler_tTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectDrawCallback, _p_iMeshObjectDrawCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonUpdateCallback, _p_iSkeletonUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationCallback, _p_iSkeletonAnimationCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneUpdateCallback, _p_iSkeletonBoneUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iPortalCallback, _p_iPortalCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iLightCallback, _p_iLightCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSectorCallback, _p_iSectorCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSectorMeshCallback, _p_iSectorMeshCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iLightVisibleCallback, _p_iLightVisibleCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iEngineFrameCallback, _p_iEngineFrameCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSectorCallback, _p_iEngineSectorCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iTextureCallback, _p_iTextureCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iMeshDrawCallback, _p_iMeshDrawCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysStreamCallback, _p_iSndSysStreamCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRendererCallback, _p_iSndSysRendererCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iOffscreenCanvasCallback, _p_iOffscreenCanvasCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsStepCallback, _p_iDynamicsStepCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsMoveCallback, _p_iDynamicsMoveCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsCollisionCallback, _p_iDynamicsCollisionCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsColliderCollisionCallback, _p_iDynamicsColliderCollisionCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iODEFrameUpdateCallback, _p_iODEFrameUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityObject, _p_iVisibilityObjectTo_p_iBase, 0, 0},  {&_swigt__p_iObject, _p_iObjectTo_p_iBase, 0, 0},  {&_swigt__p_csObject, _p_csObjectTo_p_iBase, 0, 0},  {&_swigt__p_iCamera, _p_iCameraTo_p_iBase, 0, 0},  {&_swigt__p_iCommandLineParser, _p_iCommandLineParserTo_p_iBase, 0, 0},  {&_swigt__p_iMeshFactoryList, _p_iMeshFactoryListTo_p_iBase, 0, 0},  {&_swigt__p_iGraphics3D, _p_iGraphics3DTo_p_iBase, 0, 0},  {&_swigt__p_csImageMemory, _p_csImageMemoryTo_p_iBase, 0, 0},  {&_swigt__p_iVirtualClock, _p_iVirtualClockTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectType, _p_iMeshObjectTypeTo_p_iBase, 0, 0},  {&_swigt__p_iMovieRecorder, _p_iMovieRecorderTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DState, _p_iSprite2DStateTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterSphere, _p_iParticleBuiltinEmitterSphereTo_p_iBase, 0, 0},  {&_swigt__p_iThingEnvironment, _p_iThingEnvironmentTo_p_iBase, 0, 0},  {&_swigt__p_iMovable, _p_iMovableTo_p_iBase, 0, 0},  {&_swigt__p_iAws, _p_iAwsTo_p_iBase, 0, 0},  {&_swigt__p_iSceneNodeArray, _p_iSceneNodeArrayTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t, _p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVariableContext, _p_iShaderVariableContextTo_p_iBase, 0, 0},  {&_swigt__p_iSectorList, _p_iSectorListTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicSystem, _p_iDynamicSystemTo_p_iBase, 0, 0},  {&_swigt__p_iCollideSystem, _p_iCollideSystemTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystem, _p_iParticleSystemTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareFilter3D, _p_iSndSysSoftwareFilter3DTo_p_iBase, 0, 0},  {&_swigt__p_iShaderCompiler, _p_iShaderCompilerTo_p_iBase, 0, 0},  {&_swigt__p_iLightingProcessData, _p_iLightingProcessDataTo_p_iBase, 0, 0},  {&_swigt__p_iCameraPosition, _p_iCameraPositionTo_p_iBase, 0, 0},  {&_swigt__p_iBinaryLoaderPlugin, _p_iBinaryLoaderPluginTo_p_iBase, 0, 0},  {&_swigt__p_iLoaderPlugin, _p_iLoaderPluginTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsObject_iObject_t, _p_scfImplementation1TcsObject_iObject_tTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DSocket, _p_iSpriteCal3DSocketTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonSocket, _p_iSkeletonSocketTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysStream, _p_iSndSysStreamTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityCuller, _p_iVisibilityCullerTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshCommonState, _p_iGeneralMeshCommonStateTo_p_iBase, 0, 0},  {&_swigt__p_iConfigFile, _p_iConfigFileTo_p_iBase, 0, 0},  {&_swigt__p_csConfigFile, _p_csConfigFileTo_p_iBase, 0, 0},  {&_swigt__p_iEventQueue, _p_iEventQueueTo_p_iBase, 0, 0},  {&_swigt__p_iVFS, _p_iVFSTo_p_iBase, 0, 0},  {&_swigt__p_iRigidBody, _p_iRigidBodyTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsImageBase_iImage_t, _p_scfImplementation1TcsImageBase_iImage_tTo_p_iBase, 0, 0},  {&_swigt__p_iAwsComponentNode, _p_iAwsComponentNodeTo_p_iBase, 0, 0},  {&_swigt__p_iEventOutlet, _p_iEventOutletTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentNode, _p_iDocumentNodeTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsSprite2DVertex_t, _p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsSprite2DVertex_t, _p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iFont, _p_iFontTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DState, _p_iSpriteCal3DStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite3DState, _p_iSprite3DStateTo_p_iBase, 0, 0},  {&_swigt__p_iKeyboardDriver, _p_iKeyboardDriverTo_p_iBase, 0, 0},  {&_swigt__p_iBodyGroup, _p_iBodyGroupTo_p_iBase, 0, 0},  {&_swigt__p_iFrustumView, _p_iFrustumViewTo_p_iBase, 0, 0},  {&_swigt__p__csPyEventHandler, _p__csPyEventHandlerTo_p_iBase, 0, 0},  {&_swigt__p_csImageBase, _p_csImageBaseTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_iBase, 0, 0},  {&_swigt__p_iAnimTimeUpdateHandler, _p_iAnimTimeUpdateHandlerTo_p_iBase, 0, 0},  {&_swigt__p_iEventHandler, _p_iEventHandlerTo_p_iBase, 0, 0},  {&_swigt__p_iPortal, _p_iPortalTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSequenceParameters, _p_iEngineSequenceParametersTo_p_iBase, 0, 0},  {&_swigt__p_iAwsKey, _p_iAwsKeyTo_p_iBase, 0, 0},  {&_swigt__p_iView, _p_iViewTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControlType, _p_iGenMeshAnimationControlTypeTo_p_iBase, 0, 0},  {&_swigt__p_iKeyComposer, _p_iKeyComposerTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTiSceneNode_p_t, _p_iArrayReadOnlyTiSceneNode_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialList, _p_iMaterialListTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorVelocityField, _p_iParticleBuiltinEffectorVelocityFieldTo_p_iBase, 0, 0},  {&_swigt__p_iAwsRectKey, _p_iAwsRectKeyTo_p_iBase, 0, 0},  {&_swigt__p_iLightingProcessInfo, _p_iLightingProcessInfoTo_p_iBase, 0, 0},  {&_swigt__p_iJoint, _p_iJointTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteSocket, _p_iSpriteSocketTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterBase, _p_iParticleBuiltinEmitterBaseTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterCone, _p_iParticleBuiltinEmitterConeTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRenderer, _p_iSndSysRendererTo_p_iBase, 0, 0},  {&_swigt__p_iAwsComponent, _p_iAwsComponentTo_p_iBase, 0, 0},  {&_swigt__p_iComponent, _p_iComponentTo_p_iBase, 0, 0},  {&_swigt__p_iLight, _p_iLightTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t, _p_scfImplementation1TcsPolygonMesh_iPolygonMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iAwsStringKey, _p_iAwsStringKeyTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshSkeletonControlState, _p_iGenMeshSkeletonControlStateTo_p_iBase, 0, 0},  {&_swigt__p_iAwsSource, _p_iAwsSourceTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSource, _p_iSndSysSourceTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorForce, _p_iParticleBuiltinEffectorForceTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorFactory, _p_iParticleBuiltinEffectorFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterFactory, _p_iParticleBuiltinEmitterFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystemFactory, _p_iParticleSystemFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectFactory, _p_iMeshObjectFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonFactory, _p_iSkeletonFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonSocketFactory, _p_iSkeletonSocketFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneFactory, _p_iSkeletonBoneFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControlFactory, _p_iGenMeshAnimationControlFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iAwsConnectionNodeFactory, _p_iAwsConnectionNodeFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iAwsKeyFactory, _p_iAwsKeyFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iAwsComponentFactory, _p_iAwsComponentFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iFactory, _p_iFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareDriver, _p_iSndSysSoftwareDriverTo_p_iBase, 0, 0},  {&_swigt__p_iMouseDriver, _p_iMouseDriverTo_p_iBase, 0, 0},  {&_swigt__p_iJoystickDriver, _p_iJoystickDriverTo_p_iBase, 0, 0},  {&_swigt__p_iLoader, _p_iLoaderTo_p_iBase, 0, 0},  {&_swigt__p_iFrustumViewUserdata, _p_iFrustumViewUserdataTo_p_iBase, 0, 0},  {&_swigt__p_iAwsSink, _p_iAwsSinkTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysLoader, _p_iSndSysLoaderTo_p_iBase, 0, 0},  {&_swigt__p_iShader, _p_iShaderTo_p_iBase, 0, 0},  {&_swigt__p_iTextureList, _p_iTextureListTo_p_iBase, 0, 0},  {&_swigt__p_iNativeWindow, _p_iNativeWindowTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystemBase, _p_iParticleSystemBaseTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteFrame, _p_iSpriteFrameTo_p_iBase, 0, 0},  {&_swigt__p_iFontDeleteNotify, _p_iFontDeleteNotifyTo_p_iBase, 0, 0},  {&_swigt__p_iAwsFloatKey, _p_iAwsFloatKeyTo_p_iBase, 0, 0},  {&_swigt__p_iThingState, _p_iThingStateTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVariableAccessor, _p_iShaderVariableAccessorTo_p_iBase, 0, 0},  {&_swigt__p_iTerraSampler, _p_iTerraSamplerTo_p_iBase, 0, 0},  {&_swigt__p_iEvent, _p_iEventTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBone, _p_iSkeletonBoneTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_iBase, 0, 0},  {&_swigt__p_iAwsSlot, _p_iAwsSlotTo_p_iBase, 0, 0},  {&_swigt__p_iSceneNode, _p_iSceneNodeTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationKeyFrame, _p_iSkeletonAnimationKeyFrameTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVarStack, _p_iShaderVarStackTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorLinColor, _p_iParticleBuiltinEffectorLinColorTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshSubMesh, _p_iGeneralMeshSubMeshTo_p_iBase, 0, 0},  {&_swigt__p_iODEUniversalJoint, _p_iODEUniversalJointTo_p_iBase, 0, 0},  {&_swigt__p_iImage, _p_iImageTo_p_iBase, 0, 0},  {&_swigt__p_iCollider, _p_iColliderTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsSystemCollider, _p_iDynamicsSystemColliderTo_p_iBase, 0, 0},  {&_swigt__p_iAwsConnectionKey, _p_iAwsConnectionKeyTo_p_iBase, 0, 0},  {&_swigt__p_iPolygonHandle, _p_iPolygonHandleTo_p_iBase, 0, 0},  {&_swigt__p_iObjectModel, _p_iObjectModelTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneRagdollInfo, _p_iSkeletonBoneRagdollInfoTo_p_iBase, 0, 0},  {&_swigt__p_iMissingLoaderData, _p_iMissingLoaderDataTo_p_iBase, 0, 0},  {&_swigt__p_iRegion, _p_iRegionTo_p_iBase, 0, 0},  {&_swigt__p_iStringSet, _p_iStringSetTo_p_iBase, 0, 0},  {&_swigt__p_iShaderManager, _p_iShaderManagerTo_p_iBase, 0, 0},  {&_swigt__p_iConfigManager, _p_iConfigManagerTo_p_iBase, 0, 0},  {&_swigt__p_iColoredVertices, _p_iColoredVerticesTo_p_iBase, 0, 0},  {&_swigt__p_iDecalManager, _p_iDecalManagerTo_p_iBase, 0, 0},  {&_swigt__p_iAwsLayoutManager, _p_iAwsLayoutManagerTo_p_iBase, 0, 0},  {&_swigt__p_iAwsSinkManager, _p_iAwsSinkManagerTo_p_iBase, 0, 0},  {&_swigt__p_iAwsPrefManager, _p_iAwsPrefManagerTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysManager, _p_iSndSysManagerTo_p_iBase, 0, 0},  {&_swigt__p_iCacheManager, _p_iCacheManagerTo_p_iBase, 0, 0},  {&_swigt__p_iPluginManager, _p_iPluginManagerTo_p_iBase, 0, 0},  {&_swigt__p_iNativeWindowManager, _p_iNativeWindowManagerTo_p_iBase, 0, 0},  {&_swigt__p_iTextureManager, _p_iTextureManagerTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSequenceManager, _p_iEngineSequenceManagerTo_p_iBase, 0, 0},  {&_swigt__p_iAwsPointKey, _p_iAwsPointKeyTo_p_iBase, 0, 0},  {&_swigt__p_iScript, _p_iScriptTo_p_iBase, 0, 0},  {&_swigt__p_iSaver, _p_iSaverTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysData, _p_iSndSysDataTo_p_iBase, 0, 0},  {&_swigt__p_iEventCord, _p_iEventCordTo_p_iBase, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iBase[] = {  {&_swigt__p_iRendererLightmap, _p_iRendererLightmapTo_p_iBase, 0, 0},  {&_swigt__p_iSuperLightmap, _p_iSuperLightmapTo_p_iBase, 0, 0},  {&_swigt__p_iConsoleOutput, _p_iConsoleOutputTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainObjectState, _p_iTerrainObjectStateTo_p_iBase, 0, 0},  {&_swigt__p_iClipper2D, _p_iClipper2DTo_p_iBase, 0, 0},  {&_swigt__p_iParticleEffector, _p_iParticleEffectorTo_p_iBase, 0, 0},  {&_swigt__p_iDebugHelper, _p_iDebugHelperTo_p_iBase, 0, 0},  {&_swigt__p_iODEDynamicState, _p_iODEDynamicStateTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentAttribute, _p_iDocumentAttributeTo_p_iBase, 0, 0},  {&_swigt__p_iODEHingeJoint, _p_iODEHingeJointTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialEngine, _p_iMaterialEngineTo_p_iBase, 0, 0},  {&_swigt__p_iImageIO, _p_iImageIOTo_p_iBase, 0, 0},  {&_swigt__p_iPath, _p_iPathTo_p_iBase, 0, 0},  {&_swigt__p_iSCF, _p_iSCFTo_p_iBase, 0, 0},  {&_swigt__p_iLoaderStatus, _p_iLoaderStatusTo_p_iBase, 0, 0},  {&_swigt__p_iODEBallJoint, _p_iODEBallJointTo_p_iBase, 0, 0},  {&_swigt__p_iTextureHandle, _p_iTextureHandleTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshState, _p_iGeneralMeshStateTo_p_iBase, 0, 0},  {&_swigt__p_iDynamics, _p_iDynamicsTo_p_iBase, 0, 0},  {&_swigt__p_iParameterESM, _p_iParameterESMTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareOutputFilter, _p_iSndSysSoftwareOutputFilterTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsShaderVariable_p_t, _p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsShaderVariable_p_t, _p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsShaderVariable_p_t, _p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterCylinder, _p_iParticleBuiltinEmitterCylinderTo_p_iBase, 0, 0},  {&_swigt__p_iODEDynamicSystemState, _p_iODEDynamicSystemStateTo_p_iBase, 0, 0},  {&_swigt__p_iMeshList, _p_iMeshListTo_p_iBase, 0, 0},  {&_swigt__p_iEventPlug, _p_iEventPlugTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterBox, _p_iParticleBuiltinEmitterBoxTo_p_iBase, 0, 0},  {&_swigt__p_iODEGeneralJointState, _p_iODEGeneralJointStateTo_p_iBase, 0, 0},  {&_swigt__p_iODEJointState, _p_iODEJointStateTo_p_iBase, 0, 0},  {&_swigt__p_iMeshWrapper, _p_iMeshWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialWrapper, _p_iMaterialWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iTextureWrapper, _p_iTextureWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysWrapper, _p_iSndSysWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMeshFactoryWrapper, _p_iMeshFactoryWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceWrapper, _p_iSequenceWrapperTo_p_iBase, 0, 0},  {&_swigt__p_csColliderWrapper, _p_csColliderWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iString, _p_iStringTo_p_iBase, 0, 0},  {&_swigt__p_iConsoleWatcher, _p_iConsoleWatcherTo_p_iBase, 0, 0},  {&_swigt__p_iEngine, _p_iEngineTo_p_iBase, 0, 0},  {&_swigt__p_iSimpleFormerState, _p_iSimpleFormerStateTo_p_iBase, 0, 0},  {&_swigt__p_iMaterial, _p_iMaterialTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DUVAnimation, _p_iSprite2DUVAnimationTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimation, _p_iSkeletonAnimationTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsPath_iPath_t, _p_scfImplementation1TcsPath_iPath_tTo_p_iBase, 0, 0},  {&_swigt__p_csPolygonMesh, _p_csPolygonMeshTo_p_iBase, 0, 0},  {&_swigt__p_iPolygonMesh, _p_iPolygonMeshTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainFactoryState, _p_iTerrainFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iThingFactoryState, _p_iThingFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DFactoryState, _p_iSpriteCal3DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite3DFactoryState, _p_iSprite3DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DFactoryState, _p_iSprite2DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralFactoryState, _p_iGeneralFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iParticleEmitter, _p_iParticleEmitterTo_p_iBase, 0, 0},  {&_swigt__p_iGraphics2D, _p_iGraphics2DTo_p_iBase, 0, 0},  {&_swigt__p_iDocument, _p_iDocumentTo_p_iBase, 0, 0},  {&_swigt__p_iShaderPriorityList, _p_iShaderPriorityListTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSourceSoftware3D, _p_iSndSysSourceSoftware3DTo_p_iBase, 0, 0},  {&_swigt__p_iDataBuffer, _p_iDataBufferTo_p_iBase, 0, 0},  {&_swigt__p_iScriptObject, _p_iScriptObjectTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObject, _p_iMeshObjectTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonGraveyard, _p_iSkeletonGraveyardTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceTimedOperation, _p_iSequenceTimedOperationTo_p_iBase, 0, 0},  {&_swigt__p_iHalo, _p_iHaloTo_p_iBase, 0, 0},  {&_swigt__p_iFontServer, _p_iFontServerTo_p_iBase, 0, 0},  {&_swigt__p_csPolygonMeshBox, _p_csPolygonMeshBoxTo_p_iBase, 0, 0},  {&_swigt__p_iStringArray, _p_iStringArrayTo_p_iBase, 0, 0},  {&_swigt__p_iReporter, _p_iReporterTo_p_iBase, 0, 0},  {&_swigt__p_iObjectIterator, _p_iObjectIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityObjectIterator, _p_iVisibilityObjectIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iMeshWrapperIterator, _p_iMeshWrapperIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iSectorIterator, _p_iSectorIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iLightIterator, _p_iLightIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iObjectRegistryIterator, _p_iObjectRegistryIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iEventAttributeIterator, _p_iEventAttributeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iPluginIterator, _p_iPluginIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iConfigIterator, _p_iConfigIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentAttributeIterator, _p_iDocumentAttributeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentNodeIterator, _p_iDocumentNodeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iReporterIterator, _p_iReporterIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iMapNode, _p_iMapNodeTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControl, _p_iGenMeshAnimationControlTo_p_iBase, 0, 0},  {&_swigt__p_iObjectRegistry, _p_iObjectRegistryTo_p_iBase, 0, 0},  {&_swigt__p_iEventNameRegistry, _p_iEventNameRegistryTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysListener, _p_iSndSysListenerTo_p_iBase, 0, 0},  {&_swigt__p_iObjectModelListener, _p_iObjectModelListenerTo_p_iBase, 0, 0},  {&_swigt__p_iCameraSectorListener, _p_iCameraSectorListenerTo_p_iBase, 0, 0},  {&_swigt__p_iMovableListener, _p_iMovableListenerTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityCullerListener, _p_iVisibilityCullerListenerTo_p_iBase, 0, 0},  {&_swigt__p_iObjectNameChangeListener, _p_iObjectNameChangeListenerTo_p_iBase, 0, 0},  {&_swigt__p_iReporterListener, _p_iReporterListenerTo_p_iBase, 0, 0},  {&_swigt__p_iStandardReporterListener, _p_iStandardReporterListenerTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentSystem, _p_iDocumentSystemTo_p_iBase, 0, 0},  {&_swigt__p_csPath, _p_csPathTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRendererSoftware, _p_iSndSysRendererSoftwareTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSourceSoftware, _p_iSndSysSourceSoftwareTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DUVAnimationFrame, _p_iSprite2DUVAnimationFrameTo_p_iBase, 0, 0},  {&_swigt__p_iTerraFormer, _p_iTerraFormerTo_p_iBase, 0, 0},  {&_swigt__p_iDecalTemplate, _p_iDecalTemplateTo_p_iBase, 0, 0},  {&_swigt__p_iSkeleton, _p_iSkeletonTo_p_iBase, 0, 0},  {&_swigt__p_iSector, _p_iSectorTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceTrigger, _p_iSequenceTriggerTo_p_iBase, 0, 0},  {&_swigt__p_iPortalContainer, _p_iPortalContainerTo_p_iBase, 0, 0},  {&_swigt__p_iODESliderJoint, _p_iODESliderJointTo_p_iBase, 0, 0},  {&_swigt__p_iODEAMotorJoint, _p_iODEAMotorJointTo_p_iBase, 0, 0},  {&_swigt__p_iODEHinge2Joint, _p_iODEHinge2JointTo_p_iBase, 0, 0},  {&_swigt__p_iCameraPositionList, _p_iCameraPositionListTo_p_iBase, 0, 0},  {&_swigt__p_iRegionList, _p_iRegionListTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteAction, _p_iSpriteActionTo_p_iBase, 0, 0},  {&_swigt__p_iBase, 0, 0, 0},  {&_swigt__p_iLightList, _p_iLightListTo_p_iBase, 0, 0},  {&_swigt__p_iFile, _p_iFileTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1T_csPyEventHandler_iEventHandler_t, _p_scfImplementation1T_csPyEventHandler_iEventHandler_tTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRendererCallback, _p_iSndSysRendererCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysStreamCallback, _p_iSndSysStreamCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectDrawCallback, _p_iMeshObjectDrawCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonUpdateCallback, _p_iSkeletonUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationCallback, _p_iSkeletonAnimationCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneUpdateCallback, _p_iSkeletonBoneUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iLightVisibleCallback, _p_iLightVisibleCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSectorMeshCallback, _p_iSectorMeshCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSectorCallback, _p_iSectorCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iLightCallback, _p_iLightCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iEngineFrameCallback, _p_iEngineFrameCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSectorCallback, _p_iEngineSectorCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iTextureCallback, _p_iTextureCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iMeshDrawCallback, _p_iMeshDrawCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iPortalCallback, _p_iPortalCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iOffscreenCanvasCallback, _p_iOffscreenCanvasCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsStepCallback, _p_iDynamicsStepCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsMoveCallback, _p_iDynamicsMoveCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsCollisionCallback, _p_iDynamicsCollisionCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsColliderCollisionCallback, _p_iDynamicsColliderCollisionCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iODEFrameUpdateCallback, _p_iODEFrameUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityObject, _p_iVisibilityObjectTo_p_iBase, 0, 0},  {&_swigt__p_iObject, _p_iObjectTo_p_iBase, 0, 0},  {&_swigt__p_csObject, _p_csObjectTo_p_iBase, 0, 0},  {&_swigt__p_iCamera, _p_iCameraTo_p_iBase, 0, 0},  {&_swigt__p_iCommandLineParser, _p_iCommandLineParserTo_p_iBase, 0, 0},  {&_swigt__p_iMeshFactoryList, _p_iMeshFactoryListTo_p_iBase, 0, 0},  {&_swigt__p_iGraphics3D, _p_iGraphics3DTo_p_iBase, 0, 0},  {&_swigt__p_csImageMemory, _p_csImageMemoryTo_p_iBase, 0, 0},  {&_swigt__p_iVirtualClock, _p_iVirtualClockTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectType, _p_iMeshObjectTypeTo_p_iBase, 0, 0},  {&_swigt__p_iMovieRecorder, _p_iMovieRecorderTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DState, _p_iSprite2DStateTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterSphere, _p_iParticleBuiltinEmitterSphereTo_p_iBase, 0, 0},  {&_swigt__p_iThingEnvironment, _p_iThingEnvironmentTo_p_iBase, 0, 0},  {&_swigt__p_iMovable, _p_iMovableTo_p_iBase, 0, 0},  {&_swigt__p_iSceneNodeArray, _p_iSceneNodeArrayTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t, _p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVariableContext, _p_iShaderVariableContextTo_p_iBase, 0, 0},  {&_swigt__p_iSectorList, _p_iSectorListTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicSystem, _p_iDynamicSystemTo_p_iBase, 0, 0},  {&_swigt__p_iCollideSystem, _p_iCollideSystemTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystem, _p_iParticleSystemTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareFilter3D, _p_iSndSysSoftwareFilter3DTo_p_iBase, 0, 0},  {&_swigt__p_iShaderCompiler, _p_iShaderCompilerTo_p_iBase, 0, 0},  {&_swigt__p_iLightingProcessData, _p_iLightingProcessDataTo_p_iBase, 0, 0},  {&_swigt__p_iCameraPosition, _p_iCameraPositionTo_p_iBase, 0, 0},  {&_swigt__p_iBinaryLoaderPlugin, _p_iBinaryLoaderPluginTo_p_iBase, 0, 0},  {&_swigt__p_iLoaderPlugin, _p_iLoaderPluginTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsObject_iObject_t, _p_scfImplementation1TcsObject_iObject_tTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DSocket, _p_iSpriteCal3DSocketTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonSocket, _p_iSkeletonSocketTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysStream, _p_iSndSysStreamTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityCuller, _p_iVisibilityCullerTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshCommonState, _p_iGeneralMeshCommonStateTo_p_iBase, 0, 0},  {&_swigt__p_iConfigFile, _p_iConfigFileTo_p_iBase, 0, 0},  {&_swigt__p_csConfigFile, _p_csConfigFileTo_p_iBase, 0, 0},  {&_swigt__p_iEventQueue, _p_iEventQueueTo_p_iBase, 0, 0},  {&_swigt__p_iVFS, _p_iVFSTo_p_iBase, 0, 0},  {&_swigt__p_iRigidBody, _p_iRigidBodyTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsImageBase_iImage_t, _p_scfImplementation1TcsImageBase_iImage_tTo_p_iBase, 0, 0},  {&_swigt__p_iEventOutlet, _p_iEventOutletTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentNode, _p_iDocumentNodeTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsSprite2DVertex_t, _p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsSprite2DVertex_t, _p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iFont, _p_iFontTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DState, _p_iSpriteCal3DStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite3DState, _p_iSprite3DStateTo_p_iBase, 0, 0},  {&_swigt__p_iKeyboardDriver, _p_iKeyboardDriverTo_p_iBase, 0, 0},  {&_swigt__p_iBodyGroup, _p_iBodyGroupTo_p_iBase, 0, 0},  {&_swigt__p_iFrustumView, _p_iFrustumViewTo_p_iBase, 0, 0},  {&_swigt__p__csPyEventHandler, _p__csPyEventHandlerTo_p_iBase, 0, 0},  {&_swigt__p_csImageBase, _p_csImageBaseTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_iBase, 0, 0},  {&_swigt__p_iAnimTimeUpdateHandler, _p_iAnimTimeUpdateHandlerTo_p_iBase, 0, 0},  {&_swigt__p_iEventHandler, _p_iEventHandlerTo_p_iBase, 0, 0},  {&_swigt__p_iPortal, _p_iPortalTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSequenceParameters, _p_iEngineSequenceParametersTo_p_iBase, 0, 0},  {&_swigt__p_iView, _p_iViewTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControlType, _p_iGenMeshAnimationControlTypeTo_p_iBase, 0, 0},  {&_swigt__p_iKeyComposer, _p_iKeyComposerTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTiSceneNode_p_t, _p_iArrayReadOnlyTiSceneNode_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialList, _p_iMaterialListTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorVelocityField, _p_iParticleBuiltinEffectorVelocityFieldTo_p_iBase, 0, 0},  {&_swigt__p_iLightingProcessInfo, _p_iLightingProcessInfoTo_p_iBase, 0, 0},  {&_swigt__p_iJoint, _p_iJointTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteSocket, _p_iSpriteSocketTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterBase, _p_iParticleBuiltinEmitterBaseTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterCone, _p_iParticleBuiltinEmitterConeTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRenderer, _p_iSndSysRendererTo_p_iBase, 0, 0},  {&_swigt__p_iComponent, _p_iComponentTo_p_iBase, 0, 0},  {&_swigt__p_iLight, _p_iLightTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t, _p_scfImplementation1TcsPolygonMesh_iPolygonMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshSkeletonControlState, _p_iGenMeshSkeletonControlStateTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSource, _p_iSndSysSourceTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorForce, _p_iParticleBuiltinEffectorForceTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareDriver, _p_iSndSysSoftwareDriverTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorFactory, _p_iParticleBuiltinEffectorFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterFactory, _p_iParticleBuiltinEmitterFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystemFactory, _p_iParticleSystemFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectFactory, _p_iMeshObjectFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonFactory, _p_iSkeletonFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonSocketFactory, _p_iSkeletonSocketFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneFactory, _p_iSkeletonBoneFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControlFactory, _p_iGenMeshAnimationControlFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iFactory, _p_iFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iMouseDriver, _p_iMouseDriverTo_p_iBase, 0, 0},  {&_swigt__p_iJoystickDriver, _p_iJoystickDriverTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysLoader, _p_iSndSysLoaderTo_p_iBase, 0, 0},  {&_swigt__p_iLoader, _p_iLoaderTo_p_iBase, 0, 0},  {&_swigt__p_iFrustumViewUserdata, _p_iFrustumViewUserdataTo_p_iBase, 0, 0},  {&_swigt__p_iShader, _p_iShaderTo_p_iBase, 0, 0},  {&_swigt__p_iTextureList, _p_iTextureListTo_p_iBase, 0, 0},  {&_swigt__p_iNativeWindow, _p_iNativeWindowTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystemBase, _p_iParticleSystemBaseTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteFrame, _p_iSpriteFrameTo_p_iBase, 0, 0},  {&_swigt__p_iFontDeleteNotify, _p_iFontDeleteNotifyTo_p_iBase, 0, 0},  {&_swigt__p_iThingState, _p_iThingStateTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVariableAccessor, _p_iShaderVariableAccessorTo_p_iBase, 0, 0},  {&_swigt__p_iTerraSampler, _p_iTerraSamplerTo_p_iBase, 0, 0},  {&_swigt__p_iEvent, _p_iEventTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBone, _p_iSkeletonBoneTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_iBase, 0, 0},  {&_swigt__p_iSceneNode, _p_iSceneNodeTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationKeyFrame, _p_iSkeletonAnimationKeyFrameTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVarStack, _p_iShaderVarStackTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorLinColor, _p_iParticleBuiltinEffectorLinColorTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshSubMesh, _p_iGeneralMeshSubMeshTo_p_iBase, 0, 0},  {&_swigt__p_iODEUniversalJoint, _p_iODEUniversalJointTo_p_iBase, 0, 0},  {&_swigt__p_iImage, _p_iImageTo_p_iBase, 0, 0},  {&_swigt__p_iCollider, _p_iColliderTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsSystemCollider, _p_iDynamicsSystemColliderTo_p_iBase, 0, 0},  {&_swigt__p_iPolygonHandle, _p_iPolygonHandleTo_p_iBase, 0, 0},  {&_swigt__p_iObjectModel, _p_iObjectModelTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneRagdollInfo, _p_iSkeletonBoneRagdollInfoTo_p_iBase, 0, 0},  {&_swigt__p_iMissingLoaderData, _p_iMissingLoaderDataTo_p_iBase, 0, 0},  {&_swigt__p_iRegion, _p_iRegionTo_p_iBase, 0, 0},  {&_swigt__p_iStringSet, _p_iStringSetTo_p_iBase, 0, 0},  {&_swigt__p_iShaderManager, _p_iShaderManagerTo_p_iBase, 0, 0},  {&_swigt__p_iConfigManager, _p_iConfigManagerTo_p_iBase, 0, 0},  {&_swigt__p_iColoredVertices, _p_iColoredVerticesTo_p_iBase, 0, 0},  {&_swigt__p_iCacheManager, _p_iCacheManagerTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysManager, _p_iSndSysManagerTo_p_iBase, 0, 0},  {&_swigt__p_iDecalManager, _p_iDecalManagerTo_p_iBase, 0, 0},  {&_swigt__p_iPluginManager, _p_iPluginManagerTo_p_iBase, 0, 0},  {&_swigt__p_iNativeWindowManager, _p_iNativeWindowManagerTo_p_iBase, 0, 0},  {&_swigt__p_iTextureManager, _p_iTextureManagerTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSequenceManager, _p_iEngineSequenceManagerTo_p_iBase, 0, 0},  {&_swigt__p_iScript, _p_iScriptTo_p_iBase, 0, 0},  {&_swigt__p_iSaver, _p_iSaverTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysData, _p_iSndSysDataTo_p_iBase, 0, 0},  {&_swigt__p_iEventCord, _p_iEventCordTo_p_iBase, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iBaseHalo[] = {  {&_swigt__p_iBaseHalo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iBinaryLoaderPlugin[] = {  {&_swigt__p_iBinaryLoaderPlugin, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iBodyGroup[] = {  {&_swigt__p_iBodyGroup, 0, 0, 0},{0, 0, 0, 0}};
@@ -249612,7 +238187,6 @@ static swig_cast_info _swigc__p_iVisibilityObject[] = {  {&_swigt__p_iVisibility
 static swig_cast_info _swigc__p_iVisibilityObjectIterator[] = {  {&_swigt__p_iVisibilityObjectIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_int[] = {  {&_swigt__p_int, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_int16_t[] = {  {&_swigt__p_int16_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_int32_t[] = {  {&_swigt__p_int32_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_int64_t[] = {  {&_swigt__p_int64_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_int8_t[] = {  {&_swigt__p_int8_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_int_least64_t[] = {  {&_swigt__p_int_least64_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -249627,7 +238201,6 @@ static swig_cast_info _swigc__p_p_csShaderVariable[] = {  {&_swigt__p_p_csShader
 static swig_cast_info _swigc__p_p_csTriangle[] = {  {&_swigt__p_p_csTriangleMinMax, _p_p_csTriangleMinMaxTo_p_p_csTriangle, 0, 0},  {&_swigt__p_p_csTriangle, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_csTriangleMinMax[] = {  {&_swigt__p_p_csTriangleMinMax, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_csVector3[] = {  {&_swigt__p_p_csVector3, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsRGBKey[] = {{&_swigt__p_p_iAwsRGBKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iRendererLightmap[] = {{&_swigt__p_p_iRendererLightmap, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSuperLightmap[] = {{&_swigt__p_p_iSuperLightmap, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iConsoleOutput[] = {{&_swigt__p_p_iConsoleOutput, 0, 0, 0},{0, 0, 0, 0}};
@@ -249652,18 +238225,18 @@ static swig_cast_info _swigc__p_p_iSndSysSoftwareOutputFilter[] = {{&_swigt__p_p
 static swig_cast_info _swigc__p_p_iArrayChangeAllTcsShaderVariable_p_t[] = {{&_swigt__p_p_iArrayChangeAllTcsShaderVariable_p_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iArrayChangeElementsTcsShaderVariable_p_t[] = {{&_swigt__p_p_iArrayChangeElementsTcsShaderVariable_p_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iArrayReadOnlyTcsShaderVariable_p_t[] = {{&_swigt__p_p_iArrayReadOnlyTcsShaderVariable_p_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsIntKey[] = {{&_swigt__p_p_iAwsIntKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEmitterCylinder[] = {{&_swigt__p_p_iParticleBuiltinEmitterCylinder, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iODEDynamicSystemState[] = {{&_swigt__p_p_iODEDynamicSystemState, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMeshList[] = {{&_swigt__p_p_iMeshList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEventPlug[] = {{&_swigt__p_p_iEventPlug, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEmitterBox[] = {{&_swigt__p_p_iParticleBuiltinEmitterBox, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iODEGeneralJointState[] = {{&_swigt__p_p_iODEGeneralJointState, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iODEJointState[] = {{&_swigt__p_p_iODEJointState, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iMeshFactoryWrapper[] = {{&_swigt__p_p_iMeshFactoryWrapper, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iODEGeneralJointState[] = {{&_swigt__p_p_iODEGeneralJointState, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSndSysWrapper[] = {{&_swigt__p_p_iSndSysWrapper, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iMeshFactoryWrapper[] = {{&_swigt__p_p_iMeshFactoryWrapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSequenceWrapper[] = {{&_swigt__p_p_iSequenceWrapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_csColliderWrapper[] = {{&_swigt__p_p_csColliderWrapper, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iString[] = {{&_swigt__p_p_iString, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iConsoleWatcher[] = {{&_swigt__p_p_iConsoleWatcher, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEngine[] = {{&_swigt__p_p_iEngine, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSimpleFormerState[] = {{&_swigt__p_p_iSimpleFormerState, 0, 0, 0},{0, 0, 0, 0}};
@@ -249671,8 +238244,8 @@ static swig_cast_info _swigc__p_p_iMaterial[] = {{&_swigt__p_p_iMaterial, 0, 0, 
 static swig_cast_info _swigc__p_p_iSprite2DUVAnimation[] = {{&_swigt__p_p_iSprite2DUVAnimation, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSkeletonAnimation[] = {{&_swigt__p_p_iSkeletonAnimation, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_scfImplementation1TcsPath_iPath_t[] = {{&_swigt__p_p_scfImplementation1TcsPath_iPath_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iPolygonMesh[] = {{&_swigt__p_p_iPolygonMesh, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_csPolygonMesh[] = {{&_swigt__p_p_csPolygonMesh, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iPolygonMesh[] = {{&_swigt__p_p_iPolygonMesh, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t[] = {{&_swigt__p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTerrainFactoryState[] = {{&_swigt__p_p_iTerrainFactoryState, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iThingFactoryState[] = {{&_swigt__p_p_iThingFactoryState, 0, 0, 0},{0, 0, 0, 0}};
@@ -249696,11 +238269,11 @@ static swig_cast_info _swigc__p_p_iFontServer[] = {{&_swigt__p_p_iFontServer, 0,
 static swig_cast_info _swigc__p_p_csPolygonMeshBox[] = {{&_swigt__p_p_csPolygonMeshBox, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iStringArray[] = {{&_swigt__p_p_iStringArray, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iReporter[] = {{&_swigt__p_p_iReporter, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iLightIterator[] = {{&_swigt__p_p_iLightIterator, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iMeshWrapperIterator[] = {{&_swigt__p_p_iMeshWrapperIterator, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iVisibilityObjectIterator[] = {{&_swigt__p_p_iVisibilityObjectIterator, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSectorIterator[] = {{&_swigt__p_p_iSectorIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iObjectIterator[] = {{&_swigt__p_p_iObjectIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iVisibilityObjectIterator[] = {{&_swigt__p_p_iVisibilityObjectIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iMeshWrapperIterator[] = {{&_swigt__p_p_iMeshWrapperIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSectorIterator[] = {{&_swigt__p_p_iSectorIterator, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iLightIterator[] = {{&_swigt__p_p_iLightIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iObjectRegistryIterator[] = {{&_swigt__p_p_iObjectRegistryIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEventAttributeIterator[] = {{&_swigt__p_p_iEventAttributeIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iPluginIterator[] = {{&_swigt__p_p_iPluginIterator, 0, 0, 0},{0, 0, 0, 0}};
@@ -249712,48 +238285,47 @@ static swig_cast_info _swigc__p_p_iMapNode[] = {{&_swigt__p_p_iMapNode, 0, 0, 0}
 static swig_cast_info _swigc__p_p_iGenMeshAnimationControl[] = {{&_swigt__p_p_iGenMeshAnimationControl, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iObjectRegistry[] = {{&_swigt__p_p_iObjectRegistry, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEventNameRegistry[] = {{&_swigt__p_p_iEventNameRegistry, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iVisibilityCullerListener[] = {{&_swigt__p_p_iVisibilityCullerListener, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iMovableListener[] = {{&_swigt__p_p_iMovableListener, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysListener[] = {{&_swigt__p_p_iSndSysListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iObjectModelListener[] = {{&_swigt__p_p_iObjectModelListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iCameraSectorListener[] = {{&_swigt__p_p_iCameraSectorListener, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSndSysListener[] = {{&_swigt__p_p_iSndSysListener, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iMovableListener[] = {{&_swigt__p_p_iMovableListener, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iVisibilityCullerListener[] = {{&_swigt__p_p_iVisibilityCullerListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iObjectNameChangeListener[] = {{&_swigt__p_p_iObjectNameChangeListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iReporterListener[] = {{&_swigt__p_p_iReporterListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iStandardReporterListener[] = {{&_swigt__p_p_iStandardReporterListener, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iDocumentSystem[] = {{&_swigt__p_p_iDocumentSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_csPath[] = {{&_swigt__p_p_csPath, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSndSysSourceSoftware[] = {{&_swigt__p_p_iSndSysSourceSoftware, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSndSysRendererSoftware[] = {{&_swigt__p_p_iSndSysRendererSoftware, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysSourceSoftware[] = {{&_swigt__p_p_iSndSysSourceSoftware, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSprite2DUVAnimationFrame[] = {{&_swigt__p_p_iSprite2DUVAnimationFrame, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTerraFormer[] = {{&_swigt__p_p_iTerraFormer, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iDecalTemplate[] = {{&_swigt__p_p_iDecalTemplate, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSkeleton[] = {{&_swigt__p_p_iSkeleton, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSequenceTrigger[] = {{&_swigt__p_p_iSequenceTrigger, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iPortalContainer[] = {{&_swigt__p_p_iPortalContainer, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsKeyContainer[] = {{&_swigt__p_p_iAwsKeyContainer, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iODESliderJoint[] = {{&_swigt__p_p_iODESliderJoint, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iODEAMotorJoint[] = {{&_swigt__p_p_iODEAMotorJoint, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iODEHinge2Joint[] = {{&_swigt__p_p_iODEHinge2Joint, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iRegionList[] = {{&_swigt__p_p_iRegionList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iCameraPositionList[] = {{&_swigt__p_p_iCameraPositionList, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iRegionList[] = {{&_swigt__p_p_iRegionList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSpriteAction[] = {{&_swigt__p_p_iSpriteAction, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iLightList[] = {{&_swigt__p_p_iLightList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iFile[] = {{&_swigt__p_p_iFile, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysRendererCallback[] = {{&_swigt__p_p_iSndSysRendererCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysStreamCallback[] = {{&_swigt__p_p_iSndSysStreamCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMeshObjectDrawCallback[] = {{&_swigt__p_p_iMeshObjectDrawCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSkeletonUpdateCallback[] = {{&_swigt__p_p_iSkeletonUpdateCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSkeletonAnimationCallback[] = {{&_swigt__p_p_iSkeletonAnimationCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSkeletonBoneUpdateCallback[] = {{&_swigt__p_p_iSkeletonBoneUpdateCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iPortalCallback[] = {{&_swigt__p_p_iPortalCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iLightCallback[] = {{&_swigt__p_p_iLightCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSectorCallback[] = {{&_swigt__p_p_iSectorCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSectorMeshCallback[] = {{&_swigt__p_p_iSectorMeshCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iLightVisibleCallback[] = {{&_swigt__p_p_iLightVisibleCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSectorMeshCallback[] = {{&_swigt__p_p_iSectorMeshCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSectorCallback[] = {{&_swigt__p_p_iSectorCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iLightCallback[] = {{&_swigt__p_p_iLightCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEngineFrameCallback[] = {{&_swigt__p_p_iEngineFrameCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEngineSectorCallback[] = {{&_swigt__p_p_iEngineSectorCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTextureCallback[] = {{&_swigt__p_p_iTextureCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMeshDrawCallback[] = {{&_swigt__p_p_iMeshDrawCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSndSysStreamCallback[] = {{&_swigt__p_p_iSndSysStreamCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSndSysRendererCallback[] = {{&_swigt__p_p_iSndSysRendererCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iPortalCallback[] = {{&_swigt__p_p_iPortalCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iOffscreenCanvasCallback[] = {{&_swigt__p_p_iOffscreenCanvasCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iDynamicsStepCallback[] = {{&_swigt__p_p_iDynamicsStepCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iDynamicsMoveCallback[] = {{&_swigt__p_p_iDynamicsMoveCallback, 0, 0, 0},{0, 0, 0, 0}};
@@ -249775,13 +238347,12 @@ static swig_cast_info _swigc__p_p_iSprite2DState[] = {{&_swigt__p_p_iSprite2DSta
 static swig_cast_info _swigc__p_p_iParticleBuiltinEmitterSphere[] = {{&_swigt__p_p_iParticleBuiltinEmitterSphere, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iThingEnvironment[] = {{&_swigt__p_p_iThingEnvironment, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMovable[] = {{&_swigt__p_p_iMovable, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAws[] = {{&_swigt__p_p_iAws, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSceneNodeArray[] = {{&_swigt__p_p_iSceneNodeArray, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iShaderVariableContext[] = {{&_swigt__p_p_iShaderVariableContext, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSectorList[] = {{&_swigt__p_p_iSectorList, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iDynamicSystem[] = {{&_swigt__p_p_iDynamicSystem, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iCollideSystem[] = {{&_swigt__p_p_iCollideSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleSystem[] = {{&_swigt__p_p_iParticleSystem, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iCollideSystem[] = {{&_swigt__p_p_iCollideSystem, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iDynamicSystem[] = {{&_swigt__p_p_iDynamicSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSndSysSoftwareFilter3D[] = {{&_swigt__p_p_iSndSysSoftwareFilter3D, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iShaderCompiler[] = {{&_swigt__p_p_iShaderCompiler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iLightingProcessData[] = {{&_swigt__p_p_iLightingProcessData, 0, 0, 0},{0, 0, 0, 0}};
@@ -249800,7 +238371,6 @@ static swig_cast_info _swigc__p_p_iEventQueue[] = {{&_swigt__p_p_iEventQueue, 0,
 static swig_cast_info _swigc__p_p_iVFS[] = {{&_swigt__p_p_iVFS, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iRigidBody[] = {{&_swigt__p_p_iRigidBody, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_scfImplementation1TcsImageBase_iImage_t[] = {{&_swigt__p_p_scfImplementation1TcsImageBase_iImage_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsComponentNode[] = {{&_swigt__p_p_iAwsComponentNode, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEventOutlet[] = {{&_swigt__p_p_iEventOutlet, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iDocumentNode[] = {{&_swigt__p_p_iDocumentNode, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iArrayChangeAllTcsSprite2DVertex_t[] = {{&_swigt__p_p_iArrayChangeAllTcsSprite2DVertex_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -249818,13 +238388,11 @@ static swig_cast_info _swigc__p_p_csImageBase[] = {{&_swigt__p_p_csImageBase, 0,
 static swig_cast_info _swigc__p_p__csPyEventHandler[] = {{&_swigt__p_p__csPyEventHandler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEngineSequenceParameters[] = {{&_swigt__p_p_iEngineSequenceParameters, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t[] = {{&_swigt__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsKey[] = {{&_swigt__p_p_iAwsKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iView[] = {{&_swigt__p_p_iView, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iGenMeshAnimationControlType[] = {{&_swigt__p_p_iGenMeshAnimationControlType, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iKeyComposer[] = {{&_swigt__p_p_iKeyComposer, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iArrayReadOnlyTiSceneNode_p_t[] = {{&_swigt__p_p_iArrayReadOnlyTiSceneNode_p_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMaterialList[] = {{&_swigt__p_p_iMaterialList, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsRectKey[] = {{&_swigt__p_p_iAwsRectKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEffectorVelocityField[] = {{&_swigt__p_p_iParticleBuiltinEffectorVelocityField, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iLightingProcessInfo[] = {{&_swigt__p_p_iLightingProcessInfo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iJoint[] = {{&_swigt__p_p_iJoint, 0, 0, 0},{0, 0, 0, 0}};
@@ -249832,13 +238400,11 @@ static swig_cast_info _swigc__p_p_iSpriteSocket[] = {{&_swigt__p_p_iSpriteSocket
 static swig_cast_info _swigc__p_p_iParticleBuiltinEmitterBase[] = {{&_swigt__p_p_iParticleBuiltinEmitterBase, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEmitterCone[] = {{&_swigt__p_p_iParticleBuiltinEmitterCone, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSndSysRenderer[] = {{&_swigt__p_p_iSndSysRenderer, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsComponent[] = {{&_swigt__p_p_iAwsComponent, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iComponent[] = {{&_swigt__p_p_iComponent, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsStringKey[] = {{&_swigt__p_p_iAwsStringKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iGenMeshSkeletonControlState[] = {{&_swigt__p_p_iGenMeshSkeletonControlState, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsSource[] = {{&_swigt__p_p_iAwsSource, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSndSysSource[] = {{&_swigt__p_p_iSndSysSource, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEffectorForce[] = {{&_swigt__p_p_iParticleBuiltinEffectorForce, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysSoftwareDriver[] = {{&_swigt__p_p_iSndSysSoftwareDriver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEffectorFactory[] = {{&_swigt__p_p_iParticleBuiltinEffectorFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEmitterFactory[] = {{&_swigt__p_p_iParticleBuiltinEmitterFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleSystemFactory[] = {{&_swigt__p_p_iParticleSystemFactory, 0, 0, 0},{0, 0, 0, 0}};
@@ -249847,17 +238413,12 @@ static swig_cast_info _swigc__p_p_iSkeletonFactory[] = {{&_swigt__p_p_iSkeletonF
 static swig_cast_info _swigc__p_p_iSkeletonSocketFactory[] = {{&_swigt__p_p_iSkeletonSocketFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSkeletonBoneFactory[] = {{&_swigt__p_p_iSkeletonBoneFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iGenMeshAnimationControlFactory[] = {{&_swigt__p_p_iGenMeshAnimationControlFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsConnectionNodeFactory[] = {{&_swigt__p_p_iAwsConnectionNodeFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsKeyFactory[] = {{&_swigt__p_p_iAwsKeyFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsComponentFactory[] = {{&_swigt__p_p_iAwsComponentFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iFactory[] = {{&_swigt__p_p_iFactory, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSndSysSoftwareDriver[] = {{&_swigt__p_p_iSndSysSoftwareDriver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMouseDriver[] = {{&_swigt__p_p_iMouseDriver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iJoystickDriver[] = {{&_swigt__p_p_iJoystickDriver, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysLoader[] = {{&_swigt__p_p_iSndSysLoader, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iLoader[] = {{&_swigt__p_p_iLoader, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iFrustumViewUserdata[] = {{&_swigt__p_p_iFrustumViewUserdata, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsSink[] = {{&_swigt__p_p_iAwsSink, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSndSysLoader[] = {{&_swigt__p_p_iSndSysLoader, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_scfImplementationExt0TcsImageMemory_csImageBase_t[] = {{&_swigt__p_p_scfImplementationExt0TcsImageMemory_csImageBase_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iShader[] = {{&_swigt__p_p_iShader, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTextureList[] = {{&_swigt__p_p_iTextureList, 0, 0, 0},{0, 0, 0, 0}};
@@ -249866,12 +238427,10 @@ static swig_cast_info _swigc__p_p_iParticleSystemBase[] = {{&_swigt__p_p_iPartic
 static swig_cast_info _swigc__p_p_iSpriteFrame[] = {{&_swigt__p_p_iSpriteFrame, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iFontDeleteNotify[] = {{&_swigt__p_p_iFontDeleteNotify, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iThingState[] = {{&_swigt__p_p_iThingState, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsFloatKey[] = {{&_swigt__p_p_iAwsFloatKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iShaderVariableAccessor[] = {{&_swigt__p_p_iShaderVariableAccessor, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTerraSampler[] = {{&_swigt__p_p_iTerraSampler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEvent[] = {{&_swigt__p_p_iEvent, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSkeletonBone[] = {{&_swigt__p_p_iSkeletonBone, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsSlot[] = {{&_swigt__p_p_iAwsSlot, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_scfImplementation1TcsConfigFile_iConfigFile_t[] = {{&_swigt__p_p_scfImplementation1TcsConfigFile_iConfigFile_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSkeletonAnimationKeyFrame[] = {{&_swigt__p_p_iSkeletonAnimationKeyFrame, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEffectorLinColor[] = {{&_swigt__p_p_iParticleBuiltinEffectorLinColor, 0, 0, 0},{0, 0, 0, 0}};
@@ -249882,30 +238441,25 @@ static swig_cast_info _swigc__p_p_iDynamicsSystemCollider[] = {{&_swigt__p_p_iDy
 static swig_cast_info _swigc__p_p_iODEUniversalJoint[] = {{&_swigt__p_p_iODEUniversalJoint, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iPolygonHandle[] = {{&_swigt__p_p_iPolygonHandle, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iObjectModel[] = {{&_swigt__p_p_iObjectModel, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsConnectionKey[] = {{&_swigt__p_p_iAwsConnectionKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSkeletonBoneRagdollInfo[] = {{&_swigt__p_p_iSkeletonBoneRagdollInfo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMissingLoaderData[] = {{&_swigt__p_p_iMissingLoaderData, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iRegion[] = {{&_swigt__p_p_iRegion, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iStringSet[] = {{&_swigt__p_p_iStringSet, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iColoredVertices[] = {{&_swigt__p_p_iColoredVertices, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iDecalManager[] = {{&_swigt__p_p_iDecalManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsLayoutManager[] = {{&_swigt__p_p_iAwsLayoutManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsSinkManager[] = {{&_swigt__p_p_iAwsSinkManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsPrefManager[] = {{&_swigt__p_p_iAwsPrefManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iSndSysManager[] = {{&_swigt__p_p_iSndSysManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iCacheManager[] = {{&_swigt__p_p_iCacheManager, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysManager[] = {{&_swigt__p_p_iSndSysManager, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iDecalManager[] = {{&_swigt__p_p_iDecalManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iPluginManager[] = {{&_swigt__p_p_iPluginManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iConfigManager[] = {{&_swigt__p_p_iConfigManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iNativeWindowManager[] = {{&_swigt__p_p_iNativeWindowManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iShaderManager[] = {{&_swigt__p_p_iShaderManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTextureManager[] = {{&_swigt__p_p_iTextureManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEngineSequenceManager[] = {{&_swigt__p_p_iEngineSequenceManager, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iAwsPointKey[] = {{&_swigt__p_p_iAwsPointKey, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iScript[] = {{&_swigt__p_p_iScript, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSaver[] = {{&_swigt__p_p_iSaver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSndSysData[] = {{&_swigt__p_p_iSndSysData, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEventCord[] = {{&_swigt__p_p_iEventCord, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iBase[] = {  {&_swigt__p_p_iAwsRGBKey, _p_p_iAwsRGBKeyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRendererLightmap, _p_p_iRendererLightmapTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSuperLightmap, _p_p_iSuperLightmapTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConsoleOutput, _p_p_iConsoleOutputTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainObjectState, _p_p_iTerrainObjectStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iClipper2D, _p_p_iClipper2DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleEffector, _p_p_iParticleEffectorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1T_csPyEventHandler_iEventHandler_t, _p_p_scfImplementation1T_csPyEventHandler_iEventHandler_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDebugHelper, _p_p_iDebugHelperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEDynamicState, _p_p_iODEDynamicStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentAttribute, _p_p_iDocumentAttributeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEHingeJoint, _p_p_iODEHingeJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialEngine, _p_p_iMaterialEngineTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iImageIO, _p_p_iImageIOTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPath, _p_p_iPathTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSCF, _p_p_iSCFTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoaderStatus, _p_p_iLoaderStatusTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEBallJoint, _p_p_iODEBallJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureHandle, _p_p_iTextureHandleTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshState, _p_p_iGeneralMeshStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamics, _p_p_iDynamicsTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParameterESM, _p_p_iParameterESMTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareOutputFilter, _p_p_iSndSysSoftwareOutputFilterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsShaderVariable_p_t, _p_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsShaderVariable_p_t, _p_p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsShaderVariable_p_t, _p_p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsIntKey, _p_p_iAwsIntKeyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterCylinder, _p_p_iParticleBuiltinEmitterCylinderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEDynamicSystemState, _p_p_iODEDynamicSystemStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshList, _p_p_iMeshListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventPlug, _p_p_iEventPlugTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterBox, _p_p_iParticleBuiltinEmitterBoxTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEGeneralJointState, _p_p_iODEGeneralJointStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEJointState, _p_p_iODEJointStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshWrapper, _p_p_iMeshWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshFactoryWrapper, _p_p_iMeshFactoryWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureWrapper, _p_p_iTextureWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialWrapper, _p_p_iMaterialWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysWrapper, _p_p_iSndSysWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceWrapper, _p_p_iSequenceWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csColliderWrapper, _p_p_csColliderWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iString, _p_p_iStringTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConsoleWatcher, _p_p_iConsoleWatcherTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngine, _p_p_iEngineTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSimpleFormerState, _p_p_iSimpleFormerStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterial, _p_p_iMaterialTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DUVAnimation, _p_p_iSprite2DUVAnimationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimation, _p_p_iSkeletonAnimationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsPath_iPath_t, _p_p_scfImplementation1TcsPath_iPath_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPolygonMesh, _p_p_iPolygonMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csPolygonMesh, _p_p_csPolygonMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t, _p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainFactoryState, _p_p_iTerrainFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingFactoryState, _p_p_iThingFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DFactoryState, _p_p_iSpriteCal3DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite3DFactoryState, _p_p_iSprite3DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DFactoryState, _p_p_iSprite2DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralFactoryState, _p_p_iGeneralFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleEmitter, _p_p_iParticleEmitterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGraphics2D, _p_p_iGraphics2DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocument, _p_p_iDocumentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderPriorityList, _p_p_iShaderPriorityListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSourceSoftware3D, _p_p_iSndSysSourceSoftware3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t, _p_p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDataBuffer, _p_p_iDataBufferTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObject, _p_p_iMeshObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScriptObject, _p_p_iScriptObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonGraveyard, _p_p_iSkeletonGraveyardTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceTimedOperation, _p_p_iSequenceTimedOperationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iHalo, _p_p_iHaloTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFontServer, _p_p_iFontServerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csPolygonMeshBox, _p_p_csPolygonMeshBoxTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStringArray, _p_p_iStringArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporter, _p_p_iReporterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightIterator, _p_p_iLightIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshWrapperIterator, _p_p_iMeshWrapperIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityObjectIterator, _p_p_iVisibilityObjectIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorIterator, _p_p_iSectorIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectIterator, _p_p_iObjectIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectRegistryIterator, _p_p_iObjectRegistryIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventAttributeIterator, _p_p_iEventAttributeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPluginIterator, _p_p_iPluginIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigIterator, _p_p_iConfigIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentAttributeIterator, _p_p_iDocumentAttributeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentNodeIterator, _p_p_iDocumentNodeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporterIterator, _p_p_iReporterIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMapNode, _p_p_iMapNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControl, _p_p_iGenMeshAnimationControlTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectRegistry, _p_p_iObjectRegistryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventNameRegistry, _p_p_iEventNameRegistryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityCullerListener, _p_p_iVisibilityCullerListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovableListener, _p_p_iMovableListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectModelListener, _p_p_iObjectModelListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraSectorListener, _p_p_iCameraSectorListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysListener, _p_p_iSndSysListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectNameChangeListener, _p_p_iObjectNameChangeListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporterListener, _p_p_iReporterListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStandardReporterListener, _p_p_iStandardReporterListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentSystem, _p_p_iDocumentSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csPath, _p_p_csPathTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSourceSoftware, _p_p_iSndSysSourceSoftwareTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRendererSoftware, _p_p_iSndSysRendererSoftwareTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DUVAnimationFrame, _p_p_iSprite2DUVAnimationFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerraFormer, _p_p_iTerraFormerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDecalTemplate, _p_p_iDecalTemplateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeleton, _p_p_iSkeletonTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSector, _p_p_iSectorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceTrigger, _p_p_iSequenceTriggerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortalContainer, _p_p_iPortalContainerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsKeyContainer, _p_p_iAwsKeyContainerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODESliderJoint, _p_p_iODESliderJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEAMotorJoint, _p_p_iODEAMotorJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEHinge2Joint, _p_p_iODEHinge2JointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRegionList, _p_p_iRegionListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraPositionList, _p_p_iCameraPositionListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteAction, _p_p_iSpriteActionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBase, 0, 0, 0},  {&_swigt__p_p_iLightList, _p_p_iLightListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFile, _p_p_iFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectDrawCallback, _p_p_iMeshObjectDrawCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonUpdateCallback, _p_p_iSkeletonUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationCallback, _p_p_iSkeletonAnimationCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneUpdateCallback, _p_p_iSkeletonBoneUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortalCallback, _p_p_iPortalCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightCallback, _p_p_iLightCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorCallback, _p_p_iSectorCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorMeshCallback, _p_p_iSectorMeshCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightVisibleCallback, _p_p_iLightVisibleCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineFrameCallback, _p_p_iEngineFrameCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSectorCallback, _p_p_iEngineSectorCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureCallback, _p_p_iTextureCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshDrawCallback, _p_p_iMeshDrawCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysStreamCallback, _p_p_iSndSysStreamCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRendererCallback, _p_p_iSndSysRendererCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iOffscreenCanvasCallback, _p_p_iOffscreenCanvasCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsStepCallback, _p_p_iDynamicsStepCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsMoveCallback, _p_p_iDynamicsMoveCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsCollisionCallback, _p_p_iDynamicsCollisionCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsColliderCollisionCallback, _p_p_iDynamicsColliderCollisionCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEFrameUpdateCallback, _p_p_iODEFrameUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityObject, _p_p_iVisibilityObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObject, _p_p_iObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csObject, _p_p_csObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCamera, _p_p_iCameraTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCommandLineParser, _p_p_iCommandLineParserTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshFactoryList, _p_p_iMeshFactoryListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGraphics3D, _p_p_iGraphics3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csImageMemory, _p_p_csImageMemoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVirtualClock, _p_p_iVirtualClockTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectType, _p_p_iMeshObjectTypeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovieRecorder, _p_p_iMovieRecorderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DState, _p_p_iSprite2DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterSphere, _p_p_iParticleBuiltinEmitterSphereTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingEnvironment, _p_p_iThingEnvironmentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovable, _p_p_iMovableTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAws, _p_p_iAwsTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSceneNodeArray, _p_p_iSceneNodeArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVariableContext, _p_p_iShaderVariableContextTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorList, _p_p_iSectorListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicSystem, _p_p_iDynamicSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCollideSystem, _p_p_iCollideSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystem, _p_p_iParticleSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareFilter3D, _p_p_iSndSysSoftwareFilter3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderCompiler, _p_p_iShaderCompilerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightingProcessData, _p_p_iLightingProcessDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraPosition, _p_p_iCameraPositionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBinaryLoaderPlugin, _p_p_iBinaryLoaderPluginTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoaderPlugin, _p_p_iLoaderPluginTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DSocket, _p_p_iSpriteCal3DSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonSocket, _p_p_iSkeletonSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysStream, _p_p_iSndSysStreamTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsObject_iObject_t, _p_p_scfImplementation1TcsObject_iObject_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityCuller, _p_p_iVisibilityCullerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshCommonState, _p_p_iGeneralMeshCommonStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigFile, _p_p_iConfigFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csConfigFile, _p_p_csConfigFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventQueue, _p_p_iEventQueueTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVFS, _p_p_iVFSTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRigidBody, _p_p_iRigidBodyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsImageBase_iImage_t, _p_p_scfImplementation1TcsImageBase_iImage_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsComponentNode, _p_p_iAwsComponentNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventOutlet, _p_p_iEventOutletTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentNode, _p_p_iDocumentNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsSprite2DVertex_t, _p_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsSprite2DVertex_t, _p_p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsSprite2DVertex_t, _p_p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFont, _p_p_iFontTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DState, _p_p_iSpriteCal3DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite3DState, _p_p_iSprite3DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iKeyboardDriver, _p_p_iKeyboardDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBodyGroup, _p_p_iBodyGroupTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFrustumView, _p_p_iFrustumViewTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAnimTimeUpdateHandler, _p_p_iAnimTimeUpdateHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventHandler, _p_p_iEventHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csImageBase, _p_p_csImageBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p__csPyEventHandler, _p_p__csPyEventHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortal, _p_p_iPortalTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSequenceParameters, _p_p_iEngineSequenceParametersTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsKey, _p_p_iAwsKeyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iView, _p_p_iViewTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControlType, _p_p_iGenMeshAnimationControlTypeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iKeyComposer, _p_p_iKeyComposerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTiSceneNode_p_t, _p_p_iArrayReadOnlyTiSceneNode_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialList, _p_p_iMaterialListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsRectKey, _p_p_iAwsRectKeyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorVelocityField, _p_p_iParticleBuiltinEffectorVelocityFieldTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightingProcessInfo, _p_p_iLightingProcessInfoTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iJoint, _p_p_iJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteSocket, _p_p_iSpriteSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterBase, _p_p_iParticleBuiltinEmitterBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterCone, _p_p_iParticleBuiltinEmitterConeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRenderer, _p_p_iSndSysRendererTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsComponent, _p_p_iAwsComponentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iComponent, _p_p_iComponentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLight, _p_p_iLightTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsStringKey, _p_p_iAwsStringKeyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshSkeletonControlState, _p_p_iGenMeshSkeletonControlStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsSource, _p_p_iAwsSourceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSource, _p_p_iSndSysSourceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorForce, _p_p_iParticleBuiltinEffectorForceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorFactory, _p_p_iParticleBuiltinEffectorFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterFactory, _p_p_iParticleBuiltinEmitterFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystemFactory, _p_p_iParticleSystemFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectFactory, _p_p_iMeshObjectFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonFactory, _p_p_iSkeletonFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonSocketFactory, _p_p_iSkeletonSocketFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneFactory, _p_p_iSkeletonBoneFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControlFactory, _p_p_iGenMeshAnimationControlFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsConnectionNodeFactory, _p_p_iAwsConnectionNodeFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsKeyFactory, _p_p_iAwsKeyFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsComponentFactory, _p_p_iAwsComponentFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFactory, _p_p_iFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareDriver, _p_p_iSndSysSoftwareDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMouseDriver, _p_p_iMouseDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iJoystickDriver, _p_p_iJoystickDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoader, _p_p_iLoaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFrustumViewUserdata, _p_p_iFrustumViewUserdataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsSink, _p_p_iAwsSinkTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysLoader, _p_p_iSndSysLoaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShader, _p_p_iShaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureList, _p_p_iTextureListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iNativeWindow, _p_p_iNativeWindowTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystemBase, _p_p_iParticleSystemBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteFrame, _p_p_iSpriteFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFontDeleteNotify, _p_p_iFontDeleteNotifyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingState, _p_p_iThingStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsFloatKey, _p_p_iAwsFloatKeyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVariableAccessor, _p_p_iShaderVariableAccessorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerraSampler, _p_p_iTerraSamplerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEvent, _p_p_iEventTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBone, _p_p_iSkeletonBoneTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsSlot, _p_p_iAwsSlotTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSceneNode, _p_p_iSceneNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationKeyFrame, _p_p_iSkeletonAnimationKeyFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorLinColor, _p_p_iParticleBuiltinEffectorLinColorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVarStack, _p_p_iShaderVarStackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshSubMesh, _p_p_iGeneralMeshSubMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iImage, _p_p_iImageTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCollider, _p_p_iColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsSystemCollider, _p_p_iDynamicsSystemColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEUniversalJoint, _p_p_iODEUniversalJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPolygonHandle, _p_p_iPolygonHandleTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectModel, _p_p_iObjectModelTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsConnectionKey, _p_p_iAwsConnectionKeyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneRagdollInfo, _p_p_iSkeletonBoneRagdollInfoTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMissingLoaderData, _p_p_iMissingLoaderDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRegion, _p_p_iRegionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStringSet, _p_p_iStringSetTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iColoredVertices, _p_p_iColoredVerticesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDecalManager, _p_p_iDecalManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsLayoutManager, _p_p_iAwsLayoutManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsSinkManager, _p_p_iAwsSinkManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsPrefManager, _p_p_iAwsPrefManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysManager, _p_p_iSndSysManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCacheManager, _p_p_iCacheManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPluginManager, _p_p_iPluginManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigManager, _p_p_iConfigManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iNativeWindowManager, _p_p_iNativeWindowManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderManager, _p_p_iShaderManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureManager, _p_p_iTextureManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSequenceManager, _p_p_iEngineSequenceManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAwsPointKey, _p_p_iAwsPointKeyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScript, _p_p_iScriptTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSaver, _p_p_iSaverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysData, _p_p_iSndSysDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventCord, _p_p_iEventCordTo_p_p_iBase, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iBase[] = {  {&_swigt__p_p_iRendererLightmap, _p_p_iRendererLightmapTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSuperLightmap, _p_p_iSuperLightmapTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConsoleOutput, _p_p_iConsoleOutputTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainObjectState, _p_p_iTerrainObjectStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iClipper2D, _p_p_iClipper2DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleEffector, _p_p_iParticleEffectorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1T_csPyEventHandler_iEventHandler_t, _p_p_scfImplementation1T_csPyEventHandler_iEventHandler_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDebugHelper, _p_p_iDebugHelperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEDynamicState, _p_p_iODEDynamicStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentAttribute, _p_p_iDocumentAttributeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEHingeJoint, _p_p_iODEHingeJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialEngine, _p_p_iMaterialEngineTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iImageIO, _p_p_iImageIOTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPath, _p_p_iPathTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSCF, _p_p_iSCFTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoaderStatus, _p_p_iLoaderStatusTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEBallJoint, _p_p_iODEBallJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureHandle, _p_p_iTextureHandleTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshState, _p_p_iGeneralMeshStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamics, _p_p_iDynamicsTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParameterESM, _p_p_iParameterESMTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareOutputFilter, _p_p_iSndSysSoftwareOutputFilterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsShaderVariable_p_t, _p_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsShaderVariable_p_t, _p_p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsShaderVariable_p_t, _p_p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterCylinder, _p_p_iParticleBuiltinEmitterCylinderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEDynamicSystemState, _p_p_iODEDynamicSystemStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshList, _p_p_iMeshListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventPlug, _p_p_iEventPlugTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterBox, _p_p_iParticleBuiltinEmitterBoxTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEJointState, _p_p_iODEJointStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEGeneralJointState, _p_p_iODEGeneralJointStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshWrapper, _p_p_iMeshWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialWrapper, _p_p_iMaterialWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureWrapper, _p_p_iTextureWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysWrapper, _p_p_iSndSysWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshFactoryWrapper, _p_p_iMeshFactoryWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceWrapper, _p_p_iSequenceWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csColliderWrapper, _p_p_csColliderWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iString, _p_p_iStringTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConsoleWatcher, _p_p_iConsoleWatcherTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngine, _p_p_iEngineTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSimpleFormerState, _p_p_iSimpleFormerStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterial, _p_p_iMaterialTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DUVAnimation, _p_p_iSprite2DUVAnimationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimation, _p_p_iSkeletonAnimationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsPath_iPath_t, _p_p_scfImplementation1TcsPath_iPath_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csPolygonMesh, _p_p_csPolygonMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPolygonMesh, _p_p_iPolygonMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_t, _p_p_scfImplementation1TcsPolygonMesh_iPolygonMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainFactoryState, _p_p_iTerrainFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingFactoryState, _p_p_iThingFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DFactoryState, _p_p_iSpriteCal3DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite3DFactoryState, _p_p_iSprite3DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DFactoryState, _p_p_iSprite2DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralFactoryState, _p_p_iGeneralFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleEmitter, _p_p_iParticleEmitterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGraphics2D, _p_p_iGraphics2DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocument, _p_p_iDocumentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderPriorityList, _p_p_iShaderPriorityListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSourceSoftware3D, _p_p_iSndSysSourceSoftware3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_t, _p_p_scfImplementation1TcsPolygonMeshBox_iPolygonMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDataBuffer, _p_p_iDataBufferTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObject, _p_p_iMeshObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScriptObject, _p_p_iScriptObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonGraveyard, _p_p_iSkeletonGraveyardTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceTimedOperation, _p_p_iSequenceTimedOperationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iHalo, _p_p_iHaloTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFontServer, _p_p_iFontServerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csPolygonMeshBox, _p_p_csPolygonMeshBoxTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStringArray, _p_p_iStringArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporter, _p_p_iReporterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectIterator, _p_p_iObjectIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityObjectIterator, _p_p_iVisibilityObjectIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshWrapperIterator, _p_p_iMeshWrapperIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorIterator, _p_p_iSectorIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightIterator, _p_p_iLightIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectRegistryIterator, _p_p_iObjectRegistryIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventAttributeIterator, _p_p_iEventAttributeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPluginIterator, _p_p_iPluginIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigIterator, _p_p_iConfigIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentAttributeIterator, _p_p_iDocumentAttributeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentNodeIterator, _p_p_iDocumentNodeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporterIterator, _p_p_iReporterIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMapNode, _p_p_iMapNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControl, _p_p_iGenMeshAnimationControlTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectRegistry, _p_p_iObjectRegistryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventNameRegistry, _p_p_iEventNameRegistryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysListener, _p_p_iSndSysListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectModelListener, _p_p_iObjectModelListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraSectorListener, _p_p_iCameraSectorListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovableListener, _p_p_iMovableListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityCullerListener, _p_p_iVisibilityCullerListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectNameChangeListener, _p_p_iObjectNameChangeListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporterListener, _p_p_iReporterListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStandardReporterListener, _p_p_iStandardReporterListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentSystem, _p_p_iDocumentSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csPath, _p_p_csPathTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRendererSoftware, _p_p_iSndSysRendererSoftwareTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSourceSoftware, _p_p_iSndSysSourceSoftwareTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DUVAnimationFrame, _p_p_iSprite2DUVAnimationFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerraFormer, _p_p_iTerraFormerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDecalTemplate, _p_p_iDecalTemplateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeleton, _p_p_iSkeletonTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSector, _p_p_iSectorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceTrigger, _p_p_iSequenceTriggerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortalContainer, _p_p_iPortalContainerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODESliderJoint, _p_p_iODESliderJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEAMotorJoint, _p_p_iODEAMotorJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEHinge2Joint, _p_p_iODEHinge2JointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraPositionList, _p_p_iCameraPositionListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRegionList, _p_p_iRegionListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteAction, _p_p_iSpriteActionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBase, 0, 0, 0},  {&_swigt__p_p_iLightList, _p_p_iLightListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFile, _p_p_iFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRendererCallback, _p_p_iSndSysRendererCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysStreamCallback, _p_p_iSndSysStreamCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectDrawCallback, _p_p_iMeshObjectDrawCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonUpdateCallback, _p_p_iSkeletonUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationCallback, _p_p_iSkeletonAnimationCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneUpdateCallback, _p_p_iSkeletonBoneUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightVisibleCallback, _p_p_iLightVisibleCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorMeshCallback, _p_p_iSectorMeshCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorCallback, _p_p_iSectorCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightCallback, _p_p_iLightCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineFrameCallback, _p_p_iEngineFrameCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSectorCallback, _p_p_iEngineSectorCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureCallback, _p_p_iTextureCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshDrawCallback, _p_p_iMeshDrawCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortalCallback, _p_p_iPortalCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iOffscreenCanvasCallback, _p_p_iOffscreenCanvasCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsStepCallback, _p_p_iDynamicsStepCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsMoveCallback, _p_p_iDynamicsMoveCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsCollisionCallback, _p_p_iDynamicsCollisionCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsColliderCollisionCallback, _p_p_iDynamicsColliderCollisionCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEFrameUpdateCallback, _p_p_iODEFrameUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityObject, _p_p_iVisibilityObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObject, _p_p_iObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csObject, _p_p_csObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCamera, _p_p_iCameraTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCommandLineParser, _p_p_iCommandLineParserTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshFactoryList, _p_p_iMeshFactoryListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGraphics3D, _p_p_iGraphics3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csImageMemory, _p_p_csImageMemoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVirtualClock, _p_p_iVirtualClockTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectType, _p_p_iMeshObjectTypeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovieRecorder, _p_p_iMovieRecorderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DState, _p_p_iSprite2DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterSphere, _p_p_iParticleBuiltinEmitterSphereTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingEnvironment, _p_p_iThingEnvironmentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovable, _p_p_iMovableTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSceneNodeArray, _p_p_iSceneNodeArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVariableContext, _p_p_iShaderVariableContextTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorList, _p_p_iSectorListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystem, _p_p_iParticleSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCollideSystem, _p_p_iCollideSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicSystem, _p_p_iDynamicSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareFilter3D, _p_p_iSndSysSoftwareFilter3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderCompiler, _p_p_iShaderCompilerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightingProcessData, _p_p_iLightingProcessDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraPosition, _p_p_iCameraPositionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBinaryLoaderPlugin, _p_p_iBinaryLoaderPluginTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoaderPlugin, _p_p_iLoaderPluginTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DSocket, _p_p_iSpriteCal3DSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonSocket, _p_p_iSkeletonSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysStream, _p_p_iSndSysStreamTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsObject_iObject_t, _p_p_scfImplementation1TcsObject_iObject_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityCuller, _p_p_iVisibilityCullerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshCommonState, _p_p_iGeneralMeshCommonStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigFile, _p_p_iConfigFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csConfigFile, _p_p_csConfigFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventQueue, _p_p_iEventQueueTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVFS, _p_p_iVFSTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRigidBody, _p_p_iRigidBodyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsImageBase_iImage_t, _p_p_scfImplementation1TcsImageBase_iImage_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventOutlet, _p_p_iEventOutletTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentNode, _p_p_iDocumentNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsSprite2DVertex_t, _p_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsSprite2DVertex_t, _p_p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsSprite2DVertex_t, _p_p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFont, _p_p_iFontTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DState, _p_p_iSpriteCal3DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite3DState, _p_p_iSprite3DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iKeyboardDriver, _p_p_iKeyboardDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBodyGroup, _p_p_iBodyGroupTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFrustumView, _p_p_iFrustumViewTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAnimTimeUpdateHandler, _p_p_iAnimTimeUpdateHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventHandler, _p_p_iEventHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csImageBase, _p_p_csImageBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p__csPyEventHandler, _p_p__csPyEventHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortal, _p_p_iPortalTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSequenceParameters, _p_p_iEngineSequenceParametersTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iView, _p_p_iViewTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControlType, _p_p_iGenMeshAnimationControlTypeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iKeyComposer, _p_p_iKeyComposerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTiSceneNode_p_t, _p_p_iArrayReadOnlyTiSceneNode_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialList, _p_p_iMaterialListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorVelocityField, _p_p_iParticleBuiltinEffectorVelocityFieldTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightingProcessInfo, _p_p_iLightingProcessInfoTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iJoint, _p_p_iJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteSocket, _p_p_iSpriteSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterBase, _p_p_iParticleBuiltinEmitterBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterCone, _p_p_iParticleBuiltinEmitterConeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRenderer, _p_p_iSndSysRendererTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iComponent, _p_p_iComponentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLight, _p_p_iLightTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshSkeletonControlState, _p_p_iGenMeshSkeletonControlStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSource, _p_p_iSndSysSourceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorForce, _p_p_iParticleBuiltinEffectorForceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareDriver, _p_p_iSndSysSoftwareDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorFactory, _p_p_iParticleBuiltinEffectorFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterFactory, _p_p_iParticleBuiltinEmitterFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystemFactory, _p_p_iParticleSystemFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectFactory, _p_p_iMeshObjectFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonFactory, _p_p_iSkeletonFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonSocketFactory, _p_p_iSkeletonSocketFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneFactory, _p_p_iSkeletonBoneFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControlFactory, _p_p_iGenMeshAnimationControlFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFactory, _p_p_iFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMouseDriver, _p_p_iMouseDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iJoystickDriver, _p_p_iJoystickDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysLoader, _p_p_iSndSysLoaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoader, _p_p_iLoaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFrustumViewUserdata, _p_p_iFrustumViewUserdataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShader, _p_p_iShaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureList, _p_p_iTextureListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iNativeWindow, _p_p_iNativeWindowTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystemBase, _p_p_iParticleSystemBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteFrame, _p_p_iSpriteFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFontDeleteNotify, _p_p_iFontDeleteNotifyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingState, _p_p_iThingStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVariableAccessor, _p_p_iShaderVariableAccessorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerraSampler, _p_p_iTerraSamplerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEvent, _p_p_iEventTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBone, _p_p_iSkeletonBoneTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSceneNode, _p_p_iSceneNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationKeyFrame, _p_p_iSkeletonAnimationKeyFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorLinColor, _p_p_iParticleBuiltinEffectorLinColorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVarStack, _p_p_iShaderVarStackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshSubMesh, _p_p_iGeneralMeshSubMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iImage, _p_p_iImageTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCollider, _p_p_iColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsSystemCollider, _p_p_iDynamicsSystemColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEUniversalJoint, _p_p_iODEUniversalJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPolygonHandle, _p_p_iPolygonHandleTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectModel, _p_p_iObjectModelTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneRagdollInfo, _p_p_iSkeletonBoneRagdollInfoTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMissingLoaderData, _p_p_iMissingLoaderDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRegion, _p_p_iRegionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStringSet, _p_p_iStringSetTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iColoredVertices, _p_p_iColoredVerticesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCacheManager, _p_p_iCacheManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysManager, _p_p_iSndSysManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDecalManager, _p_p_iDecalManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPluginManager, _p_p_iPluginManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigManager, _p_p_iConfigManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iNativeWindowManager, _p_p_iNativeWindowManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderManager, _p_p_iShaderManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureManager, _p_p_iTextureManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSequenceManager, _p_p_iEngineSequenceManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScript, _p_p_iScriptTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSaver, _p_p_iSaverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysData, _p_p_iSndSysDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventCord, _p_p_iEventCordTo_p_p_iBase, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iCollider[] = {  {&_swigt__p_p_iCollider, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iLight[] = {  {&_swigt__p_p_iLight, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMaterialWrapper[] = {  {&_swigt__p_p_iMaterialWrapper, 0, 0, 0},{0, 0, 0, 0}};
@@ -249914,7 +238468,6 @@ static swig_cast_info _swigc__p_p_iPortal[] = {  {&_swigt__p_p_iPortal, 0, 0, 0}
 static swig_cast_info _swigc__p_p_iRenderBuffer[] = {  {&_swigt__p_p_iRenderBuffer, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSceneNode[] = {  {&_swigt__p_p_iSceneNode, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSector[] = {  {&_swigt__p_p_iSector, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iString[] = {  {&_swigt__p_p_iString, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTextureHandle[] = {  {&_swigt__p_p_iTextureHandle, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTextureWrapper[] = {  {&_swigt__p_p_iTextureWrapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_int[] = {  {&_swigt__p_p_int, 0, 0, 0},{0, 0, 0, 0}};
@@ -249965,7 +238518,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p__csMouseCursorID,
   _swigc__p__csMouseEventType,
   _swigc__p__csPyEventHandler,
-  _swigc__p_awsConnectionNode,
   _swigc__p_basetype,
   _swigc__p_bool,
   _swigc__p_char,
@@ -250104,7 +238656,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_csRect,
   _swigc__p_csRectRegion,
   _swigc__p_csRefArrayTcsShaderVariable_t,
-  _swigc__p_csRefArrayTiAwsKey_t,
   _swigc__p_csRefArrayTiObject_t,
   _swigc__p_csRefArrayTiSceneNode_t,
   _swigc__p_csRefArrayTiShader_t,
@@ -250198,27 +238749,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t,
   _swigc__p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_t,
   _swigc__p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t,
-  _swigc__p_f_p_iBase__p_iAws,
-  _swigc__p_f_p_iBase__p_iAwsComponent,
-  _swigc__p_f_p_iBase__p_iAwsComponentFactory,
-  _swigc__p_f_p_iBase__p_iAwsComponentNode,
-  _swigc__p_f_p_iBase__p_iAwsConnectionKey,
-  _swigc__p_f_p_iBase__p_iAwsConnectionNodeFactory,
-  _swigc__p_f_p_iBase__p_iAwsFloatKey,
-  _swigc__p_f_p_iBase__p_iAwsIntKey,
-  _swigc__p_f_p_iBase__p_iAwsKey,
-  _swigc__p_f_p_iBase__p_iAwsKeyContainer,
-  _swigc__p_f_p_iBase__p_iAwsKeyFactory,
-  _swigc__p_f_p_iBase__p_iAwsLayoutManager,
-  _swigc__p_f_p_iBase__p_iAwsPointKey,
-  _swigc__p_f_p_iBase__p_iAwsPrefManager,
-  _swigc__p_f_p_iBase__p_iAwsRGBKey,
-  _swigc__p_f_p_iBase__p_iAwsRectKey,
-  _swigc__p_f_p_iBase__p_iAwsSink,
-  _swigc__p_f_p_iBase__p_iAwsSinkManager,
-  _swigc__p_f_p_iBase__p_iAwsSlot,
-  _swigc__p_f_p_iBase__p_iAwsSource,
-  _swigc__p_f_p_iBase__p_iAwsStringKey,
   _swigc__p_f_p_iBase__p_iBase,
   _swigc__p_f_p_iBase__p_iBinaryLoaderPlugin,
   _swigc__p_f_p_iBase__p_iBodyGroup,
@@ -250471,8 +239001,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t,
   _swigc__p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t,
   _swigc__p_f_p_iMeshWrapper_p_iFrustumView_bool__void,
-  _swigc__p_f_unsigned_long_int_p_iAwsSource__void,
-  _swigc__p_f_unsigned_long_p_void_p_iAwsSource__void,
   _swigc__p_float,
   _swigc__p_iAnimTimeUpdateHandler,
   _swigc__p_iArrayChangeAllTcsShaderVariable_p_t,
@@ -250482,30 +239010,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_iArrayReadOnlyTcsShaderVariable_p_t,
   _swigc__p_iArrayReadOnlyTcsSprite2DVertex_t,
   _swigc__p_iArrayReadOnlyTiSceneNode_p_t,
-  _swigc__p_iAws,
-  _swigc__p_iAwsCanvas,
-  _swigc__p_iAwsComponent,
-  _swigc__p_iAwsComponentFactory,
-  _swigc__p_iAwsComponentNode,
-  _swigc__p_iAwsConnectionKey,
-  _swigc__p_iAwsConnectionNodeFactory,
-  _swigc__p_iAwsFloatKey,
-  _swigc__p_iAwsIntKey,
-  _swigc__p_iAwsKey,
-  _swigc__p_iAwsKeyContainer,
-  _swigc__p_iAwsKeyFactory,
-  _swigc__p_iAwsLayoutManager,
-  _swigc__p_iAwsParmList,
-  _swigc__p_iAwsPointKey,
-  _swigc__p_iAwsPrefManager,
-  _swigc__p_iAwsRGBKey,
-  _swigc__p_iAwsRGBKey__RGB,
-  _swigc__p_iAwsRectKey,
-  _swigc__p_iAwsSink,
-  _swigc__p_iAwsSinkManager,
-  _swigc__p_iAwsSlot,
-  _swigc__p_iAwsSource,
-  _swigc__p_iAwsStringKey,
   _swigc__p_iBase,
   _swigc__p_iBaseHalo,
   _swigc__p_iBinaryLoaderPlugin,
@@ -250777,7 +239281,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_iVisibilityObjectIterator,
   _swigc__p_int,
   _swigc__p_int16_t,
-  _swigc__p_int32_t,
   _swigc__p_int64_t,
   _swigc__p_int8_t,
   _swigc__p_int_least64_t,
@@ -250809,27 +239312,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_p_iArrayReadOnlyTcsShaderVariable_p_t,
   _swigc__p_p_iArrayReadOnlyTcsSprite2DVertex_t,
   _swigc__p_p_iArrayReadOnlyTiSceneNode_p_t,
-  _swigc__p_p_iAws,
-  _swigc__p_p_iAwsComponent,
-  _swigc__p_p_iAwsComponentFactory,
-  _swigc__p_p_iAwsComponentNode,
-  _swigc__p_p_iAwsConnectionKey,
-  _swigc__p_p_iAwsConnectionNodeFactory,
-  _swigc__p_p_iAwsFloatKey,
-  _swigc__p_p_iAwsIntKey,
-  _swigc__p_p_iAwsKey,
-  _swigc__p_p_iAwsKeyContainer,
-  _swigc__p_p_iAwsKeyFactory,
-  _swigc__p_p_iAwsLayoutManager,
-  _swigc__p_p_iAwsPointKey,
-  _swigc__p_p_iAwsPrefManager,
-  _swigc__p_p_iAwsRGBKey,
-  _swigc__p_p_iAwsRectKey,
-  _swigc__p_p_iAwsSink,
-  _swigc__p_p_iAwsSinkManager,
-  _swigc__p_p_iAwsSlot,
-  _swigc__p_p_iAwsSource,
-  _swigc__p_p_iAwsStringKey,
   _swigc__p_p_iBase,
   _swigc__p_p_iBinaryLoaderPlugin,
   _swigc__p_p_iBodyGroup,
@@ -251708,11 +240190,6 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "csShaderVariable_TRANSFORM",SWIG_From_int(static_cast< int >(csShaderVariable::TRANSFORM)));
   SWIG_Python_SetConstant(d, "csShaderVariable_ARRAY",SWIG_From_int(static_cast< int >(csShaderVariable::ARRAY)));
   SWIG_Python_SetConstant(d, "csShaderVariable_COLOR",SWIG_From_int(static_cast< int >(csShaderVariable::COLOR)));
-  SWIG_addvarlink(SWIG_globals(),(char*)"aws_debug",aws_debug_get, aws_debug_set);
-  SWIG_addvarlink(SWIG_globals(),(char*)"AWSF_AlwaysEraseWindows",AWSF_AlwaysEraseWindows_get, AWSF_AlwaysEraseWindows_set);
-  SWIG_addvarlink(SWIG_globals(),(char*)"AWSF_AlwaysRedrawWindows",AWSF_AlwaysRedrawWindows_get, AWSF_AlwaysRedrawWindows_set);
-  SWIG_addvarlink(SWIG_globals(),(char*)"AWSF_RaiseOnMouseOver",AWSF_RaiseOnMouseOver_get, AWSF_RaiseOnMouseOver_set);
-  SWIG_addvarlink(SWIG_globals(),(char*)"AWSF_KeyboardControl",AWSF_KeyboardControl_get, AWSF_KeyboardControl_set);
   SWIG_Python_SetConstant(d, "MAX_OUTPUT_VERTICES",SWIG_From_int(static_cast< int >(64)));
   SWIG_Python_SetConstant(d, "CS_CLIP_OUTSIDE",SWIG_From_int(static_cast< int >(CS_CLIP_OUTSIDE)));
   SWIG_Python_SetConstant(d, "CS_CLIP_CLIPPED",SWIG_From_int(static_cast< int >(CS_CLIP_CLIPPED)));
