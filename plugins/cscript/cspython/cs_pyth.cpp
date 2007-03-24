@@ -161903,6 +161903,50 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iDocumentNodeIterator_GetNextPosition(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iDocumentNodeIterator *arg1 = (iDocumentNodeIterator *) 0 ;
+  size_t result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iDocumentNodeIterator_GetNextPosition",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iDocumentNodeIterator, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocumentNodeIterator_GetNextPosition" "', argument " "1"" of type '" "iDocumentNodeIterator *""'"); 
+  }
+  arg1 = reinterpret_cast< iDocumentNodeIterator * >(argp1);
+  result = (arg1)->GetNextPosition();
+  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iDocumentNodeIterator_GetEndPosition(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iDocumentNodeIterator *arg1 = (iDocumentNodeIterator *) 0 ;
+  size_t result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iDocumentNodeIterator_GetEndPosition",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iDocumentNodeIterator, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocumentNodeIterator_GetEndPosition" "', argument " "1"" of type '" "iDocumentNodeIterator *""'"); 
+  }
+  arg1 = reinterpret_cast< iDocumentNodeIterator * >(argp1);
+  result = (arg1)->GetEndPosition();
+  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_delete_iDocumentNodeIterator(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iDocumentNodeIterator *arg1 = (iDocumentNodeIterator *) 0 ;
@@ -230907,6 +230951,8 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iDocumentAttribute_swigregister", iDocumentAttribute_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iDocumentNodeIterator_HasNext", _wrap_iDocumentNodeIterator_HasNext, METH_VARARGS, NULL},
 	 { (char *)"iDocumentNodeIterator_Next", _wrap_iDocumentNodeIterator_Next, METH_VARARGS, NULL},
+	 { (char *)"iDocumentNodeIterator_GetNextPosition", _wrap_iDocumentNodeIterator_GetNextPosition, METH_VARARGS, NULL},
+	 { (char *)"iDocumentNodeIterator_GetEndPosition", _wrap_iDocumentNodeIterator_GetEndPosition, METH_VARARGS, NULL},
 	 { (char *)"delete_iDocumentNodeIterator", _wrap_delete_iDocumentNodeIterator, METH_VARARGS, NULL},
 	 { (char *)"iDocumentNodeIterator_scfGetVersion", _wrap_iDocumentNodeIterator_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iDocumentNodeIterator_swigregister", iDocumentNodeIterator_swigregister, METH_VARARGS, NULL},

@@ -212032,6 +212032,62 @@ XS(_wrap_iDocumentNodeIterator_Next) {
 }
 
 
+XS(_wrap_iDocumentNodeIterator_GetNextPosition) {
+  {
+    iDocumentNodeIterator *arg1 = (iDocumentNodeIterator *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iDocumentNodeIterator_GetNextPosition(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDocumentNodeIterator, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocumentNodeIterator_GetNextPosition" "', argument " "1"" of type '" "iDocumentNodeIterator *""'"); 
+    }
+    arg1 = reinterpret_cast< iDocumentNodeIterator * >(argp1);
+    result = (arg1)->GetNextPosition();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDocumentNodeIterator_GetEndPosition) {
+  {
+    iDocumentNodeIterator *arg1 = (iDocumentNodeIterator *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iDocumentNodeIterator_GetEndPosition(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDocumentNodeIterator, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocumentNodeIterator_GetEndPosition" "', argument " "1"" of type '" "iDocumentNodeIterator *""'"); 
+    }
+    arg1 = reinterpret_cast< iDocumentNodeIterator * >(argp1);
+    result = (arg1)->GetEndPosition();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iDocumentNodeIterator) {
   {
     iDocumentNodeIterator *arg1 = (iDocumentNodeIterator *) 0 ;
@@ -306746,6 +306802,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDocumentAttribute_scfGetVersion", _wrap_iDocumentAttribute_scfGetVersion},
 {"cspacec::iDocumentNodeIterator_HasNext", _wrap_iDocumentNodeIterator_HasNext},
 {"cspacec::iDocumentNodeIterator_Next", _wrap_iDocumentNodeIterator_Next},
+{"cspacec::iDocumentNodeIterator_GetNextPosition", _wrap_iDocumentNodeIterator_GetNextPosition},
+{"cspacec::iDocumentNodeIterator_GetEndPosition", _wrap_iDocumentNodeIterator_GetEndPosition},
 {"cspacec::delete_iDocumentNodeIterator", _wrap_delete_iDocumentNodeIterator},
 {"cspacec::iDocumentNodeIterator_scfGetVersion", _wrap_iDocumentNodeIterator_scfGetVersion},
 {"cspacec::iDocumentNode_GetType", _wrap_iDocumentNode_GetType},
