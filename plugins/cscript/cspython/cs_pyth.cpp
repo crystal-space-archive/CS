@@ -103729,6 +103729,59 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iSkeletonFactory_GetAnimationsCount(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
+  size_t result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iSkeletonFactory_GetAnimationsCount",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonFactory, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFactory_GetAnimationsCount" "', argument " "1"" of type '" "iSkeletonFactory *""'"); 
+  }
+  arg1 = reinterpret_cast< iSkeletonFactory * >(argp1);
+  result = (arg1)->GetAnimationsCount();
+  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSkeletonFactory_GetAnimation(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
+  size_t arg2 ;
+  iSkeletonAnimation *result = 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  size_t val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeletonFactory_GetAnimation",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonFactory, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFactory_GetAnimation" "', argument " "1"" of type '" "iSkeletonFactory *""'"); 
+  }
+  arg1 = reinterpret_cast< iSkeletonFactory * >(argp1);
+  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonFactory_GetAnimation" "', argument " "2"" of type '" "size_t""'");
+  } 
+  arg2 = static_cast< size_t >(val2);
+  result = (iSkeletonAnimation *)(arg1)->GetAnimation(arg2);
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iSkeletonFactory_FindScript(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
@@ -229559,6 +229612,8 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSkeletonFactory_CreateAnimation", _wrap_iSkeletonFactory_CreateAnimation, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_CreateScript", _wrap_iSkeletonFactory_CreateScript, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_FindAnimation", _wrap_iSkeletonFactory_FindAnimation, METH_VARARGS, NULL},
+	 { (char *)"iSkeletonFactory_GetAnimationsCount", _wrap_iSkeletonFactory_GetAnimationsCount, METH_VARARGS, NULL},
+	 { (char *)"iSkeletonFactory_GetAnimation", _wrap_iSkeletonFactory_GetAnimation, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_FindScript", _wrap_iSkeletonFactory_FindScript, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_FindBone", _wrap_iSkeletonFactory_FindBone, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_FindBoneIndex", _wrap_iSkeletonFactory_FindBoneIndex, METH_VARARGS, NULL},

@@ -136755,6 +136755,72 @@ XS(_wrap_iSkeletonFactory_FindAnimation) {
 }
 
 
+XS(_wrap_iSkeletonFactory_GetAnimationsCount) {
+  {
+    iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSkeletonFactory_GetAnimationsCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFactory_GetAnimationsCount" "', argument " "1"" of type '" "iSkeletonFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonFactory * >(argp1);
+    result = (arg1)->GetAnimationsCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonFactory_GetAnimation) {
+  {
+    iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
+    size_t arg2 ;
+    iSkeletonAnimation *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSkeletonFactory_GetAnimation(self,idx);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFactory_GetAnimation" "', argument " "1"" of type '" "iSkeletonFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonFactory * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonFactory_GetAnimation" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (iSkeletonAnimation *)(arg1)->GetAnimation(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSkeletonFactory_FindScript) {
   {
     iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
@@ -305531,6 +305597,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonFactory_CreateAnimation", _wrap_iSkeletonFactory_CreateAnimation},
 {"cspacec::iSkeletonFactory_CreateScript", _wrap_iSkeletonFactory_CreateScript},
 {"cspacec::iSkeletonFactory_FindAnimation", _wrap_iSkeletonFactory_FindAnimation},
+{"cspacec::iSkeletonFactory_GetAnimationsCount", _wrap_iSkeletonFactory_GetAnimationsCount},
+{"cspacec::iSkeletonFactory_GetAnimation", _wrap_iSkeletonFactory_GetAnimation},
 {"cspacec::iSkeletonFactory_FindScript", _wrap_iSkeletonFactory_FindScript},
 {"cspacec::iSkeletonFactory_FindBone", _wrap_iSkeletonFactory_FindBone},
 {"cspacec::iSkeletonFactory_FindBoneIndex", _wrap_iSkeletonFactory_FindBoneIndex},
