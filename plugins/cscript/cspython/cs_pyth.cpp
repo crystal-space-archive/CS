@@ -200237,6 +200237,58 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iODEDynamicSystemState_EnableOldInertia(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iODEDynamicSystemState *arg1 = (iODEDynamicSystemState *) 0 ;
+  bool arg2 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  bool val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iODEDynamicSystemState_EnableOldInertia",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEDynamicSystemState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEDynamicSystemState_EnableOldInertia" "', argument " "1"" of type '" "iODEDynamicSystemState *""'"); 
+  }
+  arg1 = reinterpret_cast< iODEDynamicSystemState * >(argp1);
+  ecode2 = SWIG_AsVal_bool(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEDynamicSystemState_EnableOldInertia" "', argument " "2"" of type '" "bool""'");
+  } 
+  arg2 = static_cast< bool >(val2);
+  (arg1)->EnableOldInertia(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iODEDynamicSystemState_IsOldInertiaEnabled(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iODEDynamicSystemState *arg1 = (iODEDynamicSystemState *) 0 ;
+  bool result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iODEDynamicSystemState_IsOldInertiaEnabled",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iODEDynamicSystemState, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEDynamicSystemState_IsOldInertiaEnabled" "', argument " "1"" of type '" "iODEDynamicSystemState const *""'"); 
+  }
+  arg1 = reinterpret_cast< iODEDynamicSystemState * >(argp1);
+  result = (bool)((iODEDynamicSystemState const *)arg1)->IsOldInertiaEnabled();
+  resultobj = SWIG_From_bool(static_cast< bool >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_delete_iODEDynamicSystemState(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iODEDynamicSystemState *arg1 = (iODEDynamicSystemState *) 0 ;
@@ -232058,6 +232110,8 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iODEDynamicSystemState_GetContactMaxCorrectingVel", _wrap_iODEDynamicSystemState_GetContactMaxCorrectingVel, METH_VARARGS, NULL},
 	 { (char *)"iODEDynamicSystemState_SetContactSurfaceLayer", _wrap_iODEDynamicSystemState_SetContactSurfaceLayer, METH_VARARGS, NULL},
 	 { (char *)"iODEDynamicSystemState_GetContactSurfaceLayer", _wrap_iODEDynamicSystemState_GetContactSurfaceLayer, METH_VARARGS, NULL},
+	 { (char *)"iODEDynamicSystemState_EnableOldInertia", _wrap_iODEDynamicSystemState_EnableOldInertia, METH_VARARGS, NULL},
+	 { (char *)"iODEDynamicSystemState_IsOldInertiaEnabled", _wrap_iODEDynamicSystemState_IsOldInertiaEnabled, METH_VARARGS, NULL},
 	 { (char *)"delete_iODEDynamicSystemState", _wrap_delete_iODEDynamicSystemState, METH_VARARGS, NULL},
 	 { (char *)"iODEDynamicSystemState_scfGetVersion", _wrap_iODEDynamicSystemState_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iODEDynamicSystemState_swigregister", iODEDynamicSystemState_swigregister, METH_VARARGS, NULL},

@@ -261441,6 +261441,71 @@ XS(_wrap_iODEDynamicSystemState_GetContactSurfaceLayer) {
 }
 
 
+XS(_wrap_iODEDynamicSystemState_EnableOldInertia) {
+  {
+    iODEDynamicSystemState *arg1 = (iODEDynamicSystemState *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iODEDynamicSystemState_EnableOldInertia(self,enable);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEDynamicSystemState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEDynamicSystemState_EnableOldInertia" "', argument " "1"" of type '" "iODEDynamicSystemState *""'"); 
+    }
+    arg1 = reinterpret_cast< iODEDynamicSystemState * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iODEDynamicSystemState_EnableOldInertia" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->EnableOldInertia(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iODEDynamicSystemState_IsOldInertiaEnabled) {
+  {
+    iODEDynamicSystemState *arg1 = (iODEDynamicSystemState *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iODEDynamicSystemState_IsOldInertiaEnabled(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iODEDynamicSystemState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iODEDynamicSystemState_IsOldInertiaEnabled" "', argument " "1"" of type '" "iODEDynamicSystemState const *""'"); 
+    }
+    arg1 = reinterpret_cast< iODEDynamicSystemState * >(argp1);
+    result = (bool)((iODEDynamicSystemState const *)arg1)->IsOldInertiaEnabled();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iODEDynamicSystemState) {
   {
     iODEDynamicSystemState *arg1 = (iODEDynamicSystemState *) 0 ;
@@ -307872,6 +307937,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEDynamicSystemState_GetContactMaxCorrectingVel", _wrap_iODEDynamicSystemState_GetContactMaxCorrectingVel},
 {"cspacec::iODEDynamicSystemState_SetContactSurfaceLayer", _wrap_iODEDynamicSystemState_SetContactSurfaceLayer},
 {"cspacec::iODEDynamicSystemState_GetContactSurfaceLayer", _wrap_iODEDynamicSystemState_GetContactSurfaceLayer},
+{"cspacec::iODEDynamicSystemState_EnableOldInertia", _wrap_iODEDynamicSystemState_EnableOldInertia},
+{"cspacec::iODEDynamicSystemState_IsOldInertiaEnabled", _wrap_iODEDynamicSystemState_IsOldInertiaEnabled},
 {"cspacec::delete_iODEDynamicSystemState", _wrap_delete_iODEDynamicSystemState},
 {"cspacec::iODEDynamicSystemState_scfGetVersion", _wrap_iODEDynamicSystemState_scfGetVersion},
 {"cspacec::iODEJointState_GetType", _wrap_iODEJointState_GetType},
