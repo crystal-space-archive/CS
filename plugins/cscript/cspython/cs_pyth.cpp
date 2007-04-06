@@ -24750,6 +24750,40 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_csSphere_TestIntersect(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csSphere *arg1 = (csSphere *) 0 ;
+  csSphere *arg2 = 0 ;
+  bool result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:csSphere_TestIntersect",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csSphere, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSphere_TestIntersect" "', argument " "1"" of type '" "csSphere const *""'"); 
+  }
+  arg1 = reinterpret_cast< csSphere * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csSphere,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSphere_TestIntersect" "', argument " "2"" of type '" "csSphere const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSphere_TestIntersect" "', argument " "2"" of type '" "csSphere const &""'"); 
+  }
+  arg2 = reinterpret_cast< csSphere * >(argp2);
+  result = (bool)((csSphere const *)arg1)->TestIntersect((csSphere const &)*arg2);
+  resultobj = SWIG_From_bool(static_cast< bool >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_csSphere___imul__(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csSphere *arg1 = (csSphere *) 0 ;
@@ -58747,6 +58781,67 @@ SWIGINTERN PyObject *_wrap_iObjectModel_SetTriangleData(PyObject *SWIGUNUSEDPARM
   }
   arg3 = reinterpret_cast< iTriangleMesh * >(argp3);
   (arg1)->SetTriangleData(arg2,arg3);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iObjectModel_IsTriangleDataSet(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iObjectModel *arg1 = (iObjectModel *) 0 ;
+  csStringID arg2 ;
+  bool result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  unsigned long val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iObjectModel_IsTriangleDataSet",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iObjectModel, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObjectModel_IsTriangleDataSet" "', argument " "1"" of type '" "iObjectModel *""'"); 
+  }
+  arg1 = reinterpret_cast< iObjectModel * >(argp1);
+  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iObjectModel_IsTriangleDataSet" "', argument " "2"" of type '" "csStringID""'");
+  } 
+  arg2 = static_cast< csStringID >(val2);
+  result = (bool)(arg1)->IsTriangleDataSet(arg2);
+  resultobj = SWIG_From_bool(static_cast< bool >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iObjectModel_ResetTriangleData(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iObjectModel *arg1 = (iObjectModel *) 0 ;
+  csStringID arg2 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  unsigned long val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iObjectModel_ResetTriangleData",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iObjectModel, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObjectModel_ResetTriangleData" "', argument " "1"" of type '" "iObjectModel *""'"); 
+  }
+  arg1 = reinterpret_cast< iObjectModel * >(argp1);
+  ecode2 = SWIG_AsVal_unsigned_SS_long(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iObjectModel_ResetTriangleData" "', argument " "2"" of type '" "csStringID""'");
+  } 
+  arg2 = static_cast< csStringID >(val2);
+  (arg1)->ResetTriangleData(arg2);
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -227770,6 +227865,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csSphere_SetRadius", _wrap_csSphere_SetRadius, METH_VARARGS, NULL},
 	 { (char *)"csSphere_Union", _wrap_csSphere_Union, METH_VARARGS, NULL},
 	 { (char *)"csSphere___iadd__", _wrap_csSphere___iadd__, METH_VARARGS, NULL},
+	 { (char *)"csSphere_TestIntersect", _wrap_csSphere_TestIntersect, METH_VARARGS, NULL},
 	 { (char *)"csSphere___imul__", _wrap_csSphere___imul__, METH_VARARGS, NULL},
 	 { (char *)"csSphere___div__", _wrap_csSphere___div__, METH_VARARGS, NULL},
 	 { (char *)"delete_csSphere", _wrap_delete_csSphere, METH_VARARGS, NULL},
@@ -228465,6 +228561,8 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iObjectModel_GetShapeNumber", _wrap_iObjectModel_GetShapeNumber, METH_VARARGS, NULL},
 	 { (char *)"iObjectModel_GetTriangleData", _wrap_iObjectModel_GetTriangleData, METH_VARARGS, NULL},
 	 { (char *)"iObjectModel_SetTriangleData", _wrap_iObjectModel_SetTriangleData, METH_VARARGS, NULL},
+	 { (char *)"iObjectModel_IsTriangleDataSet", _wrap_iObjectModel_IsTriangleDataSet, METH_VARARGS, NULL},
+	 { (char *)"iObjectModel_ResetTriangleData", _wrap_iObjectModel_ResetTriangleData, METH_VARARGS, NULL},
 	 { (char *)"iObjectModel_GetPolygonMeshBase", _wrap_iObjectModel_GetPolygonMeshBase, METH_VARARGS, NULL},
 	 { (char *)"iObjectModel_GetPolygonMeshColldet", _wrap_iObjectModel_GetPolygonMeshColldet, METH_VARARGS, NULL},
 	 { (char *)"iObjectModel_GetTerraFormerColldet", _wrap_iObjectModel_GetTerraFormerColldet, METH_VARARGS, NULL},

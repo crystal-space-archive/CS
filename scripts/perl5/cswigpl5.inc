@@ -34545,6 +34545,47 @@ XS(_wrap_csSphere___add_ass__) {
 }
 
 
+XS(_wrap_csSphere_TestIntersect) {
+  {
+    csSphere *arg1 = (csSphere *) 0 ;
+    csSphere *arg2 = 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csSphere_TestIntersect(self,sphere);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csSphere, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSphere_TestIntersect" "', argument " "1"" of type '" "csSphere const *""'"); 
+    }
+    arg1 = reinterpret_cast< csSphere * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csSphere,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSphere_TestIntersect" "', argument " "2"" of type '" "csSphere const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSphere_TestIntersect" "', argument " "2"" of type '" "csSphere const &""'"); 
+    }
+    arg2 = reinterpret_cast< csSphere * >(argp2);
+    result = (bool)((csSphere const *)arg1)->TestIntersect((csSphere const &)*arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csSphere___mult_ass__) {
   {
     csSphere *arg1 = (csSphere *) 0 ;
@@ -83071,6 +83112,81 @@ XS(_wrap_iObjectModel_SetTriangleData) {
     XSRETURN(argvi);
   fail:
     
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iObjectModel_IsTriangleDataSet) {
+  {
+    iObjectModel *arg1 = (iObjectModel *) 0 ;
+    csStringID arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iObjectModel_IsTriangleDataSet(self,id);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectModel, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObjectModel_IsTriangleDataSet" "', argument " "1"" of type '" "iObjectModel *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectModel * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iObjectModel_IsTriangleDataSet" "', argument " "2"" of type '" "csStringID""'");
+    } 
+    arg2 = static_cast< csStringID >(val2);
+    result = (bool)(arg1)->IsTriangleDataSet(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iObjectModel_ResetTriangleData) {
+  {
+    iObjectModel *arg1 = (iObjectModel *) 0 ;
+    csStringID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iObjectModel_ResetTriangleData(self,id);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectModel, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObjectModel_ResetTriangleData" "', argument " "1"" of type '" "iObjectModel *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectModel * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iObjectModel_ResetTriangleData" "', argument " "2"" of type '" "csStringID""'");
+    } 
+    arg2 = static_cast< csStringID >(val2);
+    (arg1)->ResetTriangleData(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
     
     
     SWIG_croak_null();
@@ -303981,6 +304097,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csSphere_SetRadius", _wrap_csSphere_SetRadius},
 {"cspacec::csSphere_Union", _wrap_csSphere_Union},
 {"cspacec::csSphere___add_ass__", _wrap_csSphere___add_ass__},
+{"cspacec::csSphere_TestIntersect", _wrap_csSphere_TestIntersect},
 {"cspacec::csSphere___mult_ass__", _wrap_csSphere___mult_ass__},
 {"cspacec::csSphere___div__", _wrap_csSphere___div__},
 {"cspacec::delete_csSphere", _wrap_delete_csSphere},
@@ -304633,6 +304750,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iObjectModel_GetShapeNumber", _wrap_iObjectModel_GetShapeNumber},
 {"cspacec::iObjectModel_GetTriangleData", _wrap_iObjectModel_GetTriangleData},
 {"cspacec::iObjectModel_SetTriangleData", _wrap_iObjectModel_SetTriangleData},
+{"cspacec::iObjectModel_IsTriangleDataSet", _wrap_iObjectModel_IsTriangleDataSet},
+{"cspacec::iObjectModel_ResetTriangleData", _wrap_iObjectModel_ResetTriangleData},
 {"cspacec::iObjectModel_GetPolygonMeshBase", _wrap_iObjectModel_GetPolygonMeshBase},
 {"cspacec::iObjectModel_GetPolygonMeshColldet", _wrap_iObjectModel_GetPolygonMeshColldet},
 {"cspacec::iObjectModel_GetTerraFormerColldet", _wrap_iObjectModel_GetTerraFormerColldet},
