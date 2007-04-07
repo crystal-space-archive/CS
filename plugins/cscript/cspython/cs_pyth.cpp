@@ -190589,6 +190589,28 @@ SWIGINTERN PyObject *iCollider_swigregister(PyObject *SWIGUNUSEDPARM(self), PyOb
   return SWIG_Py_Void();
 }
 
+SWIGINTERN PyObject *_wrap_iCollideSystem_GetTriangleDataID(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iCollideSystem *arg1 = (iCollideSystem *) 0 ;
+  csStringID result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iCollideSystem_GetTriangleDataID",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iCollideSystem_GetTriangleDataID" "', argument " "1"" of type '" "iCollideSystem *""'"); 
+  }
+  arg1 = reinterpret_cast< iCollideSystem * >(argp1);
+  result = (csStringID)(arg1)->GetTriangleDataID();
+  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iCollideSystem_CreateCollider__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iCollideSystem *arg1 = (iCollideSystem *) 0 ;
@@ -190629,6 +190651,43 @@ fail:
 SWIGINTERN PyObject *_wrap_iCollideSystem_CreateCollider__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iCollideSystem *arg1 = (iCollideSystem *) 0 ;
+  iTriangleMesh *arg2 = (iTriangleMesh *) 0 ;
+  SwigValueWrapper<csPtr<iCollider > > result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iCollideSystem_CreateCollider",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iCollideSystem_CreateCollider" "', argument " "1"" of type '" "iCollideSystem *""'"); 
+  }
+  arg1 = reinterpret_cast< iCollideSystem * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iCollideSystem_CreateCollider" "', argument " "2"" of type '" "iTriangleMesh *""'"); 
+  }
+  arg2 = reinterpret_cast< iTriangleMesh * >(argp2);
+  result = (arg1)->CreateCollider(arg2);
+  {
+    /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+    csRef<iCollider> ref((csPtr<iCollider>&)result); /* explicit cast */
+    resultobj = _csRef_to_Python(csRef<iBase>(
+        (iCollider *)ref), (void *)(iCollider *)ref, "iCollider" " *");
+    /*@SWIG@*/
+  }
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iCollideSystem_CreateCollider__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iCollideSystem *arg1 = (iCollideSystem *) 0 ;
   iTerraFormer *arg2 = (iTerraFormer *) 0 ;
   SwigValueWrapper<csPtr<iCollider > > result;
   void *argp1 = 0 ;
@@ -190663,7 +190722,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iCollideSystem_CreateCollider__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iCollideSystem_CreateCollider__SWIG_3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iCollideSystem *arg1 = (iCollideSystem *) 0 ;
   iTerrainSystem *arg2 = (iTerrainSystem *) 0 ;
@@ -190731,7 +190790,7 @@ SWIGINTERN PyObject *_wrap_iCollideSystem_CreateCollider(PyObject *self, PyObjec
     _v = SWIG_CheckState(res);
     if (_v) {
       void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iTerraFormer, 0);
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iTriangleMesh, 0);
       _v = SWIG_CheckState(res);
       if (_v) {
         return _wrap_iCollideSystem_CreateCollider__SWIG_1(self, args);
@@ -190745,10 +190804,24 @@ SWIGINTERN PyObject *_wrap_iCollideSystem_CreateCollider(PyObject *self, PyObjec
     _v = SWIG_CheckState(res);
     if (_v) {
       void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iTerrainSystem, 0);
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iTerraFormer, 0);
       _v = SWIG_CheckState(res);
       if (_v) {
         return _wrap_iCollideSystem_CreateCollider__SWIG_2(self, args);
+      }
+    }
+  }
+  if (argc == 2) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iCollideSystem, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iTerrainSystem, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        return _wrap_iCollideSystem_CreateCollider__SWIG_3(self, args);
       }
     }
   }
@@ -213916,6 +213989,89 @@ fail:
 
 SWIGINTERN PyObject *_wrap_new_csColliderWrapper__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
+  csObject *arg1 = 0 ;
+  iCollideSystem *arg2 = (iCollideSystem *) 0 ;
+  iTriangleMesh *arg3 = (iTriangleMesh *) 0 ;
+  csColliderWrapper *result = 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOO:new_csColliderWrapper",&obj0,&obj1,&obj2)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1, SWIGTYPE_p_csObject,  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "csObject &""'"); 
+  }
+  if (!argp1) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "csObject &""'"); 
+  }
+  arg1 = reinterpret_cast< csObject * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
+  }
+  arg2 = reinterpret_cast< iCollideSystem * >(argp2);
+  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iTriangleMesh *""'"); 
+  }
+  arg3 = reinterpret_cast< iTriangleMesh * >(argp3);
+  result = (csColliderWrapper *)new csColliderWrapper(*arg1,arg2,arg3);
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_POINTER_NEW |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_new_csColliderWrapper__SWIG_3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iObject *arg1 = (iObject *) 0 ;
+  iCollideSystem *arg2 = (iCollideSystem *) 0 ;
+  iTriangleMesh *arg3 = (iTriangleMesh *) 0 ;
+  csColliderWrapper *result = 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOO:new_csColliderWrapper",&obj0,&obj1,&obj2)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iObject, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "iObject *""'"); 
+  }
+  arg1 = reinterpret_cast< iObject * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
+  }
+  arg2 = reinterpret_cast< iCollideSystem * >(argp2);
+  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iTriangleMesh *""'"); 
+  }
+  arg3 = reinterpret_cast< iTriangleMesh * >(argp3);
+  result = (csColliderWrapper *)new csColliderWrapper(arg1,arg2,arg3);
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_POINTER_NEW |  0 );
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_new_csColliderWrapper__SWIG_4(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
   iObject *arg1 = (iObject *) 0 ;
   iCollideSystem *arg2 = (iCollideSystem *) 0 ;
   iTerraFormer *arg3 = (iTerraFormer *) 0 ;
@@ -213954,7 +214110,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_new_csColliderWrapper__SWIG_3(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_new_csColliderWrapper__SWIG_5(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iObject *arg1 = (iObject *) 0 ;
   iCollideSystem *arg2 = (iCollideSystem *) 0 ;
@@ -213994,7 +214150,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_new_csColliderWrapper__SWIG_4(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_new_csColliderWrapper__SWIG_6(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iObject *arg1 = (iObject *) 0 ;
   iCollideSystem *arg2 = (iCollideSystem *) 0 ;
@@ -214066,6 +214222,25 @@ SWIGINTERN PyObject *_wrap_new_csColliderWrapper(PyObject *self, PyObject *args)
   if (argc == 3) {
     int _v;
     void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_csObject, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iCollideSystem, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iTriangleMesh, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          return _wrap_new_csColliderWrapper__SWIG_2(self, args);
+        }
+      }
+    }
+  }
+  if (argc == 3) {
+    int _v;
+    void *vptr = 0;
     int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iObject, 0);
     _v = SWIG_CheckState(res);
     if (_v) {
@@ -214093,26 +214268,7 @@ SWIGINTERN PyObject *_wrap_new_csColliderWrapper(PyObject *self, PyObject *args)
       _v = SWIG_CheckState(res);
       if (_v) {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iTerraFormer, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_new_csColliderWrapper__SWIG_2(self, args);
-        }
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iObject, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iCollideSystem, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iTerrainSystem, 0);
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iTriangleMesh, 0);
         _v = SWIG_CheckState(res);
         if (_v) {
           return _wrap_new_csColliderWrapper__SWIG_3(self, args);
@@ -214131,10 +214287,48 @@ SWIGINTERN PyObject *_wrap_new_csColliderWrapper(PyObject *self, PyObject *args)
       _v = SWIG_CheckState(res);
       if (_v) {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iCollider, 0);
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iTerraFormer, 0);
         _v = SWIG_CheckState(res);
         if (_v) {
           return _wrap_new_csColliderWrapper__SWIG_4(self, args);
+        }
+      }
+    }
+  }
+  if (argc == 3) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iObject, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iCollideSystem, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iTerrainSystem, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          return _wrap_new_csColliderWrapper__SWIG_5(self, args);
+        }
+      }
+    }
+  }
+  if (argc == 3) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iObject, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iCollideSystem, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_iCollider, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          return _wrap_new_csColliderWrapper__SWIG_6(self, args);
         }
       }
     }
@@ -214893,6 +215087,36 @@ fail:
 SWIGINTERN PyObject *_wrap_csColliderWrapper_UpdateCollider__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csColliderWrapper *arg1 = (csColliderWrapper *) 0 ;
+  iTriangleMesh *arg2 = (iTriangleMesh *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:csColliderWrapper_UpdateCollider",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csColliderWrapper, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csColliderWrapper_UpdateCollider" "', argument " "1"" of type '" "csColliderWrapper *""'"); 
+  }
+  arg1 = reinterpret_cast< csColliderWrapper * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csColliderWrapper_UpdateCollider" "', argument " "2"" of type '" "iTriangleMesh *""'"); 
+  }
+  arg2 = reinterpret_cast< iTriangleMesh * >(argp2);
+  (arg1)->UpdateCollider(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_csColliderWrapper_UpdateCollider__SWIG_2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csColliderWrapper *arg1 = (csColliderWrapper *) 0 ;
   iTerraFormer *arg2 = (iTerraFormer *) 0 ;
   void *argp1 = 0 ;
   int res1 = 0 ;
@@ -214951,10 +215175,24 @@ SWIGINTERN PyObject *_wrap_csColliderWrapper_UpdateCollider(PyObject *self, PyOb
     _v = SWIG_CheckState(res);
     if (_v) {
       void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iTerraFormer, 0);
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iTriangleMesh, 0);
       _v = SWIG_CheckState(res);
       if (_v) {
         return _wrap_csColliderWrapper_UpdateCollider__SWIG_1(self, args);
+      }
+    }
+  }
+  if (argc == 2) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_csColliderWrapper, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iTerraFormer, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        return _wrap_csColliderWrapper_UpdateCollider__SWIG_2(self, args);
       }
     }
   }
@@ -231950,6 +232188,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"delete_iCollider", _wrap_delete_iCollider, METH_VARARGS, NULL},
 	 { (char *)"iCollider_scfGetVersion", _wrap_iCollider_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"iCollider_swigregister", iCollider_swigregister, METH_VARARGS, NULL},
+	 { (char *)"iCollideSystem_GetTriangleDataID", _wrap_iCollideSystem_GetTriangleDataID, METH_VARARGS, NULL},
 	 { (char *)"iCollideSystem_CreateCollider", _wrap_iCollideSystem_CreateCollider, METH_VARARGS, NULL},
 	 { (char *)"iCollideSystem_Collide", _wrap_iCollideSystem_Collide, METH_VARARGS, NULL},
 	 { (char *)"iCollideSystem_GetCollisionPairs", _wrap_iCollideSystem_GetCollisionPairs, METH_VARARGS, NULL},

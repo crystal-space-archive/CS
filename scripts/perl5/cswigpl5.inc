@@ -248928,6 +248928,34 @@ XS(_wrap_iCollider_scfGetVersion) {
 }
 
 
+XS(_wrap_iCollideSystem_GetTriangleDataID) {
+  {
+    iCollideSystem *arg1 = (iCollideSystem *) 0 ;
+    csStringID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iCollideSystem_GetTriangleDataID(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iCollideSystem_GetTriangleDataID" "', argument " "1"" of type '" "iCollideSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iCollideSystem * >(argp1);
+    result = (csStringID)(arg1)->GetTriangleDataID();
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iCollideSystem_CreateCollider__SWIG_0) {
   {
     iCollideSystem *arg1 = (iCollideSystem *) 0 ;
@@ -248986,6 +249014,61 @@ XS(_wrap_iCollideSystem_CreateCollider__SWIG_0) {
 XS(_wrap_iCollideSystem_CreateCollider__SWIG_1) {
   {
     iCollideSystem *arg1 = (iCollideSystem *) 0 ;
+    iTriangleMesh *arg2 = (iTriangleMesh *) 0 ;
+    SwigValueWrapper<csPtr<iCollider > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iCollideSystem_CreateCollider(self,mesh);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iCollideSystem_CreateCollider" "', argument " "1"" of type '" "iCollideSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iCollideSystem * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iCollideSystem_CreateCollider" "', argument " "2"" of type '" "iTriangleMesh *""'"); 
+    }
+    arg2 = reinterpret_cast< iTriangleMesh * >(argp2);
+    result = (arg1)->CreateCollider(arg2);
+    {
+      csRef<iCollider> rf ((csPtr<iCollider>&)result); /* explicit cast */
+      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+      if (rf.IsValid ())
+      {
+        rf->IncRef ();
+        SV* rv = sv_newmortal();
+        SWIG_MakePtr(rv, (iCollider*)rf, SWIG_TypeQuery("cspace::""iCollider"), 0);
+        ST(argvi) = rv;
+      }
+      else
+      {
+        SvREFCNT_inc (& PL_sv_undef);
+        ST(argvi) = & PL_sv_undef;
+      }
+      argvi++;
+      /*@SWIG@*/
+    }
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iCollideSystem_CreateCollider__SWIG_2) {
+  {
+    iCollideSystem *arg1 = (iCollideSystem *) 0 ;
     iTerraFormer *arg2 = (iTerraFormer *) 0 ;
     SwigValueWrapper<csPtr<iCollider > > result;
     void *argp1 = 0 ;
@@ -249038,7 +249121,7 @@ XS(_wrap_iCollideSystem_CreateCollider__SWIG_1) {
 }
 
 
-XS(_wrap_iCollideSystem_CreateCollider__SWIG_2) {
+XS(_wrap_iCollideSystem_CreateCollider__SWIG_3) {
   {
     iCollideSystem *arg1 = (iCollideSystem *) 0 ;
     iTerrainSystem *arg2 = (iTerrainSystem *) 0 ;
@@ -249145,7 +249228,7 @@ XS(_wrap_iCollideSystem_CreateCollider) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iTerraFormer, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iTriangleMesh, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -249175,7 +249258,7 @@ XS(_wrap_iCollideSystem_CreateCollider) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iTerrainSystem, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iTerraFormer, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -249189,6 +249272,36 @@ XS(_wrap_iCollideSystem_CreateCollider) {
     }
   check_3:
     
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iCollideSystem, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iTerrainSystem, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 4;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_4:
+    
   dispatch:
     switch(_index) {
     case 1:
@@ -249197,6 +249310,8 @@ XS(_wrap_iCollideSystem_CreateCollider) {
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iCollideSystem_CreateCollider__SWIG_1); return;
     case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iCollideSystem_CreateCollider__SWIG_2); return;
+    case 4:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iCollideSystem_CreateCollider__SWIG_3); return;
     }
   }
   
@@ -278464,6 +278579,105 @@ XS(_wrap_new_csColliderWrapper__SWIG_1) {
 
 XS(_wrap_new_csColliderWrapper__SWIG_2) {
   {
+    csObject *arg1 = 0 ;
+    iCollideSystem *arg2 = (iCollideSystem *) 0 ;
+    iTriangleMesh *arg3 = (iTriangleMesh *) 0 ;
+    csColliderWrapper *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: new_csColliderWrapper(parent,collide_system,mesh);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csObject,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "csObject &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "csObject &""'"); 
+    }
+    arg1 = reinterpret_cast< csObject * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
+    }
+    arg2 = reinterpret_cast< iCollideSystem * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iTriangleMesh *""'"); 
+    }
+    arg3 = reinterpret_cast< iTriangleMesh * >(argp3);
+    result = (csColliderWrapper *)new csColliderWrapper(*arg1,arg2,arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_new_csColliderWrapper__SWIG_3) {
+  {
+    iObject *arg1 = (iObject *) 0 ;
+    iCollideSystem *arg2 = (iCollideSystem *) 0 ;
+    iTriangleMesh *arg3 = (iTriangleMesh *) 0 ;
+    csColliderWrapper *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: new_csColliderWrapper(parent,collide_system,mesh);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "iObject *""'"); 
+    }
+    arg1 = reinterpret_cast< iObject * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
+    }
+    arg2 = reinterpret_cast< iCollideSystem * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iTriangleMesh *""'"); 
+    }
+    arg3 = reinterpret_cast< iTriangleMesh * >(argp3);
+    result = (csColliderWrapper *)new csColliderWrapper(arg1,arg2,arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_new_csColliderWrapper__SWIG_4) {
+  {
     iObject *arg1 = (iObject *) 0 ;
     iCollideSystem *arg2 = (iCollideSystem *) 0 ;
     iTerraFormer *arg3 = (iTerraFormer *) 0 ;
@@ -278510,7 +278724,7 @@ XS(_wrap_new_csColliderWrapper__SWIG_2) {
 }
 
 
-XS(_wrap_new_csColliderWrapper__SWIG_3) {
+XS(_wrap_new_csColliderWrapper__SWIG_5) {
   {
     iObject *arg1 = (iObject *) 0 ;
     iCollideSystem *arg2 = (iCollideSystem *) 0 ;
@@ -278558,7 +278772,7 @@ XS(_wrap_new_csColliderWrapper__SWIG_3) {
 }
 
 
-XS(_wrap_new_csColliderWrapper__SWIG_4) {
+XS(_wrap_new_csColliderWrapper__SWIG_6) {
   {
     iObject *arg1 = (iObject *) 0 ;
     iCollideSystem *arg2 = (iCollideSystem *) 0 ;
@@ -278658,7 +278872,7 @@ XS(_wrap_new_csColliderWrapper) {
       int _v = 0;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObject, 0);
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csObject, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -278676,7 +278890,7 @@ XS(_wrap_new_csColliderWrapper) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iPolygonMesh, 0);
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTriangleMesh, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -278715,7 +278929,7 @@ XS(_wrap_new_csColliderWrapper) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTerraFormer, 0);
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iPolygonMesh, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -278754,7 +278968,7 @@ XS(_wrap_new_csColliderWrapper) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTerrainSystem, 0);
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTriangleMesh, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
@@ -278793,7 +279007,7 @@ XS(_wrap_new_csColliderWrapper) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iCollider, 0);
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTerraFormer, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
@@ -278807,18 +279021,100 @@ XS(_wrap_new_csColliderWrapper) {
     }
   check_5:
     
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObject, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollideSystem, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTerrainSystem, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 6;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_6:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObject, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollideSystem, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iCollider, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 7;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_7:
+    
   dispatch:
     switch(_index) {
     case 1:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_0); return;
     case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_1); return;
-    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_2); return;
+    case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_1); return;
     case 4:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_3); return;
     case 5:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_4); return;
+    case 6:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_5); return;
+    case 7:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_6); return;
     }
   }
   
@@ -279907,6 +280203,43 @@ XS(_wrap_csColliderWrapper_UpdateCollider__SWIG_0) {
 XS(_wrap_csColliderWrapper_UpdateCollider__SWIG_1) {
   {
     csColliderWrapper *arg1 = (csColliderWrapper *) 0 ;
+    iTriangleMesh *arg2 = (iTriangleMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csColliderWrapper_UpdateCollider(self,mesh);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csColliderWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csColliderWrapper_UpdateCollider" "', argument " "1"" of type '" "csColliderWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< csColliderWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csColliderWrapper_UpdateCollider" "', argument " "2"" of type '" "iTriangleMesh *""'"); 
+    }
+    arg2 = reinterpret_cast< iTriangleMesh * >(argp2);
+    (arg1)->UpdateCollider(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csColliderWrapper_UpdateCollider__SWIG_2) {
+  {
+    csColliderWrapper *arg1 = (csColliderWrapper *) 0 ;
     iTerraFormer *arg2 = (iTerraFormer *) 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -279993,7 +280326,7 @@ XS(_wrap_csColliderWrapper_UpdateCollider) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iTerraFormer, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iTriangleMesh, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -280007,12 +280340,44 @@ XS(_wrap_csColliderWrapper_UpdateCollider) {
     }
   check_2:
     
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csColliderWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iTerraFormer, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
   dispatch:
     switch(_index) {
     case 1:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csColliderWrapper_UpdateCollider__SWIG_0); return;
     case 2:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csColliderWrapper_UpdateCollider__SWIG_1); return;
+    case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csColliderWrapper_UpdateCollider__SWIG_2); return;
     }
   }
   
@@ -307811,6 +308176,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iCollider_GetColliderType", _wrap_iCollider_GetColliderType},
 {"cspacec::delete_iCollider", _wrap_delete_iCollider},
 {"cspacec::iCollider_scfGetVersion", _wrap_iCollider_scfGetVersion},
+{"cspacec::iCollideSystem_GetTriangleDataID", _wrap_iCollideSystem_GetTriangleDataID},
 {"cspacec::iCollideSystem_CreateCollider", _wrap_iCollideSystem_CreateCollider},
 {"cspacec::iCollideSystem_Collide", _wrap_iCollideSystem_Collide},
 {"cspacec::iCollideSystem_GetCollisionPairs", _wrap_iCollideSystem_GetCollisionPairs},
