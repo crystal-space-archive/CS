@@ -234064,6 +234064,34 @@ XS(_wrap_iCollideSystem_GetTriangleDataID) {
 }
 
 
+XS(_wrap_iCollideSystem_GetBaseDataID) {
+  {
+    iCollideSystem *arg1 = (iCollideSystem *) 0 ;
+    csStringID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iCollideSystem_GetBaseDataID(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iCollideSystem_GetBaseDataID" "', argument " "1"" of type '" "iCollideSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iCollideSystem * >(argp1);
+    result = (csStringID)(arg1)->GetBaseDataID();
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iCollideSystem_CreateCollider__SWIG_0) {
   {
     iCollideSystem *arg1 = (iCollideSystem *) 0 ;
@@ -293609,6 +293637,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iCollider_scfGetVersion", _wrap_iCollider_scfGetVersion},
 {"cspacec::delete_iCollider", _wrap_delete_iCollider},
 {"cspacec::iCollideSystem_GetTriangleDataID", _wrap_iCollideSystem_GetTriangleDataID},
+{"cspacec::iCollideSystem_GetBaseDataID", _wrap_iCollideSystem_GetBaseDataID},
 {"cspacec::iCollideSystem_CreateCollider", _wrap_iCollideSystem_CreateCollider},
 {"cspacec::iCollideSystem_Collide", _wrap_iCollideSystem_Collide},
 {"cspacec::iCollideSystem_GetCollisionPairs", _wrap_iCollideSystem_GetCollisionPairs},

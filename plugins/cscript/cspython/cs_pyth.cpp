@@ -189652,6 +189652,28 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iCollideSystem_GetBaseDataID(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iCollideSystem *arg1 = (iCollideSystem *) 0 ;
+  csStringID result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iCollideSystem_GetBaseDataID",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iCollideSystem, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iCollideSystem_GetBaseDataID" "', argument " "1"" of type '" "iCollideSystem *""'"); 
+  }
+  arg1 = reinterpret_cast< iCollideSystem * >(argp1);
+  result = (csStringID)(arg1)->GetBaseDataID();
+  resultobj = SWIG_From_unsigned_SS_long(static_cast< unsigned long >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iCollideSystem_CreateCollider__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iCollideSystem *arg1 = (iCollideSystem *) 0 ;
@@ -232379,6 +232401,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"delete_iCollider", _wrap_delete_iCollider, METH_VARARGS, NULL},
 	 { (char *)"iCollider_swigregister", iCollider_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iCollideSystem_GetTriangleDataID", _wrap_iCollideSystem_GetTriangleDataID, METH_VARARGS, NULL},
+	 { (char *)"iCollideSystem_GetBaseDataID", _wrap_iCollideSystem_GetBaseDataID, METH_VARARGS, NULL},
 	 { (char *)"iCollideSystem_CreateCollider", _wrap_iCollideSystem_CreateCollider, METH_VARARGS, NULL},
 	 { (char *)"iCollideSystem_Collide", _wrap_iCollideSystem_Collide, METH_VARARGS, NULL},
 	 { (char *)"iCollideSystem_GetCollisionPairs", _wrap_iCollideSystem_GetCollisionPairs, METH_VARARGS, NULL},
