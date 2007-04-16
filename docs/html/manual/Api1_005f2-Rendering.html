@@ -11,10 +11,10 @@ Send bugs and suggestions to <users@texi2html.cvshome.org>
 
 -->
 <head>
-<title>Crystal Space: C.1.1 Threading changes</title>
+<title>Crystal Space: C.1.2 Rendering subsystem changes</title>
 
-<meta name="description" content="Crystal Space: C.1.1 Threading changes">
-<meta name="keywords" content="Crystal Space: C.1.1 Threading changes">
+<meta name="description" content="Crystal Space: C.1.2 Rendering subsystem changes">
+<meta name="keywords" content="Crystal Space: C.1.2 Rendering subsystem changes">
 <meta name="resource-type" content="document">
 <meta name="distribution" content="global">
 <meta name="Generator" content="texi2html 1.76">
@@ -40,14 +40,14 @@ ul.toc {list-style: none}
 
 <body lang="en" bgcolor="#FFFFFF" text="#000000" link="#0000FF" vlink="#800080" alink="#FF0000">
 
-<a name="Api120-Threading"></a>
+<a name="Api1_005f2-Rendering"></a>
 <a name="0"></a>
 <table cellpadding="1" cellspacing="1" border="0">
-<tr><td valign="middle" align="left">[<a href="Release-Notes-120.html#0" title="Previous section in reading order"> &lt; </a>]</td>
-<td valign="middle" align="left">[<a href="Api120-Rendering.html#0" title="Next section in reading order"> &gt; </a>]</td>
+<tr><td valign="middle" align="left">[<a href="Api1_005f2-Threading.html#0" title="Previous section in reading order"> &lt; </a>]</td>
+<td valign="middle" align="left">[<a href="Api1_005f2-iPolygonMesh.html#0" title="Next section in reading order"> &gt; </a>]</td>
 <td valign="middle" align="left"> &nbsp; </td>
 <td valign="middle" align="left">[<a href="Release-Notes.html#0" title="Beginning of this chapter or previous chapter"> &lt;&lt; </a>]</td>
-<td valign="middle" align="left">[<a href="Release-Notes-120.html#0" title="Up section"> Up </a>]</td>
+<td valign="middle" align="left">[<a href="Release-Notes-1_005f2.html#0" title="Up section"> Up </a>]</td>
 <td valign="middle" align="left">[<a href="Licenses.html#0" title="Next chapter"> &gt;&gt; </a>]</td>
 <td valign="middle" align="left"> &nbsp; </td>
 <td valign="middle" align="left"> &nbsp; </td>
@@ -59,18 +59,15 @@ ul.toc {list-style: none}
 <td valign="middle" align="left">[<a href="cs_abt.html#SEC_About" title="About (help)"> ? </a>]</td>
 </tr></table>
 <hr size="1">
-<h3 class="subsection"> C.1.1 Threading changes </h3>
+<h3 class="subsection"> C.1.2 Rendering subsystem changes </h3>
 
-<p>For the 1.2 release the threading subsystem in Crystal Space have been entirely
-rewritten from scratch. The main rationale for this change is to clear up
-some outstanding issues in the code as well as making it a bit more efficient.
-</p>
 <a name="1"></a>
-<h4 class="subsubheading"> Atomic operations </h4>
-<p>A header (<tt>&lsquo;include/csutil/atomicops.h&rsquo;</tt>) containing definitions of operations
-with guranteed atomicity such as CAS (Compare-And-Set) and increment.
-</p>
-<p>Full documentation in see section <a href="Threading.html#0">Threading library</a>.
+<h4 class="subsubheading"> Shader variable type <samp>&lsquo;COLOR&rsquo;</samp> deprecated </h4>
+
+<p>The shader variable type <samp>&lsquo;COLOR&rsquo;</samp> was deprecated as it does not provide
+a significant benefit over <samp>&lsquo;VECTOR4&rsquo;</samp>. Hence, use the latter if you intent
+to store colors. Internally, <samp>&lsquo;COLOR&rsquo;</samp>s are the same as <samp>&lsquo;VECTOR4&rsquo;</samp>s, so
+handling of the <samp>&lsquo;COLOR&rsquo;</samp> type can generally be removed from code.
 </p>
 <hr size="1">
 <p>

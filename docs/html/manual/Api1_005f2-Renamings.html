@@ -11,10 +11,10 @@ Send bugs and suggestions to <users@texi2html.cvshome.org>
 
 -->
 <head>
-<title>Crystal Space: C.2.10 Java Bindings</title>
+<title>Crystal Space: C.1.4 Renamed Classes and Methods</title>
 
-<meta name="description" content="Crystal Space: C.2.10 Java Bindings">
-<meta name="keywords" content="Crystal Space: C.2.10 Java Bindings">
+<meta name="description" content="Crystal Space: C.1.4 Renamed Classes and Methods">
+<meta name="keywords" content="Crystal Space: C.1.4 Renamed Classes and Methods">
 <meta name="resource-type" content="document">
 <meta name="distribution" content="global">
 <meta name="Generator" content="texi2html 1.76">
@@ -40,14 +40,14 @@ ul.toc {list-style: none}
 
 <body lang="en" bgcolor="#FFFFFF" text="#000000" link="#0000FF" vlink="#800080" alink="#FF0000">
 
-<a name="Api100-Java-Bindings"></a>
+<a name="Api1_005f2-Renamings"></a>
 <a name="0"></a>
 <table cellpadding="1" cellspacing="1" border="0">
-<tr><td valign="middle" align="left">[<a href="Api100-Rendering-and-Drawing.html#0" title="Previous section in reading order"> &lt; </a>]</td>
-<td valign="middle" align="left">[<a href="Api100-vfs-Changes.html#0" title="Next section in reading order"> &gt; </a>]</td>
+<tr><td valign="middle" align="left">[<a href="Api1_005f2-iPolygonMesh.html#0" title="Previous section in reading order"> &lt; </a>]</td>
+<td valign="middle" align="left">[<a href="Release-Notes-1_005f0.html#0" title="Next section in reading order"> &gt; </a>]</td>
 <td valign="middle" align="left"> &nbsp; </td>
 <td valign="middle" align="left">[<a href="Release-Notes.html#0" title="Beginning of this chapter or previous chapter"> &lt;&lt; </a>]</td>
-<td valign="middle" align="left">[<a href="Release-Notes-100.html#0" title="Up section"> Up </a>]</td>
+<td valign="middle" align="left">[<a href="Release-Notes-1_005f2.html#0" title="Up section"> Up </a>]</td>
 <td valign="middle" align="left">[<a href="Licenses.html#0" title="Next chapter"> &gt;&gt; </a>]</td>
 <td valign="middle" align="left"> &nbsp; </td>
 <td valign="middle" align="left"> &nbsp; </td>
@@ -59,19 +59,22 @@ ul.toc {list-style: none}
 <td valign="middle" align="left">[<a href="cs_abt.html#SEC_About" title="About (help)"> ? </a>]</td>
 </tr></table>
 <hr size="1">
-<h3 class="subsection"> C.2.10 Java Bindings </h3>
+<h3 class="subsection"> C.1.4 Renamed Classes and Methods </h3>
 
-<p>The Java bindings for Crystal Space have been fully integrated into the project
-and are now well-supported. It is now possible to write Crystal Space program
-entirely in Java. See section <a href="Java-Bindings.html#0">Java Bindings</a>.
+<p>A number of classes and methods were renamed to more clearly reflect their 
+purpose or moved inside a namespace in order to reduce pollution of the global
+namespace.
 </p>
-<p>The Crystal Space Java classes now reside in a package named
-<samp>&lsquo;org.crystalspace3d&rsquo;</samp> in order to reflect Crystal Space's new official
-domain name &ldquo;crystalspace3d.org&rdquo;. This replaces the older package name
-<samp>&lsquo;com.crystalspace&rsquo;</samp>, which itself replaced the much older name
-<samp>&lsquo;net.sourceforge.crystal&rsquo;</samp>.
-</p>
-<hr size="1">
+<ul>
+<li> <code>csSubRectangles</code> =&gt; <code>CS::SubRectangles</code>
+</li><li> <code>iScriptObject::IsType()</code> =&gt; <code>iScriptObject::IsA()</code>
+</li><li> <code>iScriptObject::NewObject()</code> =&gt; <code>iScriptObject::New()</code>
+</li></ul>
+
+<p>Note that for compatibility reasons the old names are generally still available.
+However, they should be considered deprecated and not be used any more as 
+they will be removed in a future version.
+</p><hr size="1">
 <p>
  <font size="-1">
   This document was generated using <a href="http://texi2html.cvshome.org/"><em>texi2html 1.76</em></a>.

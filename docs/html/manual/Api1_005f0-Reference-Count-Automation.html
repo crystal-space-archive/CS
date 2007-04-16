@@ -11,10 +11,10 @@ Send bugs and suggestions to <users@texi2html.cvshome.org>
 
 -->
 <head>
-<title>Crystal Space: C.1 Release Notes from 1.00 to 1.20</title>
+<title>Crystal Space: C.2.15 Reference Count Automation</title>
 
-<meta name="description" content="Crystal Space: C.1 Release Notes from 1.00 to 1.20">
-<meta name="keywords" content="Crystal Space: C.1 Release Notes from 1.00 to 1.20">
+<meta name="description" content="Crystal Space: C.2.15 Reference Count Automation">
+<meta name="keywords" content="Crystal Space: C.2.15 Reference Count Automation">
 <meta name="resource-type" content="document">
 <meta name="distribution" content="global">
 <meta name="Generator" content="texi2html 1.76">
@@ -40,14 +40,14 @@ ul.toc {list-style: none}
 
 <body lang="en" bgcolor="#FFFFFF" text="#000000" link="#0000FF" vlink="#800080" alink="#FF0000">
 
-<a name="Release-Notes-120"></a>
+<a name="Api1_005f0-Reference-Count-Automation"></a>
 <a name="0"></a>
 <table cellpadding="1" cellspacing="1" border="0">
-<tr><td valign="middle" align="left">[<a href="Release-Notes.html#0" title="Previous section in reading order"> &lt; </a>]</td>
-<td valign="middle" align="left">[<a href="Api120-Threading.html#0" title="Next section in reading order"> &gt; </a>]</td>
+<tr><td valign="middle" align="left">[<a href="Api1_005f0-new-csQueryRegistryOrLoad.html#0" title="Previous section in reading order"> &lt; </a>]</td>
+<td valign="middle" align="left">[<a href="Api1_005f0-64_002dBit-Portability-Changes.html#0" title="Next section in reading order"> &gt; </a>]</td>
 <td valign="middle" align="left"> &nbsp; </td>
 <td valign="middle" align="left">[<a href="Release-Notes.html#0" title="Beginning of this chapter or previous chapter"> &lt;&lt; </a>]</td>
-<td valign="middle" align="left">[<a href="Release-Notes.html#0" title="Up section"> Up </a>]</td>
+<td valign="middle" align="left">[<a href="Release-Notes-1_005f0.html#0" title="Up section"> Up </a>]</td>
 <td valign="middle" align="left">[<a href="Licenses.html#0" title="Next chapter"> &gt;&gt; </a>]</td>
 <td valign="middle" align="left"> &nbsp; </td>
 <td valign="middle" align="left"> &nbsp; </td>
@@ -59,20 +59,37 @@ ul.toc {list-style: none}
 <td valign="middle" align="left">[<a href="cs_abt.html#SEC_About" title="About (help)"> ? </a>]</td>
 </tr></table>
 <hr size="1">
-<h2 class="appendixsec"> C.1 Release Notes from 1.00 to 1.20 </h2>
+<h3 class="subsection"> C.2.15 Reference Count Automation </h3>
 
-
-<p><em>Written Marten Svanfeldt, <a href="mailto:developer@svanfeldt.com">developer@svanfeldt.com</a>,
-with contributions from others.</em>
+<p>For consistency with the bulk of the Crystal Space <small>API</small>, and in order to
+simplify reference-count management, the following methods have been changed
+to return <code>csRef&lt;&gt;</code> rather than raw pointers of which the client had to
+dispose manually via <code>DecRef()</code>.
 </p>
-<p>This section documents the major changes between versions 1.0 and 1.2 of of
-Crystal Space.
-</p>
-<table class="menu" border="0" cellspacing="0">
-<tr><td align="left" valign="top"><a href="Api120-Threading.html#0">C.1.1 Threading changes</a></td><td>&nbsp;&nbsp;</td><td align="left" valign="top"></td></tr>
-<tr><td align="left" valign="top"><a href="Api120-Rendering.html#0">C.1.2 Rendering subsystem changes</a></td><td>&nbsp;&nbsp;</td><td align="left" valign="top"></td></tr>
-<tr><td align="left" valign="top"><a href="Api120-iPolygonMesh.html#0">C.1.3 iPolygonMesh deprecation</a></td><td>&nbsp;&nbsp;</td><td align="left" valign="top"></td></tr>
-</table>
+<ul>
+<li>
+<code>iEmitFactoryState::CreateBox()</code>
+</li><li>
+<code>iEmitFactoryState::CreateCone()</code>
+</li><li>
+<code>iEmitFactoryState::CreateCylinder()</code>
+</li><li>
+<code>iEmitFactoryState::CreateCylinderTangent()</code>
+</li><li>
+<code>iEmitFactoryState::CreateFixed()</code>
+</li><li>
+<code>iEmitFactoryState::CreateLine()</code>
+</li><li>
+<code>iEmitFactoryState::CreateMix()</code>
+</li><li>
+<code>iEmitFactoryState::CreateSphere()</code>
+</li><li>
+<code>iEmitFactoryState::CreateSphereTangent()</code>
+</li><li>
+<code>iHazeHullCreation::CreateBox()</code>
+</li><li>
+<code>iHazeHullCreation::CreateCone()</code>
+</li></ul>
 
 <hr size="1">
 <p>

@@ -11,10 +11,10 @@ Send bugs and suggestions to <users@texi2html.cvshome.org>
 
 -->
 <head>
-<title>Crystal Space: C.1.2 Rendering subsystem changes</title>
+<title>Crystal Space: C.2.18 Particle system changes</title>
 
-<meta name="description" content="Crystal Space: C.1.2 Rendering subsystem changes">
-<meta name="keywords" content="Crystal Space: C.1.2 Rendering subsystem changes">
+<meta name="description" content="Crystal Space: C.2.18 Particle system changes">
+<meta name="keywords" content="Crystal Space: C.2.18 Particle system changes">
 <meta name="resource-type" content="document">
 <meta name="distribution" content="global">
 <meta name="Generator" content="texi2html 1.76">
@@ -40,14 +40,14 @@ ul.toc {list-style: none}
 
 <body lang="en" bgcolor="#FFFFFF" text="#000000" link="#0000FF" vlink="#800080" alink="#FF0000">
 
-<a name="Api120-Rendering"></a>
+<a name="Api1_005f0-Particle-system-changes"></a>
 <a name="0"></a>
 <table cellpadding="1" cellspacing="1" border="0">
-<tr><td valign="middle" align="left">[<a href="Api120-Threading.html#0" title="Previous section in reading order"> &lt; </a>]</td>
-<td valign="middle" align="left">[<a href="Api120-iPolygonMesh.html#0" title="Next section in reading order"> &gt; </a>]</td>
+<tr><td valign="middle" align="left">[<a href="Api1_005f0-aws-Changes.html#0" title="Previous section in reading order"> &lt; </a>]</td>
+<td valign="middle" align="left">[<a href="Api100-PartConv-Explo.html#0" title="Next section in reading order"> &gt; </a>]</td>
 <td valign="middle" align="left"> &nbsp; </td>
 <td valign="middle" align="left">[<a href="Release-Notes.html#0" title="Beginning of this chapter or previous chapter"> &lt;&lt; </a>]</td>
-<td valign="middle" align="left">[<a href="Release-Notes-120.html#0" title="Up section"> Up </a>]</td>
+<td valign="middle" align="left">[<a href="Release-Notes-1_005f0.html#0" title="Up section"> Up </a>]</td>
 <td valign="middle" align="left">[<a href="Licenses.html#0" title="Next chapter"> &gt;&gt; </a>]</td>
 <td valign="middle" align="left"> &nbsp; </td>
 <td valign="middle" align="left"> &nbsp; </td>
@@ -59,16 +59,33 @@ ul.toc {list-style: none}
 <td valign="middle" align="left">[<a href="cs_abt.html#SEC_About" title="About (help)"> ? </a>]</td>
 </tr></table>
 <hr size="1">
-<h3 class="subsection"> C.1.2 Rendering subsystem changes </h3>
+<h3 class="subsection"> C.2.18 Particle system changes </h3>
 
-<a name="1"></a>
-<h4 class="subsubheading"> Shader variable type <samp>&lsquo;COLOR&rsquo;</samp> deprecated </h4>
-
-<p>The shader variable type <samp>&lsquo;COLOR&rsquo;</samp> was deprecated as it does not provide
-a significant benefit over <samp>&lsquo;VECTOR4&rsquo;</samp>. Hence, use the latter if you intent
-to store colors. Internally, <samp>&lsquo;COLOR&rsquo;</samp>s are the same as <samp>&lsquo;VECTOR4&rsquo;</samp>s, so
-handling of the <samp>&lsquo;COLOR&rsquo;</samp> type can generally be removed from code.
+<p>The <small>PARTICLES</small> mesh object have been rewritten.
 </p>
+<p><code>iParticlesStateBase</code>, <code>iParticlesObjectState</code>, 
+<code>iParticlesFactoryState</code> and <code>iParticlesPhysics</code> have been removed
+in favour of the new <code>iParticleSystemBase</code>, <code>iParticleSystemFactory</code>
+and <code>iParticleSystem</code>. 
+Particle emission is controlled via instances of <code>iParticleEmitter</code>,
+physical effects controlled via <code>iParticleEffector</code>.
+</p>
+<p>The full documentation for the new particle systems can be found at 
+See section <a href="MeshObject-Particles.html#0">Particles Mesh Object</a>.
+</p>
+<a name="IDX79"></a>
+
+<p>This section documents how to convert the various particle systems
+to the new particle system in Crystal Space.
+</p>
+<table class="menu" border="0" cellspacing="0">
+<tr><td align="left" valign="top"><a href="Api100-PartConv-Explo.html#0">C.2.18.1 Explosion</a></td><td>&nbsp;&nbsp;</td><td align="left" valign="top"></td></tr>
+<tr><td align="left" valign="top"><a href="Api100-PartConv-Rain.html#0">C.2.18.2 Rain</a></td><td>&nbsp;&nbsp;</td><td align="left" valign="top"></td></tr>
+<tr><td align="left" valign="top"><a href="Api100-PartConv-Snow.html#0">C.2.18.3 Snow</a></td><td>&nbsp;&nbsp;</td><td align="left" valign="top"></td></tr>
+<tr><td align="left" valign="top"><a href="Api100-PartConv-Fire.html#0">C.2.18.4 Fire</a></td><td>&nbsp;&nbsp;</td><td align="left" valign="top"></td></tr>
+<tr><td align="left" valign="top"><a href="Api100-PartConv-Fountain.html#0">C.2.18.5 Fountain</a></td><td>&nbsp;&nbsp;</td><td align="left" valign="top"></td></tr>
+</table>
+
 <hr size="1">
 <p>
  <font size="-1">
