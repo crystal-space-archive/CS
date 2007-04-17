@@ -241350,6 +241350,7 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "CS_ENTITY_NOLIGHTING",SWIG_From_int(static_cast< int >(32)));
   SWIG_Python_SetConstant(d, "CS_ENTITY_NOHITBEAM",SWIG_From_int(static_cast< int >(64)));
   SWIG_Python_SetConstant(d, "CS_ENTITY_NOCLIP",SWIG_From_int(static_cast< int >(128)));
+  SWIG_Python_SetConstant(d, "CS_ENTITY_NODECAL",SWIG_From_int(static_cast< int >(256)));
   SWIG_Python_SetConstant(d, "CS_LIGHTINGUPDATE_SORTRELEVANCE",SWIG_From_int(static_cast< int >(1)));
   SWIG_Python_SetConstant(d, "CS_LIGHTINGUPDATE_ALWAYSUPDATE",SWIG_From_int(static_cast< int >(2)));
   SWIG_Python_SetConstant(d, "CS_CULLER_HINT_GOODOCCLUDER",SWIG_From_int(static_cast< int >(4)));
