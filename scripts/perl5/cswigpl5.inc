@@ -125112,6 +125112,33 @@ XS(_wrap_iSkeleton_UpdateAnimation) {
 }
 
 
+XS(_wrap_iSkeleton_UpdateBones) {
+  {
+    iSkeleton *arg1 = (iSkeleton *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSkeleton_UpdateBones(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_UpdateBones" "', argument " "1"" of type '" "iSkeleton *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeleton * >(argp1);
+    (arg1)->UpdateBones();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSkeleton_scfGetVersion) {
   {
     int result;
@@ -296483,6 +296510,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeleton_GetUpdateCallback", _wrap_iSkeleton_GetUpdateCallback},
 {"cspacec::iSkeleton_RemoveUpdateCallback", _wrap_iSkeleton_RemoveUpdateCallback},
 {"cspacec::iSkeleton_UpdateAnimation", _wrap_iSkeleton_UpdateAnimation},
+{"cspacec::iSkeleton_UpdateBones", _wrap_iSkeleton_UpdateBones},
 {"cspacec::iSkeleton_scfGetVersion", _wrap_iSkeleton_scfGetVersion},
 {"cspacec::delete_iSkeleton", _wrap_delete_iSkeleton},
 {"cspacec::iSkeletonSocket_GetName", _wrap_iSkeletonSocket_GetName},

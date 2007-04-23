@@ -105199,6 +105199,27 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iSkeleton_UpdateBones(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSkeleton *arg1 = (iSkeleton *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iSkeleton_UpdateBones",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_UpdateBones" "', argument " "1"" of type '" "iSkeleton *""'"); 
+  }
+  arg1 = reinterpret_cast< iSkeleton * >(argp1);
+  (arg1)->UpdateBones();
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iSkeleton_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   int result;
@@ -234335,6 +234356,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSkeleton_GetUpdateCallback", _wrap_iSkeleton_GetUpdateCallback, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_RemoveUpdateCallback", _wrap_iSkeleton_RemoveUpdateCallback, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_UpdateAnimation", _wrap_iSkeleton_UpdateAnimation, METH_VARARGS, NULL},
+	 { (char *)"iSkeleton_UpdateBones", _wrap_iSkeleton_UpdateBones, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_scfGetVersion", _wrap_iSkeleton_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"delete_iSkeleton", _wrap_delete_iSkeleton, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_swigregister", iSkeleton_swigregister, METH_VARARGS, NULL},
