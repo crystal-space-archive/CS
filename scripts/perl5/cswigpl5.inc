@@ -123992,6 +123992,71 @@ XS(_wrap_iSkeletonAnimationInstance_GetFactor) {
 }
 
 
+XS(_wrap_iSkeletonAnimationInstance_GetDuration) {
+  {
+    iSkeletonAnimationInstance *arg1 = (iSkeletonAnimationInstance *) 0 ;
+    csTicks result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSkeletonAnimationInstance_GetDuration(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimationInstance, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimationInstance_GetDuration" "', argument " "1"" of type '" "iSkeletonAnimationInstance *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonAnimationInstance * >(argp1);
+    result = (csTicks)(arg1)->GetDuration();
+    ST(argvi) = SWIG_From_unsigned_SS_int  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonAnimationInstance_SetDuration) {
+  {
+    iSkeletonAnimationInstance *arg1 = (iSkeletonAnimationInstance *) 0 ;
+    csTicks arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSkeletonAnimationInstance_SetDuration(self,time);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimationInstance, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimationInstance_SetDuration" "', argument " "1"" of type '" "iSkeletonAnimationInstance *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonAnimationInstance * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonAnimationInstance_SetDuration" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    (arg1)->SetDuration(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSkeletonAnimationInstance) {
   {
     iSkeletonAnimationInstance *arg1 = (iSkeletonAnimationInstance *) 0 ;
@@ -296481,6 +296546,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonAnimationInstance_SetSpeed", _wrap_iSkeletonAnimationInstance_SetSpeed},
 {"cspacec::iSkeletonAnimationInstance_SetFactor", _wrap_iSkeletonAnimationInstance_SetFactor},
 {"cspacec::iSkeletonAnimationInstance_GetFactor", _wrap_iSkeletonAnimationInstance_GetFactor},
+{"cspacec::iSkeletonAnimationInstance_GetDuration", _wrap_iSkeletonAnimationInstance_GetDuration},
+{"cspacec::iSkeletonAnimationInstance_SetDuration", _wrap_iSkeletonAnimationInstance_SetDuration},
 {"cspacec::delete_iSkeletonAnimationInstance", _wrap_delete_iSkeletonAnimationInstance},
 {"cspacec::iSkeleton_GetName", _wrap_iSkeleton_GetName},
 {"cspacec::iSkeleton_SetName", _wrap_iSkeleton_SetName},

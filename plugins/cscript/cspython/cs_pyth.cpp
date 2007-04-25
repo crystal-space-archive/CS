@@ -104287,6 +104287,58 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iSkeletonAnimationInstance_GetDuration(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSkeletonAnimationInstance *arg1 = (iSkeletonAnimationInstance *) 0 ;
+  csTicks result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iSkeletonAnimationInstance_GetDuration",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonAnimationInstance, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimationInstance_GetDuration" "', argument " "1"" of type '" "iSkeletonAnimationInstance *""'"); 
+  }
+  arg1 = reinterpret_cast< iSkeletonAnimationInstance * >(argp1);
+  result = (csTicks)(arg1)->GetDuration();
+  resultobj = SWIG_From_unsigned_SS_int(static_cast< unsigned int >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSkeletonAnimationInstance_SetDuration(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSkeletonAnimationInstance *arg1 = (iSkeletonAnimationInstance *) 0 ;
+  csTicks arg2 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  unsigned int val2 ;
+  int ecode2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeletonAnimationInstance_SetDuration",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonAnimationInstance, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimationInstance_SetDuration" "', argument " "1"" of type '" "iSkeletonAnimationInstance *""'"); 
+  }
+  arg1 = reinterpret_cast< iSkeletonAnimationInstance * >(argp1);
+  ecode2 = SWIG_AsVal_unsigned_SS_int(obj1, &val2);
+  if (!SWIG_IsOK(ecode2)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonAnimationInstance_SetDuration" "', argument " "2"" of type '" "csTicks""'");
+  } 
+  arg2 = static_cast< csTicks >(val2);
+  (arg1)->SetDuration(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_delete_iSkeletonAnimationInstance(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeletonAnimationInstance *arg1 = (iSkeletonAnimationInstance *) 0 ;
@@ -234326,6 +234378,8 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSkeletonAnimationInstance_SetSpeed", _wrap_iSkeletonAnimationInstance_SetSpeed, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonAnimationInstance_SetFactor", _wrap_iSkeletonAnimationInstance_SetFactor, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonAnimationInstance_GetFactor", _wrap_iSkeletonAnimationInstance_GetFactor, METH_VARARGS, NULL},
+	 { (char *)"iSkeletonAnimationInstance_GetDuration", _wrap_iSkeletonAnimationInstance_GetDuration, METH_VARARGS, NULL},
+	 { (char *)"iSkeletonAnimationInstance_SetDuration", _wrap_iSkeletonAnimationInstance_SetDuration, METH_VARARGS, NULL},
 	 { (char *)"delete_iSkeletonAnimationInstance", _wrap_delete_iSkeletonAnimationInstance, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonAnimationInstance_swigregister", iSkeletonAnimationInstance_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_GetName", _wrap_iSkeleton_GetName, METH_VARARGS, NULL},
