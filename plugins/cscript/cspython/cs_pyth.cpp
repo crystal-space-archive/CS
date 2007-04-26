@@ -103346,7 +103346,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeletonAnimationKeyFrame *arg1 = (iSkeletonAnimationKeyFrame *) 0 ;
   iSkeletonBoneFactory *arg2 = (iSkeletonBoneFactory *) 0 ;
@@ -103376,6 +103376,99 @@ SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform(PyObject *SWI
   resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csReversibleTransform, 0 |  0 );
   return resultobj;
 fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSkeletonAnimationKeyFrame *arg1 = (iSkeletonAnimationKeyFrame *) 0 ;
+  iSkeletonBoneFactory *arg2 = (iSkeletonBoneFactory *) 0 ;
+  csReversibleTransform *arg3 = 0 ;
+  bool result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOO:iSkeletonAnimationKeyFrame_GetTransform",&obj0,&obj1,&obj2)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonAnimationKeyFrame, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimationKeyFrame_GetTransform" "', argument " "1"" of type '" "iSkeletonAnimationKeyFrame *""'"); 
+  }
+  arg1 = reinterpret_cast< iSkeletonAnimationKeyFrame * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iSkeletonBoneFactory, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonAnimationKeyFrame_GetTransform" "', argument " "2"" of type '" "iSkeletonBoneFactory *""'"); 
+  }
+  arg2 = reinterpret_cast< iSkeletonBoneFactory * >(argp2);
+  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csReversibleTransform,  0 );
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iSkeletonAnimationKeyFrame_GetTransform" "', argument " "3"" of type '" "csReversibleTransform &""'"); 
+  }
+  if (!argp3) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSkeletonAnimationKeyFrame_GetTransform" "', argument " "3"" of type '" "csReversibleTransform &""'"); 
+  }
+  arg3 = reinterpret_cast< csReversibleTransform * >(argp3);
+  result = (bool)(arg1)->GetTransform(arg2,*arg3);
+  resultobj = SWIG_From_bool(static_cast< bool >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform(PyObject *self, PyObject *args) {
+  int argc;
+  PyObject *argv[4];
+  int ii;
+  
+  if (!PyTuple_Check(args)) SWIG_fail;
+  argc = PyObject_Length(args);
+  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
+    argv[ii] = PyTuple_GET_ITEM(args,ii);
+  }
+  if (argc == 2) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iSkeletonAnimationKeyFrame, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iSkeletonBoneFactory, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        return _wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_0(self, args);
+      }
+    }
+  }
+  if (argc == 3) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iSkeletonAnimationKeyFrame, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iSkeletonBoneFactory, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          return _wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_1(self, args);
+        }
+      }
+    }
+  }
+  
+fail:
+  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iSkeletonAnimationKeyFrame_GetTransform'");
   return NULL;
 }
 
