@@ -219652,6 +219652,34 @@ XS(_wrap_iGraphics3D_GetWorldToCamera) {
 }
 
 
+XS(_wrap_iGraphics3D_GetCurrentDrawFlags) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    int result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics3D_GetCurrentDrawFlags(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_GetCurrentDrawFlags" "', argument " "1"" of type '" "iGraphics3D const *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    result = (int)((iGraphics3D const *)arg1)->GetCurrentDrawFlags();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iGraphics3D_scfGetVersion) {
   {
     int result;
@@ -298359,6 +298387,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics3D_SetWorldToCamera", _wrap_iGraphics3D_SetWorldToCamera},
 {"cspacec::iGraphics3D_PerformExtension", _wrap_iGraphics3D_PerformExtension},
 {"cspacec::iGraphics3D_GetWorldToCamera", _wrap_iGraphics3D_GetWorldToCamera},
+{"cspacec::iGraphics3D_GetCurrentDrawFlags", _wrap_iGraphics3D_GetCurrentDrawFlags},
 {"cspacec::iGraphics3D_scfGetVersion", _wrap_iGraphics3D_scfGetVersion},
 {"cspacec::delete_iGraphics3D", _wrap_delete_iGraphics3D},
 {"cspacec::iNativeWindowManager_Alert", _wrap_iNativeWindowManager_Alert},

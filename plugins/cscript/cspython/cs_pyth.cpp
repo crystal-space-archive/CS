@@ -178647,6 +178647,28 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iGraphics3D_GetCurrentDrawFlags(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+  int result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iGraphics3D_GetCurrentDrawFlags",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_GetCurrentDrawFlags" "', argument " "1"" of type '" "iGraphics3D const *""'"); 
+  }
+  arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+  result = (int)((iGraphics3D const *)arg1)->GetCurrentDrawFlags();
+  resultobj = SWIG_From_int(static_cast< int >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iGraphics3D_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   int result;
@@ -236288,6 +236310,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iGraphics3D_SetWorldToCamera", _wrap_iGraphics3D_SetWorldToCamera, METH_VARARGS, NULL},
 	 { (char *)"iGraphics3D_PerformExtension", _wrap_iGraphics3D_PerformExtension, METH_VARARGS, NULL},
 	 { (char *)"iGraphics3D_GetWorldToCamera", _wrap_iGraphics3D_GetWorldToCamera, METH_VARARGS, NULL},
+	 { (char *)"iGraphics3D_GetCurrentDrawFlags", _wrap_iGraphics3D_GetCurrentDrawFlags, METH_VARARGS, NULL},
 	 { (char *)"iGraphics3D_scfGetVersion", _wrap_iGraphics3D_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"delete_iGraphics3D", _wrap_delete_iGraphics3D, METH_VARARGS, NULL},
 	 { (char *)"iGraphics3D_swigregister", iGraphics3D_swigregister, METH_VARARGS, NULL},
