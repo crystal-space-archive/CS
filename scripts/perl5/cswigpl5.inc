@@ -10582,6 +10582,34 @@ XS(_wrap_csColor_Subtract) {
 }
 
 
+XS(_wrap_csColor_Luminance) {
+  {
+    csColor *arg1 = (csColor *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csColor_Luminance(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csColor, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csColor_Luminance" "', argument " "1"" of type '" "csColor const *""'"); 
+    }
+    arg1 = reinterpret_cast< csColor * >(argp1);
+    result = (float)((csColor const *)arg1)->Luminance();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csColor___add__) {
   {
     csColor *arg1 = (csColor *) 0 ;
@@ -294706,6 +294734,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csColor___ne__", _wrap_csColor___ne__},
 {"cspacec::csColor_Add", _wrap_csColor_Add},
 {"cspacec::csColor_Subtract", _wrap_csColor_Subtract},
+{"cspacec::csColor_Luminance", _wrap_csColor_Luminance},
 {"cspacec::csColor___add__", _wrap_csColor___add__},
 {"cspacec::csColor___sub__", _wrap_csColor___sub__},
 {"cspacec::delete_csColor", _wrap_delete_csColor},

@@ -10567,6 +10567,28 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_csColor_Luminance(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csColor *arg1 = (csColor *) 0 ;
+  float result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:csColor_Luminance",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csColor, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csColor_Luminance" "', argument " "1"" of type '" "csColor const *""'"); 
+  }
+  arg1 = reinterpret_cast< csColor * >(argp1);
+  result = (float)((csColor const *)arg1)->Luminance();
+  resultobj = SWIG_From_float(static_cast< float >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_csColor___add__(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csColor *arg1 = (csColor *) 0 ;
@@ -232175,6 +232197,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csColor___ne__", _wrap_csColor___ne__, METH_VARARGS, NULL},
 	 { (char *)"csColor_Add", _wrap_csColor_Add, METH_VARARGS, NULL},
 	 { (char *)"csColor_Subtract", _wrap_csColor_Subtract, METH_VARARGS, NULL},
+	 { (char *)"csColor_Luminance", _wrap_csColor_Luminance, METH_VARARGS, NULL},
 	 { (char *)"csColor___add__", _wrap_csColor___add__, METH_VARARGS, NULL},
 	 { (char *)"csColor___sub__", _wrap_csColor___sub__, METH_VARARGS, NULL},
 	 { (char *)"csColor___rmul__", _wrap_csColor___rmul__, METH_VARARGS, NULL},
