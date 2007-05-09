@@ -33643,7 +33643,7 @@ SWIGINTERN PyObject *_wrap_csIntersect3_BoxFrustum__SWIG_0(PyObject *SWIGUNUSEDP
   arg1 = reinterpret_cast< csBox3 * >(argp1);
   res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_csPlane3, 0 |  0 );
   if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntersect3_BoxFrustum" "', argument " "2"" of type '" "csPlane3 *""'"); 
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntersect3_BoxFrustum" "', argument " "2"" of type '" "csPlane3 const *""'"); 
   }
   arg2 = reinterpret_cast< csPlane3 * >(argp2);
   {
@@ -33667,7 +33667,7 @@ SWIGINTERN PyObject *_wrap_csIntersect3_BoxFrustum__SWIG_0(PyObject *SWIGUNUSEDP
     SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect3_BoxFrustum" "', argument " "4"" of type '" "uint32 &""'"); 
   }
   arg4 = reinterpret_cast< uint32 * >(argp4);
-  result = (bool)csIntersect3::BoxFrustum((csBox3 const &)*arg1,arg2,arg3,*arg4);
+  result = (bool)csIntersect3::BoxFrustum((csBox3 const &)*arg1,(csPlane3 const *)arg2,arg3,*arg4);
   resultobj = SWIG_From_bool(static_cast< bool >(result));
   return resultobj;
 fail:
