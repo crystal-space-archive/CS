@@ -2501,20 +2501,22 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t swig_types[1106]
 #define SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1107]
 #define SWIGTYPE_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1108]
-#define SWIGTYPE_p_size_t swig_types[1109]
-#define SWIGTYPE_p_uint16_t swig_types[1110]
-#define SWIGTYPE_p_uint32_t swig_types[1111]
-#define SWIGTYPE_p_uint64_t swig_types[1112]
-#define SWIGTYPE_p_uint8_t swig_types[1113]
-#define SWIGTYPE_p_uint_least64_t swig_types[1114]
-#define SWIGTYPE_p_unsigned_char swig_types[1115]
-#define SWIGTYPE_p_unsigned_int swig_types[1116]
-#define SWIGTYPE_p_unsigned_long swig_types[1117]
-#define SWIGTYPE_p_utf32_char swig_types[1118]
-#define SWIGTYPE_p_void swig_types[1119]
-#define SWIGTYPE_p_wchar_t swig_types[1120]
-static swig_type_info *swig_types[1122];
-static swig_module_info swig_module = {swig_types, 1121, 0, 0, 0, 0};
+#define SWIGTYPE_p_scfInterfaceMetadata swig_types[1109]
+#define SWIGTYPE_p_scfInterfaceMetadataList swig_types[1110]
+#define SWIGTYPE_p_size_t swig_types[1111]
+#define SWIGTYPE_p_uint16_t swig_types[1112]
+#define SWIGTYPE_p_uint32_t swig_types[1113]
+#define SWIGTYPE_p_uint64_t swig_types[1114]
+#define SWIGTYPE_p_uint8_t swig_types[1115]
+#define SWIGTYPE_p_uint_least64_t swig_types[1116]
+#define SWIGTYPE_p_unsigned_char swig_types[1117]
+#define SWIGTYPE_p_unsigned_int swig_types[1118]
+#define SWIGTYPE_p_unsigned_long swig_types[1119]
+#define SWIGTYPE_p_utf32_char swig_types[1120]
+#define SWIGTYPE_p_void swig_types[1121]
+#define SWIGTYPE_p_wchar_t swig_types[1122]
+static swig_type_info *swig_types[1124];
+static swig_module_info swig_module = {swig_types, 1123, 0, 0, 0, 0};
 #define SWIG_TypeQuery(name) SWIG_TypeQueryModule(&swig_module, &swig_module, name)
 #define SWIG_MangledTypeQuery(name) SWIG_MangledTypeQueryModule(&swig_module, &swig_module, name)
 
@@ -4849,6 +4851,433 @@ XS(_wrap_scfCompatibleVersion) {
 }
 
 
+XS(_wrap_scfInterfaceMetadata_interfaceName_set) {
+  {
+    scfInterfaceMetadata *arg1 = (scfInterfaceMetadata *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: scfInterfaceMetadata_interfaceName_set(self,interfaceName);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadata, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadata_interfaceName_set" "', argument " "1"" of type '" "scfInterfaceMetadata *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadata * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "scfInterfaceMetadata_interfaceName_set" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = buf2;
+    if (arg2) {
+      size_t size = strlen(arg2) + 1;
+      arg1->interfaceName = reinterpret_cast< char* >(memcpy((new char[size]), arg2, sizeof(char)*(size)));
+    } else {
+      arg1->interfaceName = 0;
+    }
+    
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_scfInterfaceMetadata_interfaceName_get) {
+  {
+    scfInterfaceMetadata *arg1 = (scfInterfaceMetadata *) 0 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: scfInterfaceMetadata_interfaceName_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadata, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadata_interfaceName_get" "', argument " "1"" of type '" "scfInterfaceMetadata *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadata * >(argp1);
+    result = (char *) ((arg1)->interfaceName);
+    ST(argvi) = SWIG_FromCharPtr(result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_scfInterfaceMetadata_interfaceID_set) {
+  {
+    scfInterfaceMetadata *arg1 = (scfInterfaceMetadata *) 0 ;
+    scfInterfaceID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: scfInterfaceMetadata_interfaceID_set(self,interfaceID);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadata, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadata_interfaceID_set" "', argument " "1"" of type '" "scfInterfaceMetadata *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadata * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "scfInterfaceMetadata_interfaceID_set" "', argument " "2"" of type '" "scfInterfaceID""'");
+    } 
+    arg2 = static_cast< scfInterfaceID >(val2);
+    if (arg1) (arg1)->interfaceID = arg2;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_scfInterfaceMetadata_interfaceID_get) {
+  {
+    scfInterfaceMetadata *arg1 = (scfInterfaceMetadata *) 0 ;
+    scfInterfaceID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: scfInterfaceMetadata_interfaceID_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadata, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadata_interfaceID_get" "', argument " "1"" of type '" "scfInterfaceMetadata *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadata * >(argp1);
+    result = (scfInterfaceID) ((arg1)->interfaceID);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_scfInterfaceMetadata_interfaceVersion_set) {
+  {
+    scfInterfaceMetadata *arg1 = (scfInterfaceMetadata *) 0 ;
+    scfInterfaceVersion arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: scfInterfaceMetadata_interfaceVersion_set(self,interfaceVersion);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadata, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadata_interfaceVersion_set" "', argument " "1"" of type '" "scfInterfaceMetadata *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadata * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "scfInterfaceMetadata_interfaceVersion_set" "', argument " "2"" of type '" "scfInterfaceVersion""'");
+    } 
+    arg2 = static_cast< scfInterfaceVersion >(val2);
+    if (arg1) (arg1)->interfaceVersion = arg2;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_scfInterfaceMetadata_interfaceVersion_get) {
+  {
+    scfInterfaceMetadata *arg1 = (scfInterfaceMetadata *) 0 ;
+    scfInterfaceVersion result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: scfInterfaceMetadata_interfaceVersion_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadata, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadata_interfaceVersion_get" "', argument " "1"" of type '" "scfInterfaceMetadata *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadata * >(argp1);
+    result = (scfInterfaceVersion) ((arg1)->interfaceVersion);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_new_scfInterfaceMetadata) {
+  {
+    scfInterfaceMetadata *result = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: new_scfInterfaceMetadata();");
+    }
+    result = (scfInterfaceMetadata *)new scfInterfaceMetadata();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_scfInterfaceMetadata, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_scfInterfaceMetadata) {
+  {
+    scfInterfaceMetadata *arg1 = (scfInterfaceMetadata *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_scfInterfaceMetadata(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadata, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_scfInterfaceMetadata" "', argument " "1"" of type '" "scfInterfaceMetadata *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadata * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_scfInterfaceMetadataList_metadata_set) {
+  {
+    scfInterfaceMetadataList *arg1 = (scfInterfaceMetadataList *) 0 ;
+    scfInterfaceMetadata *arg2 = (scfInterfaceMetadata *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: scfInterfaceMetadataList_metadata_set(self,metadata);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadataList, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadataList_metadata_set" "', argument " "1"" of type '" "scfInterfaceMetadataList *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadataList * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_scfInterfaceMetadata, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "scfInterfaceMetadataList_metadata_set" "', argument " "2"" of type '" "scfInterfaceMetadata *""'"); 
+    }
+    arg2 = reinterpret_cast< scfInterfaceMetadata * >(argp2);
+    if (arg1) (arg1)->metadata = arg2;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_scfInterfaceMetadataList_metadata_get) {
+  {
+    scfInterfaceMetadataList *arg1 = (scfInterfaceMetadataList *) 0 ;
+    scfInterfaceMetadata *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: scfInterfaceMetadataList_metadata_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadataList, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadataList_metadata_get" "', argument " "1"" of type '" "scfInterfaceMetadataList *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadataList * >(argp1);
+    result = (scfInterfaceMetadata *) ((arg1)->metadata);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_scfInterfaceMetadata, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_scfInterfaceMetadataList_metadataCount_set) {
+  {
+    scfInterfaceMetadataList *arg1 = (scfInterfaceMetadataList *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: scfInterfaceMetadataList_metadataCount_set(self,metadataCount);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadataList, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadataList_metadataCount_set" "', argument " "1"" of type '" "scfInterfaceMetadataList *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadataList * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "scfInterfaceMetadataList_metadataCount_set" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    if (arg1) (arg1)->metadataCount = arg2;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_scfInterfaceMetadataList_metadataCount_get) {
+  {
+    scfInterfaceMetadataList *arg1 = (scfInterfaceMetadataList *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: scfInterfaceMetadataList_metadataCount_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadataList, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "scfInterfaceMetadataList_metadataCount_get" "', argument " "1"" of type '" "scfInterfaceMetadataList *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadataList * >(argp1);
+    result =  ((arg1)->metadataCount);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_new_scfInterfaceMetadataList) {
+  {
+    scfInterfaceMetadataList *result = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: new_scfInterfaceMetadataList();");
+    }
+    result = (scfInterfaceMetadataList *)new scfInterfaceMetadataList();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_scfInterfaceMetadataList, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_scfInterfaceMetadataList) {
+  {
+    scfInterfaceMetadataList *arg1 = (scfInterfaceMetadataList *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_scfInterfaceMetadataList(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_scfInterfaceMetadataList, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_scfInterfaceMetadataList" "', argument " "1"" of type '" "scfInterfaceMetadataList *""'"); 
+    }
+    arg1 = reinterpret_cast< scfInterfaceMetadataList * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iBase_IncRef) {
   {
     iBase *arg1 = (iBase *) 0 ;
@@ -5047,6 +5476,34 @@ XS(_wrap_iBase_RemoveRefOwner) {
     XSRETURN(argvi);
   fail:
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iBase_GetInterfaceMetadata) {
+  {
+    iBase *arg1 = (iBase *) 0 ;
+    scfInterfaceMetadataList *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iBase_GetInterfaceMetadata(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iBase, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBase_GetInterfaceMetadata" "', argument " "1"" of type '" "iBase *""'"); 
+    }
+    arg1 = reinterpret_cast< iBase * >(argp1);
+    result = (scfInterfaceMetadataList *)(arg1)->GetInterfaceMetadata();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_scfInterfaceMetadataList, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -73573,34 +74030,6 @@ XS(_wrap_iTriangleMesh_GetTriangleByIndex) {
 }
 
 
-XS(_wrap_new_csPath) {
-  {
-    int arg1 ;
-    csPath *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: new_csPath(p);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csPath" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    result = (csPath *)new csPath(arg1);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csPath, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_delete_csPath) {
   {
     csPath *arg1 = (csPath *) 0 ;
@@ -75379,24 +75808,6 @@ XS(_wrap_pycsTriangleMeshBox_RemoveRefOwner) {
 }
 
 
-XS(_wrap_new_csPolygonMesh) {
-  {
-    csPolygonMesh *result = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 0) || (items > 0)) {
-      SWIG_croak("Usage: new_csPolygonMesh();");
-    }
-    result = (csPolygonMesh *)new csPolygonMesh();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csPolygonMesh, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    XSRETURN(argvi);
-  fail:
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_delete_csPolygonMesh) {
   {
     csPolygonMesh *arg1 = (csPolygonMesh *) 0 ;
@@ -75949,37 +76360,6 @@ XS(_wrap_csPolygonMesh_GetChangeNumber) {
 }
 
 
-XS(_wrap_new_csPolygonMeshBox) {
-  {
-    csBox3 *arg1 = 0 ;
-    csPolygonMeshBox *result = 0 ;
-    void *argp1 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: new_csPolygonMeshBox(box);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csBox3,  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csPolygonMeshBox" "', argument " "1"" of type '" "csBox3 const &""'"); 
-    }
-    if (!argp1) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_csPolygonMeshBox" "', argument " "1"" of type '" "csBox3 const &""'"); 
-    }
-    arg1 = reinterpret_cast< csBox3 * >(argp1);
-    result = (csPolygonMeshBox *)new csPolygonMeshBox((csBox3 const &)*arg1);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csPolygonMeshBox, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_delete_csPolygonMeshBox) {
   {
     csPolygonMeshBox *arg1 = (csPolygonMeshBox *) 0 ;
@@ -76242,104 +76622,6 @@ XS(_wrap_csPolygonMeshBox_GetChangeNumber) {
     
     SWIG_croak_null();
   }
-}
-
-
-XS(_wrap_new_csTriangleMesh__SWIG_0) {
-  {
-    csTriangleMesh *result = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 0) || (items > 0)) {
-      SWIG_croak("Usage: new_csTriangleMesh();");
-    }
-    result = (csTriangleMesh *)new csTriangleMesh();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csTriangleMesh, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    XSRETURN(argvi);
-  fail:
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csTriangleMesh__SWIG_1) {
-  {
-    csTriangleMesh *arg1 = 0 ;
-    csTriangleMesh *result = 0 ;
-    void *argp1 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: new_csTriangleMesh(mesh);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csTriangleMesh,  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csTriangleMesh" "', argument " "1"" of type '" "csTriangleMesh const &""'"); 
-    }
-    if (!argp1) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_csTriangleMesh" "', argument " "1"" of type '" "csTriangleMesh const &""'"); 
-    }
-    arg1 = reinterpret_cast< csTriangleMesh * >(argp1);
-    result = (csTriangleMesh *)new csTriangleMesh((csTriangleMesh const &)*arg1);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csTriangleMesh, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csTriangleMesh) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 0) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csTriangleMesh, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csTriangleMesh__SWIG_0); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csTriangleMesh__SWIG_1); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'new_csTriangleMesh'");
-  XSRETURN(0);
 }
 
 
@@ -77529,37 +77811,6 @@ XS(_wrap_csTriangleVertices_GetVertex) {
     XSRETURN(argvi);
   fail:
     
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csTriangleMeshBox) {
-  {
-    csBox3 *arg1 = 0 ;
-    csTriangleMeshBox *result = 0 ;
-    void *argp1 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: new_csTriangleMeshBox(box);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csBox3,  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csTriangleMeshBox" "', argument " "1"" of type '" "csBox3 const &""'"); 
-    }
-    if (!argp1) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_csTriangleMeshBox" "', argument " "1"" of type '" "csBox3 const &""'"); 
-    }
-    arg1 = reinterpret_cast< csBox3 * >(argp1);
-    result = (csTriangleMeshBox *)new csTriangleMeshBox((csBox3 const &)*arg1);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csTriangleMeshBox, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
     
     SWIG_croak_null();
   }
@@ -205716,222 +205967,6 @@ XS(_wrap_scfConfigFile_RemoveRefOwner) {
 }
 
 
-XS(_wrap_new_csConfigFile__SWIG_0) {
-  {
-    char *arg1 = (char *) 0 ;
-    iVFS *arg2 = (iVFS *) 0 ;
-    csConfigFile *result = 0 ;
-    int res1 ;
-    char *buf1 = 0 ;
-    int alloc1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: new_csConfigFile(Filename,iVFS *);");
-    }
-    res1 = SWIG_AsCharPtrAndSize(ST(0), &buf1, NULL, &alloc1);
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csConfigFile" "', argument " "1"" of type '" "char const *""'");
-    }
-    arg1 = buf1;
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iVFS, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csConfigFile" "', argument " "2"" of type '" "iVFS *""'"); 
-    }
-    arg2 = reinterpret_cast< iVFS * >(argp2);
-    result = (csConfigFile *)new csConfigFile((char const *)arg1,arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csConfigFile, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    if (alloc1 == SWIG_NEWOBJ) delete[] buf1;
-    
-    XSRETURN(argvi);
-  fail:
-    if (alloc1 == SWIG_NEWOBJ) delete[] buf1;
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csConfigFile__SWIG_1) {
-  {
-    char *arg1 = (char *) 0 ;
-    csConfigFile *result = 0 ;
-    int res1 ;
-    char *buf1 = 0 ;
-    int alloc1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: new_csConfigFile(Filename);");
-    }
-    res1 = SWIG_AsCharPtrAndSize(ST(0), &buf1, NULL, &alloc1);
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csConfigFile" "', argument " "1"" of type '" "char const *""'");
-    }
-    arg1 = buf1;
-    result = (csConfigFile *)new csConfigFile((char const *)arg1);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csConfigFile, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    if (alloc1 == SWIG_NEWOBJ) delete[] buf1;
-    XSRETURN(argvi);
-  fail:
-    if (alloc1 == SWIG_NEWOBJ) delete[] buf1;
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csConfigFile__SWIG_2) {
-  {
-    csConfigFile *result = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 0) || (items > 0)) {
-      SWIG_croak("Usage: new_csConfigFile();");
-    }
-    result = (csConfigFile *)new csConfigFile();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csConfigFile, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    XSRETURN(argvi);
-  fail:
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csConfigFile__SWIG_3) {
-  {
-    iBase *arg1 = (iBase *) 0 ;
-    csConfigFile *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: new_csConfigFile(iBase *);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iBase, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csConfigFile" "', argument " "1"" of type '" "iBase *""'"); 
-    }
-    arg1 = reinterpret_cast< iBase * >(argp1);
-    result = (csConfigFile *)new csConfigFile(arg1);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csConfigFile, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csConfigFile) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 0) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iBase, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        int res = SWIG_AsCharPtrAndSize(ST(0), 0, NULL, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 3;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_3:
-    
-    if (items == 2) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        int res = SWIG_AsCharPtrAndSize(ST(0), 0, NULL, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_4;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iVFS, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_4;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 4;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_4:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csConfigFile__SWIG_2); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csConfigFile__SWIG_3); return;
-    case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csConfigFile__SWIG_1); return;
-    case 4:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csConfigFile__SWIG_0); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'new_csConfigFile'");
-  XSRETURN(0);
-}
-
-
 XS(_wrap_delete_csConfigFile) {
   {
     csConfigFile *arg1 = (csConfigFile *) 0 ;
@@ -229045,1132 +229080,6 @@ XS(_wrap_csImageMemoryBase_RemoveRefOwner) {
     
     SWIG_croak_null();
   }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_1) {
-  {
-    int arg1 ;
-    int arg2 ;
-    int arg3 ;
-    csImageMemory *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int val3 ;
-    int ecode3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: new_csImageMemory(width,height,format);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "new_csImageMemory" "', argument " "3"" of type '" "int""'");
-    } 
-    arg3 = static_cast< int >(val3);
-    result = (csImageMemory *)new csImageMemory(arg1,arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_2) {
-  {
-    int arg1 ;
-    int arg2 ;
-    csImageMemory *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: new_csImageMemory(width,height);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    result = (csImageMemory *)new csImageMemory(arg1,arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_3) {
-  {
-    int arg1 ;
-    int arg2 ;
-    int arg3 ;
-    int arg4 ;
-    csImageMemory *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int val3 ;
-    int ecode3 = 0 ;
-    int val4 ;
-    int ecode4 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 4) || (items > 4)) {
-      SWIG_croak("Usage: new_csImageMemory(width,height,depth,format);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "new_csImageMemory" "', argument " "3"" of type '" "int""'");
-    } 
-    arg3 = static_cast< int >(val3);
-    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "new_csImageMemory" "', argument " "4"" of type '" "int""'");
-    } 
-    arg4 = static_cast< int >(val4);
-    result = (csImageMemory *)new csImageMemory(arg1,arg2,arg3,arg4);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_4) {
-  {
-    int arg1 ;
-    int arg2 ;
-    void *arg3 = (void *) 0 ;
-    bool arg4 ;
-    int arg5 ;
-    csRGBpixel *arg6 = (csRGBpixel *) 0 ;
-    csImageMemory *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int res3 ;
-    bool val4 ;
-    int ecode4 = 0 ;
-    int val5 ;
-    int ecode5 = 0 ;
-    void *argp6 = 0 ;
-    int res6 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 6) || (items > 6)) {
-      SWIG_croak("Usage: new_csImageMemory(width,height,buffer,destroy,format,palette);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    res3 = SWIG_ConvertPtr(ST(2),SWIG_as_voidptrptr(&arg3), 0, 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csImageMemory" "', argument " "3"" of type '" "void *""'"); 
-    }
-    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "new_csImageMemory" "', argument " "4"" of type '" "bool""'");
-    } 
-    arg4 = static_cast< bool >(val4);
-    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
-    if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "new_csImageMemory" "', argument " "5"" of type '" "int""'");
-    } 
-    arg5 = static_cast< int >(val5);
-    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_csRGBpixel, 0 |  0 );
-    if (!SWIG_IsOK(res6)) {
-      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "new_csImageMemory" "', argument " "6"" of type '" "csRGBpixel *""'"); 
-    }
-    arg6 = reinterpret_cast< csRGBpixel * >(argp6);
-    result = (csImageMemory *)new csImageMemory(arg1,arg2,arg3,arg4,arg5,arg6);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_5) {
-  {
-    int arg1 ;
-    int arg2 ;
-    void *arg3 = (void *) 0 ;
-    bool arg4 ;
-    int arg5 ;
-    csImageMemory *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int res3 ;
-    bool val4 ;
-    int ecode4 = 0 ;
-    int val5 ;
-    int ecode5 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 5) || (items > 5)) {
-      SWIG_croak("Usage: new_csImageMemory(width,height,buffer,destroy,format);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    res3 = SWIG_ConvertPtr(ST(2),SWIG_as_voidptrptr(&arg3), 0, 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csImageMemory" "', argument " "3"" of type '" "void *""'"); 
-    }
-    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "new_csImageMemory" "', argument " "4"" of type '" "bool""'");
-    } 
-    arg4 = static_cast< bool >(val4);
-    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
-    if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "new_csImageMemory" "', argument " "5"" of type '" "int""'");
-    } 
-    arg5 = static_cast< int >(val5);
-    result = (csImageMemory *)new csImageMemory(arg1,arg2,arg3,arg4,arg5);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_6) {
-  {
-    int arg1 ;
-    int arg2 ;
-    void *arg3 = (void *) 0 ;
-    bool arg4 ;
-    csImageMemory *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int res3 ;
-    bool val4 ;
-    int ecode4 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 4) || (items > 4)) {
-      SWIG_croak("Usage: new_csImageMemory(width,height,buffer,destroy);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    res3 = SWIG_ConvertPtr(ST(2),SWIG_as_voidptrptr(&arg3), 0, 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csImageMemory" "', argument " "3"" of type '" "void *""'"); 
-    }
-    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "new_csImageMemory" "', argument " "4"" of type '" "bool""'");
-    } 
-    arg4 = static_cast< bool >(val4);
-    result = (csImageMemory *)new csImageMemory(arg1,arg2,arg3,arg4);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_7) {
-  {
-    int arg1 ;
-    int arg2 ;
-    void *arg3 = (void *) 0 ;
-    int arg4 ;
-    csRGBpixel *arg5 = (csRGBpixel *) 0 ;
-    csImageMemory *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int res3 ;
-    int val4 ;
-    int ecode4 = 0 ;
-    void *argp5 = 0 ;
-    int res5 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 5) || (items > 5)) {
-      SWIG_croak("Usage: new_csImageMemory(width,height,buffer,format,palette);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    res3 = SWIG_ConvertPtr(ST(2),SWIG_as_voidptrptr(&arg3), 0, 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csImageMemory" "', argument " "3"" of type '" "void const *""'"); 
-    }
-    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "new_csImageMemory" "', argument " "4"" of type '" "int""'");
-    } 
-    arg4 = static_cast< int >(val4);
-    res5 = SWIG_ConvertPtr(ST(4), &argp5,SWIGTYPE_p_csRGBpixel, 0 |  0 );
-    if (!SWIG_IsOK(res5)) {
-      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "new_csImageMemory" "', argument " "5"" of type '" "csRGBpixel const *""'"); 
-    }
-    arg5 = reinterpret_cast< csRGBpixel * >(argp5);
-    result = (csImageMemory *)new csImageMemory(arg1,arg2,(void const *)arg3,arg4,(csRGBpixel const *)arg5);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_8) {
-  {
-    int arg1 ;
-    int arg2 ;
-    void *arg3 = (void *) 0 ;
-    int arg4 ;
-    csImageMemory *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int res3 ;
-    int val4 ;
-    int ecode4 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 4) || (items > 4)) {
-      SWIG_croak("Usage: new_csImageMemory(width,height,buffer,format);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    res3 = SWIG_ConvertPtr(ST(2),SWIG_as_voidptrptr(&arg3), 0, 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csImageMemory" "', argument " "3"" of type '" "void const *""'"); 
-    }
-    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "new_csImageMemory" "', argument " "4"" of type '" "int""'");
-    } 
-    arg4 = static_cast< int >(val4);
-    result = (csImageMemory *)new csImageMemory(arg1,arg2,(void const *)arg3,arg4);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_9) {
-  {
-    int arg1 ;
-    int arg2 ;
-    void *arg3 = (void *) 0 ;
-    csImageMemory *result = 0 ;
-    int val1 ;
-    int ecode1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int res3 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: new_csImageMemory(width,height,buffer);");
-    }
-    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
-    if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "int""'");
-    } 
-    arg1 = static_cast< int >(val1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    res3 = SWIG_ConvertPtr(ST(2),SWIG_as_voidptrptr(&arg3), 0, 0);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csImageMemory" "', argument " "3"" of type '" "void const *""'"); 
-    }
-    result = (csImageMemory *)new csImageMemory(arg1,arg2,(void const *)arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_10) {
-  {
-    iImage *arg1 = (iImage *) 0 ;
-    csImageMemory *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: new_csImageMemory(source);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iImage, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "iImage *""'"); 
-    }
-    arg1 = reinterpret_cast< iImage * >(argp1);
-    result = (csImageMemory *)new csImageMemory(arg1);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory__SWIG_11) {
-  {
-    iImage *arg1 = (iImage *) 0 ;
-    int arg2 ;
-    csImageMemory *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: new_csImageMemory(source,newFormat);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iImage, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csImageMemory" "', argument " "1"" of type '" "iImage *""'"); 
-    }
-    arg1 = reinterpret_cast< iImage * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csImageMemory" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    result = (csImageMemory *)new csImageMemory(arg1,arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csImageMemory, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csImageMemory) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iImage, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_1:
-    
-    if (items == 2) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iImage, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-    if (items == 2) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 3;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_3:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_4;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_4;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *ptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &ptr, 0, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_4;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 4;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_4:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_5;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_5;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_5;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 5;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_5:
-    
-    if (items == 4) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_6;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_6;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *ptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &ptr, 0, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_6;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_6;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 6;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_6:
-    
-    if (items == 4) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *ptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &ptr, 0, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 7;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_7:
-    
-    if (items == 4) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_8;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_8;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_8;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_8;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 8;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_8:
-    
-    if (items == 5) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_9;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_9;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *ptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &ptr, 0, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_9;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_9;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_9;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 9;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_9:
-    
-    if (items == 5) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_10;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_10;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *ptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &ptr, 0, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_10;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_10;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(4), &vptr, SWIGTYPE_p_csRGBpixel, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_10;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 10;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_10:
-    
-    if (items == 6) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_11;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_11;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *ptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &ptr, 0, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_11;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_11;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_11;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_csRGBpixel, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_11;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 11;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_11:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_10); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_11); return;
-    case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_2); return;
-    case 4:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_9); return;
-    case 5:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_1); return;
-    case 6:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_6); return;
-    case 7:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_8); return;
-    case 8:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_3); return;
-    case 9:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_5); return;
-    case 10:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_7); return;
-    case 11:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csImageMemory__SWIG_4); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'new_csImageMemory'");
-  XSRETURN(0);
 }
 
 
@@ -268771,155 +267680,6 @@ XS(_wrap_pycsObject_RemoveRefOwner) {
 }
 
 
-XS(_wrap_new_csObject__SWIG_0) {
-  {
-    iBase *arg1 = (iBase *) 0 ;
-    csObject *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: new_csObject(pParent);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iBase, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csObject" "', argument " "1"" of type '" "iBase *""'"); 
-    }
-    arg1 = reinterpret_cast< iBase * >(argp1);
-    result = (csObject *)new csObject(arg1);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csObject, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csObject__SWIG_1) {
-  {
-    csObject *result = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 0) || (items > 0)) {
-      SWIG_croak("Usage: new_csObject();");
-    }
-    result = (csObject *)new csObject();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csObject, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    XSRETURN(argvi);
-  fail:
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csObject__SWIG_2) {
-  {
-    csObject *arg1 = 0 ;
-    csObject *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: new_csObject(o);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csObject,  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csObject" "', argument " "1"" of type '" "csObject &""'"); 
-    }
-    if (!argp1) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_csObject" "', argument " "1"" of type '" "csObject &""'"); 
-    }
-    arg1 = reinterpret_cast< csObject * >(argp1);
-    result = (csObject *)new csObject(*arg1);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csObject, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csObject) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 0) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csObject, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iBase, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 3;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_3:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csObject__SWIG_1); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csObject__SWIG_2); return;
-    case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csObject__SWIG_0); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'new_csObject'");
-  XSRETURN(0);
-}
-
-
 XS(_wrap_delete_csObject) {
   {
     csObject *arg1 = (csObject *) 0 ;
@@ -270002,651 +268762,6 @@ XS(_wrap_pycsColliderWrapper_RemoveRefOwner) {
     
     SWIG_croak_null();
   }
-}
-
-
-XS(_wrap_new_csColliderWrapper__SWIG_0) {
-  {
-    csObject *arg1 = 0 ;
-    iCollideSystem *arg2 = (iCollideSystem *) 0 ;
-    iPolygonMesh *arg3 = (iPolygonMesh *) 0 ;
-    csColliderWrapper *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: new_csColliderWrapper(parent,collide_system,mesh);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csObject,  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "csObject &""'"); 
-    }
-    if (!argp1) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "csObject &""'"); 
-    }
-    arg1 = reinterpret_cast< csObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
-    }
-    arg2 = reinterpret_cast< iCollideSystem * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iPolygonMesh, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iPolygonMesh *""'"); 
-    }
-    arg3 = reinterpret_cast< iPolygonMesh * >(argp3);
-    result = (csColliderWrapper *)new csColliderWrapper(*arg1,arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csColliderWrapper__SWIG_1) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    iCollideSystem *arg2 = (iCollideSystem *) 0 ;
-    iPolygonMesh *arg3 = (iPolygonMesh *) 0 ;
-    csColliderWrapper *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: new_csColliderWrapper(parent,collide_system,mesh);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "iObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
-    }
-    arg2 = reinterpret_cast< iCollideSystem * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iPolygonMesh, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iPolygonMesh *""'"); 
-    }
-    arg3 = reinterpret_cast< iPolygonMesh * >(argp3);
-    result = (csColliderWrapper *)new csColliderWrapper(arg1,arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csColliderWrapper__SWIG_2) {
-  {
-    csObject *arg1 = 0 ;
-    iCollideSystem *arg2 = (iCollideSystem *) 0 ;
-    iTriangleMesh *arg3 = (iTriangleMesh *) 0 ;
-    csColliderWrapper *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: new_csColliderWrapper(parent,collide_system,mesh);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csObject,  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "csObject &""'"); 
-    }
-    if (!argp1) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "csObject &""'"); 
-    }
-    arg1 = reinterpret_cast< csObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
-    }
-    arg2 = reinterpret_cast< iCollideSystem * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iTriangleMesh *""'"); 
-    }
-    arg3 = reinterpret_cast< iTriangleMesh * >(argp3);
-    result = (csColliderWrapper *)new csColliderWrapper(*arg1,arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csColliderWrapper__SWIG_3) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    iCollideSystem *arg2 = (iCollideSystem *) 0 ;
-    iTriangleMesh *arg3 = (iTriangleMesh *) 0 ;
-    csColliderWrapper *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: new_csColliderWrapper(parent,collide_system,mesh);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "iObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
-    }
-    arg2 = reinterpret_cast< iCollideSystem * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iTriangleMesh, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iTriangleMesh *""'"); 
-    }
-    arg3 = reinterpret_cast< iTriangleMesh * >(argp3);
-    result = (csColliderWrapper *)new csColliderWrapper(arg1,arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csColliderWrapper__SWIG_4) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    iCollideSystem *arg2 = (iCollideSystem *) 0 ;
-    iTerraFormer *arg3 = (iTerraFormer *) 0 ;
-    csColliderWrapper *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: new_csColliderWrapper(parent,collide_system,terrain);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "iObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
-    }
-    arg2 = reinterpret_cast< iCollideSystem * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iTerraFormer, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iTerraFormer *""'"); 
-    }
-    arg3 = reinterpret_cast< iTerraFormer * >(argp3);
-    result = (csColliderWrapper *)new csColliderWrapper(arg1,arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csColliderWrapper__SWIG_5) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    iCollideSystem *arg2 = (iCollideSystem *) 0 ;
-    iTerrainSystem *arg3 = (iTerrainSystem *) 0 ;
-    csColliderWrapper *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: new_csColliderWrapper(parent,collide_system,terrain);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "iObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
-    }
-    arg2 = reinterpret_cast< iCollideSystem * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iTerrainSystem, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iTerrainSystem *""'"); 
-    }
-    arg3 = reinterpret_cast< iTerrainSystem * >(argp3);
-    result = (csColliderWrapper *)new csColliderWrapper(arg1,arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csColliderWrapper__SWIG_6) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    iCollideSystem *arg2 = (iCollideSystem *) 0 ;
-    iCollider *arg3 = (iCollider *) 0 ;
-    csColliderWrapper *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: new_csColliderWrapper(parent,collide_system,collider);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csColliderWrapper" "', argument " "1"" of type '" "iObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollideSystem, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "new_csColliderWrapper" "', argument " "2"" of type '" "iCollideSystem *""'"); 
-    }
-    arg2 = reinterpret_cast< iCollideSystem * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iCollider, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "new_csColliderWrapper" "', argument " "3"" of type '" "iCollider *""'"); 
-    }
-    arg3 = reinterpret_cast< iCollider * >(argp3);
-    result = (csColliderWrapper *)new csColliderWrapper(arg1,arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColliderWrapper, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csColliderWrapper) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csObject, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollideSystem, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iPolygonMesh, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_1:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csObject, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollideSystem, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTriangleMesh, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObject, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollideSystem, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iPolygonMesh, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 3;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_3:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObject, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_4;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollideSystem, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_4;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTriangleMesh, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_4;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 4;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_4:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObject, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_5;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollideSystem, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_5;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTerraFormer, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_5;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 5;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_5:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObject, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_6;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollideSystem, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_6;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iTerrainSystem, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_6;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 6;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_6:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObject, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollideSystem, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iCollider, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 7;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_7:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_0); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_2); return;
-    case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_1); return;
-    case 4:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_3); return;
-    case 5:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_4); return;
-    case 6:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_5); return;
-    case 7:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csColliderWrapper__SWIG_6); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'new_csColliderWrapper'");
-  XSRETURN(0);
 }
 
 
@@ -291242,6 +289357,8 @@ static swig_type_info _swigt__p_scfImplementation1TcsTriangleMeshBox_iTriangleMe
 static swig_type_info _swigt__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t = {"_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t", "scfImplementation1<csTriangleMesh,iTriangleMesh > *", 0, 0, (void*)"cspace::pycsTriangleMesh", 0};
 static swig_type_info _swigt__p_scfImplementationExt0TcsImageMemory_csImageBase_t = {"_p_scfImplementationExt0TcsImageMemory_csImageBase_t", "scfImplementationExt0<csImageMemory,csImageBase > *", 0, 0, (void*)"cspace::csImageMemoryBase", 0};
 static swig_type_info _swigt__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t = {"_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t", "scfImplementationExt1<csColliderWrapper,csObject,scfFakeInterface<csColliderWrapper > > *", 0, 0, (void*)"cspace::pycsColliderWrapper", 0};
+static swig_type_info _swigt__p_scfInterfaceMetadata = {"_p_scfInterfaceMetadata", "scfInterfaceMetadata *", 0, 0, (void*)"cspace::scfInterfaceMetadata", 0};
+static swig_type_info _swigt__p_scfInterfaceMetadataList = {"_p_scfInterfaceMetadataList", "scfInterfaceMetadataList *", 0, 0, (void*)"cspace::scfInterfaceMetadataList", 0};
 static swig_type_info _swigt__p_size_t = {"_p_size_t", "size_t *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint16_t = {"_p_uint16_t", "uint16_t *|uint16 *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint32_t = {"_p_uint32_t", "uint32_t *|uint32 *", 0, 0, (void*)0, 0};
@@ -292365,6 +290482,8 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t,
   &_swigt__p_scfImplementationExt0TcsImageMemory_csImageBase_t,
   &_swigt__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t,
+  &_swigt__p_scfInterfaceMetadata,
+  &_swigt__p_scfInterfaceMetadataList,
   &_swigt__p_size_t,
   &_swigt__p_uint16_t,
   &_swigt__p_uint32_t,
@@ -293488,6 +291607,8 @@ static swig_cast_info _swigc__p_scfImplementation1TcsTriangleMeshBox_iTriangleMe
 static swig_cast_info _swigc__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t[] = {  {&_swigt__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t, 0, 0, 0},  {&_swigt__p_csTriangleMesh, _p_csTriangleMeshTo_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_scfImplementationExt0TcsImageMemory_csImageBase_t[] = {  {&_swigt__p_scfImplementationExt0TcsImageMemory_csImageBase_t, 0, 0, 0},  {&_swigt__p_csImageMemory, _p_csImageMemoryTo_p_scfImplementationExt0TcsImageMemory_csImageBase_t, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t[] = {  {&_swigt__p_csColliderWrapper, _p_csColliderWrapperTo_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, 0, 0},  {&_swigt__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_scfInterfaceMetadata[] = {  {&_swigt__p_scfInterfaceMetadata, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_scfInterfaceMetadataList[] = {  {&_swigt__p_scfInterfaceMetadataList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_size_t[] = {  {&_swigt__p_size_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint16_t[] = {  {&_swigt__p_uint16_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint32_t[] = {  {&_swigt__p_uint32_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -294611,6 +292732,8 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t,
   _swigc__p_scfImplementationExt0TcsImageMemory_csImageBase_t,
   _swigc__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t,
+  _swigc__p_scfInterfaceMetadata,
+  _swigc__p_scfInterfaceMetadataList,
   _swigc__p_size_t,
   _swigc__p_uint16_t,
   _swigc__p_uint32_t,
@@ -294659,12 +292782,27 @@ static swig_command_info swig_commands[] = {
 {"cspacec::new_csArrayCapacityDefault", _wrap_new_csArrayCapacityDefault},
 {"cspacec::delete_csArrayCapacityDefault", _wrap_delete_csArrayCapacityDefault},
 {"cspacec::scfCompatibleVersion", _wrap_scfCompatibleVersion},
+{"cspacec::scfInterfaceMetadata_interfaceName_set", _wrap_scfInterfaceMetadata_interfaceName_set},
+{"cspacec::scfInterfaceMetadata_interfaceName_get", _wrap_scfInterfaceMetadata_interfaceName_get},
+{"cspacec::scfInterfaceMetadata_interfaceID_set", _wrap_scfInterfaceMetadata_interfaceID_set},
+{"cspacec::scfInterfaceMetadata_interfaceID_get", _wrap_scfInterfaceMetadata_interfaceID_get},
+{"cspacec::scfInterfaceMetadata_interfaceVersion_set", _wrap_scfInterfaceMetadata_interfaceVersion_set},
+{"cspacec::scfInterfaceMetadata_interfaceVersion_get", _wrap_scfInterfaceMetadata_interfaceVersion_get},
+{"cspacec::new_scfInterfaceMetadata", _wrap_new_scfInterfaceMetadata},
+{"cspacec::delete_scfInterfaceMetadata", _wrap_delete_scfInterfaceMetadata},
+{"cspacec::scfInterfaceMetadataList_metadata_set", _wrap_scfInterfaceMetadataList_metadata_set},
+{"cspacec::scfInterfaceMetadataList_metadata_get", _wrap_scfInterfaceMetadataList_metadata_get},
+{"cspacec::scfInterfaceMetadataList_metadataCount_set", _wrap_scfInterfaceMetadataList_metadataCount_set},
+{"cspacec::scfInterfaceMetadataList_metadataCount_get", _wrap_scfInterfaceMetadataList_metadataCount_get},
+{"cspacec::new_scfInterfaceMetadataList", _wrap_new_scfInterfaceMetadataList},
+{"cspacec::delete_scfInterfaceMetadataList", _wrap_delete_scfInterfaceMetadataList},
 {"cspacec::iBase_IncRef", _wrap_iBase_IncRef},
 {"cspacec::iBase_DecRef", _wrap_iBase_DecRef},
 {"cspacec::iBase_GetRefCount", _wrap_iBase_GetRefCount},
 {"cspacec::iBase_QueryInterface", _wrap_iBase_QueryInterface},
 {"cspacec::iBase_AddRefOwner", _wrap_iBase_AddRefOwner},
 {"cspacec::iBase_RemoveRefOwner", _wrap_iBase_RemoveRefOwner},
+{"cspacec::iBase_GetInterfaceMetadata", _wrap_iBase_GetInterfaceMetadata},
 {"cspacec::iBase_scfGetVersion", _wrap_iBase_scfGetVersion},
 {"cspacec::iSCF_RegisterClasses", _wrap_iSCF_RegisterClasses},
 {"cspacec::iSCF_ClassRegistered", _wrap_iSCF_ClassRegistered},
@@ -295689,7 +293827,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_iTriangleMesh", _wrap_delete_iTriangleMesh},
 {"cspacec::iTriangleMesh_GetVertexByIndex", _wrap_iTriangleMesh_GetVertexByIndex},
 {"cspacec::iTriangleMesh_GetTriangleByIndex", _wrap_iTriangleMesh_GetTriangleByIndex},
-{"cspacec::new_csPath", _wrap_new_csPath},
 {"cspacec::delete_csPath", _wrap_delete_csPath},
 {"cspacec::csPath_Length", _wrap_csPath_Length},
 {"cspacec::csPath_CalculateAtTime", _wrap_csPath_CalculateAtTime},
@@ -295738,7 +293875,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::pycsTriangleMeshBox_QueryInterface", _wrap_pycsTriangleMeshBox_QueryInterface},
 {"cspacec::pycsTriangleMeshBox_AddRefOwner", _wrap_pycsTriangleMeshBox_AddRefOwner},
 {"cspacec::pycsTriangleMeshBox_RemoveRefOwner", _wrap_pycsTriangleMeshBox_RemoveRefOwner},
-{"cspacec::new_csPolygonMesh", _wrap_new_csPolygonMesh},
 {"cspacec::delete_csPolygonMesh", _wrap_delete_csPolygonMesh},
 {"cspacec::csPolygonMesh_SetVertices", _wrap_csPolygonMesh_SetVertices},
 {"cspacec::csPolygonMesh_SetPolygons", _wrap_csPolygonMesh_SetPolygons},
@@ -295755,7 +293891,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csPolygonMesh_Unlock", _wrap_csPolygonMesh_Unlock},
 {"cspacec::csPolygonMesh_GetFlags", _wrap_csPolygonMesh_GetFlags},
 {"cspacec::csPolygonMesh_GetChangeNumber", _wrap_csPolygonMesh_GetChangeNumber},
-{"cspacec::new_csPolygonMeshBox", _wrap_new_csPolygonMeshBox},
 {"cspacec::delete_csPolygonMeshBox", _wrap_delete_csPolygonMeshBox},
 {"cspacec::csPolygonMeshBox_SetBox", _wrap_csPolygonMeshBox_SetBox},
 {"cspacec::csPolygonMeshBox_GetVertexCount", _wrap_csPolygonMeshBox_GetVertexCount},
@@ -295765,7 +293900,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csPolygonMeshBox_Unlock", _wrap_csPolygonMeshBox_Unlock},
 {"cspacec::csPolygonMeshBox_GetFlags", _wrap_csPolygonMeshBox_GetFlags},
 {"cspacec::csPolygonMeshBox_GetChangeNumber", _wrap_csPolygonMeshBox_GetChangeNumber},
-{"cspacec::new_csTriangleMesh", _wrap_new_csTriangleMesh},
 {"cspacec::delete_csTriangleMesh", _wrap_delete_csTriangleMesh},
 {"cspacec::csTriangleMesh_AddVertex", _wrap_csTriangleMesh_AddVertex},
 {"cspacec::csTriangleMesh_GetVertexCount", _wrap_csTriangleMesh_GetVertexCount},
@@ -295796,7 +293930,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csTriangleVertices_UpdateVertices", _wrap_csTriangleVertices_UpdateVertices},
 {"cspacec::csTriangleVertices_GetVertexCount", _wrap_csTriangleVertices_GetVertexCount},
 {"cspacec::csTriangleVertices_GetVertex", _wrap_csTriangleVertices_GetVertex},
-{"cspacec::new_csTriangleMeshBox", _wrap_new_csTriangleMeshBox},
 {"cspacec::delete_csTriangleMeshBox", _wrap_delete_csTriangleMeshBox},
 {"cspacec::csTriangleMeshBox_SetBox", _wrap_csTriangleMeshBox_SetBox},
 {"cspacec::csTriangleMeshBox_GetVertexCount", _wrap_csTriangleMeshBox_GetVertexCount},
@@ -298172,7 +296305,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::scfConfigFile_QueryInterface", _wrap_scfConfigFile_QueryInterface},
 {"cspacec::scfConfigFile_AddRefOwner", _wrap_scfConfigFile_AddRefOwner},
 {"cspacec::scfConfigFile_RemoveRefOwner", _wrap_scfConfigFile_RemoveRefOwner},
-{"cspacec::new_csConfigFile", _wrap_new_csConfigFile},
 {"cspacec::delete_csConfigFile", _wrap_delete_csConfigFile},
 {"cspacec::csConfigFile_IsEmpty", _wrap_csConfigFile_IsEmpty},
 {"cspacec::csConfigFile_GetFileName", _wrap_csConfigFile_GetFileName},
@@ -298613,7 +296745,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csImageMemoryBase_QueryInterface", _wrap_csImageMemoryBase_QueryInterface},
 {"cspacec::csImageMemoryBase_AddRefOwner", _wrap_csImageMemoryBase_AddRefOwner},
 {"cspacec::csImageMemoryBase_RemoveRefOwner", _wrap_csImageMemoryBase_RemoveRefOwner},
-{"cspacec::new_csImageMemory", _wrap_new_csImageMemory},
 {"cspacec::delete_csImageMemory", _wrap_delete_csImageMemory},
 {"cspacec::csImageMemory_GetImagePtr", _wrap_csImageMemory_GetImagePtr},
 {"cspacec::csImageMemory_GetPalettePtr", _wrap_csImageMemory_GetPalettePtr},
@@ -299333,7 +297464,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::pycsObject_QueryInterface", _wrap_pycsObject_QueryInterface},
 {"cspacec::pycsObject_AddRefOwner", _wrap_pycsObject_AddRefOwner},
 {"cspacec::pycsObject_RemoveRefOwner", _wrap_pycsObject_RemoveRefOwner},
-{"cspacec::new_csObject", _wrap_new_csObject},
 {"cspacec::delete_csObject", _wrap_delete_csObject},
 {"cspacec::csObject_SetName", _wrap_csObject_SetName},
 {"cspacec::csObject_GetName", _wrap_csObject_GetName},
@@ -299355,7 +297485,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::pycsColliderWrapper_QueryInterface", _wrap_pycsColliderWrapper_QueryInterface},
 {"cspacec::pycsColliderWrapper_AddRefOwner", _wrap_pycsColliderWrapper_AddRefOwner},
 {"cspacec::pycsColliderWrapper_RemoveRefOwner", _wrap_pycsColliderWrapper_RemoveRefOwner},
-{"cspacec::new_csColliderWrapper", _wrap_new_csColliderWrapper},
 {"cspacec::delete_csColliderWrapper", _wrap_delete_csColliderWrapper},
 {"cspacec::csColliderWrapper_GetCollider", _wrap_csColliderWrapper_GetCollider},
 {"cspacec::csColliderWrapper_GetCollideSystem", _wrap_csColliderWrapper_GetCollideSystem},
@@ -299861,6 +297990,8 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csArrayThresholdVariable, (void*) "cspace::csArrayThresholdVariable");
   SWIG_TypeClientData(SWIGTYPE_p_csArrayCapacityLinearTcsArrayThresholdVariable_t, (void*) "cspace::csArrayThresholdVariableCapacityLinear");
   SWIG_TypeClientData(SWIGTYPE_p_csArrayCapacityDefault, (void*) "cspace::csArrayCapacityDefault");
+  SWIG_TypeClientData(SWIGTYPE_p_scfInterfaceMetadata, (void*) "cspace::scfInterfaceMetadata");
+  SWIG_TypeClientData(SWIGTYPE_p_scfInterfaceMetadataList, (void*) "cspace::scfInterfaceMetadataList");
   SWIG_TypeClientData(SWIGTYPE_p_iBase, (void*) "cspace::iBase");
   SWIG_TypeClientData(SWIGTYPE_p_iSCF, (void*) "cspace::iSCF");
   /*@SWIG:%set_constant@*/ do {
