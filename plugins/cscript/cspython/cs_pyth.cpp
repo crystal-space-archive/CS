@@ -108955,6 +108955,36 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iSkeletonGraveyard_RemoveSkeleton(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSkeletonGraveyard *arg1 = (iSkeletonGraveyard *) 0 ;
+  iSkeleton *arg2 = (iSkeleton *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeletonGraveyard_RemoveSkeleton",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonGraveyard, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonGraveyard_RemoveSkeleton" "', argument " "1"" of type '" "iSkeletonGraveyard *""'"); 
+  }
+  arg1 = reinterpret_cast< iSkeletonGraveyard * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iSkeleton, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonGraveyard_RemoveSkeleton" "', argument " "2"" of type '" "iSkeleton *""'"); 
+  }
+  arg2 = reinterpret_cast< iSkeleton * >(argp2);
+  (arg1)->RemoveSkeleton(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iSkeletonGraveyard_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   int result;
@@ -235447,6 +235477,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSkeletonGraveyard_SetManualUpdates", _wrap_iSkeletonGraveyard_SetManualUpdates, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonGraveyard_Update", _wrap_iSkeletonGraveyard_Update, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonGraveyard_AddSkeleton", _wrap_iSkeletonGraveyard_AddSkeleton, METH_VARARGS, NULL},
+	 { (char *)"iSkeletonGraveyard_RemoveSkeleton", _wrap_iSkeletonGraveyard_RemoveSkeleton, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonGraveyard_scfGetVersion", _wrap_iSkeletonGraveyard_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"delete_iSkeletonGraveyard", _wrap_delete_iSkeletonGraveyard, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonGraveyard_swigregister", iSkeletonGraveyard_swigregister, METH_VARARGS, NULL},
