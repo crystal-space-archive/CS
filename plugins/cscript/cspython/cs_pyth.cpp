@@ -246731,6 +246731,7 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "CS_VATTRIB_15",SWIG_From_int(static_cast< int >(CS_VATTRIB_15)));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_AUTO",SWIG_From_int(static_cast< int >((0x00000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_BLENDOP",SWIG_From_int(static_cast< int >((0x40000000))));
+  SWIG_Python_SetConstant(d, "CS_MIXMODE_FLAG_BLENDOP_ALPHA",SWIG_From_int(static_cast< int >((0x08000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_MESH",SWIG_From_int(static_cast< int >((0x80000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_MASK",SWIG_From_int(static_cast< int >((0xc0000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_FACT_ZERO",SWIG_From_int(static_cast< int >(CS_MIXMODE_FACT_ZERO)));
@@ -246753,7 +246754,7 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "CS_FX_MESH",SWIG_From_int(static_cast< int >(((0x80000000)))));
   SWIG_Python_SetConstant(d, "CS_FX_FLAT",SWIG_From_int(static_cast< int >((0x04000000))));
   SWIG_Python_SetConstant(d, "CS_FX_MASK_ALPHA",SWIG_From_int(static_cast< int >((0x000000FF))));
-  SWIG_Python_SetConstant(d, "CS_FX_MASK_MIXMODE",SWIG_From_int(static_cast< int >((0xf0ff0000))));
+  SWIG_Python_SetConstant(d, "CS_FX_MASK_MIXMODE",SWIG_From_int(static_cast< int >((0xf8ffff00))));
   SWIG_Python_SetConstant(d, "csAlphaMode_alphaNone",SWIG_From_int(static_cast< int >(csAlphaMode::alphaNone)));
   SWIG_Python_SetConstant(d, "csAlphaMode_alphaBinary",SWIG_From_int(static_cast< int >(csAlphaMode::alphaBinary)));
   SWIG_Python_SetConstant(d, "csAlphaMode_alphaSmooth",SWIG_From_int(static_cast< int >(csAlphaMode::alphaSmooth)));
