@@ -15,16 +15,20 @@
 .*.swp
 .DS_store
 # Simulated Subversion default ignores end here
+/*.app
+/*.csbundle
+/*.csplugin
+/*.dbg
 /*.dll
 /*.exe
 /*.ilk
 /*.log
-/*.zip
-/*.txt
+/*.manifest
 /*.pdb
 /*.pyd
-/*.csplugin
-/*.manifest
+/*.so
+/*.txt
+/*.zip
 /config.*
 /autom4te.cache
 /Jamconfig
@@ -36,7 +40,9 @@
 /awstut
 /ceguitest
 /consoletest
+/crystalspace.jar
 /cs-config
+/cs-config-*
 /csbench
 /csdemo
 /csfedit
@@ -69,6 +75,7 @@
 /phystut
 /picview
 /pysimp
+/pycscegui.py
 /python.cex
 /simpcd
 /simple1
@@ -85,5 +92,4 @@
 /walktest
 /waterdemo
 /wxtest
-/*.dbg
 
