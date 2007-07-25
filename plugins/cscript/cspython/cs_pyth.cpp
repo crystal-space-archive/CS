@@ -108955,6 +108955,36 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iSkeletonGraveyard_RemoveSkeleton(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSkeletonGraveyard *arg1 = (iSkeletonGraveyard *) 0 ;
+  iSkeleton *arg2 = (iSkeleton *) 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeletonGraveyard_RemoveSkeleton",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonGraveyard, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonGraveyard_RemoveSkeleton" "', argument " "1"" of type '" "iSkeletonGraveyard *""'"); 
+  }
+  arg1 = reinterpret_cast< iSkeletonGraveyard * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iSkeleton, 0 |  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonGraveyard_RemoveSkeleton" "', argument " "2"" of type '" "iSkeleton *""'"); 
+  }
+  arg2 = reinterpret_cast< iSkeleton * >(argp2);
+  (arg1)->RemoveSkeleton(arg2);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iSkeletonGraveyard_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   int result;
@@ -184346,6 +184376,28 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_iTextureHandle_GetTextureType(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iTextureHandle *arg1 = (iTextureHandle *) 0 ;
+  iTextureHandle::TextureType result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  PyObject * obj0 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"O:iTextureHandle_GetTextureType",&obj0)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_GetTextureType" "', argument " "1"" of type '" "iTextureHandle const *""'"); 
+  }
+  arg1 = reinterpret_cast< iTextureHandle * >(argp1);
+  result = (iTextureHandle::TextureType)((iTextureHandle const *)arg1)->GetTextureType();
+  resultobj = SWIG_From_int(static_cast< int >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_iTextureHandle_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   int result;
@@ -235447,6 +235499,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSkeletonGraveyard_SetManualUpdates", _wrap_iSkeletonGraveyard_SetManualUpdates, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonGraveyard_Update", _wrap_iSkeletonGraveyard_Update, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonGraveyard_AddSkeleton", _wrap_iSkeletonGraveyard_AddSkeleton, METH_VARARGS, NULL},
+	 { (char *)"iSkeletonGraveyard_RemoveSkeleton", _wrap_iSkeletonGraveyard_RemoveSkeleton, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonGraveyard_scfGetVersion", _wrap_iSkeletonGraveyard_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"delete_iSkeletonGraveyard", _wrap_delete_iSkeletonGraveyard, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonGraveyard_swigregister", iSkeletonGraveyard_swigregister, METH_VARARGS, NULL},
@@ -237265,6 +237318,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iTextureHandle_SetTextureClass", _wrap_iTextureHandle_SetTextureClass, METH_VARARGS, NULL},
 	 { (char *)"iTextureHandle_GetTextureClass", _wrap_iTextureHandle_GetTextureClass, METH_VARARGS, NULL},
 	 { (char *)"iTextureHandle_SetAlphaType", _wrap_iTextureHandle_SetAlphaType, METH_VARARGS, NULL},
+	 { (char *)"iTextureHandle_GetTextureType", _wrap_iTextureHandle_GetTextureType, METH_VARARGS, NULL},
 	 { (char *)"iTextureHandle_scfGetVersion", _wrap_iTextureHandle_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"delete_iTextureHandle", _wrap_delete_iTextureHandle, METH_VARARGS, NULL},
 	 { (char *)"iTextureHandle_swigregister", iTextureHandle_swigregister, METH_VARARGS, NULL},
@@ -246700,6 +246754,7 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "CS_VATTRIB_15",SWIG_From_int(static_cast< int >(CS_VATTRIB_15)));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_AUTO",SWIG_From_int(static_cast< int >((0x00000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_BLENDOP",SWIG_From_int(static_cast< int >((0x40000000))));
+  SWIG_Python_SetConstant(d, "CS_MIXMODE_FLAG_BLENDOP_ALPHA",SWIG_From_int(static_cast< int >((0x08000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_MESH",SWIG_From_int(static_cast< int >((0x80000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_MASK",SWIG_From_int(static_cast< int >((0xc0000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_FACT_ZERO",SWIG_From_int(static_cast< int >(CS_MIXMODE_FACT_ZERO)));
@@ -246722,7 +246777,7 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "CS_FX_MESH",SWIG_From_int(static_cast< int >(((0x80000000)))));
   SWIG_Python_SetConstant(d, "CS_FX_FLAT",SWIG_From_int(static_cast< int >((0x04000000))));
   SWIG_Python_SetConstant(d, "CS_FX_MASK_ALPHA",SWIG_From_int(static_cast< int >((0x000000FF))));
-  SWIG_Python_SetConstant(d, "CS_FX_MASK_MIXMODE",SWIG_From_int(static_cast< int >((0xf0ff0000))));
+  SWIG_Python_SetConstant(d, "CS_FX_MASK_MIXMODE",SWIG_From_int(static_cast< int >((0xf8ffff00))));
   SWIG_Python_SetConstant(d, "csAlphaMode_alphaNone",SWIG_From_int(static_cast< int >(csAlphaMode::alphaNone)));
   SWIG_Python_SetConstant(d, "csAlphaMode_alphaBinary",SWIG_From_int(static_cast< int >(csAlphaMode::alphaBinary)));
   SWIG_Python_SetConstant(d, "csAlphaMode_alphaSmooth",SWIG_From_int(static_cast< int >(csAlphaMode::alphaSmooth)));
@@ -246799,6 +246854,11 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "iTextureHandle_CS_TEXTURE_CUBE_NEG_Z",SWIG_From_int(static_cast< int >(iTextureHandle::CS_TEXTURE_CUBE_NEG_Z)));
   SWIG_Python_SetConstant(d, "iTextureHandle_RGBA8888",SWIG_From_int(static_cast< int >(iTextureHandle::RGBA8888)));
   SWIG_Python_SetConstant(d, "iTextureHandle_BGRA8888",SWIG_From_int(static_cast< int >(iTextureHandle::BGRA8888)));
+  SWIG_Python_SetConstant(d, "iTextureHandle_texType1D",SWIG_From_int(static_cast< int >(iTextureHandle::texType1D)));
+  SWIG_Python_SetConstant(d, "iTextureHandle_texType2D",SWIG_From_int(static_cast< int >(iTextureHandle::texType2D)));
+  SWIG_Python_SetConstant(d, "iTextureHandle_texType3D",SWIG_From_int(static_cast< int >(iTextureHandle::texType3D)));
+  SWIG_Python_SetConstant(d, "iTextureHandle_texTypeCube",SWIG_From_int(static_cast< int >(iTextureHandle::texTypeCube)));
+  SWIG_Python_SetConstant(d, "iTextureHandle_texTypeRect",SWIG_From_int(static_cast< int >(iTextureHandle::texTypeRect)));
   SWIG_Python_SetConstant(d, "CS_TEXTURE_2D",SWIG_From_int(static_cast< int >(0x00000001)));
   SWIG_Python_SetConstant(d, "CS_TEXTURE_3D",SWIG_From_int(static_cast< int >(0x00000002)));
   SWIG_Python_SetConstant(d, "CS_TEXTURE_NOMIPMAPS",SWIG_From_int(static_cast< int >(0x00000008)));

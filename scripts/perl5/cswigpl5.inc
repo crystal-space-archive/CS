@@ -129738,6 +129738,43 @@ XS(_wrap_iSkeletonGraveyard_AddSkeleton) {
 }
 
 
+XS(_wrap_iSkeletonGraveyard_RemoveSkeleton) {
+  {
+    iSkeletonGraveyard *arg1 = (iSkeletonGraveyard *) 0 ;
+    iSkeleton *arg2 = (iSkeleton *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSkeletonGraveyard_RemoveSkeleton(self,skeleton);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonGraveyard, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonGraveyard_RemoveSkeleton" "', argument " "1"" of type '" "iSkeletonGraveyard *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonGraveyard * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iSkeleton, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonGraveyard_RemoveSkeleton" "', argument " "2"" of type '" "iSkeleton *""'"); 
+    }
+    arg2 = reinterpret_cast< iSkeleton * >(argp2);
+    (arg1)->RemoveSkeleton(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSkeletonGraveyard_scfGetVersion) {
   {
     int result;
@@ -226795,6 +226832,34 @@ XS(_wrap_iTextureHandle_SetAlphaType) {
 }
 
 
+XS(_wrap_iTextureHandle_GetTextureType) {
+  {
+    iTextureHandle *arg1 = (iTextureHandle *) 0 ;
+    iTextureHandle::TextureType result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTextureHandle_GetTextureType(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_GetTextureType" "', argument " "1"" of type '" "iTextureHandle const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTextureHandle * >(argp1);
+    result = (iTextureHandle::TextureType)((iTextureHandle const *)arg1)->GetTextureType();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iTextureHandle_scfGetVersion) {
   {
     int result;
@@ -297845,6 +297910,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonGraveyard_SetManualUpdates", _wrap_iSkeletonGraveyard_SetManualUpdates},
 {"cspacec::iSkeletonGraveyard_Update", _wrap_iSkeletonGraveyard_Update},
 {"cspacec::iSkeletonGraveyard_AddSkeleton", _wrap_iSkeletonGraveyard_AddSkeleton},
+{"cspacec::iSkeletonGraveyard_RemoveSkeleton", _wrap_iSkeletonGraveyard_RemoveSkeleton},
 {"cspacec::iSkeletonGraveyard_scfGetVersion", _wrap_iSkeletonGraveyard_scfGetVersion},
 {"cspacec::delete_iSkeletonGraveyard", _wrap_delete_iSkeletonGraveyard},
 {"cspacec::iGenMeshSkeletonControlState_GetAnimatedVertices", _wrap_iGenMeshSkeletonControlState_GetAnimatedVertices},
@@ -299510,6 +299576,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTextureHandle_SetTextureClass", _wrap_iTextureHandle_SetTextureClass},
 {"cspacec::iTextureHandle_GetTextureClass", _wrap_iTextureHandle_GetTextureClass},
 {"cspacec::iTextureHandle_SetAlphaType", _wrap_iTextureHandle_SetAlphaType},
+{"cspacec::iTextureHandle_GetTextureType", _wrap_iTextureHandle_GetTextureType},
 {"cspacec::iTextureHandle_scfGetVersion", _wrap_iTextureHandle_scfGetVersion},
 {"cspacec::delete_iTextureHandle", _wrap_delete_iTextureHandle},
 {"cspacec::iRendererLightmap_GetSLMCoords", _wrap_iRendererLightmap_GetSLMCoords},
@@ -303261,6 +303328,11 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FLAG_BLENDOP_ALPHA", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x08000000))));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_TYPE_MESH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x80000000))));
     SvREADONLY_on(sv);
@@ -303372,7 +303444,7 @@ XS(SWIG_init) {
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FX_MASK_MIXMODE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0xf0ff0000))));
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0xf8ffff00))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
@@ -303772,6 +303844,31 @@ XS(SWIG_init) {
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_BGRA8888", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::BGRA8888)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texType1D", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texType1D)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texType2D", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texType2D)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texType3D", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texType3D)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texTypeCube", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texTypeCube)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texTypeRect", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texTypeRect)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iTextureHandle, (void*) "cspace::iTextureHandle");
