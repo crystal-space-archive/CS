@@ -17,36 +17,28 @@ Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
 #include "cssysdef.h"
-#include "csutil/processor/simdtypes.h"
+#include "csutil/processor/ssesimdtypes.h"
 #include "simdtest.h"
+#include "simdfunc.h"
 
-using namespace CS::SIMD;
+/*
+ * File needed for GCC, because we need to compile this cpp with the relevant cflags.
+ * GCC is a PITA :P
+ */
+
+#ifdef CS_HAS_XMMINTRIN_H // This is a small optimization, so two version of the C++ code aren't compiled.
+
 
 bool SIMDTest::testSSE(float* a, float* b, float* c, int size)
 {
-
-#ifdef CS_SUPPORTS_SSE
-
-    SIMDVector4* ap = (SIMDVector4*) a;
-    SIMDVector4* bp = (SIMDVector4*) b;
-    SIMDVector4* cp = (SIMDVector4*) c;
-
-    SIMDVector4 simd;
-    SIMDVector4 simd2;
-    SIMDVector4 simd3;
-
-        for(int j=0; j<size; j+=4)
-        {
-            simd = CS::SIMD::csMulSIMD(*ap, *ap);
-            simd2 = CS::SIMD::csMulSIMD(*bp, *bp);
-            simd3 = CS::SIMD::csAddSIMD(simd, simd2);
-            *cp = CS::SIMD::csSqrtSIMD(simd3);
-            ap++;
-            bp++;
-            cp++;
-        }
-
-#endif // CS_SUPPORTS_SSE
-
-    return true;
+    return SIMDFunc(a, b, c, size);
 }
+
+#else
+
+bool SIMDTest::testSSE(float* a, float* b, float* c, int size)
+{
+    return false;
+}
+
+#endif // CS_HAS_XMMINTRIN_H
