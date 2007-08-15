@@ -282617,7 +282617,103 @@ XS(_wrap_CS_FX_SETALPHA_INT) {
 }
 
 
-XS(_wrap_csPrimitives_GenerateBox) {
+XS(_wrap_csPrimitives_GenerateBox__SWIG_0) {
+  {
+    csBox3 *arg1 = 0 ;
+    csDirtyAccessArray<csVector3 > *arg2 = 0 ;
+    csDirtyAccessArray<csVector2 > *arg3 = 0 ;
+    csDirtyAccessArray<csVector3 > *arg4 = 0 ;
+    csDirtyAccessArray<csTriangle > *arg5 = 0 ;
+    uint32 arg6 ;
+    void *argp1 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    void *argp5 = 0 ;
+    int res5 = 0 ;
+    void *argp6 ;
+    int res6 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 6) || (items > 6)) {
+      SWIG_croak("Usage: csPrimitives_GenerateBox(box,mesh_vertices,mesh_texels,mesh_normals,mesh_triangles,flags);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csBox3,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPrimitives_GenerateBox" "', argument " "1"" of type '" "csBox3 const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "1"" of type '" "csBox3 const &""'"); 
+    }
+    arg1 = reinterpret_cast< csBox3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPrimitives_GenerateBox" "', argument " "2"" of type '" "csDirtyAccessArray<csVector3 > &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "2"" of type '" "csDirtyAccessArray<csVector3 > &""'"); 
+    }
+    arg2 = reinterpret_cast< csDirtyAccessArray<csVector3 > * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csPrimitives_GenerateBox" "', argument " "3"" of type '" "csDirtyAccessArray<csVector2 > &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "3"" of type '" "csDirtyAccessArray<csVector2 > &""'"); 
+    }
+    arg3 = reinterpret_cast< csDirtyAccessArray<csVector2 > * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csPrimitives_GenerateBox" "', argument " "4"" of type '" "csDirtyAccessArray<csVector3 > &""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "4"" of type '" "csDirtyAccessArray<csVector3 > &""'"); 
+    }
+    arg4 = reinterpret_cast< csDirtyAccessArray<csVector3 > * >(argp4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t,  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csPrimitives_GenerateBox" "', argument " "5"" of type '" "csDirtyAccessArray<csTriangle > &""'"); 
+    }
+    if (!argp5) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "5"" of type '" "csDirtyAccessArray<csTriangle > &""'"); 
+    }
+    arg5 = reinterpret_cast< csDirtyAccessArray<csTriangle > * >(argp5);
+    {
+      res6 = SWIG_ConvertPtr(ST(5), &argp6, SWIGTYPE_p_uint32_t,  0 );
+      if (!SWIG_IsOK(res6)) {
+        SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csPrimitives_GenerateBox" "', argument " "6"" of type '" "uint32""'"); 
+      }  
+      if (!argp6) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "6"" of type '" "uint32""'");
+      } else {
+        arg6 = *(reinterpret_cast< uint32 * >(argp6));
+      }
+    }
+    csPrimitives::GenerateBox((csBox3 const &)*arg1,*arg2,*arg3,*arg4,*arg5,arg6);
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csPrimitives_GenerateBox__SWIG_1) {
   {
     csBox3 *arg1 = 0 ;
     csDirtyAccessArray<csVector3 > *arg2 = 0 ;
@@ -282696,6 +282792,149 @@ XS(_wrap_csPrimitives_GenerateBox) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_csPrimitives_GenerateBox) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 5) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(4), &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 6) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csBox3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(4), &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_uint32_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csPrimitives_GenerateBox__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csPrimitives_GenerateBox__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csPrimitives_GenerateBox'");
+  XSRETURN(0);
 }
 
 
@@ -299947,6 +300186,16 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iPen, (void*) "cspace::iPen");
   SWIG_TypeClientData(SWIGTYPE_p_csPen, (void*) "cspace::csPen");
   SWIG_TypeClientData(SWIGTYPE_p_csMemoryPen, (void*) "cspace::csMemoryPen");
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "csPrimitives_CS_PRIMBOX_INSIDE", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csPrimitives::CS_PRIMBOX_INSIDE)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "csPrimitives_CS_PRIMBOX_SMOOTH", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csPrimitives::CS_PRIMBOX_SMOOTH)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csPrimitives, (void*) "cspace::csPrimitives");
   ST(0) = &PL_sv_yes;
   XSRETURN(1);

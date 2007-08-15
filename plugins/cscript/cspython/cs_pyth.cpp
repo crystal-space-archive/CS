@@ -227499,7 +227499,96 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_csPrimitives_GenerateBox(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_csPrimitives_GenerateBox__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csBox3 *arg1 = 0 ;
+  csDirtyAccessArray<csVector3 > *arg2 = 0 ;
+  csDirtyAccessArray<csVector2 > *arg3 = 0 ;
+  csDirtyAccessArray<csVector3 > *arg4 = 0 ;
+  csDirtyAccessArray<csTriangle > *arg5 = 0 ;
+  uint32 arg6 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  void *argp3 = 0 ;
+  int res3 = 0 ;
+  void *argp4 = 0 ;
+  int res4 = 0 ;
+  void *argp5 = 0 ;
+  int res5 = 0 ;
+  void *argp6 ;
+  int res6 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  PyObject * obj3 = 0 ;
+  PyObject * obj4 = 0 ;
+  PyObject * obj5 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOOOOO:csPrimitives_GenerateBox",&obj0,&obj1,&obj2,&obj3,&obj4,&obj5)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1, SWIGTYPE_p_csBox3,  0  | 0);
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPrimitives_GenerateBox" "', argument " "1"" of type '" "csBox3 const &""'"); 
+  }
+  if (!argp1) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "1"" of type '" "csBox3 const &""'"); 
+  }
+  arg1 = reinterpret_cast< csBox3 * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t,  0 );
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPrimitives_GenerateBox" "', argument " "2"" of type '" "csDirtyAccessArray<csVector3 > &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "2"" of type '" "csDirtyAccessArray<csVector3 > &""'"); 
+  }
+  arg2 = reinterpret_cast< csDirtyAccessArray<csVector3 > * >(argp2);
+  res3 = SWIG_ConvertPtr(obj2, &argp3, SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t,  0 );
+  if (!SWIG_IsOK(res3)) {
+    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csPrimitives_GenerateBox" "', argument " "3"" of type '" "csDirtyAccessArray<csVector2 > &""'"); 
+  }
+  if (!argp3) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "3"" of type '" "csDirtyAccessArray<csVector2 > &""'"); 
+  }
+  arg3 = reinterpret_cast< csDirtyAccessArray<csVector2 > * >(argp3);
+  res4 = SWIG_ConvertPtr(obj3, &argp4, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t,  0 );
+  if (!SWIG_IsOK(res4)) {
+    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csPrimitives_GenerateBox" "', argument " "4"" of type '" "csDirtyAccessArray<csVector3 > &""'"); 
+  }
+  if (!argp4) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "4"" of type '" "csDirtyAccessArray<csVector3 > &""'"); 
+  }
+  arg4 = reinterpret_cast< csDirtyAccessArray<csVector3 > * >(argp4);
+  res5 = SWIG_ConvertPtr(obj4, &argp5, SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t,  0 );
+  if (!SWIG_IsOK(res5)) {
+    SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csPrimitives_GenerateBox" "', argument " "5"" of type '" "csDirtyAccessArray<csTriangle > &""'"); 
+  }
+  if (!argp5) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "5"" of type '" "csDirtyAccessArray<csTriangle > &""'"); 
+  }
+  arg5 = reinterpret_cast< csDirtyAccessArray<csTriangle > * >(argp5);
+  {
+    res6 = SWIG_ConvertPtr(obj5, &argp6, SWIGTYPE_p_uint32_t,  0  | 0);
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csPrimitives_GenerateBox" "', argument " "6"" of type '" "uint32""'"); 
+    }  
+    if (!argp6) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPrimitives_GenerateBox" "', argument " "6"" of type '" "uint32""'");
+    } else {
+      uint32 * temp = reinterpret_cast< uint32 * >(argp6);
+      arg6 = *temp;
+      if (SWIG_IsNewObj(res6)) delete temp;
+    }
+  }
+  csPrimitives::GenerateBox((csBox3 const &)*arg1,*arg2,*arg3,*arg4,*arg5,arg6);
+  resultobj = SWIG_Py_Void();
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_csPrimitives_GenerateBox__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csBox3 *arg1 = 0 ;
   csDirtyAccessArray<csVector3 > *arg2 = 0 ;
@@ -227567,6 +227656,83 @@ SWIGINTERN PyObject *_wrap_csPrimitives_GenerateBox(PyObject *SWIGUNUSEDPARM(sel
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_csPrimitives_GenerateBox(PyObject *self, PyObject *args) {
+  int argc;
+  PyObject *argv[7];
+  int ii;
+  
+  if (!PyTuple_Check(args)) SWIG_fail;
+  argc = PyObject_Length(args);
+  for (ii = 0; (ii < argc) && (ii < 6); ii++) {
+    argv[ii] = PyTuple_GET_ITEM(args,ii);
+  }
+  if (argc == 5) {
+    int _v;
+    int res = SWIG_ConvertPtr(argv[0], 0, SWIGTYPE_p_csBox3, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          void *vptr = 0;
+          int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t, 0);
+          _v = SWIG_CheckState(res);
+          if (_v) {
+            void *vptr = 0;
+            int res = SWIG_ConvertPtr(argv[4], &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t, 0);
+            _v = SWIG_CheckState(res);
+            if (_v) {
+              return _wrap_csPrimitives_GenerateBox__SWIG_1(self, args);
+            }
+          }
+        }
+      }
+    }
+  }
+  if (argc == 6) {
+    int _v;
+    int res = SWIG_ConvertPtr(argv[0], 0, SWIGTYPE_p_csBox3, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      void *vptr = 0;
+      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t, 0);
+        _v = SWIG_CheckState(res);
+        if (_v) {
+          void *vptr = 0;
+          int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t, 0);
+          _v = SWIG_CheckState(res);
+          if (_v) {
+            void *vptr = 0;
+            int res = SWIG_ConvertPtr(argv[4], &vptr, SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t, 0);
+            _v = SWIG_CheckState(res);
+            if (_v) {
+              int res = SWIG_ConvertPtr(argv[5], 0, SWIGTYPE_p_uint32_t, 0);
+              _v = SWIG_CheckState(res);
+              if (_v) {
+                return _wrap_csPrimitives_GenerateBox__SWIG_0(self, args);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  
+fail:
+  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'csPrimitives_GenerateBox'");
   return NULL;
 }
 
@@ -243090,5 +243256,7 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "CS_PEN_SWAPCOLORS",SWIG_From_int(static_cast< int >(CS_PEN_SWAPCOLORS)));
   SWIG_Python_SetConstant(d, "CS_PEN_TEXTURE_ONLY",SWIG_From_int(static_cast< int >(CS_PEN_TEXTURE_ONLY)));
   SWIG_Python_SetConstant(d, "CS_PEN_TEXTURE",SWIG_From_int(static_cast< int >(CS_PEN_TEXTURE)));
+  SWIG_Python_SetConstant(d, "csPrimitives_CS_PRIMBOX_INSIDE",SWIG_From_int(static_cast< int >(csPrimitives::CS_PRIMBOX_INSIDE)));
+  SWIG_Python_SetConstant(d, "csPrimitives_CS_PRIMBOX_SMOOTH",SWIG_From_int(static_cast< int >(csPrimitives::CS_PRIMBOX_SMOOTH)));
 }
 
