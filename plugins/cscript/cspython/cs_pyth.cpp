@@ -29789,6 +29789,43 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_csIntersect2_SegmentBox(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csSegment2 *arg1 = 0 ;
+  csBox2 *arg2 = 0 ;
+  bool result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:csIntersect2_SegmentBox",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1, SWIGTYPE_p_csSegment2,  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csIntersect2_SegmentBox" "', argument " "1"" of type '" "csSegment2 &""'"); 
+  }
+  if (!argp1) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect2_SegmentBox" "', argument " "1"" of type '" "csSegment2 &""'"); 
+  }
+  arg1 = reinterpret_cast< csSegment2 * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csBox2,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntersect2_SegmentBox" "', argument " "2"" of type '" "csBox2 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect2_SegmentBox" "', argument " "2"" of type '" "csBox2 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csBox2 * >(argp2);
+  result = (bool)csIntersect2::SegmentBox(*arg1,(csBox2 const &)*arg2);
+  resultobj = SWIG_From_bool(static_cast< bool >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_new_csIntersect2(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csIntersect2 *result = 0 ;
@@ -231025,6 +231062,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csIntersect2_SegmentPlane", _wrap_csIntersect2_SegmentPlane, METH_VARARGS, NULL},
 	 { (char *)"csIntersect2_SegmentPlaneNoTest", _wrap_csIntersect2_SegmentPlaneNoTest, METH_VARARGS, NULL},
 	 { (char *)"csIntersect2_PlanePlane", _wrap_csIntersect2_PlanePlane, METH_VARARGS, NULL},
+	 { (char *)"csIntersect2_SegmentBox", _wrap_csIntersect2_SegmentBox, METH_VARARGS, NULL},
 	 { (char *)"new_csIntersect2", _wrap_new_csIntersect2, METH_VARARGS, NULL},
 	 { (char *)"delete_csIntersect2", _wrap_delete_csIntersect2, METH_VARARGS, NULL},
 	 { (char *)"csIntersect2_swigregister", csIntersect2_swigregister, METH_VARARGS, NULL},

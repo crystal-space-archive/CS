@@ -33075,6 +33075,50 @@ XS(_wrap_csIntersect2_PlanePlane) {
 }
 
 
+XS(_wrap_csIntersect2_SegmentBox) {
+  {
+    csSegment2 *arg1 = 0 ;
+    csBox2 *arg2 = 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csIntersect2_SegmentBox(segment,box);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csSegment2,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csIntersect2_SegmentBox" "', argument " "1"" of type '" "csSegment2 &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect2_SegmentBox" "', argument " "1"" of type '" "csSegment2 &""'"); 
+    }
+    arg1 = reinterpret_cast< csSegment2 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csBox2,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntersect2_SegmentBox" "', argument " "2"" of type '" "csBox2 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect2_SegmentBox" "', argument " "2"" of type '" "csBox2 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csBox2 * >(argp2);
+    result = (bool)csIntersect2::SegmentBox(*arg1,(csBox2 const &)*arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_new_csIntersect2) {
   {
     csIntersect2 *result = 0 ;
@@ -293380,6 +293424,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csIntersect2_SegmentPlane", _wrap_csIntersect2_SegmentPlane},
 {"cspacec::csIntersect2_SegmentPlaneNoTest", _wrap_csIntersect2_SegmentPlaneNoTest},
 {"cspacec::csIntersect2_PlanePlane", _wrap_csIntersect2_PlanePlane},
+{"cspacec::csIntersect2_SegmentBox", _wrap_csIntersect2_SegmentBox},
 {"cspacec::new_csIntersect2", _wrap_new_csIntersect2},
 {"cspacec::delete_csIntersect2", _wrap_delete_csIntersect2},
 {"cspacec::new_csPoly2D", _wrap_new_csPoly2D},
