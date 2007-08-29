@@ -282751,6 +282751,34 @@ XS(_wrap_CS_FX_SETALPHA_INT) {
 }
 
 
+XS(_wrap_delete_TextureMapper) {
+  {
+    CS::Geometry::TextureMapper *arg1 = (CS::Geometry::TextureMapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_TextureMapper(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Geometry__TextureMapper, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_TextureMapper" "', argument " "1"" of type '" "CS::Geometry::TextureMapper *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Geometry::TextureMapper * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_TextureMapper_Map) {
   {
     CS::Geometry::TextureMapper *arg1 = (CS::Geometry::TextureMapper *) 0 ;
@@ -282809,34 +282837,6 @@ XS(_wrap_TextureMapper_Map) {
     
     
     
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_delete_TextureMapper) {
-  {
-    CS::Geometry::TextureMapper *arg1 = (CS::Geometry::TextureMapper *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: delete_TextureMapper(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Geometry__TextureMapper, SWIG_POINTER_DISOWN |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_TextureMapper" "', argument " "1"" of type '" "CS::Geometry::TextureMapper *""'"); 
-    }
-    arg1 = reinterpret_cast< CS::Geometry::TextureMapper * >(argp1);
-    delete arg1;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
     
     SWIG_croak_null();
   }
@@ -298537,8 +298537,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::CS_LOAD_PLUGIN_ALWAYS", _wrap_CS_LOAD_PLUGIN_ALWAYS},
 {"cspacec::CS_FX_SETALPHA", _wrap_CS_FX_SETALPHA},
 {"cspacec::CS_FX_SETALPHA_INT", _wrap_CS_FX_SETALPHA_INT},
-{"cspacec::TextureMapper_Map", _wrap_TextureMapper_Map},
 {"cspacec::delete_TextureMapper", _wrap_delete_TextureMapper},
+{"cspacec::TextureMapper_Map", _wrap_TextureMapper_Map},
 {"cspacec::new_TableTextureMapper", _wrap_new_TableTextureMapper},
 {"cspacec::delete_TableTextureMapper", _wrap_delete_TableTextureMapper},
 {"cspacec::TableTextureMapper_Map", _wrap_TableTextureMapper_Map},
