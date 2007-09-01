@@ -2574,8 +2574,8 @@ SWIG_From_int  SWIG_PERL_DECL_ARGS_1(int value)
 
 
   // This pointer wrapper can be used to prevent code-bloat by macros
-  // acting as template functions.  Examples are SCF_QUERY_INTERFACE()
-  // and CS_QUERY_REGISTRY().  Also note that CS should never need to
+  // acting as template functions.  Examples are scfQueryInterface()
+  // and csQueryRegistry().  Also note that CS should never need to
   // use virtual inheritance as long as it has SCF.
   //
   // Ref - A managed reference to the iBase pointer of the wrapped
@@ -71882,47 +71882,7 @@ XS(_wrap_iObjectModel_GetTerrainColldet) {
 }
 
 
-XS(_wrap_iObjectModel_GetObjectBoundingBox__SWIG_0) {
-  {
-    iObjectModel *arg1 = (iObjectModel *) 0 ;
-    csBox3 *arg2 = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iObjectModel_GetObjectBoundingBox(self,bbox);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectModel, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObjectModel_GetObjectBoundingBox" "', argument " "1"" of type '" "iObjectModel *""'"); 
-    }
-    arg1 = reinterpret_cast< iObjectModel * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csBox3,  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObjectModel_GetObjectBoundingBox" "', argument " "2"" of type '" "csBox3 &""'"); 
-    }
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iObjectModel_GetObjectBoundingBox" "', argument " "2"" of type '" "csBox3 &""'"); 
-    }
-    arg2 = reinterpret_cast< csBox3 * >(argp2);
-    (arg1)->GetObjectBoundingBox(*arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iObjectModel_GetObjectBoundingBox__SWIG_1) {
+XS(_wrap_iObjectModel_GetObjectBoundingBox) {
   {
     iObjectModel *arg1 = (iObjectModel *) 0 ;
     csBox3 *result = 0 ;
@@ -71950,77 +71910,6 @@ XS(_wrap_iObjectModel_GetObjectBoundingBox__SWIG_1) {
     
     SWIG_croak_null();
   }
-}
-
-
-XS(_wrap_iObjectModel_GetObjectBoundingBox) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObjectModel, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_1:
-    
-    if (items == 2) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iObjectModel, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csBox3, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iObjectModel_GetObjectBoundingBox__SWIG_1); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iObjectModel_GetObjectBoundingBox__SWIG_0); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'iObjectModel_GetObjectBoundingBox'");
-  XSRETURN(0);
 }
 
 
@@ -116077,258 +115966,6 @@ XS(_wrap_iGeneralMeshState_FindSubMesh) {
 }
 
 
-XS(_wrap_iGeneralMeshState_AddSubMesh__SWIG_0) {
-  {
-    iGeneralMeshState *arg1 = (iGeneralMeshState *) 0 ;
-    unsigned int *arg2 = (unsigned int *) 0 ;
-    int arg3 ;
-    iMaterialWrapper *arg4 = (iMaterialWrapper *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int val3 ;
-    int ecode3 = 0 ;
-    void *argp4 = 0 ;
-    int res4 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 4) || (items > 4)) {
-      SWIG_croak("Usage: iGeneralMeshState_AddSubMesh(self,triangles,tricount,material);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralMeshState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "1"" of type '" "iGeneralMeshState *""'"); 
-    }
-    arg1 = reinterpret_cast< iGeneralMeshState * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_int, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "2"" of type '" "unsigned int *""'"); 
-    }
-    arg2 = reinterpret_cast< unsigned int * >(argp2);
-    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "3"" of type '" "int""'");
-    } 
-    arg3 = static_cast< int >(val3);
-    res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
-    if (!SWIG_IsOK(res4)) {
-      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "4"" of type '" "iMaterialWrapper *""'"); 
-    }
-    arg4 = reinterpret_cast< iMaterialWrapper * >(argp4);
-    (arg1)->AddSubMesh(arg2,arg3,arg4);
-    
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iGeneralMeshState_AddSubMesh__SWIG_1) {
-  {
-    iGeneralMeshState *arg1 = (iGeneralMeshState *) 0 ;
-    unsigned int *arg2 = (unsigned int *) 0 ;
-    int arg3 ;
-    iMaterialWrapper *arg4 = (iMaterialWrapper *) 0 ;
-    uint arg5 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int val3 ;
-    int ecode3 = 0 ;
-    void *argp4 = 0 ;
-    int res4 = 0 ;
-    unsigned int val5 ;
-    int ecode5 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 5) || (items > 5)) {
-      SWIG_croak("Usage: iGeneralMeshState_AddSubMesh(self,triangles,tricount,material,mixmode);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralMeshState, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "1"" of type '" "iGeneralMeshState *""'"); 
-    }
-    arg1 = reinterpret_cast< iGeneralMeshState * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_int, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "2"" of type '" "unsigned int *""'"); 
-    }
-    arg2 = reinterpret_cast< unsigned int * >(argp2);
-    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "3"" of type '" "int""'");
-    } 
-    arg3 = static_cast< int >(val3);
-    res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
-    if (!SWIG_IsOK(res4)) {
-      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "4"" of type '" "iMaterialWrapper *""'"); 
-    }
-    arg4 = reinterpret_cast< iMaterialWrapper * >(argp4);
-    ecode5 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
-    if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "5"" of type '" "uint""'");
-    } 
-    arg5 = static_cast< uint >(val5);
-    (arg1)->AddSubMesh(arg2,arg3,arg4,arg5);
-    
-    
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iGeneralMeshState_AddSubMesh) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 4) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGeneralMeshState, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_unsigned_int, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_iMaterialWrapper, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_1:
-    
-    if (items == 5) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGeneralMeshState, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_unsigned_int, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_iMaterialWrapper, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshState_AddSubMesh__SWIG_0); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshState_AddSubMesh__SWIG_1); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'iGeneralMeshState_AddSubMesh'");
-  XSRETURN(0);
-}
-
-
 XS(_wrap_iGeneralMeshState_scfGetVersion) {
   {
     int result;
@@ -120097,48 +119734,7 @@ XS(_wrap_iSkeletonAnimationKeyFrame_AddTransform) {
 }
 
 
-XS(_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_0) {
-  {
-    iSkeletonAnimationKeyFrame *arg1 = (iSkeletonAnimationKeyFrame *) 0 ;
-    iSkeletonBoneFactory *arg2 = (iSkeletonBoneFactory *) 0 ;
-    csReversibleTransform *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iSkeletonAnimationKeyFrame_GetTransform(self,bone);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimationKeyFrame, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimationKeyFrame_GetTransform" "', argument " "1"" of type '" "iSkeletonAnimationKeyFrame *""'"); 
-    }
-    arg1 = reinterpret_cast< iSkeletonAnimationKeyFrame * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iSkeletonBoneFactory, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonAnimationKeyFrame_GetTransform" "', argument " "2"" of type '" "iSkeletonBoneFactory *""'"); 
-    }
-    arg2 = reinterpret_cast< iSkeletonBoneFactory * >(argp2);
-    {
-      csReversibleTransform &_result_ref = (arg1)->GetTransform(arg2);
-      result = (csReversibleTransform *) &_result_ref;
-    }
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csReversibleTransform, 0 | SWIG_SHADOW); argvi++ ;
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_1) {
+XS(_wrap_iSkeletonAnimationKeyFrame_GetTransform) {
   {
     iSkeletonAnimationKeyFrame *arg1 = (iSkeletonAnimationKeyFrame *) 0 ;
     iSkeletonBoneFactory *arg2 = (iSkeletonBoneFactory *) 0 ;
@@ -120186,95 +119782,6 @@ XS(_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_1) {
     
     SWIG_croak_null();
   }
-}
-
-
-XS(_wrap_iSkeletonAnimationKeyFrame_GetTransform) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 2) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iSkeletonAnimationKeyFrame, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iSkeletonBoneFactory, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_1:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iSkeletonAnimationKeyFrame, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iSkeletonBoneFactory, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_0); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_1); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'iSkeletonAnimationKeyFrame_GetTransform'");
-  XSRETURN(0);
 }
 
 
@@ -121657,7 +121164,56 @@ XS(_wrap_iSkeleton_FindBoneIndex) {
 }
 
 
-XS(_wrap_iSkeleton_Execute) {
+XS(_wrap_iSkeleton_Execute__SWIG_0) {
+  {
+    iSkeleton *arg1 = (iSkeleton *) 0 ;
+    char *arg2 = (char *) 0 ;
+    float arg3 ;
+    iSkeletonAnimation *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    float val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iSkeleton_Execute(self,animation_name,blend_factor);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_Execute" "', argument " "1"" of type '" "iSkeleton *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeleton * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeleton_Execute" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = buf2;
+    ecode3 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iSkeleton_Execute" "', argument " "3"" of type '" "float""'");
+    } 
+    arg3 = static_cast< float >(val3);
+    result = (iSkeletonAnimation *)(arg1)->Execute((char const *)arg2,arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 | SWIG_SHADOW); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeleton_Execute__SWIG_1) {
   {
     iSkeleton *arg1 = (iSkeleton *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -121693,6 +121249,94 @@ XS(_wrap_iSkeleton_Execute) {
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iSkeleton_Execute) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iSkeleton, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iSkeleton, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSkeleton_Execute__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSkeleton_Execute__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iSkeleton_Execute'");
+  XSRETURN(0);
 }
 
 
@@ -121838,33 +121482,6 @@ XS(_wrap_iSkeleton_ClearPendingAnimations) {
 }
 
 
-XS(_wrap_iSkeleton_ClearPendingScripts) {
-  {
-    iSkeleton *arg1 = (iSkeleton *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iSkeleton_ClearPendingScripts(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_ClearPendingScripts" "', argument " "1"" of type '" "iSkeleton *""'"); 
-    }
-    arg1 = reinterpret_cast< iSkeleton * >(argp1);
-    (arg1)->ClearPendingScripts();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iSkeleton_GetAnimationsCount) {
   {
     iSkeleton *arg1 = (iSkeleton *) 0 ;
@@ -121883,34 +121500,6 @@ XS(_wrap_iSkeleton_GetAnimationsCount) {
     }
     arg1 = reinterpret_cast< iSkeleton * >(argp1);
     result = (arg1)->GetAnimationsCount();
-    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iSkeleton_GetScriptsCount) {
-  {
-    iSkeleton *arg1 = (iSkeleton *) 0 ;
-    size_t result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iSkeleton_GetScriptsCount(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_GetScriptsCount" "', argument " "1"" of type '" "iSkeleton *""'"); 
-    }
-    arg1 = reinterpret_cast< iSkeleton * >(argp1);
-    result = (arg1)->GetScriptsCount();
     ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -121959,44 +121548,6 @@ XS(_wrap_iSkeleton_GetAnimation) {
 }
 
 
-XS(_wrap_iSkeleton_GetScript) {
-  {
-    iSkeleton *arg1 = (iSkeleton *) 0 ;
-    size_t arg2 ;
-    iSkeletonAnimation *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    size_t val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iSkeleton_GetScript(self,i);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_GetScript" "', argument " "1"" of type '" "iSkeleton *""'"); 
-    }
-    arg1 = reinterpret_cast< iSkeleton * >(argp1);
-    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeleton_GetScript" "', argument " "2"" of type '" "size_t""'");
-    } 
-    arg2 = static_cast< size_t >(val2);
-    result = (iSkeletonAnimation *)(arg1)->GetScript(arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 | SWIG_SHADOW); argvi++ ;
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iSkeleton_FindAnimation) {
   {
     iSkeleton *arg1 = (iSkeleton *) 0 ;
@@ -122024,45 +121575,6 @@ XS(_wrap_iSkeleton_FindAnimation) {
     }
     arg2 = buf2;
     result = (iSkeletonAnimation *)(arg1)->FindAnimation((char const *)arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 | SWIG_SHADOW); argvi++ ;
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    XSRETURN(argvi);
-  fail:
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iSkeleton_FindScript) {
-  {
-    iSkeleton *arg1 = (iSkeleton *) 0 ;
-    char *arg2 = (char *) 0 ;
-    iSkeletonAnimation *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int res2 ;
-    char *buf2 = 0 ;
-    int alloc2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iSkeleton_FindScript(self,animation_name);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_FindScript" "', argument " "1"" of type '" "iSkeleton *""'"); 
-    }
-    arg1 = reinterpret_cast< iSkeleton * >(argp1);
-    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeleton_FindScript" "', argument " "2"" of type '" "char const *""'");
-    }
-    arg2 = buf2;
-    result = (iSkeletonAnimation *)(arg1)->FindScript((char const *)arg2);
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 | SWIG_SHADOW); argvi++ ;
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
@@ -122280,43 +121792,6 @@ XS(_wrap_iSkeleton_GetFactory) {
     
     XSRETURN(argvi);
   fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iSkeleton_SetScriptCallback) {
-  {
-    iSkeleton *arg1 = (iSkeleton *) 0 ;
-    iSkeletonAnimationCallback *arg2 = (iSkeletonAnimationCallback *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iSkeleton_SetScriptCallback(self,cb);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_SetScriptCallback" "', argument " "1"" of type '" "iSkeleton *""'"); 
-    }
-    arg1 = reinterpret_cast< iSkeleton * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iSkeletonAnimationCallback, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeleton_SetScriptCallback" "', argument " "2"" of type '" "iSkeletonAnimationCallback *""'"); 
-    }
-    arg2 = reinterpret_cast< iSkeletonAnimationCallback * >(argp2);
-    (arg1)->SetScriptCallback(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
     
     SWIG_croak_null();
   }
@@ -125112,45 +124587,6 @@ XS(_wrap_iSkeletonFactory_CreateAnimation) {
 }
 
 
-XS(_wrap_iSkeletonFactory_CreateScript) {
-  {
-    iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
-    char *arg2 = (char *) 0 ;
-    iSkeletonAnimation *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int res2 ;
-    char *buf2 = 0 ;
-    int alloc2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iSkeletonFactory_CreateScript(self,name);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonFactory, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFactory_CreateScript" "', argument " "1"" of type '" "iSkeletonFactory *""'"); 
-    }
-    arg1 = reinterpret_cast< iSkeletonFactory * >(argp1);
-    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonFactory_CreateScript" "', argument " "2"" of type '" "char const *""'");
-    }
-    arg2 = buf2;
-    result = (iSkeletonAnimation *)(arg1)->CreateScript((char const *)arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 | SWIG_SHADOW); argvi++ ;
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    XSRETURN(argvi);
-  fail:
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iSkeletonFactory_FindAnimation) {
   {
     iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
@@ -125251,45 +124687,6 @@ XS(_wrap_iSkeletonFactory_GetAnimation) {
   fail:
     
     
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iSkeletonFactory_FindScript) {
-  {
-    iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
-    char *arg2 = (char *) 0 ;
-    iSkeletonAnimation *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int res2 ;
-    char *buf2 = 0 ;
-    int alloc2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iSkeletonFactory_FindScript(self,name);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonFactory, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFactory_FindScript" "', argument " "1"" of type '" "iSkeletonFactory *""'"); 
-    }
-    arg1 = reinterpret_cast< iSkeletonFactory * >(argp1);
-    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonFactory_FindScript" "', argument " "2"" of type '" "char const *""'");
-    }
-    arg2 = buf2;
-    result = (iSkeletonAnimation *)(arg1)->FindScript((char const *)arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 | SWIG_SHADOW); argvi++ ;
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    XSRETURN(argvi);
-  fail:
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     SWIG_croak_null();
   }
 }
@@ -198589,34 +197986,6 @@ XS(_wrap_iStringArray_GetSize) {
 }
 
 
-XS(_wrap_iStringArray_Length) {
-  {
-    iStringArray *arg1 = (iStringArray *) 0 ;
-    size_t result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iStringArray_Length(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStringArray, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStringArray_Length" "', argument " "1"" of type '" "iStringArray const *""'"); 
-    }
-    arg1 = reinterpret_cast< iStringArray * >(argp1);
-    result = ((iStringArray const *)arg1)->Length();
-    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iStringArray_Push) {
   {
     iStringArray *arg1 = (iStringArray *) 0 ;
@@ -199254,33 +198623,6 @@ XS(_wrap_iStringArray_Empty) {
     }
     arg1 = reinterpret_cast< iStringArray * >(argp1);
     (arg1)->Empty();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iStringArray_DeleteAll) {
-  {
-    iStringArray *arg1 = (iStringArray *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iStringArray_DeleteAll(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStringArray, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStringArray_DeleteAll" "', argument " "1"" of type '" "iStringArray *""'"); 
-    }
-    arg1 = reinterpret_cast< iStringArray * >(argp1);
-    (arg1)->DeleteAll();
     
     
     XSRETURN(argvi);
@@ -244363,54 +243705,6 @@ XS(_wrap_iDynamicsSystemCollider_CreateBoxGeometry) {
     
     XSRETURN(argvi);
   fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iDynamicsSystemCollider_CreateCCylinderGeometry) {
-  {
-    iDynamicsSystemCollider *arg1 = (iDynamicsSystemCollider *) 0 ;
-    float arg2 ;
-    float arg3 ;
-    bool result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    float val2 ;
-    int ecode2 = 0 ;
-    float val3 ;
-    int ecode3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iDynamicsSystemCollider_CreateCCylinderGeometry(self,length,radius);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicsSystemCollider, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicsSystemCollider_CreateCCylinderGeometry" "', argument " "1"" of type '" "iDynamicsSystemCollider *""'"); 
-    }
-    arg1 = reinterpret_cast< iDynamicsSystemCollider * >(argp1);
-    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iDynamicsSystemCollider_CreateCCylinderGeometry" "', argument " "2"" of type '" "float""'");
-    } 
-    arg2 = static_cast< float >(val2);
-    ecode3 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iDynamicsSystemCollider_CreateCCylinderGeometry" "', argument " "3"" of type '" "float""'");
-    } 
-    arg3 = static_cast< float >(val3);
-    result = (bool)(arg1)->CreateCCylinderGeometry(arg2,arg3);
-    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
     
     
     SWIG_croak_null();
@@ -295597,7 +294891,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralMeshState_SetAnimationControl", _wrap_iGeneralMeshState_SetAnimationControl},
 {"cspacec::iGeneralMeshState_GetAnimationControl", _wrap_iGeneralMeshState_GetAnimationControl},
 {"cspacec::iGeneralMeshState_FindSubMesh", _wrap_iGeneralMeshState_FindSubMesh},
-{"cspacec::iGeneralMeshState_AddSubMesh", _wrap_iGeneralMeshState_AddSubMesh},
 {"cspacec::iGeneralMeshState_scfGetVersion", _wrap_iGeneralMeshState_scfGetVersion},
 {"cspacec::delete_iGeneralMeshState", _wrap_delete_iGeneralMeshState},
 {"cspacec::iGeneralFactoryState_SetColor", _wrap_iGeneralFactoryState_SetColor},
@@ -295721,18 +295014,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeleton_Append", _wrap_iSkeleton_Append},
 {"cspacec::iSkeleton_Play", _wrap_iSkeleton_Play},
 {"cspacec::iSkeleton_ClearPendingAnimations", _wrap_iSkeleton_ClearPendingAnimations},
-{"cspacec::iSkeleton_ClearPendingScripts", _wrap_iSkeleton_ClearPendingScripts},
 {"cspacec::iSkeleton_GetAnimationsCount", _wrap_iSkeleton_GetAnimationsCount},
-{"cspacec::iSkeleton_GetScriptsCount", _wrap_iSkeleton_GetScriptsCount},
 {"cspacec::iSkeleton_GetAnimation", _wrap_iSkeleton_GetAnimation},
-{"cspacec::iSkeleton_GetScript", _wrap_iSkeleton_GetScript},
 {"cspacec::iSkeleton_FindAnimation", _wrap_iSkeleton_FindAnimation},
-{"cspacec::iSkeleton_FindScript", _wrap_iSkeleton_FindScript},
 {"cspacec::iSkeleton_FindSocket", _wrap_iSkeleton_FindSocket},
 {"cspacec::iSkeleton_StopAll", _wrap_iSkeleton_StopAll},
 {"cspacec::iSkeleton_Stop", _wrap_iSkeleton_Stop},
 {"cspacec::iSkeleton_GetFactory", _wrap_iSkeleton_GetFactory},
-{"cspacec::iSkeleton_SetScriptCallback", _wrap_iSkeleton_SetScriptCallback},
 {"cspacec::iSkeleton_SetAnimationCallback", _wrap_iSkeleton_SetAnimationCallback},
 {"cspacec::iSkeleton_AddUpdateCallback", _wrap_iSkeleton_AddUpdateCallback},
 {"cspacec::iSkeleton_GetUpdateCallbacksCount", _wrap_iSkeleton_GetUpdateCallbacksCount},
@@ -295819,11 +295107,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonFactory_SetName", _wrap_iSkeletonFactory_SetName},
 {"cspacec::iSkeletonFactory_CreateBone", _wrap_iSkeletonFactory_CreateBone},
 {"cspacec::iSkeletonFactory_CreateAnimation", _wrap_iSkeletonFactory_CreateAnimation},
-{"cspacec::iSkeletonFactory_CreateScript", _wrap_iSkeletonFactory_CreateScript},
 {"cspacec::iSkeletonFactory_FindAnimation", _wrap_iSkeletonFactory_FindAnimation},
 {"cspacec::iSkeletonFactory_GetAnimationsCount", _wrap_iSkeletonFactory_GetAnimationsCount},
 {"cspacec::iSkeletonFactory_GetAnimation", _wrap_iSkeletonFactory_GetAnimation},
-{"cspacec::iSkeletonFactory_FindScript", _wrap_iSkeletonFactory_FindScript},
 {"cspacec::iSkeletonFactory_FindBone", _wrap_iSkeletonFactory_FindBone},
 {"cspacec::iSkeletonFactory_FindBoneIndex", _wrap_iSkeletonFactory_FindBoneIndex},
 {"cspacec::iSkeletonFactory_GetBonesCount", _wrap_iSkeletonFactory_GetBonesCount},
@@ -297056,7 +296342,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iConfigManager_scfGetVersion", _wrap_iConfigManager_scfGetVersion},
 {"cspacec::delete_iConfigManager", _wrap_delete_iConfigManager},
 {"cspacec::iStringArray_GetSize", _wrap_iStringArray_GetSize},
-{"cspacec::iStringArray_Length", _wrap_iStringArray_Length},
 {"cspacec::iStringArray_Push", _wrap_iStringArray_Push},
 {"cspacec::iStringArray_Pop", _wrap_iStringArray_Pop},
 {"cspacec::iStringArray_Get", _wrap_iStringArray_Get},
@@ -297068,7 +296353,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iStringArray_DeleteIndex", _wrap_iStringArray_DeleteIndex},
 {"cspacec::iStringArray_Insert", _wrap_iStringArray_Insert},
 {"cspacec::iStringArray_Empty", _wrap_iStringArray_Empty},
-{"cspacec::iStringArray_DeleteAll", _wrap_iStringArray_DeleteAll},
 {"cspacec::iStringArray_IsEmpty", _wrap_iStringArray_IsEmpty},
 {"cspacec::iStringArray_scfGetVersion", _wrap_iStringArray_scfGetVersion},
 {"cspacec::delete_iStringArray", _wrap_delete_iStringArray},
@@ -297883,7 +297167,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDynamicsSystemCollider_CreatePlaneGeometry", _wrap_iDynamicsSystemCollider_CreatePlaneGeometry},
 {"cspacec::iDynamicsSystemCollider_CreateMeshGeometry", _wrap_iDynamicsSystemCollider_CreateMeshGeometry},
 {"cspacec::iDynamicsSystemCollider_CreateBoxGeometry", _wrap_iDynamicsSystemCollider_CreateBoxGeometry},
-{"cspacec::iDynamicsSystemCollider_CreateCCylinderGeometry", _wrap_iDynamicsSystemCollider_CreateCCylinderGeometry},
 {"cspacec::iDynamicsSystemCollider_CreateCapsuleGeometry", _wrap_iDynamicsSystemCollider_CreateCapsuleGeometry},
 {"cspacec::iDynamicsSystemCollider_SetCollisionCallback", _wrap_iDynamicsSystemCollider_SetCollisionCallback},
 {"cspacec::iDynamicsSystemCollider_SetFriction", _wrap_iDynamicsSystemCollider_SetFriction},

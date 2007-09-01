@@ -60043,40 +60043,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iObjectModel_GetObjectBoundingBox__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iObjectModel *arg1 = (iObjectModel *) 0 ;
-  csBox3 *arg2 = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iObjectModel_GetObjectBoundingBox",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iObjectModel, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObjectModel_GetObjectBoundingBox" "', argument " "1"" of type '" "iObjectModel *""'"); 
-  }
-  arg1 = reinterpret_cast< iObjectModel * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csBox3,  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObjectModel_GetObjectBoundingBox" "', argument " "2"" of type '" "csBox3 &""'"); 
-  }
-  if (!argp2) {
-    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iObjectModel_GetObjectBoundingBox" "', argument " "2"" of type '" "csBox3 &""'"); 
-  }
-  arg2 = reinterpret_cast< csBox3 * >(argp2);
-  (arg1)->GetObjectBoundingBox(*arg2);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iObjectModel_GetObjectBoundingBox__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iObjectModel_GetObjectBoundingBox(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iObjectModel *arg1 = (iObjectModel *) 0 ;
   csBox3 *result = 0 ;
@@ -60097,46 +60064,6 @@ SWIGINTERN PyObject *_wrap_iObjectModel_GetObjectBoundingBox__SWIG_1(PyObject *S
   resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csBox3, 0 |  0 );
   return resultobj;
 fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iObjectModel_GetObjectBoundingBox(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[3];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 2); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 1) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iObjectModel, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      return _wrap_iObjectModel_GetObjectBoundingBox__SWIG_1(self, args);
-    }
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iObjectModel, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_csBox3, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iObjectModel_GetObjectBoundingBox__SWIG_0(self, args);
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iObjectModel_GetObjectBoundingBox'");
   return NULL;
 }
 
@@ -97457,184 +97384,6 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iGeneralMeshState_AddSubMesh__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iGeneralMeshState *arg1 = (iGeneralMeshState *) 0 ;
-  unsigned int *arg2 = (unsigned int *) 0 ;
-  int arg3 ;
-  iMaterialWrapper *arg4 = (iMaterialWrapper *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOO:iGeneralMeshState_AddSubMesh",&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iGeneralMeshState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "1"" of type '" "iGeneralMeshState *""'"); 
-  }
-  arg1 = reinterpret_cast< iGeneralMeshState * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_unsigned_int, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "2"" of type '" "unsigned int *""'"); 
-  }
-  arg2 = reinterpret_cast< unsigned int * >(argp2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "4"" of type '" "iMaterialWrapper *""'"); 
-  }
-  arg4 = reinterpret_cast< iMaterialWrapper * >(argp4);
-  (arg1)->AddSubMesh(arg2,arg3,arg4);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iGeneralMeshState_AddSubMesh__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iGeneralMeshState *arg1 = (iGeneralMeshState *) 0 ;
-  unsigned int *arg2 = (unsigned int *) 0 ;
-  int arg3 ;
-  iMaterialWrapper *arg4 = (iMaterialWrapper *) 0 ;
-  uint arg5 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  int val3 ;
-  int ecode3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  unsigned int val5 ;
-  int ecode5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOOOO:iGeneralMeshState_AddSubMesh",&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iGeneralMeshState, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "1"" of type '" "iGeneralMeshState *""'"); 
-  }
-  arg1 = reinterpret_cast< iGeneralMeshState * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_unsigned_int, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "2"" of type '" "unsigned int *""'"); 
-  }
-  arg2 = reinterpret_cast< unsigned int * >(argp2);
-  ecode3 = SWIG_AsVal_int(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "3"" of type '" "int""'");
-  } 
-  arg3 = static_cast< int >(val3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "4"" of type '" "iMaterialWrapper *""'"); 
-  }
-  arg4 = reinterpret_cast< iMaterialWrapper * >(argp4);
-  ecode5 = SWIG_AsVal_unsigned_SS_int(obj4, &val5);
-  if (!SWIG_IsOK(ecode5)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iGeneralMeshState_AddSubMesh" "', argument " "5"" of type '" "uint""'");
-  } 
-  arg5 = static_cast< uint >(val5);
-  (arg1)->AddSubMesh(arg2,arg3,arg4,arg5);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iGeneralMeshState_AddSubMesh(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[6];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 5); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 4) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iGeneralMeshState, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_unsigned_int, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        {
-          int res = SWIG_AsVal_int(argv[2], NULL);
-          _v = SWIG_CheckState(res);
-        }
-        if (_v) {
-          void *vptr = 0;
-          int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_iMaterialWrapper, 0);
-          _v = SWIG_CheckState(res);
-          if (_v) {
-            return _wrap_iGeneralMeshState_AddSubMesh__SWIG_0(self, args);
-          }
-        }
-      }
-    }
-  }
-  if (argc == 5) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iGeneralMeshState, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_unsigned_int, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        {
-          int res = SWIG_AsVal_int(argv[2], NULL);
-          _v = SWIG_CheckState(res);
-        }
-        if (_v) {
-          void *vptr = 0;
-          int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_iMaterialWrapper, 0);
-          _v = SWIG_CheckState(res);
-          if (_v) {
-            {
-              int res = SWIG_AsVal_unsigned_SS_int(argv[4], NULL);
-              _v = SWIG_CheckState(res);
-            }
-            if (_v) {
-              return _wrap_iGeneralMeshState_AddSubMesh__SWIG_1(self, args);
-            }
-          }
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iGeneralMeshState_AddSubMesh'");
-  return NULL;
-}
-
-
 SWIGINTERN PyObject *_wrap_iGeneralMeshState_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   int result;
@@ -100753,41 +100502,7 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iSkeletonAnimationKeyFrame *arg1 = (iSkeletonAnimationKeyFrame *) 0 ;
-  iSkeletonBoneFactory *arg2 = (iSkeletonBoneFactory *) 0 ;
-  csReversibleTransform *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeletonAnimationKeyFrame_GetTransform",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonAnimationKeyFrame, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimationKeyFrame_GetTransform" "', argument " "1"" of type '" "iSkeletonAnimationKeyFrame *""'"); 
-  }
-  arg1 = reinterpret_cast< iSkeletonAnimationKeyFrame * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iSkeletonBoneFactory, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonAnimationKeyFrame_GetTransform" "', argument " "2"" of type '" "iSkeletonBoneFactory *""'"); 
-  }
-  arg2 = reinterpret_cast< iSkeletonBoneFactory * >(argp2);
-  {
-    csReversibleTransform &_result_ref = (arg1)->GetTransform(arg2);
-    result = (csReversibleTransform *) &_result_ref;
-  }
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csReversibleTransform, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeletonAnimationKeyFrame *arg1 = (iSkeletonAnimationKeyFrame *) 0 ;
   iSkeletonBoneFactory *arg2 = (iSkeletonBoneFactory *) 0 ;
@@ -100826,56 +100541,6 @@ SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_1(PyObj
   resultobj = SWIG_From_bool(static_cast< bool >(result));
   return resultobj;
 fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iSkeletonAnimationKeyFrame_GetTransform(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[4];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 2) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iSkeletonAnimationKeyFrame, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iSkeletonBoneFactory, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        return _wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_0(self, args);
-      }
-    }
-  }
-  if (argc == 3) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iSkeletonAnimationKeyFrame, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      void *vptr = 0;
-      int res = SWIG_ConvertPtr(argv[1], &vptr, SWIGTYPE_p_iSkeletonBoneFactory, 0);
-      _v = SWIG_CheckState(res);
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csReversibleTransform, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          return _wrap_iSkeletonAnimationKeyFrame_GetTransform__SWIG_1(self, args);
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iSkeletonAnimationKeyFrame_GetTransform'");
   return NULL;
 }
 
@@ -102044,7 +101709,50 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iSkeleton_Execute(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+SWIGINTERN PyObject *_wrap_iSkeleton_Execute__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  iSkeleton *arg1 = (iSkeleton *) 0 ;
+  char *arg2 = (char *) 0 ;
+  float arg3 ;
+  iSkeletonAnimation *result = 0 ;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  int res2 ;
+  char *buf2 = 0 ;
+  int alloc2 = 0 ;
+  float val3 ;
+  int ecode3 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  PyObject * obj2 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OOO:iSkeleton_Execute",&obj0,&obj1,&obj2)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_Execute" "', argument " "1"" of type '" "iSkeleton *""'"); 
+  }
+  arg1 = reinterpret_cast< iSkeleton * >(argp1);
+  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeleton_Execute" "', argument " "2"" of type '" "char const *""'");
+  }
+  arg2 = buf2;
+  ecode3 = SWIG_AsVal_float(obj2, &val3);
+  if (!SWIG_IsOK(ecode3)) {
+    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iSkeleton_Execute" "', argument " "3"" of type '" "float""'");
+  } 
+  arg3 = static_cast< float >(val3);
+  result = (iSkeletonAnimation *)(arg1)->Execute((char const *)arg2,arg3);
+  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 |  0 );
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return resultobj;
+fail:
+  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSkeleton_Execute__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeleton *arg1 = (iSkeleton *) 0 ;
   char *arg2 = (char *) 0 ;
@@ -102074,6 +101782,55 @@ SWIGINTERN PyObject *_wrap_iSkeleton_Execute(PyObject *SWIGUNUSEDPARM(self), PyO
   return resultobj;
 fail:
   if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+  return NULL;
+}
+
+
+SWIGINTERN PyObject *_wrap_iSkeleton_Execute(PyObject *self, PyObject *args) {
+  int argc;
+  PyObject *argv[4];
+  int ii;
+  
+  if (!PyTuple_Check(args)) SWIG_fail;
+  argc = PyObject_Length(args);
+  for (ii = 0; (ii < argc) && (ii < 3); ii++) {
+    argv[ii] = PyTuple_GET_ITEM(args,ii);
+  }
+  if (argc == 2) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iSkeleton, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        return _wrap_iSkeleton_Execute__SWIG_1(self, args);
+      }
+    }
+  }
+  if (argc == 3) {
+    int _v;
+    void *vptr = 0;
+    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iSkeleton, 0);
+    _v = SWIG_CheckState(res);
+    if (_v) {
+      int res = SWIG_AsCharPtrAndSize(argv[1], 0, NULL, 0);
+      _v = SWIG_CheckState(res);
+      if (_v) {
+        {
+          int res = SWIG_AsVal_float(argv[2], NULL);
+          _v = SWIG_CheckState(res);
+        }
+        if (_v) {
+          return _wrap_iSkeleton_Execute__SWIG_0(self, args);
+        }
+      }
+    }
+  }
+  
+fail:
+  SWIG_SetErrorMsg(PyExc_NotImplementedError,"No matching function for overloaded 'iSkeleton_Execute'");
   return NULL;
 }
 
@@ -102197,27 +101954,6 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iSkeleton_ClearPendingScripts(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iSkeleton *arg1 = (iSkeleton *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iSkeleton_ClearPendingScripts",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_ClearPendingScripts" "', argument " "1"" of type '" "iSkeleton *""'"); 
-  }
-  arg1 = reinterpret_cast< iSkeleton * >(argp1);
-  (arg1)->ClearPendingScripts();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
 SWIGINTERN PyObject *_wrap_iSkeleton_GetAnimationsCount(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeleton *arg1 = (iSkeleton *) 0 ;
@@ -102233,28 +101969,6 @@ SWIGINTERN PyObject *_wrap_iSkeleton_GetAnimationsCount(PyObject *SWIGUNUSEDPARM
   }
   arg1 = reinterpret_cast< iSkeleton * >(argp1);
   result = (arg1)->GetAnimationsCount();
-  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iSkeleton_GetScriptsCount(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iSkeleton *arg1 = (iSkeleton *) 0 ;
-  size_t result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iSkeleton_GetScriptsCount",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_GetScriptsCount" "', argument " "1"" of type '" "iSkeleton *""'"); 
-  }
-  arg1 = reinterpret_cast< iSkeleton * >(argp1);
-  result = (arg1)->GetScriptsCount();
   resultobj = SWIG_From_size_t(static_cast< size_t >(result));
   return resultobj;
 fail:
@@ -102293,37 +102007,6 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iSkeleton_GetScript(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iSkeleton *arg1 = (iSkeleton *) 0 ;
-  size_t arg2 ;
-  iSkeletonAnimation *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  size_t val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeleton_GetScript",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_GetScript" "', argument " "1"" of type '" "iSkeleton *""'"); 
-  }
-  arg1 = reinterpret_cast< iSkeleton * >(argp1);
-  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeleton_GetScript" "', argument " "2"" of type '" "size_t""'");
-  } 
-  arg2 = static_cast< size_t >(val2);
-  result = (iSkeletonAnimation *)(arg1)->GetScript(arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
 SWIGINTERN PyObject *_wrap_iSkeleton_FindAnimation(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeleton *arg1 = (iSkeleton *) 0 ;
@@ -102349,40 +102032,6 @@ SWIGINTERN PyObject *_wrap_iSkeleton_FindAnimation(PyObject *SWIGUNUSEDPARM(self
   }
   arg2 = buf2;
   result = (iSkeletonAnimation *)(arg1)->FindAnimation((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iSkeleton_FindScript(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iSkeleton *arg1 = (iSkeleton *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iSkeletonAnimation *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeleton_FindScript",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_FindScript" "', argument " "1"" of type '" "iSkeleton *""'"); 
-  }
-  arg1 = reinterpret_cast< iSkeleton * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeleton_FindScript" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iSkeletonAnimation *)(arg1)->FindScript((char const *)arg2);
   resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 |  0 );
   if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
   return resultobj;
@@ -102540,36 +102189,6 @@ SWIGINTERN PyObject *_wrap_iSkeleton_GetFactory(PyObject *SWIGUNUSEDPARM(self), 
   arg1 = reinterpret_cast< iSkeleton * >(argp1);
   result = (iSkeletonFactory *)(arg1)->GetFactory();
   resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonFactory, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iSkeleton_SetScriptCallback(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iSkeleton *arg1 = (iSkeleton *) 0 ;
-  iSkeletonAnimationCallback *arg2 = (iSkeletonAnimationCallback *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeleton_SetScriptCallback",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeleton, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeleton_SetScriptCallback" "', argument " "1"" of type '" "iSkeleton *""'"); 
-  }
-  arg1 = reinterpret_cast< iSkeleton * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_iSkeletonAnimationCallback, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeleton_SetScriptCallback" "', argument " "2"" of type '" "iSkeletonAnimationCallback *""'"); 
-  }
-  arg2 = reinterpret_cast< iSkeletonAnimationCallback * >(argp2);
-  (arg1)->SetScriptCallback(arg2);
-  resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
   return NULL;
@@ -104870,40 +104489,6 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iSkeletonFactory_CreateScript(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iSkeletonAnimation *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeletonFactory_CreateScript",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFactory_CreateScript" "', argument " "1"" of type '" "iSkeletonFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iSkeletonFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonFactory_CreateScript" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iSkeletonAnimation *)(arg1)->CreateScript((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return NULL;
-}
-
-
 SWIGINTERN PyObject *_wrap_iSkeletonFactory_FindAnimation(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
@@ -104987,40 +104572,6 @@ SWIGINTERN PyObject *_wrap_iSkeletonFactory_GetAnimation(PyObject *SWIGUNUSEDPAR
   resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 |  0 );
   return resultobj;
 fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iSkeletonFactory_FindScript(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
-  char *arg2 = (char *) 0 ;
-  iSkeletonAnimation *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int res2 ;
-  char *buf2 = 0 ;
-  int alloc2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OO:iSkeletonFactory_FindScript",&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iSkeletonFactory, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFactory_FindScript" "', argument " "1"" of type '" "iSkeletonFactory *""'"); 
-  }
-  arg1 = reinterpret_cast< iSkeletonFactory * >(argp1);
-  res2 = SWIG_AsCharPtrAndSize(obj1, &buf2, NULL, &alloc2);
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonFactory_FindScript" "', argument " "2"" of type '" "char const *""'");
-  }
-  arg2 = buf2;
-  result = (iSkeletonAnimation *)(arg1)->FindScript((char const *)arg2);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iSkeletonAnimation, 0 |  0 );
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-  return resultobj;
-fail:
-  if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
   return NULL;
 }
 
@@ -161822,28 +161373,6 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iStringArray_Length(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iStringArray *arg1 = (iStringArray *) 0 ;
-  size_t result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iStringArray_Length",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iStringArray, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStringArray_Length" "', argument " "1"" of type '" "iStringArray const *""'"); 
-  }
-  arg1 = reinterpret_cast< iStringArray * >(argp1);
-  result = ((iStringArray const *)arg1)->Length();
-  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
 SWIGINTERN PyObject *_wrap_iStringArray_Push(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   iStringArray *arg1 = (iStringArray *) 0 ;
@@ -162338,27 +161867,6 @@ SWIGINTERN PyObject *_wrap_iStringArray_Empty(PyObject *SWIGUNUSEDPARM(self), Py
   }
   arg1 = reinterpret_cast< iStringArray * >(argp1);
   (arg1)->Empty();
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iStringArray_DeleteAll(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iStringArray *arg1 = (iStringArray *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"O:iStringArray_DeleteAll",&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iStringArray, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStringArray_DeleteAll" "', argument " "1"" of type '" "iStringArray *""'"); 
-  }
-  arg1 = reinterpret_cast< iStringArray * >(argp1);
-  (arg1)->DeleteAll();
   resultobj = SWIG_Py_Void();
   return resultobj;
 fail:
@@ -197464,46 +196972,6 @@ SWIGINTERN PyObject *_wrap_iDynamicsSystemCollider_CreateBoxGeometry(PyObject *S
   }
   arg2 = reinterpret_cast< csVector3 * >(argp2);
   result = (bool)(arg1)->CreateBoxGeometry((csVector3 const &)*arg2);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iDynamicsSystemCollider_CreateCCylinderGeometry(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iDynamicsSystemCollider *arg1 = (iDynamicsSystemCollider *) 0 ;
-  float arg2 ;
-  float arg3 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  float val3 ;
-  int ecode3 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  
-  if (!PyArg_ParseTuple(args,(char *)"OOO:iDynamicsSystemCollider_CreateCCylinderGeometry",&obj0,&obj1,&obj2)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iDynamicsSystemCollider, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicsSystemCollider_CreateCCylinderGeometry" "', argument " "1"" of type '" "iDynamicsSystemCollider *""'"); 
-  }
-  arg1 = reinterpret_cast< iDynamicsSystemCollider * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iDynamicsSystemCollider_CreateCCylinderGeometry" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  ecode3 = SWIG_AsVal_float(obj2, &val3);
-  if (!SWIG_IsOK(ecode3)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iDynamicsSystemCollider_CreateCCylinderGeometry" "', argument " "3"" of type '" "float""'");
-  } 
-  arg3 = static_cast< float >(val3);
-  result = (bool)(arg1)->CreateCCylinderGeometry(arg2,arg3);
   resultobj = SWIG_From_bool(static_cast< bool >(result));
   return resultobj;
 fail:
@@ -233261,7 +232729,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iGeneralMeshState_SetAnimationControl", _wrap_iGeneralMeshState_SetAnimationControl, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshState_GetAnimationControl", _wrap_iGeneralMeshState_GetAnimationControl, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshState_FindSubMesh", _wrap_iGeneralMeshState_FindSubMesh, METH_VARARGS, NULL},
-	 { (char *)"iGeneralMeshState_AddSubMesh", _wrap_iGeneralMeshState_AddSubMesh, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshState_scfGetVersion", _wrap_iGeneralMeshState_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"delete_iGeneralMeshState", _wrap_delete_iGeneralMeshState, METH_VARARGS, NULL},
 	 { (char *)"iGeneralMeshState_swigregister", iGeneralMeshState_swigregister, METH_VARARGS, NULL},
@@ -233402,18 +232869,13 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSkeleton_Append", _wrap_iSkeleton_Append, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_Play", _wrap_iSkeleton_Play, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_ClearPendingAnimations", _wrap_iSkeleton_ClearPendingAnimations, METH_VARARGS, NULL},
-	 { (char *)"iSkeleton_ClearPendingScripts", _wrap_iSkeleton_ClearPendingScripts, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_GetAnimationsCount", _wrap_iSkeleton_GetAnimationsCount, METH_VARARGS, NULL},
-	 { (char *)"iSkeleton_GetScriptsCount", _wrap_iSkeleton_GetScriptsCount, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_GetAnimation", _wrap_iSkeleton_GetAnimation, METH_VARARGS, NULL},
-	 { (char *)"iSkeleton_GetScript", _wrap_iSkeleton_GetScript, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_FindAnimation", _wrap_iSkeleton_FindAnimation, METH_VARARGS, NULL},
-	 { (char *)"iSkeleton_FindScript", _wrap_iSkeleton_FindScript, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_FindSocket", _wrap_iSkeleton_FindSocket, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_StopAll", _wrap_iSkeleton_StopAll, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_Stop", _wrap_iSkeleton_Stop, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_GetFactory", _wrap_iSkeleton_GetFactory, METH_VARARGS, NULL},
-	 { (char *)"iSkeleton_SetScriptCallback", _wrap_iSkeleton_SetScriptCallback, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_SetAnimationCallback", _wrap_iSkeleton_SetAnimationCallback, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_AddUpdateCallback", _wrap_iSkeleton_AddUpdateCallback, METH_VARARGS, NULL},
 	 { (char *)"iSkeleton_GetUpdateCallbacksCount", _wrap_iSkeleton_GetUpdateCallbacksCount, METH_VARARGS, NULL},
@@ -233505,11 +232967,9 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iSkeletonFactory_SetName", _wrap_iSkeletonFactory_SetName, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_CreateBone", _wrap_iSkeletonFactory_CreateBone, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_CreateAnimation", _wrap_iSkeletonFactory_CreateAnimation, METH_VARARGS, NULL},
-	 { (char *)"iSkeletonFactory_CreateScript", _wrap_iSkeletonFactory_CreateScript, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_FindAnimation", _wrap_iSkeletonFactory_FindAnimation, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_GetAnimationsCount", _wrap_iSkeletonFactory_GetAnimationsCount, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_GetAnimation", _wrap_iSkeletonFactory_GetAnimation, METH_VARARGS, NULL},
-	 { (char *)"iSkeletonFactory_FindScript", _wrap_iSkeletonFactory_FindScript, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_FindBone", _wrap_iSkeletonFactory_FindBone, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_FindBoneIndex", _wrap_iSkeletonFactory_FindBoneIndex, METH_VARARGS, NULL},
 	 { (char *)"iSkeletonFactory_GetBonesCount", _wrap_iSkeletonFactory_GetBonesCount, METH_VARARGS, NULL},
@@ -234859,7 +234319,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"delete_iConfigManager", _wrap_delete_iConfigManager, METH_VARARGS, NULL},
 	 { (char *)"iConfigManager_swigregister", iConfigManager_swigregister, METH_VARARGS, NULL},
 	 { (char *)"iStringArray_GetSize", _wrap_iStringArray_GetSize, METH_VARARGS, NULL},
-	 { (char *)"iStringArray_Length", _wrap_iStringArray_Length, METH_VARARGS, NULL},
 	 { (char *)"iStringArray_Push", _wrap_iStringArray_Push, METH_VARARGS, NULL},
 	 { (char *)"iStringArray_Pop", _wrap_iStringArray_Pop, METH_VARARGS, NULL},
 	 { (char *)"iStringArray_Get", _wrap_iStringArray_Get, METH_VARARGS, NULL},
@@ -234871,7 +234330,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iStringArray_DeleteIndex", _wrap_iStringArray_DeleteIndex, METH_VARARGS, NULL},
 	 { (char *)"iStringArray_Insert", _wrap_iStringArray_Insert, METH_VARARGS, NULL},
 	 { (char *)"iStringArray_Empty", _wrap_iStringArray_Empty, METH_VARARGS, NULL},
-	 { (char *)"iStringArray_DeleteAll", _wrap_iStringArray_DeleteAll, METH_VARARGS, NULL},
 	 { (char *)"iStringArray_IsEmpty", _wrap_iStringArray_IsEmpty, METH_VARARGS, NULL},
 	 { (char *)"iStringArray_scfGetVersion", _wrap_iStringArray_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"delete_iStringArray", _wrap_delete_iStringArray, METH_VARARGS, NULL},
@@ -235756,7 +235214,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iDynamicsSystemCollider_CreatePlaneGeometry", _wrap_iDynamicsSystemCollider_CreatePlaneGeometry, METH_VARARGS, NULL},
 	 { (char *)"iDynamicsSystemCollider_CreateMeshGeometry", _wrap_iDynamicsSystemCollider_CreateMeshGeometry, METH_VARARGS, NULL},
 	 { (char *)"iDynamicsSystemCollider_CreateBoxGeometry", _wrap_iDynamicsSystemCollider_CreateBoxGeometry, METH_VARARGS, NULL},
-	 { (char *)"iDynamicsSystemCollider_CreateCCylinderGeometry", _wrap_iDynamicsSystemCollider_CreateCCylinderGeometry, METH_VARARGS, NULL},
 	 { (char *)"iDynamicsSystemCollider_CreateCapsuleGeometry", _wrap_iDynamicsSystemCollider_CreateCapsuleGeometry, METH_VARARGS, NULL},
 	 { (char *)"iDynamicsSystemCollider_SetCollisionCallback", _wrap_iDynamicsSystemCollider_SetCollisionCallback, METH_VARARGS, NULL},
 	 { (char *)"iDynamicsSystemCollider_SetFriction", _wrap_iDynamicsSystemCollider_SetFriction, METH_VARARGS, NULL},
