@@ -13054,33 +13054,6 @@ XS(_wrap_csStringSet_Empty) {
 }
 
 
-XS(_wrap_csStringSet_Clear) {
-  {
-    csStringSet *arg1 = (csStringSet *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: csStringSet_Clear(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csStringSet, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csStringSet_Clear" "', argument " "1"" of type '" "csStringSet *""'"); 
-    }
-    arg1 = reinterpret_cast< csStringSet * >(argp1);
-    (arg1)->Clear();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_csStringSet_GetSize) {
   {
     csStringSet *arg1 = (csStringSet *) 0 ;
@@ -176393,33 +176366,6 @@ XS(_wrap_iStringSet_Empty) {
 }
 
 
-XS(_wrap_iStringSet_Clear) {
-  {
-    iStringSet *arg1 = (iStringSet *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iStringSet_Clear(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStringSet, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStringSet_Clear" "', argument " "1"" of type '" "iStringSet *""'"); 
-    }
-    arg1 = reinterpret_cast< iStringSet * >(argp1);
-    (arg1)->Clear();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iStringSet_GetSize) {
   {
     iStringSet *arg1 = (iStringSet *) 0 ;
@@ -293113,7 +293059,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csStringSet_Contains", _wrap_csStringSet_Contains},
 {"cspacec::csStringSet_Delete", _wrap_csStringSet_Delete},
 {"cspacec::csStringSet_Empty", _wrap_csStringSet_Empty},
-{"cspacec::csStringSet_Clear", _wrap_csStringSet_Clear},
 {"cspacec::csStringSet_GetSize", _wrap_csStringSet_GetSize},
 {"cspacec::csStringSet_IsEmpty", _wrap_csStringSet_IsEmpty},
 {"cspacec::new_csStringIDSet", _wrap_new_csStringIDSet},
@@ -296014,7 +295959,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iStringSet_Contains", _wrap_iStringSet_Contains},
 {"cspacec::iStringSet_Delete", _wrap_iStringSet_Delete},
 {"cspacec::iStringSet_Empty", _wrap_iStringSet_Empty},
-{"cspacec::iStringSet_Clear", _wrap_iStringSet_Clear},
 {"cspacec::iStringSet_GetSize", _wrap_iStringSet_GetSize},
 {"cspacec::iStringSet_IsEmpty", _wrap_iStringSet_IsEmpty},
 {"cspacec::iStringSet_scfGetVersion", _wrap_iStringSet_scfGetVersion},
