@@ -29979,6 +29979,47 @@ XS(_wrap_new_csPlane3) {
 }
 
 
+XS(_wrap_csPlane3___eq__) {
+  {
+    csPlane3 *arg1 = (csPlane3 *) 0 ;
+    csPlane3 *arg2 = 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csPlane3___eq__(self,other);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csPlane3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPlane3___eq__" "', argument " "1"" of type '" "csPlane3 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csPlane3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csPlane3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPlane3___eq__" "', argument " "2"" of type '" "csPlane3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPlane3___eq__" "', argument " "2"" of type '" "csPlane3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csPlane3 * >(argp2);
+    result = (bool)((csPlane3 const *)arg1)->operator ==((csPlane3 const &)*arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csPlane3_Normal) {
   {
     csPlane3 *arg1 = (csPlane3 *) 0 ;
@@ -293312,6 +293353,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csPlane3_DD_set", _wrap_csPlane3_DD_set},
 {"cspacec::csPlane3_DD_get", _wrap_csPlane3_DD_get},
 {"cspacec::new_csPlane3", _wrap_new_csPlane3},
+{"cspacec::csPlane3___eq__", _wrap_csPlane3___eq__},
 {"cspacec::csPlane3_Normal", _wrap_csPlane3_Normal},
 {"cspacec::csPlane3_A", _wrap_csPlane3_A},
 {"cspacec::csPlane3_B", _wrap_csPlane3_B},
