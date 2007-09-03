@@ -27377,6 +27377,40 @@ fail:
 }
 
 
+SWIGINTERN PyObject *_wrap_csPlane3___eq__(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
+  PyObject *resultobj = 0;
+  csPlane3 *arg1 = (csPlane3 *) 0 ;
+  csPlane3 *arg2 = 0 ;
+  bool result;
+  void *argp1 = 0 ;
+  int res1 = 0 ;
+  void *argp2 = 0 ;
+  int res2 = 0 ;
+  PyObject * obj0 = 0 ;
+  PyObject * obj1 = 0 ;
+  
+  if (!PyArg_ParseTuple(args,(char *)"OO:csPlane3___eq__",&obj0,&obj1)) SWIG_fail;
+  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_csPlane3, 0 |  0 );
+  if (!SWIG_IsOK(res1)) {
+    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPlane3___eq__" "', argument " "1"" of type '" "csPlane3 const *""'"); 
+  }
+  arg1 = reinterpret_cast< csPlane3 * >(argp1);
+  res2 = SWIG_ConvertPtr(obj1, &argp2, SWIGTYPE_p_csPlane3,  0  | 0);
+  if (!SWIG_IsOK(res2)) {
+    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPlane3___eq__" "', argument " "2"" of type '" "csPlane3 const &""'"); 
+  }
+  if (!argp2) {
+    SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPlane3___eq__" "', argument " "2"" of type '" "csPlane3 const &""'"); 
+  }
+  arg2 = reinterpret_cast< csPlane3 * >(argp2);
+  result = (bool)((csPlane3 const *)arg1)->operator ==((csPlane3 const &)*arg2);
+  resultobj = SWIG_From_bool(static_cast< bool >(result));
+  return resultobj;
+fail:
+  return NULL;
+}
+
+
 SWIGINTERN PyObject *_wrap_csPlane3_Normal(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   csPlane3 *arg1 = (csPlane3 *) 0 ;
@@ -230972,6 +231006,7 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"csPlane3_DD_set", _wrap_csPlane3_DD_set, METH_VARARGS, NULL},
 	 { (char *)"csPlane3_DD_get", _wrap_csPlane3_DD_get, METH_VARARGS, NULL},
 	 { (char *)"new_csPlane3", _wrap_new_csPlane3, METH_VARARGS, NULL},
+	 { (char *)"csPlane3___eq__", _wrap_csPlane3___eq__, METH_VARARGS, NULL},
 	 { (char *)"csPlane3_Normal", _wrap_csPlane3_Normal, METH_VARARGS, NULL},
 	 { (char *)"csPlane3_A", _wrap_csPlane3_A, METH_VARARGS, NULL},
 	 { (char *)"csPlane3_B", _wrap_csPlane3_B, METH_VARARGS, NULL},
