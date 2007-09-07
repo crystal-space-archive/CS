@@ -4973,6 +4973,14 @@ SWIGINTERN void iPen__Rotate(iPen *self,float a){ self->Rotate(a); }
   }
 
 
+  csPtr<iBase> CS_LOAD_PLUGIN_ALWAYS (iPluginManager *p, const char *i)
+  {
+    printf("CS_LOAD_PLUGIN_ALWAYS is deprecated, use \
+                csLoadPluginAlways instead\n");
+    return csLoadPluginAlways(p,i);
+  }
+
+
 #undef SCF_QUERY_INTERFACE
 #undef SCF_QUERY_INTERFACE_SAFE
 #undef CS_QUERY_REGISTRY
