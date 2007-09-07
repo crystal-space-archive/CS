@@ -3473,6 +3473,14 @@ SWIGINTERN void iPen__Rotate(iPen *self,float a){
   }
 
 
+  csPtr<iBase> CS_LOAD_PLUGIN_ALWAYS (iPluginManager *p, const char *i)
+  {
+    printf("CS_LOAD_PLUGIN_ALWAYS is deprecated, use \
+                csLoadPluginAlways instead\n");
+    return csLoadPluginAlways(p,i);
+  }
+
+
 #undef SCF_QUERY_INTERFACE
 #undef SCF_QUERY_INTERFACE_SAFE
 #undef CS_QUERY_REGISTRY
@@ -282046,7 +282054,7 @@ XS(_wrap_CS_LOAD_PLUGIN_ALWAYS) {
     dXSARGS;
     
     if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: CS_LOAD_PLUGIN_ALWAYS(iPluginManager *,char const *);");
+      SWIG_croak("Usage: CS_LOAD_PLUGIN_ALWAYS(p,i);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iPluginManager, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
