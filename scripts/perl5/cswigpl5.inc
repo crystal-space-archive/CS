@@ -1393,16 +1393,16 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 /* -------- TYPES TABLE (BEGIN) -------- */
 
 #define SWIGTYPE_p_AllocatorType swig_types[0]
-#define SWIGTYPE_p_CS__CoreRenderMesh swig_types[1]
-#define SWIGTYPE_p_CS__Geometry__DensityTextureMapper swig_types[2]
-#define SWIGTYPE_p_CS__Geometry__Primitives swig_types[3]
-#define SWIGTYPE_p_CS__Geometry__TableTextureMapper swig_types[4]
-#define SWIGTYPE_p_CS__Geometry__TextureMapper swig_types[5]
-#define SWIGTYPE_p_CS__Memory__AllocatorMalloc swig_types[6]
-#define SWIGTYPE_p_CS__Memory__CustomAllocated swig_types[7]
-#define SWIGTYPE_p_CS__RenderMesh swig_types[8]
-#define SWIGTYPE_p_CS__RenderMeshModes swig_types[9]
-#define SWIGTYPE_p_CS__RenderPriority swig_types[10]
+#define SWIGTYPE_p_CS__Geometry__DensityTextureMapper swig_types[1]
+#define SWIGTYPE_p_CS__Geometry__Primitives swig_types[2]
+#define SWIGTYPE_p_CS__Geometry__TableTextureMapper swig_types[3]
+#define SWIGTYPE_p_CS__Geometry__TextureMapper swig_types[4]
+#define SWIGTYPE_p_CS__Graphics__CoreRenderMesh swig_types[5]
+#define SWIGTYPE_p_CS__Graphics__RenderMesh swig_types[6]
+#define SWIGTYPE_p_CS__Graphics__RenderMeshModes swig_types[7]
+#define SWIGTYPE_p_CS__Graphics__RenderPriority swig_types[8]
+#define SWIGTYPE_p_CS__Memory__AllocatorMalloc swig_types[9]
+#define SWIGTYPE_p_CS__Memory__CustomAllocated swig_types[10]
 #define SWIGTYPE_p_CS__TriangleTTint_t swig_types[11]
 #define SWIGTYPE_p_CalAnimationCallback swig_types[12]
 #define SWIGTYPE_p_CalCoreModel swig_types[13]
@@ -2195,7 +2195,7 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_int64_t swig_types[800]
 #define SWIGTYPE_p_int8_t swig_types[801]
 #define SWIGTYPE_p_int_least64_t swig_types[802]
-#define SWIGTYPE_p_p_CS__RenderMesh swig_types[803]
+#define SWIGTYPE_p_p_CS__Graphics__RenderMesh swig_types[803]
 #define SWIGTYPE_p_p_char swig_types[804]
 #define SWIGTYPE_p_p_csColliderWrapper swig_types[805]
 #define SWIGTYPE_p_p_csConfigFile swig_types[806]
@@ -106189,7 +106189,7 @@ XS(_wrap_iMeshWrapper_GetDrawCallback) {
 XS(_wrap_iMeshWrapper_SetRenderPriority) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    CS::RenderPriority arg2 ;
+    CS::Graphics::RenderPriority arg2 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
@@ -106206,14 +106206,14 @@ XS(_wrap_iMeshWrapper_SetRenderPriority) {
     }
     arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
     {
-      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__RenderPriority,  0 );
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Graphics__RenderPriority,  0 );
       if (!SWIG_IsOK(res2)) {
-        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_SetRenderPriority" "', argument " "2"" of type '" "CS::RenderPriority""'"); 
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_SetRenderPriority" "', argument " "2"" of type '" "CS::Graphics::RenderPriority""'"); 
       }  
       if (!argp2) {
-        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_SetRenderPriority" "', argument " "2"" of type '" "CS::RenderPriority""'");
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_SetRenderPriority" "', argument " "2"" of type '" "CS::Graphics::RenderPriority""'");
       } else {
-        arg2 = *(reinterpret_cast< CS::RenderPriority * >(argp2));
+        arg2 = *(reinterpret_cast< CS::Graphics::RenderPriority * >(argp2));
       }
     }
     (arg1)->SetRenderPriority(arg2);
@@ -106230,7 +106230,7 @@ XS(_wrap_iMeshWrapper_SetRenderPriority) {
 XS(_wrap_iMeshWrapper_GetRenderPriority) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    CS::RenderPriority result;
+    CS::Graphics::RenderPriority result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -106245,7 +106245,7 @@ XS(_wrap_iMeshWrapper_GetRenderPriority) {
     }
     arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
     result = ((iMeshWrapper const *)arg1)->GetRenderPriority();
-    ST(argvi) = SWIG_NewPointerObj((new CS::RenderPriority(static_cast< const CS::RenderPriority& >(result))), SWIGTYPE_p_CS__RenderPriority, SWIG_POINTER_OWN | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj((new CS::Graphics::RenderPriority(static_cast< const CS::Graphics::RenderPriority& >(result))), SWIGTYPE_p_CS__Graphics__RenderPriority, SWIG_POINTER_OWN | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -106258,7 +106258,7 @@ XS(_wrap_iMeshWrapper_GetRenderPriority) {
 XS(_wrap_iMeshWrapper_SetRenderPriorityRecursive) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    CS::RenderPriority arg2 ;
+    CS::Graphics::RenderPriority arg2 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
@@ -106275,14 +106275,14 @@ XS(_wrap_iMeshWrapper_SetRenderPriorityRecursive) {
     }
     arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
     {
-      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__RenderPriority,  0 );
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Graphics__RenderPriority,  0 );
       if (!SWIG_IsOK(res2)) {
-        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_SetRenderPriorityRecursive" "', argument " "2"" of type '" "CS::RenderPriority""'"); 
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_SetRenderPriorityRecursive" "', argument " "2"" of type '" "CS::Graphics::RenderPriority""'"); 
       }  
       if (!argp2) {
-        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_SetRenderPriorityRecursive" "', argument " "2"" of type '" "CS::RenderPriority""'");
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_SetRenderPriorityRecursive" "', argument " "2"" of type '" "CS::Graphics::RenderPriority""'");
       } else {
-        arg2 = *(reinterpret_cast< CS::RenderPriority * >(argp2));
+        arg2 = *(reinterpret_cast< CS::Graphics::RenderPriority * >(argp2));
       }
     }
     (arg1)->SetRenderPriorityRecursive(arg2);
@@ -107277,7 +107277,7 @@ XS(_wrap_iMeshWrapper_GetSVContext) {
 XS(_wrap_iMeshWrapper_AddExtraRenderMesh__SWIG_0) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    CS::RenderMesh *arg2 = (CS::RenderMesh *) 0 ;
+    CS::Graphics::RenderMesh *arg2 = (CS::Graphics::RenderMesh *) 0 ;
     csZBufMode arg3 ;
     size_t result;
     void *argp1 = 0 ;
@@ -107297,11 +107297,11 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
     }
     arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__RenderMesh, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__Graphics__RenderMesh, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "2"" of type '" "CS::RenderMesh *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "2"" of type '" "CS::Graphics::RenderMesh *""'"); 
     }
-    arg2 = reinterpret_cast< CS::RenderMesh * >(argp2);
+    arg2 = reinterpret_cast< CS::Graphics::RenderMesh * >(argp2);
     ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "3"" of type '" "csZBufMode""'");
@@ -107325,8 +107325,8 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh__SWIG_0) {
 XS(_wrap_iMeshWrapper_AddExtraRenderMesh__SWIG_1) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    CS::RenderMesh *arg2 = (CS::RenderMesh *) 0 ;
-    CS::RenderPriority arg3 ;
+    CS::Graphics::RenderMesh *arg2 = (CS::Graphics::RenderMesh *) 0 ;
+    CS::Graphics::RenderPriority arg3 ;
     csZBufMode arg4 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -107347,20 +107347,20 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
     }
     arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__RenderMesh, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__Graphics__RenderMesh, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "2"" of type '" "CS::RenderMesh *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "2"" of type '" "CS::Graphics::RenderMesh *""'"); 
     }
-    arg2 = reinterpret_cast< CS::RenderMesh * >(argp2);
+    arg2 = reinterpret_cast< CS::Graphics::RenderMesh * >(argp2);
     {
-      res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_CS__RenderPriority,  0 );
+      res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_CS__Graphics__RenderPriority,  0 );
       if (!SWIG_IsOK(res3)) {
-        SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "3"" of type '" "CS::RenderPriority""'"); 
+        SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "3"" of type '" "CS::Graphics::RenderPriority""'"); 
       }  
       if (!argp3) {
-        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "3"" of type '" "CS::RenderPriority""'");
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "3"" of type '" "CS::Graphics::RenderPriority""'");
       } else {
-        arg3 = *(reinterpret_cast< CS::RenderPriority * >(argp3));
+        arg3 = *(reinterpret_cast< CS::Graphics::RenderPriority * >(argp3));
       }
     }
     ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
@@ -107405,7 +107405,7 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__RenderMesh, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__Graphics__RenderMesh, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -107445,7 +107445,7 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__RenderMesh, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__Graphics__RenderMesh, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -107454,7 +107454,7 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_CS__RenderPriority, 0);
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_CS__Graphics__RenderPriority, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -107496,7 +107496,7 @@ XS(_wrap_iMeshWrapper_GetExtraRenderMesh) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
     size_t arg2 ;
-    CS::RenderMesh *result = 0 ;
+    CS::Graphics::RenderMesh *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     size_t val2 ;
@@ -107517,8 +107517,8 @@ XS(_wrap_iMeshWrapper_GetExtraRenderMesh) {
       SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iMeshWrapper_GetExtraRenderMesh" "', argument " "2"" of type '" "size_t""'");
     } 
     arg2 = static_cast< size_t >(val2);
-    result = (CS::RenderMesh *)((iMeshWrapper const *)arg1)->GetExtraRenderMesh(arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_CS__RenderMesh, 0 | 0); argvi++ ;
+    result = (CS::Graphics::RenderMesh *)((iMeshWrapper const *)arg1)->GetExtraRenderMesh(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_CS__Graphics__RenderMesh, 0 | 0); argvi++ ;
     
     
     XSRETURN(argvi);
@@ -107562,7 +107562,7 @@ XS(_wrap_iMeshWrapper_GetExtraRenderMeshPriority) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
     size_t arg2 ;
-    CS::RenderPriority result;
+    CS::Graphics::RenderPriority result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     size_t val2 ;
@@ -107584,7 +107584,7 @@ XS(_wrap_iMeshWrapper_GetExtraRenderMeshPriority) {
     } 
     arg2 = static_cast< size_t >(val2);
     result = ((iMeshWrapper const *)arg1)->GetExtraRenderMeshPriority(arg2);
-    ST(argvi) = SWIG_NewPointerObj((new CS::RenderPriority(static_cast< const CS::RenderPriority& >(result))), SWIGTYPE_p_CS__RenderPriority, SWIG_POINTER_OWN | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj((new CS::Graphics::RenderPriority(static_cast< const CS::Graphics::RenderPriority& >(result))), SWIGTYPE_p_CS__Graphics__RenderPriority, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
     XSRETURN(argvi);
@@ -107637,7 +107637,7 @@ XS(_wrap_iMeshWrapper_GetExtraRenderMeshZBufMode) {
 XS(_wrap_iMeshWrapper_RemoveExtraRenderMesh__SWIG_0) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    CS::RenderMesh *arg2 = (CS::RenderMesh *) 0 ;
+    CS::Graphics::RenderMesh *arg2 = (CS::Graphics::RenderMesh *) 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
@@ -107653,11 +107653,11 @@ XS(_wrap_iMeshWrapper_RemoveExtraRenderMesh__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_RemoveExtraRenderMesh" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
     }
     arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__RenderMesh, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__Graphics__RenderMesh, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_RemoveExtraRenderMesh" "', argument " "2"" of type '" "CS::RenderMesh *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_RemoveExtraRenderMesh" "', argument " "2"" of type '" "CS::Graphics::RenderMesh *""'"); 
     }
-    arg2 = reinterpret_cast< CS::RenderMesh * >(argp2);
+    arg2 = reinterpret_cast< CS::Graphics::RenderMesh * >(argp2);
     (arg1)->RemoveExtraRenderMesh(arg2);
     
     
@@ -107730,7 +107730,7 @@ XS(_wrap_iMeshWrapper_RemoveExtraRenderMesh) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__RenderMesh, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__Graphics__RenderMesh, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -115867,7 +115867,7 @@ XS(_wrap_iGeneralMeshSubMesh_SetZMode) {
 XS(_wrap_iGeneralMeshSubMesh_GetRenderPriority) {
   {
     iGeneralMeshSubMesh *arg1 = (iGeneralMeshSubMesh *) 0 ;
-    CS::RenderPriority result;
+    CS::Graphics::RenderPriority result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -115882,7 +115882,7 @@ XS(_wrap_iGeneralMeshSubMesh_GetRenderPriority) {
     }
     arg1 = reinterpret_cast< iGeneralMeshSubMesh * >(argp1);
     result = ((iGeneralMeshSubMesh const *)arg1)->GetRenderPriority();
-    ST(argvi) = SWIG_NewPointerObj((new CS::RenderPriority(static_cast< const CS::RenderPriority& >(result))), SWIGTYPE_p_CS__RenderPriority, SWIG_POINTER_OWN | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj((new CS::Graphics::RenderPriority(static_cast< const CS::Graphics::RenderPriority& >(result))), SWIGTYPE_p_CS__Graphics__RenderPriority, SWIG_POINTER_OWN | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -115895,7 +115895,7 @@ XS(_wrap_iGeneralMeshSubMesh_GetRenderPriority) {
 XS(_wrap_iGeneralMeshSubMesh_SetRenderPriority) {
   {
     iGeneralMeshSubMesh *arg1 = (iGeneralMeshSubMesh *) 0 ;
-    CS::RenderPriority arg2 ;
+    CS::Graphics::RenderPriority arg2 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
@@ -115912,14 +115912,14 @@ XS(_wrap_iGeneralMeshSubMesh_SetRenderPriority) {
     }
     arg1 = reinterpret_cast< iGeneralMeshSubMesh * >(argp1);
     {
-      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__RenderPriority,  0 );
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Graphics__RenderPriority,  0 );
       if (!SWIG_IsOK(res2)) {
-        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGeneralMeshSubMesh_SetRenderPriority" "', argument " "2"" of type '" "CS::RenderPriority""'"); 
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGeneralMeshSubMesh_SetRenderPriority" "', argument " "2"" of type '" "CS::Graphics::RenderPriority""'"); 
       }  
       if (!argp2) {
-        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGeneralMeshSubMesh_SetRenderPriority" "', argument " "2"" of type '" "CS::RenderPriority""'");
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGeneralMeshSubMesh_SetRenderPriority" "', argument " "2"" of type '" "CS::Graphics::RenderPriority""'");
       } else {
-        arg2 = *(reinterpret_cast< CS::RenderPriority * >(argp2));
+        arg2 = *(reinterpret_cast< CS::Graphics::RenderPriority * >(argp2));
       }
     }
     (arg1)->SetRenderPriority(arg2);
@@ -115964,6 +115964,71 @@ XS(_wrap_iGeneralMeshSubMesh_SetMixmode) {
     XSRETURN(argvi);
   fail:
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGeneralMeshSubMesh_SetBack2Front) {
+  {
+    iGeneralMeshSubMesh *arg1 = (iGeneralMeshSubMesh *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iGeneralMeshSubMesh_SetBack2Front(self,enable);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshSubMesh_SetBack2Front" "', argument " "1"" of type '" "iGeneralMeshSubMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< iGeneralMeshSubMesh * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGeneralMeshSubMesh_SetBack2Front" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->SetBack2Front(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGeneralMeshSubMesh_GetBack2Front) {
+  {
+    iGeneralMeshSubMesh *arg1 = (iGeneralMeshSubMesh *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGeneralMeshSubMesh_GetBack2Front(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshSubMesh_GetBack2Front" "', argument " "1"" of type '" "iGeneralMeshSubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iGeneralMeshSubMesh * >(argp1);
+    result = (bool)((iGeneralMeshSubMesh const *)arg1)->GetBack2Front();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -139268,7 +139333,7 @@ XS(_wrap_iMeshObject_GetRenderMeshes) {
     iRenderView *arg3 = (iRenderView *) 0 ;
     iMovable *arg4 = (iMovable *) 0 ;
     uint32 arg5 ;
-    CS::RenderMesh **result = 0 ;
+    CS::Graphics::RenderMesh **result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
@@ -139319,8 +139384,8 @@ XS(_wrap_iMeshObject_GetRenderMeshes) {
         arg5 = *(reinterpret_cast< uint32 * >(argp5));
       }
     }
-    result = (CS::RenderMesh **)(arg1)->GetRenderMeshes(*arg2,arg3,arg4,arg5);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_p_CS__RenderMesh, 0 | 0); argvi++ ;
+    result = (CS::Graphics::RenderMesh **)(arg1)->GetRenderMeshes(*arg2,arg3,arg4,arg5);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_p_CS__Graphics__RenderMesh, 0 | 0); argvi++ ;
     
     
     
@@ -214789,8 +214854,8 @@ XS(_wrap_iGraphics3D_Print) {
 XS(_wrap_iGraphics3D_DrawMesh) {
   {
     iGraphics3D *arg1 = (iGraphics3D *) 0 ;
-    CS::CoreRenderMesh *arg2 = (CS::CoreRenderMesh *) 0 ;
-    CS::RenderMeshModes *arg3 = 0 ;
+    CS::Graphics::CoreRenderMesh *arg2 = (CS::Graphics::CoreRenderMesh *) 0 ;
+    CS::Graphics::RenderMeshModes *arg3 = 0 ;
     iShaderVarStack *arg4 = (iShaderVarStack *) 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -214811,25 +214876,25 @@ XS(_wrap_iGraphics3D_DrawMesh) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_DrawMesh" "', argument " "1"" of type '" "iGraphics3D *""'"); 
     }
     arg1 = reinterpret_cast< iGraphics3D * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__CoreRenderMesh, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__Graphics__CoreRenderMesh, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics3D_DrawMesh" "', argument " "2"" of type '" "CS::CoreRenderMesh const *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics3D_DrawMesh" "', argument " "2"" of type '" "CS::Graphics::CoreRenderMesh const *""'"); 
     }
-    arg2 = reinterpret_cast< CS::CoreRenderMesh * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_CS__RenderMeshModes,  0 );
+    arg2 = reinterpret_cast< CS::Graphics::CoreRenderMesh * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_CS__Graphics__RenderMeshModes,  0 );
     if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics3D_DrawMesh" "', argument " "3"" of type '" "CS::RenderMeshModes const &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics3D_DrawMesh" "', argument " "3"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
     }
     if (!argp3) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics3D_DrawMesh" "', argument " "3"" of type '" "CS::RenderMeshModes const &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics3D_DrawMesh" "', argument " "3"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
     }
-    arg3 = reinterpret_cast< CS::RenderMeshModes * >(argp3);
+    arg3 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp3);
     res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iShaderVarStack, 0 |  0 );
     if (!SWIG_IsOK(res4)) {
       SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGraphics3D_DrawMesh" "', argument " "4"" of type '" "iShaderVarStack const *""'"); 
     }
     arg4 = reinterpret_cast< iShaderVarStack * >(argp4);
-    (arg1)->DrawMesh((CS::CoreRenderMesh const *)arg2,(CS::RenderMeshModes const &)*arg3,(iShaderVarStack const *)arg4);
+    (arg1)->DrawMesh((CS::Graphics::CoreRenderMesh const *)arg2,(CS::Graphics::RenderMeshModes const &)*arg3,(iShaderVarStack const *)arg4);
     
     
     
@@ -221080,7 +221145,7 @@ XS(_wrap_iShader_SetFileName) {
 XS(_wrap_iShader_GetTicket) {
   {
     iShader *arg1 = (iShader *) 0 ;
-    CS::RenderMeshModes *arg2 = 0 ;
+    CS::Graphics::RenderMeshModes *arg2 = 0 ;
     iShaderVarStack *arg3 = (iShaderVarStack *) 0 ;
     size_t result;
     void *argp1 = 0 ;
@@ -221100,20 +221165,20 @@ XS(_wrap_iShader_GetTicket) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShader_GetTicket" "', argument " "1"" of type '" "iShader *""'"); 
     }
     arg1 = reinterpret_cast< iShader * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__RenderMeshModes,  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Graphics__RenderMeshModes,  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShader_GetTicket" "', argument " "2"" of type '" "CS::RenderMeshModes const &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShader_GetTicket" "', argument " "2"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
     }
     if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShader_GetTicket" "', argument " "2"" of type '" "CS::RenderMeshModes const &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShader_GetTicket" "', argument " "2"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
     }
-    arg2 = reinterpret_cast< CS::RenderMeshModes * >(argp2);
+    arg2 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp2);
     res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iShaderVarStack, 0 |  0 );
     if (!SWIG_IsOK(res3)) {
       SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShader_GetTicket" "', argument " "3"" of type '" "iShaderVarStack const *""'"); 
     }
     arg3 = reinterpret_cast< iShaderVarStack * >(argp3);
-    result = (arg1)->GetTicket((CS::RenderMeshModes const &)*arg2,(iShaderVarStack const *)arg3);
+    result = (arg1)->GetTicket((CS::Graphics::RenderMeshModes const &)*arg2,(iShaderVarStack const *)arg3);
     ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
     
     
@@ -221218,8 +221283,8 @@ XS(_wrap_iShader_SetupPass) {
   {
     iShader *arg1 = (iShader *) 0 ;
     size_t arg2 ;
-    CS::RenderMesh *arg3 = (CS::RenderMesh *) 0 ;
-    CS::RenderMeshModes *arg4 = 0 ;
+    CS::Graphics::RenderMesh *arg3 = (CS::Graphics::RenderMesh *) 0 ;
+    CS::Graphics::RenderMeshModes *arg4 = 0 ;
     iShaderVarStack *arg5 = (iShaderVarStack *) 0 ;
     bool result;
     void *argp1 = 0 ;
@@ -221248,25 +221313,25 @@ XS(_wrap_iShader_SetupPass) {
       SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iShader_SetupPass" "', argument " "2"" of type '" "size_t""'");
     } 
     arg2 = static_cast< size_t >(val2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_CS__RenderMesh, 0 |  0 );
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_CS__Graphics__RenderMesh, 0 |  0 );
     if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShader_SetupPass" "', argument " "3"" of type '" "CS::RenderMesh const *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShader_SetupPass" "', argument " "3"" of type '" "CS::Graphics::RenderMesh const *""'"); 
     }
-    arg3 = reinterpret_cast< CS::RenderMesh * >(argp3);
-    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_CS__RenderMeshModes,  0 );
+    arg3 = reinterpret_cast< CS::Graphics::RenderMesh * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_CS__Graphics__RenderMeshModes,  0 );
     if (!SWIG_IsOK(res4)) {
-      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iShader_SetupPass" "', argument " "4"" of type '" "CS::RenderMeshModes &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iShader_SetupPass" "', argument " "4"" of type '" "CS::Graphics::RenderMeshModes &""'"); 
     }
     if (!argp4) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShader_SetupPass" "', argument " "4"" of type '" "CS::RenderMeshModes &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShader_SetupPass" "', argument " "4"" of type '" "CS::Graphics::RenderMeshModes &""'"); 
     }
-    arg4 = reinterpret_cast< CS::RenderMeshModes * >(argp4);
+    arg4 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp4);
     res5 = SWIG_ConvertPtr(ST(4), &argp5,SWIGTYPE_p_iShaderVarStack, 0 |  0 );
     if (!SWIG_IsOK(res5)) {
       SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iShader_SetupPass" "', argument " "5"" of type '" "iShaderVarStack const *""'"); 
     }
     arg5 = reinterpret_cast< iShaderVarStack * >(argp5);
-    result = (bool)(arg1)->SetupPass(arg2,(CS::RenderMesh const *)arg3,*arg4,(iShaderVarStack const *)arg5);
+    result = (bool)(arg1)->SetupPass(arg2,(CS::Graphics::RenderMesh const *)arg3,*arg4,(iShaderVarStack const *)arg5);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -289228,16 +289293,16 @@ static void *_p_csImageMemoryTo_p_scfImplementationExt0TcsImageMemory_csImageBas
     return (void *)((scfImplementationExt0<csImageMemory,csImageBase > *)  ((csImageMemory *) x));
 }
 static swig_type_info _swigt__p_AllocatorType = {"_p_AllocatorType", "AllocatorType *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_CS__CoreRenderMesh = {"_p_CS__CoreRenderMesh", "CS::CoreRenderMesh *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_CS__Geometry__DensityTextureMapper = {"_p_CS__Geometry__DensityTextureMapper", "CS::Geometry::DensityTextureMapper *", 0, 0, (void*)"cspace::DensityTextureMapper", 0};
 static swig_type_info _swigt__p_CS__Geometry__Primitives = {"_p_CS__Geometry__Primitives", "CS::Geometry::Primitives *", 0, 0, (void*)"cspace::Primitives", 0};
 static swig_type_info _swigt__p_CS__Geometry__TableTextureMapper = {"_p_CS__Geometry__TableTextureMapper", "CS::Geometry::TableTextureMapper *", 0, 0, (void*)"cspace::TableTextureMapper", 0};
 static swig_type_info _swigt__p_CS__Geometry__TextureMapper = {"_p_CS__Geometry__TextureMapper", "CS::Geometry::TextureMapper *", 0, 0, (void*)"cspace::TextureMapper", 0};
+static swig_type_info _swigt__p_CS__Graphics__CoreRenderMesh = {"_p_CS__Graphics__CoreRenderMesh", "CS::Graphics::CoreRenderMesh *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_CS__Graphics__RenderMesh = {"_p_CS__Graphics__RenderMesh", "CS::Graphics::RenderMesh *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_CS__Graphics__RenderMeshModes = {"_p_CS__Graphics__RenderMeshModes", "CS::Graphics::RenderMeshModes *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_CS__Graphics__RenderPriority = {"_p_CS__Graphics__RenderPriority", "CS::Graphics::RenderPriority *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_CS__Memory__AllocatorMalloc = {"_p_CS__Memory__AllocatorMalloc", "CS::Memory::AllocatorMalloc *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_CS__Memory__CustomAllocated = {"_p_CS__Memory__CustomAllocated", "CS::Memory::CustomAllocated *", 0, 0, (void*)"cspace::CustomAllocated", 0};
-static swig_type_info _swigt__p_CS__RenderMesh = {"_p_CS__RenderMesh", "CS::RenderMesh *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_CS__RenderMeshModes = {"_p_CS__RenderMeshModes", "CS::RenderMeshModes *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_CS__RenderPriority = {"_p_CS__RenderPriority", "CS::RenderPriority *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_CS__TriangleTTint_t = {"_p_CS__TriangleTTint_t", "CS::TriangleT<int > *", 0, 0, (void*)"cspace::TriangleInt", 0};
 static swig_type_info _swigt__p_CalAnimationCallback = {"_p_CalAnimationCallback", "CalAnimationCallback *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_CalCoreModel = {"_p_CalCoreModel", "CalCoreModel *", 0, 0, (void*)0, 0};
@@ -290030,7 +290095,7 @@ static swig_type_info _swigt__p_int16_t = {"_p_int16_t", "int16_t *|int16 *", 0,
 static swig_type_info _swigt__p_int64_t = {"_p_int64_t", "int64_t *|int64 *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_int8_t = {"_p_int8_t", "int8_t *|int8 *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_int_least64_t = {"_p_int_least64_t", "int_least64_t *|longlong *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_p_CS__RenderMesh = {"_p_p_CS__RenderMesh", "CS::RenderMesh **", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_p_CS__Graphics__RenderMesh = {"_p_p_CS__Graphics__RenderMesh", "CS::Graphics::RenderMesh **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_char = {"_p_p_char", "char **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_csImageIOFileFormatDescription = {"_p_p_csImageIOFileFormatDescription", "csImageIOFileFormatDescription **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_csPlane3 = {"_p_p_csPlane3", "csPlane3 **", 0, 0, (void*)0, 0};
@@ -290335,16 +290400,16 @@ static swig_type_info _swigt__p_wchar_t = {"_p_wchar_t", "wchar_t *", 0, 0, (voi
 
 static swig_type_info *swig_type_initial[] = {
   &_swigt__p_AllocatorType,
-  &_swigt__p_CS__CoreRenderMesh,
   &_swigt__p_CS__Geometry__DensityTextureMapper,
   &_swigt__p_CS__Geometry__Primitives,
   &_swigt__p_CS__Geometry__TableTextureMapper,
   &_swigt__p_CS__Geometry__TextureMapper,
+  &_swigt__p_CS__Graphics__CoreRenderMesh,
+  &_swigt__p_CS__Graphics__RenderMesh,
+  &_swigt__p_CS__Graphics__RenderMeshModes,
+  &_swigt__p_CS__Graphics__RenderPriority,
   &_swigt__p_CS__Memory__AllocatorMalloc,
   &_swigt__p_CS__Memory__CustomAllocated,
-  &_swigt__p_CS__RenderMesh,
-  &_swigt__p_CS__RenderMeshModes,
-  &_swigt__p_CS__RenderPriority,
   &_swigt__p_CS__TriangleTTint_t,
   &_swigt__p_CalAnimationCallback,
   &_swigt__p_CalCoreModel,
@@ -291137,7 +291202,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_int64_t,
   &_swigt__p_int8_t,
   &_swigt__p_int_least64_t,
-  &_swigt__p_p_CS__RenderMesh,
+  &_swigt__p_p_CS__Graphics__RenderMesh,
   &_swigt__p_p_char,
   &_swigt__p_p_csColliderWrapper,
   &_swigt__p_p_csConfigFile,
@@ -291442,16 +291507,16 @@ static swig_type_info *swig_type_initial[] = {
 };
 
 static swig_cast_info _swigc__p_AllocatorType[] = {  {&_swigt__p_AllocatorType, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_CS__CoreRenderMesh[] = {  {&_swigt__p_CS__CoreRenderMesh, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__Geometry__DensityTextureMapper[] = {  {&_swigt__p_CS__Geometry__DensityTextureMapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__Geometry__Primitives[] = {  {&_swigt__p_CS__Geometry__Primitives, 0, 0, 0},  {&_swigt__p_csPrimitives, _p_csPrimitivesTo_p_CS__Geometry__Primitives, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__Geometry__TableTextureMapper[] = {  {&_swigt__p_CS__Geometry__TableTextureMapper, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__Geometry__TextureMapper[] = {  {&_swigt__p_CS__Geometry__TextureMapper, 0, 0, 0},  {&_swigt__p_CS__Geometry__TableTextureMapper, _p_CS__Geometry__TableTextureMapperTo_p_CS__Geometry__TextureMapper, 0, 0},  {&_swigt__p_CS__Geometry__DensityTextureMapper, _p_CS__Geometry__DensityTextureMapperTo_p_CS__Geometry__TextureMapper, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_CS__Graphics__CoreRenderMesh[] = {  {&_swigt__p_CS__Graphics__CoreRenderMesh, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_CS__Graphics__RenderMesh[] = {  {&_swigt__p_CS__Graphics__RenderMesh, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_CS__Graphics__RenderMeshModes[] = {  {&_swigt__p_CS__Graphics__RenderMeshModes, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_CS__Graphics__RenderPriority[] = {  {&_swigt__p_CS__Graphics__RenderPriority, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__Memory__AllocatorMalloc[] = {  {&_swigt__p_CS__Memory__AllocatorMalloc, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__Memory__CustomAllocated[] = {  {&_swigt__p_CS__Memory__CustomAllocated, 0, 0, 0},  {&_swigt__p_csArrayTcsImageIOFileFormatDescription_const_p_csArrayElementHandlerTcsImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, _p_csArrayTcsImageIOFileFormatDescription_const_p_csArrayElementHandlerTcsImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_tTo_p_CS__Memory__CustomAllocated, 0, 0},  {&_swigt__p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, _p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_tTo_p_CS__Memory__CustomAllocated, 0, 0},  {&_swigt__p_csArrayTcsArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_csArrayElementHandlerTcsArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, _p_csArrayTcsArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_csArrayElementHandlerTcsArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_tTo_p_CS__Memory__CustomAllocated, 0, 0},  {&_swigt__p_csArrayTcsArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_csArrayElementHandlerTcsArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, _p_csArrayTcsArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_csArrayElementHandlerTcsArrayTchar_csArrayElementHandlerTchar_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_tTo_p_CS__Memory__CustomAllocated, 0, 0},  {&_swigt__p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, _p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_tTo_p_CS__Memory__CustomAllocated, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_CS__RenderMesh[] = {  {&_swigt__p_CS__RenderMesh, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_CS__RenderMeshModes[] = {  {&_swigt__p_CS__RenderMeshModes, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_CS__RenderPriority[] = {  {&_swigt__p_CS__RenderPriority, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__TriangleTTint_t[] = {  {&_swigt__p_csTriangleMinMax, _p_csTriangleMinMaxTo_p_CS__TriangleTTint_t, 0, 0},  {&_swigt__p_CS__TriangleTTint_t, 0, 0, 0},  {&_swigt__p_csTriangle, _p_csTriangleTo_p_CS__TriangleTTint_t, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CalAnimationCallback[] = {  {&_swigt__p_CalAnimationCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CalCoreModel[] = {  {&_swigt__p_CalCoreModel, 0, 0, 0},{0, 0, 0, 0}};
@@ -292244,7 +292309,7 @@ static swig_cast_info _swigc__p_int16_t[] = {  {&_swigt__p_int16_t, 0, 0, 0},{0,
 static swig_cast_info _swigc__p_int64_t[] = {  {&_swigt__p_int64_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_int8_t[] = {  {&_swigt__p_int8_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_int_least64_t[] = {  {&_swigt__p_int_least64_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_CS__RenderMesh[] = {  {&_swigt__p_p_CS__RenderMesh, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_CS__Graphics__RenderMesh[] = {  {&_swigt__p_p_CS__Graphics__RenderMesh, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_char[] = {  {&_swigt__p_p_char, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_csImageIOFileFormatDescription[] = {  {&_swigt__p_p_csImageIOFileFormatDescription, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_csPlane3[] = {  {&_swigt__p_p_csPlane3, 0, 0, 0},{0, 0, 0, 0}};
@@ -292549,16 +292614,16 @@ static swig_cast_info _swigc__p_wchar_t[] = {  {&_swigt__p_wchar_t, 0, 0, 0},{0,
 
 static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_AllocatorType,
-  _swigc__p_CS__CoreRenderMesh,
   _swigc__p_CS__Geometry__DensityTextureMapper,
   _swigc__p_CS__Geometry__Primitives,
   _swigc__p_CS__Geometry__TableTextureMapper,
   _swigc__p_CS__Geometry__TextureMapper,
+  _swigc__p_CS__Graphics__CoreRenderMesh,
+  _swigc__p_CS__Graphics__RenderMesh,
+  _swigc__p_CS__Graphics__RenderMeshModes,
+  _swigc__p_CS__Graphics__RenderPriority,
   _swigc__p_CS__Memory__AllocatorMalloc,
   _swigc__p_CS__Memory__CustomAllocated,
-  _swigc__p_CS__RenderMesh,
-  _swigc__p_CS__RenderMeshModes,
-  _swigc__p_CS__RenderPriority,
   _swigc__p_CS__TriangleTTint_t,
   _swigc__p_CalAnimationCallback,
   _swigc__p_CalCoreModel,
@@ -293351,7 +293416,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_int64_t,
   _swigc__p_int8_t,
   _swigc__p_int_least64_t,
-  _swigc__p_p_CS__RenderMesh,
+  _swigc__p_p_CS__Graphics__RenderMesh,
   _swigc__p_p_char,
   _swigc__p_p_csColliderWrapper,
   _swigc__p_p_csConfigFile,
@@ -295572,6 +295637,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralMeshSubMesh_GetRenderPriority", _wrap_iGeneralMeshSubMesh_GetRenderPriority},
 {"cspacec::iGeneralMeshSubMesh_SetRenderPriority", _wrap_iGeneralMeshSubMesh_SetRenderPriority},
 {"cspacec::iGeneralMeshSubMesh_SetMixmode", _wrap_iGeneralMeshSubMesh_SetMixmode},
+{"cspacec::iGeneralMeshSubMesh_SetBack2Front", _wrap_iGeneralMeshSubMesh_SetBack2Front},
+{"cspacec::iGeneralMeshSubMesh_GetBack2Front", _wrap_iGeneralMeshSubMesh_GetBack2Front},
 {"cspacec::delete_iGeneralMeshSubMesh", _wrap_delete_iGeneralMeshSubMesh},
 {"cspacec::iGeneralMeshCommonState_SetLighting", _wrap_iGeneralMeshCommonState_SetLighting},
 {"cspacec::iGeneralMeshCommonState_IsLighting", _wrap_iGeneralMeshCommonState_IsLighting},
