@@ -175882,6 +175882,184 @@ XS(_wrap_iObject_GetChild__SWIG_0) {
 XS(_wrap_iObject_GetChild__SWIG_1) {
   {
     iObject *arg1 = (iObject *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iObject *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iObject_GetChild(self,Name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_GetChild" "', argument " "1"" of type '" "iObject const *""'"); 
+    }
+    arg1 = reinterpret_cast< iObject * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObject_GetChild" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = buf2;
+    result = (iObject *)((iObject const *)arg1)->GetChild((char const *)arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iObject, 0 | SWIG_SHADOW); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iObject_GetIterator) {
+  {
+    iObject *arg1 = (iObject *) 0 ;
+    SwigValueWrapper<csPtr<iObjectIterator > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iObject_GetIterator(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_GetIterator" "', argument " "1"" of type '" "iObject *""'"); 
+    }
+    arg1 = reinterpret_cast< iObject * >(argp1);
+    result = (arg1)->GetIterator();
+    ST(argvi) = SWIG_NewPointerObj((new csPtr<iObjectIterator >(static_cast< const csPtr<iObjectIterator >& >(result))), SWIGTYPE_p_csPtrTiObjectIterator_t, SWIG_POINTER_OWN | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iObject_ObjReleaseOld) {
+  {
+    iObject *arg1 = (iObject *) 0 ;
+    iObject *arg2 = (iObject *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iObject_ObjReleaseOld(self,obj);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_ObjReleaseOld" "', argument " "1"" of type '" "iObject *""'"); 
+    }
+    arg1 = reinterpret_cast< iObject * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObject, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObject_ObjReleaseOld" "', argument " "2"" of type '" "iObject *""'"); 
+    }
+    arg2 = reinterpret_cast< iObject * >(argp2);
+    (arg1)->ObjReleaseOld(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iObject_AddNameChangeListener) {
+  {
+    iObject *arg1 = (iObject *) 0 ;
+    iObjectNameChangeListener *arg2 = (iObjectNameChangeListener *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iObject_AddNameChangeListener(self,listener);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_AddNameChangeListener" "', argument " "1"" of type '" "iObject *""'"); 
+    }
+    arg1 = reinterpret_cast< iObject * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObjectNameChangeListener, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObject_AddNameChangeListener" "', argument " "2"" of type '" "iObjectNameChangeListener *""'"); 
+    }
+    arg2 = reinterpret_cast< iObjectNameChangeListener * >(argp2);
+    (arg1)->AddNameChangeListener(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iObject_RemoveNameChangeListener) {
+  {
+    iObject *arg1 = (iObject *) 0 ;
+    iObjectNameChangeListener *arg2 = (iObjectNameChangeListener *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iObject_RemoveNameChangeListener(self,listener);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_RemoveNameChangeListener" "', argument " "1"" of type '" "iObject *""'"); 
+    }
+    arg1 = reinterpret_cast< iObject * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObjectNameChangeListener, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObject_RemoveNameChangeListener" "', argument " "2"" of type '" "iObjectNameChangeListener *""'"); 
+    }
+    arg2 = reinterpret_cast< iObjectNameChangeListener * >(argp2);
+    (arg1)->RemoveNameChangeListener(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iObject_GetChild__SWIG_2) {
+  {
+    iObject *arg1 = (iObject *) 0 ;
     int arg2 ;
     int arg3 ;
     char *arg4 = (char *) 0 ;
@@ -175938,7 +176116,7 @@ XS(_wrap_iObject_GetChild__SWIG_1) {
 }
 
 
-XS(_wrap_iObject_GetChild__SWIG_2) {
+XS(_wrap_iObject_GetChild__SWIG_3) {
   {
     iObject *arg1 = (iObject *) 0 ;
     int arg2 ;
@@ -175981,45 +176159,6 @@ XS(_wrap_iObject_GetChild__SWIG_2) {
     
     
     
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iObject_GetChild__SWIG_3) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    char *arg2 = (char *) 0 ;
-    iObject *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int res2 ;
-    char *buf2 = 0 ;
-    int alloc2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iObject_GetChild(self,Name);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_GetChild" "', argument " "1"" of type '" "iObject const *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObject_GetChild" "', argument " "2"" of type '" "char const *""'");
-    }
-    arg2 = buf2;
-    result = (iObject *)((iObject const *)arg1)->GetChild((char const *)arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iObject, 0 | SWIG_SHADOW); argvi++ ;
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    XSRETURN(argvi);
-  fail:
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     SWIG_croak_null();
   }
 }
@@ -176212,11 +176351,11 @@ XS(_wrap_iObject_GetChild) {
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iObject_GetChild__SWIG_3); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iObject_GetChild__SWIG_2); return;
-    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iObject_GetChild__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iObject_GetChild__SWIG_3); return;
+    case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iObject_GetChild__SWIG_2); return;
     case 4:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iObject_GetChild__SWIG_0); return;
     }
@@ -176224,145 +176363,6 @@ XS(_wrap_iObject_GetChild) {
   
   croak("No matching function for overloaded 'iObject_GetChild'");
   XSRETURN(0);
-}
-
-
-XS(_wrap_iObject_GetIterator) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    SwigValueWrapper<csPtr<iObjectIterator > > result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iObject_GetIterator(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_GetIterator" "', argument " "1"" of type '" "iObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    result = (arg1)->GetIterator();
-    ST(argvi) = SWIG_NewPointerObj((new csPtr<iObjectIterator >(static_cast< const csPtr<iObjectIterator >& >(result))), SWIGTYPE_p_csPtrTiObjectIterator_t, SWIG_POINTER_OWN | 0); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iObject_ObjReleaseOld) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    iObject *arg2 = (iObject *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iObject_ObjReleaseOld(self,obj);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_ObjReleaseOld" "', argument " "1"" of type '" "iObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObject_ObjReleaseOld" "', argument " "2"" of type '" "iObject *""'"); 
-    }
-    arg2 = reinterpret_cast< iObject * >(argp2);
-    (arg1)->ObjReleaseOld(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iObject_AddNameChangeListener) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    iObjectNameChangeListener *arg2 = (iObjectNameChangeListener *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iObject_AddNameChangeListener(self,listener);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_AddNameChangeListener" "', argument " "1"" of type '" "iObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObjectNameChangeListener, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObject_AddNameChangeListener" "', argument " "2"" of type '" "iObjectNameChangeListener *""'"); 
-    }
-    arg2 = reinterpret_cast< iObjectNameChangeListener * >(argp2);
-    (arg1)->AddNameChangeListener(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iObject_RemoveNameChangeListener) {
-  {
-    iObject *arg1 = (iObject *) 0 ;
-    iObjectNameChangeListener *arg2 = (iObjectNameChangeListener *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iObject_RemoveNameChangeListener(self,listener);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iObject_RemoveNameChangeListener" "', argument " "1"" of type '" "iObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObjectNameChangeListener, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iObject_RemoveNameChangeListener" "', argument " "2"" of type '" "iObjectNameChangeListener *""'"); 
-    }
-    arg2 = reinterpret_cast< iObjectNameChangeListener * >(argp2);
-    (arg1)->RemoveNameChangeListener(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
 }
 
 
@@ -266648,6 +266648,184 @@ XS(_wrap_csObject_GetChild__SWIG_0) {
 XS(_wrap_csObject_GetChild__SWIG_1) {
   {
     csObject *arg1 = (csObject *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iObject *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csObject_GetChild(self,Name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_GetChild" "', argument " "1"" of type '" "csObject const *""'"); 
+    }
+    arg1 = reinterpret_cast< csObject * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csObject_GetChild" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = buf2;
+    result = (iObject *)((csObject const *)arg1)->GetChild((char const *)arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iObject, 0 | SWIG_SHADOW); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csObject_GetIterator) {
+  {
+    csObject *arg1 = (csObject *) 0 ;
+    SwigValueWrapper<csPtr<iObjectIterator > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csObject_GetIterator(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_GetIterator" "', argument " "1"" of type '" "csObject *""'"); 
+    }
+    arg1 = reinterpret_cast< csObject * >(argp1);
+    result = (arg1)->GetIterator();
+    ST(argvi) = SWIG_NewPointerObj((new csPtr<iObjectIterator >(static_cast< const csPtr<iObjectIterator >& >(result))), SWIGTYPE_p_csPtrTiObjectIterator_t, SWIG_POINTER_OWN | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csObject_AddNameChangeListener) {
+  {
+    csObject *arg1 = (csObject *) 0 ;
+    iObjectNameChangeListener *arg2 = (iObjectNameChangeListener *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csObject_AddNameChangeListener(self,listener);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_AddNameChangeListener" "', argument " "1"" of type '" "csObject *""'"); 
+    }
+    arg1 = reinterpret_cast< csObject * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObjectNameChangeListener, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csObject_AddNameChangeListener" "', argument " "2"" of type '" "iObjectNameChangeListener *""'"); 
+    }
+    arg2 = reinterpret_cast< iObjectNameChangeListener * >(argp2);
+    (arg1)->AddNameChangeListener(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csObject_RemoveNameChangeListener) {
+  {
+    csObject *arg1 = (csObject *) 0 ;
+    iObjectNameChangeListener *arg2 = (iObjectNameChangeListener *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csObject_RemoveNameChangeListener(self,listener);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_RemoveNameChangeListener" "', argument " "1"" of type '" "csObject *""'"); 
+    }
+    arg1 = reinterpret_cast< csObject * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObjectNameChangeListener, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csObject_RemoveNameChangeListener" "', argument " "2"" of type '" "iObjectNameChangeListener *""'"); 
+    }
+    arg2 = reinterpret_cast< iObjectNameChangeListener * >(argp2);
+    (arg1)->RemoveNameChangeListener(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csObject_ObjReleaseOld) {
+  {
+    csObject *arg1 = (csObject *) 0 ;
+    iObject *arg2 = (iObject *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csObject_ObjReleaseOld(self,obj);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_ObjReleaseOld" "', argument " "1"" of type '" "csObject *""'"); 
+    }
+    arg1 = reinterpret_cast< csObject * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObject, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csObject_ObjReleaseOld" "', argument " "2"" of type '" "iObject *""'"); 
+    }
+    arg2 = reinterpret_cast< iObject * >(argp2);
+    (arg1)->ObjReleaseOld(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csObject_GetChild__SWIG_2) {
+  {
+    csObject *arg1 = (csObject *) 0 ;
     int arg2 ;
     int arg3 ;
     char *arg4 = (char *) 0 ;
@@ -266704,7 +266882,7 @@ XS(_wrap_csObject_GetChild__SWIG_1) {
 }
 
 
-XS(_wrap_csObject_GetChild__SWIG_2) {
+XS(_wrap_csObject_GetChild__SWIG_3) {
   {
     csObject *arg1 = (csObject *) 0 ;
     int arg2 ;
@@ -266747,45 +266925,6 @@ XS(_wrap_csObject_GetChild__SWIG_2) {
     
     
     
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_csObject_GetChild__SWIG_3) {
-  {
-    csObject *arg1 = (csObject *) 0 ;
-    char *arg2 = (char *) 0 ;
-    iObject *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int res2 ;
-    char *buf2 = 0 ;
-    int alloc2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: csObject_GetChild(self,Name);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_GetChild" "', argument " "1"" of type '" "csObject const *""'"); 
-    }
-    arg1 = reinterpret_cast< csObject * >(argp1);
-    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csObject_GetChild" "', argument " "2"" of type '" "char const *""'");
-    }
-    arg2 = buf2;
-    result = (iObject *)((csObject const *)arg1)->GetChild((char const *)arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iObject, 0 | SWIG_SHADOW); argvi++ ;
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    XSRETURN(argvi);
-  fail:
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     SWIG_croak_null();
   }
 }
@@ -266978,11 +267117,11 @@ XS(_wrap_csObject_GetChild) {
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csObject_GetChild__SWIG_3); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csObject_GetChild__SWIG_2); return;
-    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csObject_GetChild__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csObject_GetChild__SWIG_3); return;
+    case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csObject_GetChild__SWIG_2); return;
     case 4:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csObject_GetChild__SWIG_0); return;
     }
@@ -266990,145 +267129,6 @@ XS(_wrap_csObject_GetChild) {
   
   croak("No matching function for overloaded 'csObject_GetChild'");
   XSRETURN(0);
-}
-
-
-XS(_wrap_csObject_GetIterator) {
-  {
-    csObject *arg1 = (csObject *) 0 ;
-    SwigValueWrapper<csPtr<iObjectIterator > > result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: csObject_GetIterator(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_GetIterator" "', argument " "1"" of type '" "csObject *""'"); 
-    }
-    arg1 = reinterpret_cast< csObject * >(argp1);
-    result = (arg1)->GetIterator();
-    ST(argvi) = SWIG_NewPointerObj((new csPtr<iObjectIterator >(static_cast< const csPtr<iObjectIterator >& >(result))), SWIGTYPE_p_csPtrTiObjectIterator_t, SWIG_POINTER_OWN | 0); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_csObject_AddNameChangeListener) {
-  {
-    csObject *arg1 = (csObject *) 0 ;
-    iObjectNameChangeListener *arg2 = (iObjectNameChangeListener *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: csObject_AddNameChangeListener(self,listener);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_AddNameChangeListener" "', argument " "1"" of type '" "csObject *""'"); 
-    }
-    arg1 = reinterpret_cast< csObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObjectNameChangeListener, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csObject_AddNameChangeListener" "', argument " "2"" of type '" "iObjectNameChangeListener *""'"); 
-    }
-    arg2 = reinterpret_cast< iObjectNameChangeListener * >(argp2);
-    (arg1)->AddNameChangeListener(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_csObject_RemoveNameChangeListener) {
-  {
-    csObject *arg1 = (csObject *) 0 ;
-    iObjectNameChangeListener *arg2 = (iObjectNameChangeListener *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: csObject_RemoveNameChangeListener(self,listener);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_RemoveNameChangeListener" "', argument " "1"" of type '" "csObject *""'"); 
-    }
-    arg1 = reinterpret_cast< csObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObjectNameChangeListener, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csObject_RemoveNameChangeListener" "', argument " "2"" of type '" "iObjectNameChangeListener *""'"); 
-    }
-    arg2 = reinterpret_cast< iObjectNameChangeListener * >(argp2);
-    (arg1)->RemoveNameChangeListener(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_csObject_ObjReleaseOld) {
-  {
-    csObject *arg1 = (csObject *) 0 ;
-    iObject *arg2 = (iObject *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: csObject_ObjReleaseOld(self,obj);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csObject_ObjReleaseOld" "', argument " "1"" of type '" "csObject *""'"); 
-    }
-    arg1 = reinterpret_cast< csObject * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iObject, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csObject_ObjReleaseOld" "', argument " "2"" of type '" "iObject *""'"); 
-    }
-    arg2 = reinterpret_cast< iObject * >(argp2);
-    (arg1)->ObjReleaseOld(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
 }
 
 
@@ -296763,11 +296763,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iObject_ObjRemove", _wrap_iObject_ObjRemove},
 {"cspacec::iObject_ObjRemoveAll", _wrap_iObject_ObjRemoveAll},
 {"cspacec::iObject_ObjAddChildren", _wrap_iObject_ObjAddChildren},
-{"cspacec::iObject_GetChild", _wrap_iObject_GetChild},
 {"cspacec::iObject_GetIterator", _wrap_iObject_GetIterator},
 {"cspacec::iObject_ObjReleaseOld", _wrap_iObject_ObjReleaseOld},
 {"cspacec::iObject_AddNameChangeListener", _wrap_iObject_AddNameChangeListener},
 {"cspacec::iObject_RemoveNameChangeListener", _wrap_iObject_RemoveNameChangeListener},
+{"cspacec::iObject_GetChild", _wrap_iObject_GetChild},
 {"cspacec::iObject_scfGetVersion", _wrap_iObject_scfGetVersion},
 {"cspacec::delete_iObject", _wrap_delete_iObject},
 {"cspacec::iObjectIterator_Next", _wrap_iObjectIterator_Next},
@@ -298366,11 +298366,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csObject_ObjRemove", _wrap_csObject_ObjRemove},
 {"cspacec::csObject_ObjRemoveAll", _wrap_csObject_ObjRemoveAll},
 {"cspacec::csObject_ObjAddChildren", _wrap_csObject_ObjAddChildren},
-{"cspacec::csObject_GetChild", _wrap_csObject_GetChild},
 {"cspacec::csObject_GetIterator", _wrap_csObject_GetIterator},
 {"cspacec::csObject_AddNameChangeListener", _wrap_csObject_AddNameChangeListener},
 {"cspacec::csObject_RemoveNameChangeListener", _wrap_csObject_RemoveNameChangeListener},
 {"cspacec::csObject_ObjReleaseOld", _wrap_csObject_ObjReleaseOld},
+{"cspacec::csObject_GetChild", _wrap_csObject_GetChild},
 {"cspacec::pycsColliderWrapper_IncRef", _wrap_pycsColliderWrapper_IncRef},
 {"cspacec::pycsColliderWrapper_DecRef", _wrap_pycsColliderWrapper_DecRef},
 {"cspacec::pycsColliderWrapper_GetRefCount", _wrap_pycsColliderWrapper_GetRefCount},
