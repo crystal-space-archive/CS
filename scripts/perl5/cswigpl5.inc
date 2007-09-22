@@ -99102,6 +99102,71 @@ XS(_wrap_iEngine_ResetWorldSpecificSettings) {
 }
 
 
+XS(_wrap_iEngine_SetDefaultKeepImage) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iEngine_SetDefaultKeepImage(self,enable);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_SetDefaultKeepImage" "', argument " "1"" of type '" "iEngine *""'"); 
+    }
+    arg1 = reinterpret_cast< iEngine * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iEngine_SetDefaultKeepImage" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->SetDefaultKeepImage(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEngine_GetDefaultKeepImage) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iEngine_GetDefaultKeepImage(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_GetDefaultKeepImage" "', argument " "1"" of type '" "iEngine *""'"); 
+    }
+    arg1 = reinterpret_cast< iEngine * >(argp1);
+    result = (bool)(arg1)->GetDefaultKeepImage();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iEngine_scfGetVersion) {
   {
     int result;
@@ -295243,6 +295308,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEngine_RemoveDelayedRemoves", _wrap_iEngine_RemoveDelayedRemoves},
 {"cspacec::iEngine_DeleteAll", _wrap_iEngine_DeleteAll},
 {"cspacec::iEngine_ResetWorldSpecificSettings", _wrap_iEngine_ResetWorldSpecificSettings},
+{"cspacec::iEngine_SetDefaultKeepImage", _wrap_iEngine_SetDefaultKeepImage},
+{"cspacec::iEngine_GetDefaultKeepImage", _wrap_iEngine_GetDefaultKeepImage},
 {"cspacec::iEngine_scfGetVersion", _wrap_iEngine_scfGetVersion},
 {"cspacec::delete_iEngine", _wrap_delete_iEngine},
 {"cspacec::iCameraSectorListener_NewSector", _wrap_iCameraSectorListener_NewSector},
