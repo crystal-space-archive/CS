@@ -21,9 +21,7 @@
   See include/bindings/cspace.i
 */
 
-#ifdef SWIGPYTHON
 %include "pyeventh.i"
-
 %pythoncode %{
 
   def _csInitializer_RequestPlugins (reg, plugins):
@@ -42,62 +40,36 @@
 
   csInitializer.RequestPlugins = staticmethod(_csInitializer_RequestPlugins)
 
+  def _csInitializer_CreateEnvironment (*args):
+    oreg = _core.csInitializer__CreateEnvironment(*args)
+    SyncSCFPointers()
+    return oreg
+  csInitializer.CreateEnvironment = staticmethod(_csInitializer_CreateEnvironment)
+
+  def _csInitializer_InitializeSCF (*args):
+    res = _core.csInitializer__InitializeSCF(*args)
+    SyncSCFPointers()
+    return res
+  csInitializer.InitializeSCF = staticmethod(_csInitializer_CreateEnvironment)
+
 %}
 
-#ifndef CS_MINI_SWIG
-%include "pyshadervar.i"
 %pythoncode %{
-  csReport = csReporterHelper.Report
-%}
-#endif
-
-%pythoncode %{
+  corecvar = cvar
   def CS_REQUEST_PLUGIN (name, intf):
-    return (name, intf.__name__, cvar.iSCF_SCF.GetInterfaceID(intf.__name__),
-      intf.scfGetVersion())
-
+    return (name, intf.__name__, 
+       corecvar.iSCF_SCF.GetInterfaceID(intf.__name__),intf.scfGetVersion())
   def CS_REQUEST_VFS ():
     return CS_REQUEST_PLUGIN("crystalspace.kernel.vfs", iVFS)
-
-  def CS_REQUEST_FONTSERVER ():
-    return CS_REQUEST_PLUGIN("crystalspace.font.server.default", iFontServer)
-
   def CS_REQUEST_IMAGELOADER ():
     return CS_REQUEST_PLUGIN("crystalspace.graphic.image.io.multiplexer",
       iImageIO)
-
-  def CS_REQUEST_NULL3D ():
-    return CS_REQUEST_PLUGIN("crystalspace.graphics3d.null", iGraphics3D)
-
-  def CS_REQUEST_SOFTWARE3D ():
-    return CS_REQUEST_PLUGIN("crystalspace.graphics3d.software", iGraphics3D)
-
-  def CS_REQUEST_OPENGL3D ():
-    return CS_REQUEST_PLUGIN("crystalspace.graphics3d.opengl", iGraphics3D)
-
-  def CS_REQUEST_ENGINE ():
-    return CS_REQUEST_PLUGIN("crystalspace.engine.3d", iEngine)
-
-  def CS_REQUEST_LEVELLOADER ():
-    return CS_REQUEST_PLUGIN("crystalspace.level.loader", iLoader)
-
   def CS_REQUEST_LEVELSAVER ():
     return CS_REQUEST_PLUGIN("crystalspace.level.saver", iSaver)
-
   def CS_REQUEST_REPORTER ():
     return CS_REQUEST_PLUGIN("crystalspace.utilities.reporter", iReporter)
-
-  def CS_REQUEST_REPORTERLISTENER ():
-    return CS_REQUEST_PLUGIN("crystalspace.utilities.stdrep",
-      iStandardReporterListener)
-
-  def CS_REQUEST_CONSOLEOUT ():
-    return CS_REQUEST_PLUGIN("crystalspace.console.output.standard",
-      iConsoleOutput)
-
 %}
 
-#ifndef CS_MINI_SWIG
 %extend csKeyModifiers {
   unsigned int __getitem__ (size_t i) const
   {
@@ -105,89 +77,6 @@
           return self->modifiers[i];
       return 0;
   }
-}
-%extend iCollideSystem
-{
-  %rename(_GetCollisionPairs) GetCollisionPairs;
-
-  %pythoncode %{
-    def GetCollisionPairs (self):
-      num = self.GetCollisionPairCount()
-      pairs = []
-      for i in range(num):
-        pairs.append(self.GetCollisionPairByIndex(i))
-      return pairs
-  %}
-}
-
-%define VECTOR_PYTHON_OBJECT_FUNCTIONS(N)
-  csVector ## N __rmul__ (float f) const { return f * *self; }
-  float __abs__ () const { return self->Norm(); }
-%enddef
-
-%extend csVector2
-{
-  VECTOR_PYTHON_OBJECT_FUNCTIONS(2)
-
-  float __getitem__ (int i) const { return i ? self->y : self->x; }
-  void __setitem__ (int i, float v) { if (i) self->y = v; else self->x = v; }
-}
-
-%extend csVector3
-{
-  VECTOR_PYTHON_OBJECT_FUNCTIONS(3)
-
-  float __getitem__ (int i) const { return self->operator[](i); }
-  void __setitem__ (int i, float v) { self->operator[](i) = v; }
-  bool __nonzero__ () const { return !self->IsZero(); }
-}
-
-%extend csVector4
-{
-  VECTOR_PYTHON_OBJECT_FUNCTIONS(4)
-
-  float __getitem__ (int i) const { return self->operator[](i); }
-  void __setitem__ (int i, float v) { self->operator[](i) = v; }
-  bool __nonzero__ () const { return !self->IsZero(); }
-}
-
-%extend csTriangle
-{
-  int __getitem__ (int i) const { return self->operator[](i); }
-  void __setitem__ (int i, int v) { self->operator[](i) = v; }
-  bool __nonzero__ () const { return !(self->a||self->b||self->c); }
-}
-
-%extend csMatrix3
-{
-  csMatrix3 __rmul__ (float f) { return f * *self; }
-}
-
-%define CSPOLY_PYTHON_OBJECT_FUNCTIONS(N)
-  csVector ## N & __getitem__ (int i) { return self->operator[](i); }
-  %pythoncode %{
-    def __setitem__ (self, i, v):
-      own_v = self.__getitem__(i)
-      for i in range(N):
-        own_v[i] = v[i]
-  %}
-%enddef
-
-%extend csPoly3D
-{
-  CSPOLY_PYTHON_OBJECT_FUNCTIONS(3)
-}
-
-%extend csPoly2D
-{
-  CSPOLY_PYTHON_OBJECT_FUNCTIONS(2)
-}
-
-%extend csTransform
-{
-  csVector3 __rmul__ (const csVector3 & v) const { return v * *self; } 
-  csPlane3 __rmul__ (const csPlane3 & p) const { return p * *self; } 
-  csSphere __rmul__ (const csSphere & s) const { return s * *self; } 
 }
 
 %extend csColor
@@ -240,8 +129,6 @@ class CSMutableArrayHelper:
   # We do not implement __delitem__ because we cannot delete items.
 %}
 
-#endif // CS_MINI_SWIG
-
 // csutil/csstring.h
 %extend csString
 {
@@ -263,47 +150,25 @@ class CSMutableArrayHelper:
   size_t __len__() { return self->GetSize(); }
 }
 
-#ifndef CS_MINI_SWIG
 %pythoncode %{
-
-  CS_VEC_FORWARD = csVector3(0,0,1)
-  CS_VEC_BACKWARD = csVector3(0,0,-1)
-  CS_VEC_RIGHT = csVector3(1,0,0)
-  CS_VEC_LEFT = csVector3(-1,0,0)
-  CS_VEC_UP = csVector3(0,1,0)
-  CS_VEC_DOWN = csVector3(0,-1,0)
-  CS_VEC_ROT_RIGHT = csVector3(0,1,0)
-  CS_VEC_ROT_LEFT = csVector3(0,-1,0)
-  CS_VEC_TILT_RIGHT = -csVector3(0,0,1)
-  CS_VEC_TILT_LEFT = -csVector3(0,0,-1) 
-  CS_VEC_TILT_UP = -csVector3(1,0,0)
-  CS_VEC_TILT_DOWN = -csVector3(-1,0,0)
-
+  csReport = csReporterHelper.Report
+  _csmodules = []
+  def AddSCFLink(csmodule):
+      """Add a callback to set SCF pointer from a module"""
+      _csmodules.append(csmodule)
+      csmodule(corecvar.iSCF_SCF)
+  def SyncSCFPointers():
+      """Sync the SCF pointers for all registered modules"""
+      for csmodule in _csmodules:
+          csmodule(corecvar.iSCF_SCF)
+  def SetSCFPointer(scf_pointer):
+      """Set SCF Pointer to all CrystalSpace modules"""
+      corecvar.iSCF_SCF = scf_pointer
+      SyncSCFPointers()
+  def GetSCFPointer():
+      """Get SCF Pointer"""
+      return corecvar.iSCF_SCF
 %}
-
-%pythoncode %{
-  CS_POLYRANGE_LAST = csPolygonRange (-1, -1)
-%}
-
-/* allow using csMeshedPolygon as a (vert index) list */
-%extend csMeshedPolygon {
-  int __getitem__(int index)
-  { return self->vertices[index]; }
-  int __len__()
-  { return self->num_vertices; }
-}
-PYITERATOR_PROTOCOL(csMeshedPolygon)
-
-/* work around broken Rotate function with swig 1.3.28 */
-%extend iPen {
-        void _Rotate(float a)
-        { self->Rotate(a); }
-    %pythoncode %{
-    def Rotate(self,a):
-         return _cspace.iPen__Rotate(a)
-    %}
-}
-#endif // CS_MINI_SWIG
 
 /*
  csWrapTypedObject is used to wrap a c++ object and pass it around as a Python 
@@ -331,6 +196,3 @@ CS_EXPORT_SYM PyObject* csWrapTypedObject(void* objectptr, const char *typetag,
 
 %}
 
-%include "bindings/python/pythvarg.i"
-
-#endif // SWIGPYTHON
