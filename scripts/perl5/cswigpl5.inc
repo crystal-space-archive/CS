@@ -206902,15 +206902,21 @@ XS(_wrap_iGenMeshAnimationControl_Update) {
   {
     iGenMeshAnimationControl *arg1 = (iGenMeshAnimationControl *) 0 ;
     csTicks arg2 ;
+    int arg3 ;
+    uint32 arg4 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     unsigned int val2 ;
     int ecode2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    unsigned long val4 ;
+    int ecode4 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iGenMeshAnimationControl_Update(self,current);");
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iGenMeshAnimationControl_Update(self,current,num_verts,version_id);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGenMeshAnimationControl, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -206922,12 +206928,26 @@ XS(_wrap_iGenMeshAnimationControl_Update) {
       SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGenMeshAnimationControl_Update" "', argument " "2"" of type '" "csTicks""'");
     } 
     arg2 = static_cast< csTicks >(val2);
-    (arg1)->Update(arg2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGenMeshAnimationControl_Update" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGenMeshAnimationControl_Update" "', argument " "4"" of type '" "uint32""'");
+    } 
+    arg4 = static_cast< uint32 >(val4);
+    (arg1)->Update(arg2,arg3,arg4);
+    
+    
     
     
     
     XSRETURN(argvi);
   fail:
+    
+    
     
     
     SWIG_croak_null();
