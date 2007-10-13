@@ -90513,7 +90513,7 @@ XS(_wrap_iCollideSystem_CollideRay) {
     dXSARGS;
     
     if ((items < 5) || (items > 5)) {
-      SWIG_croak("Usage: iCollideSystem_CollideRay(self,collider,trans,start,end);");
+      SWIG_croak("Usage: iCollideSystem_CollideRay(self,collider,trans,start,pointOnRay);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iCollideSystem, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -251994,6 +251994,183 @@ XS(_wrap_iLight_GetSVContext) {
 }
 
 
+XS(_wrap_iLight_AddLightTag) {
+  {
+    iLight *arg1 = (iLight *) 0 ;
+    csStringID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iLight_AddLightTag(self,tag);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLight, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_AddLightTag" "', argument " "1"" of type '" "iLight *""'"); 
+    }
+    arg1 = reinterpret_cast< iLight * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iLight_AddLightTag" "', argument " "2"" of type '" "csStringID""'");
+    } 
+    arg2 = static_cast< csStringID >(val2);
+    (arg1)->AddLightTag(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLight_RemoveTag) {
+  {
+    iLight *arg1 = (iLight *) 0 ;
+    csStringID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iLight_RemoveTag(self,tag);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLight, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_RemoveTag" "', argument " "1"" of type '" "iLight *""'"); 
+    }
+    arg1 = reinterpret_cast< iLight * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iLight_RemoveTag" "', argument " "2"" of type '" "csStringID""'");
+    } 
+    arg2 = static_cast< csStringID >(val2);
+    (arg1)->RemoveTag(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLight_IsTagSet) {
+  {
+    iLight *arg1 = (iLight *) 0 ;
+    csStringID arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iLight_IsTagSet(self,tag);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLight, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_IsTagSet" "', argument " "1"" of type '" "iLight *""'"); 
+    }
+    arg1 = reinterpret_cast< iLight * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iLight_IsTagSet" "', argument " "2"" of type '" "csStringID""'");
+    } 
+    arg2 = static_cast< csStringID >(val2);
+    result = (bool)(arg1)->IsTagSet(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLight_GetTagCount) {
+  {
+    iLight *arg1 = (iLight *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iLight_GetTagCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLight, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_GetTagCount" "', argument " "1"" of type '" "iLight *""'"); 
+    }
+    arg1 = reinterpret_cast< iLight * >(argp1);
+    result = (arg1)->GetTagCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLight_GetTags) {
+  {
+    iLight *arg1 = (iLight *) 0 ;
+    csStringID *arg2 = (csStringID *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iLight_GetTags(self,tags);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLight, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_GetTags" "', argument " "1"" of type '" "iLight *""'"); 
+    }
+    arg1 = reinterpret_cast< iLight * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_long, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLight_GetTags" "', argument " "2"" of type '" "csStringID *""'"); 
+    }
+    arg2 = reinterpret_cast< csStringID * >(argp2);
+    (arg1)->GetTags(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iLight_scfGetVersion) {
   {
     int result;
@@ -316323,6 +316500,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iLight_RemoveAffectedLightingInfo", _wrap_iLight_RemoveAffectedLightingInfo},
 {"cspacec::iLight_Setup", _wrap_iLight_Setup},
 {"cspacec::iLight_GetSVContext", _wrap_iLight_GetSVContext},
+{"cspacec::iLight_AddLightTag", _wrap_iLight_AddLightTag},
+{"cspacec::iLight_RemoveTag", _wrap_iLight_RemoveTag},
+{"cspacec::iLight_IsTagSet", _wrap_iLight_IsTagSet},
+{"cspacec::iLight_GetTagCount", _wrap_iLight_GetTagCount},
+{"cspacec::iLight_GetTags", _wrap_iLight_GetTags},
 {"cspacec::iLight_scfGetVersion", _wrap_iLight_scfGetVersion},
 {"cspacec::delete_iLight", _wrap_delete_iLight},
 {"cspacec::iLightList_GetCount", _wrap_iLightList_GetCount},
