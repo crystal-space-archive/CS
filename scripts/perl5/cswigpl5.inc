@@ -2621,20 +2621,21 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1191]
 #define SWIGTYPE_p_scfInterfaceMetadata swig_types[1192]
 #define SWIGTYPE_p_scfInterfaceMetadataList swig_types[1193]
-#define SWIGTYPE_p_size_t swig_types[1194]
-#define SWIGTYPE_p_uint16_t swig_types[1195]
-#define SWIGTYPE_p_uint32_t swig_types[1196]
-#define SWIGTYPE_p_uint64_t swig_types[1197]
-#define SWIGTYPE_p_uint8_t swig_types[1198]
-#define SWIGTYPE_p_unsigned_char swig_types[1199]
-#define SWIGTYPE_p_unsigned_int swig_types[1200]
-#define SWIGTYPE_p_unsigned_long swig_types[1201]
-#define SWIGTYPE_p_unsigned_long_long swig_types[1202]
-#define SWIGTYPE_p_utf32_char swig_types[1203]
-#define SWIGTYPE_p_void swig_types[1204]
-#define SWIGTYPE_p_wchar_t swig_types[1205]
-static swig_type_info *swig_types[1207];
-static swig_module_info swig_module = {swig_types, 1206, 0, 0, 0, 0};
+#define SWIGTYPE_p_scfString swig_types[1194]
+#define SWIGTYPE_p_size_t swig_types[1195]
+#define SWIGTYPE_p_uint16_t swig_types[1196]
+#define SWIGTYPE_p_uint32_t swig_types[1197]
+#define SWIGTYPE_p_uint64_t swig_types[1198]
+#define SWIGTYPE_p_uint8_t swig_types[1199]
+#define SWIGTYPE_p_unsigned_char swig_types[1200]
+#define SWIGTYPE_p_unsigned_int swig_types[1201]
+#define SWIGTYPE_p_unsigned_long swig_types[1202]
+#define SWIGTYPE_p_unsigned_long_long swig_types[1203]
+#define SWIGTYPE_p_utf32_char swig_types[1204]
+#define SWIGTYPE_p_void swig_types[1205]
+#define SWIGTYPE_p_wchar_t swig_types[1206]
+static swig_type_info *swig_types[1208];
+static swig_module_info swig_module = {swig_types, 1207, 0, 0, 0, 0};
 #define SWIG_TypeQuery(name) SWIG_TypeQueryModule(&swig_module, &swig_module, name)
 #define SWIG_MangledTypeQuery(name) SWIG_MangledTypeQueryModule(&swig_module, &swig_module, name)
 
@@ -3308,6 +3309,11 @@ SWIGINTERN int iDocumentNodeIterator_scfGetVersion(){ return scfInterfaceTraits<
 SWIGINTERN void delete_iDocumentNodeIterator(iDocumentNodeIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDocumentNode_scfGetVersion(){ return scfInterfaceTraits<iDocumentNode>::GetVersion(); }
 SWIGINTERN void delete_iDocumentNode(iDocumentNode *self){ if (self) self->DecRef (); }
+SWIGINTERN scfString *iDocument_Write__SWIG_3(iDocument *self){
+     scfString *dest_str = new scfString();
+     self->Write(dest_str);
+     return dest_str;
+  }
 SWIGINTERN int iDocument_scfGetVersion(){ return scfInterfaceTraits<iDocument>::GetVersion(); }
 SWIGINTERN void delete_iDocument(iDocument *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDocumentSystem_scfGetVersion(){ return scfInterfaceTraits<iDocumentSystem>::GetVersion(); }
@@ -53373,13 +53379,69 @@ XS(_wrap_iDocument_Write__SWIG_2) {
 }
 
 
+XS(_wrap_iDocument_Changeable) {
+  {
+    iDocument *arg1 = (iDocument *) 0 ;
+    int result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iDocument_Changeable(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDocument, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocument_Changeable" "', argument " "1"" of type '" "iDocument *""'"); 
+    }
+    arg1 = reinterpret_cast< iDocument * >(argp1);
+    result = (int)(arg1)->Changeable();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDocument_Write__SWIG_3) {
+  {
+    iDocument *arg1 = (iDocument *) 0 ;
+    scfString *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iDocument_Write(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDocument, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocument_Write" "', argument " "1"" of type '" "iDocument *""'"); 
+    }
+    arg1 = reinterpret_cast< iDocument * >(argp1);
+    result = (scfString *)iDocument_Write__SWIG_3(arg1);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_scfString, SWIG_OWNER | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iDocument_Write) {
   dXSARGS;
   
   {
     unsigned long _index = 0;
     SWIG_TypeRank _rank = 0; 
-    if (items == 2) {
+    if (items == 1) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -53387,15 +53449,6 @@ XS(_wrap_iDocument_Write) {
       {
         void *vptr = 0;
         int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDocument, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iFile, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -53439,7 +53492,7 @@ XS(_wrap_iDocument_Write) {
     }
   check_2:
     
-    if (items == 3) {
+    if (items == 2) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -53455,15 +53508,7 @@ XS(_wrap_iDocument_Write) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iVFS, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        int res = SWIG_AsCharPtrAndSize(ST(2), 0, NULL, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iFile, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -53477,47 +53522,59 @@ XS(_wrap_iDocument_Write) {
     }
   check_3:
     
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDocument, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iVFS, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(2), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 4;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_4:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocument_Write__SWIG_0); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocument_Write__SWIG_3); return;
     case 2:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocument_Write__SWIG_1); return;
     case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocument_Write__SWIG_0); return;
+    case 4:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocument_Write__SWIG_2); return;
     }
   }
   
   croak("No matching function for overloaded 'iDocument_Write'");
   XSRETURN(0);
-}
-
-
-XS(_wrap_iDocument_Changeable) {
-  {
-    iDocument *arg1 = (iDocument *) 0 ;
-    int result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iDocument_Changeable(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDocument, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocument_Changeable" "', argument " "1"" of type '" "iDocument *""'"); 
-    }
-    arg1 = reinterpret_cast< iDocument * >(argp1);
-    result = (int)(arg1)->Changeable();
-    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
 }
 
 
@@ -308395,6 +308452,7 @@ static swig_type_info _swigt__p_scfImplementationExt1TcsColliderWrapper_csObject
 static swig_type_info _swigt__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t = {"_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t", "scfImplementationExt2<csProcTexture,csObject,iTextureWrapper,iProcTexture > *", 0, 0, (void*)"cspace::scfProcTexture", 0};
 static swig_type_info _swigt__p_scfInterfaceMetadata = {"_p_scfInterfaceMetadata", "scfInterfaceMetadata *", 0, 0, (void*)"cspace::scfInterfaceMetadata", 0};
 static swig_type_info _swigt__p_scfInterfaceMetadataList = {"_p_scfInterfaceMetadataList", "scfInterfaceMetadataList *", 0, 0, (void*)"cspace::scfInterfaceMetadataList", 0};
+static swig_type_info _swigt__p_scfString = {"_p_scfString", "scfString *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_size_t = {"_p_size_t", "size_t *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint16_t = {"_p_uint16_t", "uint16_t *|uint16 *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint32_t = {"_p_uint32_t", "uint32_t *|uint32 *", 0, 0, (void*)0, 0};
@@ -309603,6 +309661,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t,
   &_swigt__p_scfInterfaceMetadata,
   &_swigt__p_scfInterfaceMetadataList,
+  &_swigt__p_scfString,
   &_swigt__p_size_t,
   &_swigt__p_uint16_t,
   &_swigt__p_uint32_t,
@@ -310811,6 +310870,7 @@ static swig_cast_info _swigc__p_scfImplementationExt1TcsColliderWrapper_csObject
 static swig_cast_info _swigc__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t[] = {  {&_swigt__p_csProcAnimated, _p_csProcAnimatedTo_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t, 0, 0},  {&_swigt__p_csProcTexture, _p_csProcTextureTo_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t, 0, 0},  {&_swigt__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_scfInterfaceMetadata[] = {  {&_swigt__p_scfInterfaceMetadata, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_scfInterfaceMetadataList[] = {  {&_swigt__p_scfInterfaceMetadataList, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_scfString[] = {  {&_swigt__p_scfString, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_size_t[] = {  {&_swigt__p_size_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint16_t[] = {  {&_swigt__p_uint16_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint32_t[] = {  {&_swigt__p_uint32_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -312019,6 +312079,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t,
   _swigc__p_scfInterfaceMetadata,
   _swigc__p_scfInterfaceMetadataList,
+  _swigc__p_scfString,
   _swigc__p_size_t,
   _swigc__p_uint16_t,
   _swigc__p_uint32_t,
@@ -312857,8 +312918,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDocument_CreateRoot", _wrap_iDocument_CreateRoot},
 {"cspacec::iDocument_GetRoot", _wrap_iDocument_GetRoot},
 {"cspacec::iDocument_Parse", _wrap_iDocument_Parse},
-{"cspacec::iDocument_Write", _wrap_iDocument_Write},
 {"cspacec::iDocument_Changeable", _wrap_iDocument_Changeable},
+{"cspacec::iDocument_Write", _wrap_iDocument_Write},
 {"cspacec::iDocument_scfGetVersion", _wrap_iDocument_scfGetVersion},
 {"cspacec::delete_iDocument", _wrap_delete_iDocument},
 {"cspacec::iDocumentSystem_CreateDocument", _wrap_iDocumentSystem_CreateDocument},
