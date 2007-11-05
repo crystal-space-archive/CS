@@ -1484,141 +1484,141 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_csArrayThresholdVariable swig_types[54]
 #define SWIGTYPE_p_csArrayTiImage_p_csArrayElementHandlerTiImage_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[55]
 #define SWIGTYPE_p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[56]
-#define SWIGTYPE_p_csArrayTiTerrainCell_p_csArrayElementHandlerTiTerrainCell_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[57]
-#define SWIGTYPE_p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[58]
-#define SWIGTYPE_p_csArrayTsize_t_csArrayElementHandlerTsize_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[59]
-#define SWIGTYPE_p_csBSpline swig_types[60]
-#define SWIGTYPE_p_csBitmapMetrics swig_types[61]
-#define SWIGTYPE_p_csBox2 swig_types[62]
-#define SWIGTYPE_p_csBox3 swig_types[63]
-#define SWIGTYPE_p_csCatmullRomSpline swig_types[64]
-#define SWIGTYPE_p_csColliderActor swig_types[65]
-#define SWIGTYPE_p_csColliderHelper swig_types[66]
-#define SWIGTYPE_p_csColliderWrapper swig_types[67]
-#define SWIGTYPE_p_csCollisionPair swig_types[68]
-#define SWIGTYPE_p_csColor swig_types[69]
-#define SWIGTYPE_p_csColor4 swig_types[70]
-#define SWIGTYPE_p_csCommandEventData swig_types[71]
-#define SWIGTYPE_p_csCommandEventHelper swig_types[72]
-#define SWIGTYPE_p_csCommandLineHelper swig_types[73]
-#define SWIGTYPE_p_csCompressVertex swig_types[74]
-#define SWIGTYPE_p_csConfigFile swig_types[75]
-#define SWIGTYPE_p_csCubicSpline swig_types[76]
-#define SWIGTYPE_p_csDVector3 swig_types[77]
-#define SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t swig_types[78]
-#define SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t swig_types[79]
-#define SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t swig_types[80]
-#define SWIGTYPE_p_csEllipsoid swig_types[81]
-#define SWIGTYPE_p_csEngineTools swig_types[82]
-#define SWIGTYPE_p_csEvent swig_types[83]
-#define SWIGTYPE_p_csEventNameRegistry swig_types[84]
-#define SWIGTYPE_p_csFileTime swig_types[85]
-#define SWIGTYPE_p_csFlags swig_types[86]
-#define SWIGTYPE_p_csFog swig_types[87]
-#define SWIGTYPE_p_csFrustum swig_types[88]
-#define SWIGTYPE_p_csFrustumContext swig_types[89]
-#define SWIGTYPE_p_csGeomDebugHelper swig_types[90]
-#define SWIGTYPE_p_csGlyphMetrics swig_types[91]
-#define SWIGTYPE_p_csGraphics3DCaps swig_types[92]
-#define SWIGTYPE_p_csHandlerID swig_types[93]
-#define SWIGTYPE_p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t swig_types[94]
-#define SWIGTYPE_p_csHitBeamResult swig_types[95]
-#define SWIGTYPE_p_csImageArea swig_types[96]
-#define SWIGTYPE_p_csImageBase swig_types[97]
-#define SWIGTYPE_p_csImageIOFileFormatDescription swig_types[98]
-#define SWIGTYPE_p_csImageMemory swig_types[99]
-#define SWIGTYPE_p_csInitializer swig_types[100]
-#define SWIGTYPE_p_csInputEventHelper swig_types[101]
-#define SWIGTYPE_p_csIntersect2 swig_types[102]
-#define SWIGTYPE_p_csIntersect3 swig_types[103]
-#define SWIGTYPE_p_csIntersectingTriangle swig_types[104]
-#define SWIGTYPE_p_csJoystickEventData swig_types[105]
-#define SWIGTYPE_p_csJoystickEventHelper swig_types[106]
-#define SWIGTYPE_p_csKeyEventData swig_types[107]
-#define SWIGTYPE_p_csKeyEventHelper swig_types[108]
-#define SWIGTYPE_p_csListenerProperties swig_types[109]
-#define SWIGTYPE_p_csLockedHeightData swig_types[110]
-#define SWIGTYPE_p_csLockedMaterialMap swig_types[111]
-#define SWIGTYPE_p_csMath2 swig_types[112]
-#define SWIGTYPE_p_csMath3 swig_types[113]
-#define SWIGTYPE_p_csMatrix2 swig_types[114]
-#define SWIGTYPE_p_csMatrix3 swig_types[115]
-#define SWIGTYPE_p_csMemoryPen swig_types[116]
-#define SWIGTYPE_p_csMouseEventData swig_types[117]
-#define SWIGTYPE_p_csMouseEventHelper swig_types[118]
-#define SWIGTYPE_p_csOBB swig_types[119]
-#define SWIGTYPE_p_csObject swig_types[120]
-#define SWIGTYPE_p_csOrthoTransform swig_types[121]
-#define SWIGTYPE_p_csParticle swig_types[122]
-#define SWIGTYPE_p_csParticleAux swig_types[123]
-#define SWIGTYPE_p_csParticleBuffer swig_types[124]
-#define SWIGTYPE_p_csPath swig_types[125]
-#define SWIGTYPE_p_csPen swig_types[126]
-#define SWIGTYPE_p_csPixelCoord swig_types[127]
-#define SWIGTYPE_p_csPixelFormat swig_types[128]
-#define SWIGTYPE_p_csPixmap swig_types[129]
-#define SWIGTYPE_p_csPlane2 swig_types[130]
-#define SWIGTYPE_p_csPlane3 swig_types[131]
-#define SWIGTYPE_p_csPluginRequest swig_types[132]
-#define SWIGTYPE_p_csPoly2D swig_types[133]
-#define SWIGTYPE_p_csPoly2DFactory swig_types[134]
-#define SWIGTYPE_p_csPoly3D swig_types[135]
-#define SWIGTYPE_p_csPolygonRange swig_types[136]
-#define SWIGTYPE_p_csPrimitives swig_types[137]
-#define SWIGTYPE_p_csProcAnimated swig_types[138]
-#define SWIGTYPE_p_csProcTexture swig_types[139]
-#define SWIGTYPE_p_csPtrTcsFrustum_t swig_types[140]
-#define SWIGTYPE_p_csPtrTiBase_t swig_types[141]
-#define SWIGTYPE_p_csPtrTiEngineSequenceParameters_t swig_types[142]
-#define SWIGTYPE_p_csPtrTiEventOutlet_t swig_types[143]
-#define SWIGTYPE_p_csPtrTiGenMeshAnimationControlFactory_t swig_types[144]
-#define SWIGTYPE_p_csPtrTiGenMeshAnimationControl_t swig_types[145]
-#define SWIGTYPE_p_csPtrTiKeyComposer_t swig_types[146]
-#define SWIGTYPE_p_csPtrTiLightingProcessData_t swig_types[147]
-#define SWIGTYPE_p_csPtrTiLoaderContext_t swig_types[148]
-#define SWIGTYPE_p_csPtrTiLoaderStatus_t swig_types[149]
-#define SWIGTYPE_p_csPtrTiObjectRegistryIterator_t swig_types[150]
-#define SWIGTYPE_p_csPtrTiObjectWatcher_t swig_types[151]
-#define SWIGTYPE_p_csPtrTiParameterESM_t swig_types[152]
-#define SWIGTYPE_p_csPtrTiParticleBuiltinEffectorVelocityField_t swig_types[153]
-#define SWIGTYPE_p_csPtrTiPolygonHandle_t swig_types[154]
-#define SWIGTYPE_p_csPtrTiRendererLightmap_t swig_types[155]
-#define SWIGTYPE_p_csPtrTiRigidBody_t swig_types[156]
-#define SWIGTYPE_p_csPtrTiScriptValue_t swig_types[157]
-#define SWIGTYPE_p_csPtrTiSequenceTrigger_t swig_types[158]
-#define SWIGTYPE_p_csPtrTiSequenceWrapper_t swig_types[159]
-#define SWIGTYPE_p_csPtrTiShaderPriorityList_t swig_types[160]
-#define SWIGTYPE_p_csPtrTiShadowBlockList_t swig_types[161]
-#define SWIGTYPE_p_csPtrTiSuperLightmap_t swig_types[162]
-#define SWIGTYPE_p_csPtrTiVisibilityObjectIterator_t swig_types[163]
-#define SWIGTYPE_p_csQuaternion swig_types[164]
-#define SWIGTYPE_p_csRGBcolor swig_types[165]
-#define SWIGTYPE_p_csRGBpixel swig_types[166]
-#define SWIGTYPE_p_csRadixSorter swig_types[167]
-#define SWIGTYPE_p_csRandomGen swig_types[168]
-#define SWIGTYPE_p_csRect swig_types[169]
-#define SWIGTYPE_p_csRectRegion swig_types[170]
-#define SWIGTYPE_p_csRefArrayTcsShaderVariable_t swig_types[171]
-#define SWIGTYPE_p_csRefArrayTiMaterialWrapper_t swig_types[172]
-#define SWIGTYPE_p_csRefArrayTiObject_t swig_types[173]
-#define SWIGTYPE_p_csRefArrayTiSceneNode_t swig_types[174]
-#define SWIGTYPE_p_csRefArrayTiScriptValue_t swig_types[175]
-#define SWIGTYPE_p_csRefArrayTiShader_t swig_types[176]
-#define SWIGTYPE_p_csRefCount swig_types[177]
-#define SWIGTYPE_p_csRefTcsRenderBufferHolder_t swig_types[178]
-#define SWIGTYPE_p_csRefTiBase_t swig_types[179]
-#define SWIGTYPE_p_csRefTiDocumentAttribute_t swig_types[180]
-#define SWIGTYPE_p_csRefTiDocumentNodeIterator_t swig_types[181]
-#define SWIGTYPE_p_csRefTiDocumentNode_t swig_types[182]
-#define SWIGTYPE_p_csRefTiDynamicsSystemCollider_t swig_types[183]
-#define SWIGTYPE_p_csRefTiEventAttributeIterator_t swig_types[184]
-#define SWIGTYPE_p_csRefTiEventHandlerRegistry_t swig_types[185]
-#define SWIGTYPE_p_csRefTiEventHandler_t swig_types[186]
-#define SWIGTYPE_p_csRefTiEventNameRegistry_t swig_types[187]
-#define SWIGTYPE_p_csRefTiEvent_t swig_types[188]
-#define SWIGTYPE_p_csRefTiGeneralFactoryState_t swig_types[189]
-#define SWIGTYPE_p_csRefTiImage_t swig_types[190]
-#define SWIGTYPE_p_csRefTiMaterialWrapper_t swig_types[191]
+#define SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[57]
+#define SWIGTYPE_p_csArrayTiTerrainCell_p_csArrayElementHandlerTiTerrainCell_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[58]
+#define SWIGTYPE_p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[59]
+#define SWIGTYPE_p_csArrayTsize_t_csArrayElementHandlerTsize_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t swig_types[60]
+#define SWIGTYPE_p_csBSpline swig_types[61]
+#define SWIGTYPE_p_csBitmapMetrics swig_types[62]
+#define SWIGTYPE_p_csBox2 swig_types[63]
+#define SWIGTYPE_p_csBox3 swig_types[64]
+#define SWIGTYPE_p_csCatmullRomSpline swig_types[65]
+#define SWIGTYPE_p_csColliderActor swig_types[66]
+#define SWIGTYPE_p_csColliderHelper swig_types[67]
+#define SWIGTYPE_p_csColliderWrapper swig_types[68]
+#define SWIGTYPE_p_csCollisionPair swig_types[69]
+#define SWIGTYPE_p_csColor swig_types[70]
+#define SWIGTYPE_p_csColor4 swig_types[71]
+#define SWIGTYPE_p_csCommandEventData swig_types[72]
+#define SWIGTYPE_p_csCommandEventHelper swig_types[73]
+#define SWIGTYPE_p_csCommandLineHelper swig_types[74]
+#define SWIGTYPE_p_csCompressVertex swig_types[75]
+#define SWIGTYPE_p_csConfigFile swig_types[76]
+#define SWIGTYPE_p_csCubicSpline swig_types[77]
+#define SWIGTYPE_p_csDVector3 swig_types[78]
+#define SWIGTYPE_p_csDirtyAccessArrayTcsTriangle_t swig_types[79]
+#define SWIGTYPE_p_csDirtyAccessArrayTcsVector2_t swig_types[80]
+#define SWIGTYPE_p_csDirtyAccessArrayTcsVector3_t swig_types[81]
+#define SWIGTYPE_p_csEllipsoid swig_types[82]
+#define SWIGTYPE_p_csEngineTools swig_types[83]
+#define SWIGTYPE_p_csEvent swig_types[84]
+#define SWIGTYPE_p_csEventNameRegistry swig_types[85]
+#define SWIGTYPE_p_csFileTime swig_types[86]
+#define SWIGTYPE_p_csFlags swig_types[87]
+#define SWIGTYPE_p_csFog swig_types[88]
+#define SWIGTYPE_p_csFrustum swig_types[89]
+#define SWIGTYPE_p_csFrustumContext swig_types[90]
+#define SWIGTYPE_p_csGeomDebugHelper swig_types[91]
+#define SWIGTYPE_p_csGlyphMetrics swig_types[92]
+#define SWIGTYPE_p_csGraphics3DCaps swig_types[93]
+#define SWIGTYPE_p_csHandlerID swig_types[94]
+#define SWIGTYPE_p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t swig_types[95]
+#define SWIGTYPE_p_csHitBeamResult swig_types[96]
+#define SWIGTYPE_p_csImageArea swig_types[97]
+#define SWIGTYPE_p_csImageBase swig_types[98]
+#define SWIGTYPE_p_csImageIOFileFormatDescription swig_types[99]
+#define SWIGTYPE_p_csImageMemory swig_types[100]
+#define SWIGTYPE_p_csInitializer swig_types[101]
+#define SWIGTYPE_p_csInputEventHelper swig_types[102]
+#define SWIGTYPE_p_csIntersect2 swig_types[103]
+#define SWIGTYPE_p_csIntersect3 swig_types[104]
+#define SWIGTYPE_p_csIntersectingTriangle swig_types[105]
+#define SWIGTYPE_p_csJoystickEventData swig_types[106]
+#define SWIGTYPE_p_csJoystickEventHelper swig_types[107]
+#define SWIGTYPE_p_csKeyEventData swig_types[108]
+#define SWIGTYPE_p_csKeyEventHelper swig_types[109]
+#define SWIGTYPE_p_csListenerProperties swig_types[110]
+#define SWIGTYPE_p_csLockedHeightData swig_types[111]
+#define SWIGTYPE_p_csLockedMaterialMap swig_types[112]
+#define SWIGTYPE_p_csMath2 swig_types[113]
+#define SWIGTYPE_p_csMath3 swig_types[114]
+#define SWIGTYPE_p_csMatrix2 swig_types[115]
+#define SWIGTYPE_p_csMatrix3 swig_types[116]
+#define SWIGTYPE_p_csMemoryPen swig_types[117]
+#define SWIGTYPE_p_csMouseEventData swig_types[118]
+#define SWIGTYPE_p_csMouseEventHelper swig_types[119]
+#define SWIGTYPE_p_csOBB swig_types[120]
+#define SWIGTYPE_p_csObject swig_types[121]
+#define SWIGTYPE_p_csOrthoTransform swig_types[122]
+#define SWIGTYPE_p_csParticle swig_types[123]
+#define SWIGTYPE_p_csParticleAux swig_types[124]
+#define SWIGTYPE_p_csParticleBuffer swig_types[125]
+#define SWIGTYPE_p_csPath swig_types[126]
+#define SWIGTYPE_p_csPen swig_types[127]
+#define SWIGTYPE_p_csPixelCoord swig_types[128]
+#define SWIGTYPE_p_csPixelFormat swig_types[129]
+#define SWIGTYPE_p_csPixmap swig_types[130]
+#define SWIGTYPE_p_csPlane2 swig_types[131]
+#define SWIGTYPE_p_csPlane3 swig_types[132]
+#define SWIGTYPE_p_csPluginRequest swig_types[133]
+#define SWIGTYPE_p_csPoly2D swig_types[134]
+#define SWIGTYPE_p_csPoly2DFactory swig_types[135]
+#define SWIGTYPE_p_csPoly3D swig_types[136]
+#define SWIGTYPE_p_csPolygonRange swig_types[137]
+#define SWIGTYPE_p_csPrimitives swig_types[138]
+#define SWIGTYPE_p_csProcAnimated swig_types[139]
+#define SWIGTYPE_p_csProcTexture swig_types[140]
+#define SWIGTYPE_p_csPtrTcsFrustum_t swig_types[141]
+#define SWIGTYPE_p_csPtrTiBase_t swig_types[142]
+#define SWIGTYPE_p_csPtrTiEngineSequenceParameters_t swig_types[143]
+#define SWIGTYPE_p_csPtrTiEventOutlet_t swig_types[144]
+#define SWIGTYPE_p_csPtrTiGenMeshAnimationControlFactory_t swig_types[145]
+#define SWIGTYPE_p_csPtrTiGenMeshAnimationControl_t swig_types[146]
+#define SWIGTYPE_p_csPtrTiKeyComposer_t swig_types[147]
+#define SWIGTYPE_p_csPtrTiLightingProcessData_t swig_types[148]
+#define SWIGTYPE_p_csPtrTiLoaderContext_t swig_types[149]
+#define SWIGTYPE_p_csPtrTiLoaderStatus_t swig_types[150]
+#define SWIGTYPE_p_csPtrTiObjectRegistryIterator_t swig_types[151]
+#define SWIGTYPE_p_csPtrTiObjectWatcher_t swig_types[152]
+#define SWIGTYPE_p_csPtrTiParameterESM_t swig_types[153]
+#define SWIGTYPE_p_csPtrTiParticleBuiltinEffectorVelocityField_t swig_types[154]
+#define SWIGTYPE_p_csPtrTiPolygonHandle_t swig_types[155]
+#define SWIGTYPE_p_csPtrTiRendererLightmap_t swig_types[156]
+#define SWIGTYPE_p_csPtrTiRigidBody_t swig_types[157]
+#define SWIGTYPE_p_csPtrTiScriptValue_t swig_types[158]
+#define SWIGTYPE_p_csPtrTiSequenceTrigger_t swig_types[159]
+#define SWIGTYPE_p_csPtrTiSequenceWrapper_t swig_types[160]
+#define SWIGTYPE_p_csPtrTiShaderPriorityList_t swig_types[161]
+#define SWIGTYPE_p_csPtrTiShadowBlockList_t swig_types[162]
+#define SWIGTYPE_p_csPtrTiSuperLightmap_t swig_types[163]
+#define SWIGTYPE_p_csPtrTiVisibilityObjectIterator_t swig_types[164]
+#define SWIGTYPE_p_csQuaternion swig_types[165]
+#define SWIGTYPE_p_csRGBcolor swig_types[166]
+#define SWIGTYPE_p_csRGBpixel swig_types[167]
+#define SWIGTYPE_p_csRadixSorter swig_types[168]
+#define SWIGTYPE_p_csRandomGen swig_types[169]
+#define SWIGTYPE_p_csRect swig_types[170]
+#define SWIGTYPE_p_csRectRegion swig_types[171]
+#define SWIGTYPE_p_csRefArrayTcsShaderVariable_t swig_types[172]
+#define SWIGTYPE_p_csRefArrayTiMaterialWrapper_t swig_types[173]
+#define SWIGTYPE_p_csRefArrayTiObject_t swig_types[174]
+#define SWIGTYPE_p_csRefArrayTiSceneNode_t swig_types[175]
+#define SWIGTYPE_p_csRefArrayTiScriptValue_t swig_types[176]
+#define SWIGTYPE_p_csRefArrayTiShader_t swig_types[177]
+#define SWIGTYPE_p_csRefCount swig_types[178]
+#define SWIGTYPE_p_csRefTcsRenderBufferHolder_t swig_types[179]
+#define SWIGTYPE_p_csRefTiBase_t swig_types[180]
+#define SWIGTYPE_p_csRefTiDocumentAttribute_t swig_types[181]
+#define SWIGTYPE_p_csRefTiDocumentNodeIterator_t swig_types[182]
+#define SWIGTYPE_p_csRefTiDocumentNode_t swig_types[183]
+#define SWIGTYPE_p_csRefTiDynamicsSystemCollider_t swig_types[184]
+#define SWIGTYPE_p_csRefTiEventAttributeIterator_t swig_types[185]
+#define SWIGTYPE_p_csRefTiEventHandlerRegistry_t swig_types[186]
+#define SWIGTYPE_p_csRefTiEventHandler_t swig_types[187]
+#define SWIGTYPE_p_csRefTiEventNameRegistry_t swig_types[188]
+#define SWIGTYPE_p_csRefTiEvent_t swig_types[189]
+#define SWIGTYPE_p_csRefTiGeneralFactoryState_t swig_types[190]
+#define SWIGTYPE_p_csRefTiImage_t swig_types[191]
 #define SWIGTYPE_p_csRefTiRigidBody_t swig_types[192]
 #define SWIGTYPE_p_csRefTiScriptObject_t swig_types[193]
 #define SWIGTYPE_p_csRefTiShaderVariableContext_t swig_types[194]
@@ -71843,9 +71843,9 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_0) {
     iRegion *arg3 = (iRegion *) 0 ;
     bool arg4 ;
     bool arg5 ;
-    bool arg6 ;
-    iStreamSource *arg7 = (iStreamSource *) 0 ;
-    iMissingLoaderData *arg8 = (iMissingLoaderData *) 0 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
+    iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
+    bool arg8 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -71858,17 +71858,17 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_0) {
     int ecode4 = 0 ;
     bool val5 ;
     int ecode5 = 0 ;
-    bool val6 ;
-    int ecode6 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
     void *argp7 = 0 ;
     int res7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
+    bool val8 ;
+    int ecode8 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 8) || (items > 8)) {
-      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,forceLoadTextures,ssource,missingdata);");
+      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -71895,21 +71895,21 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibraryFile" "', argument " "5"" of type '" "bool""'");
     } 
     arg5 = static_cast< bool >(val5);
-    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
-    if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_LoadLibraryFile" "', argument " "6"" of type '" "bool""'");
-    } 
-    arg6 = static_cast< bool >(val6);
-    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibraryFile" "', argument " "6"" of type '" "iStreamSource *""'"); 
+    }
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
     if (!SWIG_IsOK(res7)) {
-      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibraryFile" "', argument " "7"" of type '" "iStreamSource *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibraryFile" "', argument " "7"" of type '" "iMissingLoaderData *""'"); 
     }
-    arg7 = reinterpret_cast< iStreamSource * >(argp7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
-    if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_LoadLibraryFile" "', argument " "8"" of type '" "iMissingLoaderData *""'"); 
-    }
-    arg8 = reinterpret_cast< iMissingLoaderData * >(argp8);
+    arg7 = reinterpret_cast< iMissingLoaderData * >(argp7);
+    ecode8 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iLoader_LoadLibraryFile" "', argument " "8"" of type '" "bool""'");
+    } 
+    arg8 = static_cast< bool >(val8);
     result = (bool)(arg1)->LoadLibraryFile((char const *)arg2,arg3,arg4,arg5,arg6,arg7,arg8);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
@@ -71942,8 +71942,8 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_1) {
     iRegion *arg3 = (iRegion *) 0 ;
     bool arg4 ;
     bool arg5 ;
-    bool arg6 ;
-    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
+    iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -71956,15 +71956,15 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_1) {
     int ecode4 = 0 ;
     bool val5 ;
     int ecode5 = 0 ;
-    bool val6 ;
-    int ecode6 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
     void *argp7 = 0 ;
     int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 7) || (items > 7)) {
-      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,forceLoadTextures,ssource);");
+      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,ssource,missingdata);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -71991,16 +71991,16 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibraryFile" "', argument " "5"" of type '" "bool""'");
     } 
     arg5 = static_cast< bool >(val5);
-    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
-    if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_LoadLibraryFile" "', argument " "6"" of type '" "bool""'");
-    } 
-    arg6 = static_cast< bool >(val6);
-    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
-    if (!SWIG_IsOK(res7)) {
-      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibraryFile" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibraryFile" "', argument " "6"" of type '" "iStreamSource *""'"); 
     }
-    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibraryFile" "', argument " "7"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg7 = reinterpret_cast< iMissingLoaderData * >(argp7);
     result = (bool)(arg1)->LoadLibraryFile((char const *)arg2,arg3,arg4,arg5,arg6,arg7);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
@@ -72031,7 +72031,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_2) {
     iRegion *arg3 = (iRegion *) 0 ;
     bool arg4 ;
     bool arg5 ;
-    bool arg6 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -72044,13 +72044,13 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_2) {
     int ecode4 = 0 ;
     bool val5 ;
     int ecode5 = 0 ;
-    bool val6 ;
-    int ecode6 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 6) || (items > 6)) {
-      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,ssource);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -72077,11 +72077,11 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibraryFile" "', argument " "5"" of type '" "bool""'");
     } 
     arg5 = static_cast< bool >(val5);
-    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
-    if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_LoadLibraryFile" "', argument " "6"" of type '" "bool""'");
-    } 
-    arg6 = static_cast< bool >(val6);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibraryFile" "', argument " "6"" of type '" "iStreamSource *""'"); 
+    }
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
     result = (bool)(arg1)->LoadLibraryFile((char const *)arg2,arg3,arg4,arg5,arg6);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
@@ -72550,10 +72550,9 @@ XS(_wrap_iLoader_LoadLibraryFile) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
       _ranki += _v*_pi;
@@ -72618,10 +72617,9 @@ XS(_wrap_iLoader_LoadLibraryFile) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
       _ranki += _v*_pi;
@@ -72629,7 +72627,7 @@ XS(_wrap_iLoader_LoadLibraryFile) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
@@ -72695,28 +72693,28 @@ XS(_wrap_iLoader_LoadLibraryFile) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
         {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
           _v = SWIG_CheckState(res);
         }
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
-        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_7;
       _ranki += _v*_pi;
@@ -72760,9 +72758,9 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_0) {
     iRegion *arg3 = (iRegion *) 0 ;
     bool arg4 ;
     bool arg5 ;
-    bool arg6 ;
-    iStreamSource *arg7 = (iStreamSource *) 0 ;
-    iMissingLoaderData *arg8 = (iMissingLoaderData *) 0 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
+    iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
+    bool arg8 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -72774,17 +72772,17 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_0) {
     int ecode4 = 0 ;
     bool val5 ;
     int ecode5 = 0 ;
-    bool val6 ;
-    int ecode6 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
     void *argp7 = 0 ;
     int res7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
+    bool val8 ;
+    int ecode8 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 8) || (items > 8)) {
-      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,forceLoadTextures,ssource,missingdata);");
+      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -72811,21 +72809,21 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibrary" "', argument " "5"" of type '" "bool""'");
     } 
     arg5 = static_cast< bool >(val5);
-    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
-    if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_LoadLibrary" "', argument " "6"" of type '" "bool""'");
-    } 
-    arg6 = static_cast< bool >(val6);
-    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibrary" "', argument " "6"" of type '" "iStreamSource *""'"); 
+    }
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
     if (!SWIG_IsOK(res7)) {
-      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibrary" "', argument " "7"" of type '" "iStreamSource *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibrary" "', argument " "7"" of type '" "iMissingLoaderData *""'"); 
     }
-    arg7 = reinterpret_cast< iStreamSource * >(argp7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
-    if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_LoadLibrary" "', argument " "8"" of type '" "iMissingLoaderData *""'"); 
-    }
-    arg8 = reinterpret_cast< iMissingLoaderData * >(argp8);
+    arg7 = reinterpret_cast< iMissingLoaderData * >(argp7);
+    ecode8 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iLoader_LoadLibrary" "', argument " "8"" of type '" "bool""'");
+    } 
+    arg8 = static_cast< bool >(val8);
     result = (bool)(arg1)->LoadLibrary(arg2,arg3,arg4,arg5,arg6,arg7,arg8);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
@@ -72858,8 +72856,8 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_1) {
     iRegion *arg3 = (iRegion *) 0 ;
     bool arg4 ;
     bool arg5 ;
-    bool arg6 ;
-    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
+    iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -72871,15 +72869,15 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_1) {
     int ecode4 = 0 ;
     bool val5 ;
     int ecode5 = 0 ;
-    bool val6 ;
-    int ecode6 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
     void *argp7 = 0 ;
     int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 7) || (items > 7)) {
-      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,forceLoadTextures,ssource);");
+      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,ssource,missingdata);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -72906,16 +72904,16 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibrary" "', argument " "5"" of type '" "bool""'");
     } 
     arg5 = static_cast< bool >(val5);
-    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
-    if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_LoadLibrary" "', argument " "6"" of type '" "bool""'");
-    } 
-    arg6 = static_cast< bool >(val6);
-    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
-    if (!SWIG_IsOK(res7)) {
-      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibrary" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibrary" "', argument " "6"" of type '" "iStreamSource *""'"); 
     }
-    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibrary" "', argument " "7"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg7 = reinterpret_cast< iMissingLoaderData * >(argp7);
     result = (bool)(arg1)->LoadLibrary(arg2,arg3,arg4,arg5,arg6,arg7);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
@@ -72946,7 +72944,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_2) {
     iRegion *arg3 = (iRegion *) 0 ;
     bool arg4 ;
     bool arg5 ;
-    bool arg6 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -72958,13 +72956,13 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_2) {
     int ecode4 = 0 ;
     bool val5 ;
     int ecode5 = 0 ;
-    bool val6 ;
-    int ecode6 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 6) || (items > 6)) {
-      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,ssource);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -72991,11 +72989,11 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibrary" "', argument " "5"" of type '" "bool""'");
     } 
     arg5 = static_cast< bool >(val5);
-    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
-    if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_LoadLibrary" "', argument " "6"" of type '" "bool""'");
-    } 
-    arg6 = static_cast< bool >(val6);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibrary" "', argument " "6"" of type '" "iStreamSource *""'"); 
+    }
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
     result = (bool)(arg1)->LoadLibrary(arg2,arg3,arg4,arg5,arg6);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
@@ -73465,10 +73463,9 @@ XS(_wrap_iLoader_LoadLibrary) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
       _ranki += _v*_pi;
@@ -73534,10 +73531,9 @@ XS(_wrap_iLoader_LoadLibrary) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
       _ranki += _v*_pi;
@@ -73545,7 +73541,7 @@ XS(_wrap_iLoader_LoadLibrary) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
@@ -73612,28 +73608,28 @@ XS(_wrap_iLoader_LoadLibrary) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
         {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
           _v = SWIG_CheckState(res);
         }
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_7;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
-        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_7;
       _ranki += _v*_pi;
@@ -74084,10 +74080,10 @@ XS(_wrap_iLoader_Load__SWIG_0) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
-    iStreamSource *arg8 = (iStreamSource *) 0 ;
-    char *arg9 = (char *) 0 ;
-    iMissingLoaderData *arg10 = (iMissingLoaderData *) 0 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
+    bool arg10 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -74102,20 +74098,20 @@ XS(_wrap_iLoader_Load__SWIG_0) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
-    int res9 ;
-    char *buf9 = 0 ;
-    int alloc9 = 0 ;
-    void *argp10 = 0 ;
-    int res10 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 10) || (items > 10)) {
-      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,forceLoadTextures,ssource,override_name,missingdata);");
+      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -74150,27 +74146,27 @@ XS(_wrap_iLoader_Load__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
     if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "iStreamSource *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
     }
-    arg8 = reinterpret_cast< iStreamSource * >(argp8);
-    res9 = SWIG_AsCharPtrAndSize(ST(8), &buf9, NULL, &alloc9);
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
     if (!SWIG_IsOK(res9)) {
-      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "char const *""'");
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
     }
-    arg9 = reinterpret_cast< char * >(buf9);
-    res10 = SWIG_ConvertPtr(ST(9), &argp10,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
-    if (!SWIG_IsOK(res10)) {
-      SWIG_exception_fail(SWIG_ArgError(res10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "iMissingLoaderData *""'"); 
-    }
-    arg10 = reinterpret_cast< iMissingLoaderData * >(argp10);
-    result = (bool)(arg1)->Load((char const *)arg2,*arg3,arg4,arg5,arg6,arg7,arg8,(char const *)arg9,arg10);
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    result = (bool)(arg1)->Load((char const *)arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9,arg10);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
@@ -74179,8 +74175,8 @@ XS(_wrap_iLoader_Load__SWIG_0) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     
     XSRETURN(argvi);
   fail:
@@ -74191,8 +74187,8 @@ XS(_wrap_iLoader_Load__SWIG_0) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     
     SWIG_croak_null();
   }
@@ -74207,9 +74203,9 @@ XS(_wrap_iLoader_Load__SWIG_1) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
-    iStreamSource *arg8 = (iStreamSource *) 0 ;
-    char *arg9 = (char *) 0 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -74224,18 +74220,18 @@ XS(_wrap_iLoader_Load__SWIG_1) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
-    int res9 ;
-    char *buf9 = 0 ;
-    int alloc9 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 9) || (items > 9)) {
-      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,forceLoadTextures,ssource,override_name);");
+      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -74270,22 +74266,22 @@ XS(_wrap_iLoader_Load__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
     if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "iStreamSource *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
     }
-    arg8 = reinterpret_cast< iStreamSource * >(argp8);
-    res9 = SWIG_AsCharPtrAndSize(ST(8), &buf9, NULL, &alloc9);
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
     if (!SWIG_IsOK(res9)) {
-      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "char const *""'");
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
     }
-    arg9 = reinterpret_cast< char * >(buf9);
-    result = (bool)(arg1)->Load((char const *)arg2,*arg3,arg4,arg5,arg6,arg7,arg8,(char const *)arg9);
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    result = (bool)(arg1)->Load((char const *)arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
@@ -74294,8 +74290,8 @@ XS(_wrap_iLoader_Load__SWIG_1) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     XSRETURN(argvi);
   fail:
     
@@ -74305,8 +74301,8 @@ XS(_wrap_iLoader_Load__SWIG_1) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     SWIG_croak_null();
   }
 }
@@ -74320,8 +74316,8 @@ XS(_wrap_iLoader_Load__SWIG_2) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
-    iStreamSource *arg8 = (iStreamSource *) 0 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -74336,15 +74332,16 @@ XS(_wrap_iLoader_Load__SWIG_2) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 8) || (items > 8)) {
-      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,forceLoadTextures,ssource);");
+      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,ssource,override_name);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -74379,17 +74376,17 @@ XS(_wrap_iLoader_Load__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iStreamSource, 0 |  0 );
-    if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "iStreamSource *""'"); 
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
     }
-    arg8 = reinterpret_cast< iStreamSource * >(argp8);
-    result = (bool)(arg1)->Load((char const *)arg2,*arg3,arg4,arg5,arg6,arg7,arg8);
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
+    }
+    arg8 = reinterpret_cast< char * >(buf8);
+    result = (bool)(arg1)->Load((char const *)arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
@@ -74398,7 +74395,7 @@ XS(_wrap_iLoader_Load__SWIG_2) {
     
     
     
-    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     XSRETURN(argvi);
   fail:
     
@@ -74408,7 +74405,7 @@ XS(_wrap_iLoader_Load__SWIG_2) {
     
     
     
-    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     SWIG_croak_null();
   }
 }
@@ -74422,7 +74419,7 @@ XS(_wrap_iLoader_Load__SWIG_3) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -74437,13 +74434,13 @@ XS(_wrap_iLoader_Load__SWIG_3) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 7) || (items > 7)) {
-      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,ssource);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -74478,11 +74475,11 @@ XS(_wrap_iLoader_Load__SWIG_3) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
     result = (bool)(arg1)->Load((char const *)arg2,*arg3,arg4,arg5,arg6,arg7);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
@@ -74782,10 +74779,10 @@ XS(_wrap_iLoader_Load__SWIG_8) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
-    iStreamSource *arg8 = (iStreamSource *) 0 ;
-    char *arg9 = (char *) 0 ;
-    iMissingLoaderData *arg10 = (iMissingLoaderData *) 0 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
+    bool arg10 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -74799,20 +74796,20 @@ XS(_wrap_iLoader_Load__SWIG_8) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
-    int res9 ;
-    char *buf9 = 0 ;
-    int alloc9 = 0 ;
-    void *argp10 = 0 ;
-    int res10 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 10) || (items > 10)) {
-      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,forceLoadTextures,ssource,override_name,missingdata);");
+      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -74847,27 +74844,27 @@ XS(_wrap_iLoader_Load__SWIG_8) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
     if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "iStreamSource *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
     }
-    arg8 = reinterpret_cast< iStreamSource * >(argp8);
-    res9 = SWIG_AsCharPtrAndSize(ST(8), &buf9, NULL, &alloc9);
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
     if (!SWIG_IsOK(res9)) {
-      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "char const *""'");
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
     }
-    arg9 = reinterpret_cast< char * >(buf9);
-    res10 = SWIG_ConvertPtr(ST(9), &argp10,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
-    if (!SWIG_IsOK(res10)) {
-      SWIG_exception_fail(SWIG_ArgError(res10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "iMissingLoaderData *""'"); 
-    }
-    arg10 = reinterpret_cast< iMissingLoaderData * >(argp10);
-    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,arg8,(char const *)arg9,arg10);
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9,arg10);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -74876,8 +74873,8 @@ XS(_wrap_iLoader_Load__SWIG_8) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     
     XSRETURN(argvi);
   fail:
@@ -74888,8 +74885,8 @@ XS(_wrap_iLoader_Load__SWIG_8) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     
     SWIG_croak_null();
   }
@@ -74904,9 +74901,9 @@ XS(_wrap_iLoader_Load__SWIG_9) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
-    iStreamSource *arg8 = (iStreamSource *) 0 ;
-    char *arg9 = (char *) 0 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -74920,18 +74917,18 @@ XS(_wrap_iLoader_Load__SWIG_9) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
-    int res9 ;
-    char *buf9 = 0 ;
-    int alloc9 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 9) || (items > 9)) {
-      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,forceLoadTextures,ssource,override_name);");
+      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -74966,22 +74963,22 @@ XS(_wrap_iLoader_Load__SWIG_9) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
     if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "iStreamSource *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
     }
-    arg8 = reinterpret_cast< iStreamSource * >(argp8);
-    res9 = SWIG_AsCharPtrAndSize(ST(8), &buf9, NULL, &alloc9);
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
     if (!SWIG_IsOK(res9)) {
-      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "char const *""'");
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
     }
-    arg9 = reinterpret_cast< char * >(buf9);
-    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,arg8,(char const *)arg9);
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -74990,8 +74987,8 @@ XS(_wrap_iLoader_Load__SWIG_9) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     XSRETURN(argvi);
   fail:
     
@@ -75001,8 +74998,8 @@ XS(_wrap_iLoader_Load__SWIG_9) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     SWIG_croak_null();
   }
 }
@@ -75016,8 +75013,8 @@ XS(_wrap_iLoader_Load__SWIG_10) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
-    iStreamSource *arg8 = (iStreamSource *) 0 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -75031,15 +75028,16 @@ XS(_wrap_iLoader_Load__SWIG_10) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 8) || (items > 8)) {
-      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,forceLoadTextures,ssource);");
+      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,ssource,override_name);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -75074,17 +75072,17 @@ XS(_wrap_iLoader_Load__SWIG_10) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iStreamSource, 0 |  0 );
-    if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "iStreamSource *""'"); 
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
     }
-    arg8 = reinterpret_cast< iStreamSource * >(argp8);
-    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,arg8);
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
+    }
+    arg8 = reinterpret_cast< char * >(buf8);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -75093,7 +75091,7 @@ XS(_wrap_iLoader_Load__SWIG_10) {
     
     
     
-    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     XSRETURN(argvi);
   fail:
     
@@ -75103,7 +75101,7 @@ XS(_wrap_iLoader_Load__SWIG_10) {
     
     
     
-    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     SWIG_croak_null();
   }
 }
@@ -75117,7 +75115,7 @@ XS(_wrap_iLoader_Load__SWIG_11) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -75131,13 +75129,13 @@ XS(_wrap_iLoader_Load__SWIG_11) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 7) || (items > 7)) {
-      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,ssource);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -75172,11 +75170,11 @@ XS(_wrap_iLoader_Load__SWIG_11) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
     result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
@@ -75472,10 +75470,10 @@ XS(_wrap_iLoader_Load__SWIG_16) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
-    iStreamSource *arg8 = (iStreamSource *) 0 ;
-    char *arg9 = (char *) 0 ;
-    iMissingLoaderData *arg10 = (iMissingLoaderData *) 0 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
+    bool arg10 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -75489,20 +75487,20 @@ XS(_wrap_iLoader_Load__SWIG_16) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
-    int res9 ;
-    char *buf9 = 0 ;
-    int alloc9 = 0 ;
-    void *argp10 = 0 ;
-    int res10 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 10) || (items > 10)) {
-      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,forceLoadTextures,ssource,override_name,missingdata);");
+      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -75537,27 +75535,27 @@ XS(_wrap_iLoader_Load__SWIG_16) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
     if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "iStreamSource *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
     }
-    arg8 = reinterpret_cast< iStreamSource * >(argp8);
-    res9 = SWIG_AsCharPtrAndSize(ST(8), &buf9, NULL, &alloc9);
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
     if (!SWIG_IsOK(res9)) {
-      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "char const *""'");
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
     }
-    arg9 = reinterpret_cast< char * >(buf9);
-    res10 = SWIG_ConvertPtr(ST(9), &argp10,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
-    if (!SWIG_IsOK(res10)) {
-      SWIG_exception_fail(SWIG_ArgError(res10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "iMissingLoaderData *""'"); 
-    }
-    arg10 = reinterpret_cast< iMissingLoaderData * >(argp10);
-    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,arg8,(char const *)arg9,arg10);
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9,arg10);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -75566,8 +75564,8 @@ XS(_wrap_iLoader_Load__SWIG_16) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     
     XSRETURN(argvi);
   fail:
@@ -75578,8 +75576,8 @@ XS(_wrap_iLoader_Load__SWIG_16) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     
     SWIG_croak_null();
   }
@@ -75594,9 +75592,9 @@ XS(_wrap_iLoader_Load__SWIG_17) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
-    iStreamSource *arg8 = (iStreamSource *) 0 ;
-    char *arg9 = (char *) 0 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -75610,18 +75608,18 @@ XS(_wrap_iLoader_Load__SWIG_17) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
-    int res9 ;
-    char *buf9 = 0 ;
-    int alloc9 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 9) || (items > 9)) {
-      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,forceLoadTextures,ssource,override_name);");
+      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -75656,22 +75654,22 @@ XS(_wrap_iLoader_Load__SWIG_17) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
     if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "iStreamSource *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
     }
-    arg8 = reinterpret_cast< iStreamSource * >(argp8);
-    res9 = SWIG_AsCharPtrAndSize(ST(8), &buf9, NULL, &alloc9);
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
     if (!SWIG_IsOK(res9)) {
-      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "char const *""'");
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
     }
-    arg9 = reinterpret_cast< char * >(buf9);
-    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,arg8,(char const *)arg9);
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -75680,8 +75678,8 @@ XS(_wrap_iLoader_Load__SWIG_17) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     XSRETURN(argvi);
   fail:
     
@@ -75691,8 +75689,8 @@ XS(_wrap_iLoader_Load__SWIG_17) {
     
     
     
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     
-    if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
     SWIG_croak_null();
   }
 }
@@ -75706,8 +75704,8 @@ XS(_wrap_iLoader_Load__SWIG_18) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
-    iStreamSource *arg8 = (iStreamSource *) 0 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -75721,15 +75719,16 @@ XS(_wrap_iLoader_Load__SWIG_18) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
-    void *argp8 = 0 ;
-    int res8 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 8) || (items > 8)) {
-      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,forceLoadTextures,ssource);");
+      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,ssource,override_name);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -75764,17 +75763,17 @@ XS(_wrap_iLoader_Load__SWIG_18) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
-    res8 = SWIG_ConvertPtr(ST(7), &argp8,SWIGTYPE_p_iStreamSource, 0 |  0 );
-    if (!SWIG_IsOK(res8)) {
-      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "iStreamSource *""'"); 
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
     }
-    arg8 = reinterpret_cast< iStreamSource * >(argp8);
-    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,arg8);
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
+    }
+    arg8 = reinterpret_cast< char * >(buf8);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -75783,7 +75782,7 @@ XS(_wrap_iLoader_Load__SWIG_18) {
     
     
     
-    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     XSRETURN(argvi);
   fail:
     
@@ -75793,7 +75792,7 @@ XS(_wrap_iLoader_Load__SWIG_18) {
     
     
     
-    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
     SWIG_croak_null();
   }
 }
@@ -75807,7 +75806,7 @@ XS(_wrap_iLoader_Load__SWIG_19) {
     iRegion *arg4 = (iRegion *) 0 ;
     bool arg5 ;
     bool arg6 ;
-    bool arg7 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -75821,13 +75820,13 @@ XS(_wrap_iLoader_Load__SWIG_19) {
     int ecode5 = 0 ;
     bool val6 ;
     int ecode6 = 0 ;
-    bool val7 ;
-    int ecode7 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     if ((items < 7) || (items > 7)) {
-      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,ssource);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -75862,11 +75861,11 @@ XS(_wrap_iLoader_Load__SWIG_19) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
     } 
     arg6 = static_cast< bool >(val6);
-    ecode7 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "bool""'");
-    } 
-    arg7 = static_cast< bool >(val7);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
     result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
@@ -76857,10 +76856,9 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_13;
       _ranki += _v*_pi;
@@ -76935,10 +76933,9 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_14;
       _ranki += _v*_pi;
@@ -77012,10 +77009,9 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_15;
       _ranki += _v*_pi;
@@ -77090,18 +77086,16 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_16;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_16;
@@ -77177,18 +77171,16 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_17;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_17;
@@ -77263,18 +77255,16 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_18;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_18;
@@ -77350,18 +77340,8 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_19;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_19;
@@ -77369,7 +77349,16 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        int res = SWIG_AsCharPtrAndSize(ST(8), 0, NULL, 0);
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_19;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_19;
@@ -77445,18 +77434,8 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_20;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_20;
@@ -77464,7 +77443,16 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        int res = SWIG_AsCharPtrAndSize(ST(8), 0, NULL, 0);
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_20;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_20;
@@ -77539,18 +77527,8 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_21;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_21;
@@ -77558,7 +77536,16 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        int res = SWIG_AsCharPtrAndSize(ST(8), 0, NULL, 0);
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_21;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_21;
@@ -77634,36 +77621,36 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
         {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
           _v = SWIG_CheckState(res);
         }
-      }
-      if (!_v) goto check_22;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iStreamSource, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_22;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        int res = SWIG_AsCharPtrAndSize(ST(8), 0, NULL, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_22;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(9), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
-        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_22;
       _ranki += _v*_pi;
@@ -77738,36 +77725,36 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
         {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
           _v = SWIG_CheckState(res);
         }
-      }
-      if (!_v) goto check_23;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iStreamSource, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_23;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        int res = SWIG_AsCharPtrAndSize(ST(8), 0, NULL, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_23;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(9), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
-        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_23;
       _ranki += _v*_pi;
@@ -77841,36 +77828,36 @@ XS(_wrap_iLoader_Load) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
         {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
           _v = SWIG_CheckState(res);
         }
-      }
-      if (!_v) goto check_24;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_iStreamSource, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_24;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        int res = SWIG_AsCharPtrAndSize(ST(8), 0, NULL, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_24;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(9), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
-        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_24;
       _ranki += _v*_pi;
@@ -121193,7 +121180,7 @@ XS(_wrap_iTerraSampler_SampleInteger) {
 XS(_wrap_iTerraSampler_GetMaterialPalette) {
   {
     iTerraSampler *arg1 = (iTerraSampler *) 0 ;
-    csRefArray<iMaterialWrapper > *result = 0 ;
+    csArray<iMaterialWrapper * > *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -121208,10 +121195,10 @@ XS(_wrap_iTerraSampler_GetMaterialPalette) {
     }
     arg1 = reinterpret_cast< iTerraSampler * >(argp1);
     {
-      csRefArray<iMaterialWrapper > const &_result_ref = (arg1)->GetMaterialPalette();
-      result = (csRefArray<iMaterialWrapper > *) &_result_ref;
+      csArray<iMaterialWrapper * > const &_result_ref = (arg1)->GetMaterialPalette();
+      result = (csArray<iMaterialWrapper * > *) &_result_ref;
     }
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csRefArrayTiMaterialWrapper_t, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -143038,7 +143025,7 @@ XS(_wrap_CoreRenderMesh_indexend_get) {
 XS(_wrap_CoreRenderMesh_material_set) {
   {
     CS::Graphics::CoreRenderMesh *arg1 = (CS::Graphics::CoreRenderMesh *) 0 ;
-    csRef<iMaterialWrapper > *arg2 = (csRef<iMaterialWrapper > *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
@@ -143054,12 +143041,12 @@ XS(_wrap_CoreRenderMesh_material_set) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "CoreRenderMesh_material_set" "', argument " "1"" of type '" "CS::Graphics::CoreRenderMesh *""'"); 
     }
     arg1 = reinterpret_cast< CS::Graphics::CoreRenderMesh * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csRefTiMaterialWrapper_t, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMaterialWrapper, SWIG_POINTER_DISOWN |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "CoreRenderMesh_material_set" "', argument " "2"" of type '" "csRef<iMaterialWrapper > *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "CoreRenderMesh_material_set" "', argument " "2"" of type '" "iMaterialWrapper *""'"); 
     }
-    arg2 = reinterpret_cast< csRef<iMaterialWrapper > * >(argp2);
-    if (arg1) (arg1)->material = *arg2;
+    arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
+    if (arg1) (arg1)->material = arg2;
     
     
     
@@ -143076,7 +143063,7 @@ XS(_wrap_CoreRenderMesh_material_set) {
 XS(_wrap_CoreRenderMesh_material_get) {
   {
     CS::Graphics::CoreRenderMesh *arg1 = (CS::Graphics::CoreRenderMesh *) 0 ;
-    csRef<iMaterialWrapper > *result = 0 ;
+    iMaterialWrapper *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -143090,8 +143077,8 @@ XS(_wrap_CoreRenderMesh_material_get) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "CoreRenderMesh_material_get" "', argument " "1"" of type '" "CS::Graphics::CoreRenderMesh *""'"); 
     }
     arg1 = reinterpret_cast< CS::Graphics::CoreRenderMesh * >(argp1);
-    result = (csRef<iMaterialWrapper > *)& ((arg1)->material);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csRefTiMaterialWrapper_t, 0 | 0); argvi++ ;
+    result = (iMaterialWrapper *) ((arg1)->material);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -235903,7 +235890,7 @@ XS(_wrap_csCharArrayArray_GetAllocator) {
 XS(_wrap_iTerrainObjectState_SetMaterialPalette) {
   {
     iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
-    csRefArray<iMaterialWrapper > *arg2 = 0 ;
+    csArray<iMaterialWrapper * > *arg2 = 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -235920,15 +235907,15 @@ XS(_wrap_iTerrainObjectState_SetMaterialPalette) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_SetMaterialPalette" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
     }
     arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csRefArrayTiMaterialWrapper_t,  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetMaterialPalette" "', argument " "2"" of type '" "csRefArray<iMaterialWrapper > const &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_SetMaterialPalette" "', argument " "2"" of type '" "csArray<iMaterialWrapper * > const &""'"); 
     }
     if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTerrainObjectState_SetMaterialPalette" "', argument " "2"" of type '" "csRefArray<iMaterialWrapper > const &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTerrainObjectState_SetMaterialPalette" "', argument " "2"" of type '" "csArray<iMaterialWrapper * > const &""'"); 
     }
-    arg2 = reinterpret_cast< csRefArray<iMaterialWrapper > * >(argp2);
-    result = (bool)(arg1)->SetMaterialPalette((csRefArray<iMaterialWrapper > const &)*arg2);
+    arg2 = reinterpret_cast< csArray<iMaterialWrapper * > * >(argp2);
+    result = (bool)(arg1)->SetMaterialPalette((csArray<iMaterialWrapper * > const &)*arg2);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -235944,7 +235931,7 @@ XS(_wrap_iTerrainObjectState_SetMaterialPalette) {
 XS(_wrap_iTerrainObjectState_GetMaterialPalette) {
   {
     iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
-    csRefArray<iMaterialWrapper > *result = 0 ;
+    csArray<iMaterialWrapper * > *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -235959,10 +235946,10 @@ XS(_wrap_iTerrainObjectState_GetMaterialPalette) {
     }
     arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
     {
-      csRefArray<iMaterialWrapper > const &_result_ref = ((iTerrainObjectState const *)arg1)->GetMaterialPalette();
-      result = (csRefArray<iMaterialWrapper > *) &_result_ref;
+      csArray<iMaterialWrapper * > const &_result_ref = ((iTerrainObjectState const *)arg1)->GetMaterialPalette();
+      result = (csArray<iMaterialWrapper * > *) &_result_ref;
     }
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csRefArrayTiMaterialWrapper_t, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -272547,34 +272534,6 @@ XS(_wrap_iTextureList_NewTexture) {
 }
 
 
-XS(_wrap_iTextureList_NewProxyTexture) {
-  {
-    iTextureList *arg1 = (iTextureList *) 0 ;
-    iTextureWrapper *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iTextureList_NewProxyTexture(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTextureList, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureList_NewProxyTexture" "', argument " "1"" of type '" "iTextureList *""'"); 
-    }
-    arg1 = reinterpret_cast< iTextureList * >(argp1);
-    result = (iTextureWrapper *)(arg1)->NewProxyTexture();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTextureWrapper, 0 | SWIG_SHADOW); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iTextureList_GetCount) {
   {
     iTextureList *arg1 = (iTextureList *) 0 ;
@@ -308414,6 +308373,7 @@ static swig_type_info _swigt__p_csArrayTcsVector3_csArrayElementHandlerTcsVector
 static swig_type_info _swigt__p_csArrayThresholdVariable = {"_p_csArrayThresholdVariable", "csArrayThresholdVariable *", 0, 0, (void*)"cspace::csArrayThresholdVariable", 0};
 static swig_type_info _swigt__p_csArrayTiImage_p_csArrayElementHandlerTiImage_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t = {"_p_csArrayTiImage_p_csArrayElementHandlerTiImage_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", "csArray<iImage * > *|csArray<iImage *,csArrayElementHandler<iImage * >,CS::Memory::AllocatorMalloc,csArrayCapacityDefault > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t = {"_p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", "csArray<iLight * > *|csArray<iLight *,csArrayElementHandler<iLight * >,CS::Memory::AllocatorMalloc,csArrayCapacityDefault > *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t = {"_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", "csArray<iMaterialWrapper * > *|csArray<iMaterialWrapper *,csArrayElementHandler<iMaterialWrapper * >,CS::Memory::AllocatorMalloc,csArrayCapacityDefault > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csArrayTiTerrainCell_p_csArrayElementHandlerTiTerrainCell_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t = {"_p_csArrayTiTerrainCell_p_csArrayElementHandlerTiTerrainCell_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", "csArray<iTerrainCell * > *|csArray<iTerrainCell *,csArrayElementHandler<iTerrainCell * >,CS::Memory::AllocatorMalloc,csArrayCapacityDefault > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t = {"_p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", "csArray<int,csArrayElementHandler<int >,CS::Memory::AllocatorMalloc,csArrayCapacityDefault > *", 0, 0, (void*)"cspace::csIntArray", 0};
 static swig_type_info _swigt__p_csArrayTsize_t_csArrayElementHandlerTsize_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t = {"_p_csArrayTsize_t_csArrayElementHandlerTsize_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t", "csArray<size_t > *|csArray<size_t,csArrayElementHandler<size_t >,CS::Memory::AllocatorMalloc,csArrayCapacityDefault > *", 0, 0, (void*)0, 0};
@@ -308548,7 +308508,6 @@ static swig_type_info _swigt__p_csRefTiEventNameRegistry_t = {"_p_csRefTiEventNa
 static swig_type_info _swigt__p_csRefTiEvent_t = {"_p_csRefTiEvent_t", "csRef<iEvent > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRefTiGeneralFactoryState_t = {"_p_csRefTiGeneralFactoryState_t", "csRef<iGeneralFactoryState > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRefTiImage_t = {"_p_csRefTiImage_t", "csRef<iImage > *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_csRefTiMaterialWrapper_t = {"_p_csRefTiMaterialWrapper_t", "csRef<iMaterialWrapper > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRefTiRigidBody_t = {"_p_csRefTiRigidBody_t", "csRef<iRigidBody > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRefTiScriptObject_t = {"_p_csRefTiScriptObject_t", "csRef<iScriptObject > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRefTiShaderVariableContext_t = {"_p_csRefTiShaderVariableContext_t", "csRef<iShaderVariableContext > *", 0, 0, (void*)0, 0};
@@ -309623,6 +309582,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_csArrayThresholdVariable,
   &_swigt__p_csArrayTiImage_p_csArrayElementHandlerTiImage_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
   &_swigt__p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
+  &_swigt__p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
   &_swigt__p_csArrayTiTerrainCell_p_csArrayElementHandlerTiTerrainCell_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
   &_swigt__p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
   &_swigt__p_csArrayTsize_t_csArrayElementHandlerTsize_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
@@ -309757,7 +309717,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_csRefTiEvent_t,
   &_swigt__p_csRefTiGeneralFactoryState_t,
   &_swigt__p_csRefTiImage_t,
-  &_swigt__p_csRefTiMaterialWrapper_t,
   &_swigt__p_csRefTiRigidBody_t,
   &_swigt__p_csRefTiScriptObject_t,
   &_swigt__p_csRefTiShaderVariableContext_t,
@@ -310832,6 +310791,7 @@ static swig_cast_info _swigc__p_csArrayTcsVector3_csArrayElementHandlerTcsVector
 static swig_cast_info _swigc__p_csArrayThresholdVariable[] = {  {&_swigt__p_csArrayThresholdVariable, 0, 0, 0},  {&_swigt__p_csArrayCapacityLinearTcsArrayThresholdVariable_t, _p_csArrayCapacityLinearTcsArrayThresholdVariable_tTo_p_csArrayThresholdVariable, 0, 0},  {&_swigt__p_csArrayCapacityDefault, _p_csArrayCapacityDefaultTo_p_csArrayThresholdVariable, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csArrayTiImage_p_csArrayElementHandlerTiImage_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t[] = {  {&_swigt__p_csArrayTiImage_p_csArrayElementHandlerTiImage_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t[] = {  {&_swigt__p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t[] = {  {&_swigt__p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csArrayTiTerrainCell_p_csArrayElementHandlerTiTerrainCell_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t[] = {  {&_swigt__p_csArrayTiTerrainCell_p_csArrayElementHandlerTiTerrainCell_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t[] = {  {&_swigt__p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csArrayTsize_t_csArrayElementHandlerTsize_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t[] = {  {&_swigt__p_csArrayTsize_t_csArrayElementHandlerTsize_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -310966,7 +310926,6 @@ static swig_cast_info _swigc__p_csRefTiEventNameRegistry_t[] = {  {&_swigt__p_cs
 static swig_cast_info _swigc__p_csRefTiEvent_t[] = {  {&_swigt__p_csRefTiEvent_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRefTiGeneralFactoryState_t[] = {  {&_swigt__p_csRefTiGeneralFactoryState_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRefTiImage_t[] = {  {&_swigt__p_csRefTiImage_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_csRefTiMaterialWrapper_t[] = {  {&_swigt__p_csRefTiMaterialWrapper_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRefTiRigidBody_t[] = {  {&_swigt__p_csRefTiRigidBody_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRefTiScriptObject_t[] = {  {&_swigt__p_csRefTiScriptObject_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRefTiShaderVariableContext_t[] = {  {&_swigt__p_csRefTiShaderVariableContext_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -312041,6 +312000,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_csArrayThresholdVariable,
   _swigc__p_csArrayTiImage_p_csArrayElementHandlerTiImage_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
   _swigc__p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
+  _swigc__p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
   _swigc__p_csArrayTiTerrainCell_p_csArrayElementHandlerTiTerrainCell_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
   _swigc__p_csArrayTint_csArrayElementHandlerTint_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
   _swigc__p_csArrayTsize_t_csArrayElementHandlerTsize_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t,
@@ -312175,7 +312135,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_csRefTiEvent_t,
   _swigc__p_csRefTiGeneralFactoryState_t,
   _swigc__p_csRefTiImage_t,
-  _swigc__p_csRefTiMaterialWrapper_t,
   _swigc__p_csRefTiRigidBody_t,
   _swigc__p_csRefTiScriptObject_t,
   _swigc__p_csRefTiShaderVariableContext_t,
@@ -317883,7 +317842,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTextureWrapper_scfGetVersion", _wrap_iTextureWrapper_scfGetVersion},
 {"cspacec::delete_iTextureWrapper", _wrap_delete_iTextureWrapper},
 {"cspacec::iTextureList_NewTexture", _wrap_iTextureList_NewTexture},
-{"cspacec::iTextureList_NewProxyTexture", _wrap_iTextureList_NewProxyTexture},
 {"cspacec::iTextureList_GetCount", _wrap_iTextureList_GetCount},
 {"cspacec::iTextureList_Get", _wrap_iTextureList_Get},
 {"cspacec::iTextureList_Add", _wrap_iTextureList_Add},
