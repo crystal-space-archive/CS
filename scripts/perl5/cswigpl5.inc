@@ -71866,6 +71866,105 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_0) {
     bool arg5 ;
     iStreamSource *arg6 = (iStreamSource *) 0 ;
     iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
+    bool arg8 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    bool val8 ;
+    int ecode8 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 8) || (items > 8)) {
+      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_LoadLibraryFile" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_LoadLibraryFile" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_LoadLibraryFile" "', argument " "3"" of type '" "iRegion *""'"); 
+    }
+    arg3 = reinterpret_cast< iRegion * >(argp3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iLoader_LoadLibraryFile" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibraryFile" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibraryFile" "', argument " "6"" of type '" "iStreamSource *""'"); 
+    }
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibraryFile" "', argument " "7"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg7 = reinterpret_cast< iMissingLoaderData * >(argp7);
+    ecode8 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iLoader_LoadLibraryFile" "', argument " "8"" of type '" "bool""'");
+    } 
+    arg8 = static_cast< bool >(val8);
+    result = (bool)(arg1)->LoadLibraryFile((char const *)arg2,arg3,arg4,arg5,arg6,arg7,arg8);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_1) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iRegion *arg3 = (iRegion *) 0 ;
+    bool arg4 ;
+    bool arg5 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
+    iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -71946,7 +72045,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_0) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_1) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_2) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72025,7 +72124,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_1) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_2) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_3) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72094,7 +72193,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_2) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_3) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_4) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72153,7 +72252,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_3) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_4) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_5) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72202,7 +72301,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_4) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_5) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_6) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72563,19 +72662,107 @@ XS(_wrap_iLoader_LoadLibraryFile) {
     }
   check_6:
     
+    if (items == 8) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 7;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_7:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_5); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_6); return;
     case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_4); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_5); return;
     case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_3); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_4); return;
     case 4:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_2); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_3); return;
     case 5:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_2); return;
     case 6:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_1); return;
+    case 7:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_0); return;
     }
   }
@@ -72586,6 +72773,104 @@ XS(_wrap_iLoader_LoadLibraryFile) {
 
 
 XS(_wrap_iLoader_LoadLibrary__SWIG_0) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    iDocumentNode *arg2 = (iDocumentNode *) 0 ;
+    iRegion *arg3 = (iRegion *) 0 ;
+    bool arg4 ;
+    bool arg5 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
+    iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
+    bool arg8 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    bool val8 ;
+    int ecode8 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 8) || (items > 8)) {
+      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_LoadLibrary" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_LoadLibrary" "', argument " "2"" of type '" "iDocumentNode *""'"); 
+    }
+    arg2 = reinterpret_cast< iDocumentNode * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_LoadLibrary" "', argument " "3"" of type '" "iRegion *""'"); 
+    }
+    arg3 = reinterpret_cast< iRegion * >(argp3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iLoader_LoadLibrary" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibrary" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibrary" "', argument " "6"" of type '" "iStreamSource *""'"); 
+    }
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibrary" "', argument " "7"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg7 = reinterpret_cast< iMissingLoaderData * >(argp7);
+    ecode8 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iLoader_LoadLibrary" "', argument " "8"" of type '" "bool""'");
+    } 
+    arg8 = static_cast< bool >(val8);
+    result = (bool)(arg1)->LoadLibrary(arg2,arg3,arg4,arg5,arg6,arg7,arg8);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_LoadLibrary__SWIG_1) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72673,7 +72958,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_0) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_1) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_2) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72751,7 +73036,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_1) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_2) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_3) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72819,7 +73104,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_2) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_3) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_4) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72877,7 +73162,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_3) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_4) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_5) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72925,7 +73210,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_4) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_5) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_6) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -73291,19 +73576,108 @@ XS(_wrap_iLoader_LoadLibrary) {
     }
   check_6:
     
+    if (items == 8) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 7;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_7:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_5); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_6); return;
     case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_4); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_5); return;
     case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_3); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_4); return;
     case 4:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_2); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_3); return;
     case 5:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_2); return;
     case 6:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_1); return;
+    case 7:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_0); return;
     }
   }
@@ -73730,6 +74104,129 @@ XS(_wrap_iLoader_Load__SWIG_0) {
     iStreamSource *arg7 = (iStreamSource *) 0 ;
     char *arg8 = (char *) 0 ;
     iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
+    bool arg10 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    bool val6 ;
+    int ecode6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 10) || (items > 10)) {
+      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_Load" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_Load" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_p_iBase,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    arg3 = reinterpret_cast< iBase ** >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iLoader_Load" "', argument " "4"" of type '" "iRegion *""'"); 
+    }
+    arg4 = reinterpret_cast< iRegion * >(argp4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_Load" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
+    } 
+    arg6 = static_cast< bool >(val6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
+    }
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res9)) {
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    result = (bool)(arg1)->Load((char const *)arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9,arg10);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_Load__SWIG_1) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iBase **arg3 = 0 ;
+    iRegion *arg4 = (iRegion *) 0 ;
+    bool arg5 ;
+    bool arg6 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -73832,7 +74329,7 @@ XS(_wrap_iLoader_Load__SWIG_0) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_1) {
+XS(_wrap_iLoader_Load__SWIG_2) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -73935,7 +74432,7 @@ XS(_wrap_iLoader_Load__SWIG_1) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_2) {
+XS(_wrap_iLoader_Load__SWIG_3) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74027,7 +74524,7 @@ XS(_wrap_iLoader_Load__SWIG_2) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_3) {
+XS(_wrap_iLoader_Load__SWIG_4) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74109,7 +74606,7 @@ XS(_wrap_iLoader_Load__SWIG_3) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_4) {
+XS(_wrap_iLoader_Load__SWIG_5) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74181,7 +74678,7 @@ XS(_wrap_iLoader_Load__SWIG_4) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_5) {
+XS(_wrap_iLoader_Load__SWIG_6) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74243,7 +74740,7 @@ XS(_wrap_iLoader_Load__SWIG_5) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_6) {
+XS(_wrap_iLoader_Load__SWIG_7) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74295,7 +74792,129 @@ XS(_wrap_iLoader_Load__SWIG_6) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_7) {
+XS(_wrap_iLoader_Load__SWIG_8) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    iDataBuffer *arg2 = (iDataBuffer *) 0 ;
+    iBase **arg3 = 0 ;
+    iRegion *arg4 = (iRegion *) 0 ;
+    bool arg5 ;
+    bool arg6 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
+    bool arg10 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    bool val6 ;
+    int ecode6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 10) || (items > 10)) {
+      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_Load" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iDataBuffer, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_Load" "', argument " "2"" of type '" "iDataBuffer *""'"); 
+    }
+    arg2 = reinterpret_cast< iDataBuffer * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_p_iBase,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    arg3 = reinterpret_cast< iBase ** >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iLoader_Load" "', argument " "4"" of type '" "iRegion *""'"); 
+    }
+    arg4 = reinterpret_cast< iRegion * >(argp4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_Load" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
+    } 
+    arg6 = static_cast< bool >(val6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
+    }
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res9)) {
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9,arg10);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_Load__SWIG_9) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74407,7 +75026,7 @@ XS(_wrap_iLoader_Load__SWIG_7) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_8) {
+XS(_wrap_iLoader_Load__SWIG_10) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74509,7 +75128,7 @@ XS(_wrap_iLoader_Load__SWIG_8) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_9) {
+XS(_wrap_iLoader_Load__SWIG_11) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74600,7 +75219,7 @@ XS(_wrap_iLoader_Load__SWIG_9) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_10) {
+XS(_wrap_iLoader_Load__SWIG_12) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74681,7 +75300,7 @@ XS(_wrap_iLoader_Load__SWIG_10) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_11) {
+XS(_wrap_iLoader_Load__SWIG_13) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74752,7 +75371,7 @@ XS(_wrap_iLoader_Load__SWIG_11) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_12) {
+XS(_wrap_iLoader_Load__SWIG_14) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74813,7 +75432,7 @@ XS(_wrap_iLoader_Load__SWIG_12) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_13) {
+XS(_wrap_iLoader_Load__SWIG_15) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74864,7 +75483,129 @@ XS(_wrap_iLoader_Load__SWIG_13) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_14) {
+XS(_wrap_iLoader_Load__SWIG_16) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    iDocumentNode *arg2 = (iDocumentNode *) 0 ;
+    iBase **arg3 = 0 ;
+    iRegion *arg4 = (iRegion *) 0 ;
+    bool arg5 ;
+    bool arg6 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
+    bool arg10 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    bool val6 ;
+    int ecode6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 10) || (items > 10)) {
+      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_Load" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_Load" "', argument " "2"" of type '" "iDocumentNode *""'"); 
+    }
+    arg2 = reinterpret_cast< iDocumentNode * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_p_iBase,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    arg3 = reinterpret_cast< iBase ** >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iLoader_Load" "', argument " "4"" of type '" "iRegion *""'"); 
+    }
+    arg4 = reinterpret_cast< iRegion * >(argp4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_Load" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
+    } 
+    arg6 = static_cast< bool >(val6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
+    }
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res9)) {
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9,arg10);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_Load__SWIG_17) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -74976,7 +75717,7 @@ XS(_wrap_iLoader_Load__SWIG_14) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_15) {
+XS(_wrap_iLoader_Load__SWIG_18) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75078,7 +75819,7 @@ XS(_wrap_iLoader_Load__SWIG_15) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_16) {
+XS(_wrap_iLoader_Load__SWIG_19) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75169,7 +75910,7 @@ XS(_wrap_iLoader_Load__SWIG_16) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_17) {
+XS(_wrap_iLoader_Load__SWIG_20) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75250,7 +75991,7 @@ XS(_wrap_iLoader_Load__SWIG_17) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_18) {
+XS(_wrap_iLoader_Load__SWIG_21) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75321,7 +76062,7 @@ XS(_wrap_iLoader_Load__SWIG_18) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_19) {
+XS(_wrap_iLoader_Load__SWIG_22) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75382,7 +76123,7 @@ XS(_wrap_iLoader_Load__SWIG_19) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_20) {
+XS(_wrap_iLoader_Load__SWIG_23) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -76839,49 +77580,366 @@ XS(_wrap_iLoader_Load) {
     }
   check_21:
     
+    if (items == 10) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_p_iBase, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 22;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_22:
+    
+    if (items == 10) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iDataBuffer, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_p_iBase, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 23;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_23:
+    
+    if (items == 10) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_p_iBase, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 24;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_24:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_13); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_20); return;
-    case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_6); return;
-    case 4:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_19); return;
-    case 5:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_12); return;
-    case 6:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_5); return;
-    case 7:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_18); return;
-    case 8:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_11); return;
-    case 9:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_4); return;
-    case 10:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_10); return;
-    case 11:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_17); return;
-    case 12:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_3); return;
-    case 13:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_9); return;
-    case 14:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_16); return;
-    case 15:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_2); return;
-    case 16:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_15); return;
-    case 17:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_8); return;
-    case 18:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_1); return;
-    case 19:
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_23); return;
+    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_7); return;
-    case 20:
+    case 4:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_22); return;
+    case 5:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_14); return;
+    case 6:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_6); return;
+    case 7:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_21); return;
+    case 8:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_13); return;
+    case 9:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_5); return;
+    case 10:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_12); return;
+    case 11:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_20); return;
+    case 12:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_4); return;
+    case 13:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_11); return;
+    case 14:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_19); return;
+    case 15:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_3); return;
+    case 16:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_18); return;
+    case 17:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_10); return;
+    case 18:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_2); return;
+    case 19:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_9); return;
+    case 20:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_17); return;
     case 21:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_1); return;
+    case 22:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_16); return;
+    case 23:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_8); return;
+    case 24:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_0); return;
     }
   }
