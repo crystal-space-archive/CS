@@ -145275,7 +145275,7 @@ XS(_wrap_GetFlippedCullMode) {
 }
 
 
-XS(_wrap_new_RenderMeshModes) {
+XS(_wrap_new_RenderMeshModes__SWIG_0) {
   {
     CS::Graphics::RenderMeshModes *result = 0 ;
     int argvi = 0;
@@ -145290,6 +145290,86 @@ XS(_wrap_new_RenderMeshModes) {
   fail:
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_new_RenderMeshModes__SWIG_1) {
+  {
+    CS::Graphics::RenderMeshModes *arg1 = 0 ;
+    CS::Graphics::RenderMeshModes *result = 0 ;
+    void *argp1 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: new_RenderMeshModes(x);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_CS__Graphics__RenderMeshModes,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_RenderMeshModes" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_RenderMeshModes" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
+    result = (CS::Graphics::RenderMeshModes *)new CS::Graphics::RenderMeshModes((CS::Graphics::RenderMeshModes const &)*arg1);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_CS__Graphics__RenderMeshModes, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_new_RenderMeshModes) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 0) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_RenderMeshModes__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_RenderMeshModes__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'new_RenderMeshModes'");
+  XSRETURN(0);
 }
 
 
