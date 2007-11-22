@@ -284559,6 +284559,45 @@ XS(_wrap_iRegion_FindMaterial) {
 }
 
 
+XS(_wrap_iRegion_FindShader) {
+  {
+    iRegion *arg1 = (iRegion *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iShader *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iRegion_FindShader(self,iName);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iRegion_FindShader" "', argument " "1"" of type '" "iRegion *""'"); 
+    }
+    arg1 = reinterpret_cast< iRegion * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iRegion_FindShader" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (iShader *)(arg1)->FindShader((char const *)arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShader, 0 | SWIG_SHADOW); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iRegion_FindCameraPosition) {
   {
     iRegion *arg1 = (iRegion *) 0 ;
@@ -321645,6 +321684,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iRegion_FindMeshFactory", _wrap_iRegion_FindMeshFactory},
 {"cspacec::iRegion_FindTexture", _wrap_iRegion_FindTexture},
 {"cspacec::iRegion_FindMaterial", _wrap_iRegion_FindMaterial},
+{"cspacec::iRegion_FindShader", _wrap_iRegion_FindShader},
 {"cspacec::iRegion_FindCameraPosition", _wrap_iRegion_FindCameraPosition},
 {"cspacec::iRegion_IsInRegion", _wrap_iRegion_IsInRegion},
 {"cspacec::delete_iRegion", _wrap_delete_iRegion},
