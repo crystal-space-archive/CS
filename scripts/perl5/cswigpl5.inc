@@ -1767,875 +1767,899 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_f_p_iBase__p_iFrustumView swig_types[337]
 #define SWIGTYPE_p_f_p_iBase__p_iFrustumViewUserdata swig_types[338]
 #define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControl swig_types[339]
-#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControlFactory swig_types[340]
-#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControlType swig_types[341]
-#define SWIGTYPE_p_f_p_iBase__p_iGenMeshSkeletonControlState swig_types[342]
-#define SWIGTYPE_p_f_p_iBase__p_iGeneralFactoryState swig_types[343]
-#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshCommonState swig_types[344]
-#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshState swig_types[345]
-#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshSubMesh swig_types[346]
-#define SWIGTYPE_p_f_p_iBase__p_iGraphics2D swig_types[347]
-#define SWIGTYPE_p_f_p_iBase__p_iGraphics3D swig_types[348]
-#define SWIGTYPE_p_f_p_iBase__p_iHalo swig_types[349]
-#define SWIGTYPE_p_f_p_iBase__p_iImage swig_types[350]
-#define SWIGTYPE_p_f_p_iBase__p_iImageIO swig_types[351]
-#define SWIGTYPE_p_f_p_iBase__p_iJoint swig_types[352]
-#define SWIGTYPE_p_f_p_iBase__p_iJoystickDriver swig_types[353]
-#define SWIGTYPE_p_f_p_iBase__p_iKeyComposer swig_types[354]
-#define SWIGTYPE_p_f_p_iBase__p_iKeyboardDriver swig_types[355]
-#define SWIGTYPE_p_f_p_iBase__p_iLight swig_types[356]
-#define SWIGTYPE_p_f_p_iBase__p_iLightCallback swig_types[357]
-#define SWIGTYPE_p_f_p_iBase__p_iLightIterator swig_types[358]
-#define SWIGTYPE_p_f_p_iBase__p_iLightList swig_types[359]
-#define SWIGTYPE_p_f_p_iBase__p_iLightVisibleCallback swig_types[360]
-#define SWIGTYPE_p_f_p_iBase__p_iLightingProcessData swig_types[361]
-#define SWIGTYPE_p_f_p_iBase__p_iLightingProcessInfo swig_types[362]
-#define SWIGTYPE_p_f_p_iBase__p_iLoader swig_types[363]
-#define SWIGTYPE_p_f_p_iBase__p_iLoaderPlugin swig_types[364]
-#define SWIGTYPE_p_f_p_iBase__p_iLoaderStatus swig_types[365]
-#define SWIGTYPE_p_f_p_iBase__p_iMapNode swig_types[366]
-#define SWIGTYPE_p_f_p_iBase__p_iMaterial swig_types[367]
-#define SWIGTYPE_p_f_p_iBase__p_iMaterialEngine swig_types[368]
-#define SWIGTYPE_p_f_p_iBase__p_iMaterialList swig_types[369]
-#define SWIGTYPE_p_f_p_iBase__p_iMaterialWrapper swig_types[370]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshDrawCallback swig_types[371]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshFactoryList swig_types[372]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshFactoryWrapper swig_types[373]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshList swig_types[374]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshObject swig_types[375]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectDrawCallback swig_types[376]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectFactory swig_types[377]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectType swig_types[378]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshWrapper swig_types[379]
-#define SWIGTYPE_p_f_p_iBase__p_iMeshWrapperIterator swig_types[380]
-#define SWIGTYPE_p_f_p_iBase__p_iMissingLoaderData swig_types[381]
-#define SWIGTYPE_p_f_p_iBase__p_iMouseDriver swig_types[382]
-#define SWIGTYPE_p_f_p_iBase__p_iMovable swig_types[383]
-#define SWIGTYPE_p_f_p_iBase__p_iMovableListener swig_types[384]
-#define SWIGTYPE_p_f_p_iBase__p_iMovieRecorder swig_types[385]
-#define SWIGTYPE_p_f_p_iBase__p_iNativeWindow swig_types[386]
-#define SWIGTYPE_p_f_p_iBase__p_iNativeWindowManager swig_types[387]
-#define SWIGTYPE_p_f_p_iBase__p_iODEAMotorJoint swig_types[388]
-#define SWIGTYPE_p_f_p_iBase__p_iODEBallJoint swig_types[389]
-#define SWIGTYPE_p_f_p_iBase__p_iODEDynamicState swig_types[390]
-#define SWIGTYPE_p_f_p_iBase__p_iODEDynamicSystemState swig_types[391]
-#define SWIGTYPE_p_f_p_iBase__p_iODEFrameUpdateCallback swig_types[392]
-#define SWIGTYPE_p_f_p_iBase__p_iODEGeneralJointState swig_types[393]
-#define SWIGTYPE_p_f_p_iBase__p_iODEHinge2Joint swig_types[394]
-#define SWIGTYPE_p_f_p_iBase__p_iODEHingeJoint swig_types[395]
-#define SWIGTYPE_p_f_p_iBase__p_iODEJointState swig_types[396]
-#define SWIGTYPE_p_f_p_iBase__p_iODESliderJoint swig_types[397]
-#define SWIGTYPE_p_f_p_iBase__p_iODEUniversalJoint swig_types[398]
-#define SWIGTYPE_p_f_p_iBase__p_iObject swig_types[399]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectIterator swig_types[400]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectModel swig_types[401]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectModelListener swig_types[402]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectNameChangeListener swig_types[403]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectRegistry swig_types[404]
-#define SWIGTYPE_p_f_p_iBase__p_iObjectRegistryIterator swig_types[405]
-#define SWIGTYPE_p_f_p_iBase__p_iOffscreenCanvasCallback swig_types[406]
-#define SWIGTYPE_p_f_p_iBase__p_iParameterESM swig_types[407]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorFactory swig_types[408]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorForce swig_types[409]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorLinColor swig_types[410]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField swig_types[411]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterBase swig_types[412]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterBox swig_types[413]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterCone swig_types[414]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterCylinder swig_types[415]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterFactory swig_types[416]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterSphere swig_types[417]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleEffector swig_types[418]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleEmitter swig_types[419]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleSystem swig_types[420]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleSystemBase swig_types[421]
-#define SWIGTYPE_p_f_p_iBase__p_iParticleSystemFactory swig_types[422]
-#define SWIGTYPE_p_f_p_iBase__p_iPath swig_types[423]
-#define SWIGTYPE_p_f_p_iBase__p_iPluginIterator swig_types[424]
-#define SWIGTYPE_p_f_p_iBase__p_iPluginManager swig_types[425]
-#define SWIGTYPE_p_f_p_iBase__p_iPolygonHandle swig_types[426]
-#define SWIGTYPE_p_f_p_iBase__p_iPortal swig_types[427]
-#define SWIGTYPE_p_f_p_iBase__p_iPortalCallback swig_types[428]
-#define SWIGTYPE_p_f_p_iBase__p_iPortalContainer swig_types[429]
-#define SWIGTYPE_p_f_p_iBase__p_iProcTexCallback swig_types[430]
-#define SWIGTYPE_p_f_p_iBase__p_iProcTexture swig_types[431]
-#define SWIGTYPE_p_f_p_iBase__p_iRegion swig_types[432]
-#define SWIGTYPE_p_f_p_iBase__p_iRegionList swig_types[433]
-#define SWIGTYPE_p_f_p_iBase__p_iRenderLoop swig_types[434]
-#define SWIGTYPE_p_f_p_iBase__p_iRenderLoopManager swig_types[435]
-#define SWIGTYPE_p_f_p_iBase__p_iRenderStepContainer swig_types[436]
-#define SWIGTYPE_p_f_p_iBase__p_iRendererLightmap swig_types[437]
-#define SWIGTYPE_p_f_p_iBase__p_iReporter swig_types[438]
-#define SWIGTYPE_p_f_p_iBase__p_iReporterIterator swig_types[439]
-#define SWIGTYPE_p_f_p_iBase__p_iReporterListener swig_types[440]
-#define SWIGTYPE_p_f_p_iBase__p_iRigidBody swig_types[441]
-#define SWIGTYPE_p_f_p_iBase__p_iSCF swig_types[442]
-#define SWIGTYPE_p_f_p_iBase__p_iSaver swig_types[443]
-#define SWIGTYPE_p_f_p_iBase__p_iSceneNode swig_types[444]
-#define SWIGTYPE_p_f_p_iBase__p_iSceneNodeArray swig_types[445]
-#define SWIGTYPE_p_f_p_iBase__p_iScript swig_types[446]
-#define SWIGTYPE_p_f_p_iBase__p_iScriptObject swig_types[447]
-#define SWIGTYPE_p_f_p_iBase__p_iScriptValue swig_types[448]
-#define SWIGTYPE_p_f_p_iBase__p_iSector swig_types[449]
-#define SWIGTYPE_p_f_p_iBase__p_iSectorCallback swig_types[450]
-#define SWIGTYPE_p_f_p_iBase__p_iSectorIterator swig_types[451]
-#define SWIGTYPE_p_f_p_iBase__p_iSectorList swig_types[452]
-#define SWIGTYPE_p_f_p_iBase__p_iSectorMeshCallback swig_types[453]
-#define SWIGTYPE_p_f_p_iBase__p_iSequenceTimedOperation swig_types[454]
-#define SWIGTYPE_p_f_p_iBase__p_iSequenceTrigger swig_types[455]
-#define SWIGTYPE_p_f_p_iBase__p_iSequenceWrapper swig_types[456]
-#define SWIGTYPE_p_f_p_iBase__p_iShader swig_types[457]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderCompiler swig_types[458]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderManager swig_types[459]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderPriorityList swig_types[460]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderVarStack swig_types[461]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderVariableAccessor swig_types[462]
-#define SWIGTYPE_p_f_p_iBase__p_iShaderVariableContext swig_types[463]
-#define SWIGTYPE_p_f_p_iBase__p_iSimpleFormerState swig_types[464]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeleton swig_types[465]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimation swig_types[466]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationCallback swig_types[467]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationInstance swig_types[468]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationKeyFrame swig_types[469]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBone swig_types[470]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneFactory swig_types[471]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneRagdollInfo swig_types[472]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneUpdateCallback swig_types[473]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonFactory swig_types[474]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonGraveyard swig_types[475]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonSocket swig_types[476]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonSocketFactory swig_types[477]
-#define SWIGTYPE_p_f_p_iBase__p_iSkeletonUpdateCallback swig_types[478]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysData swig_types[479]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysListener swig_types[480]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysLoader swig_types[481]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysManager swig_types[482]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysRenderer swig_types[483]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysRendererCallback swig_types[484]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysRendererSoftware swig_types[485]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareDriver swig_types[486]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareFilter3D swig_types[487]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareOutputFilter swig_types[488]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSource swig_types[489]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSourceSoftware swig_types[490]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysSourceSoftware3D swig_types[491]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysStream swig_types[492]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysStreamCallback swig_types[493]
-#define SWIGTYPE_p_f_p_iBase__p_iSndSysWrapper swig_types[494]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite2DFactoryState swig_types[495]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite2DState swig_types[496]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite2DUVAnimation swig_types[497]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite2DUVAnimationFrame swig_types[498]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite3DFactoryState swig_types[499]
-#define SWIGTYPE_p_f_p_iBase__p_iSprite3DState swig_types[500]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteAction swig_types[501]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DFactoryState swig_types[502]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DSocket swig_types[503]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DState swig_types[504]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteFrame swig_types[505]
-#define SWIGTYPE_p_f_p_iBase__p_iSpriteSocket swig_types[506]
-#define SWIGTYPE_p_f_p_iBase__p_iStandardReporterListener swig_types[507]
-#define SWIGTYPE_p_f_p_iBase__p_iString swig_types[508]
-#define SWIGTYPE_p_f_p_iBase__p_iStringArray swig_types[509]
-#define SWIGTYPE_p_f_p_iBase__p_iStringSet swig_types[510]
-#define SWIGTYPE_p_f_p_iBase__p_iSuperLightmap swig_types[511]
-#define SWIGTYPE_p_f_p_iBase__p_iTerraFormer swig_types[512]
-#define SWIGTYPE_p_f_p_iBase__p_iTerraSampler swig_types[513]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainCell swig_types[514]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellCollisionProperties swig_types[515]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellFeederProperties swig_types[516]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellHeightDataCallback swig_types[517]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellLoadCallback swig_types[518]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellRenderProperties swig_types[519]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainCollider swig_types[520]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainCollisionPairArray swig_types[521]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainDataFeeder swig_types[522]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainFactory swig_types[523]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainFactoryCell swig_types[524]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainFactoryState swig_types[525]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainObjectState swig_types[526]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainRenderer swig_types[527]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainSystem swig_types[528]
-#define SWIGTYPE_p_f_p_iBase__p_iTerrainVector3Array swig_types[529]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureCallback swig_types[530]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureHandle swig_types[531]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureList swig_types[532]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureManager swig_types[533]
-#define SWIGTYPE_p_f_p_iBase__p_iTextureWrapper swig_types[534]
-#define SWIGTYPE_p_f_p_iBase__p_iThingEnvironment swig_types[535]
-#define SWIGTYPE_p_f_p_iBase__p_iThingFactoryState swig_types[536]
-#define SWIGTYPE_p_f_p_iBase__p_iThingState swig_types[537]
-#define SWIGTYPE_p_f_p_iBase__p_iTriangleMesh swig_types[538]
-#define SWIGTYPE_p_f_p_iBase__p_iTriangleMeshIterator swig_types[539]
-#define SWIGTYPE_p_f_p_iBase__p_iVFS swig_types[540]
-#define SWIGTYPE_p_f_p_iBase__p_iView swig_types[541]
-#define SWIGTYPE_p_f_p_iBase__p_iVirtualClock swig_types[542]
-#define SWIGTYPE_p_f_p_iBase__p_iVisibilityCuller swig_types[543]
-#define SWIGTYPE_p_f_p_iBase__p_iVisibilityCullerListener swig_types[544]
-#define SWIGTYPE_p_f_p_iBase__p_iVisibilityObject swig_types[545]
-#define SWIGTYPE_p_f_p_iBase__p_iVisibilityObjectIterator swig_types[546]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[547]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t swig_types[548]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsObject_iObject_t swig_types[549]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t swig_types[550]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t swig_types[551]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t swig_types[552]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t swig_types[553]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[554]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[555]
-#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[556]
-#define SWIGTYPE_p_f_p_iMeshWrapper_p_iFrustumView_bool__void swig_types[557]
-#define SWIGTYPE_p_float swig_types[558]
-#define SWIGTYPE_p_iAnimTimeUpdateHandler swig_types[559]
-#define SWIGTYPE_p_iAnimatedImage swig_types[560]
-#define SWIGTYPE_p_iArrayChangeAllTcsCollisionPair_t swig_types[561]
-#define SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[562]
-#define SWIGTYPE_p_iArrayChangeAllTcsSprite2DVertex_t swig_types[563]
-#define SWIGTYPE_p_iArrayChangeAllTcsVector3_t swig_types[564]
-#define SWIGTYPE_p_iArrayChangeElementsTcsCollisionPair_t swig_types[565]
-#define SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[566]
-#define SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[567]
-#define SWIGTYPE_p_iArrayChangeElementsTcsVector3_t swig_types[568]
-#define SWIGTYPE_p_iArrayReadOnlyTcsCollisionPair_t swig_types[569]
-#define SWIGTYPE_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[570]
-#define SWIGTYPE_p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[571]
-#define SWIGTYPE_p_iArrayReadOnlyTcsVector3_t swig_types[572]
-#define SWIGTYPE_p_iArrayReadOnlyTiSceneNode_p_t swig_types[573]
-#define SWIGTYPE_p_iBase swig_types[574]
-#define SWIGTYPE_p_iBaseHalo swig_types[575]
-#define SWIGTYPE_p_iBinaryLoaderPlugin swig_types[576]
-#define SWIGTYPE_p_iBodyGroup swig_types[577]
-#define SWIGTYPE_p_iCacheManager swig_types[578]
-#define SWIGTYPE_p_iCamera swig_types[579]
-#define SWIGTYPE_p_iCameraPosition swig_types[580]
-#define SWIGTYPE_p_iCameraPositionList swig_types[581]
-#define SWIGTYPE_p_iCameraSectorListener swig_types[582]
-#define SWIGTYPE_p_iClipper2D swig_types[583]
-#define SWIGTYPE_p_iCollideSystem swig_types[584]
-#define SWIGTYPE_p_iCollider swig_types[585]
-#define SWIGTYPE_p_iColoredVertices swig_types[586]
-#define SWIGTYPE_p_iCommandLineParser swig_types[587]
-#define SWIGTYPE_p_iComponent swig_types[588]
-#define SWIGTYPE_p_iConfigFile swig_types[589]
-#define SWIGTYPE_p_iConfigIterator swig_types[590]
-#define SWIGTYPE_p_iConfigManager swig_types[591]
-#define SWIGTYPE_p_iConsoleOutput swig_types[592]
-#define SWIGTYPE_p_iConsoleWatcher swig_types[593]
-#define SWIGTYPE_p_iCrossHalo swig_types[594]
-#define SWIGTYPE_p_iDataBuffer swig_types[595]
-#define SWIGTYPE_p_iDebugHelper swig_types[596]
-#define SWIGTYPE_p_iDecal swig_types[597]
-#define SWIGTYPE_p_iDecalBuilder swig_types[598]
-#define SWIGTYPE_p_iDecalManager swig_types[599]
-#define SWIGTYPE_p_iDecalTemplate swig_types[600]
-#define SWIGTYPE_p_iDocument swig_types[601]
-#define SWIGTYPE_p_iDocumentAttribute swig_types[602]
-#define SWIGTYPE_p_iDocumentAttributeIterator swig_types[603]
-#define SWIGTYPE_p_iDocumentNode swig_types[604]
-#define SWIGTYPE_p_iDocumentNodeIterator swig_types[605]
-#define SWIGTYPE_p_iDocumentSystem swig_types[606]
-#define SWIGTYPE_p_iDynamicSystem swig_types[607]
-#define SWIGTYPE_p_iDynamics swig_types[608]
-#define SWIGTYPE_p_iDynamicsColliderCollisionCallback swig_types[609]
-#define SWIGTYPE_p_iDynamicsCollisionCallback swig_types[610]
-#define SWIGTYPE_p_iDynamicsMoveCallback swig_types[611]
-#define SWIGTYPE_p_iDynamicsStepCallback swig_types[612]
-#define SWIGTYPE_p_iDynamicsSystemCollider swig_types[613]
-#define SWIGTYPE_p_iEngine swig_types[614]
-#define SWIGTYPE_p_iEngineFrameCallback swig_types[615]
-#define SWIGTYPE_p_iEngineSectorCallback swig_types[616]
-#define SWIGTYPE_p_iEngineSequenceManager swig_types[617]
-#define SWIGTYPE_p_iEngineSequenceParameters swig_types[618]
-#define SWIGTYPE_p_iEvent swig_types[619]
-#define SWIGTYPE_p_iEventAttributeIterator swig_types[620]
-#define SWIGTYPE_p_iEventCord swig_types[621]
-#define SWIGTYPE_p_iEventHandler swig_types[622]
-#define SWIGTYPE_p_iEventNameRegistry swig_types[623]
-#define SWIGTYPE_p_iEventOutlet swig_types[624]
-#define SWIGTYPE_p_iEventPlug swig_types[625]
-#define SWIGTYPE_p_iEventQueue swig_types[626]
-#define SWIGTYPE_p_iFactory swig_types[627]
-#define SWIGTYPE_p_iFile swig_types[628]
-#define SWIGTYPE_p_iFlareHalo swig_types[629]
-#define SWIGTYPE_p_iFont swig_types[630]
-#define SWIGTYPE_p_iFontDeleteNotify swig_types[631]
-#define SWIGTYPE_p_iFontServer swig_types[632]
-#define SWIGTYPE_p_iFrustumView swig_types[633]
-#define SWIGTYPE_p_iFrustumViewUserdata swig_types[634]
-#define SWIGTYPE_p_iGenMeshAnimationControl swig_types[635]
-#define SWIGTYPE_p_iGenMeshAnimationControlFactory swig_types[636]
-#define SWIGTYPE_p_iGenMeshAnimationControlType swig_types[637]
-#define SWIGTYPE_p_iGenMeshSkeletonControlState swig_types[638]
-#define SWIGTYPE_p_iGeneralFactoryState swig_types[639]
-#define SWIGTYPE_p_iGeneralMeshCommonState swig_types[640]
-#define SWIGTYPE_p_iGeneralMeshState swig_types[641]
-#define SWIGTYPE_p_iGeneralMeshSubMesh swig_types[642]
-#define SWIGTYPE_p_iGraphics2D swig_types[643]
-#define SWIGTYPE_p_iGraphics3D swig_types[644]
-#define SWIGTYPE_p_iHalo swig_types[645]
-#define SWIGTYPE_p_iImage swig_types[646]
-#define SWIGTYPE_p_iImageIO swig_types[647]
-#define SWIGTYPE_p_iJoint swig_types[648]
-#define SWIGTYPE_p_iJoystickDriver swig_types[649]
-#define SWIGTYPE_p_iKeyComposer swig_types[650]
-#define SWIGTYPE_p_iKeyboardDriver swig_types[651]
-#define SWIGTYPE_p_iLODControl swig_types[652]
-#define SWIGTYPE_p_iLight swig_types[653]
-#define SWIGTYPE_p_iLightCallback swig_types[654]
-#define SWIGTYPE_p_iLightIterator swig_types[655]
-#define SWIGTYPE_p_iLightList swig_types[656]
-#define SWIGTYPE_p_iLightVisibleCallback swig_types[657]
-#define SWIGTYPE_p_iLightingInfo swig_types[658]
-#define SWIGTYPE_p_iLightingProcessData swig_types[659]
-#define SWIGTYPE_p_iLightingProcessInfo swig_types[660]
-#define SWIGTYPE_p_iLoader swig_types[661]
-#define SWIGTYPE_p_iLoaderContext swig_types[662]
-#define SWIGTYPE_p_iLoaderPlugin swig_types[663]
-#define SWIGTYPE_p_iLoaderStatus swig_types[664]
-#define SWIGTYPE_p_iMapNode swig_types[665]
-#define SWIGTYPE_p_iMaterial swig_types[666]
-#define SWIGTYPE_p_iMaterialEngine swig_types[667]
-#define SWIGTYPE_p_iMaterialList swig_types[668]
-#define SWIGTYPE_p_iMaterialWrapper swig_types[669]
-#define SWIGTYPE_p_iMeshDrawCallback swig_types[670]
-#define SWIGTYPE_p_iMeshFactoryList swig_types[671]
-#define SWIGTYPE_p_iMeshFactoryWrapper swig_types[672]
-#define SWIGTYPE_p_iMeshGenerator swig_types[673]
-#define SWIGTYPE_p_iMeshList swig_types[674]
-#define SWIGTYPE_p_iMeshObject swig_types[675]
-#define SWIGTYPE_p_iMeshObjectDrawCallback swig_types[676]
-#define SWIGTYPE_p_iMeshObjectFactory swig_types[677]
-#define SWIGTYPE_p_iMeshObjectType swig_types[678]
-#define SWIGTYPE_p_iMeshWrapper swig_types[679]
-#define SWIGTYPE_p_iMeshWrapperIterator swig_types[680]
-#define SWIGTYPE_p_iMissingLoaderData swig_types[681]
-#define SWIGTYPE_p_iMouseDriver swig_types[682]
-#define SWIGTYPE_p_iMovable swig_types[683]
-#define SWIGTYPE_p_iMovableListener swig_types[684]
-#define SWIGTYPE_p_iMovieRecorder swig_types[685]
-#define SWIGTYPE_p_iNativeWindow swig_types[686]
-#define SWIGTYPE_p_iNativeWindowManager swig_types[687]
-#define SWIGTYPE_p_iNovaHalo swig_types[688]
-#define SWIGTYPE_p_iODEAMotorJoint swig_types[689]
-#define SWIGTYPE_p_iODEBallJoint swig_types[690]
-#define SWIGTYPE_p_iODEDynamicState swig_types[691]
-#define SWIGTYPE_p_iODEDynamicSystemState swig_types[692]
-#define SWIGTYPE_p_iODEFrameUpdateCallback swig_types[693]
-#define SWIGTYPE_p_iODEGeneralJointState swig_types[694]
-#define SWIGTYPE_p_iODEHinge2Joint swig_types[695]
-#define SWIGTYPE_p_iODEHingeJoint swig_types[696]
-#define SWIGTYPE_p_iODEJointState swig_types[697]
-#define SWIGTYPE_p_iODESliderJoint swig_types[698]
-#define SWIGTYPE_p_iODEUniversalJoint swig_types[699]
-#define SWIGTYPE_p_iObject swig_types[700]
-#define SWIGTYPE_p_iObjectIterator swig_types[701]
-#define SWIGTYPE_p_iObjectModel swig_types[702]
-#define SWIGTYPE_p_iObjectModelListener swig_types[703]
-#define SWIGTYPE_p_iObjectNameChangeListener swig_types[704]
-#define SWIGTYPE_p_iObjectRegistry swig_types[705]
-#define SWIGTYPE_p_iObjectRegistryIterator swig_types[706]
-#define SWIGTYPE_p_iOffscreenCanvasCallback swig_types[707]
-#define SWIGTYPE_p_iParameterESM swig_types[708]
-#define SWIGTYPE_p_iParticleBuiltinEffectorFactory swig_types[709]
-#define SWIGTYPE_p_iParticleBuiltinEffectorForce swig_types[710]
-#define SWIGTYPE_p_iParticleBuiltinEffectorLinColor swig_types[711]
-#define SWIGTYPE_p_iParticleBuiltinEffectorVelocityField swig_types[712]
-#define SWIGTYPE_p_iParticleBuiltinEmitterBase swig_types[713]
-#define SWIGTYPE_p_iParticleBuiltinEmitterBox swig_types[714]
-#define SWIGTYPE_p_iParticleBuiltinEmitterCone swig_types[715]
-#define SWIGTYPE_p_iParticleBuiltinEmitterCylinder swig_types[716]
-#define SWIGTYPE_p_iParticleBuiltinEmitterFactory swig_types[717]
-#define SWIGTYPE_p_iParticleBuiltinEmitterSphere swig_types[718]
-#define SWIGTYPE_p_iParticleEffector swig_types[719]
-#define SWIGTYPE_p_iParticleEmitter swig_types[720]
-#define SWIGTYPE_p_iParticleSystem swig_types[721]
-#define SWIGTYPE_p_iParticleSystemBase swig_types[722]
-#define SWIGTYPE_p_iParticleSystemFactory swig_types[723]
-#define SWIGTYPE_p_iPath swig_types[724]
-#define SWIGTYPE_p_iPen swig_types[725]
-#define SWIGTYPE_p_iPluginIterator swig_types[726]
-#define SWIGTYPE_p_iPluginManager swig_types[727]
-#define SWIGTYPE_p_iPolygonHandle swig_types[728]
-#define SWIGTYPE_p_iPortal swig_types[729]
-#define SWIGTYPE_p_iPortalCallback swig_types[730]
-#define SWIGTYPE_p_iPortalContainer swig_types[731]
-#define SWIGTYPE_p_iProcTexCallback swig_types[732]
-#define SWIGTYPE_p_iProcTexture swig_types[733]
-#define SWIGTYPE_p_iProgressMeter swig_types[734]
-#define SWIGTYPE_p_iRegion swig_types[735]
-#define SWIGTYPE_p_iRegionList swig_types[736]
-#define SWIGTYPE_p_iRenderBuffer swig_types[737]
-#define SWIGTYPE_p_iRenderLoop swig_types[738]
-#define SWIGTYPE_p_iRenderLoopManager swig_types[739]
-#define SWIGTYPE_p_iRenderStep swig_types[740]
-#define SWIGTYPE_p_iRenderStepContainer swig_types[741]
-#define SWIGTYPE_p_iRenderView swig_types[742]
-#define SWIGTYPE_p_iRendererLightmap swig_types[743]
-#define SWIGTYPE_p_iReporter swig_types[744]
-#define SWIGTYPE_p_iReporterIterator swig_types[745]
-#define SWIGTYPE_p_iReporterListener swig_types[746]
-#define SWIGTYPE_p_iRigidBody swig_types[747]
-#define SWIGTYPE_p_iSCF swig_types[748]
-#define SWIGTYPE_p_iSaver swig_types[749]
-#define SWIGTYPE_p_iSceneNode swig_types[750]
-#define SWIGTYPE_p_iSceneNodeArray swig_types[751]
-#define SWIGTYPE_p_iScript swig_types[752]
-#define SWIGTYPE_p_iScriptObject swig_types[753]
-#define SWIGTYPE_p_iScriptValue swig_types[754]
-#define SWIGTYPE_p_iSector swig_types[755]
-#define SWIGTYPE_p_iSectorCallback swig_types[756]
-#define SWIGTYPE_p_iSectorIterator swig_types[757]
-#define SWIGTYPE_p_iSectorList swig_types[758]
-#define SWIGTYPE_p_iSectorMeshCallback swig_types[759]
-#define SWIGTYPE_p_iSequence swig_types[760]
-#define SWIGTYPE_p_iSequenceManager swig_types[761]
-#define SWIGTYPE_p_iSequenceTimedOperation swig_types[762]
-#define SWIGTYPE_p_iSequenceTrigger swig_types[763]
-#define SWIGTYPE_p_iSequenceWrapper swig_types[764]
-#define SWIGTYPE_p_iShader swig_types[765]
-#define SWIGTYPE_p_iShaderCompiler swig_types[766]
-#define SWIGTYPE_p_iShaderManager swig_types[767]
-#define SWIGTYPE_p_iShaderPriorityList swig_types[768]
-#define SWIGTYPE_p_iShaderVarStack swig_types[769]
-#define SWIGTYPE_p_iShaderVariableAccessor swig_types[770]
-#define SWIGTYPE_p_iShaderVariableContext swig_types[771]
-#define SWIGTYPE_p_iShadowBlockList swig_types[772]
-#define SWIGTYPE_p_iShadowCaster swig_types[773]
-#define SWIGTYPE_p_iShadowReceiver swig_types[774]
-#define SWIGTYPE_p_iSharedVariable swig_types[775]
-#define SWIGTYPE_p_iSharedVariableList swig_types[776]
-#define SWIGTYPE_p_iSimpleFormerState swig_types[777]
-#define SWIGTYPE_p_iSkeleton swig_types[778]
-#define SWIGTYPE_p_iSkeletonAnimation swig_types[779]
-#define SWIGTYPE_p_iSkeletonAnimationCallback swig_types[780]
-#define SWIGTYPE_p_iSkeletonAnimationInstance swig_types[781]
-#define SWIGTYPE_p_iSkeletonAnimationKeyFrame swig_types[782]
-#define SWIGTYPE_p_iSkeletonBone swig_types[783]
-#define SWIGTYPE_p_iSkeletonBoneFactory swig_types[784]
-#define SWIGTYPE_p_iSkeletonBoneRagdollInfo swig_types[785]
-#define SWIGTYPE_p_iSkeletonBoneUpdateCallback swig_types[786]
-#define SWIGTYPE_p_iSkeletonFactory swig_types[787]
-#define SWIGTYPE_p_iSkeletonGraveyard swig_types[788]
-#define SWIGTYPE_p_iSkeletonSocket swig_types[789]
-#define SWIGTYPE_p_iSkeletonSocketFactory swig_types[790]
-#define SWIGTYPE_p_iSkeletonUpdateCallback swig_types[791]
-#define SWIGTYPE_p_iSndSysData swig_types[792]
-#define SWIGTYPE_p_iSndSysListener swig_types[793]
-#define SWIGTYPE_p_iSndSysLoader swig_types[794]
-#define SWIGTYPE_p_iSndSysManager swig_types[795]
-#define SWIGTYPE_p_iSndSysRenderer swig_types[796]
-#define SWIGTYPE_p_iSndSysRendererCallback swig_types[797]
-#define SWIGTYPE_p_iSndSysRendererSoftware swig_types[798]
-#define SWIGTYPE_p_iSndSysSoftwareDriver swig_types[799]
-#define SWIGTYPE_p_iSndSysSoftwareFilter3D swig_types[800]
-#define SWIGTYPE_p_iSndSysSoftwareFilter3DProperties swig_types[801]
-#define SWIGTYPE_p_iSndSysSoftwareOutputFilter swig_types[802]
-#define SWIGTYPE_p_iSndSysSource swig_types[803]
-#define SWIGTYPE_p_iSndSysSourceSoftware swig_types[804]
-#define SWIGTYPE_p_iSndSysSourceSoftware3D swig_types[805]
-#define SWIGTYPE_p_iSndSysStream swig_types[806]
-#define SWIGTYPE_p_iSndSysStreamCallback swig_types[807]
-#define SWIGTYPE_p_iSndSysWrapper swig_types[808]
-#define SWIGTYPE_p_iSprite2DFactoryState swig_types[809]
-#define SWIGTYPE_p_iSprite2DState swig_types[810]
-#define SWIGTYPE_p_iSprite2DUVAnimation swig_types[811]
-#define SWIGTYPE_p_iSprite2DUVAnimationFrame swig_types[812]
-#define SWIGTYPE_p_iSprite3DFactoryState swig_types[813]
-#define SWIGTYPE_p_iSprite3DState swig_types[814]
-#define SWIGTYPE_p_iSpriteAction swig_types[815]
-#define SWIGTYPE_p_iSpriteCal3DFactoryState swig_types[816]
-#define SWIGTYPE_p_iSpriteCal3DSocket swig_types[817]
-#define SWIGTYPE_p_iSpriteCal3DState swig_types[818]
-#define SWIGTYPE_p_iSpriteFrame swig_types[819]
-#define SWIGTYPE_p_iSpriteSocket swig_types[820]
-#define SWIGTYPE_p_iStandardReporterListener swig_types[821]
-#define SWIGTYPE_p_iStreamSource swig_types[822]
-#define SWIGTYPE_p_iString swig_types[823]
-#define SWIGTYPE_p_iStringArray swig_types[824]
-#define SWIGTYPE_p_iStringSet swig_types[825]
-#define SWIGTYPE_p_iSuperLightmap swig_types[826]
-#define SWIGTYPE_p_iTerraFormer swig_types[827]
-#define SWIGTYPE_p_iTerraSampler swig_types[828]
-#define SWIGTYPE_p_iTerrainCell swig_types[829]
-#define SWIGTYPE_p_iTerrainCellCollisionProperties swig_types[830]
-#define SWIGTYPE_p_iTerrainCellFeederProperties swig_types[831]
-#define SWIGTYPE_p_iTerrainCellHeightDataCallback swig_types[832]
-#define SWIGTYPE_p_iTerrainCellLoadCallback swig_types[833]
-#define SWIGTYPE_p_iTerrainCellRenderProperties swig_types[834]
-#define SWIGTYPE_p_iTerrainCollider swig_types[835]
-#define SWIGTYPE_p_iTerrainCollisionPairArray swig_types[836]
-#define SWIGTYPE_p_iTerrainDataFeeder swig_types[837]
-#define SWIGTYPE_p_iTerrainFactory swig_types[838]
-#define SWIGTYPE_p_iTerrainFactoryCell swig_types[839]
-#define SWIGTYPE_p_iTerrainFactoryState swig_types[840]
-#define SWIGTYPE_p_iTerrainObjectState swig_types[841]
-#define SWIGTYPE_p_iTerrainRenderer swig_types[842]
-#define SWIGTYPE_p_iTerrainSystem swig_types[843]
-#define SWIGTYPE_p_iTerrainVector3Array swig_types[844]
-#define SWIGTYPE_p_iTextureCallback swig_types[845]
-#define SWIGTYPE_p_iTextureFactory swig_types[846]
-#define SWIGTYPE_p_iTextureHandle swig_types[847]
-#define SWIGTYPE_p_iTextureList swig_types[848]
-#define SWIGTYPE_p_iTextureManager swig_types[849]
-#define SWIGTYPE_p_iTextureWrapper swig_types[850]
-#define SWIGTYPE_p_iThingEnvironment swig_types[851]
-#define SWIGTYPE_p_iThingFactoryState swig_types[852]
-#define SWIGTYPE_p_iThingState swig_types[853]
-#define SWIGTYPE_p_iTriangleMesh swig_types[854]
-#define SWIGTYPE_p_iTriangleMeshIterator swig_types[855]
-#define SWIGTYPE_p_iVFS swig_types[856]
-#define SWIGTYPE_p_iVerbosityManager swig_types[857]
-#define SWIGTYPE_p_iView swig_types[858]
-#define SWIGTYPE_p_iVirtualClock swig_types[859]
-#define SWIGTYPE_p_iVisibilityCuller swig_types[860]
-#define SWIGTYPE_p_iVisibilityCullerListener swig_types[861]
-#define SWIGTYPE_p_iVisibilityObject swig_types[862]
-#define SWIGTYPE_p_iVisibilityObjectIterator swig_types[863]
-#define SWIGTYPE_p_int swig_types[864]
-#define SWIGTYPE_p_int16_t swig_types[865]
-#define SWIGTYPE_p_int64_t swig_types[866]
-#define SWIGTYPE_p_int8_t swig_types[867]
-#define SWIGTYPE_p_intptr_t swig_types[868]
-#define SWIGTYPE_p_long_long swig_types[869]
-#define SWIGTYPE_p_p_CS__Graphics__RenderMesh swig_types[870]
-#define SWIGTYPE_p_p_char swig_types[871]
-#define SWIGTYPE_p_p_csColliderWrapper swig_types[872]
-#define SWIGTYPE_p_p_csConfigFile swig_types[873]
-#define SWIGTYPE_p_p_csImageBase swig_types[874]
-#define SWIGTYPE_p_p_csImageIOFileFormatDescription swig_types[875]
-#define SWIGTYPE_p_p_csImageMemory swig_types[876]
-#define SWIGTYPE_p_p_csObject swig_types[877]
-#define SWIGTYPE_p_p_csOrthoTransform swig_types[878]
-#define SWIGTYPE_p_p_csPath swig_types[879]
-#define SWIGTYPE_p_p_csPlane3 swig_types[880]
-#define SWIGTYPE_p_p_csProcAnimated swig_types[881]
-#define SWIGTYPE_p_p_csProcTexture swig_types[882]
-#define SWIGTYPE_p_p_csReversibleTransform swig_types[883]
-#define SWIGTYPE_p_p_csShaderVariable swig_types[884]
-#define SWIGTYPE_p_p_csTriangleMesh swig_types[885]
-#define SWIGTYPE_p_p_csTriangleMeshBox swig_types[886]
-#define SWIGTYPE_p_p_csTriangleMeshPointer swig_types[887]
-#define SWIGTYPE_p_p_csTriangleMinMax swig_types[888]
-#define SWIGTYPE_p_p_csVector3 swig_types[889]
-#define SWIGTYPE_p_p_iAnimTimeUpdateHandler swig_types[890]
-#define SWIGTYPE_p_p_iAnimatedImage swig_types[891]
-#define SWIGTYPE_p_p_iArrayChangeAllTcsCollisionPair_t swig_types[892]
-#define SWIGTYPE_p_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[893]
-#define SWIGTYPE_p_p_iArrayChangeAllTcsSprite2DVertex_t swig_types[894]
-#define SWIGTYPE_p_p_iArrayChangeAllTcsVector3_t swig_types[895]
-#define SWIGTYPE_p_p_iArrayChangeElementsTcsCollisionPair_t swig_types[896]
-#define SWIGTYPE_p_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[897]
-#define SWIGTYPE_p_p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[898]
-#define SWIGTYPE_p_p_iArrayChangeElementsTcsVector3_t swig_types[899]
-#define SWIGTYPE_p_p_iArrayReadOnlyTcsCollisionPair_t swig_types[900]
-#define SWIGTYPE_p_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[901]
-#define SWIGTYPE_p_p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[902]
-#define SWIGTYPE_p_p_iArrayReadOnlyTcsVector3_t swig_types[903]
-#define SWIGTYPE_p_p_iArrayReadOnlyTiSceneNode_p_t swig_types[904]
-#define SWIGTYPE_p_p_iBase swig_types[905]
-#define SWIGTYPE_p_p_iBinaryLoaderPlugin swig_types[906]
-#define SWIGTYPE_p_p_iBodyGroup swig_types[907]
-#define SWIGTYPE_p_p_iCacheManager swig_types[908]
-#define SWIGTYPE_p_p_iCamera swig_types[909]
-#define SWIGTYPE_p_p_iCameraPosition swig_types[910]
-#define SWIGTYPE_p_p_iCameraPositionList swig_types[911]
-#define SWIGTYPE_p_p_iCameraSectorListener swig_types[912]
-#define SWIGTYPE_p_p_iClipper2D swig_types[913]
-#define SWIGTYPE_p_p_iCollideSystem swig_types[914]
-#define SWIGTYPE_p_p_iCollider swig_types[915]
-#define SWIGTYPE_p_p_iColoredVertices swig_types[916]
-#define SWIGTYPE_p_p_iCommandLineParser swig_types[917]
-#define SWIGTYPE_p_p_iComponent swig_types[918]
-#define SWIGTYPE_p_p_iConfigFile swig_types[919]
-#define SWIGTYPE_p_p_iConfigIterator swig_types[920]
-#define SWIGTYPE_p_p_iConfigManager swig_types[921]
-#define SWIGTYPE_p_p_iConsoleOutput swig_types[922]
-#define SWIGTYPE_p_p_iConsoleWatcher swig_types[923]
-#define SWIGTYPE_p_p_iDataBuffer swig_types[924]
-#define SWIGTYPE_p_p_iDebugHelper swig_types[925]
-#define SWIGTYPE_p_p_iDecalManager swig_types[926]
-#define SWIGTYPE_p_p_iDecalTemplate swig_types[927]
-#define SWIGTYPE_p_p_iDocument swig_types[928]
-#define SWIGTYPE_p_p_iDocumentAttribute swig_types[929]
-#define SWIGTYPE_p_p_iDocumentAttributeIterator swig_types[930]
-#define SWIGTYPE_p_p_iDocumentNode swig_types[931]
-#define SWIGTYPE_p_p_iDocumentNodeIterator swig_types[932]
-#define SWIGTYPE_p_p_iDocumentSystem swig_types[933]
-#define SWIGTYPE_p_p_iDynamicSystem swig_types[934]
-#define SWIGTYPE_p_p_iDynamics swig_types[935]
-#define SWIGTYPE_p_p_iDynamicsColliderCollisionCallback swig_types[936]
-#define SWIGTYPE_p_p_iDynamicsCollisionCallback swig_types[937]
-#define SWIGTYPE_p_p_iDynamicsMoveCallback swig_types[938]
-#define SWIGTYPE_p_p_iDynamicsStepCallback swig_types[939]
-#define SWIGTYPE_p_p_iDynamicsSystemCollider swig_types[940]
-#define SWIGTYPE_p_p_iEngine swig_types[941]
-#define SWIGTYPE_p_p_iEngineFrameCallback swig_types[942]
-#define SWIGTYPE_p_p_iEngineSectorCallback swig_types[943]
-#define SWIGTYPE_p_p_iEngineSequenceManager swig_types[944]
-#define SWIGTYPE_p_p_iEngineSequenceParameters swig_types[945]
-#define SWIGTYPE_p_p_iEvent swig_types[946]
-#define SWIGTYPE_p_p_iEventAttributeIterator swig_types[947]
-#define SWIGTYPE_p_p_iEventCord swig_types[948]
-#define SWIGTYPE_p_p_iEventHandler swig_types[949]
-#define SWIGTYPE_p_p_iEventNameRegistry swig_types[950]
-#define SWIGTYPE_p_p_iEventOutlet swig_types[951]
-#define SWIGTYPE_p_p_iEventPlug swig_types[952]
-#define SWIGTYPE_p_p_iEventQueue swig_types[953]
-#define SWIGTYPE_p_p_iFactory swig_types[954]
-#define SWIGTYPE_p_p_iFile swig_types[955]
-#define SWIGTYPE_p_p_iFont swig_types[956]
-#define SWIGTYPE_p_p_iFontDeleteNotify swig_types[957]
-#define SWIGTYPE_p_p_iFontServer swig_types[958]
-#define SWIGTYPE_p_p_iFrustumView swig_types[959]
-#define SWIGTYPE_p_p_iFrustumViewUserdata swig_types[960]
-#define SWIGTYPE_p_p_iGenMeshAnimationControl swig_types[961]
-#define SWIGTYPE_p_p_iGenMeshAnimationControlFactory swig_types[962]
-#define SWIGTYPE_p_p_iGenMeshAnimationControlType swig_types[963]
-#define SWIGTYPE_p_p_iGenMeshSkeletonControlState swig_types[964]
-#define SWIGTYPE_p_p_iGeneralFactoryState swig_types[965]
-#define SWIGTYPE_p_p_iGeneralMeshCommonState swig_types[966]
-#define SWIGTYPE_p_p_iGeneralMeshState swig_types[967]
-#define SWIGTYPE_p_p_iGeneralMeshSubMesh swig_types[968]
-#define SWIGTYPE_p_p_iGraphics2D swig_types[969]
-#define SWIGTYPE_p_p_iGraphics3D swig_types[970]
-#define SWIGTYPE_p_p_iHalo swig_types[971]
-#define SWIGTYPE_p_p_iImage swig_types[972]
-#define SWIGTYPE_p_p_iImageIO swig_types[973]
-#define SWIGTYPE_p_p_iJoint swig_types[974]
-#define SWIGTYPE_p_p_iJoystickDriver swig_types[975]
-#define SWIGTYPE_p_p_iKeyComposer swig_types[976]
-#define SWIGTYPE_p_p_iKeyboardDriver swig_types[977]
-#define SWIGTYPE_p_p_iLight swig_types[978]
-#define SWIGTYPE_p_p_iLightCallback swig_types[979]
-#define SWIGTYPE_p_p_iLightIterator swig_types[980]
-#define SWIGTYPE_p_p_iLightList swig_types[981]
-#define SWIGTYPE_p_p_iLightVisibleCallback swig_types[982]
-#define SWIGTYPE_p_p_iLightingProcessData swig_types[983]
-#define SWIGTYPE_p_p_iLightingProcessInfo swig_types[984]
-#define SWIGTYPE_p_p_iLoader swig_types[985]
-#define SWIGTYPE_p_p_iLoaderPlugin swig_types[986]
-#define SWIGTYPE_p_p_iLoaderStatus swig_types[987]
-#define SWIGTYPE_p_p_iMapNode swig_types[988]
-#define SWIGTYPE_p_p_iMaterial swig_types[989]
-#define SWIGTYPE_p_p_iMaterialEngine swig_types[990]
-#define SWIGTYPE_p_p_iMaterialList swig_types[991]
-#define SWIGTYPE_p_p_iMaterialWrapper swig_types[992]
-#define SWIGTYPE_p_p_iMeshDrawCallback swig_types[993]
-#define SWIGTYPE_p_p_iMeshFactoryList swig_types[994]
-#define SWIGTYPE_p_p_iMeshFactoryWrapper swig_types[995]
-#define SWIGTYPE_p_p_iMeshList swig_types[996]
-#define SWIGTYPE_p_p_iMeshObject swig_types[997]
-#define SWIGTYPE_p_p_iMeshObjectDrawCallback swig_types[998]
-#define SWIGTYPE_p_p_iMeshObjectFactory swig_types[999]
-#define SWIGTYPE_p_p_iMeshObjectType swig_types[1000]
-#define SWIGTYPE_p_p_iMeshWrapper swig_types[1001]
-#define SWIGTYPE_p_p_iMeshWrapperIterator swig_types[1002]
-#define SWIGTYPE_p_p_iMissingLoaderData swig_types[1003]
-#define SWIGTYPE_p_p_iMouseDriver swig_types[1004]
-#define SWIGTYPE_p_p_iMovable swig_types[1005]
-#define SWIGTYPE_p_p_iMovableListener swig_types[1006]
-#define SWIGTYPE_p_p_iMovieRecorder swig_types[1007]
-#define SWIGTYPE_p_p_iNativeWindow swig_types[1008]
-#define SWIGTYPE_p_p_iNativeWindowManager swig_types[1009]
-#define SWIGTYPE_p_p_iODEAMotorJoint swig_types[1010]
-#define SWIGTYPE_p_p_iODEBallJoint swig_types[1011]
-#define SWIGTYPE_p_p_iODEDynamicState swig_types[1012]
-#define SWIGTYPE_p_p_iODEDynamicSystemState swig_types[1013]
-#define SWIGTYPE_p_p_iODEFrameUpdateCallback swig_types[1014]
-#define SWIGTYPE_p_p_iODEGeneralJointState swig_types[1015]
-#define SWIGTYPE_p_p_iODEHinge2Joint swig_types[1016]
-#define SWIGTYPE_p_p_iODEHingeJoint swig_types[1017]
-#define SWIGTYPE_p_p_iODEJointState swig_types[1018]
-#define SWIGTYPE_p_p_iODESliderJoint swig_types[1019]
-#define SWIGTYPE_p_p_iODEUniversalJoint swig_types[1020]
-#define SWIGTYPE_p_p_iObject swig_types[1021]
-#define SWIGTYPE_p_p_iObjectIterator swig_types[1022]
-#define SWIGTYPE_p_p_iObjectModel swig_types[1023]
-#define SWIGTYPE_p_p_iObjectModelListener swig_types[1024]
-#define SWIGTYPE_p_p_iObjectNameChangeListener swig_types[1025]
-#define SWIGTYPE_p_p_iObjectRegistry swig_types[1026]
-#define SWIGTYPE_p_p_iObjectRegistryIterator swig_types[1027]
-#define SWIGTYPE_p_p_iOffscreenCanvasCallback swig_types[1028]
-#define SWIGTYPE_p_p_iParameterESM swig_types[1029]
-#define SWIGTYPE_p_p_iParticleBuiltinEffectorFactory swig_types[1030]
-#define SWIGTYPE_p_p_iParticleBuiltinEffectorForce swig_types[1031]
-#define SWIGTYPE_p_p_iParticleBuiltinEffectorLinColor swig_types[1032]
-#define SWIGTYPE_p_p_iParticleBuiltinEffectorVelocityField swig_types[1033]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterBase swig_types[1034]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterBox swig_types[1035]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterCone swig_types[1036]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterCylinder swig_types[1037]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterFactory swig_types[1038]
-#define SWIGTYPE_p_p_iParticleBuiltinEmitterSphere swig_types[1039]
-#define SWIGTYPE_p_p_iParticleEffector swig_types[1040]
-#define SWIGTYPE_p_p_iParticleEmitter swig_types[1041]
-#define SWIGTYPE_p_p_iParticleSystem swig_types[1042]
-#define SWIGTYPE_p_p_iParticleSystemBase swig_types[1043]
-#define SWIGTYPE_p_p_iParticleSystemFactory swig_types[1044]
-#define SWIGTYPE_p_p_iPath swig_types[1045]
-#define SWIGTYPE_p_p_iPluginIterator swig_types[1046]
-#define SWIGTYPE_p_p_iPluginManager swig_types[1047]
-#define SWIGTYPE_p_p_iPolygonHandle swig_types[1048]
-#define SWIGTYPE_p_p_iPortal swig_types[1049]
-#define SWIGTYPE_p_p_iPortalCallback swig_types[1050]
-#define SWIGTYPE_p_p_iPortalContainer swig_types[1051]
-#define SWIGTYPE_p_p_iProcTexCallback swig_types[1052]
-#define SWIGTYPE_p_p_iProcTexture swig_types[1053]
-#define SWIGTYPE_p_p_iRegion swig_types[1054]
-#define SWIGTYPE_p_p_iRegionList swig_types[1055]
-#define SWIGTYPE_p_p_iRenderBuffer swig_types[1056]
-#define SWIGTYPE_p_p_iRenderLoop swig_types[1057]
-#define SWIGTYPE_p_p_iRenderLoopManager swig_types[1058]
-#define SWIGTYPE_p_p_iRenderStepContainer swig_types[1059]
-#define SWIGTYPE_p_p_iRendererLightmap swig_types[1060]
-#define SWIGTYPE_p_p_iReporter swig_types[1061]
-#define SWIGTYPE_p_p_iReporterIterator swig_types[1062]
-#define SWIGTYPE_p_p_iReporterListener swig_types[1063]
-#define SWIGTYPE_p_p_iRigidBody swig_types[1064]
-#define SWIGTYPE_p_p_iSCF swig_types[1065]
-#define SWIGTYPE_p_p_iSaver swig_types[1066]
-#define SWIGTYPE_p_p_iSceneNode swig_types[1067]
-#define SWIGTYPE_p_p_iSceneNodeArray swig_types[1068]
-#define SWIGTYPE_p_p_iScript swig_types[1069]
-#define SWIGTYPE_p_p_iScriptObject swig_types[1070]
-#define SWIGTYPE_p_p_iScriptValue swig_types[1071]
-#define SWIGTYPE_p_p_iSector swig_types[1072]
-#define SWIGTYPE_p_p_iSectorCallback swig_types[1073]
-#define SWIGTYPE_p_p_iSectorIterator swig_types[1074]
-#define SWIGTYPE_p_p_iSectorList swig_types[1075]
-#define SWIGTYPE_p_p_iSectorMeshCallback swig_types[1076]
-#define SWIGTYPE_p_p_iSequenceTimedOperation swig_types[1077]
-#define SWIGTYPE_p_p_iSequenceTrigger swig_types[1078]
-#define SWIGTYPE_p_p_iSequenceWrapper swig_types[1079]
-#define SWIGTYPE_p_p_iShader swig_types[1080]
-#define SWIGTYPE_p_p_iShaderCompiler swig_types[1081]
-#define SWIGTYPE_p_p_iShaderManager swig_types[1082]
-#define SWIGTYPE_p_p_iShaderPriorityList swig_types[1083]
-#define SWIGTYPE_p_p_iShaderVarStack swig_types[1084]
-#define SWIGTYPE_p_p_iShaderVariableAccessor swig_types[1085]
-#define SWIGTYPE_p_p_iShaderVariableContext swig_types[1086]
-#define SWIGTYPE_p_p_iSimpleFormerState swig_types[1087]
-#define SWIGTYPE_p_p_iSkeleton swig_types[1088]
-#define SWIGTYPE_p_p_iSkeletonAnimation swig_types[1089]
-#define SWIGTYPE_p_p_iSkeletonAnimationCallback swig_types[1090]
-#define SWIGTYPE_p_p_iSkeletonAnimationInstance swig_types[1091]
-#define SWIGTYPE_p_p_iSkeletonAnimationKeyFrame swig_types[1092]
-#define SWIGTYPE_p_p_iSkeletonBone swig_types[1093]
-#define SWIGTYPE_p_p_iSkeletonBoneFactory swig_types[1094]
-#define SWIGTYPE_p_p_iSkeletonBoneRagdollInfo swig_types[1095]
-#define SWIGTYPE_p_p_iSkeletonBoneUpdateCallback swig_types[1096]
-#define SWIGTYPE_p_p_iSkeletonFactory swig_types[1097]
-#define SWIGTYPE_p_p_iSkeletonGraveyard swig_types[1098]
-#define SWIGTYPE_p_p_iSkeletonSocket swig_types[1099]
-#define SWIGTYPE_p_p_iSkeletonSocketFactory swig_types[1100]
-#define SWIGTYPE_p_p_iSkeletonUpdateCallback swig_types[1101]
-#define SWIGTYPE_p_p_iSndSysData swig_types[1102]
-#define SWIGTYPE_p_p_iSndSysListener swig_types[1103]
-#define SWIGTYPE_p_p_iSndSysLoader swig_types[1104]
-#define SWIGTYPE_p_p_iSndSysManager swig_types[1105]
-#define SWIGTYPE_p_p_iSndSysRenderer swig_types[1106]
-#define SWIGTYPE_p_p_iSndSysRendererCallback swig_types[1107]
-#define SWIGTYPE_p_p_iSndSysRendererSoftware swig_types[1108]
-#define SWIGTYPE_p_p_iSndSysSoftwareDriver swig_types[1109]
-#define SWIGTYPE_p_p_iSndSysSoftwareFilter3D swig_types[1110]
-#define SWIGTYPE_p_p_iSndSysSoftwareOutputFilter swig_types[1111]
-#define SWIGTYPE_p_p_iSndSysSource swig_types[1112]
-#define SWIGTYPE_p_p_iSndSysSourceSoftware swig_types[1113]
-#define SWIGTYPE_p_p_iSndSysSourceSoftware3D swig_types[1114]
-#define SWIGTYPE_p_p_iSndSysStream swig_types[1115]
-#define SWIGTYPE_p_p_iSndSysStreamCallback swig_types[1116]
-#define SWIGTYPE_p_p_iSndSysWrapper swig_types[1117]
-#define SWIGTYPE_p_p_iSprite2DFactoryState swig_types[1118]
-#define SWIGTYPE_p_p_iSprite2DState swig_types[1119]
-#define SWIGTYPE_p_p_iSprite2DUVAnimation swig_types[1120]
-#define SWIGTYPE_p_p_iSprite2DUVAnimationFrame swig_types[1121]
-#define SWIGTYPE_p_p_iSprite3DFactoryState swig_types[1122]
-#define SWIGTYPE_p_p_iSprite3DState swig_types[1123]
-#define SWIGTYPE_p_p_iSpriteAction swig_types[1124]
-#define SWIGTYPE_p_p_iSpriteCal3DFactoryState swig_types[1125]
-#define SWIGTYPE_p_p_iSpriteCal3DSocket swig_types[1126]
-#define SWIGTYPE_p_p_iSpriteCal3DState swig_types[1127]
-#define SWIGTYPE_p_p_iSpriteFrame swig_types[1128]
-#define SWIGTYPE_p_p_iSpriteSocket swig_types[1129]
-#define SWIGTYPE_p_p_iStandardReporterListener swig_types[1130]
-#define SWIGTYPE_p_p_iString swig_types[1131]
-#define SWIGTYPE_p_p_iStringArray swig_types[1132]
-#define SWIGTYPE_p_p_iStringSet swig_types[1133]
-#define SWIGTYPE_p_p_iSuperLightmap swig_types[1134]
-#define SWIGTYPE_p_p_iTerraFormer swig_types[1135]
-#define SWIGTYPE_p_p_iTerraSampler swig_types[1136]
-#define SWIGTYPE_p_p_iTerrainCell swig_types[1137]
-#define SWIGTYPE_p_p_iTerrainCellCollisionProperties swig_types[1138]
-#define SWIGTYPE_p_p_iTerrainCellFeederProperties swig_types[1139]
-#define SWIGTYPE_p_p_iTerrainCellHeightDataCallback swig_types[1140]
-#define SWIGTYPE_p_p_iTerrainCellLoadCallback swig_types[1141]
-#define SWIGTYPE_p_p_iTerrainCellRenderProperties swig_types[1142]
-#define SWIGTYPE_p_p_iTerrainCollider swig_types[1143]
-#define SWIGTYPE_p_p_iTerrainCollisionPairArray swig_types[1144]
-#define SWIGTYPE_p_p_iTerrainDataFeeder swig_types[1145]
-#define SWIGTYPE_p_p_iTerrainFactory swig_types[1146]
-#define SWIGTYPE_p_p_iTerrainFactoryCell swig_types[1147]
-#define SWIGTYPE_p_p_iTerrainFactoryState swig_types[1148]
-#define SWIGTYPE_p_p_iTerrainObjectState swig_types[1149]
-#define SWIGTYPE_p_p_iTerrainRenderer swig_types[1150]
-#define SWIGTYPE_p_p_iTerrainSystem swig_types[1151]
-#define SWIGTYPE_p_p_iTerrainVector3Array swig_types[1152]
-#define SWIGTYPE_p_p_iTextureCallback swig_types[1153]
-#define SWIGTYPE_p_p_iTextureHandle swig_types[1154]
-#define SWIGTYPE_p_p_iTextureList swig_types[1155]
-#define SWIGTYPE_p_p_iTextureManager swig_types[1156]
-#define SWIGTYPE_p_p_iTextureWrapper swig_types[1157]
-#define SWIGTYPE_p_p_iThingEnvironment swig_types[1158]
-#define SWIGTYPE_p_p_iThingFactoryState swig_types[1159]
-#define SWIGTYPE_p_p_iThingState swig_types[1160]
-#define SWIGTYPE_p_p_iTriangleMesh swig_types[1161]
-#define SWIGTYPE_p_p_iTriangleMeshIterator swig_types[1162]
-#define SWIGTYPE_p_p_iVFS swig_types[1163]
-#define SWIGTYPE_p_p_iView swig_types[1164]
-#define SWIGTYPE_p_p_iVirtualClock swig_types[1165]
-#define SWIGTYPE_p_p_iVisibilityCuller swig_types[1166]
-#define SWIGTYPE_p_p_iVisibilityCullerListener swig_types[1167]
-#define SWIGTYPE_p_p_iVisibilityObject swig_types[1168]
-#define SWIGTYPE_p_p_iVisibilityObjectIterator swig_types[1169]
-#define SWIGTYPE_p_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1170]
-#define SWIGTYPE_p_p_scfImplementation1TcsImageBase_iImage_t swig_types[1171]
-#define SWIGTYPE_p_p_scfImplementation1TcsObject_iObject_t swig_types[1172]
-#define SWIGTYPE_p_p_scfImplementation1TcsPath_iPath_t swig_types[1173]
-#define SWIGTYPE_p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t swig_types[1174]
-#define SWIGTYPE_p_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t swig_types[1175]
-#define SWIGTYPE_p_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t swig_types[1176]
-#define SWIGTYPE_p_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1177]
-#define SWIGTYPE_p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1178]
-#define SWIGTYPE_p_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1179]
-#define SWIGTYPE_p_p_void swig_types[1180]
-#define SWIGTYPE_p_scfFakeInterfaceTcsColliderWrapper_t swig_types[1181]
-#define SWIGTYPE_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1182]
-#define SWIGTYPE_p_scfImplementation1TcsImageBase_iImage_t swig_types[1183]
-#define SWIGTYPE_p_scfImplementation1TcsObject_iObject_t swig_types[1184]
-#define SWIGTYPE_p_scfImplementation1TcsPath_iPath_t swig_types[1185]
-#define SWIGTYPE_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t swig_types[1186]
-#define SWIGTYPE_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t swig_types[1187]
-#define SWIGTYPE_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t swig_types[1188]
-#define SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1189]
-#define SWIGTYPE_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1190]
-#define SWIGTYPE_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1191]
-#define SWIGTYPE_p_scfInterfaceMetadata swig_types[1192]
-#define SWIGTYPE_p_scfInterfaceMetadataList swig_types[1193]
-#define SWIGTYPE_p_scfString swig_types[1194]
-#define SWIGTYPE_p_size_t swig_types[1195]
-#define SWIGTYPE_p_uint16_t swig_types[1196]
-#define SWIGTYPE_p_uint32_t swig_types[1197]
-#define SWIGTYPE_p_uint64_t swig_types[1198]
-#define SWIGTYPE_p_uint8_t swig_types[1199]
-#define SWIGTYPE_p_unsigned_char swig_types[1200]
-#define SWIGTYPE_p_unsigned_int swig_types[1201]
-#define SWIGTYPE_p_unsigned_long swig_types[1202]
-#define SWIGTYPE_p_unsigned_long_long swig_types[1203]
-#define SWIGTYPE_p_utf32_char swig_types[1204]
-#define SWIGTYPE_p_void swig_types[1205]
-#define SWIGTYPE_p_wchar_t swig_types[1206]
-static swig_type_info *swig_types[1208];
-static swig_module_info swig_module = {swig_types, 1207, 0, 0, 0, 0};
+#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControl1_4 swig_types[340]
+#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControlFactory swig_types[341]
+#define SWIGTYPE_p_f_p_iBase__p_iGenMeshAnimationControlType swig_types[342]
+#define SWIGTYPE_p_f_p_iBase__p_iGenMeshSkeletonControlState swig_types[343]
+#define SWIGTYPE_p_f_p_iBase__p_iGeneralFactoryState swig_types[344]
+#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshCommonState swig_types[345]
+#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshState swig_types[346]
+#define SWIGTYPE_p_f_p_iBase__p_iGeneralMeshSubMesh swig_types[347]
+#define SWIGTYPE_p_f_p_iBase__p_iGraphics2D swig_types[348]
+#define SWIGTYPE_p_f_p_iBase__p_iGraphics3D swig_types[349]
+#define SWIGTYPE_p_f_p_iBase__p_iHalo swig_types[350]
+#define SWIGTYPE_p_f_p_iBase__p_iImage swig_types[351]
+#define SWIGTYPE_p_f_p_iBase__p_iImageIO swig_types[352]
+#define SWIGTYPE_p_f_p_iBase__p_iJoint swig_types[353]
+#define SWIGTYPE_p_f_p_iBase__p_iJoystickDriver swig_types[354]
+#define SWIGTYPE_p_f_p_iBase__p_iKeyComposer swig_types[355]
+#define SWIGTYPE_p_f_p_iBase__p_iKeyboardDriver swig_types[356]
+#define SWIGTYPE_p_f_p_iBase__p_iLight swig_types[357]
+#define SWIGTYPE_p_f_p_iBase__p_iLightCallback swig_types[358]
+#define SWIGTYPE_p_f_p_iBase__p_iLightIterator swig_types[359]
+#define SWIGTYPE_p_f_p_iBase__p_iLightList swig_types[360]
+#define SWIGTYPE_p_f_p_iBase__p_iLightVisibleCallback swig_types[361]
+#define SWIGTYPE_p_f_p_iBase__p_iLightingProcessData swig_types[362]
+#define SWIGTYPE_p_f_p_iBase__p_iLightingProcessInfo swig_types[363]
+#define SWIGTYPE_p_f_p_iBase__p_iLoader swig_types[364]
+#define SWIGTYPE_p_f_p_iBase__p_iLoaderPlugin swig_types[365]
+#define SWIGTYPE_p_f_p_iBase__p_iLoaderStatus swig_types[366]
+#define SWIGTYPE_p_f_p_iBase__p_iMapNode swig_types[367]
+#define SWIGTYPE_p_f_p_iBase__p_iMaterial swig_types[368]
+#define SWIGTYPE_p_f_p_iBase__p_iMaterialEngine swig_types[369]
+#define SWIGTYPE_p_f_p_iBase__p_iMaterialList swig_types[370]
+#define SWIGTYPE_p_f_p_iBase__p_iMaterialWrapper swig_types[371]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshDrawCallback swig_types[372]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshFactoryList swig_types[373]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshFactoryWrapper swig_types[374]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshList swig_types[375]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshObject swig_types[376]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectDrawCallback swig_types[377]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectFactory swig_types[378]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshObjectType swig_types[379]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshWrapper swig_types[380]
+#define SWIGTYPE_p_f_p_iBase__p_iMeshWrapperIterator swig_types[381]
+#define SWIGTYPE_p_f_p_iBase__p_iMissingLoaderData swig_types[382]
+#define SWIGTYPE_p_f_p_iBase__p_iMouseDriver swig_types[383]
+#define SWIGTYPE_p_f_p_iBase__p_iMovable swig_types[384]
+#define SWIGTYPE_p_f_p_iBase__p_iMovableListener swig_types[385]
+#define SWIGTYPE_p_f_p_iBase__p_iMovieRecorder swig_types[386]
+#define SWIGTYPE_p_f_p_iBase__p_iNativeWindow swig_types[387]
+#define SWIGTYPE_p_f_p_iBase__p_iNativeWindowManager swig_types[388]
+#define SWIGTYPE_p_f_p_iBase__p_iODEAMotorJoint swig_types[389]
+#define SWIGTYPE_p_f_p_iBase__p_iODEBallJoint swig_types[390]
+#define SWIGTYPE_p_f_p_iBase__p_iODEDynamicState swig_types[391]
+#define SWIGTYPE_p_f_p_iBase__p_iODEDynamicSystemState swig_types[392]
+#define SWIGTYPE_p_f_p_iBase__p_iODEFrameUpdateCallback swig_types[393]
+#define SWIGTYPE_p_f_p_iBase__p_iODEGeneralJointState swig_types[394]
+#define SWIGTYPE_p_f_p_iBase__p_iODEHinge2Joint swig_types[395]
+#define SWIGTYPE_p_f_p_iBase__p_iODEHingeJoint swig_types[396]
+#define SWIGTYPE_p_f_p_iBase__p_iODEJointState swig_types[397]
+#define SWIGTYPE_p_f_p_iBase__p_iODESliderJoint swig_types[398]
+#define SWIGTYPE_p_f_p_iBase__p_iODEUniversalJoint swig_types[399]
+#define SWIGTYPE_p_f_p_iBase__p_iObject swig_types[400]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectIterator swig_types[401]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectModel swig_types[402]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectModelListener swig_types[403]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectNameChangeListener swig_types[404]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectRegistry swig_types[405]
+#define SWIGTYPE_p_f_p_iBase__p_iObjectRegistryIterator swig_types[406]
+#define SWIGTYPE_p_f_p_iBase__p_iOffscreenCanvasCallback swig_types[407]
+#define SWIGTYPE_p_f_p_iBase__p_iParameterESM swig_types[408]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorFactory swig_types[409]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorForce swig_types[410]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorLinColor swig_types[411]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField swig_types[412]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterBase swig_types[413]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterBox swig_types[414]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterCone swig_types[415]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterCylinder swig_types[416]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterFactory swig_types[417]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleBuiltinEmitterSphere swig_types[418]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleEffector swig_types[419]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleEmitter swig_types[420]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleSystem swig_types[421]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleSystemBase swig_types[422]
+#define SWIGTYPE_p_f_p_iBase__p_iParticleSystemFactory swig_types[423]
+#define SWIGTYPE_p_f_p_iBase__p_iPath swig_types[424]
+#define SWIGTYPE_p_f_p_iBase__p_iPluginIterator swig_types[425]
+#define SWIGTYPE_p_f_p_iBase__p_iPluginManager swig_types[426]
+#define SWIGTYPE_p_f_p_iBase__p_iPolygonHandle swig_types[427]
+#define SWIGTYPE_p_f_p_iBase__p_iPortal swig_types[428]
+#define SWIGTYPE_p_f_p_iBase__p_iPortalCallback swig_types[429]
+#define SWIGTYPE_p_f_p_iBase__p_iPortalContainer swig_types[430]
+#define SWIGTYPE_p_f_p_iBase__p_iProcTexCallback swig_types[431]
+#define SWIGTYPE_p_f_p_iBase__p_iProcTexture swig_types[432]
+#define SWIGTYPE_p_f_p_iBase__p_iRegion swig_types[433]
+#define SWIGTYPE_p_f_p_iBase__p_iRegionList swig_types[434]
+#define SWIGTYPE_p_f_p_iBase__p_iRenderLoop swig_types[435]
+#define SWIGTYPE_p_f_p_iBase__p_iRenderLoopManager swig_types[436]
+#define SWIGTYPE_p_f_p_iBase__p_iRenderStepContainer swig_types[437]
+#define SWIGTYPE_p_f_p_iBase__p_iRendererLightmap swig_types[438]
+#define SWIGTYPE_p_f_p_iBase__p_iReporter swig_types[439]
+#define SWIGTYPE_p_f_p_iBase__p_iReporterIterator swig_types[440]
+#define SWIGTYPE_p_f_p_iBase__p_iReporterListener swig_types[441]
+#define SWIGTYPE_p_f_p_iBase__p_iRigidBody swig_types[442]
+#define SWIGTYPE_p_f_p_iBase__p_iSCF swig_types[443]
+#define SWIGTYPE_p_f_p_iBase__p_iSaver swig_types[444]
+#define SWIGTYPE_p_f_p_iBase__p_iSceneNode swig_types[445]
+#define SWIGTYPE_p_f_p_iBase__p_iSceneNodeArray swig_types[446]
+#define SWIGTYPE_p_f_p_iBase__p_iScript swig_types[447]
+#define SWIGTYPE_p_f_p_iBase__p_iScriptObject swig_types[448]
+#define SWIGTYPE_p_f_p_iBase__p_iScriptValue swig_types[449]
+#define SWIGTYPE_p_f_p_iBase__p_iSector swig_types[450]
+#define SWIGTYPE_p_f_p_iBase__p_iSectorCallback swig_types[451]
+#define SWIGTYPE_p_f_p_iBase__p_iSectorIterator swig_types[452]
+#define SWIGTYPE_p_f_p_iBase__p_iSectorList swig_types[453]
+#define SWIGTYPE_p_f_p_iBase__p_iSectorMeshCallback swig_types[454]
+#define SWIGTYPE_p_f_p_iBase__p_iSequenceTimedOperation swig_types[455]
+#define SWIGTYPE_p_f_p_iBase__p_iSequenceTrigger swig_types[456]
+#define SWIGTYPE_p_f_p_iBase__p_iSequenceWrapper swig_types[457]
+#define SWIGTYPE_p_f_p_iBase__p_iShader swig_types[458]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderCompiler swig_types[459]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderManager swig_types[460]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderPriorityList swig_types[461]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderVarStack swig_types[462]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderVariableAccessor swig_types[463]
+#define SWIGTYPE_p_f_p_iBase__p_iShaderVariableContext swig_types[464]
+#define SWIGTYPE_p_f_p_iBase__p_iSimpleFormerState swig_types[465]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeleton swig_types[466]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimation swig_types[467]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationCallback swig_types[468]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationInstance swig_types[469]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonAnimationKeyFrame swig_types[470]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBone swig_types[471]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneFactory swig_types[472]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneRagdollInfo swig_types[473]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonBoneUpdateCallback swig_types[474]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonFactory swig_types[475]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonGraveyard swig_types[476]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonSocket swig_types[477]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonSocketFactory swig_types[478]
+#define SWIGTYPE_p_f_p_iBase__p_iSkeletonUpdateCallback swig_types[479]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysData swig_types[480]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysListener swig_types[481]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysListenerDoppler swig_types[482]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysLoader swig_types[483]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysManager swig_types[484]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysRenderer swig_types[485]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysRendererCallback swig_types[486]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysRendererOpenAL swig_types[487]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysRendererSoftware swig_types[488]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareDriver swig_types[489]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareFilter3D swig_types[490]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSoftwareOutputFilter swig_types[491]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSource swig_types[492]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSource3D swig_types[493]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSource3DDirectional swig_types[494]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSource3DDirectionalSimple swig_types[495]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSource3DDoppler swig_types[496]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSourceOpenAL swig_types[497]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSourceSoftware swig_types[498]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysSourceSoftware3D swig_types[499]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysStream swig_types[500]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysStreamCallback swig_types[501]
+#define SWIGTYPE_p_f_p_iBase__p_iSndSysWrapper swig_types[502]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite2DFactoryState swig_types[503]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite2DState swig_types[504]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite2DUVAnimation swig_types[505]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite2DUVAnimationFrame swig_types[506]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite3DFactoryState swig_types[507]
+#define SWIGTYPE_p_f_p_iBase__p_iSprite3DState swig_types[508]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteAction swig_types[509]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DFactoryState swig_types[510]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DSocket swig_types[511]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteCal3DState swig_types[512]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteFrame swig_types[513]
+#define SWIGTYPE_p_f_p_iBase__p_iSpriteSocket swig_types[514]
+#define SWIGTYPE_p_f_p_iBase__p_iStandardReporterListener swig_types[515]
+#define SWIGTYPE_p_f_p_iBase__p_iString swig_types[516]
+#define SWIGTYPE_p_f_p_iBase__p_iStringArray swig_types[517]
+#define SWIGTYPE_p_f_p_iBase__p_iStringSet swig_types[518]
+#define SWIGTYPE_p_f_p_iBase__p_iSuperLightmap swig_types[519]
+#define SWIGTYPE_p_f_p_iBase__p_iTerraFormer swig_types[520]
+#define SWIGTYPE_p_f_p_iBase__p_iTerraSampler swig_types[521]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainCell swig_types[522]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellCollisionProperties swig_types[523]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellFeederProperties swig_types[524]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellHeightDataCallback swig_types[525]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellLoadCallback swig_types[526]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainCellRenderProperties swig_types[527]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainCollider swig_types[528]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainCollisionPairArray swig_types[529]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainDataFeeder swig_types[530]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainFactory swig_types[531]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainFactoryCell swig_types[532]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainFactoryState swig_types[533]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainObjectState swig_types[534]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainRenderer swig_types[535]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainSystem swig_types[536]
+#define SWIGTYPE_p_f_p_iBase__p_iTerrainVector3Array swig_types[537]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureCallback swig_types[538]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureHandle swig_types[539]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureList swig_types[540]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureManager swig_types[541]
+#define SWIGTYPE_p_f_p_iBase__p_iTextureWrapper swig_types[542]
+#define SWIGTYPE_p_f_p_iBase__p_iThingEnvironment swig_types[543]
+#define SWIGTYPE_p_f_p_iBase__p_iThingFactoryState swig_types[544]
+#define SWIGTYPE_p_f_p_iBase__p_iThingState swig_types[545]
+#define SWIGTYPE_p_f_p_iBase__p_iTriangleMesh swig_types[546]
+#define SWIGTYPE_p_f_p_iBase__p_iTriangleMeshIterator swig_types[547]
+#define SWIGTYPE_p_f_p_iBase__p_iVFS swig_types[548]
+#define SWIGTYPE_p_f_p_iBase__p_iView swig_types[549]
+#define SWIGTYPE_p_f_p_iBase__p_iVirtualClock swig_types[550]
+#define SWIGTYPE_p_f_p_iBase__p_iVisibilityCuller swig_types[551]
+#define SWIGTYPE_p_f_p_iBase__p_iVisibilityCullerListener swig_types[552]
+#define SWIGTYPE_p_f_p_iBase__p_iVisibilityObject swig_types[553]
+#define SWIGTYPE_p_f_p_iBase__p_iVisibilityObjectIterator swig_types[554]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[555]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t swig_types[556]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsObject_iObject_t swig_types[557]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t swig_types[558]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t swig_types[559]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t swig_types[560]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t swig_types[561]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[562]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[563]
+#define SWIGTYPE_p_f_p_iBase__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[564]
+#define SWIGTYPE_p_f_p_iMeshWrapper_p_iFrustumView_bool__void swig_types[565]
+#define SWIGTYPE_p_float swig_types[566]
+#define SWIGTYPE_p_iAnimTimeUpdateHandler swig_types[567]
+#define SWIGTYPE_p_iAnimatedImage swig_types[568]
+#define SWIGTYPE_p_iArrayChangeAllTcsCollisionPair_t swig_types[569]
+#define SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[570]
+#define SWIGTYPE_p_iArrayChangeAllTcsSprite2DVertex_t swig_types[571]
+#define SWIGTYPE_p_iArrayChangeAllTcsVector3_t swig_types[572]
+#define SWIGTYPE_p_iArrayChangeElementsTcsCollisionPair_t swig_types[573]
+#define SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[574]
+#define SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[575]
+#define SWIGTYPE_p_iArrayChangeElementsTcsVector3_t swig_types[576]
+#define SWIGTYPE_p_iArrayReadOnlyTcsCollisionPair_t swig_types[577]
+#define SWIGTYPE_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[578]
+#define SWIGTYPE_p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[579]
+#define SWIGTYPE_p_iArrayReadOnlyTcsVector3_t swig_types[580]
+#define SWIGTYPE_p_iArrayReadOnlyTiSceneNode_p_t swig_types[581]
+#define SWIGTYPE_p_iBase swig_types[582]
+#define SWIGTYPE_p_iBaseHalo swig_types[583]
+#define SWIGTYPE_p_iBinaryLoaderPlugin swig_types[584]
+#define SWIGTYPE_p_iBodyGroup swig_types[585]
+#define SWIGTYPE_p_iCacheManager swig_types[586]
+#define SWIGTYPE_p_iCamera swig_types[587]
+#define SWIGTYPE_p_iCameraPosition swig_types[588]
+#define SWIGTYPE_p_iCameraPositionList swig_types[589]
+#define SWIGTYPE_p_iCameraSectorListener swig_types[590]
+#define SWIGTYPE_p_iClipper2D swig_types[591]
+#define SWIGTYPE_p_iCollideSystem swig_types[592]
+#define SWIGTYPE_p_iCollider swig_types[593]
+#define SWIGTYPE_p_iColoredVertices swig_types[594]
+#define SWIGTYPE_p_iCommandLineParser swig_types[595]
+#define SWIGTYPE_p_iComponent swig_types[596]
+#define SWIGTYPE_p_iConfigFile swig_types[597]
+#define SWIGTYPE_p_iConfigIterator swig_types[598]
+#define SWIGTYPE_p_iConfigManager swig_types[599]
+#define SWIGTYPE_p_iConsoleOutput swig_types[600]
+#define SWIGTYPE_p_iConsoleWatcher swig_types[601]
+#define SWIGTYPE_p_iCrossHalo swig_types[602]
+#define SWIGTYPE_p_iDataBuffer swig_types[603]
+#define SWIGTYPE_p_iDebugHelper swig_types[604]
+#define SWIGTYPE_p_iDecal swig_types[605]
+#define SWIGTYPE_p_iDecalBuilder swig_types[606]
+#define SWIGTYPE_p_iDecalManager swig_types[607]
+#define SWIGTYPE_p_iDecalTemplate swig_types[608]
+#define SWIGTYPE_p_iDocument swig_types[609]
+#define SWIGTYPE_p_iDocumentAttribute swig_types[610]
+#define SWIGTYPE_p_iDocumentAttributeIterator swig_types[611]
+#define SWIGTYPE_p_iDocumentNode swig_types[612]
+#define SWIGTYPE_p_iDocumentNodeIterator swig_types[613]
+#define SWIGTYPE_p_iDocumentSystem swig_types[614]
+#define SWIGTYPE_p_iDynamicSystem swig_types[615]
+#define SWIGTYPE_p_iDynamics swig_types[616]
+#define SWIGTYPE_p_iDynamicsColliderCollisionCallback swig_types[617]
+#define SWIGTYPE_p_iDynamicsCollisionCallback swig_types[618]
+#define SWIGTYPE_p_iDynamicsMoveCallback swig_types[619]
+#define SWIGTYPE_p_iDynamicsStepCallback swig_types[620]
+#define SWIGTYPE_p_iDynamicsSystemCollider swig_types[621]
+#define SWIGTYPE_p_iEngine swig_types[622]
+#define SWIGTYPE_p_iEngineFrameCallback swig_types[623]
+#define SWIGTYPE_p_iEngineSectorCallback swig_types[624]
+#define SWIGTYPE_p_iEngineSequenceManager swig_types[625]
+#define SWIGTYPE_p_iEngineSequenceParameters swig_types[626]
+#define SWIGTYPE_p_iEvent swig_types[627]
+#define SWIGTYPE_p_iEventAttributeIterator swig_types[628]
+#define SWIGTYPE_p_iEventCord swig_types[629]
+#define SWIGTYPE_p_iEventHandler swig_types[630]
+#define SWIGTYPE_p_iEventNameRegistry swig_types[631]
+#define SWIGTYPE_p_iEventOutlet swig_types[632]
+#define SWIGTYPE_p_iEventPlug swig_types[633]
+#define SWIGTYPE_p_iEventQueue swig_types[634]
+#define SWIGTYPE_p_iFactory swig_types[635]
+#define SWIGTYPE_p_iFile swig_types[636]
+#define SWIGTYPE_p_iFlareHalo swig_types[637]
+#define SWIGTYPE_p_iFont swig_types[638]
+#define SWIGTYPE_p_iFontDeleteNotify swig_types[639]
+#define SWIGTYPE_p_iFontServer swig_types[640]
+#define SWIGTYPE_p_iFrustumView swig_types[641]
+#define SWIGTYPE_p_iFrustumViewUserdata swig_types[642]
+#define SWIGTYPE_p_iGenMeshAnimationControl swig_types[643]
+#define SWIGTYPE_p_iGenMeshAnimationControl1_4 swig_types[644]
+#define SWIGTYPE_p_iGenMeshAnimationControlFactory swig_types[645]
+#define SWIGTYPE_p_iGenMeshAnimationControlType swig_types[646]
+#define SWIGTYPE_p_iGenMeshSkeletonControlState swig_types[647]
+#define SWIGTYPE_p_iGeneralFactoryState swig_types[648]
+#define SWIGTYPE_p_iGeneralMeshCommonState swig_types[649]
+#define SWIGTYPE_p_iGeneralMeshState swig_types[650]
+#define SWIGTYPE_p_iGeneralMeshSubMesh swig_types[651]
+#define SWIGTYPE_p_iGraphics2D swig_types[652]
+#define SWIGTYPE_p_iGraphics3D swig_types[653]
+#define SWIGTYPE_p_iHalo swig_types[654]
+#define SWIGTYPE_p_iImage swig_types[655]
+#define SWIGTYPE_p_iImageIO swig_types[656]
+#define SWIGTYPE_p_iJoint swig_types[657]
+#define SWIGTYPE_p_iJoystickDriver swig_types[658]
+#define SWIGTYPE_p_iKeyComposer swig_types[659]
+#define SWIGTYPE_p_iKeyboardDriver swig_types[660]
+#define SWIGTYPE_p_iLODControl swig_types[661]
+#define SWIGTYPE_p_iLight swig_types[662]
+#define SWIGTYPE_p_iLightCallback swig_types[663]
+#define SWIGTYPE_p_iLightIterator swig_types[664]
+#define SWIGTYPE_p_iLightList swig_types[665]
+#define SWIGTYPE_p_iLightVisibleCallback swig_types[666]
+#define SWIGTYPE_p_iLightingInfo swig_types[667]
+#define SWIGTYPE_p_iLightingProcessData swig_types[668]
+#define SWIGTYPE_p_iLightingProcessInfo swig_types[669]
+#define SWIGTYPE_p_iLoader swig_types[670]
+#define SWIGTYPE_p_iLoaderContext swig_types[671]
+#define SWIGTYPE_p_iLoaderPlugin swig_types[672]
+#define SWIGTYPE_p_iLoaderStatus swig_types[673]
+#define SWIGTYPE_p_iMapNode swig_types[674]
+#define SWIGTYPE_p_iMaterial swig_types[675]
+#define SWIGTYPE_p_iMaterialEngine swig_types[676]
+#define SWIGTYPE_p_iMaterialList swig_types[677]
+#define SWIGTYPE_p_iMaterialWrapper swig_types[678]
+#define SWIGTYPE_p_iMeshDrawCallback swig_types[679]
+#define SWIGTYPE_p_iMeshFactoryList swig_types[680]
+#define SWIGTYPE_p_iMeshFactoryWrapper swig_types[681]
+#define SWIGTYPE_p_iMeshGenerator swig_types[682]
+#define SWIGTYPE_p_iMeshList swig_types[683]
+#define SWIGTYPE_p_iMeshObject swig_types[684]
+#define SWIGTYPE_p_iMeshObjectDrawCallback swig_types[685]
+#define SWIGTYPE_p_iMeshObjectFactory swig_types[686]
+#define SWIGTYPE_p_iMeshObjectType swig_types[687]
+#define SWIGTYPE_p_iMeshWrapper swig_types[688]
+#define SWIGTYPE_p_iMeshWrapperIterator swig_types[689]
+#define SWIGTYPE_p_iMissingLoaderData swig_types[690]
+#define SWIGTYPE_p_iMouseDriver swig_types[691]
+#define SWIGTYPE_p_iMovable swig_types[692]
+#define SWIGTYPE_p_iMovableListener swig_types[693]
+#define SWIGTYPE_p_iMovieRecorder swig_types[694]
+#define SWIGTYPE_p_iNativeWindow swig_types[695]
+#define SWIGTYPE_p_iNativeWindowManager swig_types[696]
+#define SWIGTYPE_p_iNovaHalo swig_types[697]
+#define SWIGTYPE_p_iODEAMotorJoint swig_types[698]
+#define SWIGTYPE_p_iODEBallJoint swig_types[699]
+#define SWIGTYPE_p_iODEDynamicState swig_types[700]
+#define SWIGTYPE_p_iODEDynamicSystemState swig_types[701]
+#define SWIGTYPE_p_iODEFrameUpdateCallback swig_types[702]
+#define SWIGTYPE_p_iODEGeneralJointState swig_types[703]
+#define SWIGTYPE_p_iODEHinge2Joint swig_types[704]
+#define SWIGTYPE_p_iODEHingeJoint swig_types[705]
+#define SWIGTYPE_p_iODEJointState swig_types[706]
+#define SWIGTYPE_p_iODESliderJoint swig_types[707]
+#define SWIGTYPE_p_iODEUniversalJoint swig_types[708]
+#define SWIGTYPE_p_iObject swig_types[709]
+#define SWIGTYPE_p_iObjectIterator swig_types[710]
+#define SWIGTYPE_p_iObjectModel swig_types[711]
+#define SWIGTYPE_p_iObjectModelListener swig_types[712]
+#define SWIGTYPE_p_iObjectNameChangeListener swig_types[713]
+#define SWIGTYPE_p_iObjectRegistry swig_types[714]
+#define SWIGTYPE_p_iObjectRegistryIterator swig_types[715]
+#define SWIGTYPE_p_iOffscreenCanvasCallback swig_types[716]
+#define SWIGTYPE_p_iParameterESM swig_types[717]
+#define SWIGTYPE_p_iParticleBuiltinEffectorFactory swig_types[718]
+#define SWIGTYPE_p_iParticleBuiltinEffectorForce swig_types[719]
+#define SWIGTYPE_p_iParticleBuiltinEffectorLinColor swig_types[720]
+#define SWIGTYPE_p_iParticleBuiltinEffectorVelocityField swig_types[721]
+#define SWIGTYPE_p_iParticleBuiltinEmitterBase swig_types[722]
+#define SWIGTYPE_p_iParticleBuiltinEmitterBox swig_types[723]
+#define SWIGTYPE_p_iParticleBuiltinEmitterCone swig_types[724]
+#define SWIGTYPE_p_iParticleBuiltinEmitterCylinder swig_types[725]
+#define SWIGTYPE_p_iParticleBuiltinEmitterFactory swig_types[726]
+#define SWIGTYPE_p_iParticleBuiltinEmitterSphere swig_types[727]
+#define SWIGTYPE_p_iParticleEffector swig_types[728]
+#define SWIGTYPE_p_iParticleEmitter swig_types[729]
+#define SWIGTYPE_p_iParticleSystem swig_types[730]
+#define SWIGTYPE_p_iParticleSystemBase swig_types[731]
+#define SWIGTYPE_p_iParticleSystemFactory swig_types[732]
+#define SWIGTYPE_p_iPath swig_types[733]
+#define SWIGTYPE_p_iPen swig_types[734]
+#define SWIGTYPE_p_iPluginIterator swig_types[735]
+#define SWIGTYPE_p_iPluginManager swig_types[736]
+#define SWIGTYPE_p_iPolygonHandle swig_types[737]
+#define SWIGTYPE_p_iPortal swig_types[738]
+#define SWIGTYPE_p_iPortalCallback swig_types[739]
+#define SWIGTYPE_p_iPortalContainer swig_types[740]
+#define SWIGTYPE_p_iProcTexCallback swig_types[741]
+#define SWIGTYPE_p_iProcTexture swig_types[742]
+#define SWIGTYPE_p_iProgressMeter swig_types[743]
+#define SWIGTYPE_p_iRegion swig_types[744]
+#define SWIGTYPE_p_iRegionList swig_types[745]
+#define SWIGTYPE_p_iRenderBuffer swig_types[746]
+#define SWIGTYPE_p_iRenderLoop swig_types[747]
+#define SWIGTYPE_p_iRenderLoopManager swig_types[748]
+#define SWIGTYPE_p_iRenderStep swig_types[749]
+#define SWIGTYPE_p_iRenderStepContainer swig_types[750]
+#define SWIGTYPE_p_iRenderView swig_types[751]
+#define SWIGTYPE_p_iRendererLightmap swig_types[752]
+#define SWIGTYPE_p_iReporter swig_types[753]
+#define SWIGTYPE_p_iReporterIterator swig_types[754]
+#define SWIGTYPE_p_iReporterListener swig_types[755]
+#define SWIGTYPE_p_iRigidBody swig_types[756]
+#define SWIGTYPE_p_iSCF swig_types[757]
+#define SWIGTYPE_p_iSaver swig_types[758]
+#define SWIGTYPE_p_iSceneNode swig_types[759]
+#define SWIGTYPE_p_iSceneNodeArray swig_types[760]
+#define SWIGTYPE_p_iScript swig_types[761]
+#define SWIGTYPE_p_iScriptObject swig_types[762]
+#define SWIGTYPE_p_iScriptValue swig_types[763]
+#define SWIGTYPE_p_iSector swig_types[764]
+#define SWIGTYPE_p_iSectorCallback swig_types[765]
+#define SWIGTYPE_p_iSectorIterator swig_types[766]
+#define SWIGTYPE_p_iSectorList swig_types[767]
+#define SWIGTYPE_p_iSectorMeshCallback swig_types[768]
+#define SWIGTYPE_p_iSequence swig_types[769]
+#define SWIGTYPE_p_iSequenceManager swig_types[770]
+#define SWIGTYPE_p_iSequenceTimedOperation swig_types[771]
+#define SWIGTYPE_p_iSequenceTrigger swig_types[772]
+#define SWIGTYPE_p_iSequenceWrapper swig_types[773]
+#define SWIGTYPE_p_iShader swig_types[774]
+#define SWIGTYPE_p_iShaderCompiler swig_types[775]
+#define SWIGTYPE_p_iShaderManager swig_types[776]
+#define SWIGTYPE_p_iShaderPriorityList swig_types[777]
+#define SWIGTYPE_p_iShaderVarStack swig_types[778]
+#define SWIGTYPE_p_iShaderVariableAccessor swig_types[779]
+#define SWIGTYPE_p_iShaderVariableContext swig_types[780]
+#define SWIGTYPE_p_iShadowBlockList swig_types[781]
+#define SWIGTYPE_p_iShadowCaster swig_types[782]
+#define SWIGTYPE_p_iShadowReceiver swig_types[783]
+#define SWIGTYPE_p_iSharedVariable swig_types[784]
+#define SWIGTYPE_p_iSharedVariableList swig_types[785]
+#define SWIGTYPE_p_iSimpleFormerState swig_types[786]
+#define SWIGTYPE_p_iSkeleton swig_types[787]
+#define SWIGTYPE_p_iSkeletonAnimation swig_types[788]
+#define SWIGTYPE_p_iSkeletonAnimationCallback swig_types[789]
+#define SWIGTYPE_p_iSkeletonAnimationInstance swig_types[790]
+#define SWIGTYPE_p_iSkeletonAnimationKeyFrame swig_types[791]
+#define SWIGTYPE_p_iSkeletonBone swig_types[792]
+#define SWIGTYPE_p_iSkeletonBoneFactory swig_types[793]
+#define SWIGTYPE_p_iSkeletonBoneRagdollInfo swig_types[794]
+#define SWIGTYPE_p_iSkeletonBoneUpdateCallback swig_types[795]
+#define SWIGTYPE_p_iSkeletonFactory swig_types[796]
+#define SWIGTYPE_p_iSkeletonGraveyard swig_types[797]
+#define SWIGTYPE_p_iSkeletonSocket swig_types[798]
+#define SWIGTYPE_p_iSkeletonSocketFactory swig_types[799]
+#define SWIGTYPE_p_iSkeletonUpdateCallback swig_types[800]
+#define SWIGTYPE_p_iSndSysData swig_types[801]
+#define SWIGTYPE_p_iSndSysListener swig_types[802]
+#define SWIGTYPE_p_iSndSysListenerDoppler swig_types[803]
+#define SWIGTYPE_p_iSndSysLoader swig_types[804]
+#define SWIGTYPE_p_iSndSysManager swig_types[805]
+#define SWIGTYPE_p_iSndSysRenderer swig_types[806]
+#define SWIGTYPE_p_iSndSysRendererCallback swig_types[807]
+#define SWIGTYPE_p_iSndSysRendererOpenAL swig_types[808]
+#define SWIGTYPE_p_iSndSysRendererSoftware swig_types[809]
+#define SWIGTYPE_p_iSndSysSoftwareDriver swig_types[810]
+#define SWIGTYPE_p_iSndSysSoftwareFilter3D swig_types[811]
+#define SWIGTYPE_p_iSndSysSoftwareFilter3DProperties swig_types[812]
+#define SWIGTYPE_p_iSndSysSoftwareOutputFilter swig_types[813]
+#define SWIGTYPE_p_iSndSysSource swig_types[814]
+#define SWIGTYPE_p_iSndSysSource3D swig_types[815]
+#define SWIGTYPE_p_iSndSysSource3DDirectional swig_types[816]
+#define SWIGTYPE_p_iSndSysSource3DDirectionalSimple swig_types[817]
+#define SWIGTYPE_p_iSndSysSource3DDoppler swig_types[818]
+#define SWIGTYPE_p_iSndSysSourceOpenAL swig_types[819]
+#define SWIGTYPE_p_iSndSysSourceSoftware swig_types[820]
+#define SWIGTYPE_p_iSndSysSourceSoftware3D swig_types[821]
+#define SWIGTYPE_p_iSndSysStream swig_types[822]
+#define SWIGTYPE_p_iSndSysStreamCallback swig_types[823]
+#define SWIGTYPE_p_iSndSysWrapper swig_types[824]
+#define SWIGTYPE_p_iSprite2DFactoryState swig_types[825]
+#define SWIGTYPE_p_iSprite2DState swig_types[826]
+#define SWIGTYPE_p_iSprite2DUVAnimation swig_types[827]
+#define SWIGTYPE_p_iSprite2DUVAnimationFrame swig_types[828]
+#define SWIGTYPE_p_iSprite3DFactoryState swig_types[829]
+#define SWIGTYPE_p_iSprite3DState swig_types[830]
+#define SWIGTYPE_p_iSpriteAction swig_types[831]
+#define SWIGTYPE_p_iSpriteCal3DFactoryState swig_types[832]
+#define SWIGTYPE_p_iSpriteCal3DSocket swig_types[833]
+#define SWIGTYPE_p_iSpriteCal3DState swig_types[834]
+#define SWIGTYPE_p_iSpriteFrame swig_types[835]
+#define SWIGTYPE_p_iSpriteSocket swig_types[836]
+#define SWIGTYPE_p_iStandardReporterListener swig_types[837]
+#define SWIGTYPE_p_iStreamSource swig_types[838]
+#define SWIGTYPE_p_iString swig_types[839]
+#define SWIGTYPE_p_iStringArray swig_types[840]
+#define SWIGTYPE_p_iStringSet swig_types[841]
+#define SWIGTYPE_p_iSuperLightmap swig_types[842]
+#define SWIGTYPE_p_iTerraFormer swig_types[843]
+#define SWIGTYPE_p_iTerraSampler swig_types[844]
+#define SWIGTYPE_p_iTerrainCell swig_types[845]
+#define SWIGTYPE_p_iTerrainCellCollisionProperties swig_types[846]
+#define SWIGTYPE_p_iTerrainCellFeederProperties swig_types[847]
+#define SWIGTYPE_p_iTerrainCellHeightDataCallback swig_types[848]
+#define SWIGTYPE_p_iTerrainCellLoadCallback swig_types[849]
+#define SWIGTYPE_p_iTerrainCellRenderProperties swig_types[850]
+#define SWIGTYPE_p_iTerrainCollider swig_types[851]
+#define SWIGTYPE_p_iTerrainCollisionPairArray swig_types[852]
+#define SWIGTYPE_p_iTerrainDataFeeder swig_types[853]
+#define SWIGTYPE_p_iTerrainFactory swig_types[854]
+#define SWIGTYPE_p_iTerrainFactoryCell swig_types[855]
+#define SWIGTYPE_p_iTerrainFactoryState swig_types[856]
+#define SWIGTYPE_p_iTerrainObjectState swig_types[857]
+#define SWIGTYPE_p_iTerrainRenderer swig_types[858]
+#define SWIGTYPE_p_iTerrainSystem swig_types[859]
+#define SWIGTYPE_p_iTerrainVector3Array swig_types[860]
+#define SWIGTYPE_p_iTextureCallback swig_types[861]
+#define SWIGTYPE_p_iTextureFactory swig_types[862]
+#define SWIGTYPE_p_iTextureHandle swig_types[863]
+#define SWIGTYPE_p_iTextureList swig_types[864]
+#define SWIGTYPE_p_iTextureManager swig_types[865]
+#define SWIGTYPE_p_iTextureWrapper swig_types[866]
+#define SWIGTYPE_p_iThingEnvironment swig_types[867]
+#define SWIGTYPE_p_iThingFactoryState swig_types[868]
+#define SWIGTYPE_p_iThingState swig_types[869]
+#define SWIGTYPE_p_iTriangleMesh swig_types[870]
+#define SWIGTYPE_p_iTriangleMeshIterator swig_types[871]
+#define SWIGTYPE_p_iVFS swig_types[872]
+#define SWIGTYPE_p_iVerbosityManager swig_types[873]
+#define SWIGTYPE_p_iView swig_types[874]
+#define SWIGTYPE_p_iVirtualClock swig_types[875]
+#define SWIGTYPE_p_iVisibilityCuller swig_types[876]
+#define SWIGTYPE_p_iVisibilityCullerListener swig_types[877]
+#define SWIGTYPE_p_iVisibilityObject swig_types[878]
+#define SWIGTYPE_p_iVisibilityObjectIterator swig_types[879]
+#define SWIGTYPE_p_int swig_types[880]
+#define SWIGTYPE_p_int16_t swig_types[881]
+#define SWIGTYPE_p_int64_t swig_types[882]
+#define SWIGTYPE_p_int8_t swig_types[883]
+#define SWIGTYPE_p_intptr_t swig_types[884]
+#define SWIGTYPE_p_long_long swig_types[885]
+#define SWIGTYPE_p_p_CS__Graphics__RenderMesh swig_types[886]
+#define SWIGTYPE_p_p_char swig_types[887]
+#define SWIGTYPE_p_p_csColliderWrapper swig_types[888]
+#define SWIGTYPE_p_p_csConfigFile swig_types[889]
+#define SWIGTYPE_p_p_csImageBase swig_types[890]
+#define SWIGTYPE_p_p_csImageIOFileFormatDescription swig_types[891]
+#define SWIGTYPE_p_p_csImageMemory swig_types[892]
+#define SWIGTYPE_p_p_csObject swig_types[893]
+#define SWIGTYPE_p_p_csOrthoTransform swig_types[894]
+#define SWIGTYPE_p_p_csPath swig_types[895]
+#define SWIGTYPE_p_p_csPlane3 swig_types[896]
+#define SWIGTYPE_p_p_csProcAnimated swig_types[897]
+#define SWIGTYPE_p_p_csProcTexture swig_types[898]
+#define SWIGTYPE_p_p_csReversibleTransform swig_types[899]
+#define SWIGTYPE_p_p_csShaderVariable swig_types[900]
+#define SWIGTYPE_p_p_csTriangleMesh swig_types[901]
+#define SWIGTYPE_p_p_csTriangleMeshBox swig_types[902]
+#define SWIGTYPE_p_p_csTriangleMeshPointer swig_types[903]
+#define SWIGTYPE_p_p_csTriangleMinMax swig_types[904]
+#define SWIGTYPE_p_p_csVector3 swig_types[905]
+#define SWIGTYPE_p_p_iAnimTimeUpdateHandler swig_types[906]
+#define SWIGTYPE_p_p_iAnimatedImage swig_types[907]
+#define SWIGTYPE_p_p_iArrayChangeAllTcsCollisionPair_t swig_types[908]
+#define SWIGTYPE_p_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[909]
+#define SWIGTYPE_p_p_iArrayChangeAllTcsSprite2DVertex_t swig_types[910]
+#define SWIGTYPE_p_p_iArrayChangeAllTcsVector3_t swig_types[911]
+#define SWIGTYPE_p_p_iArrayChangeElementsTcsCollisionPair_t swig_types[912]
+#define SWIGTYPE_p_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[913]
+#define SWIGTYPE_p_p_iArrayChangeElementsTcsSprite2DVertex_t swig_types[914]
+#define SWIGTYPE_p_p_iArrayChangeElementsTcsVector3_t swig_types[915]
+#define SWIGTYPE_p_p_iArrayReadOnlyTcsCollisionPair_t swig_types[916]
+#define SWIGTYPE_p_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[917]
+#define SWIGTYPE_p_p_iArrayReadOnlyTcsSprite2DVertex_t swig_types[918]
+#define SWIGTYPE_p_p_iArrayReadOnlyTcsVector3_t swig_types[919]
+#define SWIGTYPE_p_p_iArrayReadOnlyTiSceneNode_p_t swig_types[920]
+#define SWIGTYPE_p_p_iBase swig_types[921]
+#define SWIGTYPE_p_p_iBinaryLoaderPlugin swig_types[922]
+#define SWIGTYPE_p_p_iBodyGroup swig_types[923]
+#define SWIGTYPE_p_p_iCacheManager swig_types[924]
+#define SWIGTYPE_p_p_iCamera swig_types[925]
+#define SWIGTYPE_p_p_iCameraPosition swig_types[926]
+#define SWIGTYPE_p_p_iCameraPositionList swig_types[927]
+#define SWIGTYPE_p_p_iCameraSectorListener swig_types[928]
+#define SWIGTYPE_p_p_iClipper2D swig_types[929]
+#define SWIGTYPE_p_p_iCollideSystem swig_types[930]
+#define SWIGTYPE_p_p_iCollider swig_types[931]
+#define SWIGTYPE_p_p_iColoredVertices swig_types[932]
+#define SWIGTYPE_p_p_iCommandLineParser swig_types[933]
+#define SWIGTYPE_p_p_iComponent swig_types[934]
+#define SWIGTYPE_p_p_iConfigFile swig_types[935]
+#define SWIGTYPE_p_p_iConfigIterator swig_types[936]
+#define SWIGTYPE_p_p_iConfigManager swig_types[937]
+#define SWIGTYPE_p_p_iConsoleOutput swig_types[938]
+#define SWIGTYPE_p_p_iConsoleWatcher swig_types[939]
+#define SWIGTYPE_p_p_iDataBuffer swig_types[940]
+#define SWIGTYPE_p_p_iDebugHelper swig_types[941]
+#define SWIGTYPE_p_p_iDecalManager swig_types[942]
+#define SWIGTYPE_p_p_iDecalTemplate swig_types[943]
+#define SWIGTYPE_p_p_iDocument swig_types[944]
+#define SWIGTYPE_p_p_iDocumentAttribute swig_types[945]
+#define SWIGTYPE_p_p_iDocumentAttributeIterator swig_types[946]
+#define SWIGTYPE_p_p_iDocumentNode swig_types[947]
+#define SWIGTYPE_p_p_iDocumentNodeIterator swig_types[948]
+#define SWIGTYPE_p_p_iDocumentSystem swig_types[949]
+#define SWIGTYPE_p_p_iDynamicSystem swig_types[950]
+#define SWIGTYPE_p_p_iDynamics swig_types[951]
+#define SWIGTYPE_p_p_iDynamicsColliderCollisionCallback swig_types[952]
+#define SWIGTYPE_p_p_iDynamicsCollisionCallback swig_types[953]
+#define SWIGTYPE_p_p_iDynamicsMoveCallback swig_types[954]
+#define SWIGTYPE_p_p_iDynamicsStepCallback swig_types[955]
+#define SWIGTYPE_p_p_iDynamicsSystemCollider swig_types[956]
+#define SWIGTYPE_p_p_iEngine swig_types[957]
+#define SWIGTYPE_p_p_iEngineFrameCallback swig_types[958]
+#define SWIGTYPE_p_p_iEngineSectorCallback swig_types[959]
+#define SWIGTYPE_p_p_iEngineSequenceManager swig_types[960]
+#define SWIGTYPE_p_p_iEngineSequenceParameters swig_types[961]
+#define SWIGTYPE_p_p_iEvent swig_types[962]
+#define SWIGTYPE_p_p_iEventAttributeIterator swig_types[963]
+#define SWIGTYPE_p_p_iEventCord swig_types[964]
+#define SWIGTYPE_p_p_iEventHandler swig_types[965]
+#define SWIGTYPE_p_p_iEventNameRegistry swig_types[966]
+#define SWIGTYPE_p_p_iEventOutlet swig_types[967]
+#define SWIGTYPE_p_p_iEventPlug swig_types[968]
+#define SWIGTYPE_p_p_iEventQueue swig_types[969]
+#define SWIGTYPE_p_p_iFactory swig_types[970]
+#define SWIGTYPE_p_p_iFile swig_types[971]
+#define SWIGTYPE_p_p_iFont swig_types[972]
+#define SWIGTYPE_p_p_iFontDeleteNotify swig_types[973]
+#define SWIGTYPE_p_p_iFontServer swig_types[974]
+#define SWIGTYPE_p_p_iFrustumView swig_types[975]
+#define SWIGTYPE_p_p_iFrustumViewUserdata swig_types[976]
+#define SWIGTYPE_p_p_iGenMeshAnimationControl swig_types[977]
+#define SWIGTYPE_p_p_iGenMeshAnimationControl1_4 swig_types[978]
+#define SWIGTYPE_p_p_iGenMeshAnimationControlFactory swig_types[979]
+#define SWIGTYPE_p_p_iGenMeshAnimationControlType swig_types[980]
+#define SWIGTYPE_p_p_iGenMeshSkeletonControlState swig_types[981]
+#define SWIGTYPE_p_p_iGeneralFactoryState swig_types[982]
+#define SWIGTYPE_p_p_iGeneralMeshCommonState swig_types[983]
+#define SWIGTYPE_p_p_iGeneralMeshState swig_types[984]
+#define SWIGTYPE_p_p_iGeneralMeshSubMesh swig_types[985]
+#define SWIGTYPE_p_p_iGraphics2D swig_types[986]
+#define SWIGTYPE_p_p_iGraphics3D swig_types[987]
+#define SWIGTYPE_p_p_iHalo swig_types[988]
+#define SWIGTYPE_p_p_iImage swig_types[989]
+#define SWIGTYPE_p_p_iImageIO swig_types[990]
+#define SWIGTYPE_p_p_iJoint swig_types[991]
+#define SWIGTYPE_p_p_iJoystickDriver swig_types[992]
+#define SWIGTYPE_p_p_iKeyComposer swig_types[993]
+#define SWIGTYPE_p_p_iKeyboardDriver swig_types[994]
+#define SWIGTYPE_p_p_iLight swig_types[995]
+#define SWIGTYPE_p_p_iLightCallback swig_types[996]
+#define SWIGTYPE_p_p_iLightIterator swig_types[997]
+#define SWIGTYPE_p_p_iLightList swig_types[998]
+#define SWIGTYPE_p_p_iLightVisibleCallback swig_types[999]
+#define SWIGTYPE_p_p_iLightingProcessData swig_types[1000]
+#define SWIGTYPE_p_p_iLightingProcessInfo swig_types[1001]
+#define SWIGTYPE_p_p_iLoader swig_types[1002]
+#define SWIGTYPE_p_p_iLoaderPlugin swig_types[1003]
+#define SWIGTYPE_p_p_iLoaderStatus swig_types[1004]
+#define SWIGTYPE_p_p_iMapNode swig_types[1005]
+#define SWIGTYPE_p_p_iMaterial swig_types[1006]
+#define SWIGTYPE_p_p_iMaterialEngine swig_types[1007]
+#define SWIGTYPE_p_p_iMaterialList swig_types[1008]
+#define SWIGTYPE_p_p_iMaterialWrapper swig_types[1009]
+#define SWIGTYPE_p_p_iMeshDrawCallback swig_types[1010]
+#define SWIGTYPE_p_p_iMeshFactoryList swig_types[1011]
+#define SWIGTYPE_p_p_iMeshFactoryWrapper swig_types[1012]
+#define SWIGTYPE_p_p_iMeshList swig_types[1013]
+#define SWIGTYPE_p_p_iMeshObject swig_types[1014]
+#define SWIGTYPE_p_p_iMeshObjectDrawCallback swig_types[1015]
+#define SWIGTYPE_p_p_iMeshObjectFactory swig_types[1016]
+#define SWIGTYPE_p_p_iMeshObjectType swig_types[1017]
+#define SWIGTYPE_p_p_iMeshWrapper swig_types[1018]
+#define SWIGTYPE_p_p_iMeshWrapperIterator swig_types[1019]
+#define SWIGTYPE_p_p_iMissingLoaderData swig_types[1020]
+#define SWIGTYPE_p_p_iMouseDriver swig_types[1021]
+#define SWIGTYPE_p_p_iMovable swig_types[1022]
+#define SWIGTYPE_p_p_iMovableListener swig_types[1023]
+#define SWIGTYPE_p_p_iMovieRecorder swig_types[1024]
+#define SWIGTYPE_p_p_iNativeWindow swig_types[1025]
+#define SWIGTYPE_p_p_iNativeWindowManager swig_types[1026]
+#define SWIGTYPE_p_p_iODEAMotorJoint swig_types[1027]
+#define SWIGTYPE_p_p_iODEBallJoint swig_types[1028]
+#define SWIGTYPE_p_p_iODEDynamicState swig_types[1029]
+#define SWIGTYPE_p_p_iODEDynamicSystemState swig_types[1030]
+#define SWIGTYPE_p_p_iODEFrameUpdateCallback swig_types[1031]
+#define SWIGTYPE_p_p_iODEGeneralJointState swig_types[1032]
+#define SWIGTYPE_p_p_iODEHinge2Joint swig_types[1033]
+#define SWIGTYPE_p_p_iODEHingeJoint swig_types[1034]
+#define SWIGTYPE_p_p_iODEJointState swig_types[1035]
+#define SWIGTYPE_p_p_iODESliderJoint swig_types[1036]
+#define SWIGTYPE_p_p_iODEUniversalJoint swig_types[1037]
+#define SWIGTYPE_p_p_iObject swig_types[1038]
+#define SWIGTYPE_p_p_iObjectIterator swig_types[1039]
+#define SWIGTYPE_p_p_iObjectModel swig_types[1040]
+#define SWIGTYPE_p_p_iObjectModelListener swig_types[1041]
+#define SWIGTYPE_p_p_iObjectNameChangeListener swig_types[1042]
+#define SWIGTYPE_p_p_iObjectRegistry swig_types[1043]
+#define SWIGTYPE_p_p_iObjectRegistryIterator swig_types[1044]
+#define SWIGTYPE_p_p_iOffscreenCanvasCallback swig_types[1045]
+#define SWIGTYPE_p_p_iParameterESM swig_types[1046]
+#define SWIGTYPE_p_p_iParticleBuiltinEffectorFactory swig_types[1047]
+#define SWIGTYPE_p_p_iParticleBuiltinEffectorForce swig_types[1048]
+#define SWIGTYPE_p_p_iParticleBuiltinEffectorLinColor swig_types[1049]
+#define SWIGTYPE_p_p_iParticleBuiltinEffectorVelocityField swig_types[1050]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterBase swig_types[1051]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterBox swig_types[1052]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterCone swig_types[1053]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterCylinder swig_types[1054]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterFactory swig_types[1055]
+#define SWIGTYPE_p_p_iParticleBuiltinEmitterSphere swig_types[1056]
+#define SWIGTYPE_p_p_iParticleEffector swig_types[1057]
+#define SWIGTYPE_p_p_iParticleEmitter swig_types[1058]
+#define SWIGTYPE_p_p_iParticleSystem swig_types[1059]
+#define SWIGTYPE_p_p_iParticleSystemBase swig_types[1060]
+#define SWIGTYPE_p_p_iParticleSystemFactory swig_types[1061]
+#define SWIGTYPE_p_p_iPath swig_types[1062]
+#define SWIGTYPE_p_p_iPluginIterator swig_types[1063]
+#define SWIGTYPE_p_p_iPluginManager swig_types[1064]
+#define SWIGTYPE_p_p_iPolygonHandle swig_types[1065]
+#define SWIGTYPE_p_p_iPortal swig_types[1066]
+#define SWIGTYPE_p_p_iPortalCallback swig_types[1067]
+#define SWIGTYPE_p_p_iPortalContainer swig_types[1068]
+#define SWIGTYPE_p_p_iProcTexCallback swig_types[1069]
+#define SWIGTYPE_p_p_iProcTexture swig_types[1070]
+#define SWIGTYPE_p_p_iRegion swig_types[1071]
+#define SWIGTYPE_p_p_iRegionList swig_types[1072]
+#define SWIGTYPE_p_p_iRenderBuffer swig_types[1073]
+#define SWIGTYPE_p_p_iRenderLoop swig_types[1074]
+#define SWIGTYPE_p_p_iRenderLoopManager swig_types[1075]
+#define SWIGTYPE_p_p_iRenderStepContainer swig_types[1076]
+#define SWIGTYPE_p_p_iRendererLightmap swig_types[1077]
+#define SWIGTYPE_p_p_iReporter swig_types[1078]
+#define SWIGTYPE_p_p_iReporterIterator swig_types[1079]
+#define SWIGTYPE_p_p_iReporterListener swig_types[1080]
+#define SWIGTYPE_p_p_iRigidBody swig_types[1081]
+#define SWIGTYPE_p_p_iSCF swig_types[1082]
+#define SWIGTYPE_p_p_iSaver swig_types[1083]
+#define SWIGTYPE_p_p_iSceneNode swig_types[1084]
+#define SWIGTYPE_p_p_iSceneNodeArray swig_types[1085]
+#define SWIGTYPE_p_p_iScript swig_types[1086]
+#define SWIGTYPE_p_p_iScriptObject swig_types[1087]
+#define SWIGTYPE_p_p_iScriptValue swig_types[1088]
+#define SWIGTYPE_p_p_iSector swig_types[1089]
+#define SWIGTYPE_p_p_iSectorCallback swig_types[1090]
+#define SWIGTYPE_p_p_iSectorIterator swig_types[1091]
+#define SWIGTYPE_p_p_iSectorList swig_types[1092]
+#define SWIGTYPE_p_p_iSectorMeshCallback swig_types[1093]
+#define SWIGTYPE_p_p_iSequenceTimedOperation swig_types[1094]
+#define SWIGTYPE_p_p_iSequenceTrigger swig_types[1095]
+#define SWIGTYPE_p_p_iSequenceWrapper swig_types[1096]
+#define SWIGTYPE_p_p_iShader swig_types[1097]
+#define SWIGTYPE_p_p_iShaderCompiler swig_types[1098]
+#define SWIGTYPE_p_p_iShaderManager swig_types[1099]
+#define SWIGTYPE_p_p_iShaderPriorityList swig_types[1100]
+#define SWIGTYPE_p_p_iShaderVarStack swig_types[1101]
+#define SWIGTYPE_p_p_iShaderVariableAccessor swig_types[1102]
+#define SWIGTYPE_p_p_iShaderVariableContext swig_types[1103]
+#define SWIGTYPE_p_p_iSimpleFormerState swig_types[1104]
+#define SWIGTYPE_p_p_iSkeleton swig_types[1105]
+#define SWIGTYPE_p_p_iSkeletonAnimation swig_types[1106]
+#define SWIGTYPE_p_p_iSkeletonAnimationCallback swig_types[1107]
+#define SWIGTYPE_p_p_iSkeletonAnimationInstance swig_types[1108]
+#define SWIGTYPE_p_p_iSkeletonAnimationKeyFrame swig_types[1109]
+#define SWIGTYPE_p_p_iSkeletonBone swig_types[1110]
+#define SWIGTYPE_p_p_iSkeletonBoneFactory swig_types[1111]
+#define SWIGTYPE_p_p_iSkeletonBoneRagdollInfo swig_types[1112]
+#define SWIGTYPE_p_p_iSkeletonBoneUpdateCallback swig_types[1113]
+#define SWIGTYPE_p_p_iSkeletonFactory swig_types[1114]
+#define SWIGTYPE_p_p_iSkeletonGraveyard swig_types[1115]
+#define SWIGTYPE_p_p_iSkeletonSocket swig_types[1116]
+#define SWIGTYPE_p_p_iSkeletonSocketFactory swig_types[1117]
+#define SWIGTYPE_p_p_iSkeletonUpdateCallback swig_types[1118]
+#define SWIGTYPE_p_p_iSndSysData swig_types[1119]
+#define SWIGTYPE_p_p_iSndSysListener swig_types[1120]
+#define SWIGTYPE_p_p_iSndSysListenerDoppler swig_types[1121]
+#define SWIGTYPE_p_p_iSndSysLoader swig_types[1122]
+#define SWIGTYPE_p_p_iSndSysManager swig_types[1123]
+#define SWIGTYPE_p_p_iSndSysRenderer swig_types[1124]
+#define SWIGTYPE_p_p_iSndSysRendererCallback swig_types[1125]
+#define SWIGTYPE_p_p_iSndSysRendererOpenAL swig_types[1126]
+#define SWIGTYPE_p_p_iSndSysRendererSoftware swig_types[1127]
+#define SWIGTYPE_p_p_iSndSysSoftwareDriver swig_types[1128]
+#define SWIGTYPE_p_p_iSndSysSoftwareFilter3D swig_types[1129]
+#define SWIGTYPE_p_p_iSndSysSoftwareOutputFilter swig_types[1130]
+#define SWIGTYPE_p_p_iSndSysSource swig_types[1131]
+#define SWIGTYPE_p_p_iSndSysSource3D swig_types[1132]
+#define SWIGTYPE_p_p_iSndSysSource3DDirectional swig_types[1133]
+#define SWIGTYPE_p_p_iSndSysSource3DDirectionalSimple swig_types[1134]
+#define SWIGTYPE_p_p_iSndSysSource3DDoppler swig_types[1135]
+#define SWIGTYPE_p_p_iSndSysSourceOpenAL swig_types[1136]
+#define SWIGTYPE_p_p_iSndSysSourceSoftware swig_types[1137]
+#define SWIGTYPE_p_p_iSndSysSourceSoftware3D swig_types[1138]
+#define SWIGTYPE_p_p_iSndSysStream swig_types[1139]
+#define SWIGTYPE_p_p_iSndSysStreamCallback swig_types[1140]
+#define SWIGTYPE_p_p_iSndSysWrapper swig_types[1141]
+#define SWIGTYPE_p_p_iSprite2DFactoryState swig_types[1142]
+#define SWIGTYPE_p_p_iSprite2DState swig_types[1143]
+#define SWIGTYPE_p_p_iSprite2DUVAnimation swig_types[1144]
+#define SWIGTYPE_p_p_iSprite2DUVAnimationFrame swig_types[1145]
+#define SWIGTYPE_p_p_iSprite3DFactoryState swig_types[1146]
+#define SWIGTYPE_p_p_iSprite3DState swig_types[1147]
+#define SWIGTYPE_p_p_iSpriteAction swig_types[1148]
+#define SWIGTYPE_p_p_iSpriteCal3DFactoryState swig_types[1149]
+#define SWIGTYPE_p_p_iSpriteCal3DSocket swig_types[1150]
+#define SWIGTYPE_p_p_iSpriteCal3DState swig_types[1151]
+#define SWIGTYPE_p_p_iSpriteFrame swig_types[1152]
+#define SWIGTYPE_p_p_iSpriteSocket swig_types[1153]
+#define SWIGTYPE_p_p_iStandardReporterListener swig_types[1154]
+#define SWIGTYPE_p_p_iString swig_types[1155]
+#define SWIGTYPE_p_p_iStringArray swig_types[1156]
+#define SWIGTYPE_p_p_iStringSet swig_types[1157]
+#define SWIGTYPE_p_p_iSuperLightmap swig_types[1158]
+#define SWIGTYPE_p_p_iTerraFormer swig_types[1159]
+#define SWIGTYPE_p_p_iTerraSampler swig_types[1160]
+#define SWIGTYPE_p_p_iTerrainCell swig_types[1161]
+#define SWIGTYPE_p_p_iTerrainCellCollisionProperties swig_types[1162]
+#define SWIGTYPE_p_p_iTerrainCellFeederProperties swig_types[1163]
+#define SWIGTYPE_p_p_iTerrainCellHeightDataCallback swig_types[1164]
+#define SWIGTYPE_p_p_iTerrainCellLoadCallback swig_types[1165]
+#define SWIGTYPE_p_p_iTerrainCellRenderProperties swig_types[1166]
+#define SWIGTYPE_p_p_iTerrainCollider swig_types[1167]
+#define SWIGTYPE_p_p_iTerrainCollisionPairArray swig_types[1168]
+#define SWIGTYPE_p_p_iTerrainDataFeeder swig_types[1169]
+#define SWIGTYPE_p_p_iTerrainFactory swig_types[1170]
+#define SWIGTYPE_p_p_iTerrainFactoryCell swig_types[1171]
+#define SWIGTYPE_p_p_iTerrainFactoryState swig_types[1172]
+#define SWIGTYPE_p_p_iTerrainObjectState swig_types[1173]
+#define SWIGTYPE_p_p_iTerrainRenderer swig_types[1174]
+#define SWIGTYPE_p_p_iTerrainSystem swig_types[1175]
+#define SWIGTYPE_p_p_iTerrainVector3Array swig_types[1176]
+#define SWIGTYPE_p_p_iTextureCallback swig_types[1177]
+#define SWIGTYPE_p_p_iTextureHandle swig_types[1178]
+#define SWIGTYPE_p_p_iTextureList swig_types[1179]
+#define SWIGTYPE_p_p_iTextureManager swig_types[1180]
+#define SWIGTYPE_p_p_iTextureWrapper swig_types[1181]
+#define SWIGTYPE_p_p_iThingEnvironment swig_types[1182]
+#define SWIGTYPE_p_p_iThingFactoryState swig_types[1183]
+#define SWIGTYPE_p_p_iThingState swig_types[1184]
+#define SWIGTYPE_p_p_iTriangleMesh swig_types[1185]
+#define SWIGTYPE_p_p_iTriangleMeshIterator swig_types[1186]
+#define SWIGTYPE_p_p_iVFS swig_types[1187]
+#define SWIGTYPE_p_p_iView swig_types[1188]
+#define SWIGTYPE_p_p_iVirtualClock swig_types[1189]
+#define SWIGTYPE_p_p_iVisibilityCuller swig_types[1190]
+#define SWIGTYPE_p_p_iVisibilityCullerListener swig_types[1191]
+#define SWIGTYPE_p_p_iVisibilityObject swig_types[1192]
+#define SWIGTYPE_p_p_iVisibilityObjectIterator swig_types[1193]
+#define SWIGTYPE_p_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1194]
+#define SWIGTYPE_p_p_scfImplementation1TcsImageBase_iImage_t swig_types[1195]
+#define SWIGTYPE_p_p_scfImplementation1TcsObject_iObject_t swig_types[1196]
+#define SWIGTYPE_p_p_scfImplementation1TcsPath_iPath_t swig_types[1197]
+#define SWIGTYPE_p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t swig_types[1198]
+#define SWIGTYPE_p_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t swig_types[1199]
+#define SWIGTYPE_p_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t swig_types[1200]
+#define SWIGTYPE_p_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1201]
+#define SWIGTYPE_p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1202]
+#define SWIGTYPE_p_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1203]
+#define SWIGTYPE_p_p_void swig_types[1204]
+#define SWIGTYPE_p_scfFakeInterfaceTcsColliderWrapper_t swig_types[1205]
+#define SWIGTYPE_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1206]
+#define SWIGTYPE_p_scfImplementation1TcsImageBase_iImage_t swig_types[1207]
+#define SWIGTYPE_p_scfImplementation1TcsObject_iObject_t swig_types[1208]
+#define SWIGTYPE_p_scfImplementation1TcsPath_iPath_t swig_types[1209]
+#define SWIGTYPE_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t swig_types[1210]
+#define SWIGTYPE_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t swig_types[1211]
+#define SWIGTYPE_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t swig_types[1212]
+#define SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1213]
+#define SWIGTYPE_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1214]
+#define SWIGTYPE_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1215]
+#define SWIGTYPE_p_scfInterfaceMetadata swig_types[1216]
+#define SWIGTYPE_p_scfInterfaceMetadataList swig_types[1217]
+#define SWIGTYPE_p_scfString swig_types[1218]
+#define SWIGTYPE_p_size_t swig_types[1219]
+#define SWIGTYPE_p_uint16_t swig_types[1220]
+#define SWIGTYPE_p_uint32_t swig_types[1221]
+#define SWIGTYPE_p_uint64_t swig_types[1222]
+#define SWIGTYPE_p_uint8_t swig_types[1223]
+#define SWIGTYPE_p_unsigned_char swig_types[1224]
+#define SWIGTYPE_p_unsigned_int swig_types[1225]
+#define SWIGTYPE_p_unsigned_long swig_types[1226]
+#define SWIGTYPE_p_unsigned_long_long swig_types[1227]
+#define SWIGTYPE_p_utf32_char swig_types[1228]
+#define SWIGTYPE_p_void swig_types[1229]
+#define SWIGTYPE_p_wchar_t swig_types[1230]
+static swig_type_info *swig_types[1232];
+static swig_module_info swig_module = {swig_types, 1231, 0, 0, 0, 0};
 #define SWIG_TypeQuery(name) SWIG_TypeQueryModule(&swig_module, &swig_module, name)
 #define SWIG_MangledTypeQuery(name) SWIG_MangledTypeQueryModule(&swig_module, &swig_module, name)
 
@@ -34568,6 +34592,440 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_0) {
     uint arg8 ;
     bool arg9 ;
     uint32 arg10 ;
+    csKeyModifiers *arg11 = 0 ;
+    csEvent *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned long val3 ;
+    int ecode3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    int val6 ;
+    int ecode6 = 0 ;
+    unsigned long val7 ;
+    int ecode7 = 0 ;
+    unsigned int val8 ;
+    int ecode8 = 0 ;
+    bool val9 ;
+    int ecode9 = 0 ;
+    unsigned long val10 ;
+    int ecode10 = 0 ;
+    void *argp11 ;
+    int res11 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 11) || (items > 11)) {
+      SWIG_croak("Usage: csMouseEventHelper_NewEvent(reg,csTicks,name,etype,x,y,AxesChanged,button,buttonstate,buttonMask,modifiers);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMouseEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    arg1 = reinterpret_cast< csRef<iEventNameRegistry > * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csMouseEventHelper_NewEvent" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csMouseEventHelper_NewEvent" "', argument " "3"" of type '" "csEventID""'");
+    } 
+    arg3 = static_cast< csEventID >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "csMouseEventType""'");
+    } 
+    arg4 = static_cast< csMouseEventType >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csMouseEventHelper_NewEvent" "', argument " "5"" of type '" "int""'");
+    } 
+    arg5 = static_cast< int >(val5);
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csMouseEventHelper_NewEvent" "', argument " "6"" of type '" "int""'");
+    } 
+    arg6 = static_cast< int >(val6);
+    ecode7 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
+    if (!SWIG_IsOK(ecode7)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint32""'");
+    } 
+    arg7 = static_cast< uint32 >(val7);
+    ecode8 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint""'");
+    } 
+    arg8 = static_cast< uint >(val8);
+    ecode9 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    if (!SWIG_IsOK(ecode9)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "bool""'");
+    } 
+    arg9 = static_cast< bool >(val9);
+    ecode10 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csMouseEventHelper_NewEvent" "', argument " "10"" of type '" "uint32""'");
+    } 
+    arg10 = static_cast< uint32 >(val10);
+    res11 = SWIG_ConvertPtr(ST(10), &argp11, SWIGTYPE_p__csKeyModifiers,  0 );
+    if (!SWIG_IsOK(res11)) {
+      SWIG_exception_fail(SWIG_ArgError(res11), "in method '" "csMouseEventHelper_NewEvent" "', argument " "11"" of type '" "csKeyModifiers const &""'"); 
+    }
+    if (!argp11) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "11"" of type '" "csKeyModifiers const &""'"); 
+    }
+    arg11 = reinterpret_cast< csKeyModifiers * >(argp11);
+    result = (csEvent *)csMouseEventHelper::NewEvent(*arg1,arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9,arg10,(_csKeyModifiers const &)*arg11);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csEvent, 0 | 0); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
+  {
+    csRef<iEventNameRegistry > *arg1 = 0 ;
+    csTicks arg2 ;
+    csEventID arg3 ;
+    uint8 arg4 ;
+    csMouseEventType arg5 ;
+    int arg6 ;
+    int arg7 ;
+    uint32 arg8 ;
+    uint arg9 ;
+    bool arg10 ;
+    uint32 arg11 ;
+    csKeyModifiers *arg12 = 0 ;
+    csEvent *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned long val3 ;
+    int ecode3 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    int val6 ;
+    int ecode6 = 0 ;
+    int val7 ;
+    int ecode7 = 0 ;
+    unsigned long val8 ;
+    int ecode8 = 0 ;
+    unsigned int val9 ;
+    int ecode9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
+    unsigned long val11 ;
+    int ecode11 = 0 ;
+    void *argp12 ;
+    int res12 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 12) || (items > 12)) {
+      SWIG_croak("Usage: csMouseEventHelper_NewEvent(reg,csTicks,name,n,etype,x,y,axesChanged,button,buttonstate,buttonMask,modifiers);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMouseEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    arg1 = reinterpret_cast< csRef<iEventNameRegistry > * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csMouseEventHelper_NewEvent" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csMouseEventHelper_NewEvent" "', argument " "3"" of type '" "csEventID""'");
+    } 
+    arg3 = static_cast< csEventID >(val3);
+    {
+      res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res4)) {
+        SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'"); 
+      }  
+      if (!argp4) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
+      } else {
+        arg4 = *(reinterpret_cast< uint8 * >(argp4));
+      }
+    }
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csMouseEventHelper_NewEvent" "', argument " "5"" of type '" "csMouseEventType""'");
+    } 
+    arg5 = static_cast< csMouseEventType >(val5);
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csMouseEventHelper_NewEvent" "', argument " "6"" of type '" "int""'");
+    } 
+    arg6 = static_cast< int >(val6);
+    ecode7 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
+    if (!SWIG_IsOK(ecode7)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "int""'");
+    } 
+    arg7 = static_cast< int >(val7);
+    ecode8 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint32""'");
+    } 
+    arg8 = static_cast< uint32 >(val8);
+    ecode9 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    if (!SWIG_IsOK(ecode9)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "uint""'");
+    } 
+    arg9 = static_cast< uint >(val9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csMouseEventHelper_NewEvent" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    ecode11 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(10), &val11);
+    if (!SWIG_IsOK(ecode11)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode11), "in method '" "csMouseEventHelper_NewEvent" "', argument " "11"" of type '" "uint32""'");
+    } 
+    arg11 = static_cast< uint32 >(val11);
+    res12 = SWIG_ConvertPtr(ST(11), &argp12, SWIGTYPE_p__csKeyModifiers,  0 );
+    if (!SWIG_IsOK(res12)) {
+      SWIG_exception_fail(SWIG_ArgError(res12), "in method '" "csMouseEventHelper_NewEvent" "', argument " "12"" of type '" "csKeyModifiers const &""'"); 
+    }
+    if (!argp12) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "12"" of type '" "csKeyModifiers const &""'"); 
+    }
+    arg12 = reinterpret_cast< csKeyModifiers * >(argp12);
+    result = (csEvent *)csMouseEventHelper::NewEvent(*arg1,arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9,arg10,arg11,(_csKeyModifiers const &)*arg12);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csEvent, 0 | 0); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
+  {
+    csRef<iEventNameRegistry > *arg1 = 0 ;
+    csTicks arg2 ;
+    csEventID arg3 ;
+    uint8 arg4 ;
+    csMouseEventType arg5 ;
+    int32 *arg6 = (int32 *) 0 ;
+    uint8 arg7 ;
+    uint32 arg8 ;
+    uint arg9 ;
+    bool arg10 ;
+    uint32 arg11 ;
+    csKeyModifiers *arg12 = 0 ;
+    csEvent *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned long val3 ;
+    int ecode3 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
+    void *argp7 ;
+    int res7 = 0 ;
+    unsigned long val8 ;
+    int ecode8 = 0 ;
+    unsigned int val9 ;
+    int ecode9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
+    unsigned long val11 ;
+    int ecode11 = 0 ;
+    void *argp12 ;
+    int res12 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 12) || (items > 12)) {
+      SWIG_croak("Usage: csMouseEventHelper_NewEvent(reg,csTicks,name,n,etype,axes,numAxes,axesChanged,button,buttonstate,buttonMask,modifiers);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMouseEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    arg1 = reinterpret_cast< csRef<iEventNameRegistry > * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csMouseEventHelper_NewEvent" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csMouseEventHelper_NewEvent" "', argument " "3"" of type '" "csEventID""'");
+    } 
+    arg3 = static_cast< csEventID >(val3);
+    {
+      res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res4)) {
+        SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'"); 
+      }  
+      if (!argp4) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
+      } else {
+        arg4 = *(reinterpret_cast< uint8 * >(argp4));
+      }
+    }
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csMouseEventHelper_NewEvent" "', argument " "5"" of type '" "csMouseEventType""'");
+    } 
+    arg5 = static_cast< csMouseEventType >(val5);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_int, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csMouseEventHelper_NewEvent" "', argument " "6"" of type '" "int32 const *""'"); 
+    }
+    arg6 = reinterpret_cast< int32 * >(argp6);
+    {
+      res7 = SWIG_ConvertPtr(ST(6), &argp7, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res7)) {
+        SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint8""'"); 
+      }  
+      if (!argp7) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint8""'");
+      } else {
+        arg7 = *(reinterpret_cast< uint8 * >(argp7));
+      }
+    }
+    ecode8 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint32""'");
+    } 
+    arg8 = static_cast< uint32 >(val8);
+    ecode9 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    if (!SWIG_IsOK(ecode9)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "uint""'");
+    } 
+    arg9 = static_cast< uint >(val9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csMouseEventHelper_NewEvent" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    ecode11 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(10), &val11);
+    if (!SWIG_IsOK(ecode11)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode11), "in method '" "csMouseEventHelper_NewEvent" "', argument " "11"" of type '" "uint32""'");
+    } 
+    arg11 = static_cast< uint32 >(val11);
+    res12 = SWIG_ConvertPtr(ST(11), &argp12, SWIGTYPE_p__csKeyModifiers,  0 );
+    if (!SWIG_IsOK(res12)) {
+      SWIG_exception_fail(SWIG_ArgError(res12), "in method '" "csMouseEventHelper_NewEvent" "', argument " "12"" of type '" "csKeyModifiers const &""'"); 
+    }
+    if (!argp12) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "12"" of type '" "csKeyModifiers const &""'"); 
+    }
+    arg12 = reinterpret_cast< csKeyModifiers * >(argp12);
+    result = (csEvent *)csMouseEventHelper::NewEvent(*arg1,arg2,arg3,arg4,arg5,(int const *)arg6,arg7,arg8,arg9,arg10,arg11,(_csKeyModifiers const &)*arg12);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csEvent, 0 | 0); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csMouseEventHelper_NewEvent__SWIG_3) {
+  {
+    csRef<iEventNameRegistry > *arg1 = 0 ;
+    csTicks arg2 ;
+    csEventID arg3 ;
+    csMouseEventType arg4 ;
+    int arg5 ;
+    int arg6 ;
+    uint32 arg7 ;
+    uint arg8 ;
+    bool arg9 ;
+    uint32 arg10 ;
     uint32 arg11 ;
     csEvent *result = 0 ;
     void *argp1 = 0 ;
@@ -34596,7 +35054,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_0) {
     dXSARGS;
     
     if ((items < 11) || (items > 11)) {
-      SWIG_croak("Usage: csMouseEventHelper_NewEvent(reg,csTicks,name,etype,x,y,AxesChanged,button,buttonstate,buttonMask,modifiers);");
+      SWIG_croak("Usage: csMouseEventHelper_NewEvent(reg,t,name,etype,x,y,AxesChanged,button,buttonstate,buttonMask,modifiers);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
     if (!SWIG_IsOK(res1)) {
@@ -34687,7 +35145,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_0) {
 }
 
 
-XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
+XS(_wrap_csMouseEventHelper_NewEvent__SWIG_4) {
   {
     csRef<iEventNameRegistry > *arg1 = 0 ;
     csTicks arg2 ;
@@ -34730,7 +35188,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
     dXSARGS;
     
     if ((items < 12) || (items > 12)) {
-      SWIG_croak("Usage: csMouseEventHelper_NewEvent(reg,csTicks,name,n,etype,x,y,axesChanged,button,buttonstate,buttonMask,modifiers);");
+      SWIG_croak("Usage: csMouseEventHelper_NewEvent(reg,t,name,n,etype,x,y,axesChanged,button,buttonstate,buttonMask,modifiers);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
     if (!SWIG_IsOK(res1)) {
@@ -34832,7 +35290,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
 }
 
 
-XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
+XS(_wrap_csMouseEventHelper_NewEvent__SWIG_5) {
   {
     csRef<iEventNameRegistry > *arg1 = 0 ;
     csTicks arg2 ;
@@ -34875,7 +35333,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
     dXSARGS;
     
     if ((items < 12) || (items > 12)) {
-      SWIG_croak("Usage: csMouseEventHelper_NewEvent(reg,csTicks,name,n,etype,axes,numAxes,axesChanged,button,buttonstate,buttonMask,modifiers);");
+      SWIG_croak("Usage: csMouseEventHelper_NewEvent(reg,t,name,n,etype,axes,numAxes,axesChanged,button,buttonstate,buttonMask,modifiers);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
     if (!SWIG_IsOK(res1)) {
@@ -35092,10 +35550,9 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(10), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(10), &vptr, SWIGTYPE_p__csKeyModifiers, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
       _ranki += _v*_pi;
@@ -35108,7 +35565,7 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
     }
   check_1:
     
-    if (items == 12) {
+    if (items == 11) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -35143,9 +35600,10 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
-        _v = SWIG_CheckState(res);
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -35162,26 +35620,8 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_int, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_uint8_t, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -35191,7 +35631,7 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -35201,7 +35641,27 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -35212,16 +35672,6 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       {
         {
           int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(10), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(11), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -35290,20 +35740,18 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_int, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
       _ranki += _v*_pi;
@@ -35350,10 +35798,9 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(11), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(11), &vptr, SWIGTYPE_p__csKeyModifiers, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
       _ranki += _v*_pi;
@@ -35366,14 +35813,407 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
     }
   check_3:
     
+    if (items == 12) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csRefTiEventNameRegistry_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_int, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(10), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(11), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 4;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_4:
+    
+    if (items == 12) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csRefTiEventNameRegistry_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(10), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(11), &vptr, SWIGTYPE_p__csKeyModifiers, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_5;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 5;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_5:
+    
+    if (items == 12) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csRefTiEventNameRegistry_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(10), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(11), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 6;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_6:
+    
   dispatch:
     switch(_index) {
     case 1:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csMouseEventHelper_NewEvent__SWIG_0); return;
     case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csMouseEventHelper_NewEvent__SWIG_2); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csMouseEventHelper_NewEvent__SWIG_3); return;
     case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csMouseEventHelper_NewEvent__SWIG_2); return;
+    case 4:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csMouseEventHelper_NewEvent__SWIG_5); return;
+    case 5:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csMouseEventHelper_NewEvent__SWIG_1); return;
+    case 6:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csMouseEventHelper_NewEvent__SWIG_4); return;
     }
   }
   
@@ -35783,6 +36623,278 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_0) {
     uint arg8 ;
     bool arg9 ;
     uint32 arg10 ;
+    csKeyModifiers *arg11 = 0 ;
+    csEvent *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned long val3 ;
+    int ecode3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    int val6 ;
+    int ecode6 = 0 ;
+    unsigned long val7 ;
+    int ecode7 = 0 ;
+    unsigned int val8 ;
+    int ecode8 = 0 ;
+    bool val9 ;
+    int ecode9 = 0 ;
+    unsigned long val10 ;
+    int ecode10 = 0 ;
+    void *argp11 ;
+    int res11 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 11) || (items > 11)) {
+      SWIG_croak("Usage: csJoystickEventHelper_NewEvent(reg,csTicks,name,n,x,y,axesChanged,button,buttonState,buttonMask,modifiers);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csJoystickEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    arg1 = reinterpret_cast< csRef<iEventNameRegistry > * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "3"" of type '" "csEventID""'");
+    } 
+    arg3 = static_cast< csEventID >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "4"" of type '" "int""'");
+    } 
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "5"" of type '" "int""'");
+    } 
+    arg5 = static_cast< int >(val5);
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "6"" of type '" "int""'");
+    } 
+    arg6 = static_cast< int >(val6);
+    ecode7 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
+    if (!SWIG_IsOK(ecode7)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "7"" of type '" "uint32""'");
+    } 
+    arg7 = static_cast< uint32 >(val7);
+    ecode8 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "8"" of type '" "uint""'");
+    } 
+    arg8 = static_cast< uint >(val8);
+    ecode9 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    if (!SWIG_IsOK(ecode9)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "9"" of type '" "bool""'");
+    } 
+    arg9 = static_cast< bool >(val9);
+    ecode10 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "10"" of type '" "uint32""'");
+    } 
+    arg10 = static_cast< uint32 >(val10);
+    res11 = SWIG_ConvertPtr(ST(10), &argp11, SWIGTYPE_p__csKeyModifiers,  0 );
+    if (!SWIG_IsOK(res11)) {
+      SWIG_exception_fail(SWIG_ArgError(res11), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "11"" of type '" "csKeyModifiers const &""'"); 
+    }
+    if (!argp11) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csJoystickEventHelper_NewEvent" "', argument " "11"" of type '" "csKeyModifiers const &""'"); 
+    }
+    arg11 = reinterpret_cast< csKeyModifiers * >(argp11);
+    result = (csEvent *)csJoystickEventHelper::NewEvent(*arg1,arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9,arg10,(_csKeyModifiers const &)*arg11);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csEvent, 0 | 0); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_1) {
+  {
+    csRef<iEventNameRegistry > *arg1 = 0 ;
+    csTicks arg2 ;
+    csEventID arg3 ;
+    int arg4 ;
+    int32 *arg5 = (int32 *) 0 ;
+    uint8 arg6 ;
+    uint32 arg7 ;
+    uint arg8 ;
+    bool arg9 ;
+    uint32 arg10 ;
+    csKeyModifiers *arg11 = 0 ;
+    csEvent *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned long val3 ;
+    int ecode3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    void *argp5 = 0 ;
+    int res5 = 0 ;
+    void *argp6 ;
+    int res6 = 0 ;
+    unsigned long val7 ;
+    int ecode7 = 0 ;
+    unsigned int val8 ;
+    int ecode8 = 0 ;
+    bool val9 ;
+    int ecode9 = 0 ;
+    unsigned long val10 ;
+    int ecode10 = 0 ;
+    void *argp11 ;
+    int res11 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 11) || (items > 11)) {
+      SWIG_croak("Usage: csJoystickEventHelper_NewEvent(reg,csTicks,name,n,axes,numAxes,axesChanged,button,buttonState,buttonMask,modifiers);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csJoystickEventHelper_NewEvent" "', argument " "1"" of type '" "csRef<iEventNameRegistry > &""'"); 
+    }
+    arg1 = reinterpret_cast< csRef<iEventNameRegistry > * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "3"" of type '" "csEventID""'");
+    } 
+    arg3 = static_cast< csEventID >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "4"" of type '" "int""'");
+    } 
+    arg4 = static_cast< int >(val4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5,SWIGTYPE_p_int, 0 |  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "5"" of type '" "int32 const *""'"); 
+    }
+    arg5 = reinterpret_cast< int32 * >(argp5);
+    {
+      res6 = SWIG_ConvertPtr(ST(5), &argp6, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res6)) {
+        SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "6"" of type '" "uint8""'"); 
+      }  
+      if (!argp6) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csJoystickEventHelper_NewEvent" "', argument " "6"" of type '" "uint8""'");
+      } else {
+        arg6 = *(reinterpret_cast< uint8 * >(argp6));
+      }
+    }
+    ecode7 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
+    if (!SWIG_IsOK(ecode7)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "7"" of type '" "uint32""'");
+    } 
+    arg7 = static_cast< uint32 >(val7);
+    ecode8 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "8"" of type '" "uint""'");
+    } 
+    arg8 = static_cast< uint >(val8);
+    ecode9 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    if (!SWIG_IsOK(ecode9)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "9"" of type '" "bool""'");
+    } 
+    arg9 = static_cast< bool >(val9);
+    ecode10 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "10"" of type '" "uint32""'");
+    } 
+    arg10 = static_cast< uint32 >(val10);
+    res11 = SWIG_ConvertPtr(ST(10), &argp11, SWIGTYPE_p__csKeyModifiers,  0 );
+    if (!SWIG_IsOK(res11)) {
+      SWIG_exception_fail(SWIG_ArgError(res11), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "11"" of type '" "csKeyModifiers const &""'"); 
+    }
+    if (!argp11) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csJoystickEventHelper_NewEvent" "', argument " "11"" of type '" "csKeyModifiers const &""'"); 
+    }
+    arg11 = reinterpret_cast< csKeyModifiers * >(argp11);
+    result = (csEvent *)csJoystickEventHelper::NewEvent(*arg1,arg2,arg3,arg4,(int const *)arg5,arg6,arg7,arg8,arg9,arg10,(_csKeyModifiers const &)*arg11);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csEvent, 0 | 0); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_2) {
+  {
+    csRef<iEventNameRegistry > *arg1 = 0 ;
+    csTicks arg2 ;
+    csEventID arg3 ;
+    int arg4 ;
+    int arg5 ;
+    int arg6 ;
+    uint32 arg7 ;
+    uint arg8 ;
+    bool arg9 ;
+    uint32 arg10 ;
     uint32 arg11 ;
     csEvent *result = 0 ;
     void *argp1 = 0 ;
@@ -35811,7 +36923,7 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_0) {
     dXSARGS;
     
     if ((items < 11) || (items > 11)) {
-      SWIG_croak("Usage: csJoystickEventHelper_NewEvent(reg,csTicks,name,n,x,y,axesChanged,button,buttonState,buttonMask,modifiers);");
+      SWIG_croak("Usage: csJoystickEventHelper_NewEvent(reg,t,name,n,x,y,axesChanged,button,buttonState,buttonMask,modifiers);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
     if (!SWIG_IsOK(res1)) {
@@ -35902,7 +37014,7 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_0) {
 }
 
 
-XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_1) {
+XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_3) {
   {
     csRef<iEventNameRegistry > *arg1 = 0 ;
     csTicks arg2 ;
@@ -35942,7 +37054,7 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_1) {
     dXSARGS;
     
     if ((items < 11) || (items > 11)) {
-      SWIG_croak("Usage: csJoystickEventHelper_NewEvent(reg,csTicks,name,n,axes,numAxes,axesChanged,button,buttonState,buttonMask,modifiers);");
+      SWIG_croak("Usage: csJoystickEventHelper_NewEvent(reg,t,name,n,axes,numAxes,axesChanged,button,buttonState,buttonMask,modifiers);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csRefTiEventNameRegistry_t,  0 );
     if (!SWIG_IsOK(res1)) {
@@ -36146,10 +37258,9 @@ XS(_wrap_csJoystickEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(10), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(10), &vptr, SWIGTYPE_p__csKeyModifiers, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
       _ranki += _v*_pi;
@@ -36207,20 +37318,18 @@ XS(_wrap_csJoystickEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(4), &vptr, SWIGTYPE_p_int, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -36283,12 +37392,257 @@ XS(_wrap_csJoystickEventHelper_NewEvent) {
     }
   check_2:
     
+    if (items == 11) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csRefTiEventNameRegistry_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(10), &vptr, SWIGTYPE_p__csKeyModifiers, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
+    if (items == 11) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csRefTiEventNameRegistry_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(10), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 4;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_4:
+    
   dispatch:
     switch(_index) {
     case 1:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csJoystickEventHelper_NewEvent__SWIG_1); return;
     case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csJoystickEventHelper_NewEvent__SWIG_3); return;
+    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csJoystickEventHelper_NewEvent__SWIG_0); return;
+    case 4:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csJoystickEventHelper_NewEvent__SWIG_2); return;
     }
   }
   
@@ -43898,6 +45252,37 @@ XS(_wrap_iKeyboardDriver_SynthesizeCooked) {
     XSRETURN(argvi);
   fail:
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iKeyboardDriver_GetModifiersState) {
+  {
+    iKeyboardDriver *arg1 = (iKeyboardDriver *) 0 ;
+    csKeyModifiers *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iKeyboardDriver_GetModifiersState(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iKeyboardDriver, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iKeyboardDriver_GetModifiersState" "', argument " "1"" of type '" "iKeyboardDriver const *""'"); 
+    }
+    arg1 = reinterpret_cast< iKeyboardDriver * >(argp1);
+    {
+      csKeyModifiers const &_result_ref = ((iKeyboardDriver const *)arg1)->GetModifiersState();
+      result = (csKeyModifiers *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p__csKeyModifiers, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -71845,6 +73230,105 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_0) {
     bool arg5 ;
     iStreamSource *arg6 = (iStreamSource *) 0 ;
     iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
+    bool arg8 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    bool val8 ;
+    int ecode8 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 8) || (items > 8)) {
+      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_LoadLibraryFile" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_LoadLibraryFile" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_LoadLibraryFile" "', argument " "3"" of type '" "iRegion *""'"); 
+    }
+    arg3 = reinterpret_cast< iRegion * >(argp3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iLoader_LoadLibraryFile" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibraryFile" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibraryFile" "', argument " "6"" of type '" "iStreamSource *""'"); 
+    }
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibraryFile" "', argument " "7"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg7 = reinterpret_cast< iMissingLoaderData * >(argp7);
+    ecode8 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iLoader_LoadLibraryFile" "', argument " "8"" of type '" "bool""'");
+    } 
+    arg8 = static_cast< bool >(val8);
+    result = (bool)(arg1)->LoadLibraryFile((char const *)arg2,arg3,arg4,arg5,arg6,arg7,arg8);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_1) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iRegion *arg3 = (iRegion *) 0 ;
+    bool arg4 ;
+    bool arg5 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
+    iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -71925,7 +73409,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_0) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_1) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_2) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72004,7 +73488,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_1) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_2) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_3) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72073,7 +73557,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_2) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_3) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_4) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72132,7 +73616,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_3) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_4) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_5) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72181,7 +73665,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_4) {
 }
 
 
-XS(_wrap_iLoader_LoadLibraryFile__SWIG_5) {
+XS(_wrap_iLoader_LoadLibraryFile__SWIG_6) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -72542,19 +74026,107 @@ XS(_wrap_iLoader_LoadLibraryFile) {
     }
   check_6:
     
+    if (items == 8) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 7;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_7:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_5); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_6); return;
     case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_4); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_5); return;
     case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_3); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_4); return;
     case 4:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_2); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_3); return;
     case 5:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_2); return;
     case 6:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_1); return;
+    case 7:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibraryFile__SWIG_0); return;
     }
   }
@@ -72565,6 +74137,104 @@ XS(_wrap_iLoader_LoadLibraryFile) {
 
 
 XS(_wrap_iLoader_LoadLibrary__SWIG_0) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    iDocumentNode *arg2 = (iDocumentNode *) 0 ;
+    iRegion *arg3 = (iRegion *) 0 ;
+    bool arg4 ;
+    bool arg5 ;
+    iStreamSource *arg6 = (iStreamSource *) 0 ;
+    iMissingLoaderData *arg7 = (iMissingLoaderData *) 0 ;
+    bool arg8 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    bool val8 ;
+    int ecode8 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 8) || (items > 8)) {
+      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_LoadLibrary" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_LoadLibrary" "', argument " "2"" of type '" "iDocumentNode *""'"); 
+    }
+    arg2 = reinterpret_cast< iDocumentNode * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_LoadLibrary" "', argument " "3"" of type '" "iRegion *""'"); 
+    }
+    arg3 = reinterpret_cast< iRegion * >(argp3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iLoader_LoadLibrary" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_LoadLibrary" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iLoader_LoadLibrary" "', argument " "6"" of type '" "iStreamSource *""'"); 
+    }
+    arg6 = reinterpret_cast< iStreamSource * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_LoadLibrary" "', argument " "7"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg7 = reinterpret_cast< iMissingLoaderData * >(argp7);
+    ecode8 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iLoader_LoadLibrary" "', argument " "8"" of type '" "bool""'");
+    } 
+    arg8 = static_cast< bool >(val8);
+    result = (bool)(arg1)->LoadLibrary(arg2,arg3,arg4,arg5,arg6,arg7,arg8);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_LoadLibrary__SWIG_1) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72652,7 +74322,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_0) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_1) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_2) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72730,7 +74400,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_1) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_2) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_3) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72798,7 +74468,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_2) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_3) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_4) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72856,7 +74526,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_3) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_4) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_5) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -72904,7 +74574,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_4) {
 }
 
 
-XS(_wrap_iLoader_LoadLibrary__SWIG_5) {
+XS(_wrap_iLoader_LoadLibrary__SWIG_6) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -73270,19 +74940,108 @@ XS(_wrap_iLoader_LoadLibrary) {
     }
   check_6:
     
+    if (items == 8) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 7;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_7:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_5); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_6); return;
     case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_4); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_5); return;
     case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_3); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_4); return;
     case 4:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_2); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_3); return;
     case 5:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_2); return;
     case 6:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_1); return;
+    case 7:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_LoadLibrary__SWIG_0); return;
     }
   }
@@ -73709,6 +75468,129 @@ XS(_wrap_iLoader_Load__SWIG_0) {
     iStreamSource *arg7 = (iStreamSource *) 0 ;
     char *arg8 = (char *) 0 ;
     iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
+    bool arg10 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    bool val6 ;
+    int ecode6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 10) || (items > 10)) {
+      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_Load" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_Load" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_p_iBase,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    arg3 = reinterpret_cast< iBase ** >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iLoader_Load" "', argument " "4"" of type '" "iRegion *""'"); 
+    }
+    arg4 = reinterpret_cast< iRegion * >(argp4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_Load" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
+    } 
+    arg6 = static_cast< bool >(val6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
+    }
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res9)) {
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    result = (bool)(arg1)->Load((char const *)arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9,arg10);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_Load__SWIG_1) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iBase **arg3 = 0 ;
+    iRegion *arg4 = (iRegion *) 0 ;
+    bool arg5 ;
+    bool arg6 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -73811,7 +75693,7 @@ XS(_wrap_iLoader_Load__SWIG_0) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_1) {
+XS(_wrap_iLoader_Load__SWIG_2) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -73914,7 +75796,7 @@ XS(_wrap_iLoader_Load__SWIG_1) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_2) {
+XS(_wrap_iLoader_Load__SWIG_3) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74006,7 +75888,7 @@ XS(_wrap_iLoader_Load__SWIG_2) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_3) {
+XS(_wrap_iLoader_Load__SWIG_4) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74088,7 +75970,7 @@ XS(_wrap_iLoader_Load__SWIG_3) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_4) {
+XS(_wrap_iLoader_Load__SWIG_5) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74160,7 +76042,7 @@ XS(_wrap_iLoader_Load__SWIG_4) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_5) {
+XS(_wrap_iLoader_Load__SWIG_6) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74222,7 +76104,7 @@ XS(_wrap_iLoader_Load__SWIG_5) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_6) {
+XS(_wrap_iLoader_Load__SWIG_7) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -74274,7 +76156,129 @@ XS(_wrap_iLoader_Load__SWIG_6) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_7) {
+XS(_wrap_iLoader_Load__SWIG_8) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    iDataBuffer *arg2 = (iDataBuffer *) 0 ;
+    iBase **arg3 = 0 ;
+    iRegion *arg4 = (iRegion *) 0 ;
+    bool arg5 ;
+    bool arg6 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
+    bool arg10 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    bool val6 ;
+    int ecode6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 10) || (items > 10)) {
+      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_Load" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iDataBuffer, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_Load" "', argument " "2"" of type '" "iDataBuffer *""'"); 
+    }
+    arg2 = reinterpret_cast< iDataBuffer * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_p_iBase,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    arg3 = reinterpret_cast< iBase ** >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iLoader_Load" "', argument " "4"" of type '" "iRegion *""'"); 
+    }
+    arg4 = reinterpret_cast< iRegion * >(argp4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_Load" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
+    } 
+    arg6 = static_cast< bool >(val6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
+    }
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res9)) {
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9,arg10);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_Load__SWIG_9) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74386,7 +76390,7 @@ XS(_wrap_iLoader_Load__SWIG_7) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_8) {
+XS(_wrap_iLoader_Load__SWIG_10) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74488,7 +76492,7 @@ XS(_wrap_iLoader_Load__SWIG_8) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_9) {
+XS(_wrap_iLoader_Load__SWIG_11) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74579,7 +76583,7 @@ XS(_wrap_iLoader_Load__SWIG_9) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_10) {
+XS(_wrap_iLoader_Load__SWIG_12) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74660,7 +76664,7 @@ XS(_wrap_iLoader_Load__SWIG_10) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_11) {
+XS(_wrap_iLoader_Load__SWIG_13) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74731,7 +76735,7 @@ XS(_wrap_iLoader_Load__SWIG_11) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_12) {
+XS(_wrap_iLoader_Load__SWIG_14) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74792,7 +76796,7 @@ XS(_wrap_iLoader_Load__SWIG_12) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_13) {
+XS(_wrap_iLoader_Load__SWIG_15) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDataBuffer *arg2 = (iDataBuffer *) 0 ;
@@ -74843,7 +76847,129 @@ XS(_wrap_iLoader_Load__SWIG_13) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_14) {
+XS(_wrap_iLoader_Load__SWIG_16) {
+  {
+    iLoader *arg1 = (iLoader *) 0 ;
+    iDocumentNode *arg2 = (iDocumentNode *) 0 ;
+    iBase **arg3 = 0 ;
+    iRegion *arg4 = (iRegion *) 0 ;
+    bool arg5 ;
+    bool arg6 ;
+    iStreamSource *arg7 = (iStreamSource *) 0 ;
+    char *arg8 = (char *) 0 ;
+    iMissingLoaderData *arg9 = (iMissingLoaderData *) 0 ;
+    bool arg10 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    bool val6 ;
+    int ecode6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    int res8 ;
+    char *buf8 = 0 ;
+    int alloc8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    bool val10 ;
+    int ecode10 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 10) || (items > 10)) {
+      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLoader_Load" "', argument " "1"" of type '" "iLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iLoader * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLoader_Load" "', argument " "2"" of type '" "iDocumentNode *""'"); 
+    }
+    arg2 = reinterpret_cast< iDocumentNode * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_p_iBase,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iLoader_Load" "', argument " "3"" of type '" "iBase *&""'"); 
+    }
+    arg3 = reinterpret_cast< iBase ** >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iLoader_Load" "', argument " "4"" of type '" "iRegion *""'"); 
+    }
+    arg4 = reinterpret_cast< iRegion * >(argp4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iLoader_Load" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    ecode6 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iLoader_Load" "', argument " "6"" of type '" "bool""'");
+    } 
+    arg6 = static_cast< bool >(val6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7,SWIGTYPE_p_iStreamSource, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iLoader_Load" "', argument " "7"" of type '" "iStreamSource *""'"); 
+    }
+    arg7 = reinterpret_cast< iStreamSource * >(argp7);
+    res8 = SWIG_AsCharPtrAndSize(ST(7), &buf8, NULL, &alloc8);
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iLoader_Load" "', argument " "8"" of type '" "char const *""'");
+    }
+    arg8 = reinterpret_cast< char * >(buf8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9,SWIGTYPE_p_iMissingLoaderData, 0 |  0 );
+    if (!SWIG_IsOK(res9)) {
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iLoader_Load" "', argument " "9"" of type '" "iMissingLoaderData *""'"); 
+    }
+    arg9 = reinterpret_cast< iMissingLoaderData * >(argp9);
+    ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iLoader_Load" "', argument " "10"" of type '" "bool""'");
+    } 
+    arg10 = static_cast< bool >(val10);
+    result = (bool)(arg1)->Load(arg2,*arg3,arg4,arg5,arg6,arg7,(char const *)arg8,arg9,arg10);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    if (alloc8 == SWIG_NEWOBJ) delete[] buf8;
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoader_Load__SWIG_17) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -74955,7 +77081,7 @@ XS(_wrap_iLoader_Load__SWIG_14) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_15) {
+XS(_wrap_iLoader_Load__SWIG_18) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75057,7 +77183,7 @@ XS(_wrap_iLoader_Load__SWIG_15) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_16) {
+XS(_wrap_iLoader_Load__SWIG_19) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75148,7 +77274,7 @@ XS(_wrap_iLoader_Load__SWIG_16) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_17) {
+XS(_wrap_iLoader_Load__SWIG_20) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75229,7 +77355,7 @@ XS(_wrap_iLoader_Load__SWIG_17) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_18) {
+XS(_wrap_iLoader_Load__SWIG_21) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75300,7 +77426,7 @@ XS(_wrap_iLoader_Load__SWIG_18) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_19) {
+XS(_wrap_iLoader_Load__SWIG_22) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -75361,7 +77487,7 @@ XS(_wrap_iLoader_Load__SWIG_19) {
 }
 
 
-XS(_wrap_iLoader_Load__SWIG_20) {
+XS(_wrap_iLoader_Load__SWIG_23) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
     iDocumentNode *arg2 = (iDocumentNode *) 0 ;
@@ -76818,49 +78944,366 @@ XS(_wrap_iLoader_Load) {
     }
   check_21:
     
+    if (items == 10) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_p_iBase, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_22;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 22;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_22:
+    
+    if (items == 10) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iDataBuffer, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_p_iBase, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_23;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 23;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_23:
+    
+    if (items == 10) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iLoader, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_p_iBase, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_iRegion, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_iStreamSource, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(7), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_iMissingLoaderData, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_24;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 24;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_24:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_13); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_20); return;
-    case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_6); return;
-    case 4:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_19); return;
-    case 5:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_12); return;
-    case 6:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_5); return;
-    case 7:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_18); return;
-    case 8:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_11); return;
-    case 9:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_4); return;
-    case 10:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_10); return;
-    case 11:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_17); return;
-    case 12:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_3); return;
-    case 13:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_9); return;
-    case 14:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_16); return;
-    case 15:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_2); return;
-    case 16:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_15); return;
-    case 17:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_8); return;
-    case 18:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_1); return;
-    case 19:
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_23); return;
+    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_7); return;
-    case 20:
+    case 4:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_22); return;
+    case 5:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_14); return;
+    case 6:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_6); return;
+    case 7:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_21); return;
+    case 8:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_13); return;
+    case 9:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_5); return;
+    case 10:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_12); return;
+    case 11:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_20); return;
+    case 12:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_4); return;
+    case 13:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_11); return;
+    case 14:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_19); return;
+    case 15:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_3); return;
+    case 16:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_18); return;
+    case 17:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_10); return;
+    case 18:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_2); return;
+    case 19:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_9); return;
+    case 20:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_17); return;
     case 21:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_1); return;
+    case 22:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_16); return;
+    case 23:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_8); return;
+    case 24:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iLoader_Load__SWIG_0); return;
     }
   }
@@ -79904,6 +82347,235 @@ XS(_wrap_delete_iSndSysListener) {
 }
 
 
+XS(_wrap_iSndSysListenerDoppler_SetVelocity) {
+  {
+    iSndSysListenerDoppler *arg1 = (iSndSysListenerDoppler *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysListenerDoppler_SetVelocity(self,Velocity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysListenerDoppler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysListenerDoppler_SetVelocity" "', argument " "1"" of type '" "iSndSysListenerDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysListenerDoppler * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysListenerDoppler_SetVelocity" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSndSysListenerDoppler_SetVelocity" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetVelocity((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysListenerDoppler_SetDopplerFactor) {
+  {
+    iSndSysListenerDoppler *arg1 = (iSndSysListenerDoppler *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysListenerDoppler_SetDopplerFactor(self,DopplerFactor);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysListenerDoppler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysListenerDoppler_SetDopplerFactor" "', argument " "1"" of type '" "iSndSysListenerDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysListenerDoppler * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysListenerDoppler_SetDopplerFactor" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetDopplerFactor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysListenerDoppler_SetSpeedOfSound) {
+  {
+    iSndSysListenerDoppler *arg1 = (iSndSysListenerDoppler *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysListenerDoppler_SetSpeedOfSound(self,SpeedOfSound);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysListenerDoppler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysListenerDoppler_SetSpeedOfSound" "', argument " "1"" of type '" "iSndSysListenerDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysListenerDoppler * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysListenerDoppler_SetSpeedOfSound" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetSpeedOfSound(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysListenerDoppler_GetVelocity) {
+  {
+    iSndSysListenerDoppler *arg1 = (iSndSysListenerDoppler *) 0 ;
+    csVector3 *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysListenerDoppler_GetVelocity(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysListenerDoppler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysListenerDoppler_GetVelocity" "', argument " "1"" of type '" "iSndSysListenerDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysListenerDoppler * >(argp1);
+    {
+      csVector3 const &_result_ref = (arg1)->GetVelocity();
+      result = (csVector3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysListenerDoppler_GetDopplerFactor) {
+  {
+    iSndSysListenerDoppler *arg1 = (iSndSysListenerDoppler *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysListenerDoppler_GetDopplerFactor(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysListenerDoppler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysListenerDoppler_GetDopplerFactor" "', argument " "1"" of type '" "iSndSysListenerDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysListenerDoppler * >(argp1);
+    result = (float)(arg1)->GetDopplerFactor();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysListenerDoppler_GetSpeedOfSound) {
+  {
+    iSndSysListenerDoppler *arg1 = (iSndSysListenerDoppler *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysListenerDoppler_GetSpeedOfSound(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysListenerDoppler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysListenerDoppler_GetSpeedOfSound" "', argument " "1"" of type '" "iSndSysListenerDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysListenerDoppler * >(argp1);
+    result = (float)(arg1)->GetSpeedOfSound();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_iSndSysListenerDoppler) {
+  {
+    iSndSysListenerDoppler *arg1 = (iSndSysListenerDoppler *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iSndSysListenerDoppler(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysListenerDoppler, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iSndSysListenerDoppler" "', argument " "1"" of type '" "iSndSysListenerDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysListenerDoppler * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSndSysLoader_LoadSound__SWIG_0) {
   {
     iSndSysLoader *arg1 = (iSndSysLoader *) 0 ;
@@ -80771,102 +83443,6 @@ XS(_wrap_iSndSysSource_GetStream) {
 }
 
 
-XS(_wrap_iSndSysSource_AddOutputFilter) {
-  {
-    iSndSysSource *arg1 = (iSndSysSource *) 0 ;
-    SndSysFilterLocation arg2 ;
-    iSndSysSoftwareOutputFilter *arg3 = (iSndSysSoftwareOutputFilter *) 0 ;
-    bool result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iSndSysSource_AddOutputFilter(self,Location,pFilter);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource_AddOutputFilter" "', argument " "1"" of type '" "iSndSysSource *""'"); 
-    }
-    arg1 = reinterpret_cast< iSndSysSource * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSource_AddOutputFilter" "', argument " "2"" of type '" "SndSysFilterLocation""'");
-    } 
-    arg2 = static_cast< SndSysFilterLocation >(val2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iSndSysSoftwareOutputFilter, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iSndSysSource_AddOutputFilter" "', argument " "3"" of type '" "iSndSysSoftwareOutputFilter *""'"); 
-    }
-    arg3 = reinterpret_cast< iSndSysSoftwareOutputFilter * >(argp3);
-    result = (bool)(arg1)->AddOutputFilter(arg2,arg3);
-    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iSndSysSource_RemoveOutputFilter) {
-  {
-    iSndSysSource *arg1 = (iSndSysSource *) 0 ;
-    SndSysFilterLocation arg2 ;
-    iSndSysSoftwareOutputFilter *arg3 = (iSndSysSoftwareOutputFilter *) 0 ;
-    bool result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iSndSysSource_RemoveOutputFilter(self,Location,pFilter);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource_RemoveOutputFilter" "', argument " "1"" of type '" "iSndSysSource *""'"); 
-    }
-    arg1 = reinterpret_cast< iSndSysSource * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSource_RemoveOutputFilter" "', argument " "2"" of type '" "SndSysFilterLocation""'");
-    } 
-    arg2 = static_cast< SndSysFilterLocation >(val2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iSndSysSoftwareOutputFilter, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iSndSysSource_RemoveOutputFilter" "', argument " "3"" of type '" "iSndSysSoftwareOutputFilter *""'"); 
-    }
-    arg3 = reinterpret_cast< iSndSysSoftwareOutputFilter * >(argp3);
-    result = (bool)(arg1)->RemoveOutputFilter(arg2,arg3);
-    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iSndSysSource_GetPtr) {
   {
     iSndSysSource *arg1 = (iSndSysSource *) 0 ;
@@ -81016,6 +83592,102 @@ XS(_wrap_iSndSysSourceSoftware_ProcessOutputFilters) {
 }
 
 
+XS(_wrap_iSndSysSourceSoftware_AddOutputFilter) {
+  {
+    iSndSysSourceSoftware *arg1 = (iSndSysSourceSoftware *) 0 ;
+    SndSysFilterLocation arg2 ;
+    iSndSysSoftwareOutputFilter *arg3 = (iSndSysSoftwareOutputFilter *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iSndSysSourceSoftware_AddOutputFilter(self,Location,pFilter);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSourceSoftware, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSourceSoftware_AddOutputFilter" "', argument " "1"" of type '" "iSndSysSourceSoftware *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSourceSoftware * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSourceSoftware_AddOutputFilter" "', argument " "2"" of type '" "SndSysFilterLocation""'");
+    } 
+    arg2 = static_cast< SndSysFilterLocation >(val2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iSndSysSoftwareOutputFilter, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iSndSysSourceSoftware_AddOutputFilter" "', argument " "3"" of type '" "iSndSysSoftwareOutputFilter *""'"); 
+    }
+    arg3 = reinterpret_cast< iSndSysSoftwareOutputFilter * >(argp3);
+    result = (bool)(arg1)->AddOutputFilter(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSourceSoftware_RemoveOutputFilter) {
+  {
+    iSndSysSourceSoftware *arg1 = (iSndSysSourceSoftware *) 0 ;
+    SndSysFilterLocation arg2 ;
+    iSndSysSoftwareOutputFilter *arg3 = (iSndSysSoftwareOutputFilter *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iSndSysSourceSoftware_RemoveOutputFilter(self,Location,pFilter);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSourceSoftware, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSourceSoftware_RemoveOutputFilter" "', argument " "1"" of type '" "iSndSysSourceSoftware *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSourceSoftware * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSourceSoftware_RemoveOutputFilter" "', argument " "2"" of type '" "SndSysFilterLocation""'");
+    } 
+    arg2 = static_cast< SndSysFilterLocation >(val2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iSndSysSoftwareOutputFilter, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iSndSysSourceSoftware_RemoveOutputFilter" "', argument " "3"" of type '" "iSndSysSoftwareOutputFilter *""'"); 
+    }
+    arg3 = reinterpret_cast< iSndSysSoftwareOutputFilter * >(argp3);
+    result = (bool)(arg1)->RemoveOutputFilter(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSndSysSourceSoftware) {
   {
     iSndSysSourceSoftware *arg1 = (iSndSysSourceSoftware *) 0 ;
@@ -81032,6 +83704,814 @@ XS(_wrap_delete_iSndSysSourceSoftware) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iSndSysSourceSoftware" "', argument " "1"" of type '" "iSndSysSourceSoftware *""'"); 
     }
     arg1 = reinterpret_cast< iSndSysSourceSoftware * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_iSndSysSourceOpenAL) {
+  {
+    iSndSysSourceOpenAL *arg1 = (iSndSysSourceOpenAL *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iSndSysSourceOpenAL(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSourceOpenAL, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iSndSysSourceOpenAL" "', argument " "1"" of type '" "iSndSysSourceOpenAL *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSourceOpenAL * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3D_SetPosition) {
+  {
+    iSndSysSource3D *arg1 = (iSndSysSource3D *) 0 ;
+    csVector3 arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3D_SetPosition(self,pos);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3D_SetPosition" "', argument " "1"" of type '" "iSndSysSource3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3D * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysSource3D_SetPosition" "', argument " "2"" of type '" "csVector3""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSndSysSource3D_SetPosition" "', argument " "2"" of type '" "csVector3""'");
+      } else {
+        arg2 = *(reinterpret_cast< csVector3 * >(argp2));
+      }
+    }
+    (arg1)->SetPosition(arg2);
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3D_GetPosition) {
+  {
+    iSndSysSource3D *arg1 = (iSndSysSource3D *) 0 ;
+    csVector3 result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3D_GetPosition(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3D_GetPosition" "', argument " "1"" of type '" "iSndSysSource3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3D * >(argp1);
+    result = (arg1)->GetPosition();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3D_SetMinimumDistance) {
+  {
+    iSndSysSource3D *arg1 = (iSndSysSource3D *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3D_SetMinimumDistance(self,distance);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3D_SetMinimumDistance" "', argument " "1"" of type '" "iSndSysSource3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3D * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSource3D_SetMinimumDistance" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetMinimumDistance(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3D_SetMaximumDistance) {
+  {
+    iSndSysSource3D *arg1 = (iSndSysSource3D *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3D_SetMaximumDistance(self,distance);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3D_SetMaximumDistance" "', argument " "1"" of type '" "iSndSysSource3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3D * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSource3D_SetMaximumDistance" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetMaximumDistance(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3D_GetMinimumDistance) {
+  {
+    iSndSysSource3D *arg1 = (iSndSysSource3D *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3D_GetMinimumDistance(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3D_GetMinimumDistance" "', argument " "1"" of type '" "iSndSysSource3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3D * >(argp1);
+    result = (float)(arg1)->GetMinimumDistance();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3D_GetMaximumDistance) {
+  {
+    iSndSysSource3D *arg1 = (iSndSysSource3D *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3D_GetMaximumDistance(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3D_GetMaximumDistance" "', argument " "1"" of type '" "iSndSysSource3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3D * >(argp1);
+    result = (float)(arg1)->GetMaximumDistance();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_iSndSysSource3D) {
+  {
+    iSndSysSource3D *arg1 = (iSndSysSource3D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iSndSysSource3D(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3D, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iSndSysSource3D" "', argument " "1"" of type '" "iSndSysSource3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3D * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectionalSimple_SetDirection) {
+  {
+    iSndSysSource3DDirectionalSimple *arg1 = (iSndSysSource3DDirectionalSimple *) 0 ;
+    csVector3 arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectionalSimple_SetDirection(self,dir);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectionalSimple, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectionalSimple_SetDirection" "', argument " "1"" of type '" "iSndSysSource3DDirectionalSimple *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectionalSimple * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysSource3DDirectionalSimple_SetDirection" "', argument " "2"" of type '" "csVector3""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSndSysSource3DDirectionalSimple_SetDirection" "', argument " "2"" of type '" "csVector3""'");
+      } else {
+        arg2 = *(reinterpret_cast< csVector3 * >(argp2));
+      }
+    }
+    (arg1)->SetDirection(arg2);
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectionalSimple_GetDirection) {
+  {
+    iSndSysSource3DDirectionalSimple *arg1 = (iSndSysSource3DDirectionalSimple *) 0 ;
+    csVector3 result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectionalSimple_GetDirection(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectionalSimple, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectionalSimple_GetDirection" "', argument " "1"" of type '" "iSndSysSource3DDirectionalSimple *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectionalSimple * >(argp1);
+    result = (arg1)->GetDirection();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectionalSimple_SetDirectionalRadiation) {
+  {
+    iSndSysSource3DDirectionalSimple *arg1 = (iSndSysSource3DDirectionalSimple *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectionalSimple_SetDirectionalRadiation(self,rad);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectionalSimple, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectionalSimple_SetDirectionalRadiation" "', argument " "1"" of type '" "iSndSysSource3DDirectionalSimple *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectionalSimple * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSource3DDirectionalSimple_SetDirectionalRadiation" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetDirectionalRadiation(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectionalSimple_GetDirectionalRadiation) {
+  {
+    iSndSysSource3DDirectionalSimple *arg1 = (iSndSysSource3DDirectionalSimple *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectionalSimple_GetDirectionalRadiation(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectionalSimple, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectionalSimple_GetDirectionalRadiation" "', argument " "1"" of type '" "iSndSysSource3DDirectionalSimple *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectionalSimple * >(argp1);
+    result = (float)(arg1)->GetDirectionalRadiation();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_iSndSysSource3DDirectionalSimple) {
+  {
+    iSndSysSource3DDirectionalSimple *arg1 = (iSndSysSource3DDirectionalSimple *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iSndSysSource3DDirectionalSimple(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectionalSimple, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iSndSysSource3DDirectionalSimple" "', argument " "1"" of type '" "iSndSysSource3DDirectionalSimple *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectionalSimple * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectional_SetDirection) {
+  {
+    iSndSysSource3DDirectional *arg1 = (iSndSysSource3DDirectional *) 0 ;
+    csVector3 arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectional_SetDirection(self,dir);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectional, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectional_SetDirection" "', argument " "1"" of type '" "iSndSysSource3DDirectional *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectional * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysSource3DDirectional_SetDirection" "', argument " "2"" of type '" "csVector3""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSndSysSource3DDirectional_SetDirection" "', argument " "2"" of type '" "csVector3""'");
+      } else {
+        arg2 = *(reinterpret_cast< csVector3 * >(argp2));
+      }
+    }
+    (arg1)->SetDirection(arg2);
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectional_GetDirection) {
+  {
+    iSndSysSource3DDirectional *arg1 = (iSndSysSource3DDirectional *) 0 ;
+    csVector3 result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectional_GetDirection(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectional, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectional_GetDirection" "', argument " "1"" of type '" "iSndSysSource3DDirectional *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectional * >(argp1);
+    result = (arg1)->GetDirection();
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectional_SetDirectionalRadiationInnerCone) {
+  {
+    iSndSysSource3DDirectional *arg1 = (iSndSysSource3DDirectional *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectional_SetDirectionalRadiationInnerCone(self,rad);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectional, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectional_SetDirectionalRadiationInnerCone" "', argument " "1"" of type '" "iSndSysSource3DDirectional *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectional * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSource3DDirectional_SetDirectionalRadiationInnerCone" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetDirectionalRadiationInnerCone(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectional_SetDirectionalRadiationOuterCone) {
+  {
+    iSndSysSource3DDirectional *arg1 = (iSndSysSource3DDirectional *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectional_SetDirectionalRadiationOuterCone(self,rad);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectional, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectional_SetDirectionalRadiationOuterCone" "', argument " "1"" of type '" "iSndSysSource3DDirectional *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectional * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSource3DDirectional_SetDirectionalRadiationOuterCone" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetDirectionalRadiationOuterCone(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectional_SetDirectionalRadiationOuterGain) {
+  {
+    iSndSysSource3DDirectional *arg1 = (iSndSysSource3DDirectional *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectional_SetDirectionalRadiationOuterGain(self,gain);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectional, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectional_SetDirectionalRadiationOuterGain" "', argument " "1"" of type '" "iSndSysSource3DDirectional *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectional * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysSource3DDirectional_SetDirectionalRadiationOuterGain" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetDirectionalRadiationOuterGain(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectional_GetDirectionalRadiationInnerCone) {
+  {
+    iSndSysSource3DDirectional *arg1 = (iSndSysSource3DDirectional *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectional_GetDirectionalRadiationInnerCone(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectional, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectional_GetDirectionalRadiationInnerCone" "', argument " "1"" of type '" "iSndSysSource3DDirectional *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectional * >(argp1);
+    result = (float)(arg1)->GetDirectionalRadiationInnerCone();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectional_GetDirectionalRadiationOuterCone) {
+  {
+    iSndSysSource3DDirectional *arg1 = (iSndSysSource3DDirectional *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectional_GetDirectionalRadiationOuterCone(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectional, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectional_GetDirectionalRadiationOuterCone" "', argument " "1"" of type '" "iSndSysSource3DDirectional *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectional * >(argp1);
+    result = (float)(arg1)->GetDirectionalRadiationOuterCone();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDirectional_GetDirectionalRadiationOuterGain) {
+  {
+    iSndSysSource3DDirectional *arg1 = (iSndSysSource3DDirectional *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3DDirectional_GetDirectionalRadiationOuterGain(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectional, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDirectional_GetDirectionalRadiationOuterGain" "', argument " "1"" of type '" "iSndSysSource3DDirectional *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectional * >(argp1);
+    result = (float)(arg1)->GetDirectionalRadiationOuterGain();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_iSndSysSource3DDirectional) {
+  {
+    iSndSysSource3DDirectional *arg1 = (iSndSysSource3DDirectional *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iSndSysSource3DDirectional(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDirectional, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iSndSysSource3DDirectional" "', argument " "1"" of type '" "iSndSysSource3DDirectional *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDirectional * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDoppler_SetVelocity) {
+  {
+    iSndSysSource3DDoppler *arg1 = (iSndSysSource3DDoppler *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysSource3DDoppler_SetVelocity(self,Velocity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDoppler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDoppler_SetVelocity" "', argument " "1"" of type '" "iSndSysSource3DDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDoppler * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysSource3DDoppler_SetVelocity" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSndSysSource3DDoppler_SetVelocity" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetVelocity((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3DDoppler_GetVelocity) {
+  {
+    iSndSysSource3DDoppler *arg1 = (iSndSysSource3DDoppler *) 0 ;
+    csVector3 *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysSource3DDoppler_GetVelocity(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDoppler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysSource3DDoppler_GetVelocity" "', argument " "1"" of type '" "iSndSysSource3DDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDoppler * >(argp1);
+    {
+      csVector3 const &_result_ref = (arg1)->GetVelocity();
+      result = (csVector3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_iSndSysSource3DDoppler) {
+  {
+    iSndSysSource3DDoppler *arg1 = (iSndSysSource3DDoppler *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iSndSysSource3DDoppler(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysSource3DDoppler, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iSndSysSource3DDoppler" "', argument " "1"" of type '" "iSndSysSource3DDoppler *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysSource3DDoppler * >(argp1);
     delete arg1;
     
     
@@ -83442,6 +86922,89 @@ XS(_wrap_delete_iSndSysRendererSoftware) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iSndSysRendererSoftware" "', argument " "1"" of type '" "iSndSysRendererSoftware *""'"); 
     }
     arg1 = reinterpret_cast< iSndSysRendererSoftware * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysRendererOpenAL_LockWait) {
+  {
+    iSndSysRendererOpenAL *arg1 = (iSndSysRendererOpenAL *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysRendererOpenAL_LockWait(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysRendererOpenAL, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysRendererOpenAL_LockWait" "', argument " "1"" of type '" "iSndSysRendererOpenAL *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysRendererOpenAL * >(argp1);
+    result = (bool)(arg1)->LockWait();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysRendererOpenAL_Release) {
+  {
+    iSndSysRendererOpenAL *arg1 = (iSndSysRendererOpenAL *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysRendererOpenAL_Release(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysRendererOpenAL, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysRendererOpenAL_Release" "', argument " "1"" of type '" "iSndSysRendererOpenAL *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysRendererOpenAL * >(argp1);
+    (arg1)->Release();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_iSndSysRendererOpenAL) {
+  {
+    iSndSysRendererOpenAL *arg1 = (iSndSysRendererOpenAL *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iSndSysRendererOpenAL(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysRendererOpenAL, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iSndSysRendererOpenAL" "', argument " "1"" of type '" "iSndSysRendererOpenAL *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysRendererOpenAL * >(argp1);
     delete arg1;
     
     
@@ -92612,6 +96175,306 @@ XS(_wrap_iDynamicSystem_GetDefaultMoveCallback) {
 }
 
 
+XS(_wrap_iDynamicSystem_AttachColliderConvexMesh__SWIG_0) {
+  {
+    iDynamicSystem *arg1 = (iDynamicSystem *) 0 ;
+    iMeshWrapper *arg2 = (iMeshWrapper *) 0 ;
+    csOrthoTransform *arg3 = 0 ;
+    float arg4 ;
+    float arg5 ;
+    float arg6 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    float val4 ;
+    int ecode4 = 0 ;
+    float val5 ;
+    int ecode5 = 0 ;
+    float val6 ;
+    int ecode6 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 6) || (items > 6)) {
+      SWIG_croak("Usage: iDynamicSystem_AttachColliderConvexMesh(self,mesh,trans,friction,elasticity,softness);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "1"" of type '" "iDynamicSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicSystem * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "2"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMeshWrapper * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csOrthoTransform,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "3"" of type '" "csOrthoTransform const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "3"" of type '" "csOrthoTransform const &""'"); 
+    }
+    arg3 = reinterpret_cast< csOrthoTransform * >(argp3);
+    ecode4 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "4"" of type '" "float""'");
+    } 
+    arg4 = static_cast< float >(val4);
+    ecode5 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "5"" of type '" "float""'");
+    } 
+    arg5 = static_cast< float >(val5);
+    ecode6 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "6"" of type '" "float""'");
+    } 
+    arg6 = static_cast< float >(val6);
+    result = (bool)(arg1)->AttachColliderConvexMesh(arg2,(csOrthoTransform const &)*arg3,arg4,arg5,arg6);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDynamicSystem_AttachColliderConvexMesh__SWIG_1) {
+  {
+    iDynamicSystem *arg1 = (iDynamicSystem *) 0 ;
+    iMeshWrapper *arg2 = (iMeshWrapper *) 0 ;
+    csOrthoTransform *arg3 = 0 ;
+    float arg4 ;
+    float arg5 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    float val4 ;
+    int ecode4 = 0 ;
+    float val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iDynamicSystem_AttachColliderConvexMesh(self,mesh,trans,friction,elasticity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "1"" of type '" "iDynamicSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicSystem * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "2"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMeshWrapper * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csOrthoTransform,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "3"" of type '" "csOrthoTransform const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "3"" of type '" "csOrthoTransform const &""'"); 
+    }
+    arg3 = reinterpret_cast< csOrthoTransform * >(argp3);
+    ecode4 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "4"" of type '" "float""'");
+    } 
+    arg4 = static_cast< float >(val4);
+    ecode5 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iDynamicSystem_AttachColliderConvexMesh" "', argument " "5"" of type '" "float""'");
+    } 
+    arg5 = static_cast< float >(val5);
+    result = (bool)(arg1)->AttachColliderConvexMesh(arg2,(csOrthoTransform const &)*arg3,arg4,arg5);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDynamicSystem_AttachColliderConvexMesh) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 5) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDynamicSystem, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iMeshWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csOrthoTransform, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 6) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDynamicSystem, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iMeshWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csOrthoTransform, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDynamicSystem_AttachColliderConvexMesh__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDynamicSystem_AttachColliderConvexMesh__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iDynamicSystem_AttachColliderConvexMesh'");
+  XSRETURN(0);
+}
+
+
 XS(_wrap_iDynamicSystem_AttachColliderMesh__SWIG_0) {
   {
     iDynamicSystem *arg1 = (iDynamicSystem *) 0 ;
@@ -95258,6 +99121,346 @@ XS(_wrap_iRigidBody_GetGroup) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iRigidBody_AttachColliderConvexMesh__SWIG_0) {
+  {
+    iRigidBody *arg1 = (iRigidBody *) 0 ;
+    iMeshWrapper *arg2 = (iMeshWrapper *) 0 ;
+    csOrthoTransform *arg3 = 0 ;
+    float arg4 ;
+    float arg5 ;
+    float arg6 ;
+    float arg7 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    float val4 ;
+    int ecode4 = 0 ;
+    float val5 ;
+    int ecode5 = 0 ;
+    float val6 ;
+    int ecode6 = 0 ;
+    float val7 ;
+    int ecode7 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 7) || (items > 7)) {
+      SWIG_croak("Usage: iRigidBody_AttachColliderConvexMesh(self,mesh,trans,friction,density,elasticity,softness);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iRigidBody, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "1"" of type '" "iRigidBody *""'"); 
+    }
+    arg1 = reinterpret_cast< iRigidBody * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "2"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMeshWrapper * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csOrthoTransform,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "3"" of type '" "csOrthoTransform const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "3"" of type '" "csOrthoTransform const &""'"); 
+    }
+    arg3 = reinterpret_cast< csOrthoTransform * >(argp3);
+    ecode4 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "4"" of type '" "float""'");
+    } 
+    arg4 = static_cast< float >(val4);
+    ecode5 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "5"" of type '" "float""'");
+    } 
+    arg5 = static_cast< float >(val5);
+    ecode6 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "6"" of type '" "float""'");
+    } 
+    arg6 = static_cast< float >(val6);
+    ecode7 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
+    if (!SWIG_IsOK(ecode7)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "7"" of type '" "float""'");
+    } 
+    arg7 = static_cast< float >(val7);
+    result = (bool)(arg1)->AttachColliderConvexMesh(arg2,(csOrthoTransform const &)*arg3,arg4,arg5,arg6,arg7);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iRigidBody_AttachColliderConvexMesh__SWIG_1) {
+  {
+    iRigidBody *arg1 = (iRigidBody *) 0 ;
+    iMeshWrapper *arg2 = (iMeshWrapper *) 0 ;
+    csOrthoTransform *arg3 = 0 ;
+    float arg4 ;
+    float arg5 ;
+    float arg6 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    float val4 ;
+    int ecode4 = 0 ;
+    float val5 ;
+    int ecode5 = 0 ;
+    float val6 ;
+    int ecode6 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 6) || (items > 6)) {
+      SWIG_croak("Usage: iRigidBody_AttachColliderConvexMesh(self,mesh,trans,friction,density,elasticity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iRigidBody, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "1"" of type '" "iRigidBody *""'"); 
+    }
+    arg1 = reinterpret_cast< iRigidBody * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "2"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMeshWrapper * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csOrthoTransform,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "3"" of type '" "csOrthoTransform const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "3"" of type '" "csOrthoTransform const &""'"); 
+    }
+    arg3 = reinterpret_cast< csOrthoTransform * >(argp3);
+    ecode4 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "4"" of type '" "float""'");
+    } 
+    arg4 = static_cast< float >(val4);
+    ecode5 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "5"" of type '" "float""'");
+    } 
+    arg5 = static_cast< float >(val5);
+    ecode6 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iRigidBody_AttachColliderConvexMesh" "', argument " "6"" of type '" "float""'");
+    } 
+    arg6 = static_cast< float >(val6);
+    result = (bool)(arg1)->AttachColliderConvexMesh(arg2,(csOrthoTransform const &)*arg3,arg4,arg5,arg6);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iRigidBody_AttachColliderConvexMesh) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 6) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iRigidBody, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iMeshWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csOrthoTransform, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 7) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iRigidBody, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iMeshWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csOrthoTransform, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iRigidBody_AttachColliderConvexMesh__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iRigidBody_AttachColliderConvexMesh__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iRigidBody_AttachColliderConvexMesh'");
+  XSRETURN(0);
 }
 
 
@@ -98848,6 +103051,44 @@ XS(_wrap_iDynamicsSystemCollider_CreatePlaneGeometry) {
 }
 
 
+XS(_wrap_iDynamicsSystemCollider_CreateConvexMeshGeometry) {
+  {
+    iDynamicsSystemCollider *arg1 = (iDynamicsSystemCollider *) 0 ;
+    iMeshWrapper *arg2 = (iMeshWrapper *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iDynamicsSystemCollider_CreateConvexMeshGeometry(self,mesh);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicsSystemCollider, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicsSystemCollider_CreateConvexMeshGeometry" "', argument " "1"" of type '" "iDynamicsSystemCollider *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicsSystemCollider * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDynamicsSystemCollider_CreateConvexMeshGeometry" "', argument " "2"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMeshWrapper * >(argp2);
+    result = (bool)(arg1)->CreateConvexMeshGeometry(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iDynamicsSystemCollider_CreateMeshGeometry) {
   {
     iDynamicsSystemCollider *arg1 = (iDynamicsSystemCollider *) 0 ;
@@ -98961,6 +103202,54 @@ XS(_wrap_iDynamicsSystemCollider_CreateCapsuleGeometry) {
     } 
     arg3 = static_cast< float >(val3);
     result = (bool)(arg1)->CreateCapsuleGeometry(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDynamicsSystemCollider_CreateCylinderGeometry) {
+  {
+    iDynamicsSystemCollider *arg1 = (iDynamicsSystemCollider *) 0 ;
+    float arg2 ;
+    float arg3 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    float val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iDynamicsSystemCollider_CreateCylinderGeometry(self,length,radius);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicsSystemCollider, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicsSystemCollider_CreateCylinderGeometry" "', argument " "1"" of type '" "iDynamicsSystemCollider *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicsSystemCollider * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iDynamicsSystemCollider_CreateCylinderGeometry" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    ecode3 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iDynamicsSystemCollider_CreateCylinderGeometry" "', argument " "3"" of type '" "float""'");
+    } 
+    arg3 = static_cast< float >(val3);
+    result = (bool)(arg1)->CreateCylinderGeometry(arg2,arg3);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -140986,7 +145275,7 @@ XS(_wrap_GetFlippedCullMode) {
 }
 
 
-XS(_wrap_new_RenderMeshModes) {
+XS(_wrap_new_RenderMeshModes__SWIG_0) {
   {
     CS::Graphics::RenderMeshModes *result = 0 ;
     int argvi = 0;
@@ -141001,6 +145290,86 @@ XS(_wrap_new_RenderMeshModes) {
   fail:
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_new_RenderMeshModes__SWIG_1) {
+  {
+    CS::Graphics::RenderMeshModes *arg1 = 0 ;
+    CS::Graphics::RenderMeshModes *result = 0 ;
+    void *argp1 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: new_RenderMeshModes(x);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_CS__Graphics__RenderMeshModes,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_RenderMeshModes" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_RenderMeshModes" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
+    result = (CS::Graphics::RenderMeshModes *)new CS::Graphics::RenderMeshModes((CS::Graphics::RenderMeshModes const &)*arg1);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_CS__Graphics__RenderMeshModes, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_new_RenderMeshModes) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 0) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_RenderMeshModes__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_RenderMeshModes__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'new_RenderMeshModes'");
+  XSRETURN(0);
 }
 
 
@@ -207040,21 +211409,15 @@ XS(_wrap_iGenMeshAnimationControl_Update) {
   {
     iGenMeshAnimationControl *arg1 = (iGenMeshAnimationControl *) 0 ;
     csTicks arg2 ;
-    int arg3 ;
-    uint32 arg4 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     unsigned int val2 ;
     int ecode2 = 0 ;
-    int val3 ;
-    int ecode3 = 0 ;
-    unsigned long val4 ;
-    int ecode4 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 4) || (items > 4)) {
-      SWIG_croak("Usage: iGenMeshAnimationControl_Update(self,current,num_verts,version_id);");
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iGenMeshAnimationControl_Update(self,current);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGenMeshAnimationControl, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -207066,26 +211429,12 @@ XS(_wrap_iGenMeshAnimationControl_Update) {
       SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGenMeshAnimationControl_Update" "', argument " "2"" of type '" "csTicks""'");
     } 
     arg2 = static_cast< csTicks >(val2);
-    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGenMeshAnimationControl_Update" "', argument " "3"" of type '" "int""'");
-    } 
-    arg3 = static_cast< int >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGenMeshAnimationControl_Update" "', argument " "4"" of type '" "uint32""'");
-    } 
-    arg4 = static_cast< uint32 >(val4);
-    (arg1)->Update(arg2,arg3,arg4);
-    
-    
+    (arg1)->Update(arg2);
     
     
     
     XSRETURN(argvi);
   fail:
-    
-    
     
     
     SWIG_croak_null();
@@ -207381,6 +211730,91 @@ XS(_wrap_delete_iGenMeshAnimationControl) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iGenMeshAnimationControl" "', argument " "1"" of type '" "iGenMeshAnimationControl *""'"); 
     }
     arg1 = reinterpret_cast< iGenMeshAnimationControl * >(argp1);
+    delete arg1;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGenMeshAnimationControl1_4_Update) {
+  {
+    iGenMeshAnimationControl1_4 *arg1 = (iGenMeshAnimationControl1_4 *) 0 ;
+    csTicks arg2 ;
+    int arg3 ;
+    uint32 arg4 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    unsigned long val4 ;
+    int ecode4 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iGenMeshAnimationControl1_4_Update(self,current,num_verts,version_id);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGenMeshAnimationControl1_4, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGenMeshAnimationControl1_4_Update" "', argument " "1"" of type '" "iGenMeshAnimationControl1_4 *""'"); 
+    }
+    arg1 = reinterpret_cast< iGenMeshAnimationControl1_4 * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGenMeshAnimationControl1_4_Update" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGenMeshAnimationControl1_4_Update" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGenMeshAnimationControl1_4_Update" "', argument " "4"" of type '" "uint32""'");
+    } 
+    arg4 = static_cast< uint32 >(val4);
+    (arg1)->Update(arg2,arg3,arg4);
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_iGenMeshAnimationControl1_4) {
+  {
+    iGenMeshAnimationControl1_4 *arg1 = (iGenMeshAnimationControl1_4 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iGenMeshAnimationControl1_4(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGenMeshAnimationControl1_4, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iGenMeshAnimationControl1_4" "', argument " "1"" of type '" "iGenMeshAnimationControl1_4 *""'"); 
+    }
+    arg1 = reinterpret_cast< iGenMeshAnimationControl1_4 * >(argp1);
     delete arg1;
     
     
@@ -280125,6 +284559,45 @@ XS(_wrap_iRegion_FindMaterial) {
 }
 
 
+XS(_wrap_iRegion_FindShader) {
+  {
+    iRegion *arg1 = (iRegion *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iShader *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iRegion_FindShader(self,iName);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iRegion, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iRegion_FindShader" "', argument " "1"" of type '" "iRegion *""'"); 
+    }
+    arg1 = reinterpret_cast< iRegion * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iRegion_FindShader" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (iShader *)(arg1)->FindShader((char const *)arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShader, 0 | SWIG_SHADOW); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iRegion_FindCameraPosition) {
   {
     iRegion *arg1 = (iRegion *) 0 ;
@@ -304600,6 +309073,9 @@ static void *_p_p_iMeshObjectTypeTo_p_p_iBase(void *x) {
 static void *_p_p_iMovieRecorderTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iMovieRecorder **) x));
 }
+static void *_p_p_iSndSysSource3DDirectionalTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysSource3DDirectional **) x));
+}
 static void *_p_p_iSprite2DStateTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iSprite2DFactoryState *) ((iSprite2DState **) x));
 }
@@ -304615,6 +309091,9 @@ static void *_p_p_iMovableTo_p_p_iBase(void *x) {
 static void *_p_p_iSceneNodeArrayTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iArrayReadOnly<iSceneNode * > *) ((iSceneNodeArray **) x));
 }
+static void *_p_p_iSndSysRendererOpenALTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysRendererOpenAL **) x));
+}
 static void *_p_p_iShaderVariableContextTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iShaderVariableContext **) x));
 }
@@ -304627,20 +309106,23 @@ static void *_p_p_iDynamicSystemTo_p_p_iBase(void *x) {
 static void *_p_p_iCollideSystemTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iCollideSystem **) x));
 }
-static void *_p_p_iArrayChangeAllTcsVector3_tTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iArrayReadOnly<csVector3 > *)(iArrayChangeElements<csVector3 > *) ((iArrayChangeAll<csVector3 > **) x));
-}
-static void *_p_p_iArrayChangeElementsTcsVector3_tTo_p_p_iBase(void *x) {
-    return (void *)((iBase **) (iArrayReadOnly<csVector3 > *) ((iArrayChangeElements<csVector3 > **) x));
+static void *_p_p_iSndSysSoftwareFilter3DTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysSoftwareFilter3D **) x));
 }
 static void *_p_p_iArrayReadOnlyTcsVector3_tTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iArrayReadOnly<csVector3 > **) x));
 }
-static void *_p_p_iSndSysSoftwareFilter3DTo_p_p_iBase(void *x) {
-    return (void *)((iBase **)  ((iSndSysSoftwareFilter3D **) x));
+static void *_p_p_iArrayChangeElementsTcsVector3_tTo_p_p_iBase(void *x) {
+    return (void *)((iBase **) (iArrayReadOnly<csVector3 > *) ((iArrayChangeElements<csVector3 > **) x));
+}
+static void *_p_p_iArrayChangeAllTcsVector3_tTo_p_p_iBase(void *x) {
+    return (void *)((iBase **) (iArrayReadOnly<csVector3 > *)(iArrayChangeElements<csVector3 > *) ((iArrayChangeAll<csVector3 > **) x));
 }
 static void *_p_p_iParticleSystemTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iParticleSystemBase *) ((iParticleSystem **) x));
+}
+static void *_p_p_iSndSysSource3DTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysSource3D **) x));
 }
 static void *_p_p_iShaderCompilerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iShaderCompiler **) x));
@@ -304747,6 +309229,12 @@ static void *_p_p_csImageBaseTo_p_p_iBase(void *x) {
 static void *_p_p_iAnimTimeUpdateHandlerTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iAnimTimeUpdateHandler **) x));
 }
+static void *_p_p_iGenMeshAnimationControl1_4To_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iGenMeshAnimationControl1_4 **) x));
+}
+static void *_p_p_iSndSysSourceOpenALTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysSourceOpenAL **) x));
+}
 static void *_p_p_iPortalTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iPortal **) x));
 }
@@ -304758,6 +309246,9 @@ static void *_p_p_scfImplementation1TcsImageBase_iImage_tTo_p_p_iBase(void *x) {
 }
 static void *_p_p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iImage *)(scfImplementation1<csImageBase,iImage > *)(csImageBase *) ((scfImplementationExt0<csImageMemory,csImageBase > **) x));
+}
+static void *_p_p_iSndSysSource3DDirectionalSimpleTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysSource3DDirectionalSimple **) x));
 }
 static void *_p_p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iArrayReadOnly<csSprite2DVertex > **) x));
@@ -304791,6 +309282,12 @@ static void *_p_p_iLightingProcessInfoTo_p_p_iBase(void *x) {
 }
 static void *_p_p_iSpriteSocketTo_p_p_iBase(void *x) {
     return (void *)((iBase **)  ((iSpriteSocket **) x));
+}
+static void *_p_p_iSndSysSource3DDopplerTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysSource3DDoppler **) x));
+}
+static void *_p_p_iSndSysListenerDopplerTo_p_p_iBase(void *x) {
+    return (void *)((iBase **)  ((iSndSysListenerDoppler **) x));
 }
 static void *_p_p_iParticleBuiltinEmitterBaseTo_p_p_iBase(void *x) {
     return (void *)((iBase **) (iParticleEmitter *) ((iParticleBuiltinEmitterBase **) x));
@@ -305497,6 +309994,9 @@ static void *_p_iMeshObjectTypeTo_p_iBase(void *x) {
 static void *_p_iMovieRecorderTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iMovieRecorder *) x));
 }
+static void *_p_iSndSysSource3DDirectionalTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSource3DDirectional *) x));
+}
 static void *_p_iSprite2DStateTo_p_iBase(void *x) {
     return (void *)((iBase *) (iSprite2DFactoryState *) ((iSprite2DState *) x));
 }
@@ -305512,6 +310012,9 @@ static void *_p_iMovableTo_p_iBase(void *x) {
 static void *_p_iSceneNodeArrayTo_p_iBase(void *x) {
     return (void *)((iBase *) (iArrayReadOnly<iSceneNode * > *) ((iSceneNodeArray *) x));
 }
+static void *_p_iSndSysRendererOpenALTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysRendererOpenAL *) x));
+}
 static void *_p_iShaderVariableContextTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iShaderVariableContext *) x));
 }
@@ -305524,20 +310027,23 @@ static void *_p_iDynamicSystemTo_p_iBase(void *x) {
 static void *_p_iCollideSystemTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iCollideSystem *) x));
 }
-static void *_p_iArrayChangeAllTcsVector3_tTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iArrayReadOnly<csVector3 > *)(iArrayChangeElements<csVector3 > *) ((iArrayChangeAll<csVector3 > *) x));
-}
-static void *_p_iArrayChangeElementsTcsVector3_tTo_p_iBase(void *x) {
-    return (void *)((iBase *) (iArrayReadOnly<csVector3 > *) ((iArrayChangeElements<csVector3 > *) x));
+static void *_p_iSndSysSoftwareFilter3DTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSoftwareFilter3D *) x));
 }
 static void *_p_iArrayReadOnlyTcsVector3_tTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iArrayReadOnly<csVector3 > *) x));
 }
-static void *_p_iSndSysSoftwareFilter3DTo_p_iBase(void *x) {
-    return (void *)((iBase *)  ((iSndSysSoftwareFilter3D *) x));
+static void *_p_iArrayChangeElementsTcsVector3_tTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iArrayReadOnly<csVector3 > *) ((iArrayChangeElements<csVector3 > *) x));
+}
+static void *_p_iArrayChangeAllTcsVector3_tTo_p_iBase(void *x) {
+    return (void *)((iBase *) (iArrayReadOnly<csVector3 > *)(iArrayChangeElements<csVector3 > *) ((iArrayChangeAll<csVector3 > *) x));
 }
 static void *_p_iParticleSystemTo_p_iBase(void *x) {
     return (void *)((iBase *) (iParticleSystemBase *) ((iParticleSystem *) x));
+}
+static void *_p_iSndSysSource3DTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSource3D *) x));
 }
 static void *_p_iShaderCompilerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iShaderCompiler *) x));
@@ -305644,6 +310150,12 @@ static void *_p_csImageBaseTo_p_iBase(void *x) {
 static void *_p_iAnimTimeUpdateHandlerTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iAnimTimeUpdateHandler *) x));
 }
+static void *_p_iGenMeshAnimationControl1_4To_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iGenMeshAnimationControl1_4 *) x));
+}
+static void *_p_iSndSysSourceOpenALTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSourceOpenAL *) x));
+}
 static void *_p_iPortalTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iPortal *) x));
 }
@@ -305655,6 +310167,9 @@ static void *_p_scfImplementation1TcsImageBase_iImage_tTo_p_iBase(void *x) {
 }
 static void *_p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_iBase(void *x) {
     return (void *)((iBase *) (iImage *)(scfImplementation1<csImageBase,iImage > *)(csImageBase *) ((scfImplementationExt0<csImageMemory,csImageBase > *) x));
+}
+static void *_p_iSndSysSource3DDirectionalSimpleTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSource3DDirectionalSimple *) x));
 }
 static void *_p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iArrayReadOnly<csSprite2DVertex > *) x));
@@ -305688,6 +310203,12 @@ static void *_p_iLightingProcessInfoTo_p_iBase(void *x) {
 }
 static void *_p_iSpriteSocketTo_p_iBase(void *x) {
     return (void *)((iBase *)  ((iSpriteSocket *) x));
+}
+static void *_p_iSndSysSource3DDopplerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysSource3DDoppler *) x));
+}
+static void *_p_iSndSysListenerDopplerTo_p_iBase(void *x) {
+    return (void *)((iBase *)  ((iSndSysListenerDoppler *) x));
 }
 static void *_p_iParticleBuiltinEmitterBaseTo_p_iBase(void *x) {
     return (void *)((iBase *) (iParticleEmitter *) ((iParticleBuiltinEmitterBase *) x));
@@ -306394,6 +310915,9 @@ static void *_p_f_p_iBase__p_iMeshObjectTypeTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iMovieRecorderTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iMovieRecorder *(*)(iBase *)) x));
 }
+static void *_p_f_p_iBase__p_iSndSysSource3DDirectionalTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSource3DDirectional *(*)(iBase *)) x));
+}
 static void *_p_f_p_iBase__p_iSprite2DStateTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iSprite2DFactoryState *) ((iSprite2DState *(*)(iBase *)) x));
 }
@@ -306409,6 +310933,9 @@ static void *_p_f_p_iBase__p_iMovableTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iSceneNodeArrayTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<iSceneNode * > *) ((iSceneNodeArray *(*)(iBase *)) x));
 }
+static void *_p_f_p_iBase__p_iSndSysRendererOpenALTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysRendererOpenAL *(*)(iBase *)) x));
+}
 static void *_p_f_p_iBase__p_iShaderVariableContextTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iShaderVariableContext *(*)(iBase *)) x));
 }
@@ -306421,20 +310948,23 @@ static void *_p_f_p_iBase__p_iDynamicSystemTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iCollideSystemTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iCollideSystem *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iArrayChangeAllTcsVector3_tTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csVector3 > *)(iArrayChangeElements<csVector3 > *) ((iArrayChangeAll<csVector3 > *(*)(iBase *)) x));
-}
-static void *_p_f_p_iBase__p_iArrayChangeElementsTcsVector3_tTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csVector3 > *) ((iArrayChangeElements<csVector3 > *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iSndSysSoftwareFilter3DTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareFilter3D *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iArrayReadOnlyTcsVector3_tTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iArrayReadOnly<csVector3 > *(*)(iBase *)) x));
 }
-static void *_p_f_p_iBase__p_iSndSysSoftwareFilter3DTo_p_f_p_iBase__p_iBase(void *x) {
-    return (void *)((iBase *(*)(iBase *))  ((iSndSysSoftwareFilter3D *(*)(iBase *)) x));
+static void *_p_f_p_iBase__p_iArrayChangeElementsTcsVector3_tTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csVector3 > *) ((iArrayChangeElements<csVector3 > *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iArrayChangeAllTcsVector3_tTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *)) (iArrayReadOnly<csVector3 > *)(iArrayChangeElements<csVector3 > *) ((iArrayChangeAll<csVector3 > *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iParticleSystemTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iParticleSystemBase *) ((iParticleSystem *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSource3DTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSource3D *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iShaderCompilerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iShaderCompiler *(*)(iBase *)) x));
@@ -306541,6 +311071,12 @@ static void *_p_f_p_iBase__p_csImageBaseTo_p_f_p_iBase__p_iBase(void *x) {
 static void *_p_f_p_iBase__p_iAnimTimeUpdateHandlerTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iAnimTimeUpdateHandler *(*)(iBase *)) x));
 }
+static void *_p_f_p_iBase__p_iGenMeshAnimationControl1_4To_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iGenMeshAnimationControl1_4 *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSourceOpenALTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSourceOpenAL *(*)(iBase *)) x));
+}
 static void *_p_f_p_iBase__p_iPortalTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iPortal *(*)(iBase *)) x));
 }
@@ -306552,6 +311088,9 @@ static void *_p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_tTo_p_f_p_iBa
 }
 static void *_p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iImage *)(scfImplementation1<csImageBase,iImage > *)(csImageBase *) ((scfImplementationExt0<csImageMemory,csImageBase > *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSource3DDirectionalSimpleTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSource3DDirectionalSimple *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iArrayReadOnly<csSprite2DVertex > *(*)(iBase *)) x));
@@ -306585,6 +311124,12 @@ static void *_p_f_p_iBase__p_iLightingProcessInfoTo_p_f_p_iBase__p_iBase(void *x
 }
 static void *_p_f_p_iBase__p_iSpriteSocketTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *))  ((iSpriteSocket *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysSource3DDopplerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysSource3DDoppler *(*)(iBase *)) x));
+}
+static void *_p_f_p_iBase__p_iSndSysListenerDopplerTo_p_f_p_iBase__p_iBase(void *x) {
+    return (void *)((iBase *(*)(iBase *))  ((iSndSysListenerDoppler *(*)(iBase *)) x));
 }
 static void *_p_f_p_iBase__p_iParticleBuiltinEmitterBaseTo_p_f_p_iBase__p_iBase(void *x) {
     return (void *)((iBase *(*)(iBase *)) (iParticleEmitter *) ((iParticleBuiltinEmitterBase *(*)(iBase *)) x));
@@ -307675,15 +312220,17 @@ static swig_type_info _swigt__p_f_p_iBase__p_iGraphics3D = {"_p_f_p_iBase__p_iGr
 static swig_type_info _swigt__p_f_p_iBase__p_csImageMemory = {"_p_f_p_iBase__p_csImageMemory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iVirtualClock = {"_p_f_p_iBase__p_iVirtualClock", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMeshObjectType = {"_p_f_p_iBase__p_iMeshObjectType", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iArrayChangeAllTcsVector3_t = {"_p_f_p_iBase__p_iArrayChangeAllTcsVector3_t", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t = {"_p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iArrayReadOnlyTcsVector3_t = {"_p_f_p_iBase__p_iArrayReadOnlyTcsVector3_t", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t = {"_p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iArrayChangeAllTcsVector3_t = {"_p_f_p_iBase__p_iArrayChangeAllTcsVector3_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMovieRecorder = {"_p_f_p_iBase__p_iMovieRecorder", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSprite2DState = {"_p_f_p_iBase__p_iSprite2DState", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSource3DDirectional = {"_p_f_p_iBase__p_iSndSysSource3DDirectional", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEmitterSphere = {"_p_f_p_iBase__p_iParticleBuiltinEmitterSphere", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iThingEnvironment = {"_p_f_p_iBase__p_iThingEnvironment", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iMovable = {"_p_f_p_iBase__p_iMovable", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSceneNodeArray = {"_p_f_p_iBase__p_iSceneNodeArray", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysRendererOpenAL = {"_p_f_p_iBase__p_iSndSysRendererOpenAL", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iShaderVariableContext = {"_p_f_p_iBase__p_iShaderVariableContext", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSectorList = {"_p_f_p_iBase__p_iSectorList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iDynamicSystem = {"_p_f_p_iBase__p_iDynamicSystem", 0, 0, 0, 0, 0};
@@ -307691,6 +312238,7 @@ static swig_type_info _swigt__p_f_p_iBase__p_iCollideSystem = {"_p_f_p_iBase__p_
 static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSoftwareFilter3D = {"_p_f_p_iBase__p_iSndSysSoftwareFilter3D", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleSystem = {"_p_f_p_iBase__p_iParticleSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t = {"_p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSource3D = {"_p_f_p_iBase__p_iSndSysSource3D", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iShaderCompiler = {"_p_f_p_iBase__p_iShaderCompiler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iLightingProcessData = {"_p_f_p_iBase__p_iLightingProcessData", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iLoaderPlugin = {"_p_f_p_iBase__p_iLoaderPlugin", 0, 0, 0, 0, 0};
@@ -307727,10 +312275,13 @@ static swig_type_info _swigt__p_f_p_iBase__p_iFrustumView = {"_p_f_p_iBase__p_iF
 static swig_type_info _swigt__p_f_p_iBase__p_iEventHandler = {"_p_f_p_iBase__p_iEventHandler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_csImageBase = {"_p_f_p_iBase__p_csImageBase", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iAnimTimeUpdateHandler = {"_p_f_p_iBase__p_iAnimTimeUpdateHandler", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iGenMeshAnimationControl1_4 = {"_p_f_p_iBase__p_iGenMeshAnimationControl1_4", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iArrayChangeElementsTcsCollisionPair_t = {"_p_f_p_iBase__p_iArrayChangeElementsTcsCollisionPair_t", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSourceOpenAL = {"_p_f_p_iBase__p_iSndSysSourceOpenAL", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iPortal = {"_p_f_p_iBase__p_iPortal", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iEngineSequenceParameters = {"_p_f_p_iBase__p_iEngineSequenceParameters", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iView = {"_p_f_p_iBase__p_iView", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSource3DDirectionalSimple = {"_p_f_p_iBase__p_iSndSysSource3DDirectionalSimple", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iTerrainCollisionPairArray = {"_p_f_p_iBase__p_iTerrainCollisionPairArray", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iGenMeshAnimationControlType = {"_p_f_p_iBase__p_iGenMeshAnimationControlType", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iKeyComposer = {"_p_f_p_iBase__p_iKeyComposer", 0, 0, 0, 0, 0};
@@ -307739,6 +312290,8 @@ static swig_type_info _swigt__p_f_p_iBase__p_iMaterialList = {"_p_f_p_iBase__p_i
 static swig_type_info _swigt__p_f_p_iBase__p_iLightingProcessInfo = {"_p_f_p_iBase__p_iLightingProcessInfo", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iJoint = {"_p_f_p_iBase__p_iJoint", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSpriteSocket = {"_p_f_p_iBase__p_iSpriteSocket", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysSource3DDoppler = {"_p_f_p_iBase__p_iSndSysSource3DDoppler", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_f_p_iBase__p_iSndSysListenerDoppler = {"_p_f_p_iBase__p_iSndSysListenerDoppler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBase = {"_p_f_p_iBase__p_iParticleBuiltinEmitterBase", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCone = {"_p_f_p_iBase__p_iParticleBuiltinEmitterCone", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_f_p_iBase__p_iSndSysRenderer = {"_p_f_p_iBase__p_iSndSysRenderer", 0, 0, 0, 0, 0};
@@ -307894,6 +312447,7 @@ static swig_type_info _swigt__p_iFontServer = {"_p_iFontServer", "iFontServer *"
 static swig_type_info _swigt__p_iFrustumView = {"_p_iFrustumView", "iFrustumView *", 0, 0, (void*)"cspace::iFrustumView", 0};
 static swig_type_info _swigt__p_iFrustumViewUserdata = {"_p_iFrustumViewUserdata", "iFrustumViewUserdata *", 0, 0, (void*)"cspace::iFrustumViewUserdata", 0};
 static swig_type_info _swigt__p_iGenMeshAnimationControl = {"_p_iGenMeshAnimationControl", "iGenMeshAnimationControl *", 0, 0, (void*)"cspace::iGenMeshAnimationControl", 0};
+static swig_type_info _swigt__p_iGenMeshAnimationControl1_4 = {"_p_iGenMeshAnimationControl1_4", "iGenMeshAnimationControl1_4 *", 0, 0, (void*)"cspace::iGenMeshAnimationControl1_4", 0};
 static swig_type_info _swigt__p_iGenMeshAnimationControlFactory = {"_p_iGenMeshAnimationControlFactory", "iGenMeshAnimationControlFactory *", 0, 0, (void*)"cspace::iGenMeshAnimationControlFactory", 0};
 static swig_type_info _swigt__p_iGenMeshAnimationControlType = {"_p_iGenMeshAnimationControlType", "iGenMeshAnimationControlType *", 0, 0, (void*)"cspace::iGenMeshAnimationControlType", 0};
 static swig_type_info _swigt__p_iGenMeshSkeletonControlState = {"_p_iGenMeshSkeletonControlState", "iGenMeshSkeletonControlState *", 0, 0, (void*)"cspace::iGenMeshSkeletonControlState", 0};
@@ -308052,16 +312606,23 @@ static swig_type_info _swigt__p_iSkeletonSocketFactory = {"_p_iSkeletonSocketFac
 static swig_type_info _swigt__p_iSkeletonUpdateCallback = {"_p_iSkeletonUpdateCallback", "iSkeletonUpdateCallback *", 0, 0, (void*)"cspace::iSkeletonUpdateCallback", 0};
 static swig_type_info _swigt__p_iSndSysData = {"_p_iSndSysData", "iSndSysData *", 0, 0, (void*)"cspace::iSndSysData", 0};
 static swig_type_info _swigt__p_iSndSysListener = {"_p_iSndSysListener", "iSndSysListener *", 0, 0, (void*)"cspace::iSndSysListener", 0};
+static swig_type_info _swigt__p_iSndSysListenerDoppler = {"_p_iSndSysListenerDoppler", "iSndSysListenerDoppler *", 0, 0, (void*)"cspace::iSndSysListenerDoppler", 0};
 static swig_type_info _swigt__p_iSndSysLoader = {"_p_iSndSysLoader", "iSndSysLoader *", 0, 0, (void*)"cspace::iSndSysLoader", 0};
 static swig_type_info _swigt__p_iSndSysManager = {"_p_iSndSysManager", "iSndSysManager *", 0, 0, (void*)"cspace::iSndSysManager", 0};
 static swig_type_info _swigt__p_iSndSysRenderer = {"_p_iSndSysRenderer", "iSndSysRenderer *", 0, 0, (void*)"cspace::iSndSysRenderer", 0};
 static swig_type_info _swigt__p_iSndSysRendererCallback = {"_p_iSndSysRendererCallback", "iSndSysRendererCallback *", 0, 0, (void*)"cspace::iSndSysRendererCallback", 0};
+static swig_type_info _swigt__p_iSndSysRendererOpenAL = {"_p_iSndSysRendererOpenAL", "iSndSysRendererOpenAL *", 0, 0, (void*)"cspace::iSndSysRendererOpenAL", 0};
 static swig_type_info _swigt__p_iSndSysRendererSoftware = {"_p_iSndSysRendererSoftware", "iSndSysRendererSoftware *", 0, 0, (void*)"cspace::iSndSysRendererSoftware", 0};
 static swig_type_info _swigt__p_iSndSysSoftwareDriver = {"_p_iSndSysSoftwareDriver", "iSndSysSoftwareDriver *", 0, 0, (void*)"cspace::iSndSysSoftwareDriver", 0};
 static swig_type_info _swigt__p_iSndSysSoftwareFilter3D = {"_p_iSndSysSoftwareFilter3D", "iSndSysSoftwareFilter3D *", 0, 0, (void*)"cspace::iSndSysSoftwareFilter3D", 0};
 static swig_type_info _swigt__p_iSndSysSoftwareFilter3DProperties = {"_p_iSndSysSoftwareFilter3DProperties", "iSndSysSoftwareFilter3DProperties *", 0, 0, (void*)"cspace::iSndSysSoftwareFilter3DProperties", 0};
 static swig_type_info _swigt__p_iSndSysSoftwareOutputFilter = {"_p_iSndSysSoftwareOutputFilter", "iSndSysSoftwareOutputFilter *", 0, 0, (void*)"cspace::iSndSysSoftwareOutputFilter", 0};
 static swig_type_info _swigt__p_iSndSysSource = {"_p_iSndSysSource", "iSndSysSource *", 0, 0, (void*)"cspace::iSndSysSource", 0};
+static swig_type_info _swigt__p_iSndSysSource3D = {"_p_iSndSysSource3D", "iSndSysSource3D *", 0, 0, (void*)"cspace::iSndSysSource3D", 0};
+static swig_type_info _swigt__p_iSndSysSource3DDirectional = {"_p_iSndSysSource3DDirectional", "iSndSysSource3DDirectional *", 0, 0, (void*)"cspace::iSndSysSource3DDirectional", 0};
+static swig_type_info _swigt__p_iSndSysSource3DDirectionalSimple = {"_p_iSndSysSource3DDirectionalSimple", "iSndSysSource3DDirectionalSimple *", 0, 0, (void*)"cspace::iSndSysSource3DDirectionalSimple", 0};
+static swig_type_info _swigt__p_iSndSysSource3DDoppler = {"_p_iSndSysSource3DDoppler", "iSndSysSource3DDoppler *", 0, 0, (void*)"cspace::iSndSysSource3DDoppler", 0};
+static swig_type_info _swigt__p_iSndSysSourceOpenAL = {"_p_iSndSysSourceOpenAL", "iSndSysSourceOpenAL *", 0, 0, (void*)"cspace::iSndSysSourceOpenAL", 0};
 static swig_type_info _swigt__p_iSndSysSourceSoftware = {"_p_iSndSysSourceSoftware", "iSndSysSourceSoftware *", 0, 0, (void*)"cspace::iSndSysSourceSoftware", 0};
 static swig_type_info _swigt__p_iSndSysSourceSoftware3D = {"_p_iSndSysSourceSoftware3D", "iSndSysSourceSoftware3D *", 0, 0, (void*)"cspace::iSndSysSourceSoftware3D", 0};
 static swig_type_info _swigt__p_iSndSysStream = {"_p_iSndSysStream", "iSndSysStream *", 0, 0, (void*)"cspace::iSndSysStream", 0};
@@ -308289,21 +312850,24 @@ static swig_type_info _swigt__p_p_iGraphics3D = {"_p_p_iGraphics3D", 0, 0, 0, 0,
 static swig_type_info _swigt__p_p_csImageMemory = {"_p_p_csImageMemory", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iVirtualClock = {"_p_p_iVirtualClock", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMeshObjectType = {"_p_p_iMeshObjectType", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iArrayChangeAllTcsVector3_t = {"_p_p_iArrayChangeAllTcsVector3_t", 0, 0, 0, 0, 0};
-static swig_type_info _swigt__p_p_iArrayChangeElementsTcsVector3_t = {"_p_p_iArrayChangeElementsTcsVector3_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iArrayReadOnlyTcsVector3_t = {"_p_p_iArrayReadOnlyTcsVector3_t", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iArrayChangeElementsTcsVector3_t = {"_p_p_iArrayChangeElementsTcsVector3_t", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iArrayChangeAllTcsVector3_t = {"_p_p_iArrayChangeAllTcsVector3_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMovieRecorder = {"_p_p_iMovieRecorder", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSprite2DState = {"_p_p_iSprite2DState", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysSource3DDirectional = {"_p_p_iSndSysSource3DDirectional", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEmitterSphere = {"_p_p_iParticleBuiltinEmitterSphere", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iThingEnvironment = {"_p_p_iThingEnvironment", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iMovable = {"_p_p_iMovable", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSceneNodeArray = {"_p_p_iSceneNodeArray", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysRendererOpenAL = {"_p_p_iSndSysRendererOpenAL", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iShaderVariableContext = {"_p_p_iShaderVariableContext", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSectorList = {"_p_p_iSectorList", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iDynamicSystem = {"_p_p_iDynamicSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iCollideSystem = {"_p_p_iCollideSystem", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSndSysSoftwareFilter3D = {"_p_p_iSndSysSoftwareFilter3D", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleSystem = {"_p_p_iParticleSystem", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysSource3D = {"_p_p_iSndSysSource3D", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iShaderCompiler = {"_p_p_iShaderCompiler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t = {"_p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iLightingProcessData = {"_p_p_iLightingProcessData", 0, 0, 0, 0, 0};
@@ -308344,9 +312908,12 @@ static swig_type_info _swigt__p_p_iFrustumView = {"_p_p_iFrustumView", 0, 0, 0, 
 static swig_type_info _swigt__p_p_iEventHandler = {"_p_p_iEventHandler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_csImageBase = {"_p_p_csImageBase", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iAnimTimeUpdateHandler = {"_p_p_iAnimTimeUpdateHandler", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iGenMeshAnimationControl1_4 = {"_p_p_iGenMeshAnimationControl1_4", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysSourceOpenAL = {"_p_p_iSndSysSourceOpenAL", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iEngineSequenceParameters = {"_p_p_iEngineSequenceParameters", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t = {"_p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iView = {"_p_p_iView", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysSource3DDirectionalSimple = {"_p_p_iSndSysSource3DDirectionalSimple", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iTerrainCollisionPairArray = {"_p_p_iTerrainCollisionPairArray", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iGenMeshAnimationControlType = {"_p_p_iGenMeshAnimationControlType", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iKeyComposer = {"_p_p_iKeyComposer", 0, 0, 0, 0, 0};
@@ -308356,6 +312923,8 @@ static swig_type_info _swigt__p_p_iParticleBuiltinEffectorVelocityField = {"_p_p
 static swig_type_info _swigt__p_p_iLightingProcessInfo = {"_p_p_iLightingProcessInfo", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iJoint = {"_p_p_iJoint", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSpriteSocket = {"_p_p_iSpriteSocket", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysSource3DDoppler = {"_p_p_iSndSysSource3DDoppler", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_iSndSysListenerDoppler = {"_p_p_iSndSysListenerDoppler", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEmitterBase = {"_p_p_iParticleBuiltinEmitterBase", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iParticleBuiltinEmitterCone = {"_p_p_iParticleBuiltinEmitterCone", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_iSndSysRenderer = {"_p_p_iSndSysRenderer", 0, 0, 0, 0, 0};
@@ -308807,6 +313376,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_f_p_iBase__p_iFrustumView,
   &_swigt__p_f_p_iBase__p_iFrustumViewUserdata,
   &_swigt__p_f_p_iBase__p_iGenMeshAnimationControl,
+  &_swigt__p_f_p_iBase__p_iGenMeshAnimationControl1_4,
   &_swigt__p_f_p_iBase__p_iGenMeshAnimationControlFactory,
   &_swigt__p_f_p_iBase__p_iGenMeshAnimationControlType,
   &_swigt__p_f_p_iBase__p_iGenMeshSkeletonControlState,
@@ -308948,15 +313518,22 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_f_p_iBase__p_iSkeletonUpdateCallback,
   &_swigt__p_f_p_iBase__p_iSndSysData,
   &_swigt__p_f_p_iBase__p_iSndSysListener,
+  &_swigt__p_f_p_iBase__p_iSndSysListenerDoppler,
   &_swigt__p_f_p_iBase__p_iSndSysLoader,
   &_swigt__p_f_p_iBase__p_iSndSysManager,
   &_swigt__p_f_p_iBase__p_iSndSysRenderer,
   &_swigt__p_f_p_iBase__p_iSndSysRendererCallback,
+  &_swigt__p_f_p_iBase__p_iSndSysRendererOpenAL,
   &_swigt__p_f_p_iBase__p_iSndSysRendererSoftware,
   &_swigt__p_f_p_iBase__p_iSndSysSoftwareDriver,
   &_swigt__p_f_p_iBase__p_iSndSysSoftwareFilter3D,
   &_swigt__p_f_p_iBase__p_iSndSysSoftwareOutputFilter,
   &_swigt__p_f_p_iBase__p_iSndSysSource,
+  &_swigt__p_f_p_iBase__p_iSndSysSource3D,
+  &_swigt__p_f_p_iBase__p_iSndSysSource3DDirectional,
+  &_swigt__p_f_p_iBase__p_iSndSysSource3DDirectionalSimple,
+  &_swigt__p_f_p_iBase__p_iSndSysSource3DDoppler,
+  &_swigt__p_f_p_iBase__p_iSndSysSourceOpenAL,
   &_swigt__p_f_p_iBase__p_iSndSysSourceSoftware,
   &_swigt__p_f_p_iBase__p_iSndSysSourceSoftware3D,
   &_swigt__p_f_p_iBase__p_iSndSysStream,
@@ -309103,6 +313680,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_iFrustumView,
   &_swigt__p_iFrustumViewUserdata,
   &_swigt__p_iGenMeshAnimationControl,
+  &_swigt__p_iGenMeshAnimationControl1_4,
   &_swigt__p_iGenMeshAnimationControlFactory,
   &_swigt__p_iGenMeshAnimationControlType,
   &_swigt__p_iGenMeshSkeletonControlState,
@@ -309261,16 +313839,23 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_iSkeletonUpdateCallback,
   &_swigt__p_iSndSysData,
   &_swigt__p_iSndSysListener,
+  &_swigt__p_iSndSysListenerDoppler,
   &_swigt__p_iSndSysLoader,
   &_swigt__p_iSndSysManager,
   &_swigt__p_iSndSysRenderer,
   &_swigt__p_iSndSysRendererCallback,
+  &_swigt__p_iSndSysRendererOpenAL,
   &_swigt__p_iSndSysRendererSoftware,
   &_swigt__p_iSndSysSoftwareDriver,
   &_swigt__p_iSndSysSoftwareFilter3D,
   &_swigt__p_iSndSysSoftwareFilter3DProperties,
   &_swigt__p_iSndSysSoftwareOutputFilter,
   &_swigt__p_iSndSysSource,
+  &_swigt__p_iSndSysSource3D,
+  &_swigt__p_iSndSysSource3DDirectional,
+  &_swigt__p_iSndSysSource3DDirectionalSimple,
+  &_swigt__p_iSndSysSource3DDoppler,
+  &_swigt__p_iSndSysSourceOpenAL,
   &_swigt__p_iSndSysSourceSoftware,
   &_swigt__p_iSndSysSourceSoftware3D,
   &_swigt__p_iSndSysStream,
@@ -309429,6 +314014,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_p_iFrustumView,
   &_swigt__p_p_iFrustumViewUserdata,
   &_swigt__p_p_iGenMeshAnimationControl,
+  &_swigt__p_p_iGenMeshAnimationControl1_4,
   &_swigt__p_p_iGenMeshAnimationControlFactory,
   &_swigt__p_p_iGenMeshAnimationControlType,
   &_swigt__p_p_iGenMeshSkeletonControlState,
@@ -309571,15 +314157,22 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_p_iSkeletonUpdateCallback,
   &_swigt__p_p_iSndSysData,
   &_swigt__p_p_iSndSysListener,
+  &_swigt__p_p_iSndSysListenerDoppler,
   &_swigt__p_p_iSndSysLoader,
   &_swigt__p_p_iSndSysManager,
   &_swigt__p_p_iSndSysRenderer,
   &_swigt__p_p_iSndSysRendererCallback,
+  &_swigt__p_p_iSndSysRendererOpenAL,
   &_swigt__p_p_iSndSysRendererSoftware,
   &_swigt__p_p_iSndSysSoftwareDriver,
   &_swigt__p_p_iSndSysSoftwareFilter3D,
   &_swigt__p_p_iSndSysSoftwareOutputFilter,
   &_swigt__p_p_iSndSysSource,
+  &_swigt__p_p_iSndSysSource3D,
+  &_swigt__p_p_iSndSysSource3DDirectional,
+  &_swigt__p_p_iSndSysSource3DDirectionalSimple,
+  &_swigt__p_p_iSndSysSource3DDoppler,
+  &_swigt__p_p_iSndSysSourceOpenAL,
   &_swigt__p_p_iSndSysSourceSoftware,
   &_swigt__p_p_iSndSysSourceSoftware3D,
   &_swigt__p_p_iSndSysStream,
@@ -310092,15 +314685,17 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iGraphics3D[] = {{&_swigt__p_f_p_iB
 static swig_cast_info _swigc__p_f_p_iBase__p_csImageMemory[] = {{&_swigt__p_f_p_iBase__p_csImageMemory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iVirtualClock[] = {{&_swigt__p_f_p_iBase__p_iVirtualClock, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMeshObjectType[] = {{&_swigt__p_f_p_iBase__p_iMeshObjectType, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iArrayChangeAllTcsVector3_t[] = {{&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t[] = {{&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iArrayReadOnlyTcsVector3_t[] = {{&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t[] = {{&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iArrayChangeAllTcsVector3_t[] = {{&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMovieRecorder[] = {{&_swigt__p_f_p_iBase__p_iMovieRecorder, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSprite2DState[] = {{&_swigt__p_f_p_iBase__p_iSprite2DState, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSource3DDirectional[] = {{&_swigt__p_f_p_iBase__p_iSndSysSource3DDirectional, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEmitterSphere[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterSphere, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iThingEnvironment[] = {{&_swigt__p_f_p_iBase__p_iThingEnvironment, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iMovable[] = {{&_swigt__p_f_p_iBase__p_iMovable, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSceneNodeArray[] = {{&_swigt__p_f_p_iBase__p_iSceneNodeArray, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysRendererOpenAL[] = {{&_swigt__p_f_p_iBase__p_iSndSysRendererOpenAL, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iShaderVariableContext[] = {{&_swigt__p_f_p_iBase__p_iShaderVariableContext, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSectorList[] = {{&_swigt__p_f_p_iBase__p_iSectorList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iDynamicSystem[] = {{&_swigt__p_f_p_iBase__p_iDynamicSystem, 0, 0, 0},{0, 0, 0, 0}};
@@ -310108,6 +314703,7 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iCollideSystem[] = {{&_swigt__p_f_p
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSoftwareFilter3D[] = {{&_swigt__p_f_p_iBase__p_iSndSysSoftwareFilter3D, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleSystem[] = {{&_swigt__p_f_p_iBase__p_iParticleSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t[] = {{&_swigt__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSource3D[] = {{&_swigt__p_f_p_iBase__p_iSndSysSource3D, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iShaderCompiler[] = {{&_swigt__p_f_p_iBase__p_iShaderCompiler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iLightingProcessData[] = {{&_swigt__p_f_p_iBase__p_iLightingProcessData, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iLoaderPlugin[] = {{&_swigt__p_f_p_iBase__p_iLoaderPlugin, 0, 0, 0},{0, 0, 0, 0}};
@@ -310144,10 +314740,13 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iFrustumView[] = {{&_swigt__p_f_p_i
 static swig_cast_info _swigc__p_f_p_iBase__p_iEventHandler[] = {{&_swigt__p_f_p_iBase__p_iEventHandler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_csImageBase[] = {{&_swigt__p_f_p_iBase__p_csImageBase, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iAnimTimeUpdateHandler[] = {{&_swigt__p_f_p_iBase__p_iAnimTimeUpdateHandler, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iGenMeshAnimationControl1_4[] = {{&_swigt__p_f_p_iBase__p_iGenMeshAnimationControl1_4, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iArrayChangeElementsTcsCollisionPair_t[] = {{&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsCollisionPair_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSourceOpenAL[] = {{&_swigt__p_f_p_iBase__p_iSndSysSourceOpenAL, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iPortal[] = {{&_swigt__p_f_p_iBase__p_iPortal, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEngineSequenceParameters[] = {{&_swigt__p_f_p_iBase__p_iEngineSequenceParameters, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iView[] = {{&_swigt__p_f_p_iBase__p_iView, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSource3DDirectionalSimple[] = {{&_swigt__p_f_p_iBase__p_iSndSysSource3DDirectionalSimple, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iTerrainCollisionPairArray[] = {{&_swigt__p_f_p_iBase__p_iTerrainCollisionPairArray, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iGenMeshAnimationControlType[] = {{&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlType, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iKeyComposer[] = {{&_swigt__p_f_p_iBase__p_iKeyComposer, 0, 0, 0},{0, 0, 0, 0}};
@@ -310156,6 +314755,8 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iMaterialList[] = {{&_swigt__p_f_p_
 static swig_cast_info _swigc__p_f_p_iBase__p_iLightingProcessInfo[] = {{&_swigt__p_f_p_iBase__p_iLightingProcessInfo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iJoint[] = {{&_swigt__p_f_p_iBase__p_iJoint, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSpriteSocket[] = {{&_swigt__p_f_p_iBase__p_iSpriteSocket, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysSource3DDoppler[] = {{&_swigt__p_f_p_iBase__p_iSndSysSource3DDoppler, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysListenerDoppler[] = {{&_swigt__p_f_p_iBase__p_iSndSysListenerDoppler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEmitterBase[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBase, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iParticleBuiltinEmitterCone[] = {{&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCone, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysRenderer[] = {{&_swigt__p_f_p_iBase__p_iSndSysRenderer, 0, 0, 0},{0, 0, 0, 0}};
@@ -310232,7 +314833,7 @@ static swig_cast_info _swigc__p_f_p_iBase__p_iSaver[] = {{&_swigt__p_f_p_iBase__
 static swig_cast_info _swigc__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t[] = {{&_swigt__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iSndSysData[] = {{&_swigt__p_f_p_iBase__p_iSndSysData, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iBase__p_iEventCord[] = {{&_swigt__p_f_p_iBase__p_iEventCord, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_f_p_iBase__p_iBase[] = {  {&_swigt__p_f_p_iBase__p_csProcAnimated, _p_f_p_iBase__p_csProcAnimatedTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSuperLightmap, _p_f_p_iBase__p_iSuperLightmapTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRendererLightmap, _p_f_p_iBase__p_iRendererLightmapTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConsoleOutput, _p_f_p_iBase__p_iConsoleOutputTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainObjectState, _p_f_p_iBase__p_iTerrainObjectStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iClipper2D, _p_f_p_iBase__p_iClipper2DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleEffector, _p_f_p_iBase__p_iParticleEffectorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csTriangleMeshPointer, _p_f_p_iBase__p_csTriangleMeshPointerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDebugHelper, _p_f_p_iBase__p_iDebugHelperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEDynamicState, _p_f_p_iBase__p_iODEDynamicStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentAttribute, _p_f_p_iBase__p_iDocumentAttributeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEHingeJoint, _p_f_p_iBase__p_iODEHingeJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialEngine, _p_f_p_iBase__p_iMaterialEngineTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iImageIO, _p_f_p_iBase__p_iImageIOTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPath, _p_f_p_iBase__p_iPathTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSCF, _p_f_p_iBase__p_iSCFTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoaderStatus, _p_f_p_iBase__p_iLoaderStatusTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEBallJoint, _p_f_p_iBase__p_iODEBallJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureHandle, _p_f_p_iBase__p_iTextureHandleTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshState, _p_f_p_iBase__p_iGeneralMeshStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamics, _p_f_p_iBase__p_iDynamicsTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParameterESM, _p_f_p_iBase__p_iParameterESMTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCell, _p_f_p_iBase__p_iTerrainCellTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareOutputFilter, _p_f_p_iBase__p_iSndSysSoftwareOutputFilterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCylinder, _p_f_p_iBase__p_iParticleBuiltinEmitterCylinderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEDynamicSystemState, _p_f_p_iBase__p_iODEDynamicSystemStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshList, _p_f_p_iBase__p_iMeshListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTriangleMesh, _p_f_p_iBase__p_iTriangleMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csTriangleMesh, _p_f_p_iBase__p_csTriangleMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventPlug, _p_f_p_iBase__p_iEventPlugTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBox, _p_f_p_iBase__p_iParticleBuiltinEmitterBoxTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t, _p_f_p_iBase__p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEGeneralJointState, _p_f_p_iBase__p_iODEGeneralJointStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEJointState, _p_f_p_iBase__p_iODEJointStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceWrapper, _p_f_p_iBase__p_iSequenceWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysWrapper, _p_f_p_iBase__p_iSndSysWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureWrapper, _p_f_p_iBase__p_iTextureWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialWrapper, _p_f_p_iBase__p_iMaterialWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshWrapper, _p_f_p_iBase__p_iMeshWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshFactoryWrapper, _p_f_p_iBase__p_iMeshFactoryWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csColliderWrapper, _p_f_p_iBase__p_csColliderWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iString, _p_f_p_iBase__p_iStringTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConsoleWatcher, _p_f_p_iBase__p_iConsoleWatcherTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngine, _p_f_p_iBase__p_iEngineTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSimpleFormerState, _p_f_p_iBase__p_iSimpleFormerStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterial, _p_f_p_iBase__p_iMaterialTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimation, _p_f_p_iBase__p_iSkeletonAnimationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DUVAnimation, _p_f_p_iBase__p_iSprite2DUVAnimationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t, _p_f_p_iBase__p_scfImplementation1TcsPath_iPath_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainVector3Array, _p_f_p_iBase__p_iTerrainVector3ArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralFactoryState, _p_f_p_iBase__p_iGeneralFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DFactoryState, _p_f_p_iBase__p_iSprite2DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite3DFactoryState, _p_f_p_iBase__p_iSprite3DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DFactoryState, _p_f_p_iBase__p_iSpriteCal3DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingFactoryState, _p_f_p_iBase__p_iThingFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainFactoryState, _p_f_p_iBase__p_iTerrainFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleEmitter, _p_f_p_iBase__p_iParticleEmitterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGraphics2D, _p_f_p_iBase__p_iGraphics2DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocument, _p_f_p_iBase__p_iDocumentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRenderLoop, _p_f_p_iBase__p_iRenderLoopTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderPriorityList, _p_f_p_iBase__p_iShaderPriorityListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware3D, _p_f_p_iBase__p_iSndSysSourceSoftware3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t, _p_f_p_iBase__p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDataBuffer, _p_f_p_iBase__p_iDataBufferTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScriptObject, _p_f_p_iBase__p_iScriptObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObject, _p_f_p_iBase__p_iMeshObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonGraveyard, _p_f_p_iBase__p_iSkeletonGraveyardTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceTimedOperation, _p_f_p_iBase__p_iSequenceTimedOperationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iHalo, _p_f_p_iBase__p_iHaloTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFontServer, _p_f_p_iBase__p_iFontServerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csTriangleMeshBox, _p_f_p_iBase__p_csTriangleMeshBoxTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStringArray, _p_f_p_iBase__p_iStringArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporter, _p_f_p_iBase__p_iReporterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPluginIterator, _p_f_p_iBase__p_iPluginIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventAttributeIterator, _p_f_p_iBase__p_iEventAttributeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectRegistryIterator, _p_f_p_iBase__p_iObjectRegistryIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectIterator, _p_f_p_iBase__p_iObjectIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporterIterator, _p_f_p_iBase__p_iReporterIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigIterator, _p_f_p_iBase__p_iConfigIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentAttributeIterator, _p_f_p_iBase__p_iDocumentAttributeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentNodeIterator, _p_f_p_iBase__p_iDocumentNodeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTriangleMeshIterator, _p_f_p_iBase__p_iTriangleMeshIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightIterator, _p_f_p_iBase__p_iLightIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorIterator, _p_f_p_iBase__p_iSectorIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshWrapperIterator, _p_f_p_iBase__p_iMeshWrapperIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityObjectIterator, _p_f_p_iBase__p_iVisibilityObjectIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMapNode, _p_f_p_iBase__p_iMapNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControl, _p_f_p_iBase__p_iGenMeshAnimationControlTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventNameRegistry, _p_f_p_iBase__p_iEventNameRegistryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectRegistry, _p_f_p_iBase__p_iObjectRegistryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStandardReporterListener, _p_f_p_iBase__p_iStandardReporterListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectNameChangeListener, _p_f_p_iBase__p_iObjectNameChangeListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporterListener, _p_f_p_iBase__p_iReporterListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysListener, _p_f_p_iBase__p_iSndSysListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectModelListener, _p_f_p_iBase__p_iObjectModelListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraSectorListener, _p_f_p_iBase__p_iCameraSectorListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovableListener, _p_f_p_iBase__p_iMovableListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityCullerListener, _p_f_p_iBase__p_iVisibilityCullerListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t, _p_f_p_iBase__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentSystem, _p_f_p_iBase__p_iDocumentSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainSystem, _p_f_p_iBase__p_iTerrainSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csPath, _p_f_p_iBase__p_csPathTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRendererSoftware, _p_f_p_iBase__p_iSndSysRendererSoftwareTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware, _p_f_p_iBase__p_iSndSysSourceSoftwareTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DUVAnimationFrame, _p_f_p_iBase__p_iSprite2DUVAnimationFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerraFormer, _p_f_p_iBase__p_iTerraFormerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDecalTemplate, _p_f_p_iBase__p_iDecalTemplateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeleton, _p_f_p_iBase__p_iSkeletonTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSector, _p_f_p_iBase__p_iSectorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceTrigger, _p_f_p_iBase__p_iSequenceTriggerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEHinge2Joint, _p_f_p_iBase__p_iODEHinge2JointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEAMotorJoint, _p_f_p_iBase__p_iODEAMotorJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODESliderJoint, _p_f_p_iBase__p_iODESliderJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortalContainer, _p_f_p_iBase__p_iPortalContainerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRenderStepContainer, _p_f_p_iBase__p_iRenderStepContainerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraPositionList, _p_f_p_iBase__p_iCameraPositionListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRegionList, _p_f_p_iBase__p_iRegionListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField, _p_f_p_iBase__p_iParticleBuiltinEffectorVelocityFieldTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteAction, _p_f_p_iBase__p_iSpriteActionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBase, 0, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightList, _p_f_p_iBase__p_iLightListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFile, _p_f_p_iBase__p_iFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iOffscreenCanvasCallback, _p_f_p_iBase__p_iOffscreenCanvasCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEFrameUpdateCallback, _p_f_p_iBase__p_iODEFrameUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsColliderCollisionCallback, _p_f_p_iBase__p_iDynamicsColliderCollisionCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsCollisionCallback, _p_f_p_iBase__p_iDynamicsCollisionCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsMoveCallback, _p_f_p_iBase__p_iDynamicsMoveCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsStepCallback, _p_f_p_iBase__p_iDynamicsStepCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRendererCallback, _p_f_p_iBase__p_iSndSysRendererCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysStreamCallback, _p_f_p_iBase__p_iSndSysStreamCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneUpdateCallback, _p_f_p_iBase__p_iSkeletonBoneUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationCallback, _p_f_p_iBase__p_iSkeletonAnimationCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonUpdateCallback, _p_f_p_iBase__p_iSkeletonUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectDrawCallback, _p_f_p_iBase__p_iMeshObjectDrawCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellHeightDataCallback, _p_f_p_iBase__p_iTerrainCellHeightDataCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellLoadCallback, _p_f_p_iBase__p_iTerrainCellLoadCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightCallback, _p_f_p_iBase__p_iLightCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorCallback, _p_f_p_iBase__p_iSectorCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorMeshCallback, _p_f_p_iBase__p_iSectorMeshCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightVisibleCallback, _p_f_p_iBase__p_iLightVisibleCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineFrameCallback, _p_f_p_iBase__p_iEngineFrameCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSectorCallback, _p_f_p_iBase__p_iEngineSectorCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureCallback, _p_f_p_iBase__p_iTextureCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshDrawCallback, _p_f_p_iBase__p_iMeshDrawCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortalCallback, _p_f_p_iBase__p_iPortalCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iProcTexCallback, _p_f_p_iBase__p_iProcTexCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObject, _p_f_p_iBase__p_iObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csObject, _p_f_p_iBase__p_csObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityObject, _p_f_p_iBase__p_iVisibilityObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCamera, _p_f_p_iBase__p_iCameraTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCommandLineParser, _p_f_p_iBase__p_iCommandLineParserTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshFactoryList, _p_f_p_iBase__p_iMeshFactoryListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGraphics3D, _p_f_p_iBase__p_iGraphics3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csImageMemory, _p_f_p_iBase__p_csImageMemoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVirtualClock, _p_f_p_iBase__p_iVirtualClockTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectType, _p_f_p_iBase__p_iMeshObjectTypeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsVector3_t, _p_f_p_iBase__p_iArrayChangeAllTcsVector3_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t, _p_f_p_iBase__p_iArrayChangeElementsTcsVector3_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsVector3_t, _p_f_p_iBase__p_iArrayReadOnlyTcsVector3_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovieRecorder, _p_f_p_iBase__p_iMovieRecorderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DState, _p_f_p_iBase__p_iSprite2DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterSphere, _p_f_p_iBase__p_iParticleBuiltinEmitterSphereTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingEnvironment, _p_f_p_iBase__p_iThingEnvironmentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovable, _p_f_p_iBase__p_iMovableTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSceneNodeArray, _p_f_p_iBase__p_iSceneNodeArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVariableContext, _p_f_p_iBase__p_iShaderVariableContextTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorList, _p_f_p_iBase__p_iSectorListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicSystem, _p_f_p_iBase__p_iDynamicSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCollideSystem, _p_f_p_iBase__p_iCollideSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareFilter3D, _p_f_p_iBase__p_iSndSysSoftwareFilter3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystem, _p_f_p_iBase__p_iParticleSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t, _p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderCompiler, _p_f_p_iBase__p_iShaderCompilerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightingProcessData, _p_f_p_iBase__p_iLightingProcessDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoaderPlugin, _p_f_p_iBase__p_iLoaderPluginTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBinaryLoaderPlugin, _p_f_p_iBase__p_iBinaryLoaderPluginTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraPosition, _p_f_p_iBase__p_iCameraPositionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysStream, _p_f_p_iBase__p_iSndSysStreamTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonSocket, _p_f_p_iBase__p_iSkeletonSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DSocket, _p_f_p_iBase__p_iSpriteCal3DSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsCollisionPair_t, _p_f_p_iBase__p_iArrayChangeAllTcsCollisionPair_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsCollisionPair_t, _p_f_p_iBase__p_iArrayReadOnlyTcsCollisionPair_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshCommonState, _p_f_p_iBase__p_iGeneralMeshCommonStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityCuller, _p_f_p_iBase__p_iVisibilityCullerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigFile, _p_f_p_iBase__p_iConfigFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csConfigFile, _p_f_p_iBase__p_csConfigFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventQueue, _p_f_p_iBase__p_iEventQueueTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVFS, _p_f_p_iBase__p_iVFSTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iProcTexture, _p_f_p_iBase__p_iProcTextureTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csProcTexture, _p_f_p_iBase__p_csProcTextureTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRigidBody, _p_f_p_iBase__p_iRigidBodyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventOutlet, _p_f_p_iBase__p_iEventOutletTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentNode, _p_f_p_iBase__p_iDocumentNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFont, _p_f_p_iBase__p_iFontTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iKeyboardDriver, _p_f_p_iBase__p_iKeyboardDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite3DState, _p_f_p_iBase__p_iSprite3DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DState, _p_f_p_iBase__p_iSpriteCal3DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainFactoryCell, _p_f_p_iBase__p_iTerrainFactoryCellTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBodyGroup, _p_f_p_iBase__p_iBodyGroupTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsObject_iObject_t, _p_f_p_iBase__p_scfImplementation1TcsObject_iObject_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t, _p_f_p_iBase__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainDataFeeder, _p_f_p_iBase__p_iTerrainDataFeederTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFrustumView, _p_f_p_iBase__p_iFrustumViewTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventHandler, _p_f_p_iBase__p_iEventHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csImageBase, _p_f_p_iBase__p_csImageBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAnimTimeUpdateHandler, _p_f_p_iBase__p_iAnimTimeUpdateHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsCollisionPair_t, _p_f_p_iBase__p_iArrayChangeElementsTcsCollisionPair_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortal, _p_f_p_iBase__p_iPortalTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSequenceParameters, _p_f_p_iBase__p_iEngineSequenceParametersTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iView, _p_f_p_iBase__p_iViewTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCollisionPairArray, _p_f_p_iBase__p_iTerrainCollisionPairArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlType, _p_f_p_iBase__p_iGenMeshAnimationControlTypeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iKeyComposer, _p_f_p_iBase__p_iKeyComposerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t, _p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialList, _p_f_p_iBase__p_iMaterialListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightingProcessInfo, _p_f_p_iBase__p_iLightingProcessInfoTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iJoint, _p_f_p_iBase__p_iJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteSocket, _p_f_p_iBase__p_iSpriteSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBase, _p_f_p_iBase__p_iParticleBuiltinEmitterBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCone, _p_f_p_iBase__p_iParticleBuiltinEmitterConeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRenderer, _p_f_p_iBase__p_iSndSysRendererTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainRenderer, _p_f_p_iBase__p_iTerrainRendererTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iComponent, _p_f_p_iBase__p_iComponentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLight, _p_f_p_iBase__p_iLightTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshSkeletonControlState, _p_f_p_iBase__p_iGenMeshSkeletonControlStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSource, _p_f_p_iBase__p_iSndSysSourceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorForce, _p_f_p_iBase__p_iParticleBuiltinEffectorForceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareDriver, _p_f_p_iBase__p_iSndSysSoftwareDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMouseDriver, _p_f_p_iBase__p_iMouseDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iJoystickDriver, _p_f_p_iBase__p_iJoystickDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFactory, _p_f_p_iBase__p_iFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlFactory, _p_f_p_iBase__p_iGenMeshAnimationControlFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneFactory, _p_f_p_iBase__p_iSkeletonBoneFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonSocketFactory, _p_f_p_iBase__p_iSkeletonSocketFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonFactory, _p_f_p_iBase__p_iSkeletonFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectFactory, _p_f_p_iBase__p_iMeshObjectFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainFactory, _p_f_p_iBase__p_iTerrainFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystemFactory, _p_f_p_iBase__p_iParticleSystemFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterFactory, _p_f_p_iBase__p_iParticleBuiltinEmitterFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorFactory, _p_f_p_iBase__p_iParticleBuiltinEffectorFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoader, _p_f_p_iBase__p_iLoaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysLoader, _p_f_p_iBase__p_iSndSysLoaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFrustumViewUserdata, _p_f_p_iBase__p_iFrustumViewUserdataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShader, _p_f_p_iBase__p_iShaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iNativeWindow, _p_f_p_iBase__p_iNativeWindowTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureList, _p_f_p_iBase__p_iTextureListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystemBase, _p_f_p_iBase__p_iParticleSystemBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteFrame, _p_f_p_iBase__p_iSpriteFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFontDeleteNotify, _p_f_p_iBase__p_iFontDeleteNotifyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingState, _p_f_p_iBase__p_iThingStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScriptValue, _p_f_p_iBase__p_iScriptValueTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellCollisionProperties, _p_f_p_iBase__p_iTerrainCellCollisionPropertiesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellRenderProperties, _p_f_p_iBase__p_iTerrainCellRenderPropertiesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellFeederProperties, _p_f_p_iBase__p_iTerrainCellFeederPropertiesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVariableAccessor, _p_f_p_iBase__p_iShaderVariableAccessorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerraSampler, _p_f_p_iBase__p_iTerraSamplerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEvent, _p_f_p_iBase__p_iEventTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAnimatedImage, _p_f_p_iBase__p_iAnimatedImageTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBone, _p_f_p_iBase__p_iSkeletonBoneTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSceneNode, _p_f_p_iBase__p_iSceneNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationKeyFrame, _p_f_p_iBase__p_iSkeletonAnimationKeyFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVarStack, _p_f_p_iBase__p_iShaderVarStackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorLinColor, _p_f_p_iBase__p_iParticleBuiltinEffectorLinColorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationInstance, _p_f_p_iBase__p_iSkeletonAnimationInstanceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshSubMesh, _p_f_p_iBase__p_iGeneralMeshSubMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iImage, _p_f_p_iBase__p_iImageTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEUniversalJoint, _p_f_p_iBase__p_iODEUniversalJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsSystemCollider, _p_f_p_iBase__p_iDynamicsSystemColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCollider, _p_f_p_iBase__p_iColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCollider, _p_f_p_iBase__p_iTerrainColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectModel, _p_f_p_iBase__p_iObjectModelTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPolygonHandle, _p_f_p_iBase__p_iPolygonHandleTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneRagdollInfo, _p_f_p_iBase__p_iSkeletonBoneRagdollInfoTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMissingLoaderData, _p_f_p_iBase__p_iMissingLoaderDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStringSet, _p_f_p_iBase__p_iStringSetTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRegion, _p_f_p_iBase__p_iRegionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureManager, _p_f_p_iBase__p_iTextureManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderManager, _p_f_p_iBase__p_iShaderManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iNativeWindowManager, _p_f_p_iBase__p_iNativeWindowManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSequenceManager, _p_f_p_iBase__p_iEngineSequenceManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDecalManager, _p_f_p_iBase__p_iDecalManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPluginManager, _p_f_p_iBase__p_iPluginManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCacheManager, _p_f_p_iBase__p_iCacheManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigManager, _p_f_p_iBase__p_iConfigManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysManager, _p_f_p_iBase__p_iSndSysManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iColoredVertices, _p_f_p_iBase__p_iColoredVerticesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRenderLoopManager, _p_f_p_iBase__p_iRenderLoopManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScript, _p_f_p_iBase__p_iScriptTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSaver, _p_f_p_iBase__p_iSaverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysData, _p_f_p_iBase__p_iSndSysDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventCord, _p_f_p_iBase__p_iEventCordTo_p_f_p_iBase__p_iBase, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_f_p_iBase__p_iBase[] = {  {&_swigt__p_f_p_iBase__p_csProcAnimated, _p_f_p_iBase__p_csProcAnimatedTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSuperLightmap, _p_f_p_iBase__p_iSuperLightmapTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRendererLightmap, _p_f_p_iBase__p_iRendererLightmapTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConsoleOutput, _p_f_p_iBase__p_iConsoleOutputTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainObjectState, _p_f_p_iBase__p_iTerrainObjectStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iClipper2D, _p_f_p_iBase__p_iClipper2DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleEffector, _p_f_p_iBase__p_iParticleEffectorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csTriangleMeshPointer, _p_f_p_iBase__p_csTriangleMeshPointerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDebugHelper, _p_f_p_iBase__p_iDebugHelperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEDynamicState, _p_f_p_iBase__p_iODEDynamicStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentAttribute, _p_f_p_iBase__p_iDocumentAttributeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEHingeJoint, _p_f_p_iBase__p_iODEHingeJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialEngine, _p_f_p_iBase__p_iMaterialEngineTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iImageIO, _p_f_p_iBase__p_iImageIOTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPath, _p_f_p_iBase__p_iPathTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSCF, _p_f_p_iBase__p_iSCFTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_f_p_iBase__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoaderStatus, _p_f_p_iBase__p_iLoaderStatusTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEBallJoint, _p_f_p_iBase__p_iODEBallJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureHandle, _p_f_p_iBase__p_iTextureHandleTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshState, _p_f_p_iBase__p_iGeneralMeshStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamics, _p_f_p_iBase__p_iDynamicsTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParameterESM, _p_f_p_iBase__p_iParameterESMTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCell, _p_f_p_iBase__p_iTerrainCellTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareOutputFilter, _p_f_p_iBase__p_iSndSysSoftwareOutputFilterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCylinder, _p_f_p_iBase__p_iParticleBuiltinEmitterCylinderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEDynamicSystemState, _p_f_p_iBase__p_iODEDynamicSystemStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshList, _p_f_p_iBase__p_iMeshListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTriangleMesh, _p_f_p_iBase__p_iTriangleMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csTriangleMesh, _p_f_p_iBase__p_csTriangleMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventPlug, _p_f_p_iBase__p_iEventPlugTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBox, _p_f_p_iBase__p_iParticleBuiltinEmitterBoxTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t, _p_f_p_iBase__p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEGeneralJointState, _p_f_p_iBase__p_iODEGeneralJointStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEJointState, _p_f_p_iBase__p_iODEJointStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceWrapper, _p_f_p_iBase__p_iSequenceWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysWrapper, _p_f_p_iBase__p_iSndSysWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureWrapper, _p_f_p_iBase__p_iTextureWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialWrapper, _p_f_p_iBase__p_iMaterialWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshWrapper, _p_f_p_iBase__p_iMeshWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshFactoryWrapper, _p_f_p_iBase__p_iMeshFactoryWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csColliderWrapper, _p_f_p_iBase__p_csColliderWrapperTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iString, _p_f_p_iBase__p_iStringTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConsoleWatcher, _p_f_p_iBase__p_iConsoleWatcherTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngine, _p_f_p_iBase__p_iEngineTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSimpleFormerState, _p_f_p_iBase__p_iSimpleFormerStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterial, _p_f_p_iBase__p_iMaterialTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimation, _p_f_p_iBase__p_iSkeletonAnimationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DUVAnimation, _p_f_p_iBase__p_iSprite2DUVAnimationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsPath_iPath_t, _p_f_p_iBase__p_scfImplementation1TcsPath_iPath_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainVector3Array, _p_f_p_iBase__p_iTerrainVector3ArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralFactoryState, _p_f_p_iBase__p_iGeneralFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DFactoryState, _p_f_p_iBase__p_iSprite2DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite3DFactoryState, _p_f_p_iBase__p_iSprite3DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DFactoryState, _p_f_p_iBase__p_iSpriteCal3DFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingFactoryState, _p_f_p_iBase__p_iThingFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainFactoryState, _p_f_p_iBase__p_iTerrainFactoryStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleEmitter, _p_f_p_iBase__p_iParticleEmitterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGraphics2D, _p_f_p_iBase__p_iGraphics2DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocument, _p_f_p_iBase__p_iDocumentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRenderLoop, _p_f_p_iBase__p_iRenderLoopTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderPriorityList, _p_f_p_iBase__p_iShaderPriorityListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware3D, _p_f_p_iBase__p_iSndSysSourceSoftware3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t, _p_f_p_iBase__p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDataBuffer, _p_f_p_iBase__p_iDataBufferTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScriptObject, _p_f_p_iBase__p_iScriptObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObject, _p_f_p_iBase__p_iMeshObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonGraveyard, _p_f_p_iBase__p_iSkeletonGraveyardTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceTimedOperation, _p_f_p_iBase__p_iSequenceTimedOperationTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iHalo, _p_f_p_iBase__p_iHaloTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFontServer, _p_f_p_iBase__p_iFontServerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csTriangleMeshBox, _p_f_p_iBase__p_csTriangleMeshBoxTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStringArray, _p_f_p_iBase__p_iStringArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporter, _p_f_p_iBase__p_iReporterTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPluginIterator, _p_f_p_iBase__p_iPluginIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventAttributeIterator, _p_f_p_iBase__p_iEventAttributeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectRegistryIterator, _p_f_p_iBase__p_iObjectRegistryIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectIterator, _p_f_p_iBase__p_iObjectIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporterIterator, _p_f_p_iBase__p_iReporterIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigIterator, _p_f_p_iBase__p_iConfigIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentAttributeIterator, _p_f_p_iBase__p_iDocumentAttributeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentNodeIterator, _p_f_p_iBase__p_iDocumentNodeIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTriangleMeshIterator, _p_f_p_iBase__p_iTriangleMeshIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightIterator, _p_f_p_iBase__p_iLightIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorIterator, _p_f_p_iBase__p_iSectorIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshWrapperIterator, _p_f_p_iBase__p_iMeshWrapperIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityObjectIterator, _p_f_p_iBase__p_iVisibilityObjectIteratorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMapNode, _p_f_p_iBase__p_iMapNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControl, _p_f_p_iBase__p_iGenMeshAnimationControlTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventNameRegistry, _p_f_p_iBase__p_iEventNameRegistryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectRegistry, _p_f_p_iBase__p_iObjectRegistryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStandardReporterListener, _p_f_p_iBase__p_iStandardReporterListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectNameChangeListener, _p_f_p_iBase__p_iObjectNameChangeListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iReporterListener, _p_f_p_iBase__p_iReporterListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysListener, _p_f_p_iBase__p_iSndSysListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectModelListener, _p_f_p_iBase__p_iObjectModelListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraSectorListener, _p_f_p_iBase__p_iCameraSectorListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovableListener, _p_f_p_iBase__p_iMovableListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityCullerListener, _p_f_p_iBase__p_iVisibilityCullerListenerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t, _p_f_p_iBase__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentSystem, _p_f_p_iBase__p_iDocumentSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainSystem, _p_f_p_iBase__p_iTerrainSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csPath, _p_f_p_iBase__p_csPathTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRendererSoftware, _p_f_p_iBase__p_iSndSysRendererSoftwareTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSourceSoftware, _p_f_p_iBase__p_iSndSysSourceSoftwareTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DUVAnimationFrame, _p_f_p_iBase__p_iSprite2DUVAnimationFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerraFormer, _p_f_p_iBase__p_iTerraFormerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDecalTemplate, _p_f_p_iBase__p_iDecalTemplateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeleton, _p_f_p_iBase__p_iSkeletonTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSector, _p_f_p_iBase__p_iSectorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSequenceTrigger, _p_f_p_iBase__p_iSequenceTriggerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEHinge2Joint, _p_f_p_iBase__p_iODEHinge2JointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEAMotorJoint, _p_f_p_iBase__p_iODEAMotorJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODESliderJoint, _p_f_p_iBase__p_iODESliderJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortalContainer, _p_f_p_iBase__p_iPortalContainerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRenderStepContainer, _p_f_p_iBase__p_iRenderStepContainerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraPositionList, _p_f_p_iBase__p_iCameraPositionListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRegionList, _p_f_p_iBase__p_iRegionListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorVelocityField, _p_f_p_iBase__p_iParticleBuiltinEffectorVelocityFieldTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteAction, _p_f_p_iBase__p_iSpriteActionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBase, 0, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightList, _p_f_p_iBase__p_iLightListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFile, _p_f_p_iBase__p_iFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iOffscreenCanvasCallback, _p_f_p_iBase__p_iOffscreenCanvasCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEFrameUpdateCallback, _p_f_p_iBase__p_iODEFrameUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsColliderCollisionCallback, _p_f_p_iBase__p_iDynamicsColliderCollisionCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsCollisionCallback, _p_f_p_iBase__p_iDynamicsCollisionCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsMoveCallback, _p_f_p_iBase__p_iDynamicsMoveCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsStepCallback, _p_f_p_iBase__p_iDynamicsStepCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRendererCallback, _p_f_p_iBase__p_iSndSysRendererCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysStreamCallback, _p_f_p_iBase__p_iSndSysStreamCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneUpdateCallback, _p_f_p_iBase__p_iSkeletonBoneUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationCallback, _p_f_p_iBase__p_iSkeletonAnimationCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonUpdateCallback, _p_f_p_iBase__p_iSkeletonUpdateCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectDrawCallback, _p_f_p_iBase__p_iMeshObjectDrawCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellHeightDataCallback, _p_f_p_iBase__p_iTerrainCellHeightDataCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellLoadCallback, _p_f_p_iBase__p_iTerrainCellLoadCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightCallback, _p_f_p_iBase__p_iLightCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorCallback, _p_f_p_iBase__p_iSectorCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorMeshCallback, _p_f_p_iBase__p_iSectorMeshCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightVisibleCallback, _p_f_p_iBase__p_iLightVisibleCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineFrameCallback, _p_f_p_iBase__p_iEngineFrameCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSectorCallback, _p_f_p_iBase__p_iEngineSectorCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureCallback, _p_f_p_iBase__p_iTextureCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshDrawCallback, _p_f_p_iBase__p_iMeshDrawCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortalCallback, _p_f_p_iBase__p_iPortalCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iProcTexCallback, _p_f_p_iBase__p_iProcTexCallbackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObject, _p_f_p_iBase__p_iObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csObject, _p_f_p_iBase__p_csObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityObject, _p_f_p_iBase__p_iVisibilityObjectTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCamera, _p_f_p_iBase__p_iCameraTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCommandLineParser, _p_f_p_iBase__p_iCommandLineParserTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshFactoryList, _p_f_p_iBase__p_iMeshFactoryListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGraphics3D, _p_f_p_iBase__p_iGraphics3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csImageMemory, _p_f_p_iBase__p_csImageMemoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVirtualClock, _p_f_p_iBase__p_iVirtualClockTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectType, _p_f_p_iBase__p_iMeshObjectTypeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsVector3_t, _p_f_p_iBase__p_iArrayReadOnlyTcsVector3_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsVector3_t, _p_f_p_iBase__p_iArrayChangeElementsTcsVector3_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsVector3_t, _p_f_p_iBase__p_iArrayChangeAllTcsVector3_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovieRecorder, _p_f_p_iBase__p_iMovieRecorderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite2DState, _p_f_p_iBase__p_iSprite2DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSource3DDirectional, _p_f_p_iBase__p_iSndSysSource3DDirectionalTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterSphere, _p_f_p_iBase__p_iParticleBuiltinEmitterSphereTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingEnvironment, _p_f_p_iBase__p_iThingEnvironmentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMovable, _p_f_p_iBase__p_iMovableTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSceneNodeArray, _p_f_p_iBase__p_iSceneNodeArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRendererOpenAL, _p_f_p_iBase__p_iSndSysRendererOpenALTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVariableContext, _p_f_p_iBase__p_iShaderVariableContextTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSectorList, _p_f_p_iBase__p_iSectorListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicSystem, _p_f_p_iBase__p_iDynamicSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCollideSystem, _p_f_p_iBase__p_iCollideSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareFilter3D, _p_f_p_iBase__p_iSndSysSoftwareFilter3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystem, _p_f_p_iBase__p_iParticleSystemTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_t, _p_f_p_iBase__p_scfImplementation1TcsImageBase_iImage_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSource3D, _p_f_p_iBase__p_iSndSysSource3DTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderCompiler, _p_f_p_iBase__p_iShaderCompilerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightingProcessData, _p_f_p_iBase__p_iLightingProcessDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoaderPlugin, _p_f_p_iBase__p_iLoaderPluginTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBinaryLoaderPlugin, _p_f_p_iBase__p_iBinaryLoaderPluginTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCameraPosition, _p_f_p_iBase__p_iCameraPositionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysStream, _p_f_p_iBase__p_iSndSysStreamTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonSocket, _p_f_p_iBase__p_iSkeletonSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DSocket, _p_f_p_iBase__p_iSpriteCal3DSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsCollisionPair_t, _p_f_p_iBase__p_iArrayChangeAllTcsCollisionPair_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsCollisionPair_t, _p_f_p_iBase__p_iArrayReadOnlyTcsCollisionPair_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshCommonState, _p_f_p_iBase__p_iGeneralMeshCommonStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVisibilityCuller, _p_f_p_iBase__p_iVisibilityCullerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigFile, _p_f_p_iBase__p_iConfigFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csConfigFile, _p_f_p_iBase__p_csConfigFileTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventQueue, _p_f_p_iBase__p_iEventQueueTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iVFS, _p_f_p_iBase__p_iVFSTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iProcTexture, _p_f_p_iBase__p_iProcTextureTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csProcTexture, _p_f_p_iBase__p_csProcTextureTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRigidBody, _p_f_p_iBase__p_iRigidBodyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventOutlet, _p_f_p_iBase__p_iEventOutletTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDocumentNode, _p_f_p_iBase__p_iDocumentNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_t, _p_f_p_iBase__p_iArrayChangeAllTcsSprite2DVertex_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFont, _p_f_p_iBase__p_iFontTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iKeyboardDriver, _p_f_p_iBase__p_iKeyboardDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSprite3DState, _p_f_p_iBase__p_iSprite3DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteCal3DState, _p_f_p_iBase__p_iSpriteCal3DStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainFactoryCell, _p_f_p_iBase__p_iTerrainFactoryCellTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iBodyGroup, _p_f_p_iBase__p_iBodyGroupTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsObject_iObject_t, _p_f_p_iBase__p_scfImplementation1TcsObject_iObject_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t, _p_f_p_iBase__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainDataFeeder, _p_f_p_iBase__p_iTerrainDataFeederTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFrustumView, _p_f_p_iBase__p_iFrustumViewTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventHandler, _p_f_p_iBase__p_iEventHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_csImageBase, _p_f_p_iBase__p_csImageBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAnimTimeUpdateHandler, _p_f_p_iBase__p_iAnimTimeUpdateHandlerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControl1_4, _p_f_p_iBase__p_iGenMeshAnimationControl1_4To_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeElementsTcsCollisionPair_t, _p_f_p_iBase__p_iArrayChangeElementsTcsCollisionPair_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSourceOpenAL, _p_f_p_iBase__p_iSndSysSourceOpenALTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPortal, _p_f_p_iBase__p_iPortalTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSequenceParameters, _p_f_p_iBase__p_iEngineSequenceParametersTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iView, _p_f_p_iBase__p_iViewTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSource3DDirectionalSimple, _p_f_p_iBase__p_iSndSysSource3DDirectionalSimpleTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCollisionPairArray, _p_f_p_iBase__p_iTerrainCollisionPairArrayTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlType, _p_f_p_iBase__p_iGenMeshAnimationControlTypeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iKeyComposer, _p_f_p_iBase__p_iKeyComposerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_t, _p_f_p_iBase__p_iArrayReadOnlyTiSceneNode_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMaterialList, _p_f_p_iBase__p_iMaterialListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLightingProcessInfo, _p_f_p_iBase__p_iLightingProcessInfoTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iJoint, _p_f_p_iBase__p_iJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteSocket, _p_f_p_iBase__p_iSpriteSocketTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSource3DDoppler, _p_f_p_iBase__p_iSndSysSource3DDopplerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysListenerDoppler, _p_f_p_iBase__p_iSndSysListenerDopplerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterBase, _p_f_p_iBase__p_iParticleBuiltinEmitterBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterCone, _p_f_p_iBase__p_iParticleBuiltinEmitterConeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysRenderer, _p_f_p_iBase__p_iSndSysRendererTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainRenderer, _p_f_p_iBase__p_iTerrainRendererTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iComponent, _p_f_p_iBase__p_iComponentTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLight, _p_f_p_iBase__p_iLightTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshSkeletonControlState, _p_f_p_iBase__p_iGenMeshSkeletonControlStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSource, _p_f_p_iBase__p_iSndSysSourceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorForce, _p_f_p_iBase__p_iParticleBuiltinEffectorForceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysSoftwareDriver, _p_f_p_iBase__p_iSndSysSoftwareDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMouseDriver, _p_f_p_iBase__p_iMouseDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iJoystickDriver, _p_f_p_iBase__p_iJoystickDriverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFactory, _p_f_p_iBase__p_iFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGenMeshAnimationControlFactory, _p_f_p_iBase__p_iGenMeshAnimationControlFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneFactory, _p_f_p_iBase__p_iSkeletonBoneFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonSocketFactory, _p_f_p_iBase__p_iSkeletonSocketFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonFactory, _p_f_p_iBase__p_iSkeletonFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMeshObjectFactory, _p_f_p_iBase__p_iMeshObjectFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainFactory, _p_f_p_iBase__p_iTerrainFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystemFactory, _p_f_p_iBase__p_iParticleSystemFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEmitterFactory, _p_f_p_iBase__p_iParticleBuiltinEmitterFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorFactory, _p_f_p_iBase__p_iParticleBuiltinEffectorFactoryTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_t, _p_f_p_iBase__p_iArrayChangeAllTcsShaderVariable_p_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iLoader, _p_f_p_iBase__p_iLoaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysLoader, _p_f_p_iBase__p_iSndSysLoaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFrustumViewUserdata, _p_f_p_iBase__p_iFrustumViewUserdataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShader, _p_f_p_iBase__p_iShaderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iNativeWindow, _p_f_p_iBase__p_iNativeWindowTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureList, _p_f_p_iBase__p_iTextureListTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleSystemBase, _p_f_p_iBase__p_iParticleSystemBaseTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_f_p_iBase__p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSpriteFrame, _p_f_p_iBase__p_iSpriteFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iFontDeleteNotify, _p_f_p_iBase__p_iFontDeleteNotifyTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iThingState, _p_f_p_iBase__p_iThingStateTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScriptValue, _p_f_p_iBase__p_iScriptValueTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellCollisionProperties, _p_f_p_iBase__p_iTerrainCellCollisionPropertiesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellRenderProperties, _p_f_p_iBase__p_iTerrainCellRenderPropertiesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCellFeederProperties, _p_f_p_iBase__p_iTerrainCellFeederPropertiesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVariableAccessor, _p_f_p_iBase__p_iShaderVariableAccessorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerraSampler, _p_f_p_iBase__p_iTerraSamplerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEvent, _p_f_p_iBase__p_iEventTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iAnimatedImage, _p_f_p_iBase__p_iAnimatedImageTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBone, _p_f_p_iBase__p_iSkeletonBoneTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSceneNode, _p_f_p_iBase__p_iSceneNodeTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationKeyFrame, _p_f_p_iBase__p_iSkeletonAnimationKeyFrameTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderVarStack, _p_f_p_iBase__p_iShaderVarStackTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iParticleBuiltinEffectorLinColor, _p_f_p_iBase__p_iParticleBuiltinEffectorLinColorTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonAnimationInstance, _p_f_p_iBase__p_iSkeletonAnimationInstanceTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iGeneralMeshSubMesh, _p_f_p_iBase__p_iGeneralMeshSubMeshTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iImage, _p_f_p_iBase__p_iImageTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iODEUniversalJoint, _p_f_p_iBase__p_iODEUniversalJointTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDynamicsSystemCollider, _p_f_p_iBase__p_iDynamicsSystemColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCollider, _p_f_p_iBase__p_iColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTerrainCollider, _p_f_p_iBase__p_iTerrainColliderTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iObjectModel, _p_f_p_iBase__p_iObjectModelTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPolygonHandle, _p_f_p_iBase__p_iPolygonHandleTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSkeletonBoneRagdollInfo, _p_f_p_iBase__p_iSkeletonBoneRagdollInfoTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iMissingLoaderData, _p_f_p_iBase__p_iMissingLoaderDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iStringSet, _p_f_p_iBase__p_iStringSetTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRegion, _p_f_p_iBase__p_iRegionTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iTextureManager, _p_f_p_iBase__p_iTextureManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iShaderManager, _p_f_p_iBase__p_iShaderManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iNativeWindowManager, _p_f_p_iBase__p_iNativeWindowManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEngineSequenceManager, _p_f_p_iBase__p_iEngineSequenceManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iDecalManager, _p_f_p_iBase__p_iDecalManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iPluginManager, _p_f_p_iBase__p_iPluginManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iCacheManager, _p_f_p_iBase__p_iCacheManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iConfigManager, _p_f_p_iBase__p_iConfigManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysManager, _p_f_p_iBase__p_iSndSysManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iColoredVertices, _p_f_p_iBase__p_iColoredVerticesTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iRenderLoopManager, _p_f_p_iBase__p_iRenderLoopManagerTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iScript, _p_f_p_iBase__p_iScriptTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSaver, _p_f_p_iBase__p_iSaverTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_f_p_iBase__p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iSndSysData, _p_f_p_iBase__p_iSndSysDataTo_p_f_p_iBase__p_iBase, 0, 0},  {&_swigt__p_f_p_iBase__p_iEventCord, _p_f_p_iBase__p_iEventCordTo_p_f_p_iBase__p_iBase, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_f_p_iMeshWrapper_p_iFrustumView_bool__void[] = {  {&_swigt__p_f_p_iMeshWrapper_p_iFrustumView_bool__void, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_float[] = {  {&_swigt__p_float, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iAnimTimeUpdateHandler[] = {  {&_swigt__p_iAnimTimeUpdateHandler, 0, 0, 0},{0, 0, 0, 0}};
@@ -310250,7 +314851,7 @@ static swig_cast_info _swigc__p_iArrayReadOnlyTcsShaderVariable_p_t[] = {  {&_sw
 static swig_cast_info _swigc__p_iArrayReadOnlyTcsSprite2DVertex_t[] = {  {&_swigt__p_iArrayReadOnlyTcsSprite2DVertex_t, 0, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iArrayReadOnlyTcsSprite2DVertex_t, 0, 0},  {&_swigt__p_iArrayChangeAllTcsSprite2DVertex_t, _p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iArrayReadOnlyTcsSprite2DVertex_t, 0, 0},  {&_swigt__p_iColoredVertices, _p_iColoredVerticesTo_p_iArrayReadOnlyTcsSprite2DVertex_t, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iArrayReadOnlyTcsVector3_t[] = {  {&_swigt__p_iTerrainVector3Array, _p_iTerrainVector3ArrayTo_p_iArrayReadOnlyTcsVector3_t, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsVector3_t, 0, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsVector3_t, _p_iArrayChangeElementsTcsVector3_tTo_p_iArrayReadOnlyTcsVector3_t, 0, 0},  {&_swigt__p_iArrayChangeAllTcsVector3_t, _p_iArrayChangeAllTcsVector3_tTo_p_iArrayReadOnlyTcsVector3_t, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iArrayReadOnlyTiSceneNode_p_t[] = {  {&_swigt__p_iArrayReadOnlyTiSceneNode_p_t, 0, 0, 0},  {&_swigt__p_iSceneNodeArray, _p_iSceneNodeArrayTo_p_iArrayReadOnlyTiSceneNode_p_t, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iBase[] = {  {&_swigt__p_csProcAnimated, _p_csProcAnimatedTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t, _p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iSuperLightmap, _p_iSuperLightmapTo_p_iBase, 0, 0},  {&_swigt__p_iRendererLightmap, _p_iRendererLightmapTo_p_iBase, 0, 0},  {&_swigt__p_iConsoleOutput, _p_iConsoleOutputTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainObjectState, _p_iTerrainObjectStateTo_p_iBase, 0, 0},  {&_swigt__p_iClipper2D, _p_iClipper2DTo_p_iBase, 0, 0},  {&_swigt__p_iParticleEffector, _p_iParticleEffectorTo_p_iBase, 0, 0},  {&_swigt__p_csTriangleMeshPointer, _p_csTriangleMeshPointerTo_p_iBase, 0, 0},  {&_swigt__p_iDebugHelper, _p_iDebugHelperTo_p_iBase, 0, 0},  {&_swigt__p_iODEDynamicState, _p_iODEDynamicStateTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentAttribute, _p_iDocumentAttributeTo_p_iBase, 0, 0},  {&_swigt__p_iODEHingeJoint, _p_iODEHingeJointTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialEngine, _p_iMaterialEngineTo_p_iBase, 0, 0},  {&_swigt__p_iImageIO, _p_iImageIOTo_p_iBase, 0, 0},  {&_swigt__p_iPath, _p_iPathTo_p_iBase, 0, 0},  {&_swigt__p_iSCF, _p_iSCFTo_p_iBase, 0, 0},  {&_swigt__p_iLoaderStatus, _p_iLoaderStatusTo_p_iBase, 0, 0},  {&_swigt__p_iODEBallJoint, _p_iODEBallJointTo_p_iBase, 0, 0},  {&_swigt__p_iTextureHandle, _p_iTextureHandleTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshState, _p_iGeneralMeshStateTo_p_iBase, 0, 0},  {&_swigt__p_iDynamics, _p_iDynamicsTo_p_iBase, 0, 0},  {&_swigt__p_iParameterESM, _p_iParameterESMTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCell, _p_iTerrainCellTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareOutputFilter, _p_iSndSysSoftwareOutputFilterTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsShaderVariable_p_t, _p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsShaderVariable_p_t, _p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsShaderVariable_p_t, _p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterCylinder, _p_iParticleBuiltinEmitterCylinderTo_p_iBase, 0, 0},  {&_swigt__p_iODEDynamicSystemState, _p_iODEDynamicSystemStateTo_p_iBase, 0, 0},  {&_swigt__p_iMeshList, _p_iMeshListTo_p_iBase, 0, 0},  {&_swigt__p_csTriangleMesh, _p_csTriangleMeshTo_p_iBase, 0, 0},  {&_swigt__p_iTriangleMesh, _p_iTriangleMeshTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t, _p_scfImplementation1TcsTriangleMesh_iTriangleMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iEventPlug, _p_iEventPlugTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterBox, _p_iParticleBuiltinEmitterBoxTo_p_iBase, 0, 0},  {&_swigt__p_iODEGeneralJointState, _p_iODEGeneralJointStateTo_p_iBase, 0, 0},  {&_swigt__p_iODEJointState, _p_iODEJointStateTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceWrapper, _p_iSequenceWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysWrapper, _p_iSndSysWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iTextureWrapper, _p_iTextureWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialWrapper, _p_iMaterialWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMeshWrapper, _p_iMeshWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMeshFactoryWrapper, _p_iMeshFactoryWrapperTo_p_iBase, 0, 0},  {&_swigt__p_csColliderWrapper, _p_csColliderWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iString, _p_iStringTo_p_iBase, 0, 0},  {&_swigt__p_iConsoleWatcher, _p_iConsoleWatcherTo_p_iBase, 0, 0},  {&_swigt__p_iEngine, _p_iEngineTo_p_iBase, 0, 0},  {&_swigt__p_iSimpleFormerState, _p_iSimpleFormerStateTo_p_iBase, 0, 0},  {&_swigt__p_iMaterial, _p_iMaterialTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimation, _p_iSkeletonAnimationTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DUVAnimation, _p_iSprite2DUVAnimationTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsPath_iPath_t, _p_scfImplementation1TcsPath_iPath_tTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainVector3Array, _p_iTerrainVector3ArrayTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainFactoryState, _p_iTerrainFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralFactoryState, _p_iGeneralFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DFactoryState, _p_iSprite2DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite3DFactoryState, _p_iSprite3DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DFactoryState, _p_iSpriteCal3DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iThingFactoryState, _p_iThingFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iParticleEmitter, _p_iParticleEmitterTo_p_iBase, 0, 0},  {&_swigt__p_iGraphics2D, _p_iGraphics2DTo_p_iBase, 0, 0},  {&_swigt__p_iDocument, _p_iDocumentTo_p_iBase, 0, 0},  {&_swigt__p_iRenderLoop, _p_iRenderLoopTo_p_iBase, 0, 0},  {&_swigt__p_iShaderPriorityList, _p_iShaderPriorityListTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSourceSoftware3D, _p_iSndSysSourceSoftware3DTo_p_iBase, 0, 0},  {&_swigt__p_iDataBuffer, _p_iDataBufferTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObject, _p_iMeshObjectTo_p_iBase, 0, 0},  {&_swigt__p_iScriptObject, _p_iScriptObjectTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonGraveyard, _p_iSkeletonGraveyardTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceTimedOperation, _p_iSequenceTimedOperationTo_p_iBase, 0, 0},  {&_swigt__p_iHalo, _p_iHaloTo_p_iBase, 0, 0},  {&_swigt__p_iFontServer, _p_iFontServerTo_p_iBase, 0, 0},  {&_swigt__p_csTriangleMeshBox, _p_csTriangleMeshBoxTo_p_iBase, 0, 0},  {&_swigt__p_iStringArray, _p_iStringArrayTo_p_iBase, 0, 0},  {&_swigt__p_iReporter, _p_iReporterTo_p_iBase, 0, 0},  {&_swigt__p_iPluginIterator, _p_iPluginIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iEventAttributeIterator, _p_iEventAttributeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iObjectRegistryIterator, _p_iObjectRegistryIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iObjectIterator, _p_iObjectIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iReporterIterator, _p_iReporterIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iConfigIterator, _p_iConfigIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentAttributeIterator, _p_iDocumentAttributeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentNodeIterator, _p_iDocumentNodeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iTriangleMeshIterator, _p_iTriangleMeshIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iLightIterator, _p_iLightIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iSectorIterator, _p_iSectorIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iMeshWrapperIterator, _p_iMeshWrapperIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityObjectIterator, _p_iVisibilityObjectIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iMapNode, _p_iMapNodeTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t, _p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControl, _p_iGenMeshAnimationControlTo_p_iBase, 0, 0},  {&_swigt__p_iEventNameRegistry, _p_iEventNameRegistryTo_p_iBase, 0, 0},  {&_swigt__p_iObjectRegistry, _p_iObjectRegistryTo_p_iBase, 0, 0},  {&_swigt__p_iStandardReporterListener, _p_iStandardReporterListenerTo_p_iBase, 0, 0},  {&_swigt__p_iObjectNameChangeListener, _p_iObjectNameChangeListenerTo_p_iBase, 0, 0},  {&_swigt__p_iReporterListener, _p_iReporterListenerTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysListener, _p_iSndSysListenerTo_p_iBase, 0, 0},  {&_swigt__p_iObjectModelListener, _p_iObjectModelListenerTo_p_iBase, 0, 0},  {&_swigt__p_iCameraSectorListener, _p_iCameraSectorListenerTo_p_iBase, 0, 0},  {&_swigt__p_iMovableListener, _p_iMovableListenerTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityCullerListener, _p_iVisibilityCullerListenerTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentSystem, _p_iDocumentSystemTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainSystem, _p_iTerrainSystemTo_p_iBase, 0, 0},  {&_swigt__p_csPath, _p_csPathTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRendererSoftware, _p_iSndSysRendererSoftwareTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSourceSoftware, _p_iSndSysSourceSoftwareTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DUVAnimationFrame, _p_iSprite2DUVAnimationFrameTo_p_iBase, 0, 0},  {&_swigt__p_iTerraFormer, _p_iTerraFormerTo_p_iBase, 0, 0},  {&_swigt__p_iDecalTemplate, _p_iDecalTemplateTo_p_iBase, 0, 0},  {&_swigt__p_iSkeleton, _p_iSkeletonTo_p_iBase, 0, 0},  {&_swigt__p_iSector, _p_iSectorTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceTrigger, _p_iSequenceTriggerTo_p_iBase, 0, 0},  {&_swigt__p_iPortalContainer, _p_iPortalContainerTo_p_iBase, 0, 0},  {&_swigt__p_iRenderStepContainer, _p_iRenderStepContainerTo_p_iBase, 0, 0},  {&_swigt__p_iODESliderJoint, _p_iODESliderJointTo_p_iBase, 0, 0},  {&_swigt__p_iODEAMotorJoint, _p_iODEAMotorJointTo_p_iBase, 0, 0},  {&_swigt__p_iODEHinge2Joint, _p_iODEHinge2JointTo_p_iBase, 0, 0},  {&_swigt__p_iCameraPositionList, _p_iCameraPositionListTo_p_iBase, 0, 0},  {&_swigt__p_iRegionList, _p_iRegionListTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteAction, _p_iSpriteActionTo_p_iBase, 0, 0},  {&_swigt__p_iBase, 0, 0, 0},  {&_swigt__p_iLightList, _p_iLightListTo_p_iBase, 0, 0},  {&_swigt__p_iFile, _p_iFileTo_p_iBase, 0, 0},  {&_swigt__p_iODEFrameUpdateCallback, _p_iODEFrameUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsColliderCollisionCallback, _p_iDynamicsColliderCollisionCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsCollisionCallback, _p_iDynamicsCollisionCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsMoveCallback, _p_iDynamicsMoveCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsStepCallback, _p_iDynamicsStepCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRendererCallback, _p_iSndSysRendererCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysStreamCallback, _p_iSndSysStreamCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneUpdateCallback, _p_iSkeletonBoneUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationCallback, _p_iSkeletonAnimationCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonUpdateCallback, _p_iSkeletonUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectDrawCallback, _p_iMeshObjectDrawCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellHeightDataCallback, _p_iTerrainCellHeightDataCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellLoadCallback, _p_iTerrainCellLoadCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iLightCallback, _p_iLightCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSectorCallback, _p_iSectorCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSectorMeshCallback, _p_iSectorMeshCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iLightVisibleCallback, _p_iLightVisibleCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iEngineFrameCallback, _p_iEngineFrameCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSectorCallback, _p_iEngineSectorCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iTextureCallback, _p_iTextureCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iMeshDrawCallback, _p_iMeshDrawCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iPortalCallback, _p_iPortalCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iProcTexCallback, _p_iProcTexCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iOffscreenCanvasCallback, _p_iOffscreenCanvasCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityObject, _p_iVisibilityObjectTo_p_iBase, 0, 0},  {&_swigt__p_csObject, _p_csObjectTo_p_iBase, 0, 0},  {&_swigt__p_iObject, _p_iObjectTo_p_iBase, 0, 0},  {&_swigt__p_iCamera, _p_iCameraTo_p_iBase, 0, 0},  {&_swigt__p_iCommandLineParser, _p_iCommandLineParserTo_p_iBase, 0, 0},  {&_swigt__p_iMeshFactoryList, _p_iMeshFactoryListTo_p_iBase, 0, 0},  {&_swigt__p_iGraphics3D, _p_iGraphics3DTo_p_iBase, 0, 0},  {&_swigt__p_csImageMemory, _p_csImageMemoryTo_p_iBase, 0, 0},  {&_swigt__p_iVirtualClock, _p_iVirtualClockTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectType, _p_iMeshObjectTypeTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsVector3_t, _p_iArrayChangeAllTcsVector3_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsVector3_t, _p_iArrayChangeElementsTcsVector3_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsVector3_t, _p_iArrayReadOnlyTcsVector3_tTo_p_iBase, 0, 0},  {&_swigt__p_iMovieRecorder, _p_iMovieRecorderTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DState, _p_iSprite2DStateTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterSphere, _p_iParticleBuiltinEmitterSphereTo_p_iBase, 0, 0},  {&_swigt__p_iThingEnvironment, _p_iThingEnvironmentTo_p_iBase, 0, 0},  {&_swigt__p_iMovable, _p_iMovableTo_p_iBase, 0, 0},  {&_swigt__p_iSceneNodeArray, _p_iSceneNodeArrayTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVariableContext, _p_iShaderVariableContextTo_p_iBase, 0, 0},  {&_swigt__p_iSectorList, _p_iSectorListTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicSystem, _p_iDynamicSystemTo_p_iBase, 0, 0},  {&_swigt__p_iCollideSystem, _p_iCollideSystemTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareFilter3D, _p_iSndSysSoftwareFilter3DTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystem, _p_iParticleSystemTo_p_iBase, 0, 0},  {&_swigt__p_iShaderCompiler, _p_iShaderCompilerTo_p_iBase, 0, 0},  {&_swigt__p_iLightingProcessData, _p_iLightingProcessDataTo_p_iBase, 0, 0},  {&_swigt__p_iLoaderPlugin, _p_iLoaderPluginTo_p_iBase, 0, 0},  {&_swigt__p_iBinaryLoaderPlugin, _p_iBinaryLoaderPluginTo_p_iBase, 0, 0},  {&_swigt__p_iCameraPosition, _p_iCameraPositionTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsObject_iObject_t, _p_scfImplementation1TcsObject_iObject_tTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysStream, _p_iSndSysStreamTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonSocket, _p_iSkeletonSocketTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DSocket, _p_iSpriteCal3DSocketTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsCollisionPair_t, _p_iArrayChangeAllTcsCollisionPair_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsCollisionPair_t, _p_iArrayChangeElementsTcsCollisionPair_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsCollisionPair_t, _p_iArrayReadOnlyTcsCollisionPair_tTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshCommonState, _p_iGeneralMeshCommonStateTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityCuller, _p_iVisibilityCullerTo_p_iBase, 0, 0},  {&_swigt__p_iConfigFile, _p_iConfigFileTo_p_iBase, 0, 0},  {&_swigt__p_csConfigFile, _p_csConfigFileTo_p_iBase, 0, 0},  {&_swigt__p_iEventQueue, _p_iEventQueueTo_p_iBase, 0, 0},  {&_swigt__p_iVFS, _p_iVFSTo_p_iBase, 0, 0},  {&_swigt__p_csProcTexture, _p_csProcTextureTo_p_iBase, 0, 0},  {&_swigt__p_iProcTexture, _p_iProcTextureTo_p_iBase, 0, 0},  {&_swigt__p_iRigidBody, _p_iRigidBodyTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsImageBase_iImage_t, _p_scfImplementation1TcsImageBase_iImage_tTo_p_iBase, 0, 0},  {&_swigt__p_iEventOutlet, _p_iEventOutletTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentNode, _p_iDocumentNodeTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsSprite2DVertex_t, _p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsSprite2DVertex_t, _p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iFont, _p_iFontTo_p_iBase, 0, 0},  {&_swigt__p_iKeyboardDriver, _p_iKeyboardDriverTo_p_iBase, 0, 0},  {&_swigt__p_iSprite3DState, _p_iSprite3DStateTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DState, _p_iSpriteCal3DStateTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainFactoryCell, _p_iTerrainFactoryCellTo_p_iBase, 0, 0},  {&_swigt__p_iBodyGroup, _p_iBodyGroupTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainDataFeeder, _p_iTerrainDataFeederTo_p_iBase, 0, 0},  {&_swigt__p_iFrustumView, _p_iFrustumViewTo_p_iBase, 0, 0},  {&_swigt__p_csImageBase, _p_csImageBaseTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_iBase, 0, 0},  {&_swigt__p_iEventHandler, _p_iEventHandlerTo_p_iBase, 0, 0},  {&_swigt__p_iAnimTimeUpdateHandler, _p_iAnimTimeUpdateHandlerTo_p_iBase, 0, 0},  {&_swigt__p_iPortal, _p_iPortalTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSequenceParameters, _p_iEngineSequenceParametersTo_p_iBase, 0, 0},  {&_swigt__p_iView, _p_iViewTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCollisionPairArray, _p_iTerrainCollisionPairArrayTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControlType, _p_iGenMeshAnimationControlTypeTo_p_iBase, 0, 0},  {&_swigt__p_iKeyComposer, _p_iKeyComposerTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTiSceneNode_p_t, _p_iArrayReadOnlyTiSceneNode_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialList, _p_iMaterialListTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorVelocityField, _p_iParticleBuiltinEffectorVelocityFieldTo_p_iBase, 0, 0},  {&_swigt__p_iLightingProcessInfo, _p_iLightingProcessInfoTo_p_iBase, 0, 0},  {&_swigt__p_iJoint, _p_iJointTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteSocket, _p_iSpriteSocketTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterBase, _p_iParticleBuiltinEmitterBaseTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterCone, _p_iParticleBuiltinEmitterConeTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRenderer, _p_iSndSysRendererTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainRenderer, _p_iTerrainRendererTo_p_iBase, 0, 0},  {&_swigt__p_iComponent, _p_iComponentTo_p_iBase, 0, 0},  {&_swigt__p_iLight, _p_iLightTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshSkeletonControlState, _p_iGenMeshSkeletonControlStateTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSource, _p_iSndSysSourceTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorForce, _p_iParticleBuiltinEffectorForceTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareDriver, _p_iSndSysSoftwareDriverTo_p_iBase, 0, 0},  {&_swigt__p_iMouseDriver, _p_iMouseDriverTo_p_iBase, 0, 0},  {&_swigt__p_iJoystickDriver, _p_iJoystickDriverTo_p_iBase, 0, 0},  {&_swigt__p_iFactory, _p_iFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControlFactory, _p_iGenMeshAnimationControlFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneFactory, _p_iSkeletonBoneFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonSocketFactory, _p_iSkeletonSocketFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonFactory, _p_iSkeletonFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectFactory, _p_iMeshObjectFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainFactory, _p_iTerrainFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystemFactory, _p_iParticleSystemFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterFactory, _p_iParticleBuiltinEmitterFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorFactory, _p_iParticleBuiltinEffectorFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iLoader, _p_iLoaderTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysLoader, _p_iSndSysLoaderTo_p_iBase, 0, 0},  {&_swigt__p_iFrustumViewUserdata, _p_iFrustumViewUserdataTo_p_iBase, 0, 0},  {&_swigt__p_iShader, _p_iShaderTo_p_iBase, 0, 0},  {&_swigt__p_iNativeWindow, _p_iNativeWindowTo_p_iBase, 0, 0},  {&_swigt__p_iTextureList, _p_iTextureListTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystemBase, _p_iParticleSystemBaseTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteFrame, _p_iSpriteFrameTo_p_iBase, 0, 0},  {&_swigt__p_iFontDeleteNotify, _p_iFontDeleteNotifyTo_p_iBase, 0, 0},  {&_swigt__p_iThingState, _p_iThingStateTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellRenderProperties, _p_iTerrainCellRenderPropertiesTo_p_iBase, 0, 0},  {&_swigt__p_iScriptValue, _p_iScriptValueTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellCollisionProperties, _p_iTerrainCellCollisionPropertiesTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellFeederProperties, _p_iTerrainCellFeederPropertiesTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVariableAccessor, _p_iShaderVariableAccessorTo_p_iBase, 0, 0},  {&_swigt__p_iTerraSampler, _p_iTerraSamplerTo_p_iBase, 0, 0},  {&_swigt__p_iEvent, _p_iEventTo_p_iBase, 0, 0},  {&_swigt__p_iAnimatedImage, _p_iAnimatedImageTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBone, _p_iSkeletonBoneTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_iBase, 0, 0},  {&_swigt__p_iSceneNode, _p_iSceneNodeTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationKeyFrame, _p_iSkeletonAnimationKeyFrameTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t, _p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_tTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVarStack, _p_iShaderVarStackTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorLinColor, _p_iParticleBuiltinEffectorLinColorTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationInstance, _p_iSkeletonAnimationInstanceTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshSubMesh, _p_iGeneralMeshSubMeshTo_p_iBase, 0, 0},  {&_swigt__p_iODEUniversalJoint, _p_iODEUniversalJointTo_p_iBase, 0, 0},  {&_swigt__p_iImage, _p_iImageTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsSystemCollider, _p_iDynamicsSystemColliderTo_p_iBase, 0, 0},  {&_swigt__p_iCollider, _p_iColliderTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCollider, _p_iTerrainColliderTo_p_iBase, 0, 0},  {&_swigt__p_iObjectModel, _p_iObjectModelTo_p_iBase, 0, 0},  {&_swigt__p_iPolygonHandle, _p_iPolygonHandleTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneRagdollInfo, _p_iSkeletonBoneRagdollInfoTo_p_iBase, 0, 0},  {&_swigt__p_iMissingLoaderData, _p_iMissingLoaderDataTo_p_iBase, 0, 0},  {&_swigt__p_iStringSet, _p_iStringSetTo_p_iBase, 0, 0},  {&_swigt__p_iRegion, _p_iRegionTo_p_iBase, 0, 0},  {&_swigt__p_iShaderManager, _p_iShaderManagerTo_p_iBase, 0, 0},  {&_swigt__p_iConfigManager, _p_iConfigManagerTo_p_iBase, 0, 0},  {&_swigt__p_iColoredVertices, _p_iColoredVerticesTo_p_iBase, 0, 0},  {&_swigt__p_iTextureManager, _p_iTextureManagerTo_p_iBase, 0, 0},  {&_swigt__p_iNativeWindowManager, _p_iNativeWindowManagerTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSequenceManager, _p_iEngineSequenceManagerTo_p_iBase, 0, 0},  {&_swigt__p_iDecalManager, _p_iDecalManagerTo_p_iBase, 0, 0},  {&_swigt__p_iPluginManager, _p_iPluginManagerTo_p_iBase, 0, 0},  {&_swigt__p_iCacheManager, _p_iCacheManagerTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysManager, _p_iSndSysManagerTo_p_iBase, 0, 0},  {&_swigt__p_iRenderLoopManager, _p_iRenderLoopManagerTo_p_iBase, 0, 0},  {&_swigt__p_iScript, _p_iScriptTo_p_iBase, 0, 0},  {&_swigt__p_iSaver, _p_iSaverTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysData, _p_iSndSysDataTo_p_iBase, 0, 0},  {&_swigt__p_iEventCord, _p_iEventCordTo_p_iBase, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iBase[] = {  {&_swigt__p_csProcAnimated, _p_csProcAnimatedTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t, _p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iSuperLightmap, _p_iSuperLightmapTo_p_iBase, 0, 0},  {&_swigt__p_iRendererLightmap, _p_iRendererLightmapTo_p_iBase, 0, 0},  {&_swigt__p_iConsoleOutput, _p_iConsoleOutputTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainObjectState, _p_iTerrainObjectStateTo_p_iBase, 0, 0},  {&_swigt__p_iClipper2D, _p_iClipper2DTo_p_iBase, 0, 0},  {&_swigt__p_iParticleEffector, _p_iParticleEffectorTo_p_iBase, 0, 0},  {&_swigt__p_csTriangleMeshPointer, _p_csTriangleMeshPointerTo_p_iBase, 0, 0},  {&_swigt__p_iDebugHelper, _p_iDebugHelperTo_p_iBase, 0, 0},  {&_swigt__p_iODEDynamicState, _p_iODEDynamicStateTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentAttribute, _p_iDocumentAttributeTo_p_iBase, 0, 0},  {&_swigt__p_iODEHingeJoint, _p_iODEHingeJointTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialEngine, _p_iMaterialEngineTo_p_iBase, 0, 0},  {&_swigt__p_iImageIO, _p_iImageIOTo_p_iBase, 0, 0},  {&_swigt__p_iPath, _p_iPathTo_p_iBase, 0, 0},  {&_swigt__p_iSCF, _p_iSCFTo_p_iBase, 0, 0},  {&_swigt__p_iLoaderStatus, _p_iLoaderStatusTo_p_iBase, 0, 0},  {&_swigt__p_iODEBallJoint, _p_iODEBallJointTo_p_iBase, 0, 0},  {&_swigt__p_iTextureHandle, _p_iTextureHandleTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshState, _p_iGeneralMeshStateTo_p_iBase, 0, 0},  {&_swigt__p_iDynamics, _p_iDynamicsTo_p_iBase, 0, 0},  {&_swigt__p_iParameterESM, _p_iParameterESMTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCell, _p_iTerrainCellTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareOutputFilter, _p_iSndSysSoftwareOutputFilterTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsShaderVariable_p_t, _p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsShaderVariable_p_t, _p_iArrayChangeAllTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsShaderVariable_p_t, _p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterCylinder, _p_iParticleBuiltinEmitterCylinderTo_p_iBase, 0, 0},  {&_swigt__p_iODEDynamicSystemState, _p_iODEDynamicSystemStateTo_p_iBase, 0, 0},  {&_swigt__p_iMeshList, _p_iMeshListTo_p_iBase, 0, 0},  {&_swigt__p_csTriangleMesh, _p_csTriangleMeshTo_p_iBase, 0, 0},  {&_swigt__p_iTriangleMesh, _p_iTriangleMeshTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t, _p_scfImplementation1TcsTriangleMesh_iTriangleMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iEventPlug, _p_iEventPlugTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterBox, _p_iParticleBuiltinEmitterBoxTo_p_iBase, 0, 0},  {&_swigt__p_iODEGeneralJointState, _p_iODEGeneralJointStateTo_p_iBase, 0, 0},  {&_swigt__p_iODEJointState, _p_iODEJointStateTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceWrapper, _p_iSequenceWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysWrapper, _p_iSndSysWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iTextureWrapper, _p_iTextureWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialWrapper, _p_iMaterialWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMeshWrapper, _p_iMeshWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iMeshFactoryWrapper, _p_iMeshFactoryWrapperTo_p_iBase, 0, 0},  {&_swigt__p_csColliderWrapper, _p_csColliderWrapperTo_p_iBase, 0, 0},  {&_swigt__p_iString, _p_iStringTo_p_iBase, 0, 0},  {&_swigt__p_iConsoleWatcher, _p_iConsoleWatcherTo_p_iBase, 0, 0},  {&_swigt__p_iEngine, _p_iEngineTo_p_iBase, 0, 0},  {&_swigt__p_iSimpleFormerState, _p_iSimpleFormerStateTo_p_iBase, 0, 0},  {&_swigt__p_iMaterial, _p_iMaterialTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimation, _p_iSkeletonAnimationTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DUVAnimation, _p_iSprite2DUVAnimationTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsPath_iPath_t, _p_scfImplementation1TcsPath_iPath_tTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainVector3Array, _p_iTerrainVector3ArrayTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainFactoryState, _p_iTerrainFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralFactoryState, _p_iGeneralFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DFactoryState, _p_iSprite2DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSprite3DFactoryState, _p_iSprite3DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DFactoryState, _p_iSpriteCal3DFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iThingFactoryState, _p_iThingFactoryStateTo_p_iBase, 0, 0},  {&_swigt__p_iParticleEmitter, _p_iParticleEmitterTo_p_iBase, 0, 0},  {&_swigt__p_iGraphics2D, _p_iGraphics2DTo_p_iBase, 0, 0},  {&_swigt__p_iDocument, _p_iDocumentTo_p_iBase, 0, 0},  {&_swigt__p_iRenderLoop, _p_iRenderLoopTo_p_iBase, 0, 0},  {&_swigt__p_iShaderPriorityList, _p_iShaderPriorityListTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSourceSoftware3D, _p_iSndSysSourceSoftware3DTo_p_iBase, 0, 0},  {&_swigt__p_iDataBuffer, _p_iDataBufferTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObject, _p_iMeshObjectTo_p_iBase, 0, 0},  {&_swigt__p_iScriptObject, _p_iScriptObjectTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonGraveyard, _p_iSkeletonGraveyardTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceTimedOperation, _p_iSequenceTimedOperationTo_p_iBase, 0, 0},  {&_swigt__p_iHalo, _p_iHaloTo_p_iBase, 0, 0},  {&_swigt__p_iFontServer, _p_iFontServerTo_p_iBase, 0, 0},  {&_swigt__p_csTriangleMeshBox, _p_csTriangleMeshBoxTo_p_iBase, 0, 0},  {&_swigt__p_iStringArray, _p_iStringArrayTo_p_iBase, 0, 0},  {&_swigt__p_iReporter, _p_iReporterTo_p_iBase, 0, 0},  {&_swigt__p_iPluginIterator, _p_iPluginIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iEventAttributeIterator, _p_iEventAttributeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iObjectRegistryIterator, _p_iObjectRegistryIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iObjectIterator, _p_iObjectIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iReporterIterator, _p_iReporterIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iConfigIterator, _p_iConfigIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentAttributeIterator, _p_iDocumentAttributeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentNodeIterator, _p_iDocumentNodeIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iTriangleMeshIterator, _p_iTriangleMeshIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iLightIterator, _p_iLightIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iSectorIterator, _p_iSectorIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iMeshWrapperIterator, _p_iMeshWrapperIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityObjectIterator, _p_iVisibilityObjectIteratorTo_p_iBase, 0, 0},  {&_swigt__p_iMapNode, _p_iMapNodeTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t, _p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_tTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControl, _p_iGenMeshAnimationControlTo_p_iBase, 0, 0},  {&_swigt__p_iEventNameRegistry, _p_iEventNameRegistryTo_p_iBase, 0, 0},  {&_swigt__p_iObjectRegistry, _p_iObjectRegistryTo_p_iBase, 0, 0},  {&_swigt__p_iStandardReporterListener, _p_iStandardReporterListenerTo_p_iBase, 0, 0},  {&_swigt__p_iObjectNameChangeListener, _p_iObjectNameChangeListenerTo_p_iBase, 0, 0},  {&_swigt__p_iReporterListener, _p_iReporterListenerTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysListener, _p_iSndSysListenerTo_p_iBase, 0, 0},  {&_swigt__p_iObjectModelListener, _p_iObjectModelListenerTo_p_iBase, 0, 0},  {&_swigt__p_iCameraSectorListener, _p_iCameraSectorListenerTo_p_iBase, 0, 0},  {&_swigt__p_iMovableListener, _p_iMovableListenerTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityCullerListener, _p_iVisibilityCullerListenerTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentSystem, _p_iDocumentSystemTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainSystem, _p_iTerrainSystemTo_p_iBase, 0, 0},  {&_swigt__p_csPath, _p_csPathTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRendererSoftware, _p_iSndSysRendererSoftwareTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSourceSoftware, _p_iSndSysSourceSoftwareTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DUVAnimationFrame, _p_iSprite2DUVAnimationFrameTo_p_iBase, 0, 0},  {&_swigt__p_iTerraFormer, _p_iTerraFormerTo_p_iBase, 0, 0},  {&_swigt__p_iDecalTemplate, _p_iDecalTemplateTo_p_iBase, 0, 0},  {&_swigt__p_iSkeleton, _p_iSkeletonTo_p_iBase, 0, 0},  {&_swigt__p_iSector, _p_iSectorTo_p_iBase, 0, 0},  {&_swigt__p_iSequenceTrigger, _p_iSequenceTriggerTo_p_iBase, 0, 0},  {&_swigt__p_iPortalContainer, _p_iPortalContainerTo_p_iBase, 0, 0},  {&_swigt__p_iRenderStepContainer, _p_iRenderStepContainerTo_p_iBase, 0, 0},  {&_swigt__p_iODESliderJoint, _p_iODESliderJointTo_p_iBase, 0, 0},  {&_swigt__p_iODEAMotorJoint, _p_iODEAMotorJointTo_p_iBase, 0, 0},  {&_swigt__p_iODEHinge2Joint, _p_iODEHinge2JointTo_p_iBase, 0, 0},  {&_swigt__p_iCameraPositionList, _p_iCameraPositionListTo_p_iBase, 0, 0},  {&_swigt__p_iRegionList, _p_iRegionListTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteAction, _p_iSpriteActionTo_p_iBase, 0, 0},  {&_swigt__p_iBase, 0, 0, 0},  {&_swigt__p_iLightList, _p_iLightListTo_p_iBase, 0, 0},  {&_swigt__p_iFile, _p_iFileTo_p_iBase, 0, 0},  {&_swigt__p_iODEFrameUpdateCallback, _p_iODEFrameUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsColliderCollisionCallback, _p_iDynamicsColliderCollisionCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsCollisionCallback, _p_iDynamicsCollisionCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsMoveCallback, _p_iDynamicsMoveCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsStepCallback, _p_iDynamicsStepCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRendererCallback, _p_iSndSysRendererCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysStreamCallback, _p_iSndSysStreamCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneUpdateCallback, _p_iSkeletonBoneUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationCallback, _p_iSkeletonAnimationCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonUpdateCallback, _p_iSkeletonUpdateCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectDrawCallback, _p_iMeshObjectDrawCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellHeightDataCallback, _p_iTerrainCellHeightDataCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellLoadCallback, _p_iTerrainCellLoadCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iLightCallback, _p_iLightCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSectorCallback, _p_iSectorCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iSectorMeshCallback, _p_iSectorMeshCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iLightVisibleCallback, _p_iLightVisibleCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iEngineFrameCallback, _p_iEngineFrameCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSectorCallback, _p_iEngineSectorCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iTextureCallback, _p_iTextureCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iMeshDrawCallback, _p_iMeshDrawCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iPortalCallback, _p_iPortalCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iProcTexCallback, _p_iProcTexCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iOffscreenCanvasCallback, _p_iOffscreenCanvasCallbackTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityObject, _p_iVisibilityObjectTo_p_iBase, 0, 0},  {&_swigt__p_csObject, _p_csObjectTo_p_iBase, 0, 0},  {&_swigt__p_iObject, _p_iObjectTo_p_iBase, 0, 0},  {&_swigt__p_iCamera, _p_iCameraTo_p_iBase, 0, 0},  {&_swigt__p_iCommandLineParser, _p_iCommandLineParserTo_p_iBase, 0, 0},  {&_swigt__p_iMeshFactoryList, _p_iMeshFactoryListTo_p_iBase, 0, 0},  {&_swigt__p_iGraphics3D, _p_iGraphics3DTo_p_iBase, 0, 0},  {&_swigt__p_csImageMemory, _p_csImageMemoryTo_p_iBase, 0, 0},  {&_swigt__p_iVirtualClock, _p_iVirtualClockTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectType, _p_iMeshObjectTypeTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsVector3_t, _p_iArrayReadOnlyTcsVector3_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsVector3_t, _p_iArrayChangeElementsTcsVector3_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsVector3_t, _p_iArrayChangeAllTcsVector3_tTo_p_iBase, 0, 0},  {&_swigt__p_iMovieRecorder, _p_iMovieRecorderTo_p_iBase, 0, 0},  {&_swigt__p_iSprite2DState, _p_iSprite2DStateTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterSphere, _p_iParticleBuiltinEmitterSphereTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSource3DDirectional, _p_iSndSysSource3DDirectionalTo_p_iBase, 0, 0},  {&_swigt__p_iThingEnvironment, _p_iThingEnvironmentTo_p_iBase, 0, 0},  {&_swigt__p_iMovable, _p_iMovableTo_p_iBase, 0, 0},  {&_swigt__p_iSceneNodeArray, _p_iSceneNodeArrayTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRendererOpenAL, _p_iSndSysRendererOpenALTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVariableContext, _p_iShaderVariableContextTo_p_iBase, 0, 0},  {&_swigt__p_iSectorList, _p_iSectorListTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicSystem, _p_iDynamicSystemTo_p_iBase, 0, 0},  {&_swigt__p_iCollideSystem, _p_iCollideSystemTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareFilter3D, _p_iSndSysSoftwareFilter3DTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystem, _p_iParticleSystemTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSource3D, _p_iSndSysSource3DTo_p_iBase, 0, 0},  {&_swigt__p_iShaderCompiler, _p_iShaderCompilerTo_p_iBase, 0, 0},  {&_swigt__p_iLightingProcessData, _p_iLightingProcessDataTo_p_iBase, 0, 0},  {&_swigt__p_iLoaderPlugin, _p_iLoaderPluginTo_p_iBase, 0, 0},  {&_swigt__p_iBinaryLoaderPlugin, _p_iBinaryLoaderPluginTo_p_iBase, 0, 0},  {&_swigt__p_iCameraPosition, _p_iCameraPositionTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsObject_iObject_t, _p_scfImplementation1TcsObject_iObject_tTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysStream, _p_iSndSysStreamTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonSocket, _p_iSkeletonSocketTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DSocket, _p_iSpriteCal3DSocketTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsCollisionPair_t, _p_iArrayChangeAllTcsCollisionPair_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsCollisionPair_t, _p_iArrayChangeElementsTcsCollisionPair_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsCollisionPair_t, _p_iArrayReadOnlyTcsCollisionPair_tTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshCommonState, _p_iGeneralMeshCommonStateTo_p_iBase, 0, 0},  {&_swigt__p_iVisibilityCuller, _p_iVisibilityCullerTo_p_iBase, 0, 0},  {&_swigt__p_iConfigFile, _p_iConfigFileTo_p_iBase, 0, 0},  {&_swigt__p_csConfigFile, _p_csConfigFileTo_p_iBase, 0, 0},  {&_swigt__p_iEventQueue, _p_iEventQueueTo_p_iBase, 0, 0},  {&_swigt__p_iVFS, _p_iVFSTo_p_iBase, 0, 0},  {&_swigt__p_csProcTexture, _p_csProcTextureTo_p_iBase, 0, 0},  {&_swigt__p_iProcTexture, _p_iProcTextureTo_p_iBase, 0, 0},  {&_swigt__p_iRigidBody, _p_iRigidBodyTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsImageBase_iImage_t, _p_scfImplementation1TcsImageBase_iImage_tTo_p_iBase, 0, 0},  {&_swigt__p_iEventOutlet, _p_iEventOutletTo_p_iBase, 0, 0},  {&_swigt__p_iDocumentNode, _p_iDocumentNodeTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTcsSprite2DVertex_t, _p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeElementsTcsSprite2DVertex_t, _p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iArrayChangeAllTcsSprite2DVertex_t, _p_iArrayChangeAllTcsSprite2DVertex_tTo_p_iBase, 0, 0},  {&_swigt__p_iFont, _p_iFontTo_p_iBase, 0, 0},  {&_swigt__p_iKeyboardDriver, _p_iKeyboardDriverTo_p_iBase, 0, 0},  {&_swigt__p_iSprite3DState, _p_iSprite3DStateTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteCal3DState, _p_iSpriteCal3DStateTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainFactoryCell, _p_iTerrainFactoryCellTo_p_iBase, 0, 0},  {&_swigt__p_iBodyGroup, _p_iBodyGroupTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainDataFeeder, _p_iTerrainDataFeederTo_p_iBase, 0, 0},  {&_swigt__p_iFrustumView, _p_iFrustumViewTo_p_iBase, 0, 0},  {&_swigt__p_csImageBase, _p_csImageBaseTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_iBase, 0, 0},  {&_swigt__p_iEventHandler, _p_iEventHandlerTo_p_iBase, 0, 0},  {&_swigt__p_iAnimTimeUpdateHandler, _p_iAnimTimeUpdateHandlerTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControl1_4, _p_iGenMeshAnimationControl1_4To_p_iBase, 0, 0},  {&_swigt__p_iSndSysSourceOpenAL, _p_iSndSysSourceOpenALTo_p_iBase, 0, 0},  {&_swigt__p_iPortal, _p_iPortalTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSequenceParameters, _p_iEngineSequenceParametersTo_p_iBase, 0, 0},  {&_swigt__p_iView, _p_iViewTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSource3DDirectionalSimple, _p_iSndSysSource3DDirectionalSimpleTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCollisionPairArray, _p_iTerrainCollisionPairArrayTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControlType, _p_iGenMeshAnimationControlTypeTo_p_iBase, 0, 0},  {&_swigt__p_iKeyComposer, _p_iKeyComposerTo_p_iBase, 0, 0},  {&_swigt__p_iArrayReadOnlyTiSceneNode_p_t, _p_iArrayReadOnlyTiSceneNode_p_tTo_p_iBase, 0, 0},  {&_swigt__p_iMaterialList, _p_iMaterialListTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorVelocityField, _p_iParticleBuiltinEffectorVelocityFieldTo_p_iBase, 0, 0},  {&_swigt__p_iLightingProcessInfo, _p_iLightingProcessInfoTo_p_iBase, 0, 0},  {&_swigt__p_iJoint, _p_iJointTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteSocket, _p_iSpriteSocketTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSource3DDoppler, _p_iSndSysSource3DDopplerTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysListenerDoppler, _p_iSndSysListenerDopplerTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterBase, _p_iParticleBuiltinEmitterBaseTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterCone, _p_iParticleBuiltinEmitterConeTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysRenderer, _p_iSndSysRendererTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainRenderer, _p_iTerrainRendererTo_p_iBase, 0, 0},  {&_swigt__p_iComponent, _p_iComponentTo_p_iBase, 0, 0},  {&_swigt__p_iLight, _p_iLightTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshSkeletonControlState, _p_iGenMeshSkeletonControlStateTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSource, _p_iSndSysSourceTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorForce, _p_iParticleBuiltinEffectorForceTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysSoftwareDriver, _p_iSndSysSoftwareDriverTo_p_iBase, 0, 0},  {&_swigt__p_iMouseDriver, _p_iMouseDriverTo_p_iBase, 0, 0},  {&_swigt__p_iJoystickDriver, _p_iJoystickDriverTo_p_iBase, 0, 0},  {&_swigt__p_iFactory, _p_iFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iGenMeshAnimationControlFactory, _p_iGenMeshAnimationControlFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneFactory, _p_iSkeletonBoneFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonSocketFactory, _p_iSkeletonSocketFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonFactory, _p_iSkeletonFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iMeshObjectFactory, _p_iMeshObjectFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainFactory, _p_iTerrainFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystemFactory, _p_iParticleSystemFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEmitterFactory, _p_iParticleBuiltinEmitterFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorFactory, _p_iParticleBuiltinEffectorFactoryTo_p_iBase, 0, 0},  {&_swigt__p_iLoader, _p_iLoaderTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysLoader, _p_iSndSysLoaderTo_p_iBase, 0, 0},  {&_swigt__p_iFrustumViewUserdata, _p_iFrustumViewUserdataTo_p_iBase, 0, 0},  {&_swigt__p_iShader, _p_iShaderTo_p_iBase, 0, 0},  {&_swigt__p_iNativeWindow, _p_iNativeWindowTo_p_iBase, 0, 0},  {&_swigt__p_iTextureList, _p_iTextureListTo_p_iBase, 0, 0},  {&_swigt__p_iParticleSystemBase, _p_iParticleSystemBaseTo_p_iBase, 0, 0},  {&_swigt__p_iSpriteFrame, _p_iSpriteFrameTo_p_iBase, 0, 0},  {&_swigt__p_iFontDeleteNotify, _p_iFontDeleteNotifyTo_p_iBase, 0, 0},  {&_swigt__p_iThingState, _p_iThingStateTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellRenderProperties, _p_iTerrainCellRenderPropertiesTo_p_iBase, 0, 0},  {&_swigt__p_iScriptValue, _p_iScriptValueTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellCollisionProperties, _p_iTerrainCellCollisionPropertiesTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCellFeederProperties, _p_iTerrainCellFeederPropertiesTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVariableAccessor, _p_iShaderVariableAccessorTo_p_iBase, 0, 0},  {&_swigt__p_iTerraSampler, _p_iTerraSamplerTo_p_iBase, 0, 0},  {&_swigt__p_iEvent, _p_iEventTo_p_iBase, 0, 0},  {&_swigt__p_iAnimatedImage, _p_iAnimatedImageTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBone, _p_iSkeletonBoneTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_iBase, 0, 0},  {&_swigt__p_iSceneNode, _p_iSceneNodeTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationKeyFrame, _p_iSkeletonAnimationKeyFrameTo_p_iBase, 0, 0},  {&_swigt__p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t, _p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_tTo_p_iBase, 0, 0},  {&_swigt__p_iShaderVarStack, _p_iShaderVarStackTo_p_iBase, 0, 0},  {&_swigt__p_iParticleBuiltinEffectorLinColor, _p_iParticleBuiltinEffectorLinColorTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonAnimationInstance, _p_iSkeletonAnimationInstanceTo_p_iBase, 0, 0},  {&_swigt__p_iGeneralMeshSubMesh, _p_iGeneralMeshSubMeshTo_p_iBase, 0, 0},  {&_swigt__p_iODEUniversalJoint, _p_iODEUniversalJointTo_p_iBase, 0, 0},  {&_swigt__p_iImage, _p_iImageTo_p_iBase, 0, 0},  {&_swigt__p_iDynamicsSystemCollider, _p_iDynamicsSystemColliderTo_p_iBase, 0, 0},  {&_swigt__p_iCollider, _p_iColliderTo_p_iBase, 0, 0},  {&_swigt__p_iTerrainCollider, _p_iTerrainColliderTo_p_iBase, 0, 0},  {&_swigt__p_iObjectModel, _p_iObjectModelTo_p_iBase, 0, 0},  {&_swigt__p_iPolygonHandle, _p_iPolygonHandleTo_p_iBase, 0, 0},  {&_swigt__p_iSkeletonBoneRagdollInfo, _p_iSkeletonBoneRagdollInfoTo_p_iBase, 0, 0},  {&_swigt__p_iMissingLoaderData, _p_iMissingLoaderDataTo_p_iBase, 0, 0},  {&_swigt__p_iStringSet, _p_iStringSetTo_p_iBase, 0, 0},  {&_swigt__p_iRegion, _p_iRegionTo_p_iBase, 0, 0},  {&_swigt__p_iShaderManager, _p_iShaderManagerTo_p_iBase, 0, 0},  {&_swigt__p_iConfigManager, _p_iConfigManagerTo_p_iBase, 0, 0},  {&_swigt__p_iColoredVertices, _p_iColoredVerticesTo_p_iBase, 0, 0},  {&_swigt__p_iTextureManager, _p_iTextureManagerTo_p_iBase, 0, 0},  {&_swigt__p_iNativeWindowManager, _p_iNativeWindowManagerTo_p_iBase, 0, 0},  {&_swigt__p_iEngineSequenceManager, _p_iEngineSequenceManagerTo_p_iBase, 0, 0},  {&_swigt__p_iDecalManager, _p_iDecalManagerTo_p_iBase, 0, 0},  {&_swigt__p_iPluginManager, _p_iPluginManagerTo_p_iBase, 0, 0},  {&_swigt__p_iCacheManager, _p_iCacheManagerTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysManager, _p_iSndSysManagerTo_p_iBase, 0, 0},  {&_swigt__p_iRenderLoopManager, _p_iRenderLoopManagerTo_p_iBase, 0, 0},  {&_swigt__p_iScript, _p_iScriptTo_p_iBase, 0, 0},  {&_swigt__p_iSaver, _p_iSaverTo_p_iBase, 0, 0},  {&_swigt__p_iSndSysData, _p_iSndSysDataTo_p_iBase, 0, 0},  {&_swigt__p_iEventCord, _p_iEventCordTo_p_iBase, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iBaseHalo[] = {  {&_swigt__p_iBaseHalo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iBinaryLoaderPlugin[] = {  {&_swigt__p_iBinaryLoaderPlugin, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iBodyGroup[] = {  {&_swigt__p_iBodyGroup, 0, 0, 0},{0, 0, 0, 0}};
@@ -310312,6 +314913,7 @@ static swig_cast_info _swigc__p_iFontServer[] = {  {&_swigt__p_iFontServer, 0, 0
 static swig_cast_info _swigc__p_iFrustumView[] = {  {&_swigt__p_iFrustumView, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iFrustumViewUserdata[] = {  {&_swigt__p_iLightingProcessInfo, _p_iLightingProcessInfoTo_p_iFrustumViewUserdata, 0, 0},  {&_swigt__p_iFrustumViewUserdata, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iGenMeshAnimationControl[] = {  {&_swigt__p_iGenMeshAnimationControl, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iGenMeshAnimationControl1_4[] = {  {&_swigt__p_iGenMeshAnimationControl1_4, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iGenMeshAnimationControlFactory[] = {  {&_swigt__p_iGenMeshAnimationControlFactory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iGenMeshAnimationControlType[] = {  {&_swigt__p_iGenMeshAnimationControlType, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iGenMeshSkeletonControlState[] = {  {&_swigt__p_iGenMeshSkeletonControlState, 0, 0, 0},{0, 0, 0, 0}};
@@ -310470,16 +315072,23 @@ static swig_cast_info _swigc__p_iSkeletonSocketFactory[] = {  {&_swigt__p_iSkele
 static swig_cast_info _swigc__p_iSkeletonUpdateCallback[] = {  {&_swigt__p_iSkeletonUpdateCallback, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysData[] = {  {&_swigt__p_iSndSysData, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysListener[] = {  {&_swigt__p_iSndSysListener, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iSndSysListenerDoppler[] = {  {&_swigt__p_iSndSysListenerDoppler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysLoader[] = {  {&_swigt__p_iSndSysLoader, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysManager[] = {  {&_swigt__p_iSndSysManager, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysRenderer[] = {  {&_swigt__p_iSndSysRenderer, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysRendererCallback[] = {  {&_swigt__p_iSndSysRendererCallback, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iSndSysRendererOpenAL[] = {  {&_swigt__p_iSndSysRendererOpenAL, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysRendererSoftware[] = {  {&_swigt__p_iSndSysRendererSoftware, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysSoftwareDriver[] = {  {&_swigt__p_iSndSysSoftwareDriver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysSoftwareFilter3D[] = {  {&_swigt__p_iSndSysSoftwareFilter3D, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysSoftwareFilter3DProperties[] = {  {&_swigt__p_iSndSysSoftwareFilter3DProperties, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysSoftwareOutputFilter[] = {  {&_swigt__p_iSndSysSoftwareOutputFilter, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysSource[] = {  {&_swigt__p_iSndSysSourceSoftware3D, _p_iSndSysSourceSoftware3DTo_p_iSndSysSource, 0, 0},  {&_swigt__p_iSndSysSource, 0, 0, 0},  {&_swigt__p_iSndSysSourceSoftware, _p_iSndSysSourceSoftwareTo_p_iSndSysSource, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iSndSysSource3D[] = {  {&_swigt__p_iSndSysSource3D, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iSndSysSource3DDirectional[] = {  {&_swigt__p_iSndSysSource3DDirectional, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iSndSysSource3DDirectionalSimple[] = {  {&_swigt__p_iSndSysSource3DDirectionalSimple, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iSndSysSource3DDoppler[] = {  {&_swigt__p_iSndSysSource3DDoppler, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_iSndSysSourceOpenAL[] = {  {&_swigt__p_iSndSysSourceOpenAL, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysSourceSoftware[] = {  {&_swigt__p_iSndSysSourceSoftware3D, _p_iSndSysSourceSoftware3DTo_p_iSndSysSourceSoftware, 0, 0},  {&_swigt__p_iSndSysSourceSoftware, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysSourceSoftware3D[] = {  {&_swigt__p_iSndSysSourceSoftware3D, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSndSysStream[] = {  {&_swigt__p_iSndSysStream, 0, 0, 0},{0, 0, 0, 0}};
@@ -310706,21 +315315,24 @@ static swig_cast_info _swigc__p_p_iGraphics3D[] = {{&_swigt__p_p_iGraphics3D, 0,
 static swig_cast_info _swigc__p_p_csImageMemory[] = {{&_swigt__p_p_csImageMemory, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iVirtualClock[] = {{&_swigt__p_p_iVirtualClock, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMeshObjectType[] = {{&_swigt__p_p_iMeshObjectType, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iArrayChangeAllTcsVector3_t[] = {{&_swigt__p_p_iArrayChangeAllTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iArrayChangeElementsTcsVector3_t[] = {{&_swigt__p_p_iArrayChangeElementsTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iArrayReadOnlyTcsVector3_t[] = {{&_swigt__p_p_iArrayReadOnlyTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iArrayChangeElementsTcsVector3_t[] = {{&_swigt__p_p_iArrayChangeElementsTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iArrayChangeAllTcsVector3_t[] = {{&_swigt__p_p_iArrayChangeAllTcsVector3_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMovieRecorder[] = {{&_swigt__p_p_iMovieRecorder, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSprite2DState[] = {{&_swigt__p_p_iSprite2DState, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysSource3DDirectional[] = {{&_swigt__p_p_iSndSysSource3DDirectional, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEmitterSphere[] = {{&_swigt__p_p_iParticleBuiltinEmitterSphere, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iThingEnvironment[] = {{&_swigt__p_p_iThingEnvironment, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMovable[] = {{&_swigt__p_p_iMovable, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSceneNodeArray[] = {{&_swigt__p_p_iSceneNodeArray, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysRendererOpenAL[] = {{&_swigt__p_p_iSndSysRendererOpenAL, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iShaderVariableContext[] = {{&_swigt__p_p_iShaderVariableContext, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSectorList[] = {{&_swigt__p_p_iSectorList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iDynamicSystem[] = {{&_swigt__p_p_iDynamicSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iCollideSystem[] = {{&_swigt__p_p_iCollideSystem, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSndSysSoftwareFilter3D[] = {{&_swigt__p_p_iSndSysSoftwareFilter3D, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleSystem[] = {{&_swigt__p_p_iParticleSystem, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysSource3D[] = {{&_swigt__p_p_iSndSysSource3D, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iShaderCompiler[] = {{&_swigt__p_p_iShaderCompiler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t[] = {{&_swigt__p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iLightingProcessData[] = {{&_swigt__p_p_iLightingProcessData, 0, 0, 0},{0, 0, 0, 0}};
@@ -310761,9 +315373,12 @@ static swig_cast_info _swigc__p_p_iFrustumView[] = {{&_swigt__p_p_iFrustumView, 
 static swig_cast_info _swigc__p_p_iEventHandler[] = {{&_swigt__p_p_iEventHandler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_csImageBase[] = {{&_swigt__p_p_csImageBase, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iAnimTimeUpdateHandler[] = {{&_swigt__p_p_iAnimTimeUpdateHandler, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iGenMeshAnimationControl1_4[] = {{&_swigt__p_p_iGenMeshAnimationControl1_4, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysSourceOpenAL[] = {{&_swigt__p_p_iSndSysSourceOpenAL, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEngineSequenceParameters[] = {{&_swigt__p_p_iEngineSequenceParameters, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t[] = {{&_swigt__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iView[] = {{&_swigt__p_p_iView, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysSource3DDirectionalSimple[] = {{&_swigt__p_p_iSndSysSource3DDirectionalSimple, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTerrainCollisionPairArray[] = {{&_swigt__p_p_iTerrainCollisionPairArray, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iGenMeshAnimationControlType[] = {{&_swigt__p_p_iGenMeshAnimationControlType, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iKeyComposer[] = {{&_swigt__p_p_iKeyComposer, 0, 0, 0},{0, 0, 0, 0}};
@@ -310773,6 +315388,8 @@ static swig_cast_info _swigc__p_p_iParticleBuiltinEffectorVelocityField[] = {{&_
 static swig_cast_info _swigc__p_p_iLightingProcessInfo[] = {{&_swigt__p_p_iLightingProcessInfo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iJoint[] = {{&_swigt__p_p_iJoint, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSpriteSocket[] = {{&_swigt__p_p_iSpriteSocket, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysSource3DDoppler[] = {{&_swigt__p_p_iSndSysSource3DDoppler, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iSndSysListenerDoppler[] = {{&_swigt__p_p_iSndSysListenerDoppler, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEmitterBase[] = {{&_swigt__p_p_iParticleBuiltinEmitterBase, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iParticleBuiltinEmitterCone[] = {{&_swigt__p_p_iParticleBuiltinEmitterCone, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSndSysRenderer[] = {{&_swigt__p_p_iSndSysRenderer, 0, 0, 0},{0, 0, 0, 0}};
@@ -310845,7 +315462,7 @@ static swig_cast_info _swigc__p_p_iScript[] = {{&_swigt__p_p_iScript, 0, 0, 0},{
 static swig_cast_info _swigc__p_p_iSaver[] = {{&_swigt__p_p_iSaver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iSndSysData[] = {{&_swigt__p_p_iSndSysData, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iEventCord[] = {{&_swigt__p_p_iEventCord, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_iBase[] = {  {&_swigt__p_p_csProcAnimated, _p_p_csProcAnimatedTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSuperLightmap, _p_p_iSuperLightmapTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRendererLightmap, _p_p_iRendererLightmapTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConsoleOutput, _p_p_iConsoleOutputTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainObjectState, _p_p_iTerrainObjectStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iClipper2D, _p_p_iClipper2DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleEffector, _p_p_iParticleEffectorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csTriangleMeshPointer, _p_p_csTriangleMeshPointerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDebugHelper, _p_p_iDebugHelperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEDynamicState, _p_p_iODEDynamicStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentAttribute, _p_p_iDocumentAttributeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEHingeJoint, _p_p_iODEHingeJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialEngine, _p_p_iMaterialEngineTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iImageIO, _p_p_iImageIOTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPath, _p_p_iPathTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSCF, _p_p_iSCFTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoaderStatus, _p_p_iLoaderStatusTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEBallJoint, _p_p_iODEBallJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureHandle, _p_p_iTextureHandleTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshState, _p_p_iGeneralMeshStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamics, _p_p_iDynamicsTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParameterESM, _p_p_iParameterESMTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCell, _p_p_iTerrainCellTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareOutputFilter, _p_p_iSndSysSoftwareOutputFilterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsShaderVariable_p_t, _p_p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsShaderVariable_p_t, _p_p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsShaderVariable_p_t, _p_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterCylinder, _p_p_iParticleBuiltinEmitterCylinderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEDynamicSystemState, _p_p_iODEDynamicSystemStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshList, _p_p_iMeshListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTriangleMesh, _p_p_iTriangleMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csTriangleMesh, _p_p_csTriangleMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventPlug, _p_p_iEventPlugTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterBox, _p_p_iParticleBuiltinEmitterBoxTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEGeneralJointState, _p_p_iODEGeneralJointStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEJointState, _p_p_iODEJointStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceWrapper, _p_p_iSequenceWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysWrapper, _p_p_iSndSysWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureWrapper, _p_p_iTextureWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialWrapper, _p_p_iMaterialWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshWrapper, _p_p_iMeshWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshFactoryWrapper, _p_p_iMeshFactoryWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csColliderWrapper, _p_p_csColliderWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iString, _p_p_iStringTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConsoleWatcher, _p_p_iConsoleWatcherTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngine, _p_p_iEngineTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSimpleFormerState, _p_p_iSimpleFormerStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterial, _p_p_iMaterialTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimation, _p_p_iSkeletonAnimationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DUVAnimation, _p_p_iSprite2DUVAnimationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsPath_iPath_t, _p_p_scfImplementation1TcsPath_iPath_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainVector3Array, _p_p_iTerrainVector3ArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralFactoryState, _p_p_iGeneralFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DFactoryState, _p_p_iSprite2DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite3DFactoryState, _p_p_iSprite3DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DFactoryState, _p_p_iSpriteCal3DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingFactoryState, _p_p_iThingFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainFactoryState, _p_p_iTerrainFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleEmitter, _p_p_iParticleEmitterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGraphics2D, _p_p_iGraphics2DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocument, _p_p_iDocumentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRenderLoop, _p_p_iRenderLoopTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderPriorityList, _p_p_iShaderPriorityListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSourceSoftware3D, _p_p_iSndSysSourceSoftware3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDataBuffer, _p_p_iDataBufferTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScriptObject, _p_p_iScriptObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObject, _p_p_iMeshObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonGraveyard, _p_p_iSkeletonGraveyardTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t, _p_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceTimedOperation, _p_p_iSequenceTimedOperationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iHalo, _p_p_iHaloTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFontServer, _p_p_iFontServerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csTriangleMeshBox, _p_p_csTriangleMeshBoxTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStringArray, _p_p_iStringArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporter, _p_p_iReporterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPluginIterator, _p_p_iPluginIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventAttributeIterator, _p_p_iEventAttributeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectRegistryIterator, _p_p_iObjectRegistryIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectIterator, _p_p_iObjectIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporterIterator, _p_p_iReporterIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigIterator, _p_p_iConfigIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentAttributeIterator, _p_p_iDocumentAttributeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentNodeIterator, _p_p_iDocumentNodeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTriangleMeshIterator, _p_p_iTriangleMeshIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightIterator, _p_p_iLightIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorIterator, _p_p_iSectorIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshWrapperIterator, _p_p_iMeshWrapperIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityObjectIterator, _p_p_iVisibilityObjectIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMapNode, _p_p_iMapNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControl, _p_p_iGenMeshAnimationControlTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventNameRegistry, _p_p_iEventNameRegistryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectRegistry, _p_p_iObjectRegistryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStandardReporterListener, _p_p_iStandardReporterListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectNameChangeListener, _p_p_iObjectNameChangeListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporterListener, _p_p_iReporterListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysListener, _p_p_iSndSysListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectModelListener, _p_p_iObjectModelListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraSectorListener, _p_p_iCameraSectorListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovableListener, _p_p_iMovableListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityCullerListener, _p_p_iVisibilityCullerListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentSystem, _p_p_iDocumentSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainSystem, _p_p_iTerrainSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csPath, _p_p_csPathTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRendererSoftware, _p_p_iSndSysRendererSoftwareTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSourceSoftware, _p_p_iSndSysSourceSoftwareTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DUVAnimationFrame, _p_p_iSprite2DUVAnimationFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerraFormer, _p_p_iTerraFormerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDecalTemplate, _p_p_iDecalTemplateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeleton, _p_p_iSkeletonTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSector, _p_p_iSectorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceTrigger, _p_p_iSequenceTriggerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEHinge2Joint, _p_p_iODEHinge2JointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEAMotorJoint, _p_p_iODEAMotorJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODESliderJoint, _p_p_iODESliderJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortalContainer, _p_p_iPortalContainerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRenderStepContainer, _p_p_iRenderStepContainerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraPositionList, _p_p_iCameraPositionListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRegionList, _p_p_iRegionListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteAction, _p_p_iSpriteActionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBase, 0, 0, 0},  {&_swigt__p_p_iLightList, _p_p_iLightListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFile, _p_p_iFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t, _p_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iOffscreenCanvasCallback, _p_p_iOffscreenCanvasCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEFrameUpdateCallback, _p_p_iODEFrameUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsColliderCollisionCallback, _p_p_iDynamicsColliderCollisionCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsCollisionCallback, _p_p_iDynamicsCollisionCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsMoveCallback, _p_p_iDynamicsMoveCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsStepCallback, _p_p_iDynamicsStepCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRendererCallback, _p_p_iSndSysRendererCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysStreamCallback, _p_p_iSndSysStreamCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneUpdateCallback, _p_p_iSkeletonBoneUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationCallback, _p_p_iSkeletonAnimationCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonUpdateCallback, _p_p_iSkeletonUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectDrawCallback, _p_p_iMeshObjectDrawCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellHeightDataCallback, _p_p_iTerrainCellHeightDataCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellLoadCallback, _p_p_iTerrainCellLoadCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightCallback, _p_p_iLightCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorCallback, _p_p_iSectorCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorMeshCallback, _p_p_iSectorMeshCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightVisibleCallback, _p_p_iLightVisibleCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineFrameCallback, _p_p_iEngineFrameCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSectorCallback, _p_p_iEngineSectorCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureCallback, _p_p_iTextureCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshDrawCallback, _p_p_iMeshDrawCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortalCallback, _p_p_iPortalCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iProcTexCallback, _p_p_iProcTexCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObject, _p_p_iObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csObject, _p_p_csObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityObject, _p_p_iVisibilityObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCamera, _p_p_iCameraTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCommandLineParser, _p_p_iCommandLineParserTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshFactoryList, _p_p_iMeshFactoryListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGraphics3D, _p_p_iGraphics3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csImageMemory, _p_p_csImageMemoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVirtualClock, _p_p_iVirtualClockTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectType, _p_p_iMeshObjectTypeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsVector3_t, _p_p_iArrayChangeAllTcsVector3_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsVector3_t, _p_p_iArrayChangeElementsTcsVector3_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsVector3_t, _p_p_iArrayReadOnlyTcsVector3_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovieRecorder, _p_p_iMovieRecorderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DState, _p_p_iSprite2DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterSphere, _p_p_iParticleBuiltinEmitterSphereTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingEnvironment, _p_p_iThingEnvironmentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovable, _p_p_iMovableTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSceneNodeArray, _p_p_iSceneNodeArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVariableContext, _p_p_iShaderVariableContextTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorList, _p_p_iSectorListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicSystem, _p_p_iDynamicSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCollideSystem, _p_p_iCollideSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareFilter3D, _p_p_iSndSysSoftwareFilter3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystem, _p_p_iParticleSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderCompiler, _p_p_iShaderCompilerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t, _p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightingProcessData, _p_p_iLightingProcessDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoaderPlugin, _p_p_iLoaderPluginTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBinaryLoaderPlugin, _p_p_iBinaryLoaderPluginTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraPosition, _p_p_iCameraPositionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysStream, _p_p_iSndSysStreamTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonSocket, _p_p_iSkeletonSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DSocket, _p_p_iSpriteCal3DSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsObject_iObject_t, _p_p_scfImplementation1TcsObject_iObject_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsCollisionPair_t, _p_p_iArrayChangeAllTcsCollisionPair_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsCollisionPair_t, _p_p_iArrayChangeElementsTcsCollisionPair_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsCollisionPair_t, _p_p_iArrayReadOnlyTcsCollisionPair_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshCommonState, _p_p_iGeneralMeshCommonStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityCuller, _p_p_iVisibilityCullerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigFile, _p_p_iConfigFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csConfigFile, _p_p_csConfigFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventQueue, _p_p_iEventQueueTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVFS, _p_p_iVFSTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csProcTexture, _p_p_csProcTextureTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iProcTexture, _p_p_iProcTextureTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRigidBody, _p_p_iRigidBodyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsImageBase_iImage_t, _p_p_scfImplementation1TcsImageBase_iImage_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventOutlet, _p_p_iEventOutletTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentNode, _p_p_iDocumentNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsSprite2DVertex_t, _p_p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsSprite2DVertex_t, _p_p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsSprite2DVertex_t, _p_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFont, _p_p_iFontTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iKeyboardDriver, _p_p_iKeyboardDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite3DState, _p_p_iSprite3DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DState, _p_p_iSpriteCal3DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainFactoryCell, _p_p_iTerrainFactoryCellTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t, _p_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBodyGroup, _p_p_iBodyGroupTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainDataFeeder, _p_p_iTerrainDataFeederTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFrustumView, _p_p_iFrustumViewTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventHandler, _p_p_iEventHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csImageBase, _p_p_csImageBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAnimTimeUpdateHandler, _p_p_iAnimTimeUpdateHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortal, _p_p_iPortalTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSequenceParameters, _p_p_iEngineSequenceParametersTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iView, _p_p_iViewTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCollisionPairArray, _p_p_iTerrainCollisionPairArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControlType, _p_p_iGenMeshAnimationControlTypeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iKeyComposer, _p_p_iKeyComposerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTiSceneNode_p_t, _p_p_iArrayReadOnlyTiSceneNode_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialList, _p_p_iMaterialListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorVelocityField, _p_p_iParticleBuiltinEffectorVelocityFieldTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightingProcessInfo, _p_p_iLightingProcessInfoTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iJoint, _p_p_iJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteSocket, _p_p_iSpriteSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterBase, _p_p_iParticleBuiltinEmitterBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterCone, _p_p_iParticleBuiltinEmitterConeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRenderer, _p_p_iSndSysRendererTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainRenderer, _p_p_iTerrainRendererTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iComponent, _p_p_iComponentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLight, _p_p_iLightTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshSkeletonControlState, _p_p_iGenMeshSkeletonControlStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSource, _p_p_iSndSysSourceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorForce, _p_p_iParticleBuiltinEffectorForceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareDriver, _p_p_iSndSysSoftwareDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMouseDriver, _p_p_iMouseDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iJoystickDriver, _p_p_iJoystickDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFactory, _p_p_iFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControlFactory, _p_p_iGenMeshAnimationControlFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneFactory, _p_p_iSkeletonBoneFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonSocketFactory, _p_p_iSkeletonSocketFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonFactory, _p_p_iSkeletonFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectFactory, _p_p_iMeshObjectFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainFactory, _p_p_iTerrainFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystemFactory, _p_p_iParticleSystemFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterFactory, _p_p_iParticleBuiltinEmitterFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorFactory, _p_p_iParticleBuiltinEffectorFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoader, _p_p_iLoaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysLoader, _p_p_iSndSysLoaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFrustumViewUserdata, _p_p_iFrustumViewUserdataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShader, _p_p_iShaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iNativeWindow, _p_p_iNativeWindowTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureList, _p_p_iTextureListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystemBase, _p_p_iParticleSystemBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteFrame, _p_p_iSpriteFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFontDeleteNotify, _p_p_iFontDeleteNotifyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingState, _p_p_iThingStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScriptValue, _p_p_iScriptValueTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellCollisionProperties, _p_p_iTerrainCellCollisionPropertiesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellRenderProperties, _p_p_iTerrainCellRenderPropertiesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellFeederProperties, _p_p_iTerrainCellFeederPropertiesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVariableAccessor, _p_p_iShaderVariableAccessorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerraSampler, _p_p_iTerraSamplerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEvent, _p_p_iEventTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAnimatedImage, _p_p_iAnimatedImageTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBone, _p_p_iSkeletonBoneTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSceneNode, _p_p_iSceneNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationKeyFrame, _p_p_iSkeletonAnimationKeyFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVarStack, _p_p_iShaderVarStackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorLinColor, _p_p_iParticleBuiltinEffectorLinColorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationInstance, _p_p_iSkeletonAnimationInstanceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshSubMesh, _p_p_iGeneralMeshSubMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iImage, _p_p_iImageTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEUniversalJoint, _p_p_iODEUniversalJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsSystemCollider, _p_p_iDynamicsSystemColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCollider, _p_p_iColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCollider, _p_p_iTerrainColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectModel, _p_p_iObjectModelTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPolygonHandle, _p_p_iPolygonHandleTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneRagdollInfo, _p_p_iSkeletonBoneRagdollInfoTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMissingLoaderData, _p_p_iMissingLoaderDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStringSet, _p_p_iStringSetTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRegion, _p_p_iRegionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureManager, _p_p_iTextureManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderManager, _p_p_iShaderManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iNativeWindowManager, _p_p_iNativeWindowManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSequenceManager, _p_p_iEngineSequenceManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDecalManager, _p_p_iDecalManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPluginManager, _p_p_iPluginManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCacheManager, _p_p_iCacheManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigManager, _p_p_iConfigManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysManager, _p_p_iSndSysManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iColoredVertices, _p_p_iColoredVerticesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRenderLoopManager, _p_p_iRenderLoopManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScript, _p_p_iScriptTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSaver, _p_p_iSaverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysData, _p_p_iSndSysDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventCord, _p_p_iEventCordTo_p_p_iBase, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_iBase[] = {  {&_swigt__p_p_csProcAnimated, _p_p_csProcAnimatedTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSuperLightmap, _p_p_iSuperLightmapTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRendererLightmap, _p_p_iRendererLightmapTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConsoleOutput, _p_p_iConsoleOutputTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainObjectState, _p_p_iTerrainObjectStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iClipper2D, _p_p_iClipper2DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleEffector, _p_p_iParticleEffectorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csTriangleMeshPointer, _p_p_csTriangleMeshPointerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDebugHelper, _p_p_iDebugHelperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEDynamicState, _p_p_iODEDynamicStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentAttribute, _p_p_iDocumentAttributeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEHingeJoint, _p_p_iODEHingeJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialEngine, _p_p_iMaterialEngineTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iImageIO, _p_p_iImageIOTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPath, _p_p_iPathTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSCF, _p_p_iSCFTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoaderStatus, _p_p_iLoaderStatusTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEBallJoint, _p_p_iODEBallJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureHandle, _p_p_iTextureHandleTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshState, _p_p_iGeneralMeshStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamics, _p_p_iDynamicsTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParameterESM, _p_p_iParameterESMTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCell, _p_p_iTerrainCellTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareOutputFilter, _p_p_iSndSysSoftwareOutputFilterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsShaderVariable_p_t, _p_p_iArrayReadOnlyTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsShaderVariable_p_t, _p_p_iArrayChangeElementsTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsShaderVariable_p_t, _p_p_iArrayChangeAllTcsShaderVariable_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterCylinder, _p_p_iParticleBuiltinEmitterCylinderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEDynamicSystemState, _p_p_iODEDynamicSystemStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshList, _p_p_iMeshListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTriangleMesh, _p_p_iTriangleMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csTriangleMesh, _p_p_csTriangleMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventPlug, _p_p_iEventPlugTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterBox, _p_p_iParticleBuiltinEmitterBoxTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEGeneralJointState, _p_p_iODEGeneralJointStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEJointState, _p_p_iODEJointStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceWrapper, _p_p_iSequenceWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysWrapper, _p_p_iSndSysWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureWrapper, _p_p_iTextureWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialWrapper, _p_p_iMaterialWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshWrapper, _p_p_iMeshWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshFactoryWrapper, _p_p_iMeshFactoryWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csColliderWrapper, _p_p_csColliderWrapperTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iString, _p_p_iStringTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConsoleWatcher, _p_p_iConsoleWatcherTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngine, _p_p_iEngineTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSimpleFormerState, _p_p_iSimpleFormerStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterial, _p_p_iMaterialTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimation, _p_p_iSkeletonAnimationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DUVAnimation, _p_p_iSprite2DUVAnimationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsPath_iPath_t, _p_p_scfImplementation1TcsPath_iPath_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainVector3Array, _p_p_iTerrainVector3ArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralFactoryState, _p_p_iGeneralFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DFactoryState, _p_p_iSprite2DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite3DFactoryState, _p_p_iSprite3DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DFactoryState, _p_p_iSpriteCal3DFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingFactoryState, _p_p_iThingFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainFactoryState, _p_p_iTerrainFactoryStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleEmitter, _p_p_iParticleEmitterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGraphics2D, _p_p_iGraphics2DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocument, _p_p_iDocumentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRenderLoop, _p_p_iRenderLoopTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderPriorityList, _p_p_iShaderPriorityListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSourceSoftware3D, _p_p_iSndSysSourceSoftware3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDataBuffer, _p_p_iDataBufferTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScriptObject, _p_p_iScriptObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObject, _p_p_iMeshObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonGraveyard, _p_p_iSkeletonGraveyardTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t, _p_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceTimedOperation, _p_p_iSequenceTimedOperationTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iHalo, _p_p_iHaloTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFontServer, _p_p_iFontServerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csTriangleMeshBox, _p_p_csTriangleMeshBoxTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStringArray, _p_p_iStringArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporter, _p_p_iReporterTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPluginIterator, _p_p_iPluginIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventAttributeIterator, _p_p_iEventAttributeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectRegistryIterator, _p_p_iObjectRegistryIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectIterator, _p_p_iObjectIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporterIterator, _p_p_iReporterIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigIterator, _p_p_iConfigIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentAttributeIterator, _p_p_iDocumentAttributeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentNodeIterator, _p_p_iDocumentNodeIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTriangleMeshIterator, _p_p_iTriangleMeshIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightIterator, _p_p_iLightIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorIterator, _p_p_iSectorIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshWrapperIterator, _p_p_iMeshWrapperIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityObjectIterator, _p_p_iVisibilityObjectIteratorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMapNode, _p_p_iMapNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControl, _p_p_iGenMeshAnimationControlTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventNameRegistry, _p_p_iEventNameRegistryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectRegistry, _p_p_iObjectRegistryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStandardReporterListener, _p_p_iStandardReporterListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectNameChangeListener, _p_p_iObjectNameChangeListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iReporterListener, _p_p_iReporterListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysListener, _p_p_iSndSysListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectModelListener, _p_p_iObjectModelListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraSectorListener, _p_p_iCameraSectorListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovableListener, _p_p_iMovableListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityCullerListener, _p_p_iVisibilityCullerListenerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentSystem, _p_p_iDocumentSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainSystem, _p_p_iTerrainSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csPath, _p_p_csPathTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRendererSoftware, _p_p_iSndSysRendererSoftwareTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSourceSoftware, _p_p_iSndSysSourceSoftwareTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DUVAnimationFrame, _p_p_iSprite2DUVAnimationFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerraFormer, _p_p_iTerraFormerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDecalTemplate, _p_p_iDecalTemplateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeleton, _p_p_iSkeletonTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSector, _p_p_iSectorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSequenceTrigger, _p_p_iSequenceTriggerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEHinge2Joint, _p_p_iODEHinge2JointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEAMotorJoint, _p_p_iODEAMotorJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODESliderJoint, _p_p_iODESliderJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortalContainer, _p_p_iPortalContainerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRenderStepContainer, _p_p_iRenderStepContainerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraPositionList, _p_p_iCameraPositionListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRegionList, _p_p_iRegionListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteAction, _p_p_iSpriteActionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBase, 0, 0, 0},  {&_swigt__p_p_iLightList, _p_p_iLightListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFile, _p_p_iFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t, _p_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iOffscreenCanvasCallback, _p_p_iOffscreenCanvasCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEFrameUpdateCallback, _p_p_iODEFrameUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsColliderCollisionCallback, _p_p_iDynamicsColliderCollisionCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsCollisionCallback, _p_p_iDynamicsCollisionCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsMoveCallback, _p_p_iDynamicsMoveCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsStepCallback, _p_p_iDynamicsStepCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRendererCallback, _p_p_iSndSysRendererCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysStreamCallback, _p_p_iSndSysStreamCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneUpdateCallback, _p_p_iSkeletonBoneUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationCallback, _p_p_iSkeletonAnimationCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonUpdateCallback, _p_p_iSkeletonUpdateCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectDrawCallback, _p_p_iMeshObjectDrawCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellHeightDataCallback, _p_p_iTerrainCellHeightDataCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellLoadCallback, _p_p_iTerrainCellLoadCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightCallback, _p_p_iLightCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorCallback, _p_p_iSectorCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorMeshCallback, _p_p_iSectorMeshCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightVisibleCallback, _p_p_iLightVisibleCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineFrameCallback, _p_p_iEngineFrameCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSectorCallback, _p_p_iEngineSectorCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureCallback, _p_p_iTextureCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshDrawCallback, _p_p_iMeshDrawCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortalCallback, _p_p_iPortalCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iProcTexCallback, _p_p_iProcTexCallbackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObject, _p_p_iObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csObject, _p_p_csObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityObject, _p_p_iVisibilityObjectTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCamera, _p_p_iCameraTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCommandLineParser, _p_p_iCommandLineParserTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshFactoryList, _p_p_iMeshFactoryListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGraphics3D, _p_p_iGraphics3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csImageMemory, _p_p_csImageMemoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVirtualClock, _p_p_iVirtualClockTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectType, _p_p_iMeshObjectTypeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsVector3_t, _p_p_iArrayReadOnlyTcsVector3_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsVector3_t, _p_p_iArrayChangeElementsTcsVector3_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsVector3_t, _p_p_iArrayChangeAllTcsVector3_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovieRecorder, _p_p_iMovieRecorderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite2DState, _p_p_iSprite2DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSource3DDirectional, _p_p_iSndSysSource3DDirectionalTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterSphere, _p_p_iParticleBuiltinEmitterSphereTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingEnvironment, _p_p_iThingEnvironmentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMovable, _p_p_iMovableTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSceneNodeArray, _p_p_iSceneNodeArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRendererOpenAL, _p_p_iSndSysRendererOpenALTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVariableContext, _p_p_iShaderVariableContextTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSectorList, _p_p_iSectorListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicSystem, _p_p_iDynamicSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCollideSystem, _p_p_iCollideSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareFilter3D, _p_p_iSndSysSoftwareFilter3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystem, _p_p_iParticleSystemTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSource3D, _p_p_iSndSysSource3DTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderCompiler, _p_p_iShaderCompilerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t, _p_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightingProcessData, _p_p_iLightingProcessDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoaderPlugin, _p_p_iLoaderPluginTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBinaryLoaderPlugin, _p_p_iBinaryLoaderPluginTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCameraPosition, _p_p_iCameraPositionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysStream, _p_p_iSndSysStreamTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonSocket, _p_p_iSkeletonSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DSocket, _p_p_iSpriteCal3DSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsObject_iObject_t, _p_p_scfImplementation1TcsObject_iObject_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsCollisionPair_t, _p_p_iArrayChangeAllTcsCollisionPair_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsCollisionPair_t, _p_p_iArrayChangeElementsTcsCollisionPair_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsCollisionPair_t, _p_p_iArrayReadOnlyTcsCollisionPair_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshCommonState, _p_p_iGeneralMeshCommonStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVisibilityCuller, _p_p_iVisibilityCullerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigFile, _p_p_iConfigFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csConfigFile, _p_p_csConfigFileTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventQueue, _p_p_iEventQueueTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iVFS, _p_p_iVFSTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csProcTexture, _p_p_csProcTextureTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iProcTexture, _p_p_iProcTextureTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRigidBody, _p_p_iRigidBodyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsImageBase_iImage_t, _p_p_scfImplementation1TcsImageBase_iImage_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventOutlet, _p_p_iEventOutletTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDocumentNode, _p_p_iDocumentNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTcsSprite2DVertex_t, _p_p_iArrayReadOnlyTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeElementsTcsSprite2DVertex_t, _p_p_iArrayChangeElementsTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayChangeAllTcsSprite2DVertex_t, _p_p_iArrayChangeAllTcsSprite2DVertex_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFont, _p_p_iFontTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iKeyboardDriver, _p_p_iKeyboardDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSprite3DState, _p_p_iSprite3DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteCal3DState, _p_p_iSpriteCal3DStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainFactoryCell, _p_p_iTerrainFactoryCellTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t, _p_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iBodyGroup, _p_p_iBodyGroupTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainDataFeeder, _p_p_iTerrainDataFeederTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFrustumView, _p_p_iFrustumViewTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventHandler, _p_p_iEventHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_csImageBase, _p_p_csImageBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAnimTimeUpdateHandler, _p_p_iAnimTimeUpdateHandlerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControl1_4, _p_p_iGenMeshAnimationControl1_4To_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSourceOpenAL, _p_p_iSndSysSourceOpenALTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPortal, _p_p_iPortalTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSequenceParameters, _p_p_iEngineSequenceParametersTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t, _p_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iView, _p_p_iViewTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSource3DDirectionalSimple, _p_p_iSndSysSource3DDirectionalSimpleTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCollisionPairArray, _p_p_iTerrainCollisionPairArrayTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControlType, _p_p_iGenMeshAnimationControlTypeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iKeyComposer, _p_p_iKeyComposerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iArrayReadOnlyTiSceneNode_p_t, _p_p_iArrayReadOnlyTiSceneNode_p_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMaterialList, _p_p_iMaterialListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorVelocityField, _p_p_iParticleBuiltinEffectorVelocityFieldTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLightingProcessInfo, _p_p_iLightingProcessInfoTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iJoint, _p_p_iJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteSocket, _p_p_iSpriteSocketTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSource3DDoppler, _p_p_iSndSysSource3DDopplerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysListenerDoppler, _p_p_iSndSysListenerDopplerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterBase, _p_p_iParticleBuiltinEmitterBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterCone, _p_p_iParticleBuiltinEmitterConeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysRenderer, _p_p_iSndSysRendererTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainRenderer, _p_p_iTerrainRendererTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iComponent, _p_p_iComponentTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLight, _p_p_iLightTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshSkeletonControlState, _p_p_iGenMeshSkeletonControlStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSource, _p_p_iSndSysSourceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorForce, _p_p_iParticleBuiltinEffectorForceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysSoftwareDriver, _p_p_iSndSysSoftwareDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMouseDriver, _p_p_iMouseDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iJoystickDriver, _p_p_iJoystickDriverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFactory, _p_p_iFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGenMeshAnimationControlFactory, _p_p_iGenMeshAnimationControlFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneFactory, _p_p_iSkeletonBoneFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonSocketFactory, _p_p_iSkeletonSocketFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonFactory, _p_p_iSkeletonFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMeshObjectFactory, _p_p_iMeshObjectFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainFactory, _p_p_iTerrainFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystemFactory, _p_p_iParticleSystemFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEmitterFactory, _p_p_iParticleBuiltinEmitterFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorFactory, _p_p_iParticleBuiltinEffectorFactoryTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iLoader, _p_p_iLoaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysLoader, _p_p_iSndSysLoaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFrustumViewUserdata, _p_p_iFrustumViewUserdataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShader, _p_p_iShaderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iNativeWindow, _p_p_iNativeWindowTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureList, _p_p_iTextureListTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleSystemBase, _p_p_iParticleSystemBaseTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSpriteFrame, _p_p_iSpriteFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iFontDeleteNotify, _p_p_iFontDeleteNotifyTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iThingState, _p_p_iThingStateTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScriptValue, _p_p_iScriptValueTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellCollisionProperties, _p_p_iTerrainCellCollisionPropertiesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellRenderProperties, _p_p_iTerrainCellRenderPropertiesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCellFeederProperties, _p_p_iTerrainCellFeederPropertiesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVariableAccessor, _p_p_iShaderVariableAccessorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerraSampler, _p_p_iTerraSamplerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEvent, _p_p_iEventTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iAnimatedImage, _p_p_iAnimatedImageTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBone, _p_p_iSkeletonBoneTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSceneNode, _p_p_iSceneNodeTo_p_p_iBase, 0, 0},  {&_swigt__p_p_scfImplementation1TcsConfigFile_iConfigFile_t, _p_p_scfImplementation1TcsConfigFile_iConfigFile_tTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationKeyFrame, _p_p_iSkeletonAnimationKeyFrameTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderVarStack, _p_p_iShaderVarStackTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iParticleBuiltinEffectorLinColor, _p_p_iParticleBuiltinEffectorLinColorTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonAnimationInstance, _p_p_iSkeletonAnimationInstanceTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iGeneralMeshSubMesh, _p_p_iGeneralMeshSubMeshTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iImage, _p_p_iImageTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iODEUniversalJoint, _p_p_iODEUniversalJointTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDynamicsSystemCollider, _p_p_iDynamicsSystemColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCollider, _p_p_iColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTerrainCollider, _p_p_iTerrainColliderTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iObjectModel, _p_p_iObjectModelTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPolygonHandle, _p_p_iPolygonHandleTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSkeletonBoneRagdollInfo, _p_p_iSkeletonBoneRagdollInfoTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iMissingLoaderData, _p_p_iMissingLoaderDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iStringSet, _p_p_iStringSetTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRegion, _p_p_iRegionTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iTextureManager, _p_p_iTextureManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iShaderManager, _p_p_iShaderManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iNativeWindowManager, _p_p_iNativeWindowManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEngineSequenceManager, _p_p_iEngineSequenceManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iDecalManager, _p_p_iDecalManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iPluginManager, _p_p_iPluginManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iCacheManager, _p_p_iCacheManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iConfigManager, _p_p_iConfigManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysManager, _p_p_iSndSysManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iColoredVertices, _p_p_iColoredVerticesTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iRenderLoopManager, _p_p_iRenderLoopManagerTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iScript, _p_p_iScriptTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSaver, _p_p_iSaverTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iSndSysData, _p_p_iSndSysDataTo_p_p_iBase, 0, 0},  {&_swigt__p_p_iEventCord, _p_p_iEventCordTo_p_p_iBase, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iCollider[] = {  {&_swigt__p_p_iCollider, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iLight[] = {  {&_swigt__p_p_iLight, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iMaterialWrapper[] = {  {&_swigt__p_p_iMaterialWrapper, 0, 0, 0},{0, 0, 0, 0}};
@@ -311225,6 +315842,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_f_p_iBase__p_iFrustumView,
   _swigc__p_f_p_iBase__p_iFrustumViewUserdata,
   _swigc__p_f_p_iBase__p_iGenMeshAnimationControl,
+  _swigc__p_f_p_iBase__p_iGenMeshAnimationControl1_4,
   _swigc__p_f_p_iBase__p_iGenMeshAnimationControlFactory,
   _swigc__p_f_p_iBase__p_iGenMeshAnimationControlType,
   _swigc__p_f_p_iBase__p_iGenMeshSkeletonControlState,
@@ -311366,15 +315984,22 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_f_p_iBase__p_iSkeletonUpdateCallback,
   _swigc__p_f_p_iBase__p_iSndSysData,
   _swigc__p_f_p_iBase__p_iSndSysListener,
+  _swigc__p_f_p_iBase__p_iSndSysListenerDoppler,
   _swigc__p_f_p_iBase__p_iSndSysLoader,
   _swigc__p_f_p_iBase__p_iSndSysManager,
   _swigc__p_f_p_iBase__p_iSndSysRenderer,
   _swigc__p_f_p_iBase__p_iSndSysRendererCallback,
+  _swigc__p_f_p_iBase__p_iSndSysRendererOpenAL,
   _swigc__p_f_p_iBase__p_iSndSysRendererSoftware,
   _swigc__p_f_p_iBase__p_iSndSysSoftwareDriver,
   _swigc__p_f_p_iBase__p_iSndSysSoftwareFilter3D,
   _swigc__p_f_p_iBase__p_iSndSysSoftwareOutputFilter,
   _swigc__p_f_p_iBase__p_iSndSysSource,
+  _swigc__p_f_p_iBase__p_iSndSysSource3D,
+  _swigc__p_f_p_iBase__p_iSndSysSource3DDirectional,
+  _swigc__p_f_p_iBase__p_iSndSysSource3DDirectionalSimple,
+  _swigc__p_f_p_iBase__p_iSndSysSource3DDoppler,
+  _swigc__p_f_p_iBase__p_iSndSysSourceOpenAL,
   _swigc__p_f_p_iBase__p_iSndSysSourceSoftware,
   _swigc__p_f_p_iBase__p_iSndSysSourceSoftware3D,
   _swigc__p_f_p_iBase__p_iSndSysStream,
@@ -311521,6 +316146,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_iFrustumView,
   _swigc__p_iFrustumViewUserdata,
   _swigc__p_iGenMeshAnimationControl,
+  _swigc__p_iGenMeshAnimationControl1_4,
   _swigc__p_iGenMeshAnimationControlFactory,
   _swigc__p_iGenMeshAnimationControlType,
   _swigc__p_iGenMeshSkeletonControlState,
@@ -311679,16 +316305,23 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_iSkeletonUpdateCallback,
   _swigc__p_iSndSysData,
   _swigc__p_iSndSysListener,
+  _swigc__p_iSndSysListenerDoppler,
   _swigc__p_iSndSysLoader,
   _swigc__p_iSndSysManager,
   _swigc__p_iSndSysRenderer,
   _swigc__p_iSndSysRendererCallback,
+  _swigc__p_iSndSysRendererOpenAL,
   _swigc__p_iSndSysRendererSoftware,
   _swigc__p_iSndSysSoftwareDriver,
   _swigc__p_iSndSysSoftwareFilter3D,
   _swigc__p_iSndSysSoftwareFilter3DProperties,
   _swigc__p_iSndSysSoftwareOutputFilter,
   _swigc__p_iSndSysSource,
+  _swigc__p_iSndSysSource3D,
+  _swigc__p_iSndSysSource3DDirectional,
+  _swigc__p_iSndSysSource3DDirectionalSimple,
+  _swigc__p_iSndSysSource3DDoppler,
+  _swigc__p_iSndSysSourceOpenAL,
   _swigc__p_iSndSysSourceSoftware,
   _swigc__p_iSndSysSourceSoftware3D,
   _swigc__p_iSndSysStream,
@@ -311847,6 +316480,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_p_iFrustumView,
   _swigc__p_p_iFrustumViewUserdata,
   _swigc__p_p_iGenMeshAnimationControl,
+  _swigc__p_p_iGenMeshAnimationControl1_4,
   _swigc__p_p_iGenMeshAnimationControlFactory,
   _swigc__p_p_iGenMeshAnimationControlType,
   _swigc__p_p_iGenMeshSkeletonControlState,
@@ -311989,15 +316623,22 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_p_iSkeletonUpdateCallback,
   _swigc__p_p_iSndSysData,
   _swigc__p_p_iSndSysListener,
+  _swigc__p_p_iSndSysListenerDoppler,
   _swigc__p_p_iSndSysLoader,
   _swigc__p_p_iSndSysManager,
   _swigc__p_p_iSndSysRenderer,
   _swigc__p_p_iSndSysRendererCallback,
+  _swigc__p_p_iSndSysRendererOpenAL,
   _swigc__p_p_iSndSysRendererSoftware,
   _swigc__p_p_iSndSysSoftwareDriver,
   _swigc__p_p_iSndSysSoftwareFilter3D,
   _swigc__p_p_iSndSysSoftwareOutputFilter,
   _swigc__p_p_iSndSysSource,
+  _swigc__p_p_iSndSysSource3D,
+  _swigc__p_p_iSndSysSource3DDirectional,
+  _swigc__p_p_iSndSysSource3DDirectionalSimple,
+  _swigc__p_p_iSndSysSource3DDoppler,
+  _swigc__p_p_iSndSysSourceOpenAL,
   _swigc__p_p_iSndSysSourceSoftware,
   _swigc__p_p_iSndSysSourceSoftware3D,
   _swigc__p_p_iSndSysStream,
@@ -312776,6 +317417,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iKeyboardDriver_GetModifierState", _wrap_iKeyboardDriver_GetModifierState},
 {"cspacec::iKeyboardDriver_CreateKeyComposer", _wrap_iKeyboardDriver_CreateKeyComposer},
 {"cspacec::iKeyboardDriver_SynthesizeCooked", _wrap_iKeyboardDriver_SynthesizeCooked},
+{"cspacec::iKeyboardDriver_GetModifiersState", _wrap_iKeyboardDriver_GetModifiersState},
 {"cspacec::iKeyboardDriver_GetKeyState", _wrap_iKeyboardDriver_GetKeyState},
 {"cspacec::iKeyboardDriver_scfGetVersion", _wrap_iKeyboardDriver_scfGetVersion},
 {"cspacec::delete_iKeyboardDriver", _wrap_delete_iKeyboardDriver},
@@ -313203,6 +317845,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysListener_GetRollOffFactor", _wrap_iSndSysListener_GetRollOffFactor},
 {"cspacec::iSndSysListener_scfGetVersion", _wrap_iSndSysListener_scfGetVersion},
 {"cspacec::delete_iSndSysListener", _wrap_delete_iSndSysListener},
+{"cspacec::iSndSysListenerDoppler_SetVelocity", _wrap_iSndSysListenerDoppler_SetVelocity},
+{"cspacec::iSndSysListenerDoppler_SetDopplerFactor", _wrap_iSndSysListenerDoppler_SetDopplerFactor},
+{"cspacec::iSndSysListenerDoppler_SetSpeedOfSound", _wrap_iSndSysListenerDoppler_SetSpeedOfSound},
+{"cspacec::iSndSysListenerDoppler_GetVelocity", _wrap_iSndSysListenerDoppler_GetVelocity},
+{"cspacec::iSndSysListenerDoppler_GetDopplerFactor", _wrap_iSndSysListenerDoppler_GetDopplerFactor},
+{"cspacec::iSndSysListenerDoppler_GetSpeedOfSound", _wrap_iSndSysListenerDoppler_GetSpeedOfSound},
+{"cspacec::delete_iSndSysListenerDoppler", _wrap_delete_iSndSysListenerDoppler},
 {"cspacec::iSndSysLoader_LoadSound", _wrap_iSndSysLoader_LoadSound},
 {"cspacec::iSndSysLoader_scfGetVersion", _wrap_iSndSysLoader_scfGetVersion},
 {"cspacec::delete_iSndSysLoader", _wrap_delete_iSndSysLoader},
@@ -313222,14 +317871,39 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysSource_SetVolume", _wrap_iSndSysSource_SetVolume},
 {"cspacec::iSndSysSource_GetVolume", _wrap_iSndSysSource_GetVolume},
 {"cspacec::iSndSysSource_GetStream", _wrap_iSndSysSource_GetStream},
-{"cspacec::iSndSysSource_AddOutputFilter", _wrap_iSndSysSource_AddOutputFilter},
-{"cspacec::iSndSysSource_RemoveOutputFilter", _wrap_iSndSysSource_RemoveOutputFilter},
 {"cspacec::iSndSysSource_GetPtr", _wrap_iSndSysSource_GetPtr},
 {"cspacec::iSndSysSource_scfGetVersion", _wrap_iSndSysSource_scfGetVersion},
 {"cspacec::delete_iSndSysSource", _wrap_delete_iSndSysSource},
 {"cspacec::iSndSysSourceSoftware_MergeIntoBuffer", _wrap_iSndSysSourceSoftware_MergeIntoBuffer},
 {"cspacec::iSndSysSourceSoftware_ProcessOutputFilters", _wrap_iSndSysSourceSoftware_ProcessOutputFilters},
+{"cspacec::iSndSysSourceSoftware_AddOutputFilter", _wrap_iSndSysSourceSoftware_AddOutputFilter},
+{"cspacec::iSndSysSourceSoftware_RemoveOutputFilter", _wrap_iSndSysSourceSoftware_RemoveOutputFilter},
 {"cspacec::delete_iSndSysSourceSoftware", _wrap_delete_iSndSysSourceSoftware},
+{"cspacec::delete_iSndSysSourceOpenAL", _wrap_delete_iSndSysSourceOpenAL},
+{"cspacec::iSndSysSource3D_SetPosition", _wrap_iSndSysSource3D_SetPosition},
+{"cspacec::iSndSysSource3D_GetPosition", _wrap_iSndSysSource3D_GetPosition},
+{"cspacec::iSndSysSource3D_SetMinimumDistance", _wrap_iSndSysSource3D_SetMinimumDistance},
+{"cspacec::iSndSysSource3D_SetMaximumDistance", _wrap_iSndSysSource3D_SetMaximumDistance},
+{"cspacec::iSndSysSource3D_GetMinimumDistance", _wrap_iSndSysSource3D_GetMinimumDistance},
+{"cspacec::iSndSysSource3D_GetMaximumDistance", _wrap_iSndSysSource3D_GetMaximumDistance},
+{"cspacec::delete_iSndSysSource3D", _wrap_delete_iSndSysSource3D},
+{"cspacec::iSndSysSource3DDirectionalSimple_SetDirection", _wrap_iSndSysSource3DDirectionalSimple_SetDirection},
+{"cspacec::iSndSysSource3DDirectionalSimple_GetDirection", _wrap_iSndSysSource3DDirectionalSimple_GetDirection},
+{"cspacec::iSndSysSource3DDirectionalSimple_SetDirectionalRadiation", _wrap_iSndSysSource3DDirectionalSimple_SetDirectionalRadiation},
+{"cspacec::iSndSysSource3DDirectionalSimple_GetDirectionalRadiation", _wrap_iSndSysSource3DDirectionalSimple_GetDirectionalRadiation},
+{"cspacec::delete_iSndSysSource3DDirectionalSimple", _wrap_delete_iSndSysSource3DDirectionalSimple},
+{"cspacec::iSndSysSource3DDirectional_SetDirection", _wrap_iSndSysSource3DDirectional_SetDirection},
+{"cspacec::iSndSysSource3DDirectional_GetDirection", _wrap_iSndSysSource3DDirectional_GetDirection},
+{"cspacec::iSndSysSource3DDirectional_SetDirectionalRadiationInnerCone", _wrap_iSndSysSource3DDirectional_SetDirectionalRadiationInnerCone},
+{"cspacec::iSndSysSource3DDirectional_SetDirectionalRadiationOuterCone", _wrap_iSndSysSource3DDirectional_SetDirectionalRadiationOuterCone},
+{"cspacec::iSndSysSource3DDirectional_SetDirectionalRadiationOuterGain", _wrap_iSndSysSource3DDirectional_SetDirectionalRadiationOuterGain},
+{"cspacec::iSndSysSource3DDirectional_GetDirectionalRadiationInnerCone", _wrap_iSndSysSource3DDirectional_GetDirectionalRadiationInnerCone},
+{"cspacec::iSndSysSource3DDirectional_GetDirectionalRadiationOuterCone", _wrap_iSndSysSource3DDirectional_GetDirectionalRadiationOuterCone},
+{"cspacec::iSndSysSource3DDirectional_GetDirectionalRadiationOuterGain", _wrap_iSndSysSource3DDirectional_GetDirectionalRadiationOuterGain},
+{"cspacec::delete_iSndSysSource3DDirectional", _wrap_delete_iSndSysSource3DDirectional},
+{"cspacec::iSndSysSource3DDoppler_SetVelocity", _wrap_iSndSysSource3DDoppler_SetVelocity},
+{"cspacec::iSndSysSource3DDoppler_GetVelocity", _wrap_iSndSysSource3DDoppler_GetVelocity},
+{"cspacec::delete_iSndSysSource3DDoppler", _wrap_delete_iSndSysSource3DDoppler},
 {"cspacec::iSndSysSourceSoftware3D_SetPosition", _wrap_iSndSysSourceSoftware3D_SetPosition},
 {"cspacec::iSndSysSourceSoftware3D_GetPosition", _wrap_iSndSysSourceSoftware3D_GetPosition},
 {"cspacec::iSndSysSourceSoftware3D_SetDirection", _wrap_iSndSysSourceSoftware3D_SetDirection},
@@ -313301,6 +317975,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysRendererSoftware_AddOutputFilter", _wrap_iSndSysRendererSoftware_AddOutputFilter},
 {"cspacec::iSndSysRendererSoftware_RemoveOutputFilter", _wrap_iSndSysRendererSoftware_RemoveOutputFilter},
 {"cspacec::delete_iSndSysRendererSoftware", _wrap_delete_iSndSysRendererSoftware},
+{"cspacec::iSndSysRendererOpenAL_LockWait", _wrap_iSndSysRendererOpenAL_LockWait},
+{"cspacec::iSndSysRendererOpenAL_Release", _wrap_iSndSysRendererOpenAL_Release},
+{"cspacec::delete_iSndSysRendererOpenAL", _wrap_delete_iSndSysRendererOpenAL},
 {"cspacec::iSndSysSoftwareDriver_Open", _wrap_iSndSysSoftwareDriver_Open},
 {"cspacec::iSndSysSoftwareDriver_Close", _wrap_iSndSysSoftwareDriver_Close},
 {"cspacec::iSndSysSoftwareDriver_StartThread", _wrap_iSndSysSoftwareDriver_StartThread},
@@ -313502,6 +318179,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDynamicSystem_CreateJoint", _wrap_iDynamicSystem_CreateJoint},
 {"cspacec::iDynamicSystem_RemoveJoint", _wrap_iDynamicSystem_RemoveJoint},
 {"cspacec::iDynamicSystem_GetDefaultMoveCallback", _wrap_iDynamicSystem_GetDefaultMoveCallback},
+{"cspacec::iDynamicSystem_AttachColliderConvexMesh", _wrap_iDynamicSystem_AttachColliderConvexMesh},
 {"cspacec::iDynamicSystem_AttachColliderMesh", _wrap_iDynamicSystem_AttachColliderMesh},
 {"cspacec::iDynamicSystem_AttachColliderCylinder", _wrap_iDynamicSystem_AttachColliderCylinder},
 {"cspacec::iDynamicSystem_AttachColliderBox", _wrap_iDynamicSystem_AttachColliderBox},
@@ -313532,6 +318210,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iRigidBody_Enable", _wrap_iRigidBody_Enable},
 {"cspacec::iRigidBody_IsEnabled", _wrap_iRigidBody_IsEnabled},
 {"cspacec::iRigidBody_GetGroup", _wrap_iRigidBody_GetGroup},
+{"cspacec::iRigidBody_AttachColliderConvexMesh", _wrap_iRigidBody_AttachColliderConvexMesh},
 {"cspacec::iRigidBody_AttachColliderMesh", _wrap_iRigidBody_AttachColliderMesh},
 {"cspacec::iRigidBody_AttachColliderCylinder", _wrap_iRigidBody_AttachColliderCylinder},
 {"cspacec::iRigidBody_AttachColliderBox", _wrap_iRigidBody_AttachColliderBox},
@@ -313583,9 +318262,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_iDynamicsColliderCollisionCallback", _wrap_delete_iDynamicsColliderCollisionCallback},
 {"cspacec::iDynamicsSystemCollider_CreateSphereGeometry", _wrap_iDynamicsSystemCollider_CreateSphereGeometry},
 {"cspacec::iDynamicsSystemCollider_CreatePlaneGeometry", _wrap_iDynamicsSystemCollider_CreatePlaneGeometry},
+{"cspacec::iDynamicsSystemCollider_CreateConvexMeshGeometry", _wrap_iDynamicsSystemCollider_CreateConvexMeshGeometry},
 {"cspacec::iDynamicsSystemCollider_CreateMeshGeometry", _wrap_iDynamicsSystemCollider_CreateMeshGeometry},
 {"cspacec::iDynamicsSystemCollider_CreateBoxGeometry", _wrap_iDynamicsSystemCollider_CreateBoxGeometry},
 {"cspacec::iDynamicsSystemCollider_CreateCapsuleGeometry", _wrap_iDynamicsSystemCollider_CreateCapsuleGeometry},
+{"cspacec::iDynamicsSystemCollider_CreateCylinderGeometry", _wrap_iDynamicsSystemCollider_CreateCylinderGeometry},
 {"cspacec::iDynamicsSystemCollider_SetCollisionCallback", _wrap_iDynamicsSystemCollider_SetCollisionCallback},
 {"cspacec::iDynamicsSystemCollider_SetFriction", _wrap_iDynamicsSystemCollider_SetFriction},
 {"cspacec::iDynamicsSystemCollider_SetSoftness", _wrap_iDynamicsSystemCollider_SetSoftness},
@@ -315453,6 +320134,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGenMeshAnimationControl_UpdateNormals", _wrap_iGenMeshAnimationControl_UpdateNormals},
 {"cspacec::iGenMeshAnimationControl_UpdateColors", _wrap_iGenMeshAnimationControl_UpdateColors},
 {"cspacec::delete_iGenMeshAnimationControl", _wrap_delete_iGenMeshAnimationControl},
+{"cspacec::iGenMeshAnimationControl1_4_Update", _wrap_iGenMeshAnimationControl1_4_Update},
+{"cspacec::delete_iGenMeshAnimationControl1_4", _wrap_delete_iGenMeshAnimationControl1_4},
 {"cspacec::iGenMeshAnimationControlFactory_CreateAnimationControl", _wrap_iGenMeshAnimationControlFactory_CreateAnimationControl},
 {"cspacec::iGenMeshAnimationControlFactory_Load", _wrap_iGenMeshAnimationControlFactory_Load},
 {"cspacec::iGenMeshAnimationControlFactory_Save", _wrap_iGenMeshAnimationControlFactory_Save},
@@ -317001,6 +321684,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iRegion_FindMeshFactory", _wrap_iRegion_FindMeshFactory},
 {"cspacec::iRegion_FindTexture", _wrap_iRegion_FindTexture},
 {"cspacec::iRegion_FindMaterial", _wrap_iRegion_FindMaterial},
+{"cspacec::iRegion_FindShader", _wrap_iRegion_FindShader},
 {"cspacec::iRegion_FindCameraPosition", _wrap_iRegion_FindCameraPosition},
 {"cspacec::iRegion_IsInRegion", _wrap_iRegion_IsInRegion},
 {"cspacec::delete_iRegion", _wrap_delete_iRegion},
@@ -318677,6 +323361,7 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysListener, (void*) "cspace::iSndSysListener");
+  SWIG_TypeClientData(SWIGTYPE_p_iSndSysListenerDoppler, (void*) "cspace::iSndSysListenerDoppler");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysLoader, (void*) "cspace::iSndSysLoader");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysWrapper, (void*) "cspace::iSndSysWrapper");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysManager, (void*) "cspace::iSndSysManager");
@@ -318687,6 +323372,11 @@ XS(SWIG_init) {
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSource, (void*) "cspace::iSndSysSource");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSourceSoftware, (void*) "cspace::iSndSysSourceSoftware");
+  SWIG_TypeClientData(SWIGTYPE_p_iSndSysSourceOpenAL, (void*) "cspace::iSndSysSourceOpenAL");
+  SWIG_TypeClientData(SWIGTYPE_p_iSndSysSource3D, (void*) "cspace::iSndSysSource3D");
+  SWIG_TypeClientData(SWIGTYPE_p_iSndSysSource3DDirectionalSimple, (void*) "cspace::iSndSysSource3DDirectionalSimple");
+  SWIG_TypeClientData(SWIGTYPE_p_iSndSysSource3DDirectional, (void*) "cspace::iSndSysSource3DDirectional");
+  SWIG_TypeClientData(SWIGTYPE_p_iSndSysSource3DDoppler, (void*) "cspace::iSndSysSource3DDoppler");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSourceSoftware3D, (void*) "cspace::iSndSysSourceSoftware3D");
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSSNDSYS_SAMPLE_LITTLE_ENDIAN", TRUE | 0x2);
@@ -318754,6 +323444,7 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysRenderer, (void*) "cspace::iSndSysRenderer");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysRendererCallback, (void*) "cspace::iSndSysRendererCallback");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysRendererSoftware, (void*) "cspace::iSndSysRendererSoftware");
+  SWIG_TypeClientData(SWIGTYPE_p_iSndSysRendererOpenAL, (void*) "cspace::iSndSysRendererOpenAL");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSoftwareDriver, (void*) "cspace::iSndSysSoftwareDriver");
   SWIG_TypeClientData(SWIGTYPE_p_iDecal, (void*) "cspace::iDecal");
   SWIG_TypeClientData(SWIGTYPE_p_iDecalTemplate, (void*) "cspace::iDecalTemplate");
@@ -320441,6 +325132,7 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iGeneralMeshState, (void*) "cspace::iGeneralMeshState");
   SWIG_TypeClientData(SWIGTYPE_p_iGeneralFactoryState, (void*) "cspace::iGeneralFactoryState");
   SWIG_TypeClientData(SWIGTYPE_p_iGenMeshAnimationControl, (void*) "cspace::iGenMeshAnimationControl");
+  SWIG_TypeClientData(SWIGTYPE_p_iGenMeshAnimationControl1_4, (void*) "cspace::iGenMeshAnimationControl1_4");
   SWIG_TypeClientData(SWIGTYPE_p_iGenMeshAnimationControlFactory, (void*) "cspace::iGenMeshAnimationControlFactory");
   SWIG_TypeClientData(SWIGTYPE_p_iGenMeshAnimationControlType, (void*) "cspace::iGenMeshAnimationControlType");
   /*@SWIG:%set_constant@*/ do {
