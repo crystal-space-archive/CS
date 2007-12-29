@@ -92025,6 +92025,516 @@ XS(_wrap_iStandardReporterListener_SetMessageDestination) {
 }
 
 
+XS(_wrap_iStandardReporterListener_SetStandardOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iStandardReporterListener_SetStandardOutput(self,severity,en);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_SetStandardOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_SetStandardOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iStandardReporterListener_SetStandardOutput" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    (arg1)->SetStandardOutput(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_IsStandardOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iStandardReporterListener_IsStandardOutput(self,severity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_IsStandardOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_IsStandardOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    result = (bool)(arg1)->IsStandardOutput(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_SetStandardError) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iStandardReporterListener_SetStandardError(self,severity,en);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_SetStandardError" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_SetStandardError" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iStandardReporterListener_SetStandardError" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    (arg1)->SetStandardError(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_IsStandardError) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iStandardReporterListener_IsStandardError(self,severity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_IsStandardError" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_IsStandardError" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    result = (bool)(arg1)->IsStandardError(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_SetConsoleOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iStandardReporterListener_SetConsoleOutput(self,severity,en);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_SetConsoleOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_SetConsoleOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iStandardReporterListener_SetConsoleOutput" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    (arg1)->SetConsoleOutput(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_IsConsoleOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iStandardReporterListener_IsConsoleOutput(self,severity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_IsConsoleOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_IsConsoleOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    result = (bool)(arg1)->IsConsoleOutput(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_SetAlertOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iStandardReporterListener_SetAlertOutput(self,severity,en);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_SetAlertOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_SetAlertOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iStandardReporterListener_SetAlertOutput" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    (arg1)->SetAlertOutput(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_IsAlertOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iStandardReporterListener_IsAlertOutput(self,severity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_IsAlertOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_IsAlertOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    result = (bool)(arg1)->IsAlertOutput(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_SetDebugOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iStandardReporterListener_SetDebugOutput(self,severity,en);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_SetDebugOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_SetDebugOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iStandardReporterListener_SetDebugOutput" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    (arg1)->SetDebugOutput(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_IsDebugOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iStandardReporterListener_IsDebugOutput(self,severity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_IsDebugOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_IsDebugOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    result = (bool)(arg1)->IsDebugOutput(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_SetPopupOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iStandardReporterListener_SetPopupOutput(self,severity,en);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_SetPopupOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_SetPopupOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iStandardReporterListener_SetPopupOutput" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    (arg1)->SetPopupOutput(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iStandardReporterListener_IsPopupOutput) {
+  {
+    iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
+    int arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iStandardReporterListener_IsPopupOutput(self,severity);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStandardReporterListener, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStandardReporterListener_IsPopupOutput" "', argument " "1"" of type '" "iStandardReporterListener *""'"); 
+    }
+    arg1 = reinterpret_cast< iStandardReporterListener * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStandardReporterListener_IsPopupOutput" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    result = (bool)(arg1)->IsPopupOutput(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iStandardReporterListener_RemoveMessages) {
   {
     iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
@@ -320436,6 +320946,18 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iStandardReporterListener_SetDebugFile", _wrap_iStandardReporterListener_SetDebugFile},
 {"cspacec::iStandardReporterListener_SetDefaults", _wrap_iStandardReporterListener_SetDefaults},
 {"cspacec::iStandardReporterListener_SetMessageDestination", _wrap_iStandardReporterListener_SetMessageDestination},
+{"cspacec::iStandardReporterListener_SetStandardOutput", _wrap_iStandardReporterListener_SetStandardOutput},
+{"cspacec::iStandardReporterListener_IsStandardOutput", _wrap_iStandardReporterListener_IsStandardOutput},
+{"cspacec::iStandardReporterListener_SetStandardError", _wrap_iStandardReporterListener_SetStandardError},
+{"cspacec::iStandardReporterListener_IsStandardError", _wrap_iStandardReporterListener_IsStandardError},
+{"cspacec::iStandardReporterListener_SetConsoleOutput", _wrap_iStandardReporterListener_SetConsoleOutput},
+{"cspacec::iStandardReporterListener_IsConsoleOutput", _wrap_iStandardReporterListener_IsConsoleOutput},
+{"cspacec::iStandardReporterListener_SetAlertOutput", _wrap_iStandardReporterListener_SetAlertOutput},
+{"cspacec::iStandardReporterListener_IsAlertOutput", _wrap_iStandardReporterListener_IsAlertOutput},
+{"cspacec::iStandardReporterListener_SetDebugOutput", _wrap_iStandardReporterListener_SetDebugOutput},
+{"cspacec::iStandardReporterListener_IsDebugOutput", _wrap_iStandardReporterListener_IsDebugOutput},
+{"cspacec::iStandardReporterListener_SetPopupOutput", _wrap_iStandardReporterListener_SetPopupOutput},
+{"cspacec::iStandardReporterListener_IsPopupOutput", _wrap_iStandardReporterListener_IsPopupOutput},
 {"cspacec::iStandardReporterListener_RemoveMessages", _wrap_iStandardReporterListener_RemoveMessages},
 {"cspacec::iStandardReporterListener_ShowMessageID", _wrap_iStandardReporterListener_ShowMessageID},
 {"cspacec::iStandardReporterListener_GetDebugFile", _wrap_iStandardReporterListener_GetDebugFile},
