@@ -144909,6 +144909,75 @@ XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_0) {
     iTextureHandle *arg2 = (iTextureHandle *) 0 ;
     bool arg3 ;
     int arg4 ;
+    csRenderTargetAttachment arg5 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iGraphics3D_SetRenderTarget(self,handle,persistent,subtexture,attachment);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_SetRenderTarget" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics3D_SetRenderTarget" "', argument " "2"" of type '" "iTextureHandle *""'"); 
+    }
+    arg2 = reinterpret_cast< iTextureHandle * >(argp2);
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGraphics3D_SetRenderTarget" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGraphics3D_SetRenderTarget" "', argument " "4"" of type '" "int""'");
+    } 
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iGraphics3D_SetRenderTarget" "', argument " "5"" of type '" "csRenderTargetAttachment""'");
+    } 
+    arg5 = static_cast< csRenderTargetAttachment >(val5);
+    result = (bool)(arg1)->SetRenderTarget(arg2,arg3,arg4,arg5);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_1) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    iTextureHandle *arg2 = (iTextureHandle *) 0 ;
+    bool arg3 ;
+    int arg4 ;
+    bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
@@ -144943,8 +145012,8 @@ XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGraphics3D_SetRenderTarget" "', argument " "4"" of type '" "int""'");
     } 
     arg4 = static_cast< int >(val4);
-    (arg1)->SetRenderTarget(arg2,arg3,arg4);
-    
+    result = (bool)(arg1)->SetRenderTarget(arg2,arg3,arg4);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
     
@@ -144960,11 +145029,12 @@ XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_0) {
 }
 
 
-XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_1) {
+XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_2) {
   {
     iGraphics3D *arg1 = (iGraphics3D *) 0 ;
     iTextureHandle *arg2 = (iTextureHandle *) 0 ;
     bool arg3 ;
+    bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
@@ -144992,8 +145062,8 @@ XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGraphics3D_SetRenderTarget" "', argument " "3"" of type '" "bool""'");
     } 
     arg3 = static_cast< bool >(val3);
-    (arg1)->SetRenderTarget(arg2,arg3);
-    
+    result = (bool)(arg1)->SetRenderTarget(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
     
@@ -145007,10 +145077,11 @@ XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_1) {
 }
 
 
-XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_2) {
+XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_3) {
   {
     iGraphics3D *arg1 = (iGraphics3D *) 0 ;
     iTextureHandle *arg2 = (iTextureHandle *) 0 ;
+    bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
@@ -145031,8 +145102,8 @@ XS(_wrap_iGraphics3D_SetRenderTarget__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics3D_SetRenderTarget" "', argument " "2"" of type '" "iTextureHandle *""'"); 
     }
     arg2 = reinterpret_cast< iTextureHandle * >(argp2);
-    (arg1)->SetRenderTarget(arg2);
-    
+    result = (bool)(arg1)->SetRenderTarget(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
     XSRETURN(argvi);
@@ -145170,13 +145241,75 @@ XS(_wrap_iGraphics3D_SetRenderTarget) {
     }
   check_3:
     
+    if (items == 5) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics3D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iTextureHandle, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_4;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 4;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_4:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_SetRenderTarget__SWIG_2); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_SetRenderTarget__SWIG_3); return;
     case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_SetRenderTarget__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_SetRenderTarget__SWIG_2); return;
     case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_SetRenderTarget__SWIG_1); return;
+    case 4:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_SetRenderTarget__SWIG_0); return;
     }
   }
@@ -145186,7 +145319,269 @@ XS(_wrap_iGraphics3D_SetRenderTarget) {
 }
 
 
-XS(_wrap_iGraphics3D_GetRenderTarget) {
+XS(_wrap_iGraphics3D_CanSetRenderTarget__SWIG_0) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    char *arg2 = (char *) 0 ;
+    csRenderTargetAttachment arg3 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iGraphics3D_CanSetRenderTarget(self,format,attachment);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_CanSetRenderTarget" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics3D_CanSetRenderTarget" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGraphics3D_CanSetRenderTarget" "', argument " "3"" of type '" "csRenderTargetAttachment""'");
+    } 
+    arg3 = static_cast< csRenderTargetAttachment >(val3);
+    result = (bool)(arg1)->CanSetRenderTarget((char const *)arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_CanSetRenderTarget__SWIG_1) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    char *arg2 = (char *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iGraphics3D_CanSetRenderTarget(self,format);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_CanSetRenderTarget" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics3D_CanSetRenderTarget" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (bool)(arg1)->CanSetRenderTarget((char const *)arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_CanSetRenderTarget) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics3D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics3D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_CanSetRenderTarget__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_CanSetRenderTarget__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iGraphics3D_CanSetRenderTarget'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iGraphics3D_GetRenderTarget__SWIG_0) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    csRenderTargetAttachment arg2 ;
+    int *arg3 = (int *) 0 ;
+    iTextureHandle *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iGraphics3D_GetRenderTarget(self,attachment,subtexture);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_GetRenderTarget" "', argument " "1"" of type '" "iGraphics3D const *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGraphics3D_GetRenderTarget" "', argument " "2"" of type '" "csRenderTargetAttachment""'");
+    } 
+    arg2 = static_cast< csRenderTargetAttachment >(val2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_int, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics3D_GetRenderTarget" "', argument " "3"" of type '" "int *""'"); 
+    }
+    arg3 = reinterpret_cast< int * >(argp3);
+    result = (iTextureHandle *)((iGraphics3D const *)arg1)->GetRenderTarget(arg2,arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTextureHandle, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_GetRenderTarget__SWIG_1) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    csRenderTargetAttachment arg2 ;
+    iTextureHandle *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iGraphics3D_GetRenderTarget(self,attachment);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_GetRenderTarget" "', argument " "1"" of type '" "iGraphics3D const *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGraphics3D_GetRenderTarget" "', argument " "2"" of type '" "csRenderTargetAttachment""'");
+    } 
+    arg2 = static_cast< csRenderTargetAttachment >(val2);
+    result = (iTextureHandle *)((iGraphics3D const *)arg1)->GetRenderTarget(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTextureHandle, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_GetRenderTarget__SWIG_2) {
   {
     iGraphics3D *arg1 = (iGraphics3D *) 0 ;
     iTextureHandle *result = 0 ;
@@ -145205,6 +145600,147 @@ XS(_wrap_iGraphics3D_GetRenderTarget) {
     arg1 = reinterpret_cast< iGraphics3D * >(argp1);
     result = (iTextureHandle *)((iGraphics3D const *)arg1)->GetRenderTarget();
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTextureHandle, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_GetRenderTarget) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics3D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics3D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics3D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_int, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_GetRenderTarget__SWIG_2); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_GetRenderTarget__SWIG_1); return;
+    case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_GetRenderTarget__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iGraphics3D_GetRenderTarget'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iGraphics3D_UnsetRenderTargets) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics3D_UnsetRenderTargets(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_UnsetRenderTargets" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    (arg1)->UnsetRenderTargets();
+    
     
     XSRETURN(argvi);
   fail:
@@ -289853,6 +290389,68 @@ XS(_wrap_iPortal_GetWorldPlane) {
 }
 
 
+XS(_wrap_iPortal_GetObjectSphere) {
+  {
+    iPortal *arg1 = (iPortal *) 0 ;
+    csSphere *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iPortal_GetObjectSphere(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iPortal, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iPortal_GetObjectSphere" "', argument " "1"" of type '" "iPortal *""'"); 
+    }
+    arg1 = reinterpret_cast< iPortal * >(argp1);
+    {
+      csSphere const &_result_ref = (arg1)->GetObjectSphere();
+      result = (csSphere *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csSphere, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iPortal_GetWorldSphere) {
+  {
+    iPortal *arg1 = (iPortal *) 0 ;
+    csSphere *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iPortal_GetWorldSphere(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iPortal, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iPortal_GetWorldSphere" "', argument " "1"" of type '" "iPortal *""'"); 
+    }
+    arg1 = reinterpret_cast< iPortal * >(argp1);
+    {
+      csSphere const &_result_ref = (arg1)->GetWorldSphere();
+      result = (csSphere *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csSphere, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iPortal_ComputeCameraPlane) {
   {
     iPortal *arg1 = (iPortal *) 0 ;
@@ -321882,7 +322480,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics3D_SetPerspectiveAspect", _wrap_iGraphics3D_SetPerspectiveAspect},
 {"cspacec::iGraphics3D_GetPerspectiveAspect", _wrap_iGraphics3D_GetPerspectiveAspect},
 {"cspacec::iGraphics3D_SetRenderTarget", _wrap_iGraphics3D_SetRenderTarget},
+{"cspacec::iGraphics3D_CanSetRenderTarget", _wrap_iGraphics3D_CanSetRenderTarget},
 {"cspacec::iGraphics3D_GetRenderTarget", _wrap_iGraphics3D_GetRenderTarget},
+{"cspacec::iGraphics3D_UnsetRenderTargets", _wrap_iGraphics3D_UnsetRenderTargets},
 {"cspacec::iGraphics3D_BeginDraw", _wrap_iGraphics3D_BeginDraw},
 {"cspacec::iGraphics3D_FinishDraw", _wrap_iGraphics3D_FinishDraw},
 {"cspacec::iGraphics3D_Print", _wrap_iGraphics3D_Print},
@@ -324630,6 +325230,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iPortal_GetVertexIndicesCount", _wrap_iPortal_GetVertexIndicesCount},
 {"cspacec::iPortal_GetObjectPlane", _wrap_iPortal_GetObjectPlane},
 {"cspacec::iPortal_GetWorldPlane", _wrap_iPortal_GetWorldPlane},
+{"cspacec::iPortal_GetObjectSphere", _wrap_iPortal_GetObjectSphere},
+{"cspacec::iPortal_GetWorldSphere", _wrap_iPortal_GetWorldSphere},
 {"cspacec::iPortal_ComputeCameraPlane", _wrap_iPortal_ComputeCameraPlane},
 {"cspacec::iPortal_PointOnPolygon", _wrap_iPortal_PointOnPolygon},
 {"cspacec::iPortal_SetSector", _wrap_iPortal_SetSector},
@@ -327321,6 +327923,16 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csSimpleRenderMesh, (void*) "cspace::csSimpleRenderMesh");
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "rtaDepth", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(rtaDepth)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "rtaColor0", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(rtaColor0)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iGraphics3D, (void*) "cspace::iGraphics3D");
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcNone", TRUE | 0x2);
