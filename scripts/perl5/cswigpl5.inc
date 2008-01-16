@@ -71419,7 +71419,7 @@ XS(_wrap_iLoader_LoadMapFile__SWIG_0) {
     dXSARGS;
     
     if ((items < 9) || (items > 9)) {
-      SWIG_croak("Usage: iLoader_LoadMapFile(self,filename,clearEngine,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_LoadMapFile(self,filename,clearEngine,region,curRegOnly,checkDupes,ssource,missingdata,useProxyTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -72543,7 +72543,7 @@ XS(_wrap_iLoader_LoadMap__SWIG_0) {
     dXSARGS;
     
     if ((items < 9) || (items > 9)) {
-      SWIG_croak("Usage: iLoader_LoadMap(self,world_node,clearEngine,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_LoadMap(self,world_node,clearEngine,region,curRegOnly,checkDupes,ssource,missingdata,useProxyTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -73666,7 +73666,7 @@ XS(_wrap_iLoader_LoadLibraryFile__SWIG_0) {
     dXSARGS;
     
     if ((items < 8) || (items > 8)) {
-      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_LoadLibraryFile(self,filename,region,curRegOnly,checkDupes,ssource,missingdata,useProxyTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -74580,7 +74580,7 @@ XS(_wrap_iLoader_LoadLibrary__SWIG_0) {
     dXSARGS;
     
     if ((items < 8) || (items > 8)) {
-      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,ssource,missingdata,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_LoadLibrary(self,lib_node,region,curRegOnly,checkDupes,ssource,missingdata,useProxyTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -75909,7 +75909,7 @@ XS(_wrap_iLoader_Load__SWIG_0) {
     dXSARGS;
     
     if ((items < 10) || (items > 10)) {
-      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_Load(self,fname,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,useProxyTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -76607,7 +76607,7 @@ XS(_wrap_iLoader_Load__SWIG_8) {
     dXSARGS;
     
     if ((items < 10) || (items > 10)) {
-      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_Load(self,buffer,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,useProxyTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -77298,7 +77298,7 @@ XS(_wrap_iLoader_Load__SWIG_16) {
     dXSARGS;
     
     if ((items < 10) || (items > 10)) {
-      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,forceLoadTextures);");
+      SWIG_croak("Usage: iLoader_Load(self,node,result,region,curRegOnly,checkDupes,ssource,override_name,missingdata,useProxyTextures);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLoader, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
