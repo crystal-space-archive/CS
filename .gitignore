@@ -36,10 +36,12 @@
 /Jamfile
 /Makefile
 /3ds2lev
+/asndtest
 /awstest
 /awstut
 /basemapgen
 /ceguitest
+/colladatest
 /consoletest
 /crystalspace.jar
 /cs-config
@@ -93,10 +95,12 @@
 /simpvs
 /sndtest
 /startme
+/tri3dtest
 /unittest
 /viewmesh
 /vsh
 /walktest
 /waterdemo
+/win32libs
 /wxtest
 
