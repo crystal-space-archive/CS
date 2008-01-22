@@ -48,6 +48,7 @@
 /csdemo
 /csfedit
 /csfgen
+/csimagetool
 /cslight
 /cspace.py
 /csvid
@@ -56,9 +57,12 @@
 /docconv
 /eventtest
 /g2dtest
+/genmeshify
 /gfxtest
 /heightmapgen
+/imptest
 /isotest
+/jam
 /joytest
 /levtool
 /lghtngtest
@@ -69,6 +73,7 @@
 /md32spr
 /mdl2spr
 /out
+/partconv
 /partedit
 /partedit2
 /pathtut
