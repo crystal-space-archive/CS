@@ -233750,6 +233750,43 @@ XS(_wrap_iSpriteCal3DState_SetDefaultIdleAnim) {
 }
 
 
+XS(_wrap_iSpriteCal3DState_SetCyclicBlendFactor) {
+  {
+    iSpriteCal3DState *arg1 = (iSpriteCal3DState *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSpriteCal3DState_SetCyclicBlendFactor(self,factor);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSpriteCal3DState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSpriteCal3DState_SetCyclicBlendFactor" "', argument " "1"" of type '" "iSpriteCal3DState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSpriteCal3DState * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSpriteCal3DState_SetCyclicBlendFactor" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetCyclicBlendFactor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSpriteCal3DState_SetLOD) {
   {
     iSpriteCal3DState *arg1 = (iSpriteCal3DState *) 0 ;
@@ -323676,6 +323713,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSpriteCal3DState_SetAnimAction", _wrap_iSpriteCal3DState_SetAnimAction},
 {"cspacec::iSpriteCal3DState_SetVelocity", _wrap_iSpriteCal3DState_SetVelocity},
 {"cspacec::iSpriteCal3DState_SetDefaultIdleAnim", _wrap_iSpriteCal3DState_SetDefaultIdleAnim},
+{"cspacec::iSpriteCal3DState_SetCyclicBlendFactor", _wrap_iSpriteCal3DState_SetCyclicBlendFactor},
 {"cspacec::iSpriteCal3DState_SetLOD", _wrap_iSpriteCal3DState_SetLOD},
 {"cspacec::iSpriteCal3DState_AttachCoreMesh", _wrap_iSpriteCal3DState_AttachCoreMesh},
 {"cspacec::iSpriteCal3DState_DetachCoreMesh", _wrap_iSpriteCal3DState_DetachCoreMesh},
