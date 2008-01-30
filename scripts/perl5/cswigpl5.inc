@@ -155744,6 +155744,34 @@ XS(_wrap_iTextureHandle_Precache) {
 }
 
 
+XS(_wrap_iTextureHandle_IsPrecached) {
+  {
+    iTextureHandle *arg1 = (iTextureHandle *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTextureHandle_IsPrecached(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_IsPrecached" "', argument " "1"" of type '" "iTextureHandle *""'"); 
+    }
+    arg1 = reinterpret_cast< iTextureHandle * >(argp1);
+    result = (bool)(arg1)->IsPrecached();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iTextureHandle_SetTextureClass) {
   {
     iTextureHandle *arg1 = (iTextureHandle *) 0 ;
@@ -322335,6 +322363,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTextureHandle_GetAlphaMap", _wrap_iTextureHandle_GetAlphaMap},
 {"cspacec::iTextureHandle_GetAlphaType", _wrap_iTextureHandle_GetAlphaType},
 {"cspacec::iTextureHandle_Precache", _wrap_iTextureHandle_Precache},
+{"cspacec::iTextureHandle_IsPrecached", _wrap_iTextureHandle_IsPrecached},
 {"cspacec::iTextureHandle_SetTextureClass", _wrap_iTextureHandle_SetTextureClass},
 {"cspacec::iTextureHandle_GetTextureClass", _wrap_iTextureHandle_GetTextureClass},
 {"cspacec::iTextureHandle_SetAlphaType", _wrap_iTextureHandle_SetAlphaType},
