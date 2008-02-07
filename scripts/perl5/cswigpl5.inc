@@ -154983,6 +154983,34 @@ XS(_wrap_iTextureHandle_Precache) {
 }
 
 
+XS(_wrap_iTextureHandle_IsPrecached) {
+  {
+    iTextureHandle *arg1 = (iTextureHandle *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTextureHandle_IsPrecached(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_IsPrecached" "', argument " "1"" of type '" "iTextureHandle *""'"); 
+    }
+    arg1 = reinterpret_cast< iTextureHandle * >(argp1);
+    result = (bool)(arg1)->IsPrecached();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iTextureHandle_SetTextureClass) {
   {
     iTextureHandle *arg1 = (iTextureHandle *) 0 ;
@@ -233059,6 +233087,43 @@ XS(_wrap_iSpriteCal3DState_SetDefaultIdleAnim) {
   fail:
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSpriteCal3DState_SetCyclicBlendFactor) {
+  {
+    iSpriteCal3DState *arg1 = (iSpriteCal3DState *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSpriteCal3DState_SetCyclicBlendFactor(self,factor);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSpriteCal3DState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSpriteCal3DState_SetCyclicBlendFactor" "', argument " "1"" of type '" "iSpriteCal3DState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSpriteCal3DState * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSpriteCal3DState_SetCyclicBlendFactor" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetCyclicBlendFactor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
     SWIG_croak_null();
   }
 }
@@ -321979,6 +322044,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTextureHandle_GetAlphaMap", _wrap_iTextureHandle_GetAlphaMap},
 {"cspacec::iTextureHandle_GetAlphaType", _wrap_iTextureHandle_GetAlphaType},
 {"cspacec::iTextureHandle_Precache", _wrap_iTextureHandle_Precache},
+{"cspacec::iTextureHandle_IsPrecached", _wrap_iTextureHandle_IsPrecached},
 {"cspacec::iTextureHandle_SetTextureClass", _wrap_iTextureHandle_SetTextureClass},
 {"cspacec::iTextureHandle_GetTextureClass", _wrap_iTextureHandle_GetTextureClass},
 {"cspacec::iTextureHandle_SetAlphaType", _wrap_iTextureHandle_SetAlphaType},
@@ -323358,6 +323424,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSpriteCal3DState_SetAnimAction", _wrap_iSpriteCal3DState_SetAnimAction},
 {"cspacec::iSpriteCal3DState_SetVelocity", _wrap_iSpriteCal3DState_SetVelocity},
 {"cspacec::iSpriteCal3DState_SetDefaultIdleAnim", _wrap_iSpriteCal3DState_SetDefaultIdleAnim},
+{"cspacec::iSpriteCal3DState_SetCyclicBlendFactor", _wrap_iSpriteCal3DState_SetCyclicBlendFactor},
 {"cspacec::iSpriteCal3DState_SetLOD", _wrap_iSpriteCal3DState_SetLOD},
 {"cspacec::iSpriteCal3DState_AttachCoreMesh", _wrap_iSpriteCal3DState_AttachCoreMesh},
 {"cspacec::iSpriteCal3DState_DetachCoreMesh", _wrap_iSpriteCal3DState_DetachCoreMesh},
