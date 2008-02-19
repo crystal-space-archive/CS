@@ -149233,6 +149233,34 @@ XS(_wrap_iGraphics3D_SetRenderTarget) {
 }
 
 
+XS(_wrap_iGraphics3D_ValidateRenderTargets) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics3D_ValidateRenderTargets(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_ValidateRenderTargets" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    result = (bool)(arg1)->ValidateRenderTargets();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iGraphics3D_CanSetRenderTarget__SWIG_0) {
   {
     iGraphics3D *arg1 = (iGraphics3D *) 0 ;
@@ -158566,6 +158594,56 @@ XS(_wrap_iShader_GetMetadata) {
   
   croak("No matching function for overloaded 'iShader_GetMetadata'");
   XSRETURN(0);
+}
+
+
+XS(_wrap_iShader_PushShaderVariables) {
+  {
+    iShader *arg1 = (iShader *) 0 ;
+    csShaderVariableStack *arg2 = 0 ;
+    size_t arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    size_t val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iShader_PushShaderVariables(self,stack,ticket);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShader_PushShaderVariables" "', argument " "1"" of type '" "iShader const *""'"); 
+    }
+    arg1 = reinterpret_cast< iShader * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csShaderVariableStack,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShader_PushShaderVariables" "', argument " "2"" of type '" "csShaderVariableStack &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShader_PushShaderVariables" "', argument " "2"" of type '" "csShaderVariableStack &""'"); 
+    }
+    arg2 = reinterpret_cast< csShaderVariableStack * >(argp2);
+    ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iShader_PushShaderVariables" "', argument " "3"" of type '" "size_t""'");
+    } 
+    arg3 = static_cast< size_t >(val3);
+    ((iShader const *)arg1)->PushShaderVariables(*arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
 }
 
 
@@ -263705,7 +263783,7 @@ XS(_wrap_iLight_SetAttenuationMode) {
 XS(_wrap_iLight_SetAttenuationConstants) {
   {
     iLight *arg1 = (iLight *) 0 ;
-    csVector3 *arg2 = 0 ;
+    csVector4 *arg2 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
@@ -263721,15 +263799,15 @@ XS(_wrap_iLight_SetAttenuationConstants) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_SetAttenuationConstants" "', argument " "1"" of type '" "iLight *""'"); 
     }
     arg1 = reinterpret_cast< iLight * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector4,  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLight_SetAttenuationConstants" "', argument " "2"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLight_SetAttenuationConstants" "', argument " "2"" of type '" "csVector4 const &""'"); 
     }
     if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iLight_SetAttenuationConstants" "', argument " "2"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iLight_SetAttenuationConstants" "', argument " "2"" of type '" "csVector4 const &""'"); 
     }
-    arg2 = reinterpret_cast< csVector3 * >(argp2);
-    (arg1)->SetAttenuationConstants((csVector3 const &)*arg2);
+    arg2 = reinterpret_cast< csVector4 * >(argp2);
+    (arg1)->SetAttenuationConstants((csVector4 const &)*arg2);
     
     
     
@@ -263745,7 +263823,7 @@ XS(_wrap_iLight_SetAttenuationConstants) {
 XS(_wrap_iLight_GetAttenuationConstants) {
   {
     iLight *arg1 = (iLight *) 0 ;
-    csVector3 *result = 0 ;
+    csVector4 *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -263760,10 +263838,10 @@ XS(_wrap_iLight_GetAttenuationConstants) {
     }
     arg1 = reinterpret_cast< iLight * >(argp1);
     {
-      csVector3 const &_result_ref = ((iLight const *)arg1)->GetAttenuationConstants();
-      result = (csVector3 *) &_result_ref;
+      csVector4 const &_result_ref = ((iLight const *)arg1)->GetAttenuationConstants();
+      result = (csVector4 *) &_result_ref;
     }
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector3, 0 | SWIG_SHADOW); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector4, 0 | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -327459,6 +327537,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics3D_SetPerspectiveAspect", _wrap_iGraphics3D_SetPerspectiveAspect},
 {"cspacec::iGraphics3D_GetPerspectiveAspect", _wrap_iGraphics3D_GetPerspectiveAspect},
 {"cspacec::iGraphics3D_SetRenderTarget", _wrap_iGraphics3D_SetRenderTarget},
+{"cspacec::iGraphics3D_ValidateRenderTargets", _wrap_iGraphics3D_ValidateRenderTargets},
 {"cspacec::iGraphics3D_CanSetRenderTarget", _wrap_iGraphics3D_CanSetRenderTarget},
 {"cspacec::iGraphics3D_GetRenderTarget", _wrap_iGraphics3D_GetRenderTarget},
 {"cspacec::iGraphics3D_UnsetRenderTargets", _wrap_iGraphics3D_UnsetRenderTargets},
@@ -327654,6 +327733,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iShader_DeactivatePass", _wrap_iShader_DeactivatePass},
 {"cspacec::iShader_GetUsedShaderVars", _wrap_iShader_GetUsedShaderVars},
 {"cspacec::iShader_GetMetadata", _wrap_iShader_GetMetadata},
+{"cspacec::iShader_PushShaderVariables", _wrap_iShader_PushShaderVariables},
 {"cspacec::iShader_scfGetVersion", _wrap_iShader_scfGetVersion},
 {"cspacec::delete_iShader", _wrap_delete_iShader},
 {"cspacec::iShaderPriorityList_GetCount", _wrap_iShaderPriorityList_GetCount},
@@ -332927,6 +333007,11 @@ XS(SWIG_init) {
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "rtaColor0", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(rtaColor0)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "rtaNumAttachments", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(rtaNumAttachments)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iGraphics3D, (void*) "cspace::iGraphics3D");
