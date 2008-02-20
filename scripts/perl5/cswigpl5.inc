@@ -149828,6 +149828,34 @@ XS(_wrap_iGraphics3D_SetRenderTarget) {
 }
 
 
+XS(_wrap_iGraphics3D_ValidateRenderTargets) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics3D_ValidateRenderTargets(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_ValidateRenderTargets" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    result = (bool)(arg1)->ValidateRenderTargets();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iGraphics3D_CanSetRenderTarget__SWIG_0) {
   {
     iGraphics3D *arg1 = (iGraphics3D *) 0 ;
@@ -326648,6 +326676,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics3D_SetPerspectiveAspect", _wrap_iGraphics3D_SetPerspectiveAspect},
 {"cspacec::iGraphics3D_GetPerspectiveAspect", _wrap_iGraphics3D_GetPerspectiveAspect},
 {"cspacec::iGraphics3D_SetRenderTarget", _wrap_iGraphics3D_SetRenderTarget},
+{"cspacec::iGraphics3D_ValidateRenderTargets", _wrap_iGraphics3D_ValidateRenderTargets},
 {"cspacec::iGraphics3D_CanSetRenderTarget", _wrap_iGraphics3D_CanSetRenderTarget},
 {"cspacec::iGraphics3D_GetRenderTarget", _wrap_iGraphics3D_GetRenderTarget},
 {"cspacec::iGraphics3D_UnsetRenderTargets", _wrap_iGraphics3D_UnsetRenderTargets},
@@ -332090,6 +332119,11 @@ XS(SWIG_init) {
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "rtaColor0", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(rtaColor0)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "rtaNumAttachments", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(rtaNumAttachments)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iGraphics3D, (void*) "cspace::iGraphics3D");
