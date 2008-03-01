@@ -33,6 +33,10 @@
 	
 	<block location="pass">
 	  <?Include /shader/snippets/lighting/lighting-tools.inc ?>
+	  
+	  <?Generate L 0 7?>
+	    <texture name="light shadow map[$L$]" destination="fragmentIn.lightShadowMap[$L$]" />
+	  <?Endgenerate?>
 	</block>
 	
 	<block location="cg:variablemap">
@@ -43,18 +47,10 @@
 	  <?Include /shader/snippets/lighting/lightfuncs.cginc ?>
 	</block>
 	
-	<block location="cg:fragmentIn">
-	  <!-- @@@ The Cg combiner process the <uniform ... /> tags *before*
-		xmlshader - so we can't use includes, templates here. Pity -->
-	  <uniform type="position4_world" name="lightPosWorld[8]" />
-	  <uniform type="rgb" name="lightColorDiffuse[8]" />
-	  <uniform type="rgb" name="lightColorSpecular[8]" />
-	  <uniform type="float4" name="lightAttenuationVec[8]" />
-	  <uniform type="float3" name="lightDir[8]" />
-	  <uniform type="float" name="lightFalloffInner[8]" />
-	  <uniform type="float" name="lightFalloffOuter[8]" />
-	  <uniform type="int" name="lightCount" />
-	</block>
+	<!-- @@@ The Cg combiner process the <uniform ... /> tags *before*
+	     xmlshader - so we can't use includes, templates here. Pity -->
+	<block location="cg:fragmentIn"
+	       file="/shader/snippets/lighting/lighting-cg-input.block" />
 	
 	<block location="cg:vertexMain">
 	  diffuseColor = float3(0);
@@ -62,7 +58,7 @@
 	</block>
 	
 	<block location="cg:fragmentMain">
-	  <?Lighting_Compute fragment 8 ?>
+	  <?Lighting_Compute fragment 8 None?>
 	</block>
 	
 	<output name="diffuseColor" type="rgb" />
