@@ -1,4 +1,10 @@
 /*.suo
 /*.ncb
 /*.user
+/[Bb]in
+/obj
+/[Dd]ebug
+/[Rr]elease
+/*.aps
+/*.eto
 
