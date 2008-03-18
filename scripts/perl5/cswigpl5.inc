@@ -316131,6 +316131,8 @@ XS(_wrap_iPortalContainer_ComputeScreenPolygons) {
     csVector3 *arg4 = (csVector3 *) 0 ;
     size_t arg5 ;
     size_t *arg6 = (size_t *) 0 ;
+    int arg7 ;
+    int arg8 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
@@ -316143,11 +316145,15 @@ XS(_wrap_iPortalContainer_ComputeScreenPolygons) {
     int ecode5 = 0 ;
     void *argp6 = 0 ;
     int res6 = 0 ;
+    int val7 ;
+    int ecode7 = 0 ;
+    int val8 ;
+    int ecode8 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 6) || (items > 6)) {
-      SWIG_croak("Usage: iPortalContainer_ComputeScreenPolygons(self,rview,verts2D,verts3D,vertsSize,numVerts);");
+    if ((items < 8) || (items > 8)) {
+      SWIG_croak("Usage: iPortalContainer_ComputeScreenPolygons(self,rview,verts2D,verts3D,vertsSize,numVerts,viewWidth,viewHeight);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iPortalContainer, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -316179,7 +316185,19 @@ XS(_wrap_iPortalContainer_ComputeScreenPolygons) {
       SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iPortalContainer_ComputeScreenPolygons" "', argument " "6"" of type '" "size_t *""'"); 
     }
     arg6 = reinterpret_cast< size_t * >(argp6);
-    (arg1)->ComputeScreenPolygons(arg2,arg3,arg4,arg5,arg6);
+    ecode7 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
+    if (!SWIG_IsOK(ecode7)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iPortalContainer_ComputeScreenPolygons" "', argument " "7"" of type '" "int""'");
+    } 
+    arg7 = static_cast< int >(val7);
+    ecode8 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iPortalContainer_ComputeScreenPolygons" "', argument " "8"" of type '" "int""'");
+    } 
+    arg8 = static_cast< int >(val8);
+    (arg1)->ComputeScreenPolygons(arg2,arg3,arg4,arg5,arg6,arg7,arg8);
+    
+    
     
     
     
@@ -316189,6 +316207,8 @@ XS(_wrap_iPortalContainer_ComputeScreenPolygons) {
     
     XSRETURN(argvi);
   fail:
+    
+    
     
     
     
@@ -350238,12 +350258,12 @@ XS(SWIG_init) {
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PROCESSOR_SIZE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(64)));
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(32)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LONG_SIZE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(8)));
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
