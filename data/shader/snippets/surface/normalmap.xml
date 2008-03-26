@@ -24,11 +24,7 @@
     
     <input name="texNormal" type="tex2d" default="complex">
       <block location="pass">
-	<?if vars."tex normal compressed".texture ?>
-	  <texture name="tex normal compressed" destination="fragmentIn.texNormal" />
-	<?else?>
-	  <texture name="tex normal" destination="fragmentIn.texNormal" />
-	<?endif?>
+	<texture name="tex normal" destination="fragmentIn.texNormal" />
       </block>
       
       <block location="cg:fragmentIn">
@@ -40,9 +36,23 @@
       </block>
     </input>
     
+    <input name="texNormalCompressed" type="tex2d" default="complex">
+      <block location="pass">
+	<texture name="tex normal compressed" destination="fragmentIn.texNormalCompressed" />
+      </block>
+      
+      <block location="cg:fragmentIn">
+	<uniform type="tex2d" name="texNormalCompressed" />
+      </block>
+      
+      <block location="cg:fragmentMain">
+	texNormalCompressed = fragmentIn.texNormalCompressed;
+      </block>
+    </input>
+    
     <block location="cg:fragmentMain">
     <?if vars."tex normal compressed".texture ?>
-      normal = float3 (tex2D (texNormal, texCoord).wy*2-1, 0);
+      normal = float3 (tex2D (texNormalCompressed, texCoord).wy*2-1, 0);
       normal.z = sqrt (1 - dot (normal.xy, normal.xy));
       normal_attr_perfragment = true;
     <?elsif vars."tex normal".texture ?>

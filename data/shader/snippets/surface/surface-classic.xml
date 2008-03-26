@@ -65,16 +65,25 @@
       
     <block location="cg:vertexMain">
       surfaceColor = flatColor;
+      <?if vars."tex specular".texture?>
+        surfaceColor_attr_perfragment = true;
+      <?else?>
+        surfaceColor_attr_perfragment = false;
+      <?endif?>
     </block>
     
     <block location="cg:fragmentMain">
       <?if vars."tex diffuse".texture?>
 	surfaceColor = tex2D (texDiffuse, texCoord);
+	surfaceColor_attr_perfragment = true;
       <?else?>
 	surfaceColor = flatColor;
+	surfaceColor_attr_perfragment = false;
       <?endif?>
     </block>
     
-    <output name="surfaceColor" type="rgba" />
+    <output name="surfaceColor" type="rgba">
+      <attribute name="perfragment" type="bool" />
+    </output>
   </technique>
 </snippet>
