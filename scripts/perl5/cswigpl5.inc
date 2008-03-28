@@ -184424,6 +184424,44 @@ XS(_wrap_csMatrix3_Row3) {
 }
 
 
+XS(_wrap_csMatrix3_Row) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    size_t arg2 ;
+    csVector3 result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csMatrix3_Row(self,n);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_Row" "', argument " "1"" of type '" "csMatrix3 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csMatrix3_Row" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = ((csMatrix3 const *)arg1)->Row(arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csMatrix3_Col1) {
   {
     csMatrix3 *arg1 = (csMatrix3 *) 0 ;
@@ -184502,6 +184540,44 @@ XS(_wrap_csMatrix3_Col3) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csMatrix3_Col) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    size_t arg2 ;
+    csVector3 result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csMatrix3_Col(self,n);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_Col" "', argument " "1"" of type '" "csMatrix3 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csMatrix3_Col" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = ((csMatrix3 const *)arg1)->Col(arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -345086,9 +345162,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csMatrix3_Row1", _wrap_csMatrix3_Row1},
 {"cspacec::csMatrix3_Row2", _wrap_csMatrix3_Row2},
 {"cspacec::csMatrix3_Row3", _wrap_csMatrix3_Row3},
+{"cspacec::csMatrix3_Row", _wrap_csMatrix3_Row},
 {"cspacec::csMatrix3_Col1", _wrap_csMatrix3_Col1},
 {"cspacec::csMatrix3_Col2", _wrap_csMatrix3_Col2},
 {"cspacec::csMatrix3_Col3", _wrap_csMatrix3_Col3},
+{"cspacec::csMatrix3_Col", _wrap_csMatrix3_Col},
 {"cspacec::csMatrix3_Set", _wrap_csMatrix3_Set},
 {"cspacec::csMatrix3___neg__", _wrap_csMatrix3___neg__},
 {"cspacec::csMatrix3_Transpose", _wrap_csMatrix3_Transpose},
