@@ -3660,6 +3660,8 @@ object->GetChild instead\n");
     XSRETURN (1);
   }
 
+SWIGINTERN int iMissingLoaderData_scfGetVersion(){ return scfInterfaceTraits<iMissingLoaderData>::GetVersion(); }
+SWIGINTERN void delete_iMissingLoaderData(iMissingLoaderData *self){ if (self) self->DecRef (); }
 SWIGINTERN int iLoader_scfGetVersion(){ return scfInterfaceTraits<iLoader>::GetVersion(); }
 SWIGINTERN void delete_iLoader(iLoader *self){ if (self) self->DecRef (); }
 SWIGINTERN int iLoaderPlugin_scfGetVersion(){ return scfInterfaceTraits<iLoaderPlugin>::GetVersion(); }
@@ -66237,6 +66239,24 @@ XS(_wrap_iMissingLoaderData_MissingLight) {
 }
 
 
+XS(_wrap_iMissingLoaderData_scfGetVersion) {
+  {
+    int result;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMissingLoaderData_scfGetVersion();");
+    }
+    result = (int)iMissingLoaderData_scfGetVersion();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMissingLoaderData) {
   {
     iMissingLoaderData *arg1 = (iMissingLoaderData *) 0 ;
@@ -66253,7 +66273,7 @@ XS(_wrap_delete_iMissingLoaderData) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iMissingLoaderData" "', argument " "1"" of type '" "iMissingLoaderData *""'"); 
     }
     arg1 = reinterpret_cast< iMissingLoaderData * >(argp1);
-    delete arg1;
+    delete_iMissingLoaderData(arg1);
     
     
     
@@ -175065,6 +175085,235 @@ XS(_wrap_iTextureHandle_GetBufferNature) {
     
     XSRETURN(argvi);
   fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTextureHandle_SetMipmapLimits__SWIG_0) {
+  {
+    iTextureHandle *arg1 = (iTextureHandle *) 0 ;
+    int arg2 ;
+    int arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iTextureHandle_SetMipmapLimits(self,maxMip,minMip);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_SetMipmapLimits" "', argument " "1"" of type '" "iTextureHandle *""'"); 
+    }
+    arg1 = reinterpret_cast< iTextureHandle * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTextureHandle_SetMipmapLimits" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iTextureHandle_SetMipmapLimits" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    (arg1)->SetMipmapLimits(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTextureHandle_SetMipmapLimits__SWIG_1) {
+  {
+    iTextureHandle *arg1 = (iTextureHandle *) 0 ;
+    int arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTextureHandle_SetMipmapLimits(self,maxMip);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_SetMipmapLimits" "', argument " "1"" of type '" "iTextureHandle *""'"); 
+    }
+    arg1 = reinterpret_cast< iTextureHandle * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTextureHandle_SetMipmapLimits" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    (arg1)->SetMipmapLimits(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTextureHandle_SetMipmapLimits) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTextureHandle, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTextureHandle, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTextureHandle_SetMipmapLimits__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTextureHandle_SetMipmapLimits__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iTextureHandle_SetMipmapLimits'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iTextureHandle_GetMipmapLimits) {
+  {
+    iTextureHandle *arg1 = (iTextureHandle *) 0 ;
+    int *arg2 = 0 ;
+    int *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iTextureHandle_GetMipmapLimits(self,maxMip,minMip);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_GetMipmapLimits" "', argument " "1"" of type '" "iTextureHandle *""'"); 
+    }
+    arg1 = reinterpret_cast< iTextureHandle * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTextureHandle_GetMipmapLimits" "', argument " "2"" of type '" "int &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTextureHandle_GetMipmapLimits" "', argument " "2"" of type '" "int &""'"); 
+    }
+    arg2 = reinterpret_cast< int * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iTextureHandle_GetMipmapLimits" "', argument " "3"" of type '" "int &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTextureHandle_GetMipmapLimits" "', argument " "3"" of type '" "int &""'"); 
+    }
+    arg3 = reinterpret_cast< int * >(argp3);
+    (arg1)->GetMipmapLimits(*arg2,*arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     
     SWIG_croak_null();
@@ -345996,6 +346245,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMissingLoaderData_MissingMesh", _wrap_iMissingLoaderData_MissingMesh},
 {"cspacec::iMissingLoaderData_MissingSector", _wrap_iMissingLoaderData_MissingSector},
 {"cspacec::iMissingLoaderData_MissingLight", _wrap_iMissingLoaderData_MissingLight},
+{"cspacec::iMissingLoaderData_scfGetVersion", _wrap_iMissingLoaderData_scfGetVersion},
 {"cspacec::delete_iMissingLoaderData", _wrap_delete_iMissingLoaderData},
 {"cspacec::csLoadResult_success_set", _wrap_csLoadResult_success_set},
 {"cspacec::csLoadResult_success_get", _wrap_csLoadResult_success_get},
@@ -347529,6 +347779,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTextureHandle_QueryBlitBuffer", _wrap_iTextureHandle_QueryBlitBuffer},
 {"cspacec::iTextureHandle_ApplyBlitBuffer", _wrap_iTextureHandle_ApplyBlitBuffer},
 {"cspacec::iTextureHandle_GetBufferNature", _wrap_iTextureHandle_GetBufferNature},
+{"cspacec::iTextureHandle_SetMipmapLimits", _wrap_iTextureHandle_SetMipmapLimits},
+{"cspacec::iTextureHandle_GetMipmapLimits", _wrap_iTextureHandle_GetMipmapLimits},
 {"cspacec::iTextureHandle_scfGetVersion", _wrap_iTextureHandle_scfGetVersion},
 {"cspacec::delete_iTextureHandle", _wrap_delete_iTextureHandle},
 {"cspacec::iRendererLightmap_GetSLMCoords", _wrap_iRendererLightmap_GetSLMCoords},
@@ -350741,12 +350993,12 @@ XS(SWIG_init) {
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PROCESSOR_SIZE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(32)));
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(64)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LONG_SIZE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(8)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
@@ -354146,6 +354398,11 @@ XS(SWIG_init) {
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_NODECAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(256)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_STATICLIT", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(512)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
