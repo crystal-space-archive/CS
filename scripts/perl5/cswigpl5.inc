@@ -3643,6 +3643,8 @@ object->GetChild instead\n");
     XSRETURN (1);
   }
 
+SWIGINTERN int iMissingLoaderData_scfGetVersion(){ return scfInterfaceTraits<iMissingLoaderData>::GetVersion(); }
+SWIGINTERN void delete_iMissingLoaderData(iMissingLoaderData *self){ if (self) self->DecRef (); }
 SWIGINTERN int iLoader_scfGetVersion(){ return scfInterfaceTraits<iLoader>::GetVersion(); }
 SWIGINTERN void delete_iLoader(iLoader *self){ if (self) self->DecRef (); }
 SWIGINTERN int iLoaderPlugin_scfGetVersion(){ return scfInterfaceTraits<iLoaderPlugin>::GetVersion(); }
@@ -67561,6 +67563,24 @@ XS(_wrap_iMissingLoaderData_MissingLight) {
 }
 
 
+XS(_wrap_iMissingLoaderData_scfGetVersion) {
+  {
+    int result;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMissingLoaderData_scfGetVersion();");
+    }
+    result = (int)iMissingLoaderData_scfGetVersion();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMissingLoaderData) {
   {
     iMissingLoaderData *arg1 = (iMissingLoaderData *) 0 ;
@@ -67577,7 +67597,7 @@ XS(_wrap_delete_iMissingLoaderData) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iMissingLoaderData" "', argument " "1"" of type '" "iMissingLoaderData *""'"); 
     }
     arg1 = reinterpret_cast< iMissingLoaderData * >(argp1);
-    delete arg1;
+    delete_iMissingLoaderData(arg1);
     
     
     
@@ -343486,6 +343506,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMissingLoaderData_MissingMesh", _wrap_iMissingLoaderData_MissingMesh},
 {"cspacec::iMissingLoaderData_MissingSector", _wrap_iMissingLoaderData_MissingSector},
 {"cspacec::iMissingLoaderData_MissingLight", _wrap_iMissingLoaderData_MissingLight},
+{"cspacec::iMissingLoaderData_scfGetVersion", _wrap_iMissingLoaderData_scfGetVersion},
 {"cspacec::delete_iMissingLoaderData", _wrap_delete_iMissingLoaderData},
 {"cspacec::csLoadResult_success_set", _wrap_csLoadResult_success_set},
 {"cspacec::csLoadResult_success_get", _wrap_csLoadResult_success_get},
