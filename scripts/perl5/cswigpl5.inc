@@ -1521,7 +1521,7 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_csGlyphMetrics swig_types[91]
 #define SWIGTYPE_p_csGraphics3DCaps swig_types[92]
 #define SWIGTYPE_p_csHandlerID swig_types[93]
-#define SWIGTYPE_p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t swig_types[94]
+#define SWIGTYPE_p_csHashTcsRefTiShader_t_unsigned_long_t swig_types[94]
 #define SWIGTYPE_p_csHitBeamResult swig_types[95]
 #define SWIGTYPE_p_csImageArea swig_types[96]
 #define SWIGTYPE_p_csImageBase swig_types[97]
@@ -40307,6 +40307,23 @@ XS(_wrap_csHashCompute) {
 }
 
 
+XS(_wrap_Compact) {
+  {
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: Compact();");
+    }
+    Compact();
+    
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iEventNameRegistry_GetID) {
   {
     iEventNameRegistry *arg1 = (iEventNameRegistry *) 0 ;
@@ -63103,6 +63120,242 @@ XS(_wrap_csevQuit) {
     }
     arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
     result = (csEventID)csevQuit(arg1);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csevCanvasClose) {
+  {
+    iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
+    iGraphics2D *arg2 = (iGraphics2D *) 0 ;
+    csEventID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csevCanvasClose(iObjectRegistry *,iGraphics2D *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csevCanvasClose" "', argument " "1"" of type '" "iObjectRegistry *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csevCanvasClose" "', argument " "2"" of type '" "iGraphics2D *""'"); 
+    }
+    arg2 = reinterpret_cast< iGraphics2D * >(argp2);
+    result = (csEventID)csevCanvasClose(arg1,arg2);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csevCanvasExposed) {
+  {
+    iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
+    iGraphics2D *arg2 = (iGraphics2D *) 0 ;
+    csEventID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csevCanvasExposed(iObjectRegistry *,iGraphics2D *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csevCanvasExposed" "', argument " "1"" of type '" "iObjectRegistry *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csevCanvasExposed" "', argument " "2"" of type '" "iGraphics2D *""'"); 
+    }
+    arg2 = reinterpret_cast< iGraphics2D * >(argp2);
+    result = (csEventID)csevCanvasExposed(arg1,arg2);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csevCanvasHidden) {
+  {
+    iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
+    iGraphics2D *arg2 = (iGraphics2D *) 0 ;
+    csEventID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csevCanvasHidden(iObjectRegistry *,iGraphics2D *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csevCanvasHidden" "', argument " "1"" of type '" "iObjectRegistry *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csevCanvasHidden" "', argument " "2"" of type '" "iGraphics2D *""'"); 
+    }
+    arg2 = reinterpret_cast< iGraphics2D * >(argp2);
+    result = (csEventID)csevCanvasHidden(arg1,arg2);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csevCanvasResize) {
+  {
+    iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
+    iGraphics2D *arg2 = (iGraphics2D *) 0 ;
+    csEventID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csevCanvasResize(iObjectRegistry *,iGraphics2D *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csevCanvasResize" "', argument " "1"" of type '" "iObjectRegistry *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csevCanvasResize" "', argument " "2"" of type '" "iGraphics2D *""'"); 
+    }
+    arg2 = reinterpret_cast< iGraphics2D * >(argp2);
+    result = (csEventID)csevCanvasResize(arg1,arg2);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csevFocusChanged) {
+  {
+    iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
+    csEventID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csevFocusChanged(iObjectRegistry *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csevFocusChanged" "', argument " "1"" of type '" "iObjectRegistry *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
+    result = (csEventID)csevFocusChanged(arg1);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csevFocusGained) {
+  {
+    iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
+    csEventID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csevFocusGained(iObjectRegistry *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csevFocusGained" "', argument " "1"" of type '" "iObjectRegistry *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
+    result = (csEventID)csevFocusGained(arg1);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csevFocusLost) {
+  {
+    iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
+    csEventID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csevFocusLost(iObjectRegistry *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iObjectRegistry, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csevFocusLost" "', argument " "1"" of type '" "iObjectRegistry *""'"); 
+    }
+    arg1 = reinterpret_cast< iObjectRegistry * >(argp1);
+    result = (csEventID)csevFocusLost(arg1);
     ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -161225,6 +161478,199 @@ XS(_wrap_iGraphics2D_Write) {
 }
 
 
+XS(_wrap_iGraphics2D_SetViewport) {
+  {
+    iGraphics2D *arg1 = (iGraphics2D *) 0 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iGraphics2D_SetViewport(self,left,top,width,height);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_SetViewport" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics2D * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGraphics2D_SetViewport" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGraphics2D_SetViewport" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGraphics2D_SetViewport" "', argument " "4"" of type '" "int""'");
+    } 
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iGraphics2D_SetViewport" "', argument " "5"" of type '" "int""'");
+    } 
+    arg5 = static_cast< int >(val5);
+    (arg1)->SetViewport(arg2,arg3,arg4,arg5);
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics2D_GetViewport) {
+  {
+    iGraphics2D *arg1 = (iGraphics2D *) 0 ;
+    int *arg2 = 0 ;
+    int *arg3 = 0 ;
+    int *arg4 = 0 ;
+    int *arg5 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int temp2 ;
+    int res2 = SWIG_TMPOBJ ;
+    int temp3 ;
+    int res3 = SWIG_TMPOBJ ;
+    int temp4 ;
+    int res4 = SWIG_TMPOBJ ;
+    int temp5 ;
+    int res5 = SWIG_TMPOBJ ;
+    int argvi = 0;
+    dXSARGS;
+    
+    arg2 = &temp2;
+    arg3 = &temp3;
+    arg4 = &temp4;
+    arg5 = &temp5;
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics2D_GetViewport(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_GetViewport" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics2D * >(argp1);
+    (arg1)->GetViewport(*arg2,*arg3,*arg4,*arg5);
+    
+    if (SWIG_IsTmpObj(res2)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg2)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res2) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg2), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    if (SWIG_IsTmpObj(res3)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg3)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res3) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg3), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    if (SWIG_IsTmpObj(res4)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg4)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res4) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    if (SWIG_IsTmpObj(res5)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg5)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res5) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg5), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics2D_GetFramebufferDimensions) {
+  {
+    iGraphics2D *arg1 = (iGraphics2D *) 0 ;
+    int *arg2 = 0 ;
+    int *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int temp2 ;
+    int res2 = SWIG_TMPOBJ ;
+    int temp3 ;
+    int res3 = SWIG_TMPOBJ ;
+    int argvi = 0;
+    dXSARGS;
+    
+    arg2 = &temp2;
+    arg3 = &temp3;
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics2D_GetFramebufferDimensions(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_GetFramebufferDimensions" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics2D * >(argp1);
+    (arg1)->GetFramebufferDimensions(*arg2,*arg3);
+    
+    if (SWIG_IsTmpObj(res2)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg2)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res2) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg2), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    if (SWIG_IsTmpObj(res3)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg3)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res3) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg3), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iGraphics2D_scfGetVersion) {
   {
     int result;
@@ -174952,39 +175398,25 @@ XS(_wrap_iRendererLightmap_GetSLMCoords) {
     int res2 = SWIG_TMPOBJ ;
     int temp3 ;
     int res3 = SWIG_TMPOBJ ;
-    void *argp4 = 0 ;
-    int res4 = 0 ;
-    void *argp5 = 0 ;
-    int res5 = 0 ;
+    int temp4 ;
+    int res4 = SWIG_TMPOBJ ;
+    int temp5 ;
+    int res5 = SWIG_TMPOBJ ;
     int argvi = 0;
     dXSARGS;
     
     arg2 = &temp2;
     arg3 = &temp3;
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iRendererLightmap_GetSLMCoords(self,width,height);");
+    arg4 = &temp4;
+    arg5 = &temp5;
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iRendererLightmap_GetSLMCoords(self);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iRendererLightmap, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iRendererLightmap_GetSLMCoords" "', argument " "1"" of type '" "iRendererLightmap *""'"); 
     }
     arg1 = reinterpret_cast< iRendererLightmap * >(argp1);
-    res4 = SWIG_ConvertPtr(ST(1), &argp4, SWIGTYPE_p_int,  0 );
-    if (!SWIG_IsOK(res4)) {
-      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iRendererLightmap_GetSLMCoords" "', argument " "4"" of type '" "int &""'"); 
-    }
-    if (!argp4) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iRendererLightmap_GetSLMCoords" "', argument " "4"" of type '" "int &""'"); 
-    }
-    arg4 = reinterpret_cast< int * >(argp4);
-    res5 = SWIG_ConvertPtr(ST(2), &argp5, SWIGTYPE_p_int,  0 );
-    if (!SWIG_IsOK(res5)) {
-      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iRendererLightmap_GetSLMCoords" "', argument " "5"" of type '" "int &""'"); 
-    }
-    if (!argp5) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iRendererLightmap_GetSLMCoords" "', argument " "5"" of type '" "int &""'"); 
-    }
-    arg5 = reinterpret_cast< int * >(argp5);
     (arg1)->GetSLMCoords(*arg2,*arg3,*arg4,*arg5);
     
     if (SWIG_IsTmpObj(res2)) {
@@ -174998,6 +175430,18 @@ XS(_wrap_iRendererLightmap_GetSLMCoords) {
     } else {
       int new_flags = SWIG_IsNewObj(res3) ? (SWIG_POINTER_OWN | 0) : 0;
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg3), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    if (SWIG_IsTmpObj(res4)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg4)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res4) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    if (SWIG_IsTmpObj(res5)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg5)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res5) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg5), SWIGTYPE_p_int, new_flags); argvi++  ;
     }
     
     
@@ -176182,7 +176626,7 @@ XS(_wrap_iMaterial_GetShaders) {
       csHash<csRef<iShader >,csStringID > const &_result_ref = ((iMaterial const *)arg1)->GetShaders();
       result = (csHash<csRef<iShader >,csStringID > *) &_result_ref;
     }
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csHashTcsRefTiShader_t_unsigned_long_t, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -263265,40 +263709,26 @@ XS(_wrap_iTerrainObjectState_GetMaterialMapFile) {
     char *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
+    int temp2 ;
+    int res2 = SWIG_TMPOBJ ;
+    int temp3 ;
+    int res3 = SWIG_TMPOBJ ;
     void *argp4 = 0 ;
     int res4 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 4) || (items > 4)) {
-      SWIG_croak("Usage: iTerrainObjectState_GetMaterialMapFile(self,width,height,raw);");
+    arg2 = &temp2;
+    arg3 = &temp3;
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainObjectState_GetMaterialMapFile(self,raw);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainObjectState, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainObjectState_GetMaterialMapFile" "', argument " "1"" of type '" "iTerrainObjectState *""'"); 
     }
     arg1 = reinterpret_cast< iTerrainObjectState * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_int,  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainObjectState_GetMaterialMapFile" "', argument " "2"" of type '" "int &""'"); 
-    }
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTerrainObjectState_GetMaterialMapFile" "', argument " "2"" of type '" "int &""'"); 
-    }
-    arg2 = reinterpret_cast< int * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_int,  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iTerrainObjectState_GetMaterialMapFile" "', argument " "3"" of type '" "int &""'"); 
-    }
-    if (!argp3) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTerrainObjectState_GetMaterialMapFile" "', argument " "3"" of type '" "int &""'"); 
-    }
-    arg3 = reinterpret_cast< int * >(argp3);
-    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_bool,  0 );
+    res4 = SWIG_ConvertPtr(ST(1), &argp4, SWIGTYPE_p_bool,  0 );
     if (!SWIG_IsOK(res4)) {
       SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iTerrainObjectState_GetMaterialMapFile" "', argument " "4"" of type '" "bool &""'"); 
     }
@@ -263308,6 +263738,18 @@ XS(_wrap_iTerrainObjectState_GetMaterialMapFile) {
     arg4 = reinterpret_cast< bool * >(argp4);
     result = (char *)(arg1)->GetMaterialMapFile(*arg2,*arg3,*arg4);
     ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    if (SWIG_IsTmpObj(res2)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg2)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res2) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg2), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    if (SWIG_IsTmpObj(res3)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg3)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res3) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg3), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
     
     
     
@@ -337591,7 +338033,7 @@ static swig_type_info _swigt__p_csFrustumContext = {"_p_csFrustumContext", "csFr
 static swig_type_info _swigt__p_csGlyphMetrics = {"_p_csGlyphMetrics", "csGlyphMetrics *", 0, 0, (void*)"cspace::csGlyphMetrics", 0};
 static swig_type_info _swigt__p_csGraphics3DCaps = {"_p_csGraphics3DCaps", "csGraphics3DCaps *", 0, 0, (void*)"cspace::csGraphics3DCaps", 0};
 static swig_type_info _swigt__p_csHandlerID = {"_p_csHandlerID", "csHandlerID *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t = {"_p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t", "csHash<csRef<iShader >,unsigned long > *|csHash<csRef<iShader >,csStringID > *|csHash<csRef<iShader >,unsigned long,CS::Memory::AllocatorMalloc > *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_csHashTcsRefTiShader_t_unsigned_long_t = {"_p_csHashTcsRefTiShader_t_unsigned_long_t", "csHash<csRef<iShader >,unsigned long > *|csHash<csRef<iShader >,csStringID > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csHitBeamResult = {"_p_csHitBeamResult", "csHitBeamResult *", 0, 0, (void*)"cspace::csHitBeamResult", 0};
 static swig_type_info _swigt__p_csImageArea = {"_p_csImageArea", "csImageArea *", 0, 0, (void*)"cspace::csImageArea", 0};
 static swig_type_info _swigt__p_csImageBase = {"_p_csImageBase", "csImageBase *", 0, 0, (void*)"cspace::csImageBase", 0};
@@ -338836,7 +339278,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_csGlyphMetrics,
   &_swigt__p_csGraphics3DCaps,
   &_swigt__p_csHandlerID,
-  &_swigt__p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t,
+  &_swigt__p_csHashTcsRefTiShader_t_unsigned_long_t,
   &_swigt__p_csHitBeamResult,
   &_swigt__p_csImageArea,
   &_swigt__p_csImageBase,
@@ -340081,7 +340523,7 @@ static swig_cast_info _swigc__p_csFrustumContext[] = {  {&_swigt__p_csFrustumCon
 static swig_cast_info _swigc__p_csGlyphMetrics[] = {  {&_swigt__p_csGlyphMetrics, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csGraphics3DCaps[] = {  {&_swigt__p_csGraphics3DCaps, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csHandlerID[] = {  {&_swigt__p_csHandlerID, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t[] = {  {&_swigt__p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_csHashTcsRefTiShader_t_unsigned_long_t[] = {  {&_swigt__p_csHashTcsRefTiShader_t_unsigned_long_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csHitBeamResult[] = {  {&_swigt__p_csHitBeamResult, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csImageArea[] = {  {&_swigt__p_csImageArea, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csImageBase[] = {  {&_swigt__p_csImageBase, 0, 0, 0},  {&_swigt__p_scfImplementationExt0TcsImageMemory_csImageBase_t, _p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_csImageBase, 0, 0},  {&_swigt__p_csImageMemory, _p_csImageMemoryTo_p_csImageBase, 0, 0},{0, 0, 0, 0}};
@@ -341326,7 +341768,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_csGlyphMetrics,
   _swigc__p_csGraphics3DCaps,
   _swigc__p_csHandlerID,
-  _swigc__p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_t,
+  _swigc__p_csHashTcsRefTiShader_t_unsigned_long_t,
   _swigc__p_csHitBeamResult,
   _swigc__p_csImageArea,
   _swigc__p_csImageBase,
@@ -343107,6 +343549,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEventQueue_scfGetVersion", _wrap_iEventQueue_scfGetVersion},
 {"cspacec::delete_iEventQueue", _wrap_delete_iEventQueue},
 {"cspacec::csHashCompute", _wrap_csHashCompute},
+{"cspacec::Compact", _wrap_Compact},
 {"cspacec::iEventNameRegistry_GetID", _wrap_iEventNameRegistry_GetID},
 {"cspacec::iEventNameRegistry_GetString", _wrap_iEventNameRegistry_GetString},
 {"cspacec::iEventNameRegistry_GetParentID", _wrap_iEventNameRegistry_GetParentID},
@@ -343457,6 +343900,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csevFrame", _wrap_csevFrame},
 {"cspacec::csevInput", _wrap_csevInput},
 {"cspacec::csevQuit", _wrap_csevQuit},
+{"cspacec::csevCanvasClose", _wrap_csevCanvasClose},
+{"cspacec::csevCanvasExposed", _wrap_csevCanvasExposed},
+{"cspacec::csevCanvasHidden", _wrap_csevCanvasHidden},
+{"cspacec::csevCanvasResize", _wrap_csevCanvasResize},
+{"cspacec::csevFocusChanged", _wrap_csevFocusChanged},
+{"cspacec::csevFocusGained", _wrap_csevFocusGained},
+{"cspacec::csevFocusLost", _wrap_csevFocusLost},
 {"cspacec::csevKeyboardEvent", _wrap_csevKeyboardEvent},
 {"cspacec::csevKeyboardDown", _wrap_csevKeyboardDown},
 {"cspacec::csevKeyboardUp", _wrap_csevKeyboardUp},
@@ -344734,6 +345184,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics2D_GetName", _wrap_iGraphics2D_GetName},
 {"cspacec::iGraphics2D_CreateOffscreenCanvas", _wrap_iGraphics2D_CreateOffscreenCanvas},
 {"cspacec::iGraphics2D_Write", _wrap_iGraphics2D_Write},
+{"cspacec::iGraphics2D_SetViewport", _wrap_iGraphics2D_SetViewport},
+{"cspacec::iGraphics2D_GetViewport", _wrap_iGraphics2D_GetViewport},
+{"cspacec::iGraphics2D_GetFramebufferDimensions", _wrap_iGraphics2D_GetFramebufferDimensions},
 {"cspacec::iGraphics2D_scfGetVersion", _wrap_iGraphics2D_scfGetVersion},
 {"cspacec::delete_iGraphics2D", _wrap_delete_iGraphics2D},
 {"cspacec::csAlphaMode_autoAlphaMode_set", _wrap_csAlphaMode_autoAlphaMode_set},
