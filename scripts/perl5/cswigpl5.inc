@@ -59203,6 +59203,76 @@ XS(_wrap_iImage_GetSubImage) {
 }
 
 
+XS(_wrap_iImage_GetCookedImageFormat) {
+  {
+    iImage *arg1 = (iImage *) 0 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iImage_GetCookedImageFormat(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iImage, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iImage_GetCookedImageFormat" "', argument " "1"" of type '" "iImage *""'"); 
+    }
+    arg1 = reinterpret_cast< iImage * >(argp1);
+    result = (char *)(arg1)->GetCookedImageFormat();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iImage_GetCookedImageData) {
+  {
+    iImage *arg1 = (iImage *) 0 ;
+    SwigValueWrapper<csRef<iDataBuffer > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iImage_GetCookedImageData(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iImage, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iImage_GetCookedImageData" "', argument " "1"" of type '" "iImage *""'"); 
+    }
+    arg1 = reinterpret_cast< iImage * >(argp1);
+    result = (arg1)->GetCookedImageData();
+    {
+      csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iDataBuffer*) rf, SWIGTYPE_p_iDataBuffer, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      /*@SWIG@*/
+      argvi++;
+    }
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iImage_scfGetVersion) {
   {
     int result;
@@ -153968,76 +154038,6 @@ XS(_wrap_csImageBase_GetMipmap) {
 }
 
 
-XS(_wrap_csImageBase_GetRawFormat) {
-  {
-    csImageBase *arg1 = (csImageBase *) 0 ;
-    char *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: csImageBase_GetRawFormat(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csImageBase, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageBase_GetRawFormat" "', argument " "1"" of type '" "csImageBase const *""'"); 
-    }
-    arg1 = reinterpret_cast< csImageBase * >(argp1);
-    result = (char *)((csImageBase const *)arg1)->GetRawFormat();
-    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_csImageBase_GetRawData) {
-  {
-    csImageBase *arg1 = (csImageBase *) 0 ;
-    SwigValueWrapper<csRef<iDataBuffer > > result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: csImageBase_GetRawData(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csImageBase, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageBase_GetRawData" "', argument " "1"" of type '" "csImageBase const *""'"); 
-    }
-    arg1 = reinterpret_cast< csImageBase * >(argp1);
-    result = ((csImageBase const *)arg1)->GetRawData();
-    {
-      csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
-      ST(argvi) = sv_newmortal ();
-      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
-      if (rf.IsValid ())
-      {
-        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
-        // reference to the object and should therefore DecRef it when its finished
-        SWIG_MakePtr (ST(argvi), (iDataBuffer*) rf, SWIGTYPE_p_iDataBuffer, SWIG_SHADOW | SWIG_OWNER);
-        rf->IncRef ();
-      }
-      else SvSetSV (ST(argvi), & PL_sv_undef);
-      /*@SWIG@*/
-      argvi++;
-    }
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_csImageBase_GetImageType) {
   {
     csImageBase *arg1 = (csImageBase *) 0 ;
@@ -154140,6 +154140,76 @@ XS(_wrap_csImageBase_GetSubImage) {
     XSRETURN(argvi);
   fail:
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csImageBase_GetCookedImageFormat) {
+  {
+    csImageBase *arg1 = (csImageBase *) 0 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csImageBase_GetCookedImageFormat(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csImageBase, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageBase_GetCookedImageFormat" "', argument " "1"" of type '" "csImageBase *""'"); 
+    }
+    arg1 = reinterpret_cast< csImageBase * >(argp1);
+    result = (char *)(arg1)->GetCookedImageFormat();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csImageBase_GetCookedImageData) {
+  {
+    csImageBase *arg1 = (csImageBase *) 0 ;
+    SwigValueWrapper<csRef<iDataBuffer > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csImageBase_GetCookedImageData(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csImageBase, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageBase_GetCookedImageData" "', argument " "1"" of type '" "csImageBase *""'"); 
+    }
+    arg1 = reinterpret_cast< csImageBase * >(argp1);
+    result = (arg1)->GetCookedImageData();
+    {
+      csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iDataBuffer*) rf, SWIGTYPE_p_iDataBuffer, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      /*@SWIG@*/
+      argvi++;
+    }
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -156134,63 +156204,6 @@ XS(_wrap_csImageMemory_SetKeyColor) {
 }
 
 
-XS(_wrap_csImageMemory_SetKeycolor) {
-  {
-    csImageMemory *arg1 = (csImageMemory *) 0 ;
-    int arg2 ;
-    int arg3 ;
-    int arg4 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int val3 ;
-    int ecode3 = 0 ;
-    int val4 ;
-    int ecode4 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 4) || (items > 4)) {
-      SWIG_croak("Usage: csImageMemory_SetKeycolor(self,r,g,b);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csImageMemory, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_SetKeycolor" "', argument " "1"" of type '" "csImageMemory *""'"); 
-    }
-    arg1 = reinterpret_cast< csImageMemory * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csImageMemory_SetKeycolor" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csImageMemory_SetKeycolor" "', argument " "3"" of type '" "int""'");
-    } 
-    arg3 = static_cast< int >(val3);
-    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csImageMemory_SetKeycolor" "', argument " "4"" of type '" "int""'");
-    } 
-    arg4 = static_cast< int >(val4);
-    (arg1)->SetKeycolor(arg2,arg3,arg4);
-    
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_csImageMemory_ClearKeyColor) {
   {
     csImageMemory *arg1 = (csImageMemory *) 0 ;
@@ -156218,33 +156231,6 @@ XS(_wrap_csImageMemory_ClearKeyColor) {
 }
 
 
-XS(_wrap_csImageMemory_ClearKeycolor) {
-  {
-    csImageMemory *arg1 = (csImageMemory *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: csImageMemory_ClearKeycolor(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csImageMemory, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_ClearKeycolor" "', argument " "1"" of type '" "csImageMemory *""'"); 
-    }
-    arg1 = reinterpret_cast< csImageMemory * >(argp1);
-    (arg1)->ClearKeycolor();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_csImageMemory_ApplyKeyColor) {
   {
     csImageMemory *arg1 = (csImageMemory *) 0 ;
@@ -156262,33 +156248,6 @@ XS(_wrap_csImageMemory_ApplyKeyColor) {
     }
     arg1 = reinterpret_cast< csImageMemory * >(argp1);
     (arg1)->ApplyKeyColor();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_csImageMemory_ApplyKeycolor) {
-  {
-    csImageMemory *arg1 = (csImageMemory *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: csImageMemory_ApplyKeycolor(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csImageMemory, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_ApplyKeycolor" "', argument " "1"" of type '" "csImageMemory *""'"); 
-    }
-    arg1 = reinterpret_cast< csImageMemory * >(argp1);
-    (arg1)->ApplyKeycolor();
     
     
     XSRETURN(argvi);
@@ -347344,6 +347303,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iImage_GetImageType", _wrap_iImage_GetImageType},
 {"cspacec::iImage_HasSubImages", _wrap_iImage_HasSubImages},
 {"cspacec::iImage_GetSubImage", _wrap_iImage_GetSubImage},
+{"cspacec::iImage_GetCookedImageFormat", _wrap_iImage_GetCookedImageFormat},
+{"cspacec::iImage_GetCookedImageData", _wrap_iImage_GetCookedImageData},
 {"cspacec::iImage_scfGetVersion", _wrap_iImage_scfGetVersion},
 {"cspacec::delete_iImage", _wrap_delete_iImage},
 {"cspacec::delete_csImageIOFileFormatDescriptions", _wrap_delete_csImageIOFileFormatDescriptions},
@@ -348580,11 +348541,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csImageBase_GetKeyColor", _wrap_csImageBase_GetKeyColor},
 {"cspacec::csImageBase_HasMipmaps", _wrap_csImageBase_HasMipmaps},
 {"cspacec::csImageBase_GetMipmap", _wrap_csImageBase_GetMipmap},
-{"cspacec::csImageBase_GetRawFormat", _wrap_csImageBase_GetRawFormat},
-{"cspacec::csImageBase_GetRawData", _wrap_csImageBase_GetRawData},
 {"cspacec::csImageBase_GetImageType", _wrap_csImageBase_GetImageType},
 {"cspacec::csImageBase_HasSubImages", _wrap_csImageBase_HasSubImages},
 {"cspacec::csImageBase_GetSubImage", _wrap_csImageBase_GetSubImage},
+{"cspacec::csImageBase_GetCookedImageFormat", _wrap_csImageBase_GetCookedImageFormat},
+{"cspacec::csImageBase_GetCookedImageData", _wrap_csImageBase_GetCookedImageData},
 {"cspacec::csImageMemoryBase_IncRef", _wrap_csImageMemoryBase_IncRef},
 {"cspacec::csImageMemoryBase_DecRef", _wrap_csImageMemoryBase_DecRef},
 {"cspacec::csImageMemoryBase_GetRefCount", _wrap_csImageMemoryBase_GetRefCount},
@@ -348612,11 +348573,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csImageMemory_CheckAlpha", _wrap_csImageMemory_CheckAlpha},
 {"cspacec::csImageMemory_SetFormat", _wrap_csImageMemory_SetFormat},
 {"cspacec::csImageMemory_SetKeyColor", _wrap_csImageMemory_SetKeyColor},
-{"cspacec::csImageMemory_SetKeycolor", _wrap_csImageMemory_SetKeycolor},
 {"cspacec::csImageMemory_ClearKeyColor", _wrap_csImageMemory_ClearKeyColor},
-{"cspacec::csImageMemory_ClearKeycolor", _wrap_csImageMemory_ClearKeycolor},
 {"cspacec::csImageMemory_ApplyKeyColor", _wrap_csImageMemory_ApplyKeyColor},
-{"cspacec::csImageMemory_ApplyKeycolor", _wrap_csImageMemory_ApplyKeycolor},
 {"cspacec::csImageMemory_GetImageType", _wrap_csImageMemory_GetImageType},
 {"cspacec::csImageMemory_SetImageType", _wrap_csImageMemory_SetImageType},
 {"cspacec::csImageMemory_HasMipmaps", _wrap_csImageMemory_HasMipmaps},
