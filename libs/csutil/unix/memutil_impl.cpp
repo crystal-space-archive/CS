@@ -17,7 +17,52 @@ Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
 
 #include "cssysdef.h"
-#include "csutil/memutil.h"
+#include "csutil/csstring.h"
+#include "csutil/sysfunc.h"
+#include "../memutil.h"
+#include <sys/sysinfo.h>
+
+
+static size_t query_sysinfo()
+{
+  size_t n = 0;
+#if defined(CS_HAVE_SYSINFO)
+  struct sysinfo x;
+  if (sysinfo(&x) == 0)
+    n = x.totalram / 1024;
+#endif
+  return n;
+}
+
+
+static size_t query_proc_meminfo()
+{
+  size_t n = 0;
+  FILE* f = fopen("/proc/meminfo", "r");
+  if (f != 0)
+  {
+    csString line, key, val;
+    char buff[ 1024 ];
+    while (fgets(buff, sizeof(buff) - 1, f) != 0)
+    {
+      line = buff;
+      size_t pos = line.Find(":");
+      if (pos > 0)
+      {
+	key = line.Slice(0, pos);
+	if (key.CompareNoCase("memtotal"))
+	{
+	  val = line.Slice(pos + 1);
+	  n = static_cast<size_t>(atol(val.GetData()));
+	  break;
+	}
+      }
+    }
+    fclose(f);
+  }
+  return n;
+}
+
 
 namespace CS {
   namespace Platform {
@@ -25,15 +70,14 @@ namespace CS {
 
       size_t GetPhysicalMemorySize()
       {
-/*        MEMORYSTATUSEX memAmount;
-        memAmount.dwLength = sizeof(memAmount);
-        GlobalMemoryStatusEx(&memAmount);
-        return (memAmount.ullTotalPhys/kbConversion); */
-	MEMORYSTATUS memAmount;
-	memAmount.dwLength = sizeof(MEMORYSTATUS);
-	GlobalMemoryStatus(&memAmount);
-	return memAmount.dwTotalPhys / 1024;
+	size_t s;
+	s = query_sysinfo();
+	if (s == 0)
+	  s = query_proc_meminfo();
+        return s;
       }
+
     } // End namespace Implementation
   } // End namespace Platform
 } // End namespace CS
+
