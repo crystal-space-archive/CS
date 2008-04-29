@@ -1,7 +1,8 @@
 History starts at first public release. The history order has been
 reversed so that new features are at the top.
 
-This history is "historical".  See "history.txt" for more recent entries.
+This history is "historical".  See "history.txt" for instructions on how to 
+access more recent entries.
 
 28-Apr-2008
 	- Marten fixed win32 version of GetPhysicalMemorySize(). Atm there
