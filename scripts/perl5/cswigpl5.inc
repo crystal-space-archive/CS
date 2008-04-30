@@ -175363,7 +175363,7 @@ XS(_wrap_iShaderVariableContext_Clear) {
 }
 
 
-XS(_wrap_iShaderVariableContext_RemoveVariable) {
+XS(_wrap_iShaderVariableContext_RemoveVariable__SWIG_0) {
   {
     iShaderVariableContext *arg1 = (iShaderVariableContext *) 0 ;
     csShaderVariable *arg2 = (csShaderVariable *) 0 ;
@@ -175398,6 +175398,128 @@ XS(_wrap_iShaderVariableContext_RemoveVariable) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iShaderVariableContext_RemoveVariable__SWIG_1) {
+  {
+    iShaderVariableContext *arg1 = (iShaderVariableContext *) 0 ;
+    SwigValueWrapper<CS::StringID<CS::StringSetTag::General > > arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShaderVariableContext_RemoveVariable(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderVariableContext, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderVariableContext_RemoveVariable" "', argument " "1"" of type '" "iShaderVariableContext *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderVariableContext * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__StringIDTCS__StringSetTag__General_t,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderVariableContext_RemoveVariable" "', argument " "2"" of type '" "csStringID""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShaderVariableContext_RemoveVariable" "', argument " "2"" of type '" "csStringID""'");
+      } else {
+        arg2 = *(reinterpret_cast< csStringID * >(argp2));
+      }
+    }
+    result = (bool)(arg1)->RemoveVariable(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderVariableContext_RemoveVariable) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iShaderVariableContext, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csShaderVariable, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iShaderVariableContext, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__StringIDTCS__StringSetTag__General_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iShaderVariableContext_RemoveVariable__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iShaderVariableContext_RemoveVariable__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iShaderVariableContext_RemoveVariable'");
+  XSRETURN(0);
 }
 
 
