@@ -18,15 +18,17 @@
   Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 -->
 <shader compiler="shaderweaver" name="lighting_default" lights="6">
+  <alias name="apply_alpha" file="/shader/snippets/surface/alpha-premult.xml" />
+  <alias name="lighting" file="/shader/snippets/lighting/lighting-ppl.xml" />
+  
   <technique priority="500">
     <!-- 1 pass, 6 lights -->
     <pass>
-      <?if (vars."pass number".int == 0) && (vars."pass do_ambient") ?>
-        <!-- First pass: blend with copy -->
-      <?else?>
-        <!-- Later pass: blend with add -->
-	<mixmode><srcalphaadd /></mixmode>
-      <?endif?>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
+      
       <!-- Combiner to use for this particular pass.
 	   Techniques Referenced snippets must only utilize the same 
 	   combiner with compatible options specified. If a technique
@@ -48,12 +50,10 @@
   <technique priority="400">
     <!-- 2 passes, 4+2 lights -->
     <pass>
-      <?if (vars."pass number".int == 0) && (vars."pass do_ambient") ?>
-        <!-- First pass: blend with copy -->
-      <?else?>
-        <!-- Later pass: blend with add -->
-        <mixmode><srcalphaadd /></mixmode>
-      <?endif?>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -65,7 +65,10 @@
       <connection from="maxLights" to="shared" />
     </pass>
     <pass>
-      <mixmode><srcalphaadd /></mixmode>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -81,12 +84,10 @@
   <technique priority="300">
     <!-- 2 passes, 3+3 lights -->
     <pass>
-      <?if (vars."pass number".int == 0) && (vars."pass do_ambient") ?>
-      <!-- First pass: blend with copy -->
-      <?else?>
-      <!-- Later pass: blend with add -->
-      <mixmode><srcalphaadd /></mixmode>
-      <?endif?>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -98,7 +99,10 @@
       <connection from="maxLights" to="shared" />
     </pass>
     <pass>
-      <mixmode><srcalphaadd /></mixmode>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -114,12 +118,10 @@
   <technique priority="200">
     <!-- 3 passes, 2+2+2 lights -->
     <pass>
-      <?if (vars."pass number".int == 0) && (vars."pass do_ambient") ?>
-      <!-- First pass: blend with copy -->
-      <?else?>
-      <!-- Later pass: blend with add -->
-      <mixmode><srcalphaadd /></mixmode>
-      <?endif?>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -131,7 +133,10 @@
       <connection from="maxLights" to="shared" />
     </pass>
     <pass>
-      <mixmode><srcalphaadd /></mixmode>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -143,7 +148,10 @@
       <connection from="maxLights" to="shared" />
     </pass>
     <pass>
-      <mixmode><srcalphaadd /></mixmode>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -159,12 +167,10 @@
   <technique priority="100">
     <!-- 6 passes, 1+1+1+1+1+1 lights -->
     <pass>
-      <?if (vars."pass number".int == 0) && (vars."pass do_ambient") ?>
-        <!-- First pass: blend with copy -->
-      <?else?>
-        <!-- Later pass: blend with add -->
-        <mixmode><srcalphaadd /></mixmode>
-      <?endif?>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -176,7 +182,10 @@
       <connection from="maxLights" to="shared" />
     </pass>
     <pass>
-      <mixmode><srcalphaadd /></mixmode>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -188,7 +197,10 @@
       <connection from="maxLights" to="shared" />
     </pass>
     <pass>
-      <mixmode><srcalphaadd /></mixmode>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -200,7 +212,10 @@
       <connection from="maxLights" to="shared" />
     </pass>
     <pass>
-      <mixmode><srcalphaadd /></mixmode>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -212,7 +227,10 @@
       <connection from="maxLights" to="shared" />
     </pass>
     <pass>
-      <mixmode><srcalphaadd /></mixmode>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
@@ -224,7 +242,10 @@
       <connection from="maxLights" to="shared" />
     </pass>
     <pass>
-      <mixmode><srcalphaadd /></mixmode>
+      <mixmode>
+	<blendop src="one" dst="srcalpha_inv" />
+	<alphatest>disable</alphatest>
+      </mixmode>
       
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
       
