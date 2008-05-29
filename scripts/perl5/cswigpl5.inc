@@ -243228,10 +243228,10 @@ XS(_wrap_iGeneralMeshSubMesh_GetIndices) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralMeshSubMesh, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshSubMesh_GetIndices" "', argument " "1"" of type '" "iGeneralMeshSubMesh const *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshSubMesh_GetIndices" "', argument " "1"" of type '" "iGeneralMeshSubMesh *""'"); 
     }
     arg1 = reinterpret_cast< iGeneralMeshSubMesh * >(argp1);
-    result = (iRenderBuffer *)((iGeneralMeshSubMesh const *)arg1)->GetIndices();
+    result = (iRenderBuffer *)(arg1)->GetIndices();
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iRenderBuffer, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
@@ -243883,7 +243883,7 @@ XS(_wrap_iGeneralMeshCommonState_IsShadowReceiving) {
 }
 
 
-XS(_wrap_iGeneralMeshCommonState_AddRenderBuffer) {
+XS(_wrap_iGeneralMeshCommonState_AddRenderBuffer__SWIG_0) {
   {
     iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -243932,7 +243932,7 @@ XS(_wrap_iGeneralMeshCommonState_AddRenderBuffer) {
 }
 
 
-XS(_wrap_iGeneralMeshCommonState_RemoveRenderBuffer) {
+XS(_wrap_iGeneralMeshCommonState_RemoveRenderBuffer__SWIG_0) {
   {
     iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -244128,7 +244128,198 @@ XS(_wrap_iGeneralMeshCommonState_GetRenderBuffer__SWIG_1) {
 }
 
 
-XS(_wrap_iGeneralMeshCommonState_GetRenderBuffer) {
+XS(_wrap_iGeneralMeshCommonState_AddRenderBuffer__SWIG_1) {
+  {
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    csRenderBufferName arg2 ;
+    iRenderBuffer *arg3 = (iRenderBuffer *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iGeneralMeshCommonState_AddRenderBuffer(self,name,buffer);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralMeshCommonState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshCommonState_AddRenderBuffer" "', argument " "1"" of type '" "iGeneralMeshCommonState *""'"); 
+    }
+    arg1 = reinterpret_cast< iGeneralMeshCommonState * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csRenderBufferName,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGeneralMeshCommonState_AddRenderBuffer" "', argument " "2"" of type '" "csRenderBufferName""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGeneralMeshCommonState_AddRenderBuffer" "', argument " "2"" of type '" "csRenderBufferName""'");
+      } else {
+        arg2 = *(reinterpret_cast< csRenderBufferName * >(argp2));
+      }
+    }
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iRenderBuffer, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGeneralMeshCommonState_AddRenderBuffer" "', argument " "3"" of type '" "iRenderBuffer *""'"); 
+    }
+    arg3 = reinterpret_cast< iRenderBuffer * >(argp3);
+    result = (bool)(arg1)->AddRenderBuffer(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_AddRenderBuffer) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGeneralMeshCommonState, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csRenderBufferName, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iRenderBuffer, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGeneralMeshCommonState, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iRenderBuffer, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshCommonState_AddRenderBuffer__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshCommonState_AddRenderBuffer__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iGeneralMeshCommonState_AddRenderBuffer'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_RemoveRenderBuffer__SWIG_1) {
+  {
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    csRenderBufferName arg2 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iGeneralMeshCommonState_RemoveRenderBuffer(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralMeshCommonState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshCommonState_RemoveRenderBuffer" "', argument " "1"" of type '" "iGeneralMeshCommonState *""'"); 
+    }
+    arg1 = reinterpret_cast< iGeneralMeshCommonState * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csRenderBufferName,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGeneralMeshCommonState_RemoveRenderBuffer" "', argument " "2"" of type '" "csRenderBufferName""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGeneralMeshCommonState_RemoveRenderBuffer" "', argument " "2"" of type '" "csRenderBufferName""'");
+      } else {
+        arg2 = *(reinterpret_cast< csRenderBufferName * >(argp2));
+      }
+    }
+    result = (bool)(arg1)->RemoveRenderBuffer(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_RemoveRenderBuffer) {
   dXSARGS;
   
   {
@@ -244149,10 +244340,9 @@ XS(_wrap_iGeneralMeshCommonState_GetRenderBuffer) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csRenderBufferName, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
       _ranki += _v*_pi;
@@ -244197,8 +244387,162 @@ XS(_wrap_iGeneralMeshCommonState_GetRenderBuffer) {
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshCommonState_GetRenderBuffer__SWIG_0); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshCommonState_RemoveRenderBuffer__SWIG_1); return;
     case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshCommonState_RemoveRenderBuffer__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iGeneralMeshCommonState_RemoveRenderBuffer'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_GetRenderBuffer__SWIG_2) {
+  {
+    iGeneralMeshCommonState *arg1 = (iGeneralMeshCommonState *) 0 ;
+    csRenderBufferName arg2 ;
+    iRenderBuffer *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iGeneralMeshCommonState_GetRenderBuffer(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGeneralMeshCommonState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGeneralMeshCommonState_GetRenderBuffer" "', argument " "1"" of type '" "iGeneralMeshCommonState *""'"); 
+    }
+    arg1 = reinterpret_cast< iGeneralMeshCommonState * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csRenderBufferName,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGeneralMeshCommonState_GetRenderBuffer" "', argument " "2"" of type '" "csRenderBufferName""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGeneralMeshCommonState_GetRenderBuffer" "', argument " "2"" of type '" "csRenderBufferName""'");
+      } else {
+        arg2 = *(reinterpret_cast< csRenderBufferName * >(argp2));
+      }
+    }
+    result = (iRenderBuffer *)(arg1)->GetRenderBuffer(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iRenderBuffer, 0 | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGeneralMeshCommonState_GetRenderBuffer) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGeneralMeshCommonState, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csRenderBufferName, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGeneralMeshCommonState, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGeneralMeshCommonState, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshCommonState_GetRenderBuffer__SWIG_2); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshCommonState_GetRenderBuffer__SWIG_0); return;
+    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGeneralMeshCommonState_GetRenderBuffer__SWIG_1); return;
     }
   }
@@ -367774,10 +368118,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralMeshCommonState_IsShadowCasting", _wrap_iGeneralMeshCommonState_IsShadowCasting},
 {"cspacec::iGeneralMeshCommonState_SetShadowReceiving", _wrap_iGeneralMeshCommonState_SetShadowReceiving},
 {"cspacec::iGeneralMeshCommonState_IsShadowReceiving", _wrap_iGeneralMeshCommonState_IsShadowReceiving},
-{"cspacec::iGeneralMeshCommonState_AddRenderBuffer", _wrap_iGeneralMeshCommonState_AddRenderBuffer},
-{"cspacec::iGeneralMeshCommonState_RemoveRenderBuffer", _wrap_iGeneralMeshCommonState_RemoveRenderBuffer},
 {"cspacec::iGeneralMeshCommonState_GetRenderBufferCount", _wrap_iGeneralMeshCommonState_GetRenderBufferCount},
 {"cspacec::iGeneralMeshCommonState_GetRenderBufferName", _wrap_iGeneralMeshCommonState_GetRenderBufferName},
+{"cspacec::iGeneralMeshCommonState_AddRenderBuffer", _wrap_iGeneralMeshCommonState_AddRenderBuffer},
+{"cspacec::iGeneralMeshCommonState_RemoveRenderBuffer", _wrap_iGeneralMeshCommonState_RemoveRenderBuffer},
 {"cspacec::iGeneralMeshCommonState_GetRenderBuffer", _wrap_iGeneralMeshCommonState_GetRenderBuffer},
 {"cspacec::delete_iGeneralMeshCommonState", _wrap_delete_iGeneralMeshCommonState},
 {"cspacec::iGeneralMeshState_SetAnimationControl", _wrap_iGeneralMeshState_SetAnimationControl},
