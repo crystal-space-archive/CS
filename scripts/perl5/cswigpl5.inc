@@ -259760,6 +259760,45 @@ XS(_wrap_iSkeletonFactory2_CreateBone) {
 }
 
 
+XS(_wrap_iSkeletonFactory2_FindBone) {
+  {
+    iSkeletonFactory2 *arg1 = (iSkeletonFactory2 *) 0 ;
+    char *arg2 = (char *) 0 ;
+    BoneID result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSkeletonFactory2_FindBone(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonFactory2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFactory2_FindBone" "', argument " "1"" of type '" "iSkeletonFactory2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonFactory2 * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSkeletonFactory2_FindBone" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (BoneID)((iSkeletonFactory2 const *)arg1)->FindBone((char const *)arg2);
+    ST(argvi) = SWIG_From_unsigned_SS_int  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned int >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSkeletonFactory2_RemoveBone) {
   {
     iSkeletonFactory2 *arg1 = (iSkeletonFactory2 *) 0 ;
@@ -264156,6 +264195,71 @@ XS(_wrap_iSkeletonAnimationNodeFactory2_GetAutomaticReset) {
     }
     arg1 = reinterpret_cast< iSkeletonAnimationNodeFactory2 * >(argp1);
     result = (bool)((iSkeletonAnimationNodeFactory2 const *)arg1)->GetAutomaticReset();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonAnimationNodeFactory2_SetAutomaticStop) {
+  {
+    iSkeletonAnimationNodeFactory2 *arg1 = (iSkeletonAnimationNodeFactory2 *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSkeletonAnimationNodeFactory2_SetAutomaticStop(self,enabed);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimationNodeFactory2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimationNodeFactory2_SetAutomaticStop" "', argument " "1"" of type '" "iSkeletonAnimationNodeFactory2 *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonAnimationNodeFactory2 * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonAnimationNodeFactory2_SetAutomaticStop" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->SetAutomaticStop(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonAnimationNodeFactory2_GetAutomaticStop) {
+  {
+    iSkeletonAnimationNodeFactory2 *arg1 = (iSkeletonAnimationNodeFactory2 *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSkeletonAnimationNodeFactory2_GetAutomaticStop(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimationNodeFactory2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimationNodeFactory2_GetAutomaticStop" "', argument " "1"" of type '" "iSkeletonAnimationNodeFactory2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonAnimationNodeFactory2 * >(argp1);
+    result = (bool)((iSkeletonAnimationNodeFactory2 const *)arg1)->GetAutomaticStop();
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -375753,6 +375857,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonManager2_scfGetVersion", _wrap_iSkeletonManager2_scfGetVersion},
 {"cspacec::delete_iSkeletonManager2", _wrap_delete_iSkeletonManager2},
 {"cspacec::iSkeletonFactory2_CreateBone", _wrap_iSkeletonFactory2_CreateBone},
+{"cspacec::iSkeletonFactory2_FindBone", _wrap_iSkeletonFactory2_FindBone},
 {"cspacec::iSkeletonFactory2_RemoveBone", _wrap_iSkeletonFactory2_RemoveBone},
 {"cspacec::iSkeletonFactory2_GetBoneParent", _wrap_iSkeletonFactory2_GetBoneParent},
 {"cspacec::iSkeletonFactory2_HasBone", _wrap_iSkeletonFactory2_HasBone},
@@ -375858,6 +375963,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonAnimationNodeFactory2_GetPlaybackSpeed", _wrap_iSkeletonAnimationNodeFactory2_GetPlaybackSpeed},
 {"cspacec::iSkeletonAnimationNodeFactory2_SetAutomaticReset", _wrap_iSkeletonAnimationNodeFactory2_SetAutomaticReset},
 {"cspacec::iSkeletonAnimationNodeFactory2_GetAutomaticReset", _wrap_iSkeletonAnimationNodeFactory2_GetAutomaticReset},
+{"cspacec::iSkeletonAnimationNodeFactory2_SetAutomaticStop", _wrap_iSkeletonAnimationNodeFactory2_SetAutomaticStop},
+{"cspacec::iSkeletonAnimationNodeFactory2_GetAutomaticStop", _wrap_iSkeletonAnimationNodeFactory2_GetAutomaticStop},
 {"cspacec::iSkeletonAnimationNodeFactory2_scfGetVersion", _wrap_iSkeletonAnimationNodeFactory2_scfGetVersion},
 {"cspacec::delete_iSkeletonAnimationNodeFactory2", _wrap_delete_iSkeletonAnimationNodeFactory2},
 {"cspacec::iSkeletonAnimationNode2_scfGetVersion", _wrap_iSkeletonAnimationNode2_scfGetVersion},
