@@ -157715,6 +157715,47 @@ XS(_wrap_csShaderVariable_SetValue__SWIG_8) {
 XS(_wrap_csShaderVariable_SetValue__SWIG_9) {
   {
     csShaderVariable *arg1 = (csShaderVariable *) 0 ;
+    csColor4 *arg2 = 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csShaderVariable_SetValue(self,value);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csShaderVariable, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariable_SetValue" "', argument " "1"" of type '" "csShaderVariable *""'"); 
+    }
+    arg1 = reinterpret_cast< csShaderVariable * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csColor4,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csShaderVariable_SetValue" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csShaderVariable_SetValue" "', argument " "2"" of type '" "csColor4 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csColor4 * >(argp2);
+    result = (bool)(arg1)->SetValue((csColor4 const &)*arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csShaderVariable_SetValue__SWIG_10) {
+  {
+    csShaderVariable *arg1 = (csShaderVariable *) 0 ;
     csVector4 *arg2 = 0 ;
     bool result;
     void *argp1 = 0 ;
@@ -157753,7 +157794,7 @@ XS(_wrap_csShaderVariable_SetValue__SWIG_9) {
 }
 
 
-XS(_wrap_csShaderVariable_SetValue__SWIG_10) {
+XS(_wrap_csShaderVariable_SetValue__SWIG_11) {
   {
     csShaderVariable *arg1 = (csShaderVariable *) 0 ;
     csQuaternion *arg2 = 0 ;
@@ -157794,7 +157835,7 @@ XS(_wrap_csShaderVariable_SetValue__SWIG_10) {
 }
 
 
-XS(_wrap_csShaderVariable_SetValue__SWIG_11) {
+XS(_wrap_csShaderVariable_SetValue__SWIG_12) {
   {
     csShaderVariable *arg1 = (csShaderVariable *) 0 ;
     csMatrix3 *arg2 = 0 ;
@@ -157835,7 +157876,7 @@ XS(_wrap_csShaderVariable_SetValue__SWIG_11) {
 }
 
 
-XS(_wrap_csShaderVariable_SetValue__SWIG_12) {
+XS(_wrap_csShaderVariable_SetValue__SWIG_13) {
   {
     csShaderVariable *arg1 = (csShaderVariable *) 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -158078,7 +158119,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csColor, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csColor4, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_7;
@@ -158108,7 +158149,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector4, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csColor, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_8;
@@ -158138,7 +158179,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector4, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_9;
@@ -158168,7 +158209,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csQuaternion, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_10;
@@ -158198,7 +158239,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csMatrix3, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_11;
@@ -158227,10 +158268,9 @@ XS(_wrap_csShaderVariable_SetValue) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_12;
       _ranki += _v*_pi;
@@ -158259,7 +158299,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -158273,6 +158313,37 @@ XS(_wrap_csShaderVariable_SetValue) {
       }
     }
   check_13:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csShaderVariable, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_14;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_14;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 14;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_14:
     
   dispatch:
     switch(_index) {
@@ -158289,9 +158360,9 @@ XS(_wrap_csShaderVariable_SetValue) {
     case 6:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_7); return;
     case 7:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_8); return;
-    case 8:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_9); return;
+    case 8:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_8); return;
     case 9:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_10); return;
     case 10:
@@ -158299,8 +158370,10 @@ XS(_wrap_csShaderVariable_SetValue) {
     case 11:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_12); return;
     case 12:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_0); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_13); return;
     case 13:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_0); return;
+    case 14:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_1); return;
     }
   }
@@ -207541,7 +207614,7 @@ XS(_wrap_csPlane3_FindPoint) {
 }
 
 
-XS(_wrap_csPlane3_ProjectOnto) {
+XS(_wrap_csPlane3_ProjectOnto__SWIG_0) {
   {
     csPlane3 *arg1 = (csPlane3 *) 0 ;
     csVector3 *arg2 = 0 ;
@@ -207579,6 +207652,127 @@ XS(_wrap_csPlane3_ProjectOnto) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_csPlane3_ProjectOnto__SWIG_1) {
+  {
+    csPlane3 *arg1 = (csPlane3 *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csPlane3_ProjectOnto(self,p);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csPlane3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPlane3_ProjectOnto" "', argument " "1"" of type '" "csPlane3 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csPlane3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPlane3_ProjectOnto" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPlane3_ProjectOnto" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    result = ((csPlane3 const *)arg1)->ProjectOnto((csVector3 const &)*arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csPlane3_ProjectOnto) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csPlane3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csPlane3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csPlane3_ProjectOnto__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csPlane3_ProjectOnto__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csPlane3_ProjectOnto'");
+  XSRETURN(0);
 }
 
 
@@ -304918,7 +305112,7 @@ XS(_wrap_csFog_density_get) {
 XS(_wrap_csFog_color_set) {
   {
     csFog *arg1 = (csFog *) 0 ;
-    csColor *arg2 = (csColor *) 0 ;
+    csColor4 *arg2 = (csColor4 *) 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
@@ -304934,11 +305128,11 @@ XS(_wrap_csFog_color_set) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csFog_color_set" "', argument " "1"" of type '" "csFog *""'"); 
     }
     arg1 = reinterpret_cast< csFog * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csColor, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csColor4, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csFog_color_set" "', argument " "2"" of type '" "csColor *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csFog_color_set" "', argument " "2"" of type '" "csColor4 *""'"); 
     }
-    arg2 = reinterpret_cast< csColor * >(argp2);
+    arg2 = reinterpret_cast< csColor4 * >(argp2);
     if (arg1) (arg1)->color = *arg2;
     
     
@@ -304956,7 +305150,7 @@ XS(_wrap_csFog_color_set) {
 XS(_wrap_csFog_color_get) {
   {
     csFog *arg1 = (csFog *) 0 ;
-    csColor *result = 0 ;
+    csColor4 *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
@@ -304970,8 +305164,8 @@ XS(_wrap_csFog_color_get) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csFog_color_get" "', argument " "1"" of type '" "csFog *""'"); 
     }
     arg1 = reinterpret_cast< csFog * >(argp1);
-    result = (csColor *)& ((arg1)->color);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColor, 0 | SWIG_SHADOW); argvi++ ;
+    result = (csColor4 *)& ((arg1)->color);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColor4, 0 | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -305170,6 +305364,72 @@ XS(_wrap_csFog_mode_get) {
     arg1 = reinterpret_cast< csFog * >(argp1);
     result = (csFogMode) ((arg1)->mode);
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csFog_limit_set) {
+  {
+    csFog *arg1 = (csFog *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csFog_limit_set(self,limit);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csFog, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csFog_limit_set" "', argument " "1"" of type '" "csFog *""'"); 
+    }
+    arg1 = reinterpret_cast< csFog * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csFog_limit_set" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    if (arg1) (arg1)->limit = arg2;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csFog_limit_get) {
+  {
+    csFog *arg1 = (csFog *) 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csFog_limit_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csFog, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csFog_limit_get" "', argument " "1"" of type '" "csFog *""'"); 
+    }
+    arg1 = reinterpret_cast< csFog * >(argp1);
+    result = (float) ((arg1)->limit);
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -376876,6 +377136,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csFog_end_get", _wrap_csFog_end_get},
 {"cspacec::csFog_mode_set", _wrap_csFog_mode_set},
 {"cspacec::csFog_mode_get", _wrap_csFog_mode_get},
+{"cspacec::csFog_limit_set", _wrap_csFog_limit_set},
+{"cspacec::csFog_limit_get", _wrap_csFog_limit_get},
 {"cspacec::new_csFog", _wrap_new_csFog},
 {"cspacec::delete_csFog", _wrap_delete_csFog},
 {"cspacec::iSectorCallback_Traverse", _wrap_iSectorCallback_Traverse},
@@ -381513,6 +381775,11 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_CRYSTALSPACE", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_CRYSTALSPACE)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_EXP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_EXP)));
     SvREADONLY_on(sv);
@@ -381520,11 +381787,6 @@ XS(SWIG_init) {
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_EXP2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_EXP2)));
-    SvREADONLY_on(sv);
-  } while(0) /*@SWIG@*/;
-  /*@SWIG:%set_constant@*/ do {
-    SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_CRYSTALSPACE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_CRYSTALSPACE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csFog, (void*) "cspace::csFog");
