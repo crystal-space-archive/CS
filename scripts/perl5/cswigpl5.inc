@@ -98442,6 +98442,71 @@ XS(_wrap_iView_SetCamera) {
 }
 
 
+XS(_wrap_iView_GetPerspectiveCamera) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    iPerspectiveCamera *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iView_GetPerspectiveCamera(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_GetPerspectiveCamera" "', argument " "1"" of type '" "iView *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    result = (iPerspectiveCamera *)(arg1)->GetPerspectiveCamera();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iPerspectiveCamera, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iView_SetPerspectiveCamera) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    iPerspectiveCamera *arg2 = (iPerspectiveCamera *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iView_SetPerspectiveCamera(self,c);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_SetPerspectiveCamera" "', argument " "1"" of type '" "iView *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iPerspectiveCamera, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iView_SetPerspectiveCamera" "', argument " "2"" of type '" "iPerspectiveCamera *""'"); 
+    }
+    arg2 = reinterpret_cast< iPerspectiveCamera * >(argp2);
+    (arg1)->SetPerspectiveCamera(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iView_GetContext) {
   {
     iView *arg1 = (iView *) 0 ;
@@ -330648,6 +330713,71 @@ XS(_wrap_csView_SetCamera) {
 }
 
 
+XS(_wrap_csView_GetPerspectiveCamera) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    iPerspectiveCamera *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csView_GetPerspectiveCamera(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_GetPerspectiveCamera" "', argument " "1"" of type '" "csView *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    result = (iPerspectiveCamera *)(arg1)->GetPerspectiveCamera();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iPerspectiveCamera, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csView_SetPerspectiveCamera) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    iPerspectiveCamera *arg2 = (iPerspectiveCamera *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csView_SetPerspectiveCamera(self,c);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_SetPerspectiveCamera" "', argument " "1"" of type '" "csView *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iPerspectiveCamera, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csView_SetPerspectiveCamera" "', argument " "2"" of type '" "iPerspectiveCamera *""'"); 
+    }
+    arg2 = reinterpret_cast< iPerspectiveCamera * >(argp2);
+    (arg1)->SetPerspectiveCamera(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csView_GetContext) {
   {
     csView *arg1 = (csView *) 0 ;
@@ -353123,6 +353253,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iView_SetEngine", _wrap_iView_SetEngine},
 {"cspacec::iView_GetCamera", _wrap_iView_GetCamera},
 {"cspacec::iView_SetCamera", _wrap_iView_SetCamera},
+{"cspacec::iView_GetPerspectiveCamera", _wrap_iView_GetPerspectiveCamera},
+{"cspacec::iView_SetPerspectiveCamera", _wrap_iView_SetPerspectiveCamera},
 {"cspacec::iView_GetContext", _wrap_iView_GetContext},
 {"cspacec::iView_SetContext", _wrap_iView_SetContext},
 {"cspacec::iView_SetRectangle", _wrap_iView_SetRectangle},
@@ -357371,6 +357503,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csView_SetEngine", _wrap_csView_SetEngine},
 {"cspacec::csView_GetCamera", _wrap_csView_GetCamera},
 {"cspacec::csView_SetCamera", _wrap_csView_SetCamera},
+{"cspacec::csView_GetPerspectiveCamera", _wrap_csView_GetPerspectiveCamera},
+{"cspacec::csView_SetPerspectiveCamera", _wrap_csView_SetPerspectiveCamera},
 {"cspacec::csView_GetContext", _wrap_csView_GetContext},
 {"cspacec::csView_SetContext", _wrap_csView_SetContext},
 {"cspacec::csView_SetRectangle", _wrap_csView_SetRectangle},
