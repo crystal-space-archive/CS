@@ -251438,6 +251438,130 @@ XS(_wrap_iSkeletonFSMNodeFactory2_ClearStates) {
 }
 
 
+XS(_wrap_iSkeletonFSMNodeFactory2_SetStateTransition) {
+  {
+    iSkeletonFSMNodeFactory2 *arg1 = (iSkeletonFSMNodeFactory2 *) 0 ;
+    CS::Animation::StateID arg2 ;
+    CS::Animation::StateID arg3 ;
+    iSkeletonAnimNodeFactory2 *arg4 = (iSkeletonAnimNodeFactory2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned int val3 ;
+    int ecode3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iSkeletonFSMNodeFactory2_SetStateTransition(self,fromState,toState,fact);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonFSMNodeFactory2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFSMNodeFactory2_SetStateTransition" "', argument " "1"" of type '" "iSkeletonFSMNodeFactory2 *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonFSMNodeFactory2 * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonFSMNodeFactory2_SetStateTransition" "', argument " "2"" of type '" "CS::Animation::StateID""'");
+    } 
+    arg2 = static_cast< CS::Animation::StateID >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iSkeletonFSMNodeFactory2_SetStateTransition" "', argument " "3"" of type '" "CS::Animation::StateID""'");
+    } 
+    arg3 = static_cast< CS::Animation::StateID >(val3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4,SWIGTYPE_p_iSkeletonAnimNodeFactory2, 0 |  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iSkeletonFSMNodeFactory2_SetStateTransition" "', argument " "4"" of type '" "iSkeletonAnimNodeFactory2 *""'"); 
+    }
+    arg4 = reinterpret_cast< iSkeletonAnimNodeFactory2 * >(argp4);
+    (arg1)->SetStateTransition(arg2,arg3,arg4);
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonFSMNodeFactory2_SetTransitionCrossfade) {
+  {
+    iSkeletonFSMNodeFactory2 *arg1 = (iSkeletonFSMNodeFactory2 *) 0 ;
+    CS::Animation::StateID arg2 ;
+    CS::Animation::StateID arg3 ;
+    float arg4 ;
+    float arg5 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned int val3 ;
+    int ecode3 = 0 ;
+    float val4 ;
+    int ecode4 = 0 ;
+    float val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iSkeletonFSMNodeFactory2_SetTransitionCrossfade(self,fromState,toState,time1,time2);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonFSMNodeFactory2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonFSMNodeFactory2_SetTransitionCrossfade" "', argument " "1"" of type '" "iSkeletonFSMNodeFactory2 *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonFSMNodeFactory2 * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonFSMNodeFactory2_SetTransitionCrossfade" "', argument " "2"" of type '" "CS::Animation::StateID""'");
+    } 
+    arg2 = static_cast< CS::Animation::StateID >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iSkeletonFSMNodeFactory2_SetTransitionCrossfade" "', argument " "3"" of type '" "CS::Animation::StateID""'");
+    } 
+    arg3 = static_cast< CS::Animation::StateID >(val3);
+    ecode4 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iSkeletonFSMNodeFactory2_SetTransitionCrossfade" "', argument " "4"" of type '" "float""'");
+    } 
+    arg4 = static_cast< float >(val4);
+    ecode5 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iSkeletonFSMNodeFactory2_SetTransitionCrossfade" "', argument " "5"" of type '" "float""'");
+    } 
+    arg5 = static_cast< float >(val5);
+    (arg1)->SetTransitionCrossfade(arg2,arg3,arg4,arg5);
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSkeletonFSMNodeFactory2_scfGetVersion) {
   {
     int result;
@@ -356004,6 +356128,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonFSMNodeFactory2_GetStartState", _wrap_iSkeletonFSMNodeFactory2_GetStartState},
 {"cspacec::iSkeletonFSMNodeFactory2_GetStateCount", _wrap_iSkeletonFSMNodeFactory2_GetStateCount},
 {"cspacec::iSkeletonFSMNodeFactory2_ClearStates", _wrap_iSkeletonFSMNodeFactory2_ClearStates},
+{"cspacec::iSkeletonFSMNodeFactory2_SetStateTransition", _wrap_iSkeletonFSMNodeFactory2_SetStateTransition},
+{"cspacec::iSkeletonFSMNodeFactory2_SetTransitionCrossfade", _wrap_iSkeletonFSMNodeFactory2_SetTransitionCrossfade},
 {"cspacec::iSkeletonFSMNodeFactory2_scfGetVersion", _wrap_iSkeletonFSMNodeFactory2_scfGetVersion},
 {"cspacec::delete_iSkeletonFSMNodeFactory2", _wrap_delete_iSkeletonFSMNodeFactory2},
 {"cspacec::iSkeletonFSMNode2_SwitchToState", _wrap_iSkeletonFSMNode2_SwitchToState},
