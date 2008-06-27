@@ -141783,6 +141783,34 @@ XS(_wrap_csShaderVariable_GetName) {
 }
 
 
+XS(_wrap_csShaderVariable_GetAccessor) {
+  {
+    csShaderVariable *arg1 = (csShaderVariable *) 0 ;
+    iShaderVariableAccessor *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csShaderVariable_GetAccessor(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csShaderVariable, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariable_GetAccessor" "', argument " "1"" of type '" "csShaderVariable const *""'"); 
+    }
+    arg1 = reinterpret_cast< csShaderVariable * >(argp1);
+    result = (iShaderVariableAccessor *)((csShaderVariable const *)arg1)->GetAccessor();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShaderVariableAccessor, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csShaderVariable_GetAccessorData) {
   {
     csShaderVariable *arg1 = (csShaderVariable *) 0 ;
@@ -354181,6 +354209,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csShaderVariable_SetAccessor", _wrap_csShaderVariable_SetAccessor},
 {"cspacec::csShaderVariable_SetName", _wrap_csShaderVariable_SetName},
 {"cspacec::csShaderVariable_GetName", _wrap_csShaderVariable_GetName},
+{"cspacec::csShaderVariable_GetAccessor", _wrap_csShaderVariable_GetAccessor},
 {"cspacec::csShaderVariable_GetAccessorData", _wrap_csShaderVariable_GetAccessorData},
 {"cspacec::csShaderVariable_GetValue", _wrap_csShaderVariable_GetValue},
 {"cspacec::csShaderVariable_SetValue", _wrap_csShaderVariable_SetValue},
