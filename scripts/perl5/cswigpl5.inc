@@ -169178,6 +169178,54 @@ XS(_wrap_iShaderCompiler_GetPriorities) {
 }
 
 
+XS(_wrap_iShaderCompiler_PrecacheShader) {
+  {
+    iShaderCompiler *arg1 = (iShaderCompiler *) 0 ;
+    iDocumentNode *arg2 = (iDocumentNode *) 0 ;
+    iHierarchicalCache *arg3 = (iHierarchicalCache *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iShaderCompiler_PrecacheShader(self,node,cacheTo);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderCompiler, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderCompiler_PrecacheShader" "', argument " "1"" of type '" "iShaderCompiler *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderCompiler * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderCompiler_PrecacheShader" "', argument " "2"" of type '" "iDocumentNode *""'"); 
+    }
+    arg2 = reinterpret_cast< iDocumentNode * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iHierarchicalCache, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShaderCompiler_PrecacheShader" "', argument " "3"" of type '" "iHierarchicalCache *""'"); 
+    }
+    arg3 = reinterpret_cast< iHierarchicalCache * >(argp3);
+    result = (bool)(arg1)->PrecacheShader(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iShaderCompiler) {
   {
     iShaderCompiler *arg1 = (iShaderCompiler *) 0 ;
@@ -355064,6 +355112,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iShaderCompiler_ValidateTemplate", _wrap_iShaderCompiler_ValidateTemplate},
 {"cspacec::iShaderCompiler_IsTemplateToCompiler", _wrap_iShaderCompiler_IsTemplateToCompiler},
 {"cspacec::iShaderCompiler_GetPriorities", _wrap_iShaderCompiler_GetPriorities},
+{"cspacec::iShaderCompiler_PrecacheShader", _wrap_iShaderCompiler_PrecacheShader},
 {"cspacec::delete_iShaderCompiler", _wrap_delete_iShaderCompiler},
 {"cspacec::new_csRefShaderStringIDHash", _wrap_new_csRefShaderStringIDHash},
 {"cspacec::csRefShaderStringIDHash_Put", _wrap_csRefShaderStringIDHash_Put},
