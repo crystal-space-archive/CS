@@ -14914,48 +14914,6 @@ XS(_wrap_iDebugHelper_GetSupportedTests) {
 }
 
 
-XS(_wrap_iDebugHelper_UnitTest) {
-  {
-    iDebugHelper *arg1 = (iDebugHelper *) 0 ;
-    SwigValueWrapper<csPtr<iString > > result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iDebugHelper_UnitTest(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDebugHelper, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDebugHelper_UnitTest" "', argument " "1"" of type '" "iDebugHelper *""'"); 
-    }
-    arg1 = reinterpret_cast< iDebugHelper * >(argp1);
-    result = (arg1)->UnitTest();
-    {
-      csRef<iString> rf ((csPtr<iString>&)result); /* explicit cast */
-      ST(argvi) = sv_newmortal ();
-      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
-      if (rf.IsValid ())
-      {
-        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
-        // reference to the object and should therefore DecRef it when its finished
-        SWIG_MakePtr (ST(argvi), (iString*) rf, SWIGTYPE_p_iString, SWIG_SHADOW | SWIG_OWNER);
-        rf->IncRef ();
-      }
-      else SvSetSV (ST(argvi), & PL_sv_undef);
-      /*@SWIG@*/
-      argvi++;
-    }
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iDebugHelper_StateTest) {
   {
     iDebugHelper *arg1 = (iDebugHelper *) 0 ;
@@ -352616,7 +352574,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::scfRegisterStaticClasses", _wrap_scfRegisterStaticClasses},
 {"cspacec::scfRegisterStaticFactoryFunc", _wrap_scfRegisterStaticFactoryFunc},
 {"cspacec::iDebugHelper_GetSupportedTests", _wrap_iDebugHelper_GetSupportedTests},
-{"cspacec::iDebugHelper_UnitTest", _wrap_iDebugHelper_UnitTest},
 {"cspacec::iDebugHelper_StateTest", _wrap_iDebugHelper_StateTest},
 {"cspacec::iDebugHelper_Benchmark", _wrap_iDebugHelper_Benchmark},
 {"cspacec::iDebugHelper_Dump", _wrap_iDebugHelper_Dump},
