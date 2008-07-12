@@ -14914,48 +14914,6 @@ XS(_wrap_iDebugHelper_GetSupportedTests) {
 }
 
 
-XS(_wrap_iDebugHelper_UnitTest) {
-  {
-    iDebugHelper *arg1 = (iDebugHelper *) 0 ;
-    SwigValueWrapper<csPtr<iString > > result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iDebugHelper_UnitTest(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDebugHelper, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDebugHelper_UnitTest" "', argument " "1"" of type '" "iDebugHelper *""'"); 
-    }
-    arg1 = reinterpret_cast< iDebugHelper * >(argp1);
-    result = (arg1)->UnitTest();
-    {
-      csRef<iString> rf ((csPtr<iString>&)result); /* explicit cast */
-      ST(argvi) = sv_newmortal ();
-      /*@SWIG:TYPEMAP_OUT_csRef_BODY@*/
-      if (rf.IsValid ())
-      {
-        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
-        // reference to the object and should therefore DecRef it when its finished
-        SWIG_MakePtr (ST(argvi), (iString*) rf, SWIGTYPE_p_iString, SWIG_SHADOW | SWIG_OWNER);
-        rf->IncRef ();
-      }
-      else SvSetSV (ST(argvi), & PL_sv_undef);
-      /*@SWIG@*/
-      argvi++;
-    }
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iDebugHelper_StateTest) {
   {
     iDebugHelper *arg1 = (iDebugHelper *) 0 ;
@@ -274266,6 +274224,229 @@ XS(_wrap_iTerrainCellCollisionProperties_Clone) {
 }
 
 
+XS(_wrap_iTerrainCellCollisionProperties_GetParameterCount) {
+  {
+    iTerrainCellCollisionProperties *arg1 = (iTerrainCellCollisionProperties *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainCellCollisionProperties_GetParameterCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellCollisionProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellCollisionProperties_GetParameterCount" "', argument " "1"" of type '" "iTerrainCellCollisionProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellCollisionProperties * >(argp1);
+    result = (arg1)->GetParameterCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellCollisionProperties_GetParameterName) {
+  {
+    iTerrainCellCollisionProperties *arg1 = (iTerrainCellCollisionProperties *) 0 ;
+    size_t arg2 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCellCollisionProperties_GetParameterName(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellCollisionProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellCollisionProperties_GetParameterName" "', argument " "1"" of type '" "iTerrainCellCollisionProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellCollisionProperties * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainCellCollisionProperties_GetParameterName" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (char *)(arg1)->GetParameterName(arg2);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellCollisionProperties_GetParameterValue__SWIG_0) {
+  {
+    iTerrainCellCollisionProperties *arg1 = (iTerrainCellCollisionProperties *) 0 ;
+    size_t arg2 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCellCollisionProperties_GetParameterValue(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellCollisionProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellCollisionProperties_GetParameterValue" "', argument " "1"" of type '" "iTerrainCellCollisionProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellCollisionProperties * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainCellCollisionProperties_GetParameterValue" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (char *)(arg1)->GetParameterValue(arg2);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellCollisionProperties_GetParameterValue__SWIG_1) {
+  {
+    iTerrainCellCollisionProperties *arg1 = (iTerrainCellCollisionProperties *) 0 ;
+    char *arg2 = (char *) 0 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCellCollisionProperties_GetParameterValue(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellCollisionProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellCollisionProperties_GetParameterValue" "', argument " "1"" of type '" "iTerrainCellCollisionProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellCollisionProperties * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainCellCollisionProperties_GetParameterValue" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (char *)(arg1)->GetParameterValue((char const *)arg2);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellCollisionProperties_GetParameterValue) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainCellCollisionProperties, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainCellCollisionProperties, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainCellCollisionProperties_GetParameterValue__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainCellCollisionProperties_GetParameterValue__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iTerrainCellCollisionProperties_GetParameterValue'");
+  XSRETURN(0);
+}
+
+
 XS(_wrap_iTerrainCellCollisionProperties_scfGetVersion) {
   {
     int result;
@@ -274465,6 +274646,229 @@ XS(_wrap_iTerrainCellRenderProperties_Clone) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iTerrainCellRenderProperties_GetParameterCount) {
+  {
+    iTerrainCellRenderProperties *arg1 = (iTerrainCellRenderProperties *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainCellRenderProperties_GetParameterCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellRenderProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellRenderProperties_GetParameterCount" "', argument " "1"" of type '" "iTerrainCellRenderProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellRenderProperties * >(argp1);
+    result = (arg1)->GetParameterCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellRenderProperties_GetParameterName) {
+  {
+    iTerrainCellRenderProperties *arg1 = (iTerrainCellRenderProperties *) 0 ;
+    size_t arg2 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCellRenderProperties_GetParameterName(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellRenderProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellRenderProperties_GetParameterName" "', argument " "1"" of type '" "iTerrainCellRenderProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellRenderProperties * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainCellRenderProperties_GetParameterName" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (char *)(arg1)->GetParameterName(arg2);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellRenderProperties_GetParameterValue__SWIG_0) {
+  {
+    iTerrainCellRenderProperties *arg1 = (iTerrainCellRenderProperties *) 0 ;
+    size_t arg2 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCellRenderProperties_GetParameterValue(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellRenderProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellRenderProperties_GetParameterValue" "', argument " "1"" of type '" "iTerrainCellRenderProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellRenderProperties * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainCellRenderProperties_GetParameterValue" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (char *)(arg1)->GetParameterValue(arg2);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellRenderProperties_GetParameterValue__SWIG_1) {
+  {
+    iTerrainCellRenderProperties *arg1 = (iTerrainCellRenderProperties *) 0 ;
+    char *arg2 = (char *) 0 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCellRenderProperties_GetParameterValue(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellRenderProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellRenderProperties_GetParameterValue" "', argument " "1"" of type '" "iTerrainCellRenderProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellRenderProperties * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainCellRenderProperties_GetParameterValue" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (char *)(arg1)->GetParameterValue((char const *)arg2);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellRenderProperties_GetParameterValue) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainCellRenderProperties, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainCellRenderProperties, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainCellRenderProperties_GetParameterValue__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainCellRenderProperties_GetParameterValue__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iTerrainCellRenderProperties_GetParameterValue'");
+  XSRETURN(0);
 }
 
 
@@ -274775,6 +275179,229 @@ XS(_wrap_iTerrainCellFeederProperties_Clone) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iTerrainCellFeederProperties_GetParameterCount) {
+  {
+    iTerrainCellFeederProperties *arg1 = (iTerrainCellFeederProperties *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainCellFeederProperties_GetParameterCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellFeederProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellFeederProperties_GetParameterCount" "', argument " "1"" of type '" "iTerrainCellFeederProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellFeederProperties * >(argp1);
+    result = (arg1)->GetParameterCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellFeederProperties_GetParameterName) {
+  {
+    iTerrainCellFeederProperties *arg1 = (iTerrainCellFeederProperties *) 0 ;
+    size_t arg2 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCellFeederProperties_GetParameterName(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellFeederProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellFeederProperties_GetParameterName" "', argument " "1"" of type '" "iTerrainCellFeederProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellFeederProperties * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainCellFeederProperties_GetParameterName" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (char *)(arg1)->GetParameterName(arg2);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellFeederProperties_GetParameterValue__SWIG_0) {
+  {
+    iTerrainCellFeederProperties *arg1 = (iTerrainCellFeederProperties *) 0 ;
+    size_t arg2 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCellFeederProperties_GetParameterValue(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellFeederProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellFeederProperties_GetParameterValue" "', argument " "1"" of type '" "iTerrainCellFeederProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellFeederProperties * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainCellFeederProperties_GetParameterValue" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (char *)(arg1)->GetParameterValue(arg2);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellFeederProperties_GetParameterValue__SWIG_1) {
+  {
+    iTerrainCellFeederProperties *arg1 = (iTerrainCellFeederProperties *) 0 ;
+    char *arg2 = (char *) 0 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCellFeederProperties_GetParameterValue(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCellFeederProperties, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCellFeederProperties_GetParameterValue" "', argument " "1"" of type '" "iTerrainCellFeederProperties *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCellFeederProperties * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainCellFeederProperties_GetParameterValue" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (char *)(arg1)->GetParameterValue((char const *)arg2);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellFeederProperties_GetParameterValue) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainCellFeederProperties, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainCellFeederProperties, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainCellFeederProperties_GetParameterValue__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainCellFeederProperties_GetParameterValue__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iTerrainCellFeederProperties_GetParameterValue'");
+  XSRETURN(0);
 }
 
 
@@ -280739,6 +281366,44 @@ XS(_wrap_iTerrainCell_SetFeederData) {
 }
 
 
+XS(_wrap_iTerrainCell_SetName) {
+  {
+    iTerrainCell *arg1 = (iTerrainCell *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCell_SetName(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCell_SetName" "', argument " "1"" of type '" "iTerrainCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCell * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainCell_SetName" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    (arg1)->SetName((char const *)arg2);
+    
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iTerrainCell_scfGetVersion) {
   {
     int result;
@@ -280894,6 +281559,567 @@ XS(_wrap_iTerrainFactoryCell_SetBaseMaterial) {
     }
     arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
     (arg1)->SetBaseMaterial(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetName) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetName(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetName" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    result = (char *)(arg1)->GetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_SetName) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetName(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetName" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainFactoryCell_SetName" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    (arg1)->SetName((char const *)arg2);
+    
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetGridWidth) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    int result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetGridWidth(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetGridWidth" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    result = (int)((iTerrainFactoryCell const *)arg1)->GetGridWidth();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetGridHeight) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    int result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetGridHeight(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetGridHeight" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    result = (int)((iTerrainFactoryCell const *)arg1)->GetGridHeight();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetPosition) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    csVector2 *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetPosition(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetPosition" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    {
+      csVector2 const &_result_ref = ((iTerrainFactoryCell const *)arg1)->GetPosition();
+      result = (csVector2 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector2, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetSize) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    csVector3 *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetSize(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetSize" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    {
+      csVector3 const &_result_ref = ((iTerrainFactoryCell const *)arg1)->GetSize();
+      result = (csVector3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetMaterialMapWidth) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    int result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetMaterialMapWidth(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetMaterialMapWidth" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    result = (int)((iTerrainFactoryCell const *)arg1)->GetMaterialMapWidth();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetMaterialMapHeight) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    int result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetMaterialMapHeight(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetMaterialMapHeight" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    result = (int)((iTerrainFactoryCell const *)arg1)->GetMaterialMapHeight();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetBaseMaterial) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    iMaterialWrapper *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetBaseMaterial(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetBaseMaterial" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    result = (iMaterialWrapper *)((iTerrainFactoryCell const *)arg1)->GetBaseMaterial();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetMaterialPersistent) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetMaterialPersistent(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetMaterialPersistent" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    result = (bool)((iTerrainFactoryCell const *)arg1)->GetMaterialPersistent();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_SetGridWidth) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    int arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetGridWidth(self,w);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetGridWidth" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainFactoryCell_SetGridWidth" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    (arg1)->SetGridWidth(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_SetGridHeight) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    int arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetGridHeight(self,h);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetGridHeight" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainFactoryCell_SetGridHeight" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    (arg1)->SetGridHeight(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_SetPosition) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    csVector2 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetPosition(self,pos);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetPosition" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector2,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainFactoryCell_SetPosition" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTerrainFactoryCell_SetPosition" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector2 * >(argp2);
+    (arg1)->SetPosition((csVector2 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_SetSize) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetSize(self,size);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetSize" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainFactoryCell_SetSize" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTerrainFactoryCell_SetSize" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetSize((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_SetMaterialMapWidth) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    int arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetMaterialMapWidth(self,w);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetMaterialMapWidth" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainFactoryCell_SetMaterialMapWidth" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    (arg1)->SetMaterialMapWidth(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_SetMaterialMapHeight) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    int arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetMaterialMapHeight(self,h);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetMaterialMapHeight" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainFactoryCell_SetMaterialMapHeight" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    (arg1)->SetMaterialMapHeight(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_SetMaterialPersistent) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetMaterialPersistent(self,flag);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetMaterialPersistent" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainFactoryCell_SetMaterialPersistent" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->SetMaterialPersistent(arg2);
     
     
     
@@ -281063,7 +282289,7 @@ XS(_wrap_iTerrainFactory_SetFeeder) {
 }
 
 
-XS(_wrap_iTerrainFactory_AddCell) {
+XS(_wrap_iTerrainFactory_AddCell__SWIG_0) {
   {
     iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -281286,6 +282512,497 @@ XS(_wrap_iTerrainFactory_SetAutoPreLoad) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iTerrainFactory_GetRenderer) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    iTerrainRenderer *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactory_GetRenderer(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_GetRenderer" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    result = (iTerrainRenderer *)(arg1)->GetRenderer();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTerrainRenderer, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_GetCollider) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    iTerrainCollider *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactory_GetCollider(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_GetCollider" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    result = (iTerrainCollider *)(arg1)->GetCollider();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTerrainCollider, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_GetFeeder) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    iTerrainDataFeeder *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactory_GetFeeder(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_GetFeeder" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    result = (iTerrainDataFeeder *)(arg1)->GetFeeder();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTerrainDataFeeder, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_GetMaxLoadedCells) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactory_GetMaxLoadedCells(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_GetMaxLoadedCells" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    result = (arg1)->GetMaxLoadedCells();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_GetCellCount) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactory_GetCellCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_GetCellCount" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    result = (arg1)->GetCellCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_GetCell__SWIG_0) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    size_t arg2 ;
+    iTerrainFactoryCell *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactory_GetCell(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_GetCell" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTerrainFactory_GetCell" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (iTerrainFactoryCell *)(arg1)->GetCell(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTerrainFactoryCell, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_GetDefaultCell) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    iTerrainFactoryCell *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactory_GetDefaultCell(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_GetDefaultCell" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    result = (iTerrainFactoryCell *)(arg1)->GetDefaultCell();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTerrainFactoryCell, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_AddCell__SWIG_1) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    iTerrainFactoryCell *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactory_AddCell(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_AddCell" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    result = (iTerrainFactoryCell *)(arg1)->AddCell();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTerrainFactoryCell, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_AddCell) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainFactory, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 9) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainFactory, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(7), &vptr, SWIGTYPE_p_csVector2, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainFactory_AddCell__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainFactory_AddCell__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iTerrainFactory_AddCell'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iTerrainFactory_GetCell__SWIG_1) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iTerrainFactoryCell *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactory_GetCell(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_GetCell" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainFactory_GetCell" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (iTerrainFactoryCell *)(arg1)->GetCell((char const *)arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTerrainFactoryCell, 0 | SWIG_SHADOW); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_GetCell) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainFactory, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iTerrainFactory, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainFactory_GetCell__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iTerrainFactory_GetCell__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iTerrainFactory_GetCell'");
+  XSRETURN(0);
 }
 
 
@@ -352616,7 +354333,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::scfRegisterStaticClasses", _wrap_scfRegisterStaticClasses},
 {"cspacec::scfRegisterStaticFactoryFunc", _wrap_scfRegisterStaticFactoryFunc},
 {"cspacec::iDebugHelper_GetSupportedTests", _wrap_iDebugHelper_GetSupportedTests},
-{"cspacec::iDebugHelper_UnitTest", _wrap_iDebugHelper_UnitTest},
 {"cspacec::iDebugHelper_StateTest", _wrap_iDebugHelper_StateTest},
 {"cspacec::iDebugHelper_Benchmark", _wrap_iDebugHelper_Benchmark},
 {"cspacec::iDebugHelper_Dump", _wrap_iDebugHelper_Dump},
@@ -357018,12 +358734,18 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCellCollisionProperties_SetCollidable", _wrap_iTerrainCellCollisionProperties_SetCollidable},
 {"cspacec::iTerrainCellCollisionProperties_SetParameter", _wrap_iTerrainCellCollisionProperties_SetParameter},
 {"cspacec::iTerrainCellCollisionProperties_Clone", _wrap_iTerrainCellCollisionProperties_Clone},
+{"cspacec::iTerrainCellCollisionProperties_GetParameterCount", _wrap_iTerrainCellCollisionProperties_GetParameterCount},
+{"cspacec::iTerrainCellCollisionProperties_GetParameterName", _wrap_iTerrainCellCollisionProperties_GetParameterName},
+{"cspacec::iTerrainCellCollisionProperties_GetParameterValue", _wrap_iTerrainCellCollisionProperties_GetParameterValue},
 {"cspacec::iTerrainCellCollisionProperties_scfGetVersion", _wrap_iTerrainCellCollisionProperties_scfGetVersion},
 {"cspacec::delete_iTerrainCellCollisionProperties", _wrap_delete_iTerrainCellCollisionProperties},
 {"cspacec::iTerrainCellRenderProperties_GetVisible", _wrap_iTerrainCellRenderProperties_GetVisible},
 {"cspacec::iTerrainCellRenderProperties_SetVisible", _wrap_iTerrainCellRenderProperties_SetVisible},
 {"cspacec::iTerrainCellRenderProperties_SetParameter", _wrap_iTerrainCellRenderProperties_SetParameter},
 {"cspacec::iTerrainCellRenderProperties_Clone", _wrap_iTerrainCellRenderProperties_Clone},
+{"cspacec::iTerrainCellRenderProperties_GetParameterCount", _wrap_iTerrainCellRenderProperties_GetParameterCount},
+{"cspacec::iTerrainCellRenderProperties_GetParameterName", _wrap_iTerrainCellRenderProperties_GetParameterName},
+{"cspacec::iTerrainCellRenderProperties_GetParameterValue", _wrap_iTerrainCellRenderProperties_GetParameterValue},
 {"cspacec::iTerrainCellRenderProperties_scfGetVersion", _wrap_iTerrainCellRenderProperties_scfGetVersion},
 {"cspacec::delete_iTerrainCellRenderProperties", _wrap_delete_iTerrainCellRenderProperties},
 {"cspacec::iTerrainCellFeederProperties_SetHeightmapSource", _wrap_iTerrainCellFeederProperties_SetHeightmapSource},
@@ -357032,6 +358754,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCellFeederProperties_AddAlphaMap", _wrap_iTerrainCellFeederProperties_AddAlphaMap},
 {"cspacec::iTerrainCellFeederProperties_SetParameter", _wrap_iTerrainCellFeederProperties_SetParameter},
 {"cspacec::iTerrainCellFeederProperties_Clone", _wrap_iTerrainCellFeederProperties_Clone},
+{"cspacec::iTerrainCellFeederProperties_GetParameterCount", _wrap_iTerrainCellFeederProperties_GetParameterCount},
+{"cspacec::iTerrainCellFeederProperties_GetParameterName", _wrap_iTerrainCellFeederProperties_GetParameterName},
+{"cspacec::iTerrainCellFeederProperties_GetParameterValue", _wrap_iTerrainCellFeederProperties_GetParameterValue},
 {"cspacec::iTerrainCellFeederProperties_scfGetVersion", _wrap_iTerrainCellFeederProperties_scfGetVersion},
 {"cspacec::delete_iTerrainCellFeederProperties", _wrap_delete_iTerrainCellFeederProperties},
 {"cspacec::iTerrainDataFeeder_CreateProperties", _wrap_iTerrainDataFeeder_CreateProperties},
@@ -357136,21 +358861,46 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCell_SetCollisionData", _wrap_iTerrainCell_SetCollisionData},
 {"cspacec::iTerrainCell_GetFeederData", _wrap_iTerrainCell_GetFeederData},
 {"cspacec::iTerrainCell_SetFeederData", _wrap_iTerrainCell_SetFeederData},
+{"cspacec::iTerrainCell_SetName", _wrap_iTerrainCell_SetName},
 {"cspacec::iTerrainCell_scfGetVersion", _wrap_iTerrainCell_scfGetVersion},
 {"cspacec::delete_iTerrainCell", _wrap_delete_iTerrainCell},
 {"cspacec::iTerrainFactoryCell_GetRenderProperties", _wrap_iTerrainFactoryCell_GetRenderProperties},
 {"cspacec::iTerrainFactoryCell_GetCollisionProperties", _wrap_iTerrainFactoryCell_GetCollisionProperties},
 {"cspacec::iTerrainFactoryCell_GetFeederProperties", _wrap_iTerrainFactoryCell_GetFeederProperties},
 {"cspacec::iTerrainFactoryCell_SetBaseMaterial", _wrap_iTerrainFactoryCell_SetBaseMaterial},
+{"cspacec::iTerrainFactoryCell_GetName", _wrap_iTerrainFactoryCell_GetName},
+{"cspacec::iTerrainFactoryCell_SetName", _wrap_iTerrainFactoryCell_SetName},
+{"cspacec::iTerrainFactoryCell_GetGridWidth", _wrap_iTerrainFactoryCell_GetGridWidth},
+{"cspacec::iTerrainFactoryCell_GetGridHeight", _wrap_iTerrainFactoryCell_GetGridHeight},
+{"cspacec::iTerrainFactoryCell_GetPosition", _wrap_iTerrainFactoryCell_GetPosition},
+{"cspacec::iTerrainFactoryCell_GetSize", _wrap_iTerrainFactoryCell_GetSize},
+{"cspacec::iTerrainFactoryCell_GetMaterialMapWidth", _wrap_iTerrainFactoryCell_GetMaterialMapWidth},
+{"cspacec::iTerrainFactoryCell_GetMaterialMapHeight", _wrap_iTerrainFactoryCell_GetMaterialMapHeight},
+{"cspacec::iTerrainFactoryCell_GetBaseMaterial", _wrap_iTerrainFactoryCell_GetBaseMaterial},
+{"cspacec::iTerrainFactoryCell_GetMaterialPersistent", _wrap_iTerrainFactoryCell_GetMaterialPersistent},
+{"cspacec::iTerrainFactoryCell_SetGridWidth", _wrap_iTerrainFactoryCell_SetGridWidth},
+{"cspacec::iTerrainFactoryCell_SetGridHeight", _wrap_iTerrainFactoryCell_SetGridHeight},
+{"cspacec::iTerrainFactoryCell_SetPosition", _wrap_iTerrainFactoryCell_SetPosition},
+{"cspacec::iTerrainFactoryCell_SetSize", _wrap_iTerrainFactoryCell_SetSize},
+{"cspacec::iTerrainFactoryCell_SetMaterialMapWidth", _wrap_iTerrainFactoryCell_SetMaterialMapWidth},
+{"cspacec::iTerrainFactoryCell_SetMaterialMapHeight", _wrap_iTerrainFactoryCell_SetMaterialMapHeight},
+{"cspacec::iTerrainFactoryCell_SetMaterialPersistent", _wrap_iTerrainFactoryCell_SetMaterialPersistent},
 {"cspacec::iTerrainFactoryCell_scfGetVersion", _wrap_iTerrainFactoryCell_scfGetVersion},
 {"cspacec::delete_iTerrainFactoryCell", _wrap_delete_iTerrainFactoryCell},
 {"cspacec::iTerrainFactory_SetRenderer", _wrap_iTerrainFactory_SetRenderer},
 {"cspacec::iTerrainFactory_SetCollider", _wrap_iTerrainFactory_SetCollider},
 {"cspacec::iTerrainFactory_SetFeeder", _wrap_iTerrainFactory_SetFeeder},
-{"cspacec::iTerrainFactory_AddCell", _wrap_iTerrainFactory_AddCell},
 {"cspacec::iTerrainFactory_SetMaxLoadedCells", _wrap_iTerrainFactory_SetMaxLoadedCells},
 {"cspacec::iTerrainFactory_SetVirtualViewDistance", _wrap_iTerrainFactory_SetVirtualViewDistance},
 {"cspacec::iTerrainFactory_SetAutoPreLoad", _wrap_iTerrainFactory_SetAutoPreLoad},
+{"cspacec::iTerrainFactory_GetRenderer", _wrap_iTerrainFactory_GetRenderer},
+{"cspacec::iTerrainFactory_GetCollider", _wrap_iTerrainFactory_GetCollider},
+{"cspacec::iTerrainFactory_GetFeeder", _wrap_iTerrainFactory_GetFeeder},
+{"cspacec::iTerrainFactory_GetMaxLoadedCells", _wrap_iTerrainFactory_GetMaxLoadedCells},
+{"cspacec::iTerrainFactory_GetCellCount", _wrap_iTerrainFactory_GetCellCount},
+{"cspacec::iTerrainFactory_GetDefaultCell", _wrap_iTerrainFactory_GetDefaultCell},
+{"cspacec::iTerrainFactory_AddCell", _wrap_iTerrainFactory_AddCell},
+{"cspacec::iTerrainFactory_GetCell", _wrap_iTerrainFactory_GetCell},
 {"cspacec::iTerrainFactory_scfGetVersion", _wrap_iTerrainFactory_scfGetVersion},
 {"cspacec::delete_iTerrainFactory", _wrap_delete_iTerrainFactory},
 {"cspacec::csParticle_position_set", _wrap_csParticle_position_set},
