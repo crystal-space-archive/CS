@@ -143396,6 +143396,47 @@ XS(_wrap_csShaderVariable_SetValue__SWIG_13) {
 }
 
 
+XS(_wrap_csShaderVariable_SetValue__SWIG_14) {
+  {
+    csShaderVariable *arg1 = (csShaderVariable *) 0 ;
+    CS::Math::Matrix4 *arg2 = 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csShaderVariable_SetValue(self,value);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csShaderVariable, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariable_SetValue" "', argument " "1"" of type '" "csShaderVariable *""'"); 
+    }
+    arg1 = reinterpret_cast< csShaderVariable * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Math__Matrix4,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csShaderVariable_SetValue" "', argument " "2"" of type '" "CS::Math::Matrix4 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csShaderVariable_SetValue" "', argument " "2"" of type '" "CS::Math::Matrix4 const &""'"); 
+    }
+    arg2 = reinterpret_cast< CS::Math::Matrix4 * >(argp2);
+    result = (bool)(arg1)->SetValue((CS::Math::Matrix4 const &)*arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csShaderVariable_SetValue) {
   dXSARGS;
   
@@ -143777,10 +143818,9 @@ XS(_wrap_csShaderVariable_SetValue) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__Math__Matrix4, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_13;
       _ranki += _v*_pi;
@@ -143809,7 +143849,7 @@ XS(_wrap_csShaderVariable_SetValue) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -143823,6 +143863,37 @@ XS(_wrap_csShaderVariable_SetValue) {
       }
     }
   check_14:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csShaderVariable, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_15;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_15;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 15;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_15:
     
   dispatch:
     switch(_index) {
@@ -143851,8 +143922,10 @@ XS(_wrap_csShaderVariable_SetValue) {
     case 12:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_13); return;
     case 13:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_0); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_14); return;
     case 14:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_0); return;
+    case 15:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariable_SetValue__SWIG_1); return;
     }
   }
@@ -362214,6 +362287,11 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_MATRIX3X3", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::MATRIX3X3)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_MATRIX", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::MATRIX)));
     SvREADONLY_on(sv);
@@ -362226,6 +362304,11 @@ XS(SWIG_init) {
   /*@SWIG:%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_ARRAY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::ARRAY)));
+    SvREADONLY_on(sv);
+  } while(0) /*@SWIG@*/;
+  /*@SWIG:%set_constant@*/ do {
+    SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_MATRIX4X4", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::MATRIX4X4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   /*@SWIG:%set_constant@*/ do {
