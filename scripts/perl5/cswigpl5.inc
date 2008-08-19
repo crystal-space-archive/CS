@@ -254719,6 +254719,34 @@ XS(_wrap_delete_iSprite2DUVAnimation) {
 }
 
 
+XS(_wrap_iSprite2DFactoryState_GetVertices) {
+  {
+    iSprite2DFactoryState *arg1 = (iSprite2DFactoryState *) 0 ;
+    iColoredVertices *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSprite2DFactoryState_GetVertices(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSprite2DFactoryState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSprite2DFactoryState_GetVertices" "', argument " "1"" of type '" "iSprite2DFactoryState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSprite2DFactoryState * >(argp1);
+    result = (iColoredVertices *)(arg1)->GetVertices();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iColoredVertices, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSprite2DFactoryState_SetLighting) {
   {
     iSprite2DFactoryState *arg1 = (iSprite2DFactoryState *) 0 ;
@@ -359196,6 +359224,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSprite2DUVAnimation_MoveFrame", _wrap_iSprite2DUVAnimation_MoveFrame},
 {"cspacec::iSprite2DUVAnimation_RemoveFrame", _wrap_iSprite2DUVAnimation_RemoveFrame},
 {"cspacec::delete_iSprite2DUVAnimation", _wrap_delete_iSprite2DUVAnimation},
+{"cspacec::iSprite2DFactoryState_GetVertices", _wrap_iSprite2DFactoryState_GetVertices},
 {"cspacec::iSprite2DFactoryState_SetLighting", _wrap_iSprite2DFactoryState_SetLighting},
 {"cspacec::iSprite2DFactoryState_HasLighting", _wrap_iSprite2DFactoryState_HasLighting},
 {"cspacec::iSprite2DFactoryState_GetUVAnimationCount", _wrap_iSprite2DFactoryState_GetUVAnimationCount},
