@@ -2472,15 +2472,16 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_uint16_t swig_types[1024]
 #define SWIGTYPE_p_uint32_t swig_types[1025]
 #define SWIGTYPE_p_uint64_t swig_types[1026]
-#define SWIGTYPE_p_unsigned_char swig_types[1027]
-#define SWIGTYPE_p_unsigned_int swig_types[1028]
-#define SWIGTYPE_p_unsigned_long swig_types[1029]
-#define SWIGTYPE_p_unsigned_long_long swig_types[1030]
-#define SWIGTYPE_p_utf32_char swig_types[1031]
-#define SWIGTYPE_p_void swig_types[1032]
-#define SWIGTYPE_p_wchar_t swig_types[1033]
-static swig_type_info *swig_types[1035];
-static swig_module_info swig_module = {swig_types, 1034, 0, 0, 0, 0};
+#define SWIGTYPE_p_uint8_t swig_types[1027]
+#define SWIGTYPE_p_unsigned_char swig_types[1028]
+#define SWIGTYPE_p_unsigned_int swig_types[1029]
+#define SWIGTYPE_p_unsigned_long swig_types[1030]
+#define SWIGTYPE_p_unsigned_long_long swig_types[1031]
+#define SWIGTYPE_p_utf32_char swig_types[1032]
+#define SWIGTYPE_p_void swig_types[1033]
+#define SWIGTYPE_p_wchar_t swig_types[1034]
+static swig_type_info *swig_types[1036];
+static swig_module_info swig_module = {swig_types, 1035, 0, 0, 0, 0};
 #define SWIG_TypeQuery(name) SWIG_TypeQueryModule(&swig_module, &swig_module, name)
 #define SWIG_MangledTypeQuery(name) SWIG_MangledTypeQueryModule(&swig_module, &swig_module, name)
 
@@ -34442,8 +34443,8 @@ XS(_wrap_iEvent_AddUInt8) {
     int res2 ;
     char *buf2 = 0 ;
     int alloc2 = 0 ;
-    unsigned char val3 ;
-    int ecode3 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -34460,21 +34461,25 @@ XS(_wrap_iEvent_AddUInt8) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEvent_AddUInt8" "', argument " "2"" of type '" "char const *""'");
     }
     arg2 = reinterpret_cast< char * >(buf2);
-    ecode3 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iEvent_AddUInt8" "', argument " "3"" of type '" "uint8""'");
-    } 
-    arg3 = static_cast< uint8 >(val3);
+    {
+      res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res3)) {
+        SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iEvent_AddUInt8" "', argument " "3"" of type '" "uint8""'"); 
+      }  
+      if (!argp3) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iEvent_AddUInt8" "', argument " "3"" of type '" "uint8""'");
+      } else {
+        arg3 = *(reinterpret_cast< uint8 * >(argp3));
+      }
+    }
     result = (bool)(arg1)->Add((char const *)arg2,arg3);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    
     XSRETURN(argvi);
   fail:
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    
     SWIG_croak_null();
   }
 }
@@ -35488,7 +35493,7 @@ XS(_wrap_iEvent_RetrieveUInt8) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEvent_RetrieveUInt8" "', argument " "2"" of type '" "char const *""'");
     }
     arg2 = reinterpret_cast< char * >(buf2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_unsigned_char,  0 );
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_uint8_t,  0 );
     if (!SWIG_IsOK(res3)) {
       SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iEvent_RetrieveUInt8" "', argument " "3"" of type '" "uint8 &""'"); 
     }
@@ -38526,8 +38531,8 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
     int ecode2 = 0 ;
     void *argp3 ;
     int res3 = 0 ;
-    unsigned char val4 ;
-    int ecode4 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
     int val5 ;
     int ecode5 = 0 ;
     int val6 ;
@@ -38574,11 +38579,17 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
         arg3 = *(reinterpret_cast< csEventID * >(argp3));
       }
     }
-    ecode4 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
-    } 
-    arg4 = static_cast< uint8 >(val4);
+    {
+      res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res4)) {
+        SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'"); 
+      }  
+      if (!argp4) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
+      } else {
+        arg4 = *(reinterpret_cast< uint8 * >(argp4));
+      }
+    }
     ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csMouseEventHelper_NewEvent" "', argument " "5"" of type '" "csMouseEventType""'");
@@ -38634,10 +38645,8 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
     
     
     
-    
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -38674,14 +38683,14 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
     int ecode2 = 0 ;
     void *argp3 ;
     int res3 = 0 ;
-    unsigned char val4 ;
-    int ecode4 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
     int val5 ;
     int ecode5 = 0 ;
     void *argp6 = 0 ;
     int res6 = 0 ;
-    unsigned char val7 ;
-    int ecode7 = 0 ;
+    void *argp7 ;
+    int res7 = 0 ;
     unsigned long val8 ;
     int ecode8 = 0 ;
     unsigned int val9 ;
@@ -38722,11 +38731,17 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
         arg3 = *(reinterpret_cast< csEventID * >(argp3));
       }
     }
-    ecode4 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
-    } 
-    arg4 = static_cast< uint8 >(val4);
+    {
+      res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res4)) {
+        SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'"); 
+      }  
+      if (!argp4) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
+      } else {
+        arg4 = *(reinterpret_cast< uint8 * >(argp4));
+      }
+    }
     ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csMouseEventHelper_NewEvent" "', argument " "5"" of type '" "csMouseEventType""'");
@@ -38737,11 +38752,17 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csMouseEventHelper_NewEvent" "', argument " "6"" of type '" "int32 const *""'"); 
     }
     arg6 = reinterpret_cast< int32 * >(argp6);
-    ecode7 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint8""'");
-    } 
-    arg7 = static_cast< uint8 >(val7);
+    {
+      res7 = SWIG_ConvertPtr(ST(6), &argp7, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res7)) {
+        SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint8""'"); 
+      }  
+      if (!argp7) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint8""'");
+      } else {
+        arg7 = *(reinterpret_cast< uint8 * >(argp7));
+      }
+    }
     ecode8 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
     if (!SWIG_IsOK(ecode8)) {
       SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint32""'");
@@ -38781,12 +38802,8 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
     
     
     
-    
-    
     XSRETURN(argvi);
   fail:
-    
-    
     
     
     
@@ -38957,8 +38974,8 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_4) {
     int ecode2 = 0 ;
     void *argp3 ;
     int res3 = 0 ;
-    unsigned char val4 ;
-    int ecode4 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
     int val5 ;
     int ecode5 = 0 ;
     int val6 ;
@@ -39005,11 +39022,17 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_4) {
         arg3 = *(reinterpret_cast< csEventID * >(argp3));
       }
     }
-    ecode4 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
-    } 
-    arg4 = static_cast< uint8 >(val4);
+    {
+      res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res4)) {
+        SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'"); 
+      }  
+      if (!argp4) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
+      } else {
+        arg4 = *(reinterpret_cast< uint8 * >(argp4));
+      }
+    }
     ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csMouseEventHelper_NewEvent" "', argument " "5"" of type '" "csMouseEventType""'");
@@ -39062,10 +39085,8 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_4) {
     
     
     
-    
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -39102,14 +39123,14 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_5) {
     int ecode2 = 0 ;
     void *argp3 ;
     int res3 = 0 ;
-    unsigned char val4 ;
-    int ecode4 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
     int val5 ;
     int ecode5 = 0 ;
     void *argp6 = 0 ;
     int res6 = 0 ;
-    unsigned char val7 ;
-    int ecode7 = 0 ;
+    void *argp7 ;
+    int res7 = 0 ;
     unsigned long val8 ;
     int ecode8 = 0 ;
     unsigned int val9 ;
@@ -39150,11 +39171,17 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_5) {
         arg3 = *(reinterpret_cast< csEventID * >(argp3));
       }
     }
-    ecode4 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
-    } 
-    arg4 = static_cast< uint8 >(val4);
+    {
+      res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res4)) {
+        SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'"); 
+      }  
+      if (!argp4) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "4"" of type '" "uint8""'");
+      } else {
+        arg4 = *(reinterpret_cast< uint8 * >(argp4));
+      }
+    }
     ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
       SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csMouseEventHelper_NewEvent" "', argument " "5"" of type '" "csMouseEventType""'");
@@ -39165,11 +39192,17 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_5) {
       SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csMouseEventHelper_NewEvent" "', argument " "6"" of type '" "int32 const *""'"); 
     }
     arg6 = reinterpret_cast< int32 * >(argp6);
-    ecode7 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint8""'");
-    } 
-    arg7 = static_cast< uint8 >(val7);
+    {
+      res7 = SWIG_ConvertPtr(ST(6), &argp7, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res7)) {
+        SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint8""'"); 
+      }  
+      if (!argp7) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint8""'");
+      } else {
+        arg7 = *(reinterpret_cast< uint8 * >(argp7));
+      }
+    }
     ecode8 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
     if (!SWIG_IsOK(ecode8)) {
       SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint32""'");
@@ -39206,12 +39239,8 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_5) {
     
     
     
-    
-    
     XSRETURN(argvi);
   fail:
-    
-    
     
     
     
@@ -39505,10 +39534,9 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
       _ranki += _v*_pi;
@@ -39534,10 +39562,9 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
       _ranki += _v*_pi;
@@ -39633,10 +39660,9 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
       _ranki += _v*_pi;
@@ -39662,10 +39688,9 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
       _ranki += _v*_pi;
@@ -39762,10 +39787,9 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
       _ranki += _v*_pi;
@@ -39891,10 +39915,9 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_6;
       _ranki += _v*_pi;
@@ -40560,8 +40583,8 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_1) {
     int ecode4 = 0 ;
     void *argp5 = 0 ;
     int res5 = 0 ;
-    unsigned char val6 ;
-    int ecode6 = 0 ;
+    void *argp6 ;
+    int res6 = 0 ;
     unsigned long val7 ;
     int ecode7 = 0 ;
     unsigned int val8 ;
@@ -40612,11 +40635,17 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "5"" of type '" "int32 const *""'"); 
     }
     arg5 = reinterpret_cast< int32 * >(argp5);
-    ecode6 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
-    if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "6"" of type '" "uint8""'");
-    } 
-    arg6 = static_cast< uint8 >(val6);
+    {
+      res6 = SWIG_ConvertPtr(ST(5), &argp6, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res6)) {
+        SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "6"" of type '" "uint8""'"); 
+      }  
+      if (!argp6) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csJoystickEventHelper_NewEvent" "', argument " "6"" of type '" "uint8""'");
+      } else {
+        arg6 = *(reinterpret_cast< uint8 * >(argp6));
+      }
+    }
     ecode7 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
     if (!SWIG_IsOK(ecode7)) {
       SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "7"" of type '" "uint32""'");
@@ -40656,10 +40685,8 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_1) {
     
     
     
-    
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -40833,8 +40860,8 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_3) {
     int ecode4 = 0 ;
     void *argp5 = 0 ;
     int res5 = 0 ;
-    unsigned char val6 ;
-    int ecode6 = 0 ;
+    void *argp6 ;
+    int res6 = 0 ;
     unsigned long val7 ;
     int ecode7 = 0 ;
     unsigned int val8 ;
@@ -40885,11 +40912,17 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_3) {
       SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "5"" of type '" "int32 const *""'"); 
     }
     arg5 = reinterpret_cast< int32 * >(argp5);
-    ecode6 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
-    if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "6"" of type '" "uint8""'");
-    } 
-    arg6 = static_cast< uint8 >(val6);
+    {
+      res6 = SWIG_ConvertPtr(ST(5), &argp6, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res6)) {
+        SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "6"" of type '" "uint8""'"); 
+      }  
+      if (!argp6) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csJoystickEventHelper_NewEvent" "', argument " "6"" of type '" "uint8""'");
+      } else {
+        arg6 = *(reinterpret_cast< uint8 * >(argp6));
+      }
+    }
     ecode7 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
     if (!SWIG_IsOK(ecode7)) {
       SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csJoystickEventHelper_NewEvent" "', argument " "7"" of type '" "uint32""'");
@@ -40926,10 +40959,8 @@ XS(_wrap_csJoystickEventHelper_NewEvent__SWIG_3) {
     
     
     
-    
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -41003,10 +41034,9 @@ XS(_wrap_csJoystickEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
       _ranki += _v*_pi;
@@ -41121,10 +41151,9 @@ XS(_wrap_csJoystickEventHelper_NewEvent) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -48845,8 +48874,8 @@ XS(_wrap_iClipper2D_Clip__SWIG_0) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iClipper2D_Clip" "', argument " "5"" of type '" "size_t &""'"); 
     }
     arg5 = reinterpret_cast< size_t * >(argp5);
-    result = (uint8)(arg1)->Clip(arg2,arg3,arg4,*arg5);
-    ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned char >(result)); argvi++ ;
+    result = (arg1)->Clip(arg2,arg3,arg4,*arg5);
+    ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
     
@@ -48927,8 +48956,8 @@ XS(_wrap_iClipper2D_Clip__SWIG_1) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iClipper2D_Clip" "', argument " "6"" of type '" "csBox2 &""'"); 
     }
     arg6 = reinterpret_cast< csBox2 * >(argp6);
-    result = (uint8)(arg1)->Clip(arg2,arg3,arg4,*arg5,*arg6);
-    ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned char >(result)); argvi++ ;
+    result = (arg1)->Clip(arg2,arg3,arg4,*arg5,*arg6);
+    ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
     
@@ -49008,8 +49037,8 @@ XS(_wrap_iClipper2D_Clip__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iClipper2D_Clip" "', argument " "6"" of type '" "csVertexStatus *""'"); 
     }
     arg6 = reinterpret_cast< csVertexStatus * >(argp6);
-    result = (uint8)(arg1)->Clip(arg2,arg3,arg4,*arg5,arg6);
-    ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned char >(result)); argvi++ ;
+    result = (arg1)->Clip(arg2,arg3,arg4,*arg5,arg6);
+    ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
     
@@ -49290,8 +49319,8 @@ XS(_wrap_iClipper2D_ClipInPlace) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iClipper2D_ClipInPlace" "', argument " "4"" of type '" "csBox2 &""'"); 
     }
     arg4 = reinterpret_cast< csBox2 * >(argp4);
-    result = (uint8)(arg1)->ClipInPlace(arg2,*arg3,*arg4);
-    ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned char >(result)); argvi++ ;
+    result = (arg1)->ClipInPlace(arg2,*arg3,*arg4);
+    ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
     
@@ -64911,7 +64940,7 @@ XS(_wrap_iDataBuffer_GetUint8) {
     }
     arg1 = reinterpret_cast< iDataBuffer * >(argp1);
     result = (uint8 *)(arg1)->GetUint8();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_unsigned_char, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_uint8_t, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -65219,7 +65248,7 @@ XS(_wrap_iImage_GetAlpha) {
     }
     arg1 = reinterpret_cast< iImage * >(argp1);
     result = (uint8 *)(arg1)->GetAlpha();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_unsigned_char, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_uint8_t, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -90595,8 +90624,8 @@ XS(_wrap_csSndSysSoundFormat_Bits_set) {
     uint8 arg2 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned char val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -90608,19 +90637,23 @@ XS(_wrap_csSndSysSoundFormat_Bits_set) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSndSysSoundFormat_Bits_set" "', argument " "1"" of type '" "csSndSysSoundFormat *""'"); 
     }
     arg1 = reinterpret_cast< csSndSysSoundFormat * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csSndSysSoundFormat_Bits_set" "', argument " "2"" of type '" "uint8""'");
-    } 
-    arg2 = static_cast< uint8 >(val2);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSndSysSoundFormat_Bits_set" "', argument " "2"" of type '" "uint8""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSndSysSoundFormat_Bits_set" "', argument " "2"" of type '" "uint8""'");
+      } else {
+        arg2 = *(reinterpret_cast< uint8 * >(argp2));
+      }
+    }
     if (arg1) (arg1)->Bits = arg2;
-    
     
     
     
     XSRETURN(argvi);
   fail:
-    
     
     SWIG_croak_null();
   }
@@ -90644,8 +90677,8 @@ XS(_wrap_csSndSysSoundFormat_Bits_get) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSndSysSoundFormat_Bits_get" "', argument " "1"" of type '" "csSndSysSoundFormat *""'"); 
     }
     arg1 = reinterpret_cast< csSndSysSoundFormat * >(argp1);
-    result = (uint8) ((arg1)->Bits);
-    ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned char >(result)); argvi++ ;
+    result =  ((arg1)->Bits);
+    ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -90661,8 +90694,8 @@ XS(_wrap_csSndSysSoundFormat_Channels_set) {
     uint8 arg2 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned char val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -90674,19 +90707,23 @@ XS(_wrap_csSndSysSoundFormat_Channels_set) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSndSysSoundFormat_Channels_set" "', argument " "1"" of type '" "csSndSysSoundFormat *""'"); 
     }
     arg1 = reinterpret_cast< csSndSysSoundFormat * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csSndSysSoundFormat_Channels_set" "', argument " "2"" of type '" "uint8""'");
-    } 
-    arg2 = static_cast< uint8 >(val2);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSndSysSoundFormat_Channels_set" "', argument " "2"" of type '" "uint8""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSndSysSoundFormat_Channels_set" "', argument " "2"" of type '" "uint8""'");
+      } else {
+        arg2 = *(reinterpret_cast< uint8 * >(argp2));
+      }
+    }
     if (arg1) (arg1)->Channels = arg2;
-    
     
     
     
     XSRETURN(argvi);
   fail:
-    
     
     SWIG_croak_null();
   }
@@ -90710,8 +90747,8 @@ XS(_wrap_csSndSysSoundFormat_Channels_get) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSndSysSoundFormat_Channels_get" "', argument " "1"" of type '" "csSndSysSoundFormat *""'"); 
     }
     arg1 = reinterpret_cast< csSndSysSoundFormat * >(argp1);
-    result = (uint8) ((arg1)->Channels);
-    ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned char >(result)); argvi++ ;
+    result =  ((arg1)->Channels);
+    ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -90727,8 +90764,8 @@ XS(_wrap_csSndSysSoundFormat_Flags_set) {
     uint8 arg2 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned char val2 ;
-    int ecode2 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -90740,19 +90777,23 @@ XS(_wrap_csSndSysSoundFormat_Flags_set) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSndSysSoundFormat_Flags_set" "', argument " "1"" of type '" "csSndSysSoundFormat *""'"); 
     }
     arg1 = reinterpret_cast< csSndSysSoundFormat * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csSndSysSoundFormat_Flags_set" "', argument " "2"" of type '" "uint8""'");
-    } 
-    arg2 = static_cast< uint8 >(val2);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csSndSysSoundFormat_Flags_set" "', argument " "2"" of type '" "uint8""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSndSysSoundFormat_Flags_set" "', argument " "2"" of type '" "uint8""'");
+      } else {
+        arg2 = *(reinterpret_cast< uint8 * >(argp2));
+      }
+    }
     if (arg1) (arg1)->Flags = arg2;
-    
     
     
     
     XSRETURN(argvi);
   fail:
-    
     
     SWIG_croak_null();
   }
@@ -90776,8 +90817,8 @@ XS(_wrap_csSndSysSoundFormat_Flags_get) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSndSysSoundFormat_Flags_get" "', argument " "1"" of type '" "csSndSysSoundFormat *""'"); 
     }
     arg1 = reinterpret_cast< csSndSysSoundFormat * >(argp1);
-    result = (uint8) ((arg1)->Flags);
-    ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned char >(result)); argvi++ ;
+    result =  ((arg1)->Flags);
+    ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -145096,7 +145137,7 @@ XS(_wrap_csImageBase_GetAlpha) {
     }
     arg1 = reinterpret_cast< csImageBase * >(argp1);
     result = (uint8 *)(arg1)->GetAlpha();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_unsigned_char, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_uint8_t, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -146918,7 +146959,7 @@ XS(_wrap_csImageMemory_GetAlphaPtr) {
     }
     arg1 = reinterpret_cast< csImageMemory * >(argp1);
     result = (uint8 *)(arg1)->GetAlphaPtr();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_unsigned_char, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_uint8_t, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -147184,7 +147225,7 @@ XS(_wrap_csImageMemory_GetAlpha) {
     }
     arg1 = reinterpret_cast< csImageMemory * >(argp1);
     result = (uint8 *)(arg1)->GetAlpha();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_unsigned_char, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_uint8_t, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -147992,12 +148033,12 @@ XS(_wrap_csImageMemory_ConvertFromPal8__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "1"" of type '" "csImageMemory *""'"); 
     }
     arg1 = reinterpret_cast< csImageMemory * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "2"" of type '" "uint8 *""'"); 
     }
     arg2 = reinterpret_cast< uint8 * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res3)) {
       SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "3"" of type '" "uint8 *""'"); 
     }
@@ -148056,12 +148097,12 @@ XS(_wrap_csImageMemory_ConvertFromPal8__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "1"" of type '" "csImageMemory *""'"); 
     }
     arg1 = reinterpret_cast< csImageMemory * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "2"" of type '" "uint8 *""'"); 
     }
     arg2 = reinterpret_cast< uint8 * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res3)) {
       SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "3"" of type '" "uint8 *""'"); 
     }
@@ -148116,12 +148157,12 @@ XS(_wrap_csImageMemory_ConvertFromPal8__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "1"" of type '" "csImageMemory *""'"); 
     }
     arg1 = reinterpret_cast< csImageMemory * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "2"" of type '" "uint8 *""'"); 
     }
     arg2 = reinterpret_cast< uint8 * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res3)) {
       SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "3"" of type '" "uint8 *""'"); 
     }
@@ -148180,12 +148221,12 @@ XS(_wrap_csImageMemory_ConvertFromPal8__SWIG_3) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "1"" of type '" "csImageMemory *""'"); 
     }
     arg1 = reinterpret_cast< csImageMemory * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "2"" of type '" "uint8 *""'"); 
     }
     arg2 = reinterpret_cast< uint8 * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res3)) {
       SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csImageMemory_ConvertFromPal8" "', argument " "3"" of type '" "uint8 *""'"); 
     }
@@ -148234,7 +148275,7 @@ XS(_wrap_csImageMemory_ConvertFromPal8) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_uint8_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -148243,7 +148284,7 @@ XS(_wrap_csImageMemory_ConvertFromPal8) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_uint8_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_1;
@@ -148282,7 +148323,7 @@ XS(_wrap_csImageMemory_ConvertFromPal8) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_uint8_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -148291,7 +148332,7 @@ XS(_wrap_csImageMemory_ConvertFromPal8) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_uint8_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -148330,7 +148371,7 @@ XS(_wrap_csImageMemory_ConvertFromPal8) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_uint8_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -148339,7 +148380,7 @@ XS(_wrap_csImageMemory_ConvertFromPal8) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_uint8_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -148388,7 +148429,7 @@ XS(_wrap_csImageMemory_ConvertFromPal8) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_uint8_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
@@ -148397,7 +148438,7 @@ XS(_wrap_csImageMemory_ConvertFromPal8) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_uint8_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
@@ -152917,19 +152958,19 @@ XS(_wrap_iGraphics2D_GetPixel__SWIG_0) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1((*arg4)); argvi++  ;
     } else {
       int new_flags = SWIG_IsNewObj(res4) ? (SWIG_POINTER_OWN | 0) : 0;
-      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_unsigned_char, new_flags); argvi++  ;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_uint8_t, new_flags); argvi++  ;
     }
     if (SWIG_IsTmpObj(res5)) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1((*arg5)); argvi++  ;
     } else {
       int new_flags = SWIG_IsNewObj(res5) ? (SWIG_POINTER_OWN | 0) : 0;
-      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg5), SWIGTYPE_p_unsigned_char, new_flags); argvi++  ;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg5), SWIGTYPE_p_uint8_t, new_flags); argvi++  ;
     }
     if (SWIG_IsTmpObj(res6)) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1((*arg6)); argvi++  ;
     } else {
       int new_flags = SWIG_IsNewObj(res6) ? (SWIG_POINTER_OWN | 0) : 0;
-      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg6), SWIGTYPE_p_unsigned_char, new_flags); argvi++  ;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg6), SWIGTYPE_p_uint8_t, new_flags); argvi++  ;
     }
     
     
@@ -152997,7 +153038,7 @@ XS(_wrap_iGraphics2D_GetPixel__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGraphics2D_GetPixel" "', argument " "3"" of type '" "int""'");
     } 
     arg3 = static_cast< int >(val3);
-    res7 = SWIG_ConvertPtr(ST(3), &argp7, SWIGTYPE_p_unsigned_char,  0 );
+    res7 = SWIG_ConvertPtr(ST(3), &argp7, SWIGTYPE_p_uint8_t,  0 );
     if (!SWIG_IsOK(res7)) {
       SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iGraphics2D_GetPixel" "', argument " "7"" of type '" "uint8 &""'"); 
     }
@@ -153011,19 +153052,19 @@ XS(_wrap_iGraphics2D_GetPixel__SWIG_1) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1((*arg4)); argvi++  ;
     } else {
       int new_flags = SWIG_IsNewObj(res4) ? (SWIG_POINTER_OWN | 0) : 0;
-      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_unsigned_char, new_flags); argvi++  ;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_uint8_t, new_flags); argvi++  ;
     }
     if (SWIG_IsTmpObj(res5)) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1((*arg5)); argvi++  ;
     } else {
       int new_flags = SWIG_IsNewObj(res5) ? (SWIG_POINTER_OWN | 0) : 0;
-      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg5), SWIGTYPE_p_unsigned_char, new_flags); argvi++  ;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg5), SWIGTYPE_p_uint8_t, new_flags); argvi++  ;
     }
     if (SWIG_IsTmpObj(res6)) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1((*arg6)); argvi++  ;
     } else {
       int new_flags = SWIG_IsNewObj(res6) ? (SWIG_POINTER_OWN | 0) : 0;
-      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg6), SWIGTYPE_p_unsigned_char, new_flags); argvi++  ;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg6), SWIGTYPE_p_uint8_t, new_flags); argvi++  ;
     }
     
     
@@ -153129,7 +153170,7 @@ XS(_wrap_iGraphics2D_GetPixel) {
       _pi *= SWIG_MAXCASTRANK;
       {
         void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
@@ -159099,8 +159140,8 @@ XS(_wrap_iGraphics3D_DrawPixmap__SWIG_0) {
     int ecode9 = 0 ;
     int val10 ;
     int ecode10 = 0 ;
-    unsigned char val11 ;
-    int ecode11 = 0 ;
+    void *argp11 ;
+    int res11 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -159157,13 +159198,18 @@ XS(_wrap_iGraphics3D_DrawPixmap__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iGraphics3D_DrawPixmap" "', argument " "10"" of type '" "int""'");
     } 
     arg10 = static_cast< int >(val10);
-    ecode11 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(10), &val11);
-    if (!SWIG_IsOK(ecode11)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode11), "in method '" "iGraphics3D_DrawPixmap" "', argument " "11"" of type '" "uint8""'");
-    } 
-    arg11 = static_cast< uint8 >(val11);
+    {
+      res11 = SWIG_ConvertPtr(ST(10), &argp11, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res11)) {
+        SWIG_exception_fail(SWIG_ArgError(res11), "in method '" "iGraphics3D_DrawPixmap" "', argument " "11"" of type '" "uint8""'"); 
+      }  
+      if (!argp11) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics3D_DrawPixmap" "', argument " "11"" of type '" "uint8""'");
+      } else {
+        arg11 = *(reinterpret_cast< uint8 * >(argp11));
+      }
+    }
     (arg1)->DrawPixmap(arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9,arg10,arg11);
-    
     
     
     
@@ -159177,7 +159223,6 @@ XS(_wrap_iGraphics3D_DrawPixmap__SWIG_0) {
     
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -159530,10 +159575,9 @@ XS(_wrap_iGraphics3D_DrawPixmap) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(10), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(10), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -171654,12 +171698,12 @@ XS(_wrap_iTextureHandle_SetKeyColor__SWIG_1) {
     uint8 arg4 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned char val2 ;
-    int ecode2 = 0 ;
-    unsigned char val3 ;
-    int ecode3 = 0 ;
-    unsigned char val4 ;
-    int ecode4 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -171671,32 +171715,44 @@ XS(_wrap_iTextureHandle_SetKeyColor__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_SetKeyColor" "', argument " "1"" of type '" "iTextureHandle *""'"); 
     }
     arg1 = reinterpret_cast< iTextureHandle * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iTextureHandle_SetKeyColor" "', argument " "2"" of type '" "uint8""'");
-    } 
-    arg2 = static_cast< uint8 >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iTextureHandle_SetKeyColor" "', argument " "3"" of type '" "uint8""'");
-    } 
-    arg3 = static_cast< uint8 >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iTextureHandle_SetKeyColor" "', argument " "4"" of type '" "uint8""'");
-    } 
-    arg4 = static_cast< uint8 >(val4);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTextureHandle_SetKeyColor" "', argument " "2"" of type '" "uint8""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTextureHandle_SetKeyColor" "', argument " "2"" of type '" "uint8""'");
+      } else {
+        arg2 = *(reinterpret_cast< uint8 * >(argp2));
+      }
+    }
+    {
+      res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res3)) {
+        SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iTextureHandle_SetKeyColor" "', argument " "3"" of type '" "uint8""'"); 
+      }  
+      if (!argp3) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTextureHandle_SetKeyColor" "', argument " "3"" of type '" "uint8""'");
+      } else {
+        arg3 = *(reinterpret_cast< uint8 * >(argp3));
+      }
+    }
+    {
+      res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res4)) {
+        SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iTextureHandle_SetKeyColor" "', argument " "4"" of type '" "uint8""'"); 
+      }  
+      if (!argp4) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iTextureHandle_SetKeyColor" "', argument " "4"" of type '" "uint8""'");
+      } else {
+        arg4 = *(reinterpret_cast< uint8 * >(argp4));
+      }
+    }
     (arg1)->SetKeyColor(arg2,arg3,arg4);
-    
-    
-    
     
     
     XSRETURN(argvi);
   fail:
-    
-    
-    
     
     SWIG_croak_null();
   }
@@ -171755,30 +171811,27 @@ XS(_wrap_iTextureHandle_SetKeyColor) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -171867,19 +171920,19 @@ XS(_wrap_iTextureHandle_GetKeyColor) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1((*arg2)); argvi++  ;
     } else {
       int new_flags = SWIG_IsNewObj(res2) ? (SWIG_POINTER_OWN | 0) : 0;
-      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg2), SWIGTYPE_p_unsigned_char, new_flags); argvi++  ;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg2), SWIGTYPE_p_uint8_t, new_flags); argvi++  ;
     }
     if (SWIG_IsTmpObj(res3)) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1((*arg3)); argvi++  ;
     } else {
       int new_flags = SWIG_IsNewObj(res3) ? (SWIG_POINTER_OWN | 0) : 0;
-      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg3), SWIGTYPE_p_unsigned_char, new_flags); argvi++  ;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg3), SWIGTYPE_p_uint8_t, new_flags); argvi++  ;
     }
     if (SWIG_IsTmpObj(res4)) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1((*arg4)); argvi++  ;
     } else {
       int new_flags = SWIG_IsNewObj(res4) ? (SWIG_POINTER_OWN | 0) : 0;
-      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_unsigned_char, new_flags); argvi++  ;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg4), SWIGTYPE_p_uint8_t, new_flags); argvi++  ;
     }
     
     
@@ -173007,7 +173060,7 @@ XS(_wrap_iTextureHandle_QueryBlitBuffer__SWIG_0) {
     } 
     arg8 = static_cast< uint >(val8);
     result = (uint8 *)(arg1)->QueryBlitBuffer(arg2,arg3,arg4,arg5,*arg6,arg7,arg8);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_unsigned_char, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_uint8_t, 0 | 0); argvi++ ;
     
     
     
@@ -173100,7 +173153,7 @@ XS(_wrap_iTextureHandle_QueryBlitBuffer__SWIG_1) {
     } 
     arg7 = static_cast< iTextureHandle::TextureBlitDataFormat >(val7);
     result = (uint8 *)(arg1)->QueryBlitBuffer(arg2,arg3,arg4,arg5,*arg6,arg7);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_unsigned_char, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_uint8_t, 0 | 0); argvi++ ;
     
     
     
@@ -173183,7 +173236,7 @@ XS(_wrap_iTextureHandle_QueryBlitBuffer__SWIG_2) {
     }
     arg6 = reinterpret_cast< size_t * >(argp6);
     result = (uint8 *)(arg1)->QueryBlitBuffer(arg2,arg3,arg4,arg5,*arg6);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_unsigned_char, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_uint8_t, 0 | 0); argvi++ ;
     
     
     
@@ -173484,7 +173537,7 @@ XS(_wrap_iTextureHandle_ApplyBlitBuffer) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_ApplyBlitBuffer" "', argument " "1"" of type '" "iTextureHandle *""'"); 
     }
     arg1 = reinterpret_cast< iTextureHandle * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTextureHandle_ApplyBlitBuffer" "', argument " "2"" of type '" "uint8 *""'"); 
     }
@@ -173522,7 +173575,7 @@ XS(_wrap_iTextureHandle_GetBufferNature) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTextureHandle_GetBufferNature" "', argument " "1"" of type '" "iTextureHandle *""'"); 
     }
     arg1 = reinterpret_cast< iTextureHandle * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_uint8_t, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTextureHandle_GetBufferNature" "', argument " "2"" of type '" "uint8 *""'"); 
     }
@@ -193611,8 +193664,8 @@ XS(_wrap_csPlane3_ClipPolygon__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csPlane3_ClipPolygon" "', argument " "7"" of type '" "bool""'");
     } 
     arg7 = static_cast< bool >(val7);
-    result = (uint8)((csPlane3 const *)arg1)->ClipPolygon((csVector3 const *)arg2,arg3,arg4,*arg5,arg6,arg7);
-    ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned char >(result)); argvi++ ;
+    result = ((csPlane3 const *)arg1)->ClipPolygon((csVector3 const *)arg2,arg3,arg4,*arg5,arg6,arg7);
+    ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
     
@@ -193694,8 +193747,8 @@ XS(_wrap_csPlane3_ClipPolygon__SWIG_3) {
       SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csPlane3_ClipPolygon" "', argument " "6"" of type '" "csVertexStatus *""'"); 
     }
     arg6 = reinterpret_cast< csVertexStatus * >(argp6);
-    result = (uint8)((csPlane3 const *)arg1)->ClipPolygon((csVector3 const *)arg2,arg3,arg4,*arg5,arg6);
-    ST(argvi) = SWIG_From_unsigned_SS_char  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned char >(result)); argvi++ ;
+    result = ((csPlane3 const *)arg1)->ClipPolygon((csVector3 const *)arg2,arg3,arg4,*arg5,arg6);
+    ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
     
@@ -215797,7 +215850,7 @@ XS(_wrap_csBox3_GetFaceEdges) {
     } 
     arg2 = static_cast< int >(val2);
     result = (uint8 *)((csBox3 const *)arg1)->GetFaceEdges(arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_unsigned_char, 0 | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_uint8_t, 0 | 0); argvi++ ;
     
     
     XSRETURN(argvi);
@@ -330186,8 +330239,8 @@ XS(_wrap_csPixmap_DrawScaled__SWIG_0) {
     int ecode5 = 0 ;
     int val6 ;
     int ecode6 = 0 ;
-    unsigned char val7 ;
-    int ecode7 = 0 ;
+    void *argp7 ;
+    int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -330224,13 +330277,18 @@ XS(_wrap_csPixmap_DrawScaled__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPixmap_DrawScaled" "', argument " "6"" of type '" "int""'");
     } 
     arg6 = static_cast< int >(val6);
-    ecode7 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csPixmap_DrawScaled" "', argument " "7"" of type '" "uint8""'");
-    } 
-    arg7 = static_cast< uint8 >(val7);
+    {
+      res7 = SWIG_ConvertPtr(ST(6), &argp7, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res7)) {
+        SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "csPixmap_DrawScaled" "', argument " "7"" of type '" "uint8""'"); 
+      }  
+      if (!argp7) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPixmap_DrawScaled" "', argument " "7"" of type '" "uint8""'");
+      } else {
+        arg7 = *(reinterpret_cast< uint8 * >(argp7));
+      }
+    }
     (arg1)->DrawScaled(arg2,arg3,arg4,arg5,arg6,arg7);
-    
     
     
     
@@ -330240,7 +330298,6 @@ XS(_wrap_csPixmap_DrawScaled__SWIG_0) {
     
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -330469,10 +330526,9 @@ XS(_wrap_csPixmap_DrawScaled) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -330526,8 +330582,8 @@ XS(_wrap_csPixmap_DrawScaledAlign__SWIG_0) {
     int ecode7 = 0 ;
     int val8 ;
     int ecode8 = 0 ;
-    unsigned char val9 ;
-    int ecode9 = 0 ;
+    void *argp9 ;
+    int res9 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -330574,13 +330630,18 @@ XS(_wrap_csPixmap_DrawScaledAlign__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csPixmap_DrawScaledAlign" "', argument " "8"" of type '" "int""'");
     } 
     arg8 = static_cast< int >(val8);
-    ecode9 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
-    if (!SWIG_IsOK(ecode9)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csPixmap_DrawScaledAlign" "', argument " "9"" of type '" "uint8""'");
-    } 
-    arg9 = static_cast< uint8 >(val9);
+    {
+      res9 = SWIG_ConvertPtr(ST(8), &argp9, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res9)) {
+        SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "csPixmap_DrawScaledAlign" "', argument " "9"" of type '" "uint8""'"); 
+      }  
+      if (!argp9) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPixmap_DrawScaledAlign" "', argument " "9"" of type '" "uint8""'");
+      } else {
+        arg9 = *(reinterpret_cast< uint8 * >(argp9));
+      }
+    }
     (arg1)->DrawScaledAlign(arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9);
-    
     
     
     
@@ -330592,7 +330653,6 @@ XS(_wrap_csPixmap_DrawScaledAlign__SWIG_0) {
     
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -330883,10 +330943,9 @@ XS(_wrap_csPixmap_DrawScaledAlign) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -330928,8 +330987,8 @@ XS(_wrap_csPixmap_Draw__SWIG_0) {
     int ecode3 = 0 ;
     int val4 ;
     int ecode4 = 0 ;
-    unsigned char val5 ;
-    int ecode5 = 0 ;
+    void *argp5 ;
+    int res5 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -330956,13 +331015,18 @@ XS(_wrap_csPixmap_Draw__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPixmap_Draw" "', argument " "4"" of type '" "int""'");
     } 
     arg4 = static_cast< int >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
-    if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPixmap_Draw" "', argument " "5"" of type '" "uint8""'");
-    } 
-    arg5 = static_cast< uint8 >(val5);
+    {
+      res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res5)) {
+        SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csPixmap_Draw" "', argument " "5"" of type '" "uint8""'"); 
+      }  
+      if (!argp5) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPixmap_Draw" "', argument " "5"" of type '" "uint8""'");
+      } else {
+        arg5 = *(reinterpret_cast< uint8 * >(argp5));
+      }
+    }
     (arg1)->Draw(arg2,arg3,arg4,arg5);
-    
     
     
     
@@ -330970,7 +331034,6 @@ XS(_wrap_csPixmap_Draw__SWIG_0) {
     
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -331137,10 +331200,9 @@ XS(_wrap_csPixmap_Draw) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(4), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -331188,8 +331250,8 @@ XS(_wrap_csPixmap_DrawAlign__SWIG_0) {
     int ecode5 = 0 ;
     int val6 ;
     int ecode6 = 0 ;
-    unsigned char val7 ;
-    int ecode7 = 0 ;
+    void *argp7 ;
+    int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -331226,13 +331288,18 @@ XS(_wrap_csPixmap_DrawAlign__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPixmap_DrawAlign" "', argument " "6"" of type '" "int""'");
     } 
     arg6 = static_cast< int >(val6);
-    ecode7 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csPixmap_DrawAlign" "', argument " "7"" of type '" "uint8""'");
-    } 
-    arg7 = static_cast< uint8 >(val7);
+    {
+      res7 = SWIG_ConvertPtr(ST(6), &argp7, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res7)) {
+        SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "csPixmap_DrawAlign" "', argument " "7"" of type '" "uint8""'"); 
+      }  
+      if (!argp7) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPixmap_DrawAlign" "', argument " "7"" of type '" "uint8""'");
+      } else {
+        arg7 = *(reinterpret_cast< uint8 * >(argp7));
+      }
+    }
     (arg1)->DrawAlign(arg2,arg3,arg4,arg5,arg6,arg7);
-    
     
     
     
@@ -331242,7 +331309,6 @@ XS(_wrap_csPixmap_DrawAlign__SWIG_0) {
     
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -331471,10 +331537,9 @@ XS(_wrap_csPixmap_DrawAlign) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -331528,8 +331593,8 @@ XS(_wrap_csPixmap_DrawTiled__SWIG_0) {
     int ecode7 = 0 ;
     int val8 ;
     int ecode8 = 0 ;
-    unsigned char val9 ;
-    int ecode9 = 0 ;
+    void *argp9 ;
+    int res9 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -331576,13 +331641,18 @@ XS(_wrap_csPixmap_DrawTiled__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csPixmap_DrawTiled" "', argument " "8"" of type '" "int""'");
     } 
     arg8 = static_cast< int >(val8);
-    ecode9 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
-    if (!SWIG_IsOK(ecode9)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csPixmap_DrawTiled" "', argument " "9"" of type '" "uint8""'");
-    } 
-    arg9 = static_cast< uint8 >(val9);
+    {
+      res9 = SWIG_ConvertPtr(ST(8), &argp9, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res9)) {
+        SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "csPixmap_DrawTiled" "', argument " "9"" of type '" "uint8""'"); 
+      }  
+      if (!argp9) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPixmap_DrawTiled" "', argument " "9"" of type '" "uint8""'");
+      } else {
+        arg9 = *(reinterpret_cast< uint8 * >(argp9));
+      }
+    }
     (arg1)->DrawTiled(arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9);
-    
     
     
     
@@ -331594,7 +331664,6 @@ XS(_wrap_csPixmap_DrawTiled__SWIG_0) {
     
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -331726,8 +331795,8 @@ XS(_wrap_csPixmap_DrawTiled__SWIG_2) {
     int ecode5 = 0 ;
     int val6 ;
     int ecode6 = 0 ;
-    unsigned char val7 ;
-    int ecode7 = 0 ;
+    void *argp7 ;
+    int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -331764,13 +331833,18 @@ XS(_wrap_csPixmap_DrawTiled__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPixmap_DrawTiled" "', argument " "6"" of type '" "int""'");
     } 
     arg6 = static_cast< int >(val6);
-    ecode7 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csPixmap_DrawTiled" "', argument " "7"" of type '" "uint8""'");
-    } 
-    arg7 = static_cast< uint8 >(val7);
+    {
+      res7 = SWIG_ConvertPtr(ST(6), &argp7, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res7)) {
+        SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "csPixmap_DrawTiled" "', argument " "7"" of type '" "uint8""'"); 
+      }  
+      if (!argp7) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPixmap_DrawTiled" "', argument " "7"" of type '" "uint8""'");
+      } else {
+        arg7 = *(reinterpret_cast< uint8 * >(argp7));
+      }
+    }
     (arg1)->DrawTiled(arg2,arg3,arg4,arg5,arg6,arg7);
-    
     
     
     
@@ -331780,7 +331854,6 @@ XS(_wrap_csPixmap_DrawTiled__SWIG_2) {
     
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -332009,10 +332082,9 @@ XS(_wrap_csPixmap_DrawTiled) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -332199,10 +332271,9 @@ XS(_wrap_csPixmap_DrawTiled) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_4;
       _ranki += _v*_pi;
@@ -332584,8 +332655,8 @@ XS(_wrap_csSimplePixmap_DrawScaled__SWIG_0) {
     int ecode5 = 0 ;
     int val6 ;
     int ecode6 = 0 ;
-    unsigned char val7 ;
-    int ecode7 = 0 ;
+    void *argp7 ;
+    int res7 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -332622,13 +332693,18 @@ XS(_wrap_csSimplePixmap_DrawScaled__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csSimplePixmap_DrawScaled" "', argument " "6"" of type '" "int""'");
     } 
     arg6 = static_cast< int >(val6);
-    ecode7 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
-    if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csSimplePixmap_DrawScaled" "', argument " "7"" of type '" "uint8""'");
-    } 
-    arg7 = static_cast< uint8 >(val7);
+    {
+      res7 = SWIG_ConvertPtr(ST(6), &argp7, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res7)) {
+        SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "csSimplePixmap_DrawScaled" "', argument " "7"" of type '" "uint8""'"); 
+      }  
+      if (!argp7) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSimplePixmap_DrawScaled" "', argument " "7"" of type '" "uint8""'");
+      } else {
+        arg7 = *(reinterpret_cast< uint8 * >(argp7));
+      }
+    }
     (arg1)->DrawScaled(arg2,arg3,arg4,arg5,arg6,arg7);
-    
     
     
     
@@ -332638,7 +332714,6 @@ XS(_wrap_csSimplePixmap_DrawScaled__SWIG_0) {
     
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -332867,10 +332942,9 @@ XS(_wrap_csSimplePixmap_DrawScaled) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(6), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -332924,8 +332998,8 @@ XS(_wrap_csSimplePixmap_DrawTiled__SWIG_0) {
     int ecode7 = 0 ;
     int val8 ;
     int ecode8 = 0 ;
-    unsigned char val9 ;
-    int ecode9 = 0 ;
+    void *argp9 ;
+    int res9 = 0 ;
     int argvi = 0;
     dXSARGS;
     
@@ -332972,13 +333046,18 @@ XS(_wrap_csSimplePixmap_DrawTiled__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csSimplePixmap_DrawTiled" "', argument " "8"" of type '" "int""'");
     } 
     arg8 = static_cast< int >(val8);
-    ecode9 = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
-    if (!SWIG_IsOK(ecode9)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csSimplePixmap_DrawTiled" "', argument " "9"" of type '" "uint8""'");
-    } 
-    arg9 = static_cast< uint8 >(val9);
+    {
+      res9 = SWIG_ConvertPtr(ST(8), &argp9, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res9)) {
+        SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "csSimplePixmap_DrawTiled" "', argument " "9"" of type '" "uint8""'"); 
+      }  
+      if (!argp9) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csSimplePixmap_DrawTiled" "', argument " "9"" of type '" "uint8""'");
+      } else {
+        arg9 = *(reinterpret_cast< uint8 * >(argp9));
+      }
+    }
     (arg1)->DrawTiled(arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9);
-    
     
     
     
@@ -332990,7 +333069,6 @@ XS(_wrap_csSimplePixmap_DrawTiled__SWIG_0) {
     
     XSRETURN(argvi);
   fail:
-    
     
     
     
@@ -333281,10 +333359,9 @@ XS(_wrap_csSimplePixmap_DrawTiled) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        {
-          int res = SWIG_AsVal_unsigned_SS_char SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
-          _v = SWIG_CheckState(res);
-        }
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(8), &vptr, SWIGTYPE_p_uint8_t, 0);
+        _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -346589,7 +346666,8 @@ static swig_type_info _swigt__p_size_t = {"_p_size_t", "size_t *", 0, 0, (void*)
 static swig_type_info _swigt__p_uint16_t = {"_p_uint16_t", "uint16 *|uint16_t *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint32_t = {"_p_uint32_t", "uint32_t *|uint32 *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint64_t = {"_p_uint64_t", "uint64_t *|uint64 *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_unsigned_char = {"_p_unsigned_char", "unsigned char *|uint8 *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_uint8_t = {"_p_uint8_t", "uint8 *|uint8_t *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_unsigned_char = {"_p_unsigned_char", "unsigned char *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_unsigned_int = {"_p_unsigned_int", "CS::StringIDValue *|unsigned int *|uint *|CS::Animation::ChannelID *|CS::Animation::StateID *|CS::Animation::KeyFrameID *|csTicks *|BoneID *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_unsigned_long = {"_p_unsigned_long", "unsigned long *|scfInterfaceID *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_unsigned_long_long = {"_p_unsigned_long_long", "ulonglong *|unsigned long long *", 0, 0, (void*)0, 0};
@@ -347625,6 +347703,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_uint16_t,
   &_swigt__p_uint32_t,
   &_swigt__p_uint64_t,
+  &_swigt__p_uint8_t,
   &_swigt__p_unsigned_char,
   &_swigt__p_unsigned_int,
   &_swigt__p_unsigned_long,
@@ -348661,6 +348740,7 @@ static swig_cast_info _swigc__p_size_t[] = {  {&_swigt__p_size_t, 0, 0, 0},{0, 0
 static swig_cast_info _swigc__p_uint16_t[] = {  {&_swigt__p_uint16_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint32_t[] = {  {&_swigt__p_uint32_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint64_t[] = {  {&_swigt__p_uint64_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_uint8_t[] = {  {&_swigt__p_uint8_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_unsigned_char[] = {  {&_swigt__p_unsigned_char, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_unsigned_int[] = {  {&_swigt__p_unsigned_int, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_unsigned_long[] = {  {&_swigt__p_unsigned_long, 0, 0, 0},{0, 0, 0, 0}};
@@ -349697,6 +349777,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_uint16_t,
   _swigc__p_uint32_t,
   _swigc__p_uint64_t,
+  _swigc__p_uint8_t,
   _swigc__p_unsigned_char,
   _swigc__p_unsigned_int,
   _swigc__p_unsigned_long,
