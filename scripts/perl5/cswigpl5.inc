@@ -169321,6 +169321,530 @@ XS(_wrap_iShaderManager_GetShaderCache) {
 }
 
 
+XS(_wrap_iShaderManager_AddSubShaderCache__SWIG_0) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    iHierarchicalCache *arg2 = (iHierarchicalCache *) 0 ;
+    int arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iShaderManager_AddSubShaderCache(self,cache,priority);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_AddSubShaderCache" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iHierarchicalCache, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_AddSubShaderCache" "', argument " "2"" of type '" "iHierarchicalCache *""'"); 
+    }
+    arg2 = reinterpret_cast< iHierarchicalCache * >(argp2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iShaderManager_AddSubShaderCache" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    (arg1)->AddSubShaderCache(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_AddSubShaderCache__SWIG_1) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    iHierarchicalCache *arg2 = (iHierarchicalCache *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShaderManager_AddSubShaderCache(self,cache);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_AddSubShaderCache" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iHierarchicalCache, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_AddSubShaderCache" "', argument " "2"" of type '" "iHierarchicalCache *""'"); 
+    }
+    arg2 = reinterpret_cast< iHierarchicalCache * >(argp2);
+    (arg1)->AddSubShaderCache(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_AddSubShaderCache) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iShaderManager, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iHierarchicalCache, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iShaderManager, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iHierarchicalCache, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iShaderManager_AddSubShaderCache__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iShaderManager_AddSubShaderCache__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iShaderManager_AddSubShaderCache'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iShaderManager_AddSubCacheDirectory__SWIG_0) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    char *arg2 = (char *) 0 ;
+    int arg3 ;
+    bool arg4 ;
+    iHierarchicalCache *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iShaderManager_AddSubCacheDirectory(self,cacheDir,priority,readOnly);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_AddSubCacheDirectory" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_AddSubCacheDirectory" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iShaderManager_AddSubCacheDirectory" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iShaderManager_AddSubCacheDirectory" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    result = (iHierarchicalCache *)(arg1)->AddSubCacheDirectory((char const *)arg2,arg3,arg4);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iHierarchicalCache, 0 | 0); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_AddSubCacheDirectory__SWIG_1) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    char *arg2 = (char *) 0 ;
+    int arg3 ;
+    iHierarchicalCache *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iShaderManager_AddSubCacheDirectory(self,cacheDir,priority);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_AddSubCacheDirectory" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_AddSubCacheDirectory" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iShaderManager_AddSubCacheDirectory" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    result = (iHierarchicalCache *)(arg1)->AddSubCacheDirectory((char const *)arg2,arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iHierarchicalCache, 0 | 0); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_AddSubCacheDirectory__SWIG_2) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    char *arg2 = (char *) 0 ;
+    iHierarchicalCache *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShaderManager_AddSubCacheDirectory(self,cacheDir);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_AddSubCacheDirectory" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_AddSubCacheDirectory" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (iHierarchicalCache *)(arg1)->AddSubCacheDirectory((char const *)arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iHierarchicalCache, 0 | 0); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_AddSubCacheDirectory) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iShaderManager, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iShaderManager, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+    if (items == 4) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iShaderManager, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iShaderManager_AddSubCacheDirectory__SWIG_2); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iShaderManager_AddSubCacheDirectory__SWIG_1); return;
+    case 3:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iShaderManager_AddSubCacheDirectory__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iShaderManager_AddSubCacheDirectory'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iShaderManager_RemoveSubShaderCache) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    iHierarchicalCache *arg2 = (iHierarchicalCache *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShaderManager_RemoveSubShaderCache(self,cache);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_RemoveSubShaderCache" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iHierarchicalCache, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderManager_RemoveSubShaderCache" "', argument " "2"" of type '" "iHierarchicalCache *""'"); 
+    }
+    arg2 = reinterpret_cast< iHierarchicalCache * >(argp2);
+    (arg1)->RemoveSubShaderCache(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderManager_RemoveAllSubShaderCaches) {
+  {
+    iShaderManager *arg1 = (iShaderManager *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iShaderManager_RemoveAllSubShaderCaches(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderManager_RemoveAllSubShaderCaches" "', argument " "1"" of type '" "iShaderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderManager * >(argp1);
+    (arg1)->RemoveAllSubShaderCaches();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iShaderManager_scfGetVersion) {
   {
     int result;
@@ -355841,6 +356365,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iShaderManager_GetActiveLights", _wrap_iShaderManager_GetActiveLights},
 {"cspacec::iShaderManager_GetSVNameStringset", _wrap_iShaderManager_GetSVNameStringset},
 {"cspacec::iShaderManager_GetShaderCache", _wrap_iShaderManager_GetShaderCache},
+{"cspacec::iShaderManager_AddSubShaderCache", _wrap_iShaderManager_AddSubShaderCache},
+{"cspacec::iShaderManager_AddSubCacheDirectory", _wrap_iShaderManager_AddSubCacheDirectory},
+{"cspacec::iShaderManager_RemoveSubShaderCache", _wrap_iShaderManager_RemoveSubShaderCache},
+{"cspacec::iShaderManager_RemoveAllSubShaderCaches", _wrap_iShaderManager_RemoveAllSubShaderCaches},
 {"cspacec::iShaderManager_scfGetVersion", _wrap_iShaderManager_scfGetVersion},
 {"cspacec::delete_iShaderManager", _wrap_delete_iShaderManager},
 {"cspacec::csShaderMetadata_description_set", _wrap_csShaderMetadata_description_set},
@@ -360847,6 +361375,21 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "TagRequired", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(TagRequired)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iShaderManager_cachePriorityLowest", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iShaderManager::cachePriorityLowest)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iShaderManager_cachePriorityGlobal", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iShaderManager::cachePriorityGlobal)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iShaderManager_cachePriorityApp", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iShaderManager::cachePriorityApp)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iShaderManager_cachePriorityUser", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iShaderManager::cachePriorityUser)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iShaderManager_cachePriorityHighest", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iShaderManager::cachePriorityHighest)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iShaderManager, (void*) "cspace::iShaderManager");
   SWIG_TypeClientData(SWIGTYPE_p_csShaderMetadata, (void*) "cspace::csShaderMetadata");
