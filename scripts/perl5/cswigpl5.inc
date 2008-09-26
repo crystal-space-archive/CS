@@ -2210,311 +2210,308 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_iLightIterator swig_types[762]
 #define SWIGTYPE_p_iLightList swig_types[763]
 #define SWIGTYPE_p_iLightVisibleCallback swig_types[764]
-#define SWIGTYPE_p_iLightingInfo swig_types[765]
-#define SWIGTYPE_p_iLightingProcessData swig_types[766]
-#define SWIGTYPE_p_iLightingProcessInfo swig_types[767]
-#define SWIGTYPE_p_iLoader swig_types[768]
-#define SWIGTYPE_p_iLoaderContext swig_types[769]
-#define SWIGTYPE_p_iLoaderPlugin swig_types[770]
-#define SWIGTYPE_p_iMapNode swig_types[771]
-#define SWIGTYPE_p_iMaterial swig_types[772]
-#define SWIGTYPE_p_iMaterialEngine swig_types[773]
-#define SWIGTYPE_p_iMaterialList swig_types[774]
-#define SWIGTYPE_p_iMaterialLoaderIterator swig_types[775]
-#define SWIGTYPE_p_iMaterialWrapper swig_types[776]
-#define SWIGTYPE_p_iMeshDrawCallback swig_types[777]
-#define SWIGTYPE_p_iMeshFactLoaderIterator swig_types[778]
-#define SWIGTYPE_p_iMeshFactoryList swig_types[779]
-#define SWIGTYPE_p_iMeshFactoryWrapper swig_types[780]
-#define SWIGTYPE_p_iMeshFactoryWrapperIterator swig_types[781]
-#define SWIGTYPE_p_iMeshGenerator swig_types[782]
-#define SWIGTYPE_p_iMeshList swig_types[783]
-#define SWIGTYPE_p_iMeshLoaderIterator swig_types[784]
-#define SWIGTYPE_p_iMeshObject swig_types[785]
-#define SWIGTYPE_p_iMeshObjectDrawCallback swig_types[786]
-#define SWIGTYPE_p_iMeshObjectFactory swig_types[787]
-#define SWIGTYPE_p_iMeshObjectType swig_types[788]
-#define SWIGTYPE_p_iMeshWrapper swig_types[789]
-#define SWIGTYPE_p_iMeshWrapperIterator swig_types[790]
-#define SWIGTYPE_p_iMissingLoaderData swig_types[791]
-#define SWIGTYPE_p_iMouseDriver swig_types[792]
-#define SWIGTYPE_p_iMovable swig_types[793]
-#define SWIGTYPE_p_iMovableListener swig_types[794]
-#define SWIGTYPE_p_iMovieRecorder swig_types[795]
-#define SWIGTYPE_p_iNativeWindow swig_types[796]
-#define SWIGTYPE_p_iNativeWindowManager swig_types[797]
-#define SWIGTYPE_p_iNovaHalo swig_types[798]
-#define SWIGTYPE_p_iODEAMotorJoint swig_types[799]
-#define SWIGTYPE_p_iODEBallJoint swig_types[800]
-#define SWIGTYPE_p_iODEDynamicState swig_types[801]
-#define SWIGTYPE_p_iODEDynamicSystemState swig_types[802]
-#define SWIGTYPE_p_iODEFrameUpdateCallback swig_types[803]
-#define SWIGTYPE_p_iODEGeneralJointState swig_types[804]
-#define SWIGTYPE_p_iODEHinge2Joint swig_types[805]
-#define SWIGTYPE_p_iODEHingeJoint swig_types[806]
-#define SWIGTYPE_p_iODEJointState swig_types[807]
-#define SWIGTYPE_p_iODESliderJoint swig_types[808]
-#define SWIGTYPE_p_iODEUniversalJoint swig_types[809]
-#define SWIGTYPE_p_iObject swig_types[810]
-#define SWIGTYPE_p_iObjectIterator swig_types[811]
-#define SWIGTYPE_p_iObjectModel swig_types[812]
-#define SWIGTYPE_p_iObjectModelListener swig_types[813]
-#define SWIGTYPE_p_iObjectNameChangeListener swig_types[814]
-#define SWIGTYPE_p_iObjectRegistry swig_types[815]
-#define SWIGTYPE_p_iObjectRegistryIterator swig_types[816]
-#define SWIGTYPE_p_iOffscreenCanvasCallback swig_types[817]
-#define SWIGTYPE_p_iParameterESM swig_types[818]
-#define SWIGTYPE_p_iParticleBuiltinEffectorFactory swig_types[819]
-#define SWIGTYPE_p_iParticleBuiltinEffectorForce swig_types[820]
-#define SWIGTYPE_p_iParticleBuiltinEffectorLinColor swig_types[821]
-#define SWIGTYPE_p_iParticleBuiltinEffectorVelocityField swig_types[822]
-#define SWIGTYPE_p_iParticleBuiltinEmitterBase swig_types[823]
-#define SWIGTYPE_p_iParticleBuiltinEmitterBox swig_types[824]
-#define SWIGTYPE_p_iParticleBuiltinEmitterCone swig_types[825]
-#define SWIGTYPE_p_iParticleBuiltinEmitterCylinder swig_types[826]
-#define SWIGTYPE_p_iParticleBuiltinEmitterFactory swig_types[827]
-#define SWIGTYPE_p_iParticleBuiltinEmitterSphere swig_types[828]
-#define SWIGTYPE_p_iParticleEffector swig_types[829]
-#define SWIGTYPE_p_iParticleEmitter swig_types[830]
-#define SWIGTYPE_p_iParticleSystem swig_types[831]
-#define SWIGTYPE_p_iParticleSystemBase swig_types[832]
-#define SWIGTYPE_p_iParticleSystemFactory swig_types[833]
-#define SWIGTYPE_p_iPath swig_types[834]
-#define SWIGTYPE_p_iPen swig_types[835]
-#define SWIGTYPE_p_iPerspectiveCamera swig_types[836]
-#define SWIGTYPE_p_iPluginIterator swig_types[837]
-#define SWIGTYPE_p_iPluginManager swig_types[838]
-#define SWIGTYPE_p_iPortal swig_types[839]
-#define SWIGTYPE_p_iPortalCallback swig_types[840]
-#define SWIGTYPE_p_iPortalContainer swig_types[841]
-#define SWIGTYPE_p_iProcTexCallback swig_types[842]
-#define SWIGTYPE_p_iProcTexture swig_types[843]
-#define SWIGTYPE_p_iProgressMeter swig_types[844]
-#define SWIGTYPE_p_iRenderBuffer swig_types[845]
-#define SWIGTYPE_p_iRenderLoop swig_types[846]
-#define SWIGTYPE_p_iRenderLoopManager swig_types[847]
-#define SWIGTYPE_p_iRenderManager swig_types[848]
-#define SWIGTYPE_p_iRenderManagerPostEffects swig_types[849]
-#define SWIGTYPE_p_iRenderManagerTargets swig_types[850]
-#define SWIGTYPE_p_iRenderStep swig_types[851]
-#define SWIGTYPE_p_iRenderStepContainer swig_types[852]
-#define SWIGTYPE_p_iRenderView swig_types[853]
-#define SWIGTYPE_p_iRendererLightmap swig_types[854]
-#define SWIGTYPE_p_iReporter swig_types[855]
-#define SWIGTYPE_p_iReporterIterator swig_types[856]
-#define SWIGTYPE_p_iReporterListener swig_types[857]
-#define SWIGTYPE_p_iRigidBody swig_types[858]
-#define SWIGTYPE_p_iSCF swig_types[859]
-#define SWIGTYPE_p_iSaver swig_types[860]
-#define SWIGTYPE_p_iSceneNode swig_types[861]
-#define SWIGTYPE_p_iSceneNodeArray swig_types[862]
-#define SWIGTYPE_p_iScript swig_types[863]
-#define SWIGTYPE_p_iScriptObject swig_types[864]
-#define SWIGTYPE_p_iScriptValue swig_types[865]
-#define SWIGTYPE_p_iSector swig_types[866]
-#define SWIGTYPE_p_iSectorCallback swig_types[867]
-#define SWIGTYPE_p_iSectorIterator swig_types[868]
-#define SWIGTYPE_p_iSectorList swig_types[869]
-#define SWIGTYPE_p_iSectorLoaderIterator swig_types[870]
-#define SWIGTYPE_p_iSectorMeshCallback swig_types[871]
-#define SWIGTYPE_p_iSequence swig_types[872]
-#define SWIGTYPE_p_iSequenceCondition swig_types[873]
-#define SWIGTYPE_p_iSequenceManager swig_types[874]
-#define SWIGTYPE_p_iSequenceOperation swig_types[875]
-#define SWIGTYPE_p_iSequenceTimedOperation swig_types[876]
-#define SWIGTYPE_p_iSequenceTrigger swig_types[877]
-#define SWIGTYPE_p_iSequenceWrapper swig_types[878]
-#define SWIGTYPE_p_iShader swig_types[879]
-#define SWIGTYPE_p_iShaderCompiler swig_types[880]
-#define SWIGTYPE_p_iShaderManager swig_types[881]
-#define SWIGTYPE_p_iShaderPriorityList swig_types[882]
-#define SWIGTYPE_p_iShaderVarStringSet swig_types[883]
-#define SWIGTYPE_p_iShaderVariableAccessor swig_types[884]
-#define SWIGTYPE_p_iShaderVariableContext swig_types[885]
-#define SWIGTYPE_p_iShadowBlockList swig_types[886]
-#define SWIGTYPE_p_iShadowCaster swig_types[887]
-#define SWIGTYPE_p_iShadowReceiver swig_types[888]
-#define SWIGTYPE_p_iSharedVarLoaderIterator swig_types[889]
-#define SWIGTYPE_p_iSharedVariable swig_types[890]
-#define SWIGTYPE_p_iSharedVariableList swig_types[891]
-#define SWIGTYPE_p_iSimpleFormerState swig_types[892]
-#define SWIGTYPE_p_iSkeleton swig_types[893]
-#define SWIGTYPE_p_iSkeleton2 swig_types[894]
-#define SWIGTYPE_p_iSkeletonAnimCallback2 swig_types[895]
-#define SWIGTYPE_p_iSkeletonAnimNode2 swig_types[896]
-#define SWIGTYPE_p_iSkeletonAnimNodeFactory2 swig_types[897]
-#define SWIGTYPE_p_iSkeletonAnimPacket2 swig_types[898]
-#define SWIGTYPE_p_iSkeletonAnimPacketFactory2 swig_types[899]
-#define SWIGTYPE_p_iSkeletonAnimation swig_types[900]
-#define SWIGTYPE_p_iSkeletonAnimation2 swig_types[901]
-#define SWIGTYPE_p_iSkeletonAnimationCallback swig_types[902]
-#define SWIGTYPE_p_iSkeletonAnimationInstance swig_types[903]
-#define SWIGTYPE_p_iSkeletonAnimationKeyFrame swig_types[904]
-#define SWIGTYPE_p_iSkeletonAnimationNode2 swig_types[905]
-#define SWIGTYPE_p_iSkeletonAnimationNodeFactory2 swig_types[906]
-#define SWIGTYPE_p_iSkeletonBlendNode2 swig_types[907]
-#define SWIGTYPE_p_iSkeletonBlendNodeFactory2 swig_types[908]
-#define SWIGTYPE_p_iSkeletonBone swig_types[909]
-#define SWIGTYPE_p_iSkeletonBoneFactory swig_types[910]
-#define SWIGTYPE_p_iSkeletonBoneRagdollInfo swig_types[911]
-#define SWIGTYPE_p_iSkeletonBoneUpdateCallback swig_types[912]
-#define SWIGTYPE_p_iSkeletonFSMNode2 swig_types[913]
-#define SWIGTYPE_p_iSkeletonFSMNodeFactory2 swig_types[914]
-#define SWIGTYPE_p_iSkeletonFactory swig_types[915]
-#define SWIGTYPE_p_iSkeletonFactory2 swig_types[916]
-#define SWIGTYPE_p_iSkeletonGraveyard swig_types[917]
-#define SWIGTYPE_p_iSkeletonManager2 swig_types[918]
-#define SWIGTYPE_p_iSkeletonPriorityNode2 swig_types[919]
-#define SWIGTYPE_p_iSkeletonPriorityNodeFactory2 swig_types[920]
-#define SWIGTYPE_p_iSkeletonRandomNode2 swig_types[921]
-#define SWIGTYPE_p_iSkeletonRandomNodeFactory2 swig_types[922]
-#define SWIGTYPE_p_iSkeletonSocket swig_types[923]
-#define SWIGTYPE_p_iSkeletonSocketFactory swig_types[924]
-#define SWIGTYPE_p_iSkeletonUpdateCallback swig_types[925]
-#define SWIGTYPE_p_iSndSysData swig_types[926]
-#define SWIGTYPE_p_iSndSysListener swig_types[927]
-#define SWIGTYPE_p_iSndSysListenerDoppler swig_types[928]
-#define SWIGTYPE_p_iSndSysLoader swig_types[929]
-#define SWIGTYPE_p_iSndSysManager swig_types[930]
-#define SWIGTYPE_p_iSndSysRenderer swig_types[931]
-#define SWIGTYPE_p_iSndSysRendererCallback swig_types[932]
-#define SWIGTYPE_p_iSndSysRendererOpenAL swig_types[933]
-#define SWIGTYPE_p_iSndSysRendererSoftware swig_types[934]
-#define SWIGTYPE_p_iSndSysSoftwareDriver swig_types[935]
-#define SWIGTYPE_p_iSndSysSoftwareFilter3D swig_types[936]
-#define SWIGTYPE_p_iSndSysSoftwareFilter3DProperties swig_types[937]
-#define SWIGTYPE_p_iSndSysSoftwareOutputFilter swig_types[938]
-#define SWIGTYPE_p_iSndSysSource swig_types[939]
-#define SWIGTYPE_p_iSndSysSource3D swig_types[940]
-#define SWIGTYPE_p_iSndSysSource3DDirectional swig_types[941]
-#define SWIGTYPE_p_iSndSysSource3DDirectionalSimple swig_types[942]
-#define SWIGTYPE_p_iSndSysSource3DDoppler swig_types[943]
-#define SWIGTYPE_p_iSndSysSourceOpenAL swig_types[944]
-#define SWIGTYPE_p_iSndSysSourceSoftware swig_types[945]
-#define SWIGTYPE_p_iSndSysSourceSoftware3D swig_types[946]
-#define SWIGTYPE_p_iSndSysStream swig_types[947]
-#define SWIGTYPE_p_iSndSysStreamCallback swig_types[948]
-#define SWIGTYPE_p_iSndSysWrapper swig_types[949]
-#define SWIGTYPE_p_iSprite2DFactoryState swig_types[950]
-#define SWIGTYPE_p_iSprite2DState swig_types[951]
-#define SWIGTYPE_p_iSprite2DUVAnimation swig_types[952]
-#define SWIGTYPE_p_iSprite2DUVAnimationFrame swig_types[953]
-#define SWIGTYPE_p_iSprite3DFactoryState swig_types[954]
-#define SWIGTYPE_p_iSprite3DState swig_types[955]
-#define SWIGTYPE_p_iSpriteAction swig_types[956]
-#define SWIGTYPE_p_iSpriteCal3DFactoryState swig_types[957]
-#define SWIGTYPE_p_iSpriteCal3DSocket swig_types[958]
-#define SWIGTYPE_p_iSpriteCal3DState swig_types[959]
-#define SWIGTYPE_p_iSpriteFrame swig_types[960]
-#define SWIGTYPE_p_iSpriteSocket swig_types[961]
-#define SWIGTYPE_p_iStandardReporterListener swig_types[962]
-#define SWIGTYPE_p_iStreamSource swig_types[963]
-#define SWIGTYPE_p_iString swig_types[964]
-#define SWIGTYPE_p_iStringArray swig_types[965]
-#define SWIGTYPE_p_iStringSet swig_types[966]
-#define SWIGTYPE_p_iStringSetBaseTCS__StringSetTag__General_t swig_types[967]
-#define SWIGTYPE_p_iStringSetBaseTCS__StringSetTag__ShaderVar_t swig_types[968]
-#define SWIGTYPE_p_iSuperLightmap swig_types[969]
-#define SWIGTYPE_p_iSystemOpenManager swig_types[970]
-#define SWIGTYPE_p_iTerraFormer swig_types[971]
-#define SWIGTYPE_p_iTerraSampler swig_types[972]
-#define SWIGTYPE_p_iTerrainCell swig_types[973]
-#define SWIGTYPE_p_iTerrainCellCollisionProperties swig_types[974]
-#define SWIGTYPE_p_iTerrainCellFeederProperties swig_types[975]
-#define SWIGTYPE_p_iTerrainCellHeightDataCallback swig_types[976]
-#define SWIGTYPE_p_iTerrainCellLoadCallback swig_types[977]
-#define SWIGTYPE_p_iTerrainCellRenderProperties swig_types[978]
-#define SWIGTYPE_p_iTerrainCollider swig_types[979]
-#define SWIGTYPE_p_iTerrainCollisionPairArray swig_types[980]
-#define SWIGTYPE_p_iTerrainDataFeeder swig_types[981]
-#define SWIGTYPE_p_iTerrainFactory swig_types[982]
-#define SWIGTYPE_p_iTerrainFactoryCell swig_types[983]
-#define SWIGTYPE_p_iTerrainFactoryState swig_types[984]
-#define SWIGTYPE_p_iTerrainObjectState swig_types[985]
-#define SWIGTYPE_p_iTerrainRenderer swig_types[986]
-#define SWIGTYPE_p_iTerrainSystem swig_types[987]
-#define SWIGTYPE_p_iTerrainVector3Array swig_types[988]
-#define SWIGTYPE_p_iTextureCallback swig_types[989]
-#define SWIGTYPE_p_iTextureFactory swig_types[990]
-#define SWIGTYPE_p_iTextureHandle swig_types[991]
-#define SWIGTYPE_p_iTextureList swig_types[992]
-#define SWIGTYPE_p_iTextureLoaderIterator swig_types[993]
-#define SWIGTYPE_p_iTextureManager swig_types[994]
-#define SWIGTYPE_p_iTextureWrapper swig_types[995]
-#define SWIGTYPE_p_iThreadManager swig_types[996]
-#define SWIGTYPE_p_iThreadReturn swig_types[997]
-#define SWIGTYPE_p_iThreadedLoader swig_types[998]
-#define SWIGTYPE_p_iTranslator swig_types[999]
-#define SWIGTYPE_p_iTriangleMesh swig_types[1000]
-#define SWIGTYPE_p_iTriangleMeshIterator swig_types[1001]
-#define SWIGTYPE_p_iVFS swig_types[1002]
-#define SWIGTYPE_p_iVerbosityManager swig_types[1003]
-#define SWIGTYPE_p_iView swig_types[1004]
-#define SWIGTYPE_p_iVirtualClock swig_types[1005]
-#define SWIGTYPE_p_iVisibilityCuller swig_types[1006]
-#define SWIGTYPE_p_iVisibilityCullerListener swig_types[1007]
-#define SWIGTYPE_p_iVisibilityObject swig_types[1008]
-#define SWIGTYPE_p_iVisibilityObjectIterator swig_types[1009]
-#define SWIGTYPE_p_int swig_types[1010]
-#define SWIGTYPE_p_int16_t swig_types[1011]
-#define SWIGTYPE_p_int64_t swig_types[1012]
-#define SWIGTYPE_p_int8_t swig_types[1013]
-#define SWIGTYPE_p_intptr_t swig_types[1014]
-#define SWIGTYPE_p_long_long swig_types[1015]
-#define SWIGTYPE_p_p_CS__Graphics__RenderMesh swig_types[1016]
-#define SWIGTYPE_p_p_char swig_types[1017]
-#define SWIGTYPE_p_p_csImageIOFileFormatDescription swig_types[1018]
-#define SWIGTYPE_p_p_csOrthoTransform swig_types[1019]
-#define SWIGTYPE_p_p_csPlane3 swig_types[1020]
-#define SWIGTYPE_p_p_csProcAnimated swig_types[1021]
-#define SWIGTYPE_p_p_csProcTexture swig_types[1022]
-#define SWIGTYPE_p_p_csReversibleTransform swig_types[1023]
-#define SWIGTYPE_p_p_csShaderVariable swig_types[1024]
-#define SWIGTYPE_p_p_csTriangleMinMax swig_types[1025]
-#define SWIGTYPE_p_p_csVector3 swig_types[1026]
-#define SWIGTYPE_p_p_iCollection swig_types[1027]
-#define SWIGTYPE_p_p_iCollider swig_types[1028]
-#define SWIGTYPE_p_p_iLight swig_types[1029]
-#define SWIGTYPE_p_p_iMaterialWrapper swig_types[1030]
-#define SWIGTYPE_p_p_iMeshWrapper swig_types[1031]
-#define SWIGTYPE_p_p_iPortal swig_types[1032]
-#define SWIGTYPE_p_p_iRenderBuffer swig_types[1033]
-#define SWIGTYPE_p_p_iSceneNode swig_types[1034]
-#define SWIGTYPE_p_p_iSector swig_types[1035]
-#define SWIGTYPE_p_p_iSharedVariable swig_types[1036]
-#define SWIGTYPE_p_p_iTextureHandle swig_types[1037]
-#define SWIGTYPE_p_p_iTextureWrapper swig_types[1038]
-#define SWIGTYPE_p_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1039]
-#define SWIGTYPE_p_p_void swig_types[1040]
-#define SWIGTYPE_p_scfFakeInterfaceTcsColliderWrapper_t swig_types[1041]
-#define SWIGTYPE_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1042]
-#define SWIGTYPE_p_scfImplementation1TcsImageBase_iImage_t swig_types[1043]
-#define SWIGTYPE_p_scfImplementation1TcsObject_iObject_t swig_types[1044]
-#define SWIGTYPE_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t swig_types[1045]
-#define SWIGTYPE_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t swig_types[1046]
-#define SWIGTYPE_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t swig_types[1047]
-#define SWIGTYPE_p_scfImplementation1TcsView_iView_t swig_types[1048]
-#define SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1049]
-#define SWIGTYPE_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1050]
-#define SWIGTYPE_p_scfImplementationExt1TcsPath_csObject_iPath_t swig_types[1051]
-#define SWIGTYPE_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1052]
-#define SWIGTYPE_p_scfInterfaceMetadata swig_types[1053]
-#define SWIGTYPE_p_scfInterfaceMetadataList swig_types[1054]
-#define SWIGTYPE_p_scfString swig_types[1055]
-#define SWIGTYPE_p_size_t swig_types[1056]
-#define SWIGTYPE_p_uint16_t swig_types[1057]
-#define SWIGTYPE_p_uint32_t swig_types[1058]
-#define SWIGTYPE_p_uint64_t swig_types[1059]
-#define SWIGTYPE_p_uint8_t swig_types[1060]
-#define SWIGTYPE_p_unsigned_char swig_types[1061]
-#define SWIGTYPE_p_unsigned_int swig_types[1062]
-#define SWIGTYPE_p_unsigned_long swig_types[1063]
-#define SWIGTYPE_p_unsigned_long_long swig_types[1064]
-#define SWIGTYPE_p_utf32_char swig_types[1065]
-#define SWIGTYPE_p_void swig_types[1066]
-#define SWIGTYPE_p_wchar_t swig_types[1067]
-static swig_type_info *swig_types[1069];
-static swig_module_info swig_module = {swig_types, 1068, 0, 0, 0, 0};
+#define SWIGTYPE_p_iLightingProcessData swig_types[765]
+#define SWIGTYPE_p_iLightingProcessInfo swig_types[766]
+#define SWIGTYPE_p_iLoader swig_types[767]
+#define SWIGTYPE_p_iLoaderContext swig_types[768]
+#define SWIGTYPE_p_iLoaderPlugin swig_types[769]
+#define SWIGTYPE_p_iMapNode swig_types[770]
+#define SWIGTYPE_p_iMaterial swig_types[771]
+#define SWIGTYPE_p_iMaterialEngine swig_types[772]
+#define SWIGTYPE_p_iMaterialList swig_types[773]
+#define SWIGTYPE_p_iMaterialLoaderIterator swig_types[774]
+#define SWIGTYPE_p_iMaterialWrapper swig_types[775]
+#define SWIGTYPE_p_iMeshDrawCallback swig_types[776]
+#define SWIGTYPE_p_iMeshFactLoaderIterator swig_types[777]
+#define SWIGTYPE_p_iMeshFactoryList swig_types[778]
+#define SWIGTYPE_p_iMeshFactoryWrapper swig_types[779]
+#define SWIGTYPE_p_iMeshFactoryWrapperIterator swig_types[780]
+#define SWIGTYPE_p_iMeshGenerator swig_types[781]
+#define SWIGTYPE_p_iMeshList swig_types[782]
+#define SWIGTYPE_p_iMeshLoaderIterator swig_types[783]
+#define SWIGTYPE_p_iMeshObject swig_types[784]
+#define SWIGTYPE_p_iMeshObjectDrawCallback swig_types[785]
+#define SWIGTYPE_p_iMeshObjectFactory swig_types[786]
+#define SWIGTYPE_p_iMeshObjectType swig_types[787]
+#define SWIGTYPE_p_iMeshWrapper swig_types[788]
+#define SWIGTYPE_p_iMeshWrapperIterator swig_types[789]
+#define SWIGTYPE_p_iMissingLoaderData swig_types[790]
+#define SWIGTYPE_p_iMouseDriver swig_types[791]
+#define SWIGTYPE_p_iMovable swig_types[792]
+#define SWIGTYPE_p_iMovableListener swig_types[793]
+#define SWIGTYPE_p_iMovieRecorder swig_types[794]
+#define SWIGTYPE_p_iNativeWindow swig_types[795]
+#define SWIGTYPE_p_iNativeWindowManager swig_types[796]
+#define SWIGTYPE_p_iNovaHalo swig_types[797]
+#define SWIGTYPE_p_iODEAMotorJoint swig_types[798]
+#define SWIGTYPE_p_iODEBallJoint swig_types[799]
+#define SWIGTYPE_p_iODEDynamicState swig_types[800]
+#define SWIGTYPE_p_iODEDynamicSystemState swig_types[801]
+#define SWIGTYPE_p_iODEFrameUpdateCallback swig_types[802]
+#define SWIGTYPE_p_iODEGeneralJointState swig_types[803]
+#define SWIGTYPE_p_iODEHinge2Joint swig_types[804]
+#define SWIGTYPE_p_iODEHingeJoint swig_types[805]
+#define SWIGTYPE_p_iODEJointState swig_types[806]
+#define SWIGTYPE_p_iODESliderJoint swig_types[807]
+#define SWIGTYPE_p_iODEUniversalJoint swig_types[808]
+#define SWIGTYPE_p_iObject swig_types[809]
+#define SWIGTYPE_p_iObjectIterator swig_types[810]
+#define SWIGTYPE_p_iObjectModel swig_types[811]
+#define SWIGTYPE_p_iObjectModelListener swig_types[812]
+#define SWIGTYPE_p_iObjectNameChangeListener swig_types[813]
+#define SWIGTYPE_p_iObjectRegistry swig_types[814]
+#define SWIGTYPE_p_iObjectRegistryIterator swig_types[815]
+#define SWIGTYPE_p_iOffscreenCanvasCallback swig_types[816]
+#define SWIGTYPE_p_iParameterESM swig_types[817]
+#define SWIGTYPE_p_iParticleBuiltinEffectorFactory swig_types[818]
+#define SWIGTYPE_p_iParticleBuiltinEffectorForce swig_types[819]
+#define SWIGTYPE_p_iParticleBuiltinEffectorLinColor swig_types[820]
+#define SWIGTYPE_p_iParticleBuiltinEffectorVelocityField swig_types[821]
+#define SWIGTYPE_p_iParticleBuiltinEmitterBase swig_types[822]
+#define SWIGTYPE_p_iParticleBuiltinEmitterBox swig_types[823]
+#define SWIGTYPE_p_iParticleBuiltinEmitterCone swig_types[824]
+#define SWIGTYPE_p_iParticleBuiltinEmitterCylinder swig_types[825]
+#define SWIGTYPE_p_iParticleBuiltinEmitterFactory swig_types[826]
+#define SWIGTYPE_p_iParticleBuiltinEmitterSphere swig_types[827]
+#define SWIGTYPE_p_iParticleEffector swig_types[828]
+#define SWIGTYPE_p_iParticleEmitter swig_types[829]
+#define SWIGTYPE_p_iParticleSystem swig_types[830]
+#define SWIGTYPE_p_iParticleSystemBase swig_types[831]
+#define SWIGTYPE_p_iParticleSystemFactory swig_types[832]
+#define SWIGTYPE_p_iPath swig_types[833]
+#define SWIGTYPE_p_iPen swig_types[834]
+#define SWIGTYPE_p_iPerspectiveCamera swig_types[835]
+#define SWIGTYPE_p_iPluginIterator swig_types[836]
+#define SWIGTYPE_p_iPluginManager swig_types[837]
+#define SWIGTYPE_p_iPortal swig_types[838]
+#define SWIGTYPE_p_iPortalCallback swig_types[839]
+#define SWIGTYPE_p_iPortalContainer swig_types[840]
+#define SWIGTYPE_p_iProcTexCallback swig_types[841]
+#define SWIGTYPE_p_iProcTexture swig_types[842]
+#define SWIGTYPE_p_iProgressMeter swig_types[843]
+#define SWIGTYPE_p_iRenderBuffer swig_types[844]
+#define SWIGTYPE_p_iRenderLoop swig_types[845]
+#define SWIGTYPE_p_iRenderLoopManager swig_types[846]
+#define SWIGTYPE_p_iRenderManager swig_types[847]
+#define SWIGTYPE_p_iRenderManagerPostEffects swig_types[848]
+#define SWIGTYPE_p_iRenderManagerTargets swig_types[849]
+#define SWIGTYPE_p_iRenderStep swig_types[850]
+#define SWIGTYPE_p_iRenderStepContainer swig_types[851]
+#define SWIGTYPE_p_iRenderView swig_types[852]
+#define SWIGTYPE_p_iRendererLightmap swig_types[853]
+#define SWIGTYPE_p_iReporter swig_types[854]
+#define SWIGTYPE_p_iReporterIterator swig_types[855]
+#define SWIGTYPE_p_iReporterListener swig_types[856]
+#define SWIGTYPE_p_iRigidBody swig_types[857]
+#define SWIGTYPE_p_iSCF swig_types[858]
+#define SWIGTYPE_p_iSaver swig_types[859]
+#define SWIGTYPE_p_iSceneNode swig_types[860]
+#define SWIGTYPE_p_iSceneNodeArray swig_types[861]
+#define SWIGTYPE_p_iScript swig_types[862]
+#define SWIGTYPE_p_iScriptObject swig_types[863]
+#define SWIGTYPE_p_iScriptValue swig_types[864]
+#define SWIGTYPE_p_iSector swig_types[865]
+#define SWIGTYPE_p_iSectorCallback swig_types[866]
+#define SWIGTYPE_p_iSectorIterator swig_types[867]
+#define SWIGTYPE_p_iSectorList swig_types[868]
+#define SWIGTYPE_p_iSectorLoaderIterator swig_types[869]
+#define SWIGTYPE_p_iSectorMeshCallback swig_types[870]
+#define SWIGTYPE_p_iSequence swig_types[871]
+#define SWIGTYPE_p_iSequenceCondition swig_types[872]
+#define SWIGTYPE_p_iSequenceManager swig_types[873]
+#define SWIGTYPE_p_iSequenceOperation swig_types[874]
+#define SWIGTYPE_p_iSequenceTimedOperation swig_types[875]
+#define SWIGTYPE_p_iSequenceTrigger swig_types[876]
+#define SWIGTYPE_p_iSequenceWrapper swig_types[877]
+#define SWIGTYPE_p_iShader swig_types[878]
+#define SWIGTYPE_p_iShaderCompiler swig_types[879]
+#define SWIGTYPE_p_iShaderManager swig_types[880]
+#define SWIGTYPE_p_iShaderPriorityList swig_types[881]
+#define SWIGTYPE_p_iShaderVarStringSet swig_types[882]
+#define SWIGTYPE_p_iShaderVariableAccessor swig_types[883]
+#define SWIGTYPE_p_iShaderVariableContext swig_types[884]
+#define SWIGTYPE_p_iShadowBlockList swig_types[885]
+#define SWIGTYPE_p_iSharedVarLoaderIterator swig_types[886]
+#define SWIGTYPE_p_iSharedVariable swig_types[887]
+#define SWIGTYPE_p_iSharedVariableList swig_types[888]
+#define SWIGTYPE_p_iSimpleFormerState swig_types[889]
+#define SWIGTYPE_p_iSkeleton swig_types[890]
+#define SWIGTYPE_p_iSkeleton2 swig_types[891]
+#define SWIGTYPE_p_iSkeletonAnimCallback2 swig_types[892]
+#define SWIGTYPE_p_iSkeletonAnimNode2 swig_types[893]
+#define SWIGTYPE_p_iSkeletonAnimNodeFactory2 swig_types[894]
+#define SWIGTYPE_p_iSkeletonAnimPacket2 swig_types[895]
+#define SWIGTYPE_p_iSkeletonAnimPacketFactory2 swig_types[896]
+#define SWIGTYPE_p_iSkeletonAnimation swig_types[897]
+#define SWIGTYPE_p_iSkeletonAnimation2 swig_types[898]
+#define SWIGTYPE_p_iSkeletonAnimationCallback swig_types[899]
+#define SWIGTYPE_p_iSkeletonAnimationInstance swig_types[900]
+#define SWIGTYPE_p_iSkeletonAnimationKeyFrame swig_types[901]
+#define SWIGTYPE_p_iSkeletonAnimationNode2 swig_types[902]
+#define SWIGTYPE_p_iSkeletonAnimationNodeFactory2 swig_types[903]
+#define SWIGTYPE_p_iSkeletonBlendNode2 swig_types[904]
+#define SWIGTYPE_p_iSkeletonBlendNodeFactory2 swig_types[905]
+#define SWIGTYPE_p_iSkeletonBone swig_types[906]
+#define SWIGTYPE_p_iSkeletonBoneFactory swig_types[907]
+#define SWIGTYPE_p_iSkeletonBoneRagdollInfo swig_types[908]
+#define SWIGTYPE_p_iSkeletonBoneUpdateCallback swig_types[909]
+#define SWIGTYPE_p_iSkeletonFSMNode2 swig_types[910]
+#define SWIGTYPE_p_iSkeletonFSMNodeFactory2 swig_types[911]
+#define SWIGTYPE_p_iSkeletonFactory swig_types[912]
+#define SWIGTYPE_p_iSkeletonFactory2 swig_types[913]
+#define SWIGTYPE_p_iSkeletonGraveyard swig_types[914]
+#define SWIGTYPE_p_iSkeletonManager2 swig_types[915]
+#define SWIGTYPE_p_iSkeletonPriorityNode2 swig_types[916]
+#define SWIGTYPE_p_iSkeletonPriorityNodeFactory2 swig_types[917]
+#define SWIGTYPE_p_iSkeletonRandomNode2 swig_types[918]
+#define SWIGTYPE_p_iSkeletonRandomNodeFactory2 swig_types[919]
+#define SWIGTYPE_p_iSkeletonSocket swig_types[920]
+#define SWIGTYPE_p_iSkeletonSocketFactory swig_types[921]
+#define SWIGTYPE_p_iSkeletonUpdateCallback swig_types[922]
+#define SWIGTYPE_p_iSndSysData swig_types[923]
+#define SWIGTYPE_p_iSndSysListener swig_types[924]
+#define SWIGTYPE_p_iSndSysListenerDoppler swig_types[925]
+#define SWIGTYPE_p_iSndSysLoader swig_types[926]
+#define SWIGTYPE_p_iSndSysManager swig_types[927]
+#define SWIGTYPE_p_iSndSysRenderer swig_types[928]
+#define SWIGTYPE_p_iSndSysRendererCallback swig_types[929]
+#define SWIGTYPE_p_iSndSysRendererOpenAL swig_types[930]
+#define SWIGTYPE_p_iSndSysRendererSoftware swig_types[931]
+#define SWIGTYPE_p_iSndSysSoftwareDriver swig_types[932]
+#define SWIGTYPE_p_iSndSysSoftwareFilter3D swig_types[933]
+#define SWIGTYPE_p_iSndSysSoftwareFilter3DProperties swig_types[934]
+#define SWIGTYPE_p_iSndSysSoftwareOutputFilter swig_types[935]
+#define SWIGTYPE_p_iSndSysSource swig_types[936]
+#define SWIGTYPE_p_iSndSysSource3D swig_types[937]
+#define SWIGTYPE_p_iSndSysSource3DDirectional swig_types[938]
+#define SWIGTYPE_p_iSndSysSource3DDirectionalSimple swig_types[939]
+#define SWIGTYPE_p_iSndSysSource3DDoppler swig_types[940]
+#define SWIGTYPE_p_iSndSysSourceOpenAL swig_types[941]
+#define SWIGTYPE_p_iSndSysSourceSoftware swig_types[942]
+#define SWIGTYPE_p_iSndSysSourceSoftware3D swig_types[943]
+#define SWIGTYPE_p_iSndSysStream swig_types[944]
+#define SWIGTYPE_p_iSndSysStreamCallback swig_types[945]
+#define SWIGTYPE_p_iSndSysWrapper swig_types[946]
+#define SWIGTYPE_p_iSprite2DFactoryState swig_types[947]
+#define SWIGTYPE_p_iSprite2DState swig_types[948]
+#define SWIGTYPE_p_iSprite2DUVAnimation swig_types[949]
+#define SWIGTYPE_p_iSprite2DUVAnimationFrame swig_types[950]
+#define SWIGTYPE_p_iSprite3DFactoryState swig_types[951]
+#define SWIGTYPE_p_iSprite3DState swig_types[952]
+#define SWIGTYPE_p_iSpriteAction swig_types[953]
+#define SWIGTYPE_p_iSpriteCal3DFactoryState swig_types[954]
+#define SWIGTYPE_p_iSpriteCal3DSocket swig_types[955]
+#define SWIGTYPE_p_iSpriteCal3DState swig_types[956]
+#define SWIGTYPE_p_iSpriteFrame swig_types[957]
+#define SWIGTYPE_p_iSpriteSocket swig_types[958]
+#define SWIGTYPE_p_iStandardReporterListener swig_types[959]
+#define SWIGTYPE_p_iStreamSource swig_types[960]
+#define SWIGTYPE_p_iString swig_types[961]
+#define SWIGTYPE_p_iStringArray swig_types[962]
+#define SWIGTYPE_p_iStringSet swig_types[963]
+#define SWIGTYPE_p_iStringSetBaseTCS__StringSetTag__General_t swig_types[964]
+#define SWIGTYPE_p_iStringSetBaseTCS__StringSetTag__ShaderVar_t swig_types[965]
+#define SWIGTYPE_p_iSuperLightmap swig_types[966]
+#define SWIGTYPE_p_iSystemOpenManager swig_types[967]
+#define SWIGTYPE_p_iTerraFormer swig_types[968]
+#define SWIGTYPE_p_iTerraSampler swig_types[969]
+#define SWIGTYPE_p_iTerrainCell swig_types[970]
+#define SWIGTYPE_p_iTerrainCellCollisionProperties swig_types[971]
+#define SWIGTYPE_p_iTerrainCellFeederProperties swig_types[972]
+#define SWIGTYPE_p_iTerrainCellHeightDataCallback swig_types[973]
+#define SWIGTYPE_p_iTerrainCellLoadCallback swig_types[974]
+#define SWIGTYPE_p_iTerrainCellRenderProperties swig_types[975]
+#define SWIGTYPE_p_iTerrainCollider swig_types[976]
+#define SWIGTYPE_p_iTerrainCollisionPairArray swig_types[977]
+#define SWIGTYPE_p_iTerrainDataFeeder swig_types[978]
+#define SWIGTYPE_p_iTerrainFactory swig_types[979]
+#define SWIGTYPE_p_iTerrainFactoryCell swig_types[980]
+#define SWIGTYPE_p_iTerrainFactoryState swig_types[981]
+#define SWIGTYPE_p_iTerrainObjectState swig_types[982]
+#define SWIGTYPE_p_iTerrainRenderer swig_types[983]
+#define SWIGTYPE_p_iTerrainSystem swig_types[984]
+#define SWIGTYPE_p_iTerrainVector3Array swig_types[985]
+#define SWIGTYPE_p_iTextureCallback swig_types[986]
+#define SWIGTYPE_p_iTextureFactory swig_types[987]
+#define SWIGTYPE_p_iTextureHandle swig_types[988]
+#define SWIGTYPE_p_iTextureList swig_types[989]
+#define SWIGTYPE_p_iTextureLoaderIterator swig_types[990]
+#define SWIGTYPE_p_iTextureManager swig_types[991]
+#define SWIGTYPE_p_iTextureWrapper swig_types[992]
+#define SWIGTYPE_p_iThreadManager swig_types[993]
+#define SWIGTYPE_p_iThreadReturn swig_types[994]
+#define SWIGTYPE_p_iThreadedLoader swig_types[995]
+#define SWIGTYPE_p_iTranslator swig_types[996]
+#define SWIGTYPE_p_iTriangleMesh swig_types[997]
+#define SWIGTYPE_p_iTriangleMeshIterator swig_types[998]
+#define SWIGTYPE_p_iVFS swig_types[999]
+#define SWIGTYPE_p_iVerbosityManager swig_types[1000]
+#define SWIGTYPE_p_iView swig_types[1001]
+#define SWIGTYPE_p_iVirtualClock swig_types[1002]
+#define SWIGTYPE_p_iVisibilityCuller swig_types[1003]
+#define SWIGTYPE_p_iVisibilityCullerListener swig_types[1004]
+#define SWIGTYPE_p_iVisibilityObject swig_types[1005]
+#define SWIGTYPE_p_iVisibilityObjectIterator swig_types[1006]
+#define SWIGTYPE_p_int swig_types[1007]
+#define SWIGTYPE_p_int16_t swig_types[1008]
+#define SWIGTYPE_p_int64_t swig_types[1009]
+#define SWIGTYPE_p_int8_t swig_types[1010]
+#define SWIGTYPE_p_intptr_t swig_types[1011]
+#define SWIGTYPE_p_long_long swig_types[1012]
+#define SWIGTYPE_p_p_CS__Graphics__RenderMesh swig_types[1013]
+#define SWIGTYPE_p_p_char swig_types[1014]
+#define SWIGTYPE_p_p_csImageIOFileFormatDescription swig_types[1015]
+#define SWIGTYPE_p_p_csOrthoTransform swig_types[1016]
+#define SWIGTYPE_p_p_csPlane3 swig_types[1017]
+#define SWIGTYPE_p_p_csProcAnimated swig_types[1018]
+#define SWIGTYPE_p_p_csProcTexture swig_types[1019]
+#define SWIGTYPE_p_p_csReversibleTransform swig_types[1020]
+#define SWIGTYPE_p_p_csShaderVariable swig_types[1021]
+#define SWIGTYPE_p_p_csTriangleMinMax swig_types[1022]
+#define SWIGTYPE_p_p_csVector3 swig_types[1023]
+#define SWIGTYPE_p_p_iCollection swig_types[1024]
+#define SWIGTYPE_p_p_iCollider swig_types[1025]
+#define SWIGTYPE_p_p_iLight swig_types[1026]
+#define SWIGTYPE_p_p_iMaterialWrapper swig_types[1027]
+#define SWIGTYPE_p_p_iMeshWrapper swig_types[1028]
+#define SWIGTYPE_p_p_iPortal swig_types[1029]
+#define SWIGTYPE_p_p_iRenderBuffer swig_types[1030]
+#define SWIGTYPE_p_p_iSceneNode swig_types[1031]
+#define SWIGTYPE_p_p_iSector swig_types[1032]
+#define SWIGTYPE_p_p_iSharedVariable swig_types[1033]
+#define SWIGTYPE_p_p_iTextureHandle swig_types[1034]
+#define SWIGTYPE_p_p_iTextureWrapper swig_types[1035]
+#define SWIGTYPE_p_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1036]
+#define SWIGTYPE_p_p_void swig_types[1037]
+#define SWIGTYPE_p_scfFakeInterfaceTcsColliderWrapper_t swig_types[1038]
+#define SWIGTYPE_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[1039]
+#define SWIGTYPE_p_scfImplementation1TcsImageBase_iImage_t swig_types[1040]
+#define SWIGTYPE_p_scfImplementation1TcsObject_iObject_t swig_types[1041]
+#define SWIGTYPE_p_scfImplementation1TcsTriangleMeshBox_iTriangleMesh_t swig_types[1042]
+#define SWIGTYPE_p_scfImplementation1TcsTriangleMeshPointer_iTriangleMesh_t swig_types[1043]
+#define SWIGTYPE_p_scfImplementation1TcsTriangleMesh_iTriangleMesh_t swig_types[1044]
+#define SWIGTYPE_p_scfImplementation1TcsView_iView_t swig_types[1045]
+#define SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[1046]
+#define SWIGTYPE_p_scfImplementationExt1TcsColliderWrapper_csObject_scfFakeInterfaceTcsColliderWrapper_t_t swig_types[1047]
+#define SWIGTYPE_p_scfImplementationExt1TcsPath_csObject_iPath_t swig_types[1048]
+#define SWIGTYPE_p_scfImplementationExt2TcsProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1049]
+#define SWIGTYPE_p_scfInterfaceMetadata swig_types[1050]
+#define SWIGTYPE_p_scfInterfaceMetadataList swig_types[1051]
+#define SWIGTYPE_p_scfString swig_types[1052]
+#define SWIGTYPE_p_size_t swig_types[1053]
+#define SWIGTYPE_p_uint16_t swig_types[1054]
+#define SWIGTYPE_p_uint32_t swig_types[1055]
+#define SWIGTYPE_p_uint64_t swig_types[1056]
+#define SWIGTYPE_p_uint8_t swig_types[1057]
+#define SWIGTYPE_p_unsigned_char swig_types[1058]
+#define SWIGTYPE_p_unsigned_int swig_types[1059]
+#define SWIGTYPE_p_unsigned_long swig_types[1060]
+#define SWIGTYPE_p_unsigned_long_long swig_types[1061]
+#define SWIGTYPE_p_utf32_char swig_types[1062]
+#define SWIGTYPE_p_void swig_types[1063]
+#define SWIGTYPE_p_wchar_t swig_types[1064]
+static swig_type_info *swig_types[1066];
+static swig_module_info swig_module = {swig_types, 1065, 0, 0, 0, 0};
 #define SWIG_TypeQuery(name) SWIG_TypeQueryModule(&swig_module, &swig_module, name)
 #define SWIG_MangledTypeQuery(name) SWIG_MangledTypeQueryModule(&swig_module, &swig_module, name)
 
@@ -290045,107 +290042,6 @@ XS(_wrap_iLight_GetLightNumber) {
 }
 
 
-XS(_wrap_iLight_AddAffectedLightingInfo) {
-  {
-    iLight *arg1 = (iLight *) 0 ;
-    iLightingInfo *arg2 = (iLightingInfo *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iLight_AddAffectedLightingInfo(self,li);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLight, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_AddAffectedLightingInfo" "', argument " "1"" of type '" "iLight *""'"); 
-    }
-    arg1 = reinterpret_cast< iLight * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iLightingInfo, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLight_AddAffectedLightingInfo" "', argument " "2"" of type '" "iLightingInfo *""'"); 
-    }
-    arg2 = reinterpret_cast< iLightingInfo * >(argp2);
-    (arg1)->AddAffectedLightingInfo(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iLight_RemoveAffectedLightingInfo) {
-  {
-    iLight *arg1 = (iLight *) 0 ;
-    iLightingInfo *arg2 = (iLightingInfo *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iLight_RemoveAffectedLightingInfo(self,li);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLight, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_RemoveAffectedLightingInfo" "', argument " "1"" of type '" "iLight *""'"); 
-    }
-    arg1 = reinterpret_cast< iLight * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iLightingInfo, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iLight_RemoveAffectedLightingInfo" "', argument " "2"" of type '" "iLightingInfo *""'"); 
-    }
-    arg2 = reinterpret_cast< iLightingInfo * >(argp2);
-    (arg1)->RemoveAffectedLightingInfo(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iLight_Setup) {
-  {
-    iLight *arg1 = (iLight *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iLight_Setup(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLight, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_Setup" "', argument " "1"" of type '" "iLight *""'"); 
-    }
-    arg1 = reinterpret_cast< iLight * >(argp1);
-    (arg1)->Setup();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iLight_GetSVContext) {
   {
     iLight *arg1 = (iLight *) 0 ;
@@ -293391,141 +293287,6 @@ XS(_wrap_iSector_GetLights) {
 }
 
 
-XS(_wrap_iSector_ShineLights__SWIG_0) {
-  {
-    iSector *arg1 = (iSector *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iSector_ShineLights(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSector_ShineLights" "', argument " "1"" of type '" "iSector *""'"); 
-    }
-    arg1 = reinterpret_cast< iSector * >(argp1);
-    (arg1)->ShineLights();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iSector_ShineLights__SWIG_1) {
-  {
-    iSector *arg1 = (iSector *) 0 ;
-    iMeshWrapper *arg2 = (iMeshWrapper *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iSector_ShineLights(self,iMeshWrapper *);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSector_ShineLights" "', argument " "1"" of type '" "iSector *""'"); 
-    }
-    arg1 = reinterpret_cast< iSector * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSector_ShineLights" "', argument " "2"" of type '" "iMeshWrapper *""'"); 
-    }
-    arg2 = reinterpret_cast< iMeshWrapper * >(argp2);
-    (arg1)->ShineLights(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iSector_ShineLights) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iSector, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_1:
-    
-    if (items == 2) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iSector, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iMeshWrapper, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSector_ShineLights__SWIG_0); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSector_ShineLights__SWIG_1); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'iSector_ShineLights'");
-  XSRETURN(0);
-}
-
-
 XS(_wrap_iSector_SetDynamicAmbientLight) {
   {
     iSector *arg1 = (iSector *) 0 ;
@@ -293869,43 +293630,6 @@ XS(_wrap_iSector_GetVisibilityCuller) {
     
     XSRETURN(argvi);
   fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iSector_CheckFrustum) {
-  {
-    iSector *arg1 = (iSector *) 0 ;
-    iFrustumView *arg2 = (iFrustumView *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iSector_CheckFrustum(self,lview);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSector_CheckFrustum" "', argument " "1"" of type '" "iSector *""'"); 
-    }
-    arg1 = reinterpret_cast< iSector * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iFrustumView, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSector_CheckFrustum" "', argument " "2"" of type '" "iFrustumView *""'"); 
-    }
-    arg2 = reinterpret_cast< iFrustumView * >(argp2);
-    (arg1)->CheckFrustum(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
     
     SWIG_croak_null();
   }
@@ -295880,294 +295604,6 @@ XS(_wrap_iEngine_PrepareMeshes) {
     arg1 = reinterpret_cast< iEngine * >(argp1);
     (arg1)->PrepareMeshes();
     
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iEngine_ShineLights__SWIG_0) {
-  {
-    iEngine *arg1 = (iEngine *) 0 ;
-    iCollection *arg2 = (iCollection *) 0 ;
-    iProgressMeter *arg3 = (iProgressMeter *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 = 0 ;
-    int res3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iEngine_ShineLights(self,base,meter);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_ShineLights" "', argument " "1"" of type '" "iEngine *""'"); 
-    }
-    arg1 = reinterpret_cast< iEngine * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollection, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEngine_ShineLights" "', argument " "2"" of type '" "iCollection *""'"); 
-    }
-    arg2 = reinterpret_cast< iCollection * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iProgressMeter, 0 |  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iEngine_ShineLights" "', argument " "3"" of type '" "iProgressMeter *""'"); 
-    }
-    arg3 = reinterpret_cast< iProgressMeter * >(argp3);
-    (arg1)->ShineLights(arg2,arg3);
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iEngine_ShineLights__SWIG_1) {
-  {
-    iEngine *arg1 = (iEngine *) 0 ;
-    iCollection *arg2 = (iCollection *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iEngine_ShineLights(self,base);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_ShineLights" "', argument " "1"" of type '" "iEngine *""'"); 
-    }
-    arg1 = reinterpret_cast< iEngine * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollection, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEngine_ShineLights" "', argument " "2"" of type '" "iCollection *""'"); 
-    }
-    arg2 = reinterpret_cast< iCollection * >(argp2);
-    (arg1)->ShineLights(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iEngine_ShineLights__SWIG_2) {
-  {
-    iEngine *arg1 = (iEngine *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iEngine_ShineLights(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_ShineLights" "', argument " "1"" of type '" "iEngine *""'"); 
-    }
-    arg1 = reinterpret_cast< iEngine * >(argp1);
-    (arg1)->ShineLights();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iEngine_ShineLights) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEngine, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_1:
-    
-    if (items == 2) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEngine, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollection, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-    if (items == 3) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEngine, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iCollection, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_iProgressMeter, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_3;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 3;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_3:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEngine_ShineLights__SWIG_2); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEngine_ShineLights__SWIG_1); return;
-    case 3:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEngine_ShineLights__SWIG_0); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'iEngine_ShineLights'");
-  XSRETURN(0);
-}
-
-
-XS(_wrap_iEngine_SetLightingCacheMode) {
-  {
-    iEngine *arg1 = (iEngine *) 0 ;
-    int arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iEngine_SetLightingCacheMode(self,mode);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_SetLightingCacheMode" "', argument " "1"" of type '" "iEngine *""'"); 
-    }
-    arg1 = reinterpret_cast< iEngine * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iEngine_SetLightingCacheMode" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    (arg1)->SetLightingCacheMode(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iEngine_GetLightingCacheMode) {
-  {
-    iEngine *arg1 = (iEngine *) 0 ;
-    int result;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iEngine_GetLightingCacheMode(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_GetLightingCacheMode" "', argument " "1"" of type '" "iEngine *""'"); 
-    }
-    arg1 = reinterpret_cast< iEngine * >(argp1);
-    result = (int)(arg1)->GetLightingCacheMode();
-    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -315387,90 +314823,6 @@ XS(_wrap_iMeshWrapper_GetPortalContainer) {
 }
 
 
-XS(_wrap_iMeshWrapper_GetLightingInfo) {
-  {
-    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    iLightingInfo *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iMeshWrapper_GetLightingInfo(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_GetLightingInfo" "', argument " "1"" of type '" "iMeshWrapper const *""'"); 
-    }
-    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
-    result = (iLightingInfo *)((iMeshWrapper const *)arg1)->GetLightingInfo();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iLightingInfo, 0 | 0); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iMeshWrapper_GetShadowReceiver) {
-  {
-    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    iShadowReceiver *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iMeshWrapper_GetShadowReceiver(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_GetShadowReceiver" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
-    }
-    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
-    result = (iShadowReceiver *)(arg1)->GetShadowReceiver();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShadowReceiver, 0 | 0); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iMeshWrapper_GetShadowCaster) {
-  {
-    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    iShadowCaster *result = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iMeshWrapper_GetShadowCaster(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_GetShadowCaster" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
-    }
-    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
-    result = (iShadowCaster *)(arg1)->GetShadowCaster();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShadowCaster, 0 | 0); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iMeshWrapper_GetFactory) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
@@ -322508,43 +321860,6 @@ XS(_wrap_iVisibilityCuller_IntersectSegment) {
 }
 
 
-XS(_wrap_iVisibilityCuller_CastShadows) {
-  {
-    iVisibilityCuller *arg1 = (iVisibilityCuller *) 0 ;
-    iFrustumView *arg2 = (iFrustumView *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iVisibilityCuller_CastShadows(self,fview);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVisibilityCuller, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iVisibilityCuller_CastShadows" "', argument " "1"" of type '" "iVisibilityCuller *""'"); 
-    }
-    arg1 = reinterpret_cast< iVisibilityCuller * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iFrustumView, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iVisibilityCuller_CastShadows" "', argument " "2"" of type '" "iFrustumView *""'"); 
-    }
-    arg2 = reinterpret_cast< iFrustumView * >(argp2);
-    (arg1)->CastShadows(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iVisibilityCuller_ParseCullerParameters) {
   {
     iVisibilityCuller *arg1 = (iVisibilityCuller *) 0 ;
@@ -324500,66 +323815,6 @@ XS(_wrap_iPortal_CompleteSector) {
     
     XSRETURN(argvi);
   fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iPortal_CheckFrustum) {
-  {
-    iPortal *arg1 = (iPortal *) 0 ;
-    iFrustumView *arg2 = (iFrustumView *) 0 ;
-    csReversibleTransform *arg3 = 0 ;
-    int arg4 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 ;
-    int res3 = 0 ;
-    int val4 ;
-    int ecode4 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 4) || (items > 4)) {
-      SWIG_croak("Usage: iPortal_CheckFrustum(self,lview,t,alpha);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iPortal, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iPortal_CheckFrustum" "', argument " "1"" of type '" "iPortal *""'"); 
-    }
-    arg1 = reinterpret_cast< iPortal * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iFrustumView, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iPortal_CheckFrustum" "', argument " "2"" of type '" "iFrustumView *""'"); 
-    }
-    arg2 = reinterpret_cast< iFrustumView * >(argp2);
-    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csReversibleTransform,  0 );
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iPortal_CheckFrustum" "', argument " "3"" of type '" "csReversibleTransform const &""'"); 
-    }
-    if (!argp3) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iPortal_CheckFrustum" "', argument " "3"" of type '" "csReversibleTransform const &""'"); 
-    }
-    arg3 = reinterpret_cast< csReversibleTransform * >(argp3);
-    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iPortal_CheckFrustum" "', argument " "4"" of type '" "int""'");
-    } 
-    arg4 = static_cast< int >(val4);
-    (arg1)->CheckFrustum(arg2,(csReversibleTransform const &)*arg3,arg4);
-    
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
     
     
     SWIG_croak_null();
@@ -350749,7 +350004,6 @@ static swig_type_info _swigt__p_iLightCallback = {"_p_iLightCallback", "iLightCa
 static swig_type_info _swigt__p_iLightIterator = {"_p_iLightIterator", "iLightIterator *", 0, 0, (void*)"cspace::iLightIterator", 0};
 static swig_type_info _swigt__p_iLightList = {"_p_iLightList", "iLightList *", 0, 0, (void*)"cspace::iLightList", 0};
 static swig_type_info _swigt__p_iLightVisibleCallback = {"_p_iLightVisibleCallback", "iLightVisibleCallback *", 0, 0, (void*)"cspace::iLightVisibleCallback", 0};
-static swig_type_info _swigt__p_iLightingInfo = {"_p_iLightingInfo", "iLightingInfo *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iLightingProcessData = {"_p_iLightingProcessData", "iLightingProcessData *", 0, 0, (void*)"cspace::iLightingProcessData", 0};
 static swig_type_info _swigt__p_iLightingProcessInfo = {"_p_iLightingProcessInfo", "iLightingProcessInfo *", 0, 0, (void*)"cspace::iLightingProcessInfo", 0};
 static swig_type_info _swigt__p_iLoader = {"_p_iLoader", "iLoader *", 0, 0, (void*)"cspace::iLoader", 0};
@@ -350871,8 +350125,6 @@ static swig_type_info _swigt__p_iShaderVarStringSet = {"_p_iShaderVarStringSet",
 static swig_type_info _swigt__p_iShaderVariableAccessor = {"_p_iShaderVariableAccessor", "iShaderVariableAccessor *", 0, 0, (void*)"cspace::iShaderVariableAccessor", 0};
 static swig_type_info _swigt__p_iShaderVariableContext = {"_p_iShaderVariableContext", "iShaderVariableContext *", 0, 0, (void*)"cspace::iShaderVariableContext", 0};
 static swig_type_info _swigt__p_iShadowBlockList = {"_p_iShadowBlockList", "iShadowBlockList *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iShadowCaster = {"_p_iShadowCaster", "iShadowCaster *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_iShadowReceiver = {"_p_iShadowReceiver", "iShadowReceiver *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iSharedVarLoaderIterator = {"_p_iSharedVarLoaderIterator", "iSharedVarLoaderIterator *", 0, 0, (void*)"cspace::iSharedVarLoaderIterator", 0};
 static swig_type_info _swigt__p_iSharedVariable = {"_p_iSharedVariable", "iSharedVariable *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_iSharedVariableList = {"_p_iSharedVariableList", "iSharedVariableList *", 0, 0, (void*)0, 0};
@@ -351819,7 +351071,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_iLightIterator,
   &_swigt__p_iLightList,
   &_swigt__p_iLightVisibleCallback,
-  &_swigt__p_iLightingInfo,
   &_swigt__p_iLightingProcessData,
   &_swigt__p_iLightingProcessInfo,
   &_swigt__p_iLoader,
@@ -351941,8 +351192,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_iShaderVariableAccessor,
   &_swigt__p_iShaderVariableContext,
   &_swigt__p_iShadowBlockList,
-  &_swigt__p_iShadowCaster,
-  &_swigt__p_iShadowReceiver,
   &_swigt__p_iSharedVarLoaderIterator,
   &_swigt__p_iSharedVariable,
   &_swigt__p_iSharedVariableList,
@@ -352889,7 +352138,6 @@ static swig_cast_info _swigc__p_iLightCallback[] = {  {&_swigt__p_iLightCallback
 static swig_cast_info _swigc__p_iLightIterator[] = {  {&_swigt__p_iLightIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iLightList[] = {  {&_swigt__p_iLightList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iLightVisibleCallback[] = {  {&_swigt__p_iLightVisibleCallback, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iLightingInfo[] = {  {&_swigt__p_iLightingInfo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iLightingProcessData[] = {  {&_swigt__p_iLightingProcessData, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iLightingProcessInfo[] = {  {&_swigt__p_iLightingProcessInfo, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iLoader[] = {  {&_swigt__p_iLoader, 0, 0, 0},{0, 0, 0, 0}};
@@ -353011,8 +352259,6 @@ static swig_cast_info _swigc__p_iShaderVarStringSet[] = {  {&_swigt__p_iShaderVa
 static swig_cast_info _swigc__p_iShaderVariableAccessor[] = {  {&_swigt__p_iShaderVariableAccessor, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iShaderVariableContext[] = {  {&_swigt__p_iShaderManager, _p_iShaderManagerTo_p_iShaderVariableContext, 0, 0},  {&_swigt__p_iShader, _p_iShaderTo_p_iShaderVariableContext, 0, 0},  {&_swigt__p_iTerrainCellRenderProperties, _p_iTerrainCellRenderPropertiesTo_p_iShaderVariableContext, 0, 0},  {&_swigt__p_iMaterial, _p_iMaterialTo_p_iShaderVariableContext, 0, 0},  {&_swigt__p_iShaderVariableContext, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iShadowBlockList[] = {  {&_swigt__p_iShadowBlockList, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iShadowCaster[] = {  {&_swigt__p_iShadowCaster, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_iShadowReceiver[] = {  {&_swigt__p_iShadowReceiver, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSharedVarLoaderIterator[] = {  {&_swigt__p_iSharedVarLoaderIterator, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSharedVariable[] = {  {&_swigt__p_iSharedVariable, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_iSharedVariableList[] = {  {&_swigt__p_iSharedVariableList, 0, 0, 0},{0, 0, 0, 0}};
@@ -353959,7 +353205,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_iLightIterator,
   _swigc__p_iLightList,
   _swigc__p_iLightVisibleCallback,
-  _swigc__p_iLightingInfo,
   _swigc__p_iLightingProcessData,
   _swigc__p_iLightingProcessInfo,
   _swigc__p_iLoader,
@@ -354081,8 +353326,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_iShaderVariableAccessor,
   _swigc__p_iShaderVariableContext,
   _swigc__p_iShadowBlockList,
-  _swigc__p_iShadowCaster,
-  _swigc__p_iShadowReceiver,
   _swigc__p_iSharedVarLoaderIterator,
   _swigc__p_iSharedVariable,
   _swigc__p_iSharedVariableList,
@@ -359246,9 +358489,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iLight_GetLightCallbackCount", _wrap_iLight_GetLightCallbackCount},
 {"cspacec::iLight_GetLightCallback", _wrap_iLight_GetLightCallback},
 {"cspacec::iLight_GetLightNumber", _wrap_iLight_GetLightNumber},
-{"cspacec::iLight_AddAffectedLightingInfo", _wrap_iLight_AddAffectedLightingInfo},
-{"cspacec::iLight_RemoveAffectedLightingInfo", _wrap_iLight_RemoveAffectedLightingInfo},
-{"cspacec::iLight_Setup", _wrap_iLight_Setup},
 {"cspacec::iLight_GetSVContext", _wrap_iLight_GetSVContext},
 {"cspacec::iLight_GetLocalBBox", _wrap_iLight_GetLocalBBox},
 {"cspacec::iLight_GetWorldBBox", _wrap_iLight_GetWorldBBox},
@@ -359343,14 +358583,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSector_SetFog", _wrap_iSector_SetFog},
 {"cspacec::iSector_DisableFog", _wrap_iSector_DisableFog},
 {"cspacec::iSector_GetLights", _wrap_iSector_GetLights},
-{"cspacec::iSector_ShineLights", _wrap_iSector_ShineLights},
 {"cspacec::iSector_SetDynamicAmbientLight", _wrap_iSector_SetDynamicAmbientLight},
 {"cspacec::iSector_GetDynamicAmbientLight", _wrap_iSector_GetDynamicAmbientLight},
 {"cspacec::iSector_GetDynamicAmbientVersion", _wrap_iSector_GetDynamicAmbientVersion},
 {"cspacec::iSector_CalculateSectorBBox", _wrap_iSector_CalculateSectorBBox},
 {"cspacec::iSector_SetVisibilityCullerPlugin", _wrap_iSector_SetVisibilityCullerPlugin},
 {"cspacec::iSector_GetVisibilityCuller", _wrap_iSector_GetVisibilityCuller},
-{"cspacec::iSector_CheckFrustum", _wrap_iSector_CheckFrustum},
 {"cspacec::iSector_HitBeamPortals", _wrap_iSector_HitBeamPortals},
 {"cspacec::iSector_HitBeam", _wrap_iSector_HitBeam},
 {"cspacec::iSector_FollowSegment", _wrap_iSector_FollowSegment},
@@ -359390,9 +358628,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEngine_Prepare", _wrap_iEngine_Prepare},
 {"cspacec::iEngine_PrepareTextures", _wrap_iEngine_PrepareTextures},
 {"cspacec::iEngine_PrepareMeshes", _wrap_iEngine_PrepareMeshes},
-{"cspacec::iEngine_ShineLights", _wrap_iEngine_ShineLights},
-{"cspacec::iEngine_SetLightingCacheMode", _wrap_iEngine_SetLightingCacheMode},
-{"cspacec::iEngine_GetLightingCacheMode", _wrap_iEngine_GetLightingCacheMode},
 {"cspacec::iEngine_SetCacheManager", _wrap_iEngine_SetCacheManager},
 {"cspacec::iEngine_SetVFSCacheManager", _wrap_iEngine_SetVFSCacheManager},
 {"cspacec::iEngine_GetCacheManager", _wrap_iEngine_GetCacheManager},
@@ -359683,9 +358918,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshWrapper_GetMeshObject", _wrap_iMeshWrapper_GetMeshObject},
 {"cspacec::iMeshWrapper_SetMeshObject", _wrap_iMeshWrapper_SetMeshObject},
 {"cspacec::iMeshWrapper_GetPortalContainer", _wrap_iMeshWrapper_GetPortalContainer},
-{"cspacec::iMeshWrapper_GetLightingInfo", _wrap_iMeshWrapper_GetLightingInfo},
-{"cspacec::iMeshWrapper_GetShadowReceiver", _wrap_iMeshWrapper_GetShadowReceiver},
-{"cspacec::iMeshWrapper_GetShadowCaster", _wrap_iMeshWrapper_GetShadowCaster},
 {"cspacec::iMeshWrapper_GetFactory", _wrap_iMeshWrapper_GetFactory},
 {"cspacec::iMeshWrapper_SetFactory", _wrap_iMeshWrapper_SetFactory},
 {"cspacec::iMeshWrapper_SetLightingUpdate", _wrap_iMeshWrapper_SetLightingUpdate},
@@ -359828,7 +359060,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iVisibilityCuller_VisTest", _wrap_iVisibilityCuller_VisTest},
 {"cspacec::iVisibilityCuller_IntersectSegmentSloppy", _wrap_iVisibilityCuller_IntersectSegmentSloppy},
 {"cspacec::iVisibilityCuller_IntersectSegment", _wrap_iVisibilityCuller_IntersectSegment},
-{"cspacec::iVisibilityCuller_CastShadows", _wrap_iVisibilityCuller_CastShadows},
 {"cspacec::iVisibilityCuller_ParseCullerParameters", _wrap_iVisibilityCuller_ParseCullerParameters},
 {"cspacec::iVisibilityCuller_scfGetVersion", _wrap_iVisibilityCuller_scfGetVersion},
 {"cspacec::delete_iVisibilityCuller", _wrap_delete_iVisibilityCuller},
@@ -359875,7 +359106,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iPortal_Warp", _wrap_iPortal_Warp},
 {"cspacec::iPortal_WarpSpace", _wrap_iPortal_WarpSpace},
 {"cspacec::iPortal_CompleteSector", _wrap_iPortal_CompleteSector},
-{"cspacec::iPortal_CheckFrustum", _wrap_iPortal_CheckFrustum},
 {"cspacec::iPortal_HitBeamPortals", _wrap_iPortal_HitBeamPortals},
 {"cspacec::iPortal_GetVerticesCount", _wrap_iPortal_GetVerticesCount},
 {"cspacec::iPortal_GetMaterial", _wrap_iPortal_GetMaterial},
@@ -362736,15 +361966,6 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iSector, (void*) "cspace::iSector");
   SWIG_TypeClientData(SWIGTYPE_p_iSectorList, (void*) "cspace::iSectorList");
   SWIG_TypeClientData(SWIGTYPE_p_iSectorIterator, (void*) "cspace::iSectorIterator");
-    SV *sv = get_sv((char*) SWIG_prefix "CS_ENGINE_CACHE_READ", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "CS_ENGINE_CACHE_WRITE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "CS_ENGINE_CACHE_NOUPDATE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
-    SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_RENDPRI_SORT_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_RENDPRI_SORT_NONE)));
     SvREADONLY_on(sv);
