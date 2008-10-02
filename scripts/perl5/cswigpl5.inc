@@ -166313,6 +166313,47 @@ XS(_wrap_csShaderVariableStack_MergeBack) {
 }
 
 
+XS(_wrap_csShaderVariableStack_Copy) {
+  {
+    csShaderVariableStack *arg1 = (csShaderVariableStack *) 0 ;
+    csShaderVariableStack *arg2 = 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csShaderVariableStack_Copy(self,other);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csShaderVariableStack, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariableStack_Copy" "', argument " "1"" of type '" "csShaderVariableStack *""'"); 
+    }
+    arg1 = reinterpret_cast< csShaderVariableStack * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csShaderVariableStack,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csShaderVariableStack_Copy" "', argument " "2"" of type '" "csShaderVariableStack const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csShaderVariableStack_Copy" "', argument " "2"" of type '" "csShaderVariableStack const &""'"); 
+    }
+    arg2 = reinterpret_cast< csShaderVariableStack * >(argp2);
+    result = (bool)(arg1)->Copy((csShaderVariableStack const &)*arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csGetShaderVariableFromStack) {
   {
     csShaderVariableStack *arg1 = 0 ;
@@ -351844,6 +351885,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csShaderVariableStack_Clear", _wrap_csShaderVariableStack_Clear},
 {"cspacec::csShaderVariableStack_MergeFront", _wrap_csShaderVariableStack_MergeFront},
 {"cspacec::csShaderVariableStack_MergeBack", _wrap_csShaderVariableStack_MergeBack},
+{"cspacec::csShaderVariableStack_Copy", _wrap_csShaderVariableStack_Copy},
 {"cspacec::csGetShaderVariableFromStack", _wrap_csGetShaderVariableFromStack},
 {"cspacec::iShaderVariableContext_AddVariable", _wrap_iShaderVariableContext_AddVariable},
 {"cspacec::iShaderVariableContext_GetVariable", _wrap_iShaderVariableContext_GetVariable},
