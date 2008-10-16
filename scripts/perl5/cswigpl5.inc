@@ -3206,7 +3206,9 @@ SWIGINTERN void delete_iProcTexture(iProcTexture *self){ if (self) self->DecRef 
   {
     printf("CS_LOAD_PLUGIN_ALWAYS is deprecated, use \
 csLoadPluginAlways instead\n");
-    return csLoadPluginAlways(p,i);
+    csRef<iComponent> c (csLoadPluginAlways(p,i));
+    csRef<iBase> b ((iBase*)c);
+    return csPtr<iBase> (b);
   }
 
 
@@ -46552,7 +46554,7 @@ XS(_wrap_iPluginManager_LoadPluginInstance) {
     iPluginManager *arg1 = (iPluginManager *) 0 ;
     char *arg2 = (char *) 0 ;
     uint arg3 ;
-    iComponent *result = 0 ;
+    SwigValueWrapper< csPtr<iComponent > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int res2 ;
@@ -46581,8 +46583,20 @@ XS(_wrap_iPluginManager_LoadPluginInstance) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iPluginManager_LoadPluginInstance" "', argument " "3"" of type '" "uint""'");
     } 
     arg3 = static_cast< uint >(val3);
-    result = (iComponent *)(arg1)->LoadPluginInstance((char const *)arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iComponent, 0 | SWIG_SHADOW); argvi++ ;
+    result = (arg1)->LoadPluginInstance((char const *)arg2,arg3);
+    {
+      csRef<iComponent> rf ((csPtr<iComponent>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iComponent*) rf, SWIGTYPE_p_iComponent, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     
@@ -46887,7 +46901,7 @@ XS(_wrap_iPluginManager_QueryPluginInstance__SWIG_0) {
     iPluginManager *arg1 = (iPluginManager *) 0 ;
     char *arg2 = (char *) 0 ;
     int arg3 ;
-    iComponent *result = 0 ;
+    SwigValueWrapper< csPtr<iComponent > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int res2 ;
@@ -46916,8 +46930,20 @@ XS(_wrap_iPluginManager_QueryPluginInstance__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iPluginManager_QueryPluginInstance" "', argument " "3"" of type '" "int""'");
     } 
     arg3 = static_cast< int >(val3);
-    result = (iComponent *)(arg1)->QueryPluginInstance((char const *)arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iComponent, 0 | SWIG_SHADOW); argvi++ ;
+    result = (arg1)->QueryPluginInstance((char const *)arg2,arg3);
+    {
+      csRef<iComponent> rf ((csPtr<iComponent>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iComponent*) rf, SWIGTYPE_p_iComponent, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     
@@ -46935,7 +46961,7 @@ XS(_wrap_iPluginManager_QueryPluginInstance__SWIG_1) {
   {
     iPluginManager *arg1 = (iPluginManager *) 0 ;
     char *arg2 = (char *) 0 ;
-    iComponent *result = 0 ;
+    SwigValueWrapper< csPtr<iComponent > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int res2 ;
@@ -46957,8 +46983,20 @@ XS(_wrap_iPluginManager_QueryPluginInstance__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iPluginManager_QueryPluginInstance" "', argument " "2"" of type '" "char const *""'");
     }
     arg2 = reinterpret_cast< char * >(buf2);
-    result = (iComponent *)(arg1)->QueryPluginInstance((char const *)arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iComponent, 0 | SWIG_SHADOW); argvi++ ;
+    result = (arg1)->QueryPluginInstance((char const *)arg2);
+    {
+      csRef<iComponent> rf ((csPtr<iComponent>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iComponent*) rf, SWIGTYPE_p_iComponent, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     XSRETURN(argvi);
@@ -46976,7 +47014,7 @@ XS(_wrap_iPluginManager_QueryPluginInstance__SWIG_2) {
     char *arg2 = (char *) 0 ;
     char *arg3 = (char *) 0 ;
     int arg4 ;
-    iComponent *result = 0 ;
+    SwigValueWrapper< csPtr<iComponent > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int res2 ;
@@ -47013,8 +47051,20 @@ XS(_wrap_iPluginManager_QueryPluginInstance__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iPluginManager_QueryPluginInstance" "', argument " "4"" of type '" "int""'");
     } 
     arg4 = static_cast< int >(val4);
-    result = (iComponent *)(arg1)->QueryPluginInstance((char const *)arg2,(char const *)arg3,arg4);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iComponent, 0 | SWIG_SHADOW); argvi++ ;
+    result = (arg1)->QueryPluginInstance((char const *)arg2,(char const *)arg3,arg4);
+    {
+      csRef<iComponent> rf ((csPtr<iComponent>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iComponent*) rf, SWIGTYPE_p_iComponent, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
@@ -47669,7 +47719,7 @@ XS(_wrap_iPluginManager_LoadTagPluginInstance) {
     iPluginManager *arg1 = (iPluginManager *) 0 ;
     char *arg2 = (char *) 0 ;
     uint arg3 ;
-    iComponent *result = 0 ;
+    SwigValueWrapper< csPtr<iComponent > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int res2 ;
@@ -47698,8 +47748,20 @@ XS(_wrap_iPluginManager_LoadTagPluginInstance) {
       SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iPluginManager_LoadTagPluginInstance" "', argument " "3"" of type '" "uint""'");
     } 
     arg3 = static_cast< uint >(val3);
-    result = (iComponent *)(arg1)->LoadTagPluginInstance((char const *)arg2,arg3);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iComponent, 0 | SWIG_SHADOW); argvi++ ;
+    result = (arg1)->LoadTagPluginInstance((char const *)arg2,arg3);
+    {
+      csRef<iComponent> rf ((csPtr<iComponent>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iComponent*) rf, SWIGTYPE_p_iComponent, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     
@@ -47717,7 +47779,7 @@ XS(_wrap_iPluginManager_QueryTagPluginInstance) {
   {
     iPluginManager *arg1 = (iPluginManager *) 0 ;
     char *arg2 = (char *) 0 ;
-    iComponent *result = 0 ;
+    SwigValueWrapper< csPtr<iComponent > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int res2 ;
@@ -47739,8 +47801,20 @@ XS(_wrap_iPluginManager_QueryTagPluginInstance) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iPluginManager_QueryTagPluginInstance" "', argument " "2"" of type '" "char const *""'");
     }
     arg2 = reinterpret_cast< char * >(buf2);
-    result = (iComponent *)(arg1)->QueryTagPluginInstance((char const *)arg2);
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iComponent, 0 | SWIG_SHADOW); argvi++ ;
+    result = (arg1)->QueryTagPluginInstance((char const *)arg2);
+    {
+      csRef<iComponent> rf ((csPtr<iComponent>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iComponent*) rf, SWIGTYPE_p_iComponent, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
     
     if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     XSRETURN(argvi);
@@ -48191,7 +48265,7 @@ XS(_wrap_csLoadPluginAlways__SWIG_0) {
     iPluginManager *arg1 = (iPluginManager *) 0 ;
     char *arg2 = (char *) 0 ;
     bool arg3 ;
-    SwigValueWrapper< csPtr<iBase > > result;
+    SwigValueWrapper< csPtr<iComponent > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int res2 ;
@@ -48222,13 +48296,13 @@ XS(_wrap_csLoadPluginAlways__SWIG_0) {
     arg3 = static_cast< bool >(val3);
     result = csLoadPluginAlways(arg1,(char const *)arg2,arg3);
     {
-      csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
+      csRef<iComponent> rf ((csPtr<iComponent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
         // reference to the object and should therefore DecRef it when its finished
-        SWIG_MakePtr (ST(argvi), (iBase*) rf, SWIGTYPE_p_iBase, SWIG_SHADOW | SWIG_OWNER);
+        SWIG_MakePtr (ST(argvi), (iComponent*) rf, SWIGTYPE_p_iComponent, SWIG_SHADOW | SWIG_OWNER);
         rf->IncRef ();
       }
       else SvSetSV (ST(argvi), & PL_sv_undef);
@@ -48251,7 +48325,7 @@ XS(_wrap_csLoadPluginAlways__SWIG_1) {
   {
     iPluginManager *arg1 = (iPluginManager *) 0 ;
     char *arg2 = (char *) 0 ;
-    SwigValueWrapper< csPtr<iBase > > result;
+    SwigValueWrapper< csPtr<iComponent > > result;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int res2 ;
@@ -48275,13 +48349,13 @@ XS(_wrap_csLoadPluginAlways__SWIG_1) {
     arg2 = reinterpret_cast< char * >(buf2);
     result = csLoadPluginAlways(arg1,(char const *)arg2);
     {
-      csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
+      csRef<iComponent> rf ((csPtr<iComponent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
         // reference to the object and should therefore DecRef it when its finished
-        SWIG_MakePtr (ST(argvi), (iBase*) rf, SWIGTYPE_p_iBase, SWIG_SHADOW | SWIG_OWNER);
+        SWIG_MakePtr (ST(argvi), (iComponent*) rf, SWIGTYPE_p_iComponent, SWIG_SHADOW | SWIG_OWNER);
         rf->IncRef ();
       }
       else SvSetSV (ST(argvi), & PL_sv_undef);
