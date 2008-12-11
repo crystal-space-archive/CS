@@ -357881,6 +357881,9 @@ XS(SWIG_init) {
     SV *sv = get_sv((char*) SWIG_prefix "iPluginManager_lpiLoadDependencies", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iPluginManager::lpiLoadDependencies)));
     SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iPluginManager_lpiReturnLoadedInstance", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iPluginManager::lpiReturnLoadedInstance)));
+    SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iPluginManager, (void*) "cspace::iPluginManager");
   SWIG_TypeClientData(SWIGTYPE_p_scfImplementation1TcsObject_iObject_t, (void*) "cspace::scfObject");
   SWIG_TypeClientData(SWIGTYPE_p_csObject, (void*) "cspace::csObject");
