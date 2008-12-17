@@ -164172,6 +164172,72 @@ XS(_wrap_CoreRenderMesh_object2world_get) {
 }
 
 
+XS(_wrap_CoreRenderMesh_bbox_set) {
+  {
+    CS::Graphics::CoreRenderMesh *arg1 = (CS::Graphics::CoreRenderMesh *) 0 ;
+    csBox3 *arg2 = (csBox3 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: CoreRenderMesh_bbox_set(self,bbox);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Graphics__CoreRenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "CoreRenderMesh_bbox_set" "', argument " "1"" of type '" "CS::Graphics::CoreRenderMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::CoreRenderMesh * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csBox3, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "CoreRenderMesh_bbox_set" "', argument " "2"" of type '" "csBox3 *""'"); 
+    }
+    arg2 = reinterpret_cast< csBox3 * >(argp2);
+    if (arg1) (arg1)->bbox = *arg2;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_CoreRenderMesh_bbox_get) {
+  {
+    CS::Graphics::CoreRenderMesh *arg1 = (CS::Graphics::CoreRenderMesh *) 0 ;
+    csBox3 *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: CoreRenderMesh_bbox_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Graphics__CoreRenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "CoreRenderMesh_bbox_get" "', argument " "1"" of type '" "CS::Graphics::CoreRenderMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::CoreRenderMesh * >(argp1);
+    result = (csBox3 *)& ((arg1)->bbox);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csBox3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_new_RenderMesh) {
   {
     CS::Graphics::RenderMesh *result = 0 ;
@@ -353852,6 +353918,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::CoreRenderMesh_material_get", _wrap_CoreRenderMesh_material_get},
 {"cspacec::CoreRenderMesh_object2world_set", _wrap_CoreRenderMesh_object2world_set},
 {"cspacec::CoreRenderMesh_object2world_get", _wrap_CoreRenderMesh_object2world_get},
+{"cspacec::CoreRenderMesh_bbox_set", _wrap_CoreRenderMesh_bbox_set},
+{"cspacec::CoreRenderMesh_bbox_get", _wrap_CoreRenderMesh_bbox_get},
 {"cspacec::new_RenderMesh", _wrap_new_RenderMesh},
 {"cspacec::delete_RenderMesh", _wrap_delete_RenderMesh},
 {"cspacec::RenderMesh_geometryInstance_set", _wrap_RenderMesh_geometryInstance_set},
