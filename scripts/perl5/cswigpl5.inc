@@ -152486,6 +152486,46 @@ XS(_wrap_csImageManipulate_Gray) {
 }
 
 
+XS(_wrap_csImageManipulate_RenormalizeNormals) {
+  {
+    iImage *arg1 = (iImage *) 0 ;
+    SwigValueWrapper< csRef<iImage > > result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csImageManipulate_RenormalizeNormals(source);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iImage, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageManipulate_RenormalizeNormals" "', argument " "1"" of type '" "iImage *""'"); 
+    }
+    arg1 = reinterpret_cast< iImage * >(argp1);
+    result = csImageManipulate::RenormalizeNormals(arg1);
+    {
+      csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iImage*) rf, SWIGTYPE_p_iImage, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_new_csImageManipulate) {
   {
     csImageManipulate *result = 0 ;
@@ -354009,6 +354049,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csImageManipulate_Sharpen", _wrap_csImageManipulate_Sharpen},
 {"cspacec::csImageManipulate_TransformColor", _wrap_csImageManipulate_TransformColor},
 {"cspacec::csImageManipulate_Gray", _wrap_csImageManipulate_Gray},
+{"cspacec::csImageManipulate_RenormalizeNormals", _wrap_csImageManipulate_RenormalizeNormals},
 {"cspacec::new_csImageManipulate", _wrap_new_csImageManipulate},
 {"cspacec::delete_csImageManipulate", _wrap_delete_csImageManipulate},
 {"cspacec::csPixelCoord_x_set", _wrap_csPixelCoord_x_set},
