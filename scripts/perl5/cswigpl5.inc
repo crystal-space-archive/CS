@@ -180072,6 +180072,47 @@ XS(_wrap_csVector3_Normalize) {
 }
 
 
+XS(_wrap_csVector3_Distance) {
+  {
+    csVector3 *arg1 = (csVector3 *) 0 ;
+    csVector3 *arg2 = 0 ;
+    float result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csVector3_Distance(self,v);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csVector3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector3_Distance" "', argument " "1"" of type '" "csVector3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csVector3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csVector3_Distance" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csVector3_Distance" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    result = (float)(arg1)->Distance((csVector3 const &)*arg2);
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csVector3_IsZero__SWIG_0) {
   {
     csVector3 *arg1 = (csVector3 *) 0 ;
@@ -355641,6 +355682,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csVector3_SquaredNorm", _wrap_csVector3_SquaredNorm},
 {"cspacec::csVector3_Unit", _wrap_csVector3_Unit},
 {"cspacec::csVector3_Normalize", _wrap_csVector3_Normalize},
+{"cspacec::csVector3_Distance", _wrap_csVector3_Distance},
 {"cspacec::csVector3_IsZero", _wrap_csVector3_IsZero},
 {"cspacec::csVector3_UnitAxisClamped", _wrap_csVector3_UnitAxisClamped},
 {"cspacec::csVector3_DominantAxis", _wrap_csVector3_DominantAxis},
