@@ -23584,7 +23584,65 @@ XS(_wrap_delete_csPluginRequest) {
 }
 
 
-XS(_wrap_csInitializer_CreateEnvironment) {
+XS(_wrap_csInitializer_CreateEnvironment__SWIG_0) {
+  {
+    int arg1 ;
+    char **arg2 ;
+    bool arg3 ;
+    iObjectRegistry *result = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csInitializer_CreateEnvironment(argc,argv,scanDefaultPluginPaths);");
+    }
+    {
+      if (! SvROK (ST(0))) croak ("Argument must be an array reference");
+      AV *av = (AV *) SvRV (ST(0));
+      if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
+      arg1 = av_len (av) + 1;
+      arg2 = new char* [arg1];
+      for (int i = 0; i < arg1; i++)
+      {
+        SV *sv = * av_fetch (av, i, 0);
+        arg2[i] = SvPV_nolen (sv);
+      }
+    }
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csInitializer_CreateEnvironment" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    result = (iObjectRegistry *)csInitializer::CreateEnvironment(arg1,(char const *const (*))arg2,arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iObjectRegistry, 0 | SWIG_SHADOW); argvi++ ;
+    {
+      delete[] arg2;
+      
+      // Let caller know that we consumed the entire array (i.e. we 'shifted'
+      // all elements). It is safe to do this only after all usage of arg2[]
+      // since arg2[] contains live references to strings in ST(0).
+      av_clear((AV*)SvRV(ST(0)));
+    }
+    
+    XSRETURN(argvi);
+  fail:
+    {
+      delete[] arg2;
+      
+      // Let caller know that we consumed the entire array (i.e. we 'shifted'
+      // all elements). It is safe to do this only after all usage of arg2[]
+      // since arg2[] contains live references to strings in ST(0).
+      av_clear((AV*)SvRV(ST(0)));
+    }
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csInitializer_CreateEnvironment__SWIG_1) {
   {
     int arg1 ;
     char **arg2 ;
@@ -23632,7 +23690,150 @@ XS(_wrap_csInitializer_CreateEnvironment) {
 }
 
 
-XS(_wrap_csInitializer_InitializeSCF) {
+XS(_wrap_csInitializer_CreateEnvironment) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (items > 1) {
+        {
+          void *vptr = 0;
+          int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_p_char, 0);
+          _v = SWIG_CheckState(res);
+        }
+        if (!_v) goto check_1;
+        _ranki += _v*_pi;
+        _rankm += _pi;
+        _pi *= SWIG_MAXCASTRANK;
+      }
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_CreateEnvironment__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_CreateEnvironment__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csInitializer_CreateEnvironment'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_csInitializer_InitializeSCF__SWIG_0) {
+  {
+    int arg1 ;
+    char **arg2 ;
+    bool arg3 ;
+    bool result;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csInitializer_InitializeSCF(argc,argv,scanDefaultPluginPaths);");
+    }
+    {
+      if (! SvROK (ST(0))) croak ("Argument must be an array reference");
+      AV *av = (AV *) SvRV (ST(0));
+      if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
+      arg1 = av_len (av) + 1;
+      arg2 = new char* [arg1];
+      for (int i = 0; i < arg1; i++)
+      {
+        SV *sv = * av_fetch (av, i, 0);
+        arg2[i] = SvPV_nolen (sv);
+      }
+    }
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csInitializer_InitializeSCF" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    result = (bool)csInitializer::InitializeSCF(arg1,(char const *const (*))arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    {
+      delete[] arg2;
+      
+      // Let caller know that we consumed the entire array (i.e. we 'shifted'
+      // all elements). It is safe to do this only after all usage of arg2[]
+      // since arg2[] contains live references to strings in ST(0).
+      av_clear((AV*)SvRV(ST(0)));
+    }
+    
+    XSRETURN(argvi);
+  fail:
+    {
+      delete[] arg2;
+      
+      // Let caller know that we consumed the entire array (i.e. we 'shifted'
+      // all elements). It is safe to do this only after all usage of arg2[]
+      // since arg2[] contains live references to strings in ST(0).
+      av_clear((AV*)SvRV(ST(0)));
+    }
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csInitializer_InitializeSCF__SWIG_1) {
   {
     int arg1 ;
     char **arg2 ;
@@ -23677,6 +23878,91 @@ XS(_wrap_csInitializer_InitializeSCF) {
     }
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_csInitializer_InitializeSCF) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (items > 1) {
+        {
+          void *vptr = 0;
+          int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_p_char, 0);
+          _v = SWIG_CheckState(res);
+        }
+        if (!_v) goto check_1;
+        _ranki += _v*_pi;
+        _rankm += _pi;
+        _pi *= SWIG_MAXCASTRANK;
+      }
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_InitializeSCF__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_InitializeSCF__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csInitializer_InitializeSCF'");
+  XSRETURN(0);
 }
 
 
