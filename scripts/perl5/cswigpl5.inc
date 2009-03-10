@@ -23584,7 +23584,65 @@ XS(_wrap_delete_csPluginRequest) {
 }
 
 
-XS(_wrap_csInitializer_CreateEnvironment) {
+XS(_wrap_csInitializer_CreateEnvironment__SWIG_0) {
+  {
+    int arg1 ;
+    char **arg2 ;
+    bool arg3 ;
+    iObjectRegistry *result = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csInitializer_CreateEnvironment(argc,argv,scanDefaultPluginPaths);");
+    }
+    {
+      if (! SvROK (ST(0))) croak ("Argument must be an array reference");
+      AV *av = (AV *) SvRV (ST(0));
+      if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
+      arg1 = av_len (av) + 1;
+      arg2 = new char* [arg1];
+      for (int i = 0; i < arg1; i++)
+      {
+        SV *sv = * av_fetch (av, i, 0);
+        arg2[i] = SvPV_nolen (sv);
+      }
+    }
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csInitializer_CreateEnvironment" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    result = (iObjectRegistry *)csInitializer::CreateEnvironment(arg1,(char const *const (*))arg2,arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iObjectRegistry, 0 | SWIG_SHADOW); argvi++ ;
+    {
+      delete[] arg2;
+      
+      // Let caller know that we consumed the entire array (i.e. we 'shifted'
+      // all elements). It is safe to do this only after all usage of arg2[]
+      // since arg2[] contains live references to strings in ST(0).
+      av_clear((AV*)SvRV(ST(0)));
+    }
+    
+    XSRETURN(argvi);
+  fail:
+    {
+      delete[] arg2;
+      
+      // Let caller know that we consumed the entire array (i.e. we 'shifted'
+      // all elements). It is safe to do this only after all usage of arg2[]
+      // since arg2[] contains live references to strings in ST(0).
+      av_clear((AV*)SvRV(ST(0)));
+    }
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csInitializer_CreateEnvironment__SWIG_1) {
   {
     int arg1 ;
     char **arg2 ;
@@ -23632,7 +23690,150 @@ XS(_wrap_csInitializer_CreateEnvironment) {
 }
 
 
-XS(_wrap_csInitializer_InitializeSCF) {
+XS(_wrap_csInitializer_CreateEnvironment) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (items > 1) {
+        {
+          void *vptr = 0;
+          int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_p_char, 0);
+          _v = SWIG_CheckState(res);
+        }
+        if (!_v) goto check_1;
+        _ranki += _v*_pi;
+        _rankm += _pi;
+        _pi *= SWIG_MAXCASTRANK;
+      }
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_CreateEnvironment__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_CreateEnvironment__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csInitializer_CreateEnvironment'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_csInitializer_InitializeSCF__SWIG_0) {
+  {
+    int arg1 ;
+    char **arg2 ;
+    bool arg3 ;
+    bool result;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csInitializer_InitializeSCF(argc,argv,scanDefaultPluginPaths);");
+    }
+    {
+      if (! SvROK (ST(0))) croak ("Argument must be an array reference");
+      AV *av = (AV *) SvRV (ST(0));
+      if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
+      arg1 = av_len (av) + 1;
+      arg2 = new char* [arg1];
+      for (int i = 0; i < arg1; i++)
+      {
+        SV *sv = * av_fetch (av, i, 0);
+        arg2[i] = SvPV_nolen (sv);
+      }
+    }
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csInitializer_InitializeSCF" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    result = (bool)csInitializer::InitializeSCF(arg1,(char const *const (*))arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    {
+      delete[] arg2;
+      
+      // Let caller know that we consumed the entire array (i.e. we 'shifted'
+      // all elements). It is safe to do this only after all usage of arg2[]
+      // since arg2[] contains live references to strings in ST(0).
+      av_clear((AV*)SvRV(ST(0)));
+    }
+    
+    XSRETURN(argvi);
+  fail:
+    {
+      delete[] arg2;
+      
+      // Let caller know that we consumed the entire array (i.e. we 'shifted'
+      // all elements). It is safe to do this only after all usage of arg2[]
+      // since arg2[] contains live references to strings in ST(0).
+      av_clear((AV*)SvRV(ST(0)));
+    }
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csInitializer_InitializeSCF__SWIG_1) {
   {
     int arg1 ;
     char **arg2 ;
@@ -23677,6 +23878,91 @@ XS(_wrap_csInitializer_InitializeSCF) {
     }
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_csInitializer_InitializeSCF) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (items > 1) {
+        {
+          void *vptr = 0;
+          int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_p_char, 0);
+          _v = SWIG_CheckState(res);
+        }
+        if (!_v) goto check_1;
+        _ranki += _v*_pi;
+        _rankm += _pi;
+        _pi *= SWIG_MAXCASTRANK;
+      }
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_InitializeSCF__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_InitializeSCF__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csInitializer_InitializeSCF'");
+  XSRETURN(0);
 }
 
 
@@ -106319,7 +106605,48 @@ XS(_wrap_delete_csCollisionPairArrayReadOnly) {
 }
 
 
-XS(_wrap_csCollisionPairArrayChangeElements_Get) {
+XS(_wrap_csCollisionPairArrayChangeElements_Get__SWIG_0_0) {
+  {
+    iArrayChangeElements<csCollisionPair > *arg1 = (iArrayChangeElements<csCollisionPair > *) 0 ;
+    size_t arg2 ;
+    csCollisionPair *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csCollisionPairArrayChangeElements_Get(self,n);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeElementsTcsCollisionPair_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csCollisionPairArrayChangeElements_Get" "', argument " "1"" of type '" "iArrayChangeElements<csCollisionPair > const *""'"); 
+    }
+    arg1 = reinterpret_cast< iArrayChangeElements<csCollisionPair > * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csCollisionPairArrayChangeElements_Get" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    {
+      csCollisionPair const &_result_ref = ((iArrayChangeElements<csCollisionPair > const *)arg1)->Get(arg2);
+      result = (csCollisionPair *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csCollisionPair, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csCollisionPairArrayChangeElements_Get__SWIG_1) {
   {
     iArrayChangeElements<csCollisionPair > *arg1 = (iArrayChangeElements<csCollisionPair > *) 0 ;
     size_t arg2 ;
@@ -106360,7 +106687,120 @@ XS(_wrap_csCollisionPairArrayChangeElements_Get) {
 }
 
 
-XS(_wrap_csCollisionPairArrayChangeElements_Top) {
+XS(_wrap_csCollisionPairArrayChangeElements_Get) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsCollisionPair_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsCollisionPair_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csCollisionPairArrayChangeElements_Get__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csCollisionPairArrayChangeElements_Get__SWIG_0_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csCollisionPairArrayChangeElements_Get'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_csCollisionPairArrayChangeElements_Top__SWIG_0_0) {
+  {
+    iArrayChangeElements<csCollisionPair > *arg1 = (iArrayChangeElements<csCollisionPair > *) 0 ;
+    csCollisionPair *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csCollisionPairArrayChangeElements_Top(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeElementsTcsCollisionPair_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csCollisionPairArrayChangeElements_Top" "', argument " "1"" of type '" "iArrayChangeElements<csCollisionPair > const *""'"); 
+    }
+    arg1 = reinterpret_cast< iArrayChangeElements<csCollisionPair > * >(argp1);
+    {
+      csCollisionPair const &_result_ref = ((iArrayChangeElements<csCollisionPair > const *)arg1)->Top();
+      result = (csCollisionPair *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csCollisionPair, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csCollisionPairArrayChangeElements_Top__SWIG_1) {
   {
     iArrayChangeElements<csCollisionPair > *arg1 = (iArrayChangeElements<csCollisionPair > *) 0 ;
     csCollisionPair *result = 0 ;
@@ -106388,6 +106828,68 @@ XS(_wrap_csCollisionPairArrayChangeElements_Top) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_csCollisionPairArrayChangeElements_Top) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsCollisionPair_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsCollisionPair_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csCollisionPairArrayChangeElements_Top__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csCollisionPairArrayChangeElements_Top__SWIG_0_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csCollisionPairArrayChangeElements_Top'");
+  XSRETURN(0);
 }
 
 
@@ -147042,7 +147544,48 @@ XS(_wrap_delete_csShaderVariableArrayReadOnly) {
 }
 
 
-XS(_wrap_csShaderVariableArrayChangeElements_Get) {
+XS(_wrap_csShaderVariableArrayChangeElements_Get__SWIG_0_0) {
+  {
+    iArrayChangeElements<csShaderVariable * > *arg1 = (iArrayChangeElements<csShaderVariable * > *) 0 ;
+    size_t arg2 ;
+    csShaderVariable **result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csShaderVariableArrayChangeElements_Get(self,n);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariableArrayChangeElements_Get" "', argument " "1"" of type '" "iArrayChangeElements<csShaderVariable * > const *""'"); 
+    }
+    arg1 = reinterpret_cast< iArrayChangeElements<csShaderVariable * > * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csShaderVariableArrayChangeElements_Get" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    {
+      csShaderVariable *const &_result_ref = ((iArrayChangeElements<csShaderVariable * > const *)arg1)->Get(arg2);
+      result = (csShaderVariable **) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(*result), SWIGTYPE_p_csShaderVariable, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csShaderVariableArrayChangeElements_Get__SWIG_1) {
   {
     iArrayChangeElements<csShaderVariable * > *arg1 = (iArrayChangeElements<csShaderVariable * > *) 0 ;
     size_t arg2 ;
@@ -147083,7 +147626,120 @@ XS(_wrap_csShaderVariableArrayChangeElements_Get) {
 }
 
 
-XS(_wrap_csShaderVariableArrayChangeElements_Top) {
+XS(_wrap_csShaderVariableArrayChangeElements_Get) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariableArrayChangeElements_Get__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariableArrayChangeElements_Get__SWIG_0_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csShaderVariableArrayChangeElements_Get'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_csShaderVariableArrayChangeElements_Top__SWIG_0_0) {
+  {
+    iArrayChangeElements<csShaderVariable * > *arg1 = (iArrayChangeElements<csShaderVariable * > *) 0 ;
+    csShaderVariable **result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csShaderVariableArrayChangeElements_Top(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csShaderVariableArrayChangeElements_Top" "', argument " "1"" of type '" "iArrayChangeElements<csShaderVariable * > const *""'"); 
+    }
+    arg1 = reinterpret_cast< iArrayChangeElements<csShaderVariable * > * >(argp1);
+    {
+      csShaderVariable *const &_result_ref = ((iArrayChangeElements<csShaderVariable * > const *)arg1)->Top();
+      result = (csShaderVariable **) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(*result), SWIGTYPE_p_csShaderVariable, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csShaderVariableArrayChangeElements_Top__SWIG_1) {
   {
     iArrayChangeElements<csShaderVariable * > *arg1 = (iArrayChangeElements<csShaderVariable * > *) 0 ;
     csShaderVariable **result = 0 ;
@@ -147111,6 +147767,68 @@ XS(_wrap_csShaderVariableArrayChangeElements_Top) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_csShaderVariableArrayChangeElements_Top) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariableArrayChangeElements_Top__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csShaderVariableArrayChangeElements_Top__SWIG_0_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csShaderVariableArrayChangeElements_Top'");
+  XSRETURN(0);
 }
 
 
@@ -181613,7 +182331,48 @@ XS(_wrap_delete_csVector3ArrayReadOnly) {
 }
 
 
-XS(_wrap_csVector3ArrayChangeElements_Get) {
+XS(_wrap_csVector3ArrayChangeElements_Get__SWIG_0_0) {
+  {
+    iArrayChangeElements<csVector3 > *arg1 = (iArrayChangeElements<csVector3 > *) 0 ;
+    size_t arg2 ;
+    csVector3 *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csVector3ArrayChangeElements_Get(self,n);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeElementsTcsVector3_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector3ArrayChangeElements_Get" "', argument " "1"" of type '" "iArrayChangeElements<csVector3 > const *""'"); 
+    }
+    arg1 = reinterpret_cast< iArrayChangeElements<csVector3 > * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csVector3ArrayChangeElements_Get" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    {
+      csVector3 const &_result_ref = ((iArrayChangeElements<csVector3 > const *)arg1)->Get(arg2);
+      result = (csVector3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csVector3ArrayChangeElements_Get__SWIG_1) {
   {
     iArrayChangeElements<csVector3 > *arg1 = (iArrayChangeElements<csVector3 > *) 0 ;
     size_t arg2 ;
@@ -181654,7 +182413,120 @@ XS(_wrap_csVector3ArrayChangeElements_Get) {
 }
 
 
-XS(_wrap_csVector3ArrayChangeElements_Top) {
+XS(_wrap_csVector3ArrayChangeElements_Get) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsVector3_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsVector3_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csVector3ArrayChangeElements_Get__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csVector3ArrayChangeElements_Get__SWIG_0_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csVector3ArrayChangeElements_Get'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_csVector3ArrayChangeElements_Top__SWIG_0_0) {
+  {
+    iArrayChangeElements<csVector3 > *arg1 = (iArrayChangeElements<csVector3 > *) 0 ;
+    csVector3 *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csVector3ArrayChangeElements_Top(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeElementsTcsVector3_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector3ArrayChangeElements_Top" "', argument " "1"" of type '" "iArrayChangeElements<csVector3 > const *""'"); 
+    }
+    arg1 = reinterpret_cast< iArrayChangeElements<csVector3 > * >(argp1);
+    {
+      csVector3 const &_result_ref = ((iArrayChangeElements<csVector3 > const *)arg1)->Top();
+      result = (csVector3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csVector3ArrayChangeElements_Top__SWIG_1) {
   {
     iArrayChangeElements<csVector3 > *arg1 = (iArrayChangeElements<csVector3 > *) 0 ;
     csVector3 *result = 0 ;
@@ -181682,6 +182554,68 @@ XS(_wrap_csVector3ArrayChangeElements_Top) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_csVector3ArrayChangeElements_Top) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsVector3_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsVector3_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csVector3ArrayChangeElements_Top__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csVector3ArrayChangeElements_Top__SWIG_0_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csVector3ArrayChangeElements_Top'");
+  XSRETURN(0);
 }
 
 
@@ -254547,7 +255481,48 @@ XS(_wrap_delete_csSprite2DVertexArrayReadOnly) {
 }
 
 
-XS(_wrap_csSprite2DVertexArrayChangeElements_Get) {
+XS(_wrap_csSprite2DVertexArrayChangeElements_Get__SWIG_0_0) {
+  {
+    iArrayChangeElements<csSprite2DVertex > *arg1 = (iArrayChangeElements<csSprite2DVertex > *) 0 ;
+    size_t arg2 ;
+    csSprite2DVertex *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csSprite2DVertexArrayChangeElements_Get(self,n);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSprite2DVertexArrayChangeElements_Get" "', argument " "1"" of type '" "iArrayChangeElements<csSprite2DVertex > const *""'"); 
+    }
+    arg1 = reinterpret_cast< iArrayChangeElements<csSprite2DVertex > * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csSprite2DVertexArrayChangeElements_Get" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    {
+      csSprite2DVertex const &_result_ref = ((iArrayChangeElements<csSprite2DVertex > const *)arg1)->Get(arg2);
+      result = (csSprite2DVertex *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csSprite2DVertex, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csSprite2DVertexArrayChangeElements_Get__SWIG_1) {
   {
     iArrayChangeElements<csSprite2DVertex > *arg1 = (iArrayChangeElements<csSprite2DVertex > *) 0 ;
     size_t arg2 ;
@@ -254588,7 +255563,120 @@ XS(_wrap_csSprite2DVertexArrayChangeElements_Get) {
 }
 
 
-XS(_wrap_csSprite2DVertexArrayChangeElements_Top) {
+XS(_wrap_csSprite2DVertexArrayChangeElements_Get) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csSprite2DVertexArrayChangeElements_Get__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csSprite2DVertexArrayChangeElements_Get__SWIG_0_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csSprite2DVertexArrayChangeElements_Get'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_csSprite2DVertexArrayChangeElements_Top__SWIG_0_0) {
+  {
+    iArrayChangeElements<csSprite2DVertex > *arg1 = (iArrayChangeElements<csSprite2DVertex > *) 0 ;
+    csSprite2DVertex *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csSprite2DVertexArrayChangeElements_Top(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSprite2DVertexArrayChangeElements_Top" "', argument " "1"" of type '" "iArrayChangeElements<csSprite2DVertex > const *""'"); 
+    }
+    arg1 = reinterpret_cast< iArrayChangeElements<csSprite2DVertex > * >(argp1);
+    {
+      csSprite2DVertex const &_result_ref = ((iArrayChangeElements<csSprite2DVertex > const *)arg1)->Top();
+      result = (csSprite2DVertex *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csSprite2DVertex, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csSprite2DVertexArrayChangeElements_Top__SWIG_1) {
   {
     iArrayChangeElements<csSprite2DVertex > *arg1 = (iArrayChangeElements<csSprite2DVertex > *) 0 ;
     csSprite2DVertex *result = 0 ;
@@ -254616,6 +255704,68 @@ XS(_wrap_csSprite2DVertexArrayChangeElements_Top) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_csSprite2DVertexArrayChangeElements_Top) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iArrayChangeElementsTcsSprite2DVertex_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csSprite2DVertexArrayChangeElements_Top__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csSprite2DVertexArrayChangeElements_Top__SWIG_0_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csSprite2DVertexArrayChangeElements_Top'");
+  XSRETURN(0);
 }
 
 
