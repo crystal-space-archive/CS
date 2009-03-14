@@ -269012,33 +269012,6 @@ XS(_wrap_iMeshObject_GetMixMode) {
 }
 
 
-XS(_wrap_iMeshObject_InvalidateMaterialHandles) {
-  {
-    iMeshObject *arg1 = (iMeshObject *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iMeshObject_InvalidateMaterialHandles(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshObject, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshObject_InvalidateMaterialHandles" "', argument " "1"" of type '" "iMeshObject *""'"); 
-    }
-    arg1 = reinterpret_cast< iMeshObject * >(argp1);
-    (arg1)->InvalidateMaterialHandles();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iMeshObject_PositionChild) {
   {
     iMeshObject *arg1 = (iMeshObject *) 0 ;
@@ -358675,7 +358648,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshObject_GetMaterialWrapper", _wrap_iMeshObject_GetMaterialWrapper},
 {"cspacec::iMeshObject_SetMixMode", _wrap_iMeshObject_SetMixMode},
 {"cspacec::iMeshObject_GetMixMode", _wrap_iMeshObject_GetMixMode},
-{"cspacec::iMeshObject_InvalidateMaterialHandles", _wrap_iMeshObject_InvalidateMaterialHandles},
 {"cspacec::iMeshObject_PositionChild", _wrap_iMeshObject_PositionChild},
 {"cspacec::iMeshObject_BuildDecal", _wrap_iMeshObject_BuildDecal},
 {"cspacec::iMeshObject_scfGetVersion", _wrap_iMeshObject_scfGetVersion},
