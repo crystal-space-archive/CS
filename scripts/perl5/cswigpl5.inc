@@ -326386,6 +326386,43 @@ XS(_wrap_iRenderManagerTargets_UnregisterRenderTarget) {
 }
 
 
+XS(_wrap_iRenderManagerTargets_MarkAsUsed) {
+  {
+    iRenderManagerTargets *arg1 = (iRenderManagerTargets *) 0 ;
+    iTextureHandle *arg2 = (iTextureHandle *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iRenderManagerTargets_MarkAsUsed(self,target);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iRenderManagerTargets, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iRenderManagerTargets_MarkAsUsed" "', argument " "1"" of type '" "iRenderManagerTargets *""'"); 
+    }
+    arg1 = reinterpret_cast< iRenderManagerTargets * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iRenderManagerTargets_MarkAsUsed" "', argument " "2"" of type '" "iTextureHandle *""'"); 
+    }
+    arg2 = reinterpret_cast< iTextureHandle * >(argp2);
+    (arg1)->MarkAsUsed(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iRenderManagerTargets_scfGetVersion) {
   {
     int result;
@@ -359788,6 +359825,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_iRenderManager", _wrap_delete_iRenderManager},
 {"cspacec::iRenderManagerTargets_RegisterRenderTarget", _wrap_iRenderManagerTargets_RegisterRenderTarget},
 {"cspacec::iRenderManagerTargets_UnregisterRenderTarget", _wrap_iRenderManagerTargets_UnregisterRenderTarget},
+{"cspacec::iRenderManagerTargets_MarkAsUsed", _wrap_iRenderManagerTargets_MarkAsUsed},
 {"cspacec::iRenderManagerTargets_scfGetVersion", _wrap_iRenderManagerTargets_scfGetVersion},
 {"cspacec::delete_iRenderManagerTargets", _wrap_delete_iRenderManagerTargets},
 {"cspacec::iRenderManagerPostEffects_ClearLayers", _wrap_iRenderManagerPostEffects_ClearLayers},
@@ -362777,6 +362815,9 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iRenderManager, (void*) "cspace::iRenderManager");
     SV *sv = get_sv((char*) SWIG_prefix "iRenderManagerTargets_updateOnce", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iRenderManagerTargets::updateOnce)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iRenderManagerTargets_assumeAlwaysUsed", TRUE | 0x2);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iRenderManagerTargets::assumeAlwaysUsed)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iRenderManagerTargets, (void*) "cspace::iRenderManagerTargets");
   SWIG_TypeClientData(SWIGTYPE_p_iRenderManagerPostEffects, (void*) "cspace::iRenderManagerPostEffects");
