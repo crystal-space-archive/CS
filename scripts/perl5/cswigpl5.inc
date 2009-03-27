@@ -76201,6 +76201,33 @@ XS(_wrap_iThreadedLoader_AddSharedVarToList) {
 }
 
 
+XS(_wrap_iThreadedLoader_MarkSyncDone) {
+  {
+    iThreadedLoader *arg1 = (iThreadedLoader *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iThreadedLoader_MarkSyncDone(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iThreadedLoader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iThreadedLoader_MarkSyncDone" "', argument " "1"" of type '" "iThreadedLoader *""'"); 
+    }
+    arg1 = reinterpret_cast< iThreadedLoader * >(argp1);
+    (arg1)->MarkSyncDone();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iThreadedLoader) {
   {
     iThreadedLoader *arg1 = (iThreadedLoader *) 0 ;
@@ -355731,6 +355758,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iThreadedLoader_AddTextureToList", _wrap_iThreadedLoader_AddTextureToList},
 {"cspacec::iThreadedLoader_AddMaterialToList", _wrap_iThreadedLoader_AddMaterialToList},
 {"cspacec::iThreadedLoader_AddSharedVarToList", _wrap_iThreadedLoader_AddSharedVarToList},
+{"cspacec::iThreadedLoader_MarkSyncDone", _wrap_iThreadedLoader_MarkSyncDone},
 {"cspacec::delete_iThreadedLoader", _wrap_delete_iThreadedLoader},
 {"cspacec::iLoader_LoadSoundSysData", _wrap_iLoader_LoadSoundSysData},
 {"cspacec::iLoader_LoadSoundStream", _wrap_iLoader_LoadSoundStream},
