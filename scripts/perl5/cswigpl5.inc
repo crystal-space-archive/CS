@@ -346313,10 +346313,10 @@ XS(_wrap_csProcTexture_GetG3D) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csProcTexture, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csProcTexture_GetG3D" "', argument " "1"" of type '" "csProcTexture *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csProcTexture_GetG3D" "', argument " "1"" of type '" "csProcTexture const *""'"); 
     }
     arg1 = reinterpret_cast< csProcTexture * >(argp1);
-    result = (iGraphics3D *)(arg1)->GetG3D();
+    result = (iGraphics3D *)((csProcTexture const *)arg1)->GetG3D();
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iGraphics3D, 0 | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -346341,11 +346341,39 @@ XS(_wrap_csProcTexture_GetG2D) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csProcTexture, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csProcTexture_GetG2D" "', argument " "1"" of type '" "csProcTexture *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csProcTexture_GetG2D" "', argument " "1"" of type '" "csProcTexture const *""'"); 
     }
     arg1 = reinterpret_cast< csProcTexture * >(argp1);
-    result = (iGraphics2D *)(arg1)->GetG2D();
+    result = (iGraphics2D *)((csProcTexture const *)arg1)->GetG2D();
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iGraphics2D, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csProcTexture_GetObjectRegistry) {
+  {
+    csProcTexture *arg1 = (csProcTexture *) 0 ;
+    iObjectRegistry *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csProcTexture_GetObjectRegistry(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csProcTexture, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csProcTexture_GetObjectRegistry" "', argument " "1"" of type '" "csProcTexture const *""'"); 
+    }
+    arg1 = reinterpret_cast< csProcTexture * >(argp1);
+    result = (iObjectRegistry *)((csProcTexture const *)arg1)->GetObjectRegistry();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iObjectRegistry, 0 | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -360453,6 +360481,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_csProcTexture", _wrap_delete_csProcTexture},
 {"cspacec::csProcTexture_GetG3D", _wrap_csProcTexture_GetG3D},
 {"cspacec::csProcTexture_GetG2D", _wrap_csProcTexture_GetG2D},
+{"cspacec::csProcTexture_GetObjectRegistry", _wrap_csProcTexture_GetObjectRegistry},
 {"cspacec::csProcTexture_DisableAutoUpdate", _wrap_csProcTexture_DisableAutoUpdate},
 {"cspacec::csProcTexture_Initialize", _wrap_csProcTexture_Initialize},
 {"cspacec::csProcTexture_PrepareAnim", _wrap_csProcTexture_PrepareAnim},
