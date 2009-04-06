@@ -258969,6 +258969,33 @@ XS(_wrap_iSprite2DState_PlayUVAnimation) {
 }
 
 
+XS(_wrap_iSprite2DState_EnsureVertexCopy) {
+  {
+    iSprite2DState *arg1 = (iSprite2DState *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSprite2DState_EnsureVertexCopy(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSprite2DState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSprite2DState_EnsureVertexCopy" "', argument " "1"" of type '" "iSprite2DState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSprite2DState * >(argp1);
+    (arg1)->EnsureVertexCopy();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSprite2DState_GetVertexByIndex) {
   {
     iSprite2DState *arg1 = (iSprite2DState *) 0 ;
@@ -358967,6 +358994,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSprite2DState_GetUVAnimation", _wrap_iSprite2DState_GetUVAnimation},
 {"cspacec::iSprite2DState_StopUVAnimation", _wrap_iSprite2DState_StopUVAnimation},
 {"cspacec::iSprite2DState_PlayUVAnimation", _wrap_iSprite2DState_PlayUVAnimation},
+{"cspacec::iSprite2DState_EnsureVertexCopy", _wrap_iSprite2DState_EnsureVertexCopy},
 {"cspacec::iSprite2DState_GetVertexByIndex", _wrap_iSprite2DState_GetVertexByIndex},
 {"cspacec::iSprite2DState_GetVertexCount", _wrap_iSprite2DState_GetVertexCount},
 {"cspacec::iSprite2DState_scfGetVersion", _wrap_iSprite2DState_scfGetVersion},
