@@ -268967,6 +268967,7 @@ XS(_wrap_iMeshObject_HitBeamObject) {
     float *arg5 = (float *) 0 ;
     int *arg6 = (int *) 0 ;
     iMaterialWrapper **arg7 = (iMaterialWrapper **) 0 ;
+    csArray<iMaterialWrapper * > *arg8 = (csArray<iMaterialWrapper * > *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -268982,13 +268983,15 @@ XS(_wrap_iMeshObject_HitBeamObject) {
     int res6 = SWIG_TMPOBJ ;
     void *argp7 = 0 ;
     int res7 = 0 ;
+    void *argp8 = 0 ;
+    int res8 = 0 ;
     int argvi = 0;
     dXSARGS;
     
     arg5 = &temp5;
     arg6 = &temp6;
-    if ((items < 4) || (items > 5)) {
-      SWIG_croak("Usage: iMeshObject_HitBeamObject(self,start,end,isect,material);");
+    if ((items < 4) || (items > 6)) {
+      SWIG_croak("Usage: iMeshObject_HitBeamObject(self,start,end,isect,material,materials);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshObject, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -269026,7 +269029,14 @@ XS(_wrap_iMeshObject_HitBeamObject) {
       }
       arg7 = reinterpret_cast< iMaterialWrapper ** >(argp7);
     }
-    result = (bool)(arg1)->HitBeamObject((csVector3 const &)*arg2,(csVector3 const &)*arg3,*arg4,arg5,arg6,arg7);
+    if (items > 5) {
+      res8 = SWIG_ConvertPtr(ST(5), &argp8,SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t, 0 |  0 );
+      if (!SWIG_IsOK(res8)) {
+        SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iMeshObject_HitBeamObject" "', argument " "8"" of type '" "csArray<iMaterialWrapper * > *""'"); 
+      }
+      arg8 = reinterpret_cast< csArray<iMaterialWrapper * > * >(argp8);
+    }
+    result = (bool)(arg1)->HitBeamObject((csVector3 const &)*arg2,(csVector3 const &)*arg3,*arg4,arg5,arg6,arg7,arg8);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     if (SWIG_IsTmpObj(res5)) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1((*arg5)); argvi++  ;
@@ -269047,8 +269057,10 @@ XS(_wrap_iMeshObject_HitBeamObject) {
     
     
     
+    
     XSRETURN(argvi);
   fail:
+    
     
     
     
@@ -277884,6 +277896,7 @@ XS(_wrap_iTerrainSystem_CollideSegment__SWIG_0) {
     csVector3 *arg3 = 0 ;
     bool arg4 ;
     iTerrainVector3Array *arg5 = (iTerrainVector3Array *) 0 ;
+    csArray<iMaterialWrapper * > *arg6 = (csArray<iMaterialWrapper * > *) 0 ;
     bool result;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -277895,11 +277908,13 @@ XS(_wrap_iTerrainSystem_CollideSegment__SWIG_0) {
     int ecode4 = 0 ;
     void *argp5 = 0 ;
     int res5 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 5) || (items > 5)) {
-      SWIG_croak("Usage: iTerrainSystem_CollideSegment(self,start,end,oneHit,points);");
+    if ((items < 6) || (items > 6)) {
+      SWIG_croak("Usage: iTerrainSystem_CollideSegment(self,start,end,oneHit,points,materials);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainSystem, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -277932,8 +277947,14 @@ XS(_wrap_iTerrainSystem_CollideSegment__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iTerrainSystem_CollideSegment" "', argument " "5"" of type '" "iTerrainVector3Array *""'"); 
     }
     arg5 = reinterpret_cast< iTerrainVector3Array * >(argp5);
-    result = (bool)(arg1)->CollideSegment((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4,arg5);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6,SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iTerrainSystem_CollideSegment" "', argument " "6"" of type '" "csArray<iMaterialWrapper * > *""'"); 
+    }
+    arg6 = reinterpret_cast< csArray<iMaterialWrapper * > * >(argp6);
+    result = (bool)(arg1)->CollideSegment((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4,arg5,arg6);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
     
     
     
@@ -277941,6 +277962,7 @@ XS(_wrap_iTerrainSystem_CollideSegment__SWIG_0) {
     
     XSRETURN(argvi);
   fail:
+    
     
     
     
@@ -278163,7 +278185,7 @@ XS(_wrap_iTerrainSystem_CollideSegment) {
     }
   check_2:
     
-    if (items == 5) {
+    if (items == 6) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -278208,6 +278230,15 @@ XS(_wrap_iTerrainSystem_CollideSegment) {
       {
         void *vptr = 0;
         int res = SWIG_ConvertPtr(ST(4), &vptr, SWIGTYPE_p_iTerrainVector3Array, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_3;
@@ -314800,6 +314831,72 @@ XS(_wrap_csHitBeamResult_material_get) {
     arg1 = reinterpret_cast< csHitBeamResult * >(argp1);
     result = (iMaterialWrapper *) ((arg1)->material);
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csHitBeamResult_materials_set) {
+  {
+    csHitBeamResult *arg1 = (csHitBeamResult *) 0 ;
+    csArray<iMaterialWrapper * > *arg2 = (csArray<iMaterialWrapper * > *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csHitBeamResult_materials_set(self,materials);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csHitBeamResult, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csHitBeamResult_materials_set" "', argument " "1"" of type '" "csHitBeamResult *""'"); 
+    }
+    arg1 = reinterpret_cast< csHitBeamResult * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csHitBeamResult_materials_set" "', argument " "2"" of type '" "csArray<iMaterialWrapper * > *""'"); 
+    }
+    arg2 = reinterpret_cast< csArray<iMaterialWrapper * > * >(argp2);
+    if (arg1) (arg1)->materials = *arg2;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csHitBeamResult_materials_get) {
+  {
+    csHitBeamResult *arg1 = (csHitBeamResult *) 0 ;
+    csArray<iMaterialWrapper * > *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csHitBeamResult_materials_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csHitBeamResult, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csHitBeamResult_materials_get" "', argument " "1"" of type '" "csHitBeamResult *""'"); 
+    }
+    arg1 = reinterpret_cast< csHitBeamResult * >(argp1);
+    result = (csArray<iMaterialWrapper * > *)& ((arg1)->materials);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csArrayTiMaterialWrapper_p_csArrayElementHandlerTiMaterialWrapper_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t, 0 | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -360095,6 +360192,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csHitBeamResult_polygon_idx_get", _wrap_csHitBeamResult_polygon_idx_get},
 {"cspacec::csHitBeamResult_material_set", _wrap_csHitBeamResult_material_set},
 {"cspacec::csHitBeamResult_material_get", _wrap_csHitBeamResult_material_get},
+{"cspacec::csHitBeamResult_materials_set", _wrap_csHitBeamResult_materials_set},
+{"cspacec::csHitBeamResult_materials_get", _wrap_csHitBeamResult_materials_get},
 {"cspacec::csHitBeamResult_facehit_set", _wrap_csHitBeamResult_facehit_set},
 {"cspacec::csHitBeamResult_facehit_get", _wrap_csHitBeamResult_facehit_get},
 {"cspacec::csHitBeamResult_hit_set", _wrap_csHitBeamResult_hit_set},
