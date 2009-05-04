@@ -144,9 +144,16 @@ CS_PLUGIN_NAMESPACE_BEGIN(XMLShader)
     csConditionID condition, 
     csConditionNode*& trueNode,
     csConditionNode*& falseNode,
-    const MyBitArrayTemp& conditionResultsTrue,
-    const MyBitArrayTemp& conditionResultsFalse)
+    const MyBitArrayTemp& conditionResults)
   {
+    if (condition == csCondUnknown)
+    {
+      CS_ASSERT(parent->variant != csArrayItemNotFound);
+      if (keepVariantToConditionsMap)
+        variantConditions.PutUnique (parent->variant, conditionResults);
+      return;
+    }
+
     if (rootNode == 0)
     {
       // This is the first condition, new node gets root
@@ -157,17 +164,9 @@ CS_PLUGIN_NAMESPACE_BEGIN(XMLShader)
 
       parent->trueNode = trueNode = NewNode (parent);
       trueNode->variant = GetVariant (trueNode);
-      if (keepVariantToConditionsMap)
-      {
-        variantConditions.PutUnique (trueNode->variant, conditionResultsTrue);
-      }
 
       parent->falseNode = falseNode = NewNode (parent);
       falseNode->variant = GetVariant (falseNode);
-      if (keepVariantToConditionsMap)
-      {
-        variantConditions.PutUnique (falseNode->variant, conditionResultsFalse);
-      }
     }
     else
     {
@@ -182,18 +181,10 @@ CS_PLUGIN_NAMESPACE_BEGIN(XMLShader)
       parent->condition = condition;
 
       trueNode->variant = GetVariant (trueNode);
-      if (keepVariantToConditionsMap)
-      {
-        variantConditions.PutUnique (trueNode->variant, conditionResultsTrue);
-      }
 
       falseNode->variant = parent->variant;
       falseNode->FillConditionArray (bits);
-      variantIDs.PutUnique (bits, falseNode->variant);
-      if (keepVariantToConditionsMap)
-      {
-        variantConditions.PutUnique (falseNode->variant, conditionResultsFalse);
-      }
+      variantIDs.PutUnique (bits, parent->variant);
 
       parent->variant = csArrayItemNotFound;
     }

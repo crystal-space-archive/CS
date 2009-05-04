@@ -29,7 +29,6 @@
 #include "csutil/weakref.h"
 #include "csutil/leakguard.h"
 #include "csutil/hash.h"
-#include "csutil/threading/rwmutex.h"
 #include "iutil/selfdestruct.h"
 #include "csgfx/shadervarcontext.h"
 #include "imesh/object.h"
@@ -45,7 +44,6 @@
 #include "scenenode.h"
 #include "light.h"
 
-struct iMeshFactLoaderIterator;
 struct iMeshWrapper;
 struct iMovable;
 struct iRenderView;
@@ -70,7 +68,7 @@ private:
     csArrayCapacityFixedGrow<64> > list;
   csHash<iMeshFactoryWrapper*, csString>
   	factories_hash;
-  mutable CS::Threading::ReadWriteMutex meshFactLock;
+  mutable CS::Threading::RecursiveMutex removeLock;
 
   class NameChangeListener : public scfImplementation1<NameChangeListener,
   	iObjectNameChangeListener>
@@ -106,10 +104,9 @@ public:
   virtual void PrepareFactory (iMeshFactoryWrapper*) { }
   virtual void FreeFactory (iMeshFactoryWrapper*) { }
 
-  virtual int GetCount () const;
-  virtual iMeshFactoryWrapper *Get (int n) const;
+  virtual int GetCount () const { return (int)list.GetSize (); }
+  virtual iMeshFactoryWrapper *Get (int n) const { return list.Get (n); }
   virtual int Add (iMeshFactoryWrapper *obj);
-  void AddBatch (csRef<iMeshFactLoaderIterator> itr);
   virtual bool Remove (iMeshFactoryWrapper *obj);
   virtual bool Remove (int n);
   virtual void RemoveAll ();

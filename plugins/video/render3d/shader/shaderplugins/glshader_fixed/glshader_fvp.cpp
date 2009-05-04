@@ -69,6 +69,10 @@ void csGLShaderFVP::Deactivate()
 {
 }
 
+const uint tuFlags = csGLStateCache::activateMatrix
+  | csGLStateCache::activateTexGen
+  | csGLStateCache::activateTexEnable;
+
 void csGLShaderFVP::SetupState (const csRenderMesh* /*mesh*/, 
                                 csRenderMeshModes& /*modes*/,
 				const csShaderVariableStack& stack)
@@ -160,9 +164,8 @@ void csGLShaderFVP::SetupState (const csRenderMesh* /*mesh*/,
 
   for (i=0; i<layers.GetSize (); i++)
   {
-    statecache->SetCurrentTCUnit ((int)i);
-    statecache->ActivateTCUnit (csGLStateCache::activateTexGen
-      | csGLStateCache::activateMatrix);
+    statecache->SetCurrentTU ((int)i);
+    statecache->ActivateTU (tuFlags);
     if (layers[i].texgen == TEXGEN_PROJECTION)
     {
         if (!lights.GetSize ())
@@ -535,8 +538,8 @@ void csGLShaderFVP::SetupState (const csRenderMesh* /*mesh*/,
 
   if (shaderPlug->ext->CS_GL_ARB_multitexture)
   {
-    statecache->SetCurrentTCUnit (0);
-    statecache->ActivateTCUnit (csGLStateCache::activateTexGen);
+    statecache->SetCurrentTU (0);
+    statecache->ActivateTU (tuFlags);
   }
 
   var = csGetShaderVariableFromStack (stack, primcolvar);
@@ -568,9 +571,8 @@ void csGLShaderFVP::ResetState ()
   i = layers.GetSize ();
   while (i-- > 0)
   {
-    statecache->SetCurrentTCUnit ((int)i);
-    statecache->ActivateTCUnit (csGLStateCache::activateTexGen
-      | csGLStateCache::activateMatrix);
+    statecache->SetCurrentTU ((int)i);
+    statecache->ActivateTU (tuFlags);
     if ((layers[i].texgen != TEXGEN_NONE) ||
       (layers[i].texMatrixOps.GetSize () > 0))
     {
@@ -585,8 +587,8 @@ void csGLShaderFVP::ResetState ()
   }
   if (shaderPlug->ext->CS_GL_ARB_multitexture)
   {
-    statecache->SetCurrentImageUnit (0);
-    statecache->ActivateImageUnit ();
+    statecache->SetCurrentTU (0);
+    statecache->ActivateTU (tuFlags);
   }
 }
 

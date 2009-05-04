@@ -105,6 +105,9 @@ class csShaderConditionResolver : public iConditionResolver
     csConditionNode* parent, csConditionNode*& node);
   bool WriteNode (iFile* cacheFile, csConditionNode* node,
     const ConditionsWriter& condWrite);
+    
+  bool SetVariantRecursive (size_t variant, csConditionNode* node,
+    csBitArray& condSet, csBitArray& conditionResults);
 public:
   csConditionEvaluator& evaluator;
 
@@ -122,8 +125,7 @@ public:
   virtual void AddNode (csConditionNode* parent,
     csConditionID condition, csConditionNode*& trueNode, 
     csConditionNode*& falseNode,
-    const MyBitArrayTemp& conditionResultsTrue,
-    const MyBitArrayTemp& conditionResultsFalse);
+    const MyBitArrayTemp& conditionResults);
   virtual void FinishAdding ();
 
   void SetEvalParams (const CS::Graphics::RenderMeshModes* modes,

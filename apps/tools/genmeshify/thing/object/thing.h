@@ -820,6 +820,8 @@ public:
   void ReplaceMaterial (iMaterialWrapper* oldmat, iMaterialWrapper* newmat);
   void ClearReplacedMaterials ();
 
+  virtual void InvalidateMaterialHandles ();
+
   void PrepareForUse ();
 
   //----------------------------------------------------------------------
@@ -885,7 +887,7 @@ public:
    */
   virtual bool HitBeamObject (const csVector3& start, const csVector3& end,
   	csVector3& isect, float* pr, int* polygon_idx = 0,
-	iMaterialWrapper** material = 0, csArray<iMaterialWrapper*>* materials = 0);
+	iMaterialWrapper** material = 0);
 
   //----------------------------------------------------------------------
   // Various

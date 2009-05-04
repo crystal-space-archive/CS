@@ -62,31 +62,24 @@ class ConditionTree
     Node* branches[2];
     Variables values;
     MyBitArrayTemp conditionAffectedSVs;
-    MyBitArrayTemp conditionResults[2];
+    MyBitArrayTemp conditionResults;
 
-    Node (Node* p, int parentBranch) : parent (p), condition (csCondUnknown)
+    Node (Node* p) : parent (p), condition (csCondUnknown)
     {
-      if (p != 0)
-      {
-	conditionResults[bTrue] = conditionResults[bFalse] =
-	  p->conditionResults[parentBranch];
-      }
+      if (p != 0) conditionResults = p->conditionResults;
       branches[bTrue] = 0;
       branches[bFalse] = 0;
     }
     
-    void SetConditionResult (int _branches, csConditionID cond, bool val)
+    void SetConditionResult (csConditionID cond, bool val)
     {
-      for (int b = 0; b < 2; b++)
-      {
-	if (!(_branches & (1 << b))) continue;
-	if (conditionResults[b].GetSize() <= cond)
-	  conditionResults[b].SetSize (cond+1);
-	if (val)
-	  conditionResults[b].SetBit (cond);
-	
-	if (branches[b]) branches[b]->SetConditionResult (0x3, cond, val);
-      }
+      if (conditionResults.GetSize() <= cond)
+        conditionResults.SetSize (cond+1);
+      if (val)
+        conditionResults.SetBit (cond);
+        
+      if (branches[bTrue]) branches[bTrue]->SetConditionResult (cond, val);
+      if (branches[bFalse]) branches[bFalse]->SetConditionResult (cond, val);
     }
   };
 
@@ -139,7 +132,7 @@ public:
   ConditionTree (csConditionEvaluator& evaluator) : nodeAlloc (256), evaluator (evaluator)
   {
     root = (Node*)nodeAlloc.Alloc();
-    new (root) Node (0, 0);
+    new (root) Node (0);
     currentBranch = bTrue;
     NodeStackEntry* newPair = nodeStackEntryAlloc.Alloc();
     newPair->branches[bTrue].Push (root);
@@ -225,11 +218,11 @@ void ConditionTree::RecursiveAdd (csConditionID condition, Node* node,
     switch (r.state)
     {
       case Logic3::Truth:
-        node->SetConditionResult (0x3, condition, true);
+        node->SetConditionResult (condition, true);
 	newCurrent.branches[bTrue].Push (node);
 	break;
       case Logic3::Lie:
-        node->SetConditionResult (0x3, condition, false);
+        node->SetConditionResult (condition, false);
 	newCurrent.branches[bFalse].Push (node);
 	break;
       case Logic3::Uncertain:
@@ -258,7 +251,7 @@ void ConditionTree::RecursiveAdd (csConditionID condition, Node* node,
 	  for (int b = 0; b < 2; b++)
 	  {
 	    Node* nn = (Node*)nodeAlloc.Alloc();
-	    new (nn) Node (node, b);
+	    new (nn) Node (node);
 	    if (hasContainer)
 	    {
 	      /* If this condition is part of a "composite condition"
@@ -292,6 +285,7 @@ void ConditionTree::RecursiveAdd (csConditionID condition, Node* node,
 	    {
 	      nn->values = (b == bTrue) ? trueVals : falseVals;
 	    }
+	    nn->SetConditionResult (condition, b == bTrue);
 	    //node->branches[b] = nn;
 	    CommitNode commitNode;
 	    commitNode.owner = node;
@@ -315,11 +309,11 @@ void ConditionTree::RecursiveAdd (csConditionID condition, Node* node,
     switch (r.state)
     {
       case Logic3::Truth:
-        node->SetConditionResult (0x3, condition, true);
+        node->SetConditionResult (condition, true);
 	newCurrent.branches[bTrue].Push (node);
 	break;
       case Logic3::Lie:
-        node->SetConditionResult (0x3, condition, false);
+        node->SetConditionResult (condition, false);
 	newCurrent.branches[bFalse].Push (node);
 	break;
       case Logic3::Uncertain:
@@ -411,10 +405,7 @@ void ConditionTree::Commit ()
     CommitArray& ca = commitArrays[c];
     for (size_t n = 0; n < ca.GetSize(); n++)
     {
-      Node* node = ca[n].owner;
-      node->branches[ca[n].branch] = ca[n].newNode;
-      node->SetConditionResult (1 << ca[n].branch, node->condition,
-	ca[n].branch == bTrue);
+      ca[n].owner->branches[ca[n].branch] = ca[n].newNode;
     }
   }
   commitArrays.Empty();
@@ -423,13 +414,11 @@ void ConditionTree::Commit ()
 void ConditionTree::ToResolver (iConditionResolver* resolver, 
                                 Node* node, csConditionNode* parent)
 {
-  if (node->condition == csCondUnknown) return;
-  
   csConditionNode* trueNode;
   csConditionNode* falseNode;
 
   resolver->AddNode (parent, node->condition, trueNode, falseNode,
-    node->conditionResults[bTrue], node->conditionResults[bFalse]);
+    node->conditionResults);
   if (node->branches[bTrue] != 0)
     ToResolver (resolver, node->branches[bTrue], trueNode);
   if (node->branches[bFalse] != 0)
@@ -515,7 +504,7 @@ void ConditionTree::Dump (csString& out)
 
 //---------------------------------------------------------------------------
 
-typedef CS::Memory::AllocatorSafe<csFixedSizeAllocator<sizeof (csWrappedDocumentNode::WrappedChild)> >
+typedef csFixedSizeAllocator<sizeof (csWrappedDocumentNode::WrappedChild)> 
   WrappedChildAlloc;
 CS_IMPLEMENT_STATIC_VAR (ChildAlloc, WrappedChildAlloc, (256));
 
@@ -682,7 +671,7 @@ static void GetNextArg (const char*& p, TempString<>& arg)
 
 struct WrapperStackEntry
 {
-  csRef<csWrappedDocumentNode::WrappedChild> child;
+  csWrappedDocumentNode::WrappedChild* child;
 
   WrapperStackEntry () : child (0) {}
 };
@@ -733,7 +722,7 @@ void csWrappedDocumentNode::ParseCondition (WrapperStackEntry& newWrapper,
 					    size_t condLen, 
 					    iDocumentNode* node)
 {
-  newWrapper.child.AttachNew (new WrappedChild);
+  newWrapper.child = new WrappedChild;
   const char* result = resolver->ParseCondition (cond,
     condLen, newWrapper.child->condition);
   if (result)
@@ -755,9 +744,9 @@ void csWrappedDocumentNode::CreateElseWrapper (NodeProcessingState* state,
   WrapperStackEntry oldCurrentWrapper = state->currentWrapper;
   state->currentWrapper = state->wrapperStack.Pop ();
   elseWrapper = oldCurrentWrapper;
-  elseWrapper.child.AttachNew (new WrappedChild);
+  elseWrapper.child = new WrappedChild;
   elseWrapper.child->condition = oldCurrentWrapper.child->condition;
-  elseWrapper.child->SetConditionValue (false);
+  elseWrapper.child->conditionValue = false;
   
   if (!oldCurrentWrapper.child->childNode.IsValid()
       && (oldCurrentWrapper.child->childrenWrappers.GetSize() == 0))
@@ -1343,9 +1332,9 @@ void csWrappedDocumentNode::ProcessSingleWrappedNode (
               csConditionID condition = newWrapper.child->condition;
               // If the parent condition is always false, so is this
               if ((((currentWrapper.child->condition == csCondAlwaysFalse)
-                && (currentWrapper.child->GetConditionValue() == true))
+                && (currentWrapper.child->conditionValue == true))
                   || ((currentWrapper.child->condition == csCondAlwaysTrue)
-                && (currentWrapper.child->GetConditionValue() == false))))
+                && (currentWrapper.child->conditionValue == false))))
               {
                 condition = csCondAlwaysFalse;
               }
@@ -1466,9 +1455,9 @@ void csWrappedDocumentNode::ProcessSingleWrappedNode (
                 csConditionID condition = newWrapper.child->condition;
                 // If the parent condition is always false, so is this
                 if ((((currentWrapper.child->condition == csCondAlwaysFalse)
-                  && (currentWrapper.child->GetConditionValue() == true))
+                  && (currentWrapper.child->conditionValue == true))
                     || ((currentWrapper.child->condition == csCondAlwaysTrue)
-                  && (currentWrapper.child->GetConditionValue() == false))))
+                  && (currentWrapper.child->conditionValue == false))))
                 {
                   condition = csCondAlwaysFalse;
                 }
@@ -1702,13 +1691,12 @@ void csWrappedDocumentNode::ProcessSingleWrappedNode (
   }
   if (!handled
     && !(((currentWrapper.child->condition == csCondAlwaysFalse)
-        && (currentWrapper.child->GetConditionValue() == true))
+        && (currentWrapper.child->conditionValue == true))
       || ((currentWrapper.child->condition == csCondAlwaysTrue)
-        && (currentWrapper.child->GetConditionValue() == false))))
+        && (currentWrapper.child->conditionValue == false))))
   {
     eval.Commit();
-    csRef<WrappedChild> newWrapper;
-    newWrapper.AttachNew (new WrappedChild);
+    WrappedChild* newWrapper = new WrappedChild;
     if (parseOpts & wdnfpoOnlyOneLevelConditions)
     {
       parseOpts &= ~wdnfpoHandleConditions;
@@ -1744,7 +1732,7 @@ template<typename T>
 void csWrappedDocumentNode::ProcessWrappedNode (T& eval, uint parseOpts)
 {
   NodeProcessingState state;
-  state.currentWrapper.child.AttachNew (new WrappedChild);
+  state.currentWrapper.child = new WrappedChild;
   wrappedChildren.Push (state.currentWrapper.child);
   ProcessWrappedNode (eval, &state, wrappedNode, parseOpts);
 }
@@ -2123,7 +2111,7 @@ enum
 };
 
 bool csWrappedDocumentNode::StoreWrappedChildren (iFile* file, 
-  ForeignNodeStorage& foreignNodes, const csRefArray<WrappedChild>& children,
+  ForeignNodeStorage& foreignNodes, const csPDelArray<WrappedChild>& children,
   const ConditionsWriter& condWriter)
 {
   uint32 numChildrenLE = csLittleEndian::UInt32 (children.GetSize());
@@ -2133,7 +2121,7 @@ bool csWrappedDocumentNode::StoreWrappedChildren (iFile* file,
   for (size_t i = 0; i < children.GetSize(); i++)
   {
     uint32 flags = 0;
-    if (children[i]->GetConditionValue()) flags |= childValue;
+    if (children[i]->conditionValue) flags |= childValue;
     
     csRef<iWrappedDocumentNode> wrapper;
     if (!children[i]->childNode.IsValid())
@@ -2170,7 +2158,7 @@ bool csWrappedDocumentNode::StoreWrappedChildren (iFile* file,
 }
   
 void csWrappedDocumentNode::CollectUsedConditions (
-  const csRefArray<WrappedChild>& children, ConditionsWriter& condWriter)
+  const csPDelArray<WrappedChild>& children, ConditionsWriter& condWriter)
 {
   for (size_t i = 0; i < children.GetSize(); i++)
   {
@@ -2192,7 +2180,7 @@ void csWrappedDocumentNode::CollectUsedConditions (
 }
 
 bool csWrappedDocumentNode::ReadWrappedChildren (iFile* file,
-  ForeignNodeReader& foreignNodes, csRefArray<WrappedChild>& children,
+  ForeignNodeReader& foreignNodes, csPDelArray<WrappedChild>& children,
   const ConditionsReader& condReader)
 {
   uint32 numChildrenLE;
@@ -2208,9 +2196,8 @@ bool csWrappedDocumentNode::ReadWrappedChildren (iFile* file,
 	!= sizeof (flagsLE)) return false;
     uint32 flags = csLittleEndian::UInt32 (flagsLE);
     
-    csRef<WrappedChild> child;
-    child.AttachNew (new WrappedChild);
-    child->SetConditionValue ((flags & childValue) != 0);
+    WrappedChild* child = new WrappedChild;
+    child->conditionValue = (flags & childValue) != 0;
     
     uint32 condLE;
     if (file->Read ((char*)&condLE, sizeof (condLE))
@@ -2236,7 +2223,7 @@ bool csWrappedDocumentNode::ReadWrappedChildren (iFile* file,
 //---------------------------------------------------------------------------
 
 csWrappedDocumentNode::WrapperWalker::WrapperWalker (
-  csRefArray<WrappedChild>& wrappedChildren, iConditionResolver* resolver)
+  csPDelArray<WrappedChild>& wrappedChildren, iConditionResolver* resolver)
 {
   SetData (wrappedChildren, resolver);
 }
@@ -2246,7 +2233,7 @@ csWrappedDocumentNode::WrapperWalker::WrapperWalker ()
 }
 
 void csWrappedDocumentNode::WrapperWalker::SetData (
-  csRefArray<WrappedChild>& wrappedChildren, iConditionResolver* resolver)
+  csPDelArray<WrappedChild>& wrappedChildren, iConditionResolver* resolver)
 {
   currentPos = &posStack.GetExtend (0);
   currentPos->currentIndex = 0;
@@ -2274,7 +2261,7 @@ void csWrappedDocumentNode::WrapperWalker::SeekNext()
       else
       {
         if ((wrapper.condition == csCondAlwaysTrue)
-          || (resolver->Evaluate (wrapper.condition) == wrapper.GetConditionValue()))
+          || (resolver->Evaluate (wrapper.condition) == wrapper.conditionValue))
 	{
 	  currentPos = &posStack.GetExtend (posStack.GetSize ());
 	  currentPos->currentIndex = 0;
@@ -2382,8 +2369,7 @@ csRef<iDocumentNode> csWrappedDocumentNodeIterator::Next ()
 //---------------------------------------------------------------------------
 
 csWrappedDocumentNodeFactory::csWrappedDocumentNodeFactory (
-  csXMLShaderCompiler* plugin) : plugin (plugin), objreg (plugin->objectreg),
-  currentEval (0)
+  csXMLShaderCompiler* plugin) : plugin (plugin), objreg (plugin->objectreg)
 {
   InitTokenTable (pitokens);
   pitokens.Register ("Template", PITOKEN_TEMPLATE_NEW);
@@ -2408,8 +2394,6 @@ void csWrappedDocumentNodeFactory::DumpCondition (size_t id,
 {
   if (currentOut)
   {
-    if ((seenConds.GetSize() > id) && (seenConds[id])) return;
-    
     switch (id)
     {
       case csCondAlwaysTrue:
@@ -2419,24 +2403,6 @@ void csWrappedDocumentNodeFactory::DumpCondition (size_t id,
 	currentOut->AppendFmt ("condition \"always false\" = '");
 	break;
       default:
-	{
-	  if (seenConds.GetSize() <= id) seenConds.SetSize (id+1);
-	  seenConds.SetBit (id);
-	  
-	  const CondOperation& condOp = currentEval->GetCondition (id);
-	  if (condOp.left.type == operandOperation)
-	  {
-	    csString condStr;
-	    condStr = currentEval->GetConditionString (condOp.left.operation);
-	    DumpCondition (condOp.left.operation, condStr, condStr.Length ());
-	  }
-	  if (condOp.right.type == operandOperation)
-	  {
-	    csString condStr;
-	    condStr = currentEval->GetConditionString (condOp.right.operation);
-	    DumpCondition (condOp.right.operation, condStr, condStr.Length ());
-	  }
-	}
         currentOut->AppendFmt ("condition %zu = '", id);
     }
     currentOut->Append (condStr, condLen);
@@ -2474,7 +2440,6 @@ csWrappedDocumentNode* csWrappedDocumentNodeFactory::CreateWrapper (
   uint parseOpts)
 {
   currentOut = dumpOut;
-  currentEval = &evaluator;
 
   csWrappedDocumentNode* node;
   {
@@ -2509,8 +2474,6 @@ csWrappedDocumentNode* csWrappedDocumentNodeFactory::CreateWrapper (
   }
   evaluator.CompactMemory();
   TempHeap::Trim();
-  currentEval = 0;
-  seenConds.SetSize (0);
   return node;
 }
 
@@ -2543,8 +2506,7 @@ struct EvalStatic
 };
 
 csWrappedDocumentNode* csWrappedDocumentNodeFactory::CreateWrapperStatic (
-  iDocumentNode* wrappedNode, iConditionResolver* resolver, csString* dumpOut,
-  uint parseOptions)
+  iDocumentNode* wrappedNode, iConditionResolver* resolver, csString* dumpOut)
 {
   currentOut = dumpOut;
 
@@ -2556,7 +2518,8 @@ csWrappedDocumentNode* csWrappedDocumentNodeFactory::CreateWrapperStatic (
     CS_ASSERT (globalState->vfs);
     EvalStatic eval (resolver);
     node = new csWrappedDocumentNode (eval, 0, wrappedNode, resolver, this, 
-      globalState, parseOptions);
+      globalState,
+      wdnfpoExpandTemplates | wdnfpoHandleConditions);
     CS_ASSERT(globalState->GetRefCount() == 1);
   }
   return node;

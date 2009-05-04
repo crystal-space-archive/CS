@@ -146,30 +146,26 @@ csProcTexture::~csProcTexture ()
 
 }
 
-THREADED_CALLABLE_IMPL1(csProcTexture, SetupProcEventHandler,
+iEventHandler* csProcTexture::SetupProcEventHandler (
 	iObjectRegistry* object_reg)
 {
   csRef<iEventHandler> proceh = csQueryRegistryTagInterface<iEventHandler>
   	(object_reg, "crystalspace.proctex.eventhandler");
-  if (!proceh)
+  if (proceh) return proceh;
+  proceh = csPtr<iEventHandler> (new csProcTexEventHandler (object_reg));
+  csRef<iEventQueue> q (csQueryRegistry<iEventQueue> (object_reg));
+  if (q != 0)
   {
-    proceh = csPtr<iEventHandler> (new csProcTexEventHandler (object_reg));
-    csRef<iEventQueue> q (csQueryRegistry<iEventQueue> (object_reg));
-    if (q != 0)
-    {
-      q->RegisterListener (proceh, csevFrame(object_reg));
-      object_reg->Register (proceh, "crystalspace.proctex.eventhandler");
-    }
+    q->RegisterListener (proceh, csevFrame(object_reg));
+    object_reg->Register (proceh, "crystalspace.proctex.eventhandler");
   }
-
-  ret->SetResult(csRef<iBase>(proceh));
-  return true;
+  return proceh;
 }
 
 struct csProcTexCallback : 
   public scfImplementation2<csProcTexCallback, iTextureCallback, iProcTexCallback>
 {
-  csWeakRef<csProcTexture> pt;
+  csRef<csProcTexture> pt;
   csProcTexCallback () : scfImplementationType (this) { }
   virtual ~csProcTexCallback () { }
   virtual void UseTexture (iTextureWrapper*);
@@ -227,8 +223,7 @@ iTextureWrapper* csProcTexture::CreateTexture (iObjectRegistry* object_reg)
 bool csProcTexture::Initialize (iObjectRegistry* object_reg)
 {
   csProcTexture::object_reg = object_reg;
-  csRef<iThreadReturn> itr = SetupProcEventHandler (object_reg);
-  proceh = scfQueryInterface<iEventHandler>(itr->GetResultRefPtr());
+  proceh = SetupProcEventHandler (object_reg);
 
   g3d = csQueryRegistry<iGraphics3D> (object_reg);
   g2d = csQueryRegistry<iGraphics2D> (object_reg);

@@ -76,8 +76,7 @@ struct iConditionResolver
   virtual void AddNode (csConditionNode* parent,
     csConditionID condition, csConditionNode*& trueNode, 
     csConditionNode*& falseNode,
-    const MyBitArrayTemp& conditionResultsTrue,
-    const MyBitArrayTemp& conditionResultsFalse) = 0;
+    const MyBitArrayTemp& conditionResults) = 0;
   /// Finish adding of nodes. Frees up some tempoarily used resources.
   virtual void FinishAdding () = 0;
 
@@ -119,34 +118,14 @@ public:
     csRef<iDocumentNode> childNode;
 
     csConditionID condition;
-    uint conditionValueAndRefCount;
-    csRefArray<WrappedChild> childrenWrappers;
+    bool conditionValue;
+    csPDelArray<WrappedChild> childrenWrappers;
 
-    WrappedChild() : condition (csCondAlwaysTrue), 
-      conditionValueAndRefCount (conditionValueMask | 1)
+    WrappedChild()
     {
+      condition = csCondAlwaysTrue;
+      conditionValue = true;
     }
-    
-    void IncRef() { conditionValueAndRefCount++; }
-    void DecRef()
-    {
-      CS_ASSERT (GetRefCount() > 0);
-      conditionValueAndRefCount--;
-      if (GetRefCount() == 0)
-        delete this;
-    }
-    int GetRefCount() const
-    { return conditionValueAndRefCount & ~conditionValueMask; }
-    
-    enum { conditionValueMask = 0x80000000 };
-    void SetConditionValue (bool b)
-    { 
-      conditionValueAndRefCount = 
-        b ? conditionValueAndRefCount | conditionValueMask
-          : conditionValueAndRefCount & ~conditionValueMask;
-    }
-    bool GetConditionValue () const
-    { return (conditionValueAndRefCount & conditionValueMask) != 0; }
 
     //typedef csFixedSizeAllocator<sizeof(WrappedChild)> WrappedChildAlloc;
     //CS_DECLARE_STATIC_CLASSVAR_REF (childAlloc, ChildAlloc, WrappedChildAlloc);
@@ -159,11 +138,9 @@ public:
     inline void operator delete (void* p, void*, int)
     { WrappedChild::operator delete (p); }
 #endif
-  protected:
-    ~WrappedChild() {}
   };
 protected:
-  csRefArray<WrappedChild> wrappedChildren;
+  csPDelArray<WrappedChild> wrappedChildren;
 
   /**
    * Helper class to go over the wrapped children in a linear fashion,
@@ -175,7 +152,7 @@ protected:
     struct WrapperPosition
     {
       size_t currentIndex;
-      csRefArray<WrappedChild>* currentWrappers;
+      csPDelArray<WrappedChild>* currentWrappers;
     };
     csArray<WrapperPosition> posStack;
     WrapperPosition* currentPos;
@@ -184,10 +161,10 @@ protected:
 
     void SeekNext ();
   public:
-    WrapperWalker (csRefArray<WrappedChild>& wrappedChildren,
+    WrapperWalker (csPDelArray<WrappedChild>& wrappedChildren,
       iConditionResolver* resolver);
     WrapperWalker ();
-    void SetData (csRefArray<WrappedChild>& wrappedChildren,
+    void SetData (csPDelArray<WrappedChild>& wrappedChildren,
       iConditionResolver* resolver);
 
     bool HasNext ();
@@ -318,15 +295,15 @@ protected:
     const ConditionsWriter& condWriter);
   bool StoreWrappedChildren (iFile* file, 
     ForeignNodeStorage& foreignNodes,
-    const csRefArray<WrappedChild>& children,
+    const csPDelArray<WrappedChild>& children,
     const ConditionsWriter& condWriter);
-  void CollectUsedConditions (const csRefArray<WrappedChild>& children,
+  void CollectUsedConditions (const csPDelArray<WrappedChild>& children,
     ConditionsWriter& condWrite);
   bool ReadFromCache (iFile* cacheFile, ForeignNodeReader& foreignNodes,
     const ConditionsReader& condReader);
   bool ReadWrappedChildren (iFile* file, 
     ForeignNodeReader& foreignNodes,
-    csRefArray<WrappedChild>& children,
+    csPDelArray<WrappedChild>& children,
     const ConditionsReader& condReader);
 public:
   CS_LEAKGUARD_DECLARE(csWrappedDocumentNode);
@@ -357,8 +334,6 @@ public:
   bool ReadFromCache (iFile* cacheFile, const ConditionsReader& condReader);
   bool StoreToCache (iFile* cacheFile, const ConditionsWriter& condWriter);
   void CollectUsedConditions (ConditionsWriter& condWrite);
-  
-  inline iDocumentNode* GetWrappedNode() const { return wrappedNode; }
 };
 
 class csTextNodeWrapper : 
@@ -453,8 +428,6 @@ class csWrappedDocumentNodeFactory
   };
 
   csString* currentOut;
-  csConditionEvaluator* currentEval;
-  MyBitArrayTemp seenConds;
   void DumpCondition (size_t id, const char* condStr, size_t condLen);
 
   void DebugProcessing (const char* msg, ...) CS_GNUC_PRINTF (2, 3);
@@ -475,8 +448,7 @@ public:
     const csRefArray<iDocumentNode>& extraNodes, csString* dumpOut,
     uint parseOptions);
   csWrappedDocumentNode* CreateWrapperStatic (iDocumentNode* wrappedNode,
-    iConditionResolver* resolver, csString* dumpOut,
-    uint parseOptions = wdnfpoExpandTemplates | wdnfpoHandleConditions);
+    iConditionResolver* resolver, csString* dumpOut);
     
   csWrappedDocumentNode* CreateWrapperFromCache (iFile* cacheFile,
     iConditionResolver* resolver, csConditionEvaluator& evaluator,

@@ -24,11 +24,8 @@ Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 
 struct iThreadTest;
 
-class Data : public scfImplementation0<Data>
+struct Data : public csRefCount
 {
-public:
-  Data() : scfImplementationType(this) {}
-
   int i;
   float f;
   double d[10000000];
@@ -77,14 +74,13 @@ public:
 
   bool Test7Passed() const
   {
-    CS::Threading::MutexScopedLock lock(test7lock);
     return test7 == 10;
   }
 
 private:
   iObjectRegistry* objReg;
 
-  mutable CS::Threading::Mutex test7lock;
+  CS::Threading::Mutex test7lock;
   uint test7;
 };
 

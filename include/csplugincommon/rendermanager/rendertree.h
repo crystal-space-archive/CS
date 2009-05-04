@@ -186,13 +186,7 @@ namespace RenderManager
     typedef RenderTree<TreeTraitsType> RealTreeType;
 
     //---- Internal types
-    typedef csFixedSizeAllocator<
-      csRedBlackTreeMap<typename TreeTraitsType::MeshNodeKeyType,
-        MeshNode*>::allocationUnitSize> MeshNodeTreeBlockAlloc;
-    typedef CS::Memory::AllocatorRef<MeshNodeTreeBlockAlloc>
-      MeshNodeTreeBlockRefAlloc;
-    typedef csRedBlackTreeMap<typename TreeTraitsType::MeshNodeKeyType, MeshNode*,
-      MeshNodeTreeBlockRefAlloc> MeshNodeTreeType;
+    typedef csRedBlackTreeMap<typename TreeTraitsType::MeshNodeKeyType, MeshNode*> MeshNodeTreeType;
     typedef typename MeshNodeTreeType::Iterator MeshNodeTreeIteratorType;
     typedef csArray<ContextNode*> ContextNodeArrayType;
     typedef typename ContextNodeArrayType::Iterator ContextNodeArrayIteratorType;
@@ -232,7 +226,7 @@ namespace RenderManager
 
       csBlockAllocator<MeshNode> meshNodeAllocator;
       csBlockAllocator<ContextNode> contextNodeAllocator;
-      MeshNodeTreeBlockAlloc meshNodeTreeAlloc;
+      
 
       CS::ShaderVarStringID svObjectToWorldName;
       CS::ShaderVarStringID svObjectToWorldInvName;
@@ -275,20 +269,6 @@ namespace RenderManager
 
         /// "Local ID" in the context; used for array indexing
         size_t contextLocalId;
-        
-        /**\name Copying render target contents before rendering the mesh.
-         * Setting these fields has the render target contents copied to the
-         * given texture just before the mesh is rendered.
-         * @{ */
-        /// Number of attachment/texture pairs.
-        size_t preCopyNum;
-        /// Array of attachments to be copied.
-        csRenderTargetAttachment preCopyAttachments[rtaNumAttachments];
-        /// Array of textures to be copied to.
-        iTextureHandle* preCopyTextures[rtaNumAttachments];
-        /** @} */
-        
-        SingleMesh () : preCopyNum (0) {}
       };
 
       //-- Types
@@ -390,10 +370,8 @@ namespace RenderManager
       /// Total number of render meshes within the context
       size_t totalRenderMeshes;
       
-      ContextNode(TreeType& owner, MeshNodeTreeBlockAlloc& meshNodeAlloc) 
-        : owner (owner), drawFlags (0), 
-          meshNodes (MeshNodeTreeBlockRefAlloc (meshNodeAlloc)),
-          totalRenderMeshes (0) 
+      ContextNode(TreeType& owner) 
+        : owner (owner), drawFlags (0), totalRenderMeshes (0) 
       {}
       
       /**
@@ -513,8 +491,7 @@ namespace RenderManager
     ContextNode* CreateContext (RenderView* rw, ContextNode* insertAfter = 0)
     {
       // Create an initial context
-      ContextNode* newCtx = persistentData.contextNodeAllocator.Alloc (*this,
-        persistentData.meshNodeTreeAlloc);
+      ContextNode* newCtx = persistentData.contextNodeAllocator.Alloc (*this);
       newCtx->renderView = rw;
       newCtx->cameraTransform = rw->GetCamera ()->GetTransform ();
       newCtx->sector = rw->GetThisSector();

@@ -192,6 +192,8 @@ public:
 
 class csSpriteCal3DMeshObject;
 
+#include "csutil/deprecated_warn_off.h"
+
 class csCal3dSkeletonFactory;
 
 /**
@@ -583,7 +585,7 @@ public:
       csVector3& intersect, float* pr);
   virtual bool HitBeamObject (const csVector3& start, const csVector3& end,
       csVector3& intersect, float* pr, int* = 0,
-      iMaterialWrapper** = 0, csArray<iMaterialWrapper*>* materials = 0);
+      iMaterialWrapper** = 0);
 
   virtual bool SetColor (const csColor& /*col*/)
   {
@@ -606,7 +608,7 @@ public:
   }
   virtual void SetMixMode (uint) { }
   virtual uint GetMixMode () const { return CS_FX_COPY; }
-
+  virtual void InvalidateMaterialHandles () { }
   /**
    * See imesh/object.h for specification. The default implementation
    * does nothing.
@@ -1018,6 +1020,8 @@ public:
   void UpdateNotify (const csTicks &current_ticks);
 
 };
+
+#include "csutil/deprecated_warn_on.h"
 
 /**
  * Sprite Cal3D type. This is the plugin you have to use to create instances

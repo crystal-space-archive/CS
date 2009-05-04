@@ -249,8 +249,7 @@ public:
    */
   csRef<iEngine> Engine;
   /// The level loaders
-  csRef<iLoader> LevelLoader;
-  csRef<iThreadedLoader> TLevelLoader;
+  csRef<iThreadedLoader> LevelLoader;
   ///
   csRef<iGraphics2D> myG2D;
   csRef<iGraphics3D> myG3D;

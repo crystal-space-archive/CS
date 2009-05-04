@@ -48,8 +48,7 @@ protected:
   csMovable movable;
 
   /// The sector the camera is in.
-  csWeakRef<iSector> sector;
-
+  iSector* sector;
   /// If true we are in a mirrored world.
   bool mirror;
 
@@ -525,7 +524,6 @@ public:
     return Persp().PerspectiveImpl::GetInvFOV() / (float)vp_width; 
   }
 
-  using iCamera::SetFOVAngle;
   void SetFOVAngle (float a, float width)
   {
     CS_ASSERT_MSG("SetViewportSize() not called",

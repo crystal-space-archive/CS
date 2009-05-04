@@ -1317,7 +1317,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
             return 0;
           }
           csRef<iMeshWrapper> mesh = Engine->CreateMeshWrapper (meshname, false);
-          csRef<iThreadReturn> itr = LoadMeshObject (ldr_context, mesh, 0, child, ssource, sector, meshname, vfs->GetCwd());
+          csRef<iThreadReturn> itr = LoadMeshObject (ldr_context, mesh, 0, child, ssource, sector, meshname);
           AddLoadingMeshObject(meshname, itr);
           threadReturns.Push(itr);
         }
@@ -1343,7 +1343,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
               meshname, secname ? secname : "<noname>");
             return 0;
           }
-          csRef<iThreadReturn> itr = LoadMeshObject (ldr_context, mesh, 0, child, ssource, sector, meshname, vfs->GetCwd());
+          csRef<iThreadReturn> itr = LoadMeshObject (ldr_context, mesh, 0, child, ssource, sector, meshname);
           AddLoadingMeshObject(meshname, itr);
           threadReturns.Push(itr);
         }
@@ -1353,7 +1353,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
           iLight* sl = ParseStatlight (ldr_context, child);
           if (!sl) return 0;
           AddLightToList(sl, sl->QueryObject()->GetName());
-          threadReturns.Push(sector->AddLight (sl));
+          sector->AddLight (sl);
           sl->DecRef ();
         }
         break;
@@ -1521,15 +1521,10 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
   {
     if(dir)
     {
-      vfs->PushDir();
       vfs->ChDir(dir);
     }
     csRef<iBase> base = plugin->Parse(node, ssource, ldr_context, context);
     ret->SetResult(base);
-    if(dir)
-    {
-      vfs->PopDir();
-    }
     return base.IsValid();    
   }
 

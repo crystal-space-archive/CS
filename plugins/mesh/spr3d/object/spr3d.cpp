@@ -1133,8 +1133,7 @@ csRenderMesh** csSprite3DMeshObject::GetRenderMeshes (int& n,
     level_of_detail = GetLodLevel (csQsqrt (wor_sq_dist));
 
     // reduce LOD based on field-of-view
-    csRef<iPerspectiveCamera> pcam = scfQueryInterfaceSafe<iPerspectiveCamera>(camera);
-    float aspect = 2 * (float) tan (pcam->GetFOVAngle () * PI / 360);
+    float aspect = 2 * (float) tan (camera->GetFOVAngle () * PI / 360);
     level_of_detail *= aspect;
 
     if (level_of_detail < 0) level_of_detail = 0;
@@ -1517,7 +1516,7 @@ bool csSprite3DMeshObject::HitBeamOutline (const csVector3& start,
 
 bool csSprite3DMeshObject::HitBeamObject (const csVector3& start,
 	const csVector3& end, csVector3& isect, float* pr, int* polygon_idx,
-	iMaterialWrapper** material, csArray<iMaterialWrapper*>* materials)
+	iMaterialWrapper** material)
 {
   if (material)
   {

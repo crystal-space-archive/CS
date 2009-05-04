@@ -82,7 +82,7 @@ bool csPluginRequest::operator==(csPluginRequest const& r) const
 }
 
 iObjectRegistry* csInitializer::CreateEnvironment (
-  int argc, char const* const argv[], bool scanDefaultPluginPaths)
+  int argc, char const* const argv[])
 {
   CS_INITIALIZE_PLATFORM_APPLICATION;
 
@@ -109,7 +109,7 @@ iObjectRegistry* csInitializer::CreateEnvironment (
   }
   
   iObjectRegistry* reg = 0;
-  if (InitializeSCF (argc, argv, scanDefaultPluginPaths))
+  if (InitializeSCF (argc, argv))
   {
     iObjectRegistry* r = CreateObjectRegistry();
     if (r != 0)
@@ -137,10 +137,9 @@ iObjectRegistry* csInitializer::CreateEnvironment (
   return reg;
 }
 
-bool csInitializer::InitializeSCF (int argc, const char* const argv[],
-                                   bool scanDefaultPluginPaths)
+bool csInitializer::InitializeSCF (int argc, const char* const argv[])
 {
-  scfInitialize (argc, argv, scanDefaultPluginPaths);
+  scfInitialize (argc, argv);
 
   return true;
 }

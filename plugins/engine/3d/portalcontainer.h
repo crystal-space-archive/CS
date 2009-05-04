@@ -166,7 +166,6 @@ protected:
 public:
   /// Constructor.
   csPortalContainer (iEngine* engine, iObjectRegistry *object_reg);
-  using iMeshObject::SetMeshWrapper;
   void SetMeshWrapper (csMeshWrapper* meshwrapper)
   {
     csPortalContainer::meshwrapper = meshwrapper;
@@ -207,7 +206,7 @@ public:
   	const csVector3& end, csVector3& isect, float* pr);
   virtual bool HitBeamObject (const csVector3& start, const csVector3& end,
   	csVector3& isect, float* pr, int* polygon_idx = 0,
-	iMaterialWrapper** material = 0, csArray<iMaterialWrapper*>* materials = 0);
+	iMaterialWrapper** material = 0);
 
   virtual csRenderMesh** GetRenderMeshes (int& num, iRenderView* rview, 
     iMovable* movable, uint32 frustum_mask);

@@ -1876,7 +1876,7 @@ bool csThing::HitBeamOutline (const csVector3&,
 
 bool csThing::HitBeamObject (const csVector3&,
   const csVector3&, csVector3&, float*, int*,
-  iMaterialWrapper**, csArray<iMaterialWrapper*>*)
+  iMaterialWrapper**)
 {
   return false;
 }
@@ -1897,6 +1897,11 @@ void csThing::DrawPolygonArrayDPM (
   iRenderView* /*rview*/,
   iMovable* /*movable*/,
   csZBufMode /*zMode*/)
+{
+
+}
+
+void csThing::InvalidateMaterialHandles ()
 {
 
 }

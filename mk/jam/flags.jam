@@ -135,7 +135,7 @@ rule ExtraObjects
   Clean clean : $(>) ;
 }
 
-##  RelayLFlags lflags : relaylibs [: minimal-objects ]
+##  RelayLFlags lflags : relaylibs
 ##    Get LFLAGS for relay-linking libraries. See RelayLibs for
 ##    more information.
 rule RelayLFlags
@@ -147,13 +147,7 @@ rule RelayLFlags
   else
   {
     local relayparamslist = "--relay $(2)" ;
-    local lflags = $(1[1]) ;
-    # Concatenate arrays into single strings
-    local lf ;
-    for lf in $(1[2-])
-    {
-      lflags = "$(lflags) $(lf)" ;
-    }
+    local lflags = $(1) ;
     local relayparam = $(relayparamslist[1]) ;
     local r ;
     for r in $(relayparamslist[2-])
@@ -166,14 +160,9 @@ rule RelayLFlags
     {
       cflags = "$(cflags) $(c)" ;
     }
-    local minimalparam = "" ;
-    if "$(3)" != ""
-    {
-      minimalparam = "--minimal-list \"$(3)\"" ;
-    }
     local extlib result_lflags ;
     result_lflags +=  
-      "`CFLAGS=\"$(cflags)\" $(CMD.RELAYTOOL) --out-dir $(LOCATE_TARGET) $(minimalparam) $(relayparam) $(lflags)`"  ; 
+      "`CFLAGS=\"$(cflags)\" $(CMD.RELAYTOOL) --out-dir $(LOCATE_TARGET) $(relayparam) $(lflags)`"  ; 
     return $(result_lflags) ;
   }
 }
@@ -219,19 +208,11 @@ rule RelayLibs
   local extlib ;
   for extlib in $(>)
   {
-    # Construct list of object files for target.
-    # Used by relaytool to compute a minimal set of symbols that need relaying.
-    local minimal_list = "" ;
-    local o ;
-    for o in $($(<)_OBJECTS)
-    {
-      minimal_list = "$(minimal_list) $(LOCATE_TARGET)/$(o:G=)" ;
-    }
-    
     ExtraObjects $(<) : [ RelayObjs $(<) : $(3) : $(2) ] ;
     CFlags $(<) : $($(extlib).CFLAGS) ;
-    LFlags $(<) : [ RelayLFlags $($(extlib).LFLAGS) : $(3) : $(minimal_list) ] : noexternal ;
+    LFlags $(<) : [ RelayLFlags $($(extlib).LFLAGS) : $(3) ] ;
     
+    $(<).EXTERNALLIBS += $(extlib) ;
     $(<).RELAYDEPS += $(extlib) ;
     $(<).RELAYLIBS.$(extlib) = $(3) ;
   }
@@ -241,13 +222,8 @@ actions WriteRelayLibStub
 {
   echo "" > $(<)
   whatever=`echo "$(WHATEVER)" | tr '-' '_' | tr '.' '_' `
-  my_IFS=$IFS; IFS=" "
-  for w in ${whatever}
-  do
-    echo "int lib${w}_is_present = 1;" >> $(<)
-    echo "int lib${w}_symbol_is_present (char* s) { return 1; }" >> $(<)
-  done
-  IFS=$my_IFS
+  echo "int lib${whatever}_is_present = 1;" >> $(<)
+  echo "int lib${whatever}_symbol_is_present (char* s) { return 1; }" >> $(<)
 }
 
 ##  MergeLFlags flags1 : flags2

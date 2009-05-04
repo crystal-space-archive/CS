@@ -157,7 +157,7 @@ CS_IMPLEMENT_STATIC_CLASSVAR_REF(SliceAllocatorBool, sliceAlloc,
 IMPLEMENT_STATIC_CLASSVAR_DIRECT(Variables, ValAlloc);
 void Variables::ValAllocKill()
 {
-  ValAlloc().~ValBlockAlloc();
+  ValAlloc().~csBlockAllocator();
 }
 
 CS_IMPLEMENT_STATIC_CLASSVAR(Variables, def,
@@ -1819,10 +1819,10 @@ bool ConditionsReader::ReadCondition (iFile* cacheFile,
   cond.right.type = (OperandType)head.rightType;
     
   if (!ReadCondOperand (cacheFile, strStore, cond.left,
-      (head.flags & ConditionHeader::leftHasIndices) != 0))
+      head.flags & ConditionHeader::leftHasIndices))
     return false;
   if (!ReadCondOperand (cacheFile, strStore, cond.right,
-      (head.flags & ConditionHeader::rightHasIndices) != 0))
+      head.flags & ConditionHeader::rightHasIndices))
     return false;
   return true;
 }

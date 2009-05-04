@@ -4796,7 +4796,6 @@ sub DESTROY {
 *SetResult = *cspacec::csLoaderReturn_SetResult;
 *Copy = *cspacec::csLoaderReturn_Copy;
 *Wait = *cspacec::csLoaderReturn_Wait;
-*SetWaitPtrs = *cspacec::csLoaderReturn_SetWaitPtrs;
 sub DISOWN {
     my $self = shift;
     my $ptr = tied(%$self);
@@ -5062,7 +5061,6 @@ use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
 *AddTextureToList = *cspacec::iThreadedLoader_AddTextureToList;
 *AddMaterialToList = *cspacec::iThreadedLoader_AddMaterialToList;
 *AddSharedVarToList = *cspacec::iThreadedLoader_AddSharedVarToList;
-*MarkSyncDone = *cspacec::iThreadedLoader_MarkSyncDone;
 sub DESTROY {
     return unless $_[0]->isa('HASH');
     my $self = tied(%{$_[0]});
@@ -5813,6 +5811,47 @@ sub DESTROY {
     delete $ITERATORS{$self};
     if (exists $OWNER{$self}) {
         cspacec::delete_iSndSysSource3DDoppler($self);
+        delete $OWNER{$self};
+    }
+}
+
+sub DISOWN {
+    my $self = shift;
+    my $ptr = tied(%$self);
+    delete $OWNER{$ptr};
+}
+
+sub ACQUIRE {
+    my $self = shift;
+    my $ptr = tied(%$self);
+    $OWNER{$ptr} = 1;
+}
+
+
+############# Class : cspace::iSndSysSourceSoftware3D ##############
+
+package cspace::iSndSysSourceSoftware3D;
+use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
+@ISA = qw( cspace::iSndSysSourceSoftware cspace );
+%OWNER = ();
+%ITERATORS = ();
+*SetPosition = *cspacec::iSndSysSourceSoftware3D_SetPosition;
+*GetPosition = *cspacec::iSndSysSourceSoftware3D_GetPosition;
+*SetDirection = *cspacec::iSndSysSourceSoftware3D_SetDirection;
+*GetDirection = *cspacec::iSndSysSourceSoftware3D_GetDirection;
+*SetDirectionalRadiation = *cspacec::iSndSysSourceSoftware3D_SetDirectionalRadiation;
+*GetDirectionalRadiation = *cspacec::iSndSysSourceSoftware3D_GetDirectionalRadiation;
+*SetMinimumDistance = *cspacec::iSndSysSourceSoftware3D_SetMinimumDistance;
+*SetMaximumDistance = *cspacec::iSndSysSourceSoftware3D_SetMaximumDistance;
+*GetMinimumDistance = *cspacec::iSndSysSourceSoftware3D_GetMinimumDistance;
+*GetMaximumDistance = *cspacec::iSndSysSourceSoftware3D_GetMaximumDistance;
+sub DESTROY {
+    return unless $_[0]->isa('HASH');
+    my $self = tied(%{$_[0]});
+    return unless defined $self;
+    delete $ITERATORS{$self};
+    if (exists $OWNER{$self}) {
+        cspacec::delete_iSndSysSourceSoftware3D($self);
         delete $OWNER{$self};
     }
 }
@@ -9024,7 +9063,6 @@ sub DESTROY {
 *GetArraySize = *cspacec::csShaderVariable_GetArraySize;
 *GetArrayElement = *cspacec::csShaderVariable_GetArrayElement;
 *SetArrayElement = *cspacec::csShaderVariable_SetArrayElement;
-*FindArrayElement = *cspacec::csShaderVariable_FindArrayElement;
 sub DISOWN {
     my $self = shift;
     my $ptr = tied(%$self);
@@ -9741,7 +9779,6 @@ use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
 *GetProjectionMatrix = *cspacec::iGraphics3D_GetProjectionMatrix;
 *SetProjectionMatrix = *cspacec::iGraphics3D_SetProjectionMatrix;
 *SetTextureComparisonModes = *cspacec::iGraphics3D_SetTextureComparisonModes;
-*CopyFromRenderTargets = *cspacec::iGraphics3D_CopyFromRenderTargets;
 *scfGetVersion = *cspacec::iGraphics3D_scfGetVersion;
 sub DESTROY {
     return unless $_[0]->isa('HASH');
@@ -9831,47 +9868,6 @@ sub ACQUIRE {
 }
 
 
-############# Class : cspace::AlphaTestOptions ##############
-
-package cspace::AlphaTestOptions;
-use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
-@ISA = qw( cspace );
-%OWNER = ();
-%ITERATORS = ();
-*swig_threshold_get = *cspacec::AlphaTestOptions_threshold_get;
-*swig_threshold_set = *cspacec::AlphaTestOptions_threshold_set;
-*swig_func_get = *cspacec::AlphaTestOptions_func_get;
-*swig_func_set = *cspacec::AlphaTestOptions_func_set;
-sub new {
-    my $pkg = shift;
-    my $self = cspacec::new_AlphaTestOptions(@_);
-    bless $self, $pkg if defined($self);
-}
-
-sub DESTROY {
-    return unless $_[0]->isa('HASH');
-    my $self = tied(%{$_[0]});
-    return unless defined $self;
-    delete $ITERATORS{$self};
-    if (exists $OWNER{$self}) {
-        cspacec::delete_AlphaTestOptions($self);
-        delete $OWNER{$self};
-    }
-}
-
-sub DISOWN {
-    my $self = shift;
-    my $ptr = tied(%$self);
-    delete $OWNER{$ptr};
-}
-
-sub ACQUIRE {
-    my $self = shift;
-    my $ptr = tied(%$self);
-    $OWNER{$ptr} = 1;
-}
-
-
 ############# Class : cspace::RenderMeshModes ##############
 
 package cspace::RenderMeshModes;
@@ -9906,22 +9902,10 @@ sub DESTROY {
 *swig_cullMode_set = *cspacec::RenderMeshModes_cullMode_set;
 *swig_alphaType_get = *cspacec::RenderMeshModes_alphaType_get;
 *swig_alphaType_set = *cspacec::RenderMeshModes_alphaType_set;
-*swig_alphaTest_get = *cspacec::RenderMeshModes_alphaTest_get;
-*swig_alphaTest_set = *cspacec::RenderMeshModes_alphaTest_set;
 *swig_zoffset_get = *cspacec::RenderMeshModes_zoffset_get;
 *swig_zoffset_set = *cspacec::RenderMeshModes_zoffset_set;
 *swig_buffers_get = *cspacec::RenderMeshModes_buffers_get;
 *swig_buffers_set = *cspacec::RenderMeshModes_buffers_set;
-*swig_doInstancing_get = *cspacec::RenderMeshModes_doInstancing_get;
-*swig_doInstancing_set = *cspacec::RenderMeshModes_doInstancing_set;
-*swig_instParamNum_get = *cspacec::RenderMeshModes_instParamNum_get;
-*swig_instParamNum_set = *cspacec::RenderMeshModes_instParamNum_set;
-*swig_instParamsTargets_get = *cspacec::RenderMeshModes_instParamsTargets_get;
-*swig_instParamsTargets_set = *cspacec::RenderMeshModes_instParamsTargets_set;
-*swig_instanceNum_get = *cspacec::RenderMeshModes_instanceNum_get;
-*swig_instanceNum_set = *cspacec::RenderMeshModes_instanceNum_set;
-*swig_instParams_get = *cspacec::RenderMeshModes_instParams_get;
-*swig_instParams_set = *cspacec::RenderMeshModes_instParams_set;
 sub DISOWN {
     my $self = shift;
     my $ptr = tied(%$self);
@@ -14986,82 +14970,6 @@ sub ACQUIRE {
 }
 
 
-############# Class : cspace::iAnimatedMeshSocketFactory ##############
-
-package cspace::iAnimatedMeshSocketFactory;
-use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
-@ISA = qw( cspace::iBase cspace );
-%OWNER = ();
-%ITERATORS = ();
-*GetName = *cspacec::iAnimatedMeshSocketFactory_GetName;
-*GetTransform = *cspacec::iAnimatedMeshSocketFactory_GetTransform;
-*SetTransform = *cspacec::iAnimatedMeshSocketFactory_SetTransform;
-*GetBone = *cspacec::iAnimatedMeshSocketFactory_GetBone;
-*GetFactory = *cspacec::iAnimatedMeshSocketFactory_GetFactory;
-sub DESTROY {
-    return unless $_[0]->isa('HASH');
-    my $self = tied(%{$_[0]});
-    return unless defined $self;
-    delete $ITERATORS{$self};
-    if (exists $OWNER{$self}) {
-        cspacec::delete_iAnimatedMeshSocketFactory($self);
-        delete $OWNER{$self};
-    }
-}
-
-sub DISOWN {
-    my $self = shift;
-    my $ptr = tied(%$self);
-    delete $OWNER{$ptr};
-}
-
-sub ACQUIRE {
-    my $self = shift;
-    my $ptr = tied(%$self);
-    $OWNER{$ptr} = 1;
-}
-
-
-############# Class : cspace::iAnimatedMeshSocket ##############
-
-package cspace::iAnimatedMeshSocket;
-use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
-@ISA = qw( cspace::iBase cspace );
-%OWNER = ();
-%ITERATORS = ();
-*GetName = *cspacec::iAnimatedMeshSocket_GetName;
-*GetFactory = *cspacec::iAnimatedMeshSocket_GetFactory;
-*GetTransform = *cspacec::iAnimatedMeshSocket_GetTransform;
-*SetTransform = *cspacec::iAnimatedMeshSocket_SetTransform;
-*GetFullTransform = *cspacec::iAnimatedMeshSocket_GetFullTransform;
-*GetBone = *cspacec::iAnimatedMeshSocket_GetBone;
-*GetMesh = *cspacec::iAnimatedMeshSocket_GetMesh;
-*GetSceneNode = *cspacec::iAnimatedMeshSocket_GetSceneNode;
-*SetSceneNode = *cspacec::iAnimatedMeshSocket_SetSceneNode;
-sub DESTROY {
-    return unless $_[0]->isa('HASH');
-    my $self = tied(%{$_[0]});
-    return unless defined $self;
-    delete $ITERATORS{$self};
-    if (exists $OWNER{$self}) {
-        cspacec::delete_iAnimatedMeshSocket($self);
-        delete $OWNER{$self};
-    }
-}
-
-sub DISOWN {
-    my $self = shift;
-    my $ptr = tied(%$self);
-    delete $OWNER{$ptr};
-}
-
-sub ACQUIRE {
-    my $self = shift;
-    my $ptr = tied(%$self);
-    $OWNER{$ptr} = 1;
-}
-
-
 ############# Class : cspace::iAnimatedMeshFactory ##############
 
 package cspace::iAnimatedMeshFactory;
@@ -15097,9 +15005,6 @@ use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
 *GetMorphTargetCount = *cspacec::iAnimatedMeshFactory_GetMorphTargetCount;
 *ClearMorphTargets = *cspacec::iAnimatedMeshFactory_ClearMorphTargets;
 *FindMorphTarget = *cspacec::iAnimatedMeshFactory_FindMorphTarget;
-*CreateSocket = *cspacec::iAnimatedMeshFactory_CreateSocket;
-*GetSocketCount = *cspacec::iAnimatedMeshFactory_GetSocketCount;
-*GetSocket = *cspacec::iAnimatedMeshFactory_GetSocket;
 *scfGetVersion = *cspacec::iAnimatedMeshFactory_scfGetVersion;
 sub DESTROY {
     return unless $_[0]->isa('HASH');
@@ -15173,8 +15078,6 @@ use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
 *GetSubMeshCount = *cspacec::iAnimatedMesh_GetSubMeshCount;
 *SetMorphTargetWeight = *cspacec::iAnimatedMesh_SetMorphTargetWeight;
 *GetMorphTargetWeight = *cspacec::iAnimatedMesh_GetMorphTargetWeight;
-*GetSocketCount = *cspacec::iAnimatedMesh_GetSocketCount;
-*GetSocket = *cspacec::iAnimatedMesh_GetSocket;
 *scfGetVersion = *cspacec::iAnimatedMesh_scfGetVersion;
 sub DESTROY {
     return unless $_[0]->isa('HASH');
@@ -16375,7 +16278,6 @@ use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
 *GetUVAnimation = *cspacec::iSprite2DState_GetUVAnimation;
 *StopUVAnimation = *cspacec::iSprite2DState_StopUVAnimation;
 *PlayUVAnimation = *cspacec::iSprite2DState_PlayUVAnimation;
-*EnsureVertexCopy = *cspacec::iSprite2DState_EnsureVertexCopy;
 *GetVertexByIndex = *cspacec::iSprite2DState_GetVertexByIndex;
 *GetVertexCount = *cspacec::iSprite2DState_GetVertexCount;
 *scfGetVersion = *cspacec::iSprite2DState_scfGetVersion;
@@ -16951,6 +16853,7 @@ use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
 *GetMaterialWrapper = *cspacec::iMeshObject_GetMaterialWrapper;
 *SetMixMode = *cspacec::iMeshObject_SetMixMode;
 *GetMixMode = *cspacec::iMeshObject_GetMixMode;
+*InvalidateMaterialHandles = *cspacec::iMeshObject_InvalidateMaterialHandles;
 *PositionChild = *cspacec::iMeshObject_PositionChild;
 *BuildDecal = *cspacec::iMeshObject_BuildDecal;
 *scfGetVersion = *cspacec::iMeshObject_scfGetVersion;
@@ -18666,7 +18569,6 @@ use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
 *SetParameterSet = *cspacec::iParticleBuiltinEffectorLinear_SetParameterSet;
 *GetParameterSet = *cspacec::iParticleBuiltinEffectorLinear_GetParameterSet;
 *GetParameterSetCount = *cspacec::iParticleBuiltinEffectorLinear_GetParameterSetCount;
-*scfGetVersion = *cspacec::iParticleBuiltinEffectorLinear_scfGetVersion;
 sub DESTROY {
     return unless $_[0]->isa('HASH');
     my $self = tied(%{$_[0]});
@@ -20219,8 +20121,6 @@ use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
 *swig_polygon_idx_set = *cspacec::csHitBeamResult_polygon_idx_set;
 *swig_material_get = *cspacec::csHitBeamResult_material_get;
 *swig_material_set = *cspacec::csHitBeamResult_material_set;
-*swig_materials_get = *cspacec::csHitBeamResult_materials_get;
-*swig_materials_set = *cspacec::csHitBeamResult_materials_set;
 *swig_facehit_get = *cspacec::csHitBeamResult_facehit_get;
 *swig_facehit_set = *cspacec::csHitBeamResult_facehit_set;
 *swig_hit_get = *cspacec::csHitBeamResult_hit_get;
@@ -21104,10 +21004,8 @@ use vars qw(@ISA %OWNER %ITERATORS %BLESSEDMEMBERS);
 %OWNER = ();
 %ITERATORS = ();
 *updateOnce = *cspacec::iRenderManagerTargets_updateOnce;
-*assumeAlwaysUsed = *cspacec::iRenderManagerTargets_assumeAlwaysUsed;
 *RegisterRenderTarget = *cspacec::iRenderManagerTargets_RegisterRenderTarget;
 *UnregisterRenderTarget = *cspacec::iRenderManagerTargets_UnregisterRenderTarget;
-*MarkAsUsed = *cspacec::iRenderManagerTargets_MarkAsUsed;
 *scfGetVersion = *cspacec::iRenderManagerTargets_scfGetVersion;
 sub DESTROY {
     return unless $_[0]->isa('HASH');
@@ -22340,7 +22238,6 @@ sub DESTROY {
 
 *GetG3D = *cspacec::csProcTexture_GetG3D;
 *GetG2D = *cspacec::csProcTexture_GetG2D;
-*GetObjectRegistry = *cspacec::csProcTexture_GetObjectRegistry;
 *DisableAutoUpdate = *cspacec::csProcTexture_DisableAutoUpdate;
 *Initialize = *cspacec::csProcTexture_Initialize;
 *PrepareAnim = *cspacec::csProcTexture_PrepareAnim;
@@ -22698,8 +22595,6 @@ sub CS_VATTRIB_SPECIFIC_NUM () { $cspacec::CS_VATTRIB_SPECIFIC_NUM }
 sub CS_VATTRIB_GENERIC_FIRST () { $cspacec::CS_VATTRIB_GENERIC_FIRST }
 sub CS_VATTRIB_GENERIC_LAST () { $cspacec::CS_VATTRIB_GENERIC_LAST }
 sub CS_VATTRIB_GENERIC_NUM () { $cspacec::CS_VATTRIB_GENERIC_NUM }
-sub CS_IATTRIB_FIRST () { $cspacec::CS_IATTRIB_FIRST }
-sub CS_IATTRIB_LAST () { $cspacec::CS_IATTRIB_LAST }
 sub CS_VATTRIB_UNUSED () { $cspacec::CS_VATTRIB_UNUSED }
 sub CS_VATTRIB_INVALID () { $cspacec::CS_VATTRIB_INVALID }
 sub CS_VATTRIB_POSITION () { $cspacec::CS_VATTRIB_POSITION }
@@ -22734,7 +22629,6 @@ sub CS_VATTRIB_12 () { $cspacec::CS_VATTRIB_12 }
 sub CS_VATTRIB_13 () { $cspacec::CS_VATTRIB_13 }
 sub CS_VATTRIB_14 () { $cspacec::CS_VATTRIB_14 }
 sub CS_VATTRIB_15 () { $cspacec::CS_VATTRIB_15 }
-sub CS_IATTRIB_OBJECT2WORLD () { $cspacec::CS_IATTRIB_OBJECT2WORLD }
 sub CS_MIXMODE_TYPE_AUTO () { $cspacec::CS_MIXMODE_TYPE_AUTO }
 sub CS_MIXMODE_TYPE_BLENDOP () { $cspacec::CS_MIXMODE_TYPE_BLENDOP }
 sub CS_MIXMODE_FLAG_BLENDOP_ALPHA () { $cspacec::CS_MIXMODE_FLAG_BLENDOP_ALPHA }
@@ -22819,10 +22713,6 @@ sub CS_ALERT_NOTE () { $cspacec::CS_ALERT_NOTE }
 sub CS::Graphics::cullNormal () { $cspacec::CS::Graphics::cullNormal }
 sub CS::Graphics::cullFlipped () { $cspacec::CS::Graphics::cullFlipped }
 sub CS::Graphics::cullDisabled () { $cspacec::CS::Graphics::cullDisabled }
-sub CS::Graphics::atfGreaterEqual () { $cspacec::CS::Graphics::atfGreaterEqual }
-sub CS::Graphics::atfGreater () { $cspacec::CS::Graphics::atfGreater }
-sub CS::Graphics::atfLowerEqual () { $cspacec::CS::Graphics::atfLowerEqual }
-sub CS::Graphics::atfLower () { $cspacec::CS::Graphics::atfLower }
 sub CSFONT_LARGE () { $cspacec::CSFONT_LARGE }
 sub CSFONT_ITALIC () { $cspacec::CSFONT_ITALIC }
 sub CSFONT_COURIER () { $cspacec::CSFONT_COURIER }

@@ -197,7 +197,6 @@ iCameraPosition *csCameraPositionList::NewCameraPosition (const char *name)
   csVector3 v (0);
   csRef<csCameraPosition> cp;
   cp.AttachNew (new csCameraPosition (this, name, "", v, v, v));
-  CS::Threading::ScopedWriteLock lock(camLock);
   positions.Push (cp);
   return cp;
 }
@@ -212,60 +211,47 @@ csPtr<iCameraPosition> csCameraPositionList::CreateCameraPosition (const char *n
 
 int csCameraPositionList::GetCount () const
 {
-  CS::Threading::ScopedReadLock lock(camLock);
   return (int)positions.GetSize ();
 }
 
 iCameraPosition *csCameraPositionList::Get (int n) const
 {
-  CS::Threading::ScopedReadLock lock(camLock);
   return positions.Get (n);
 }
 
 int csCameraPositionList::Add (iCameraPosition *obj)
 {
-  CS::Threading::ScopedWriteLock lock(camLock);
   return (int)positions.Push (obj);
-}
-
-void csCameraPositionList::AddBatch (csRef<iCamposLoaderIterator> itr)
-{
-  CS::Threading::ScopedWriteLock lock(camLock);
-  while(itr->HasNext())
-  {
-    positions.Push(itr->Next());
-  }
 }
 
 bool csCameraPositionList::Remove (iCameraPosition *obj)
 {
-  CS::Threading::ScopedWriteLock lock(camLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   return positions.Delete (obj);
 }
 
 bool csCameraPositionList::Remove (int n)
 {
-  CS::Threading::ScopedWriteLock lock(camLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   return positions.DeleteIndex (n);
 }
 
 void csCameraPositionList::RemoveAll ()
 {
-  CS::Threading::ScopedWriteLock lock(camLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   positions.DeleteAll ();
 }
 
 int csCameraPositionList::Find (
   iCameraPosition *obj) const
 {
-  CS::Threading::ScopedReadLock lock(camLock);
   return (int)positions.Find (obj);
 }
 
 iCameraPosition *csCameraPositionList::FindByName (
   const char *Name) const
 {
-  CS::Threading::ScopedReadLock lock(camLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   return positions.FindByName (Name);
 }
 
@@ -565,17 +551,84 @@ void csEngine::HandleImposters ()
   imposterUpdateQueue.Empty ();
 }
 
-THREADED_CALLABLE_IMPL1(csEngine, SyncEngineLists, csRef<iThreadedLoader> loader)
+THREADED_CALLABLE_IMPL2(csEngine, SyncEngineLists, csRef<iThreadedLoader> loader, bool runNow)
 {
-  sectors.AddBatch(loader->GetLoaderSectors());
-  meshFactories.AddBatch(loader->GetLoaderMeshFactories());
-  meshes.AddBatch(loader->GetLoaderMeshes());
-  cameraPositions.AddBatch(loader->GetLoaderCameraPositions());
-  materials->AddBatch(loader->GetLoaderMaterials());
-  sharedVariables->AddBatch(loader->GetLoaderSharedVariables());
-  textures->AddBatch(loader->GetLoaderTextures(), precache);
+  {
+    csRef<iSectorLoaderIterator> loaderSectors = loader->GetLoaderSectors();
+    while(loaderSectors->HasNext())
+    {
+      sectors.Add(loaderSectors->Next());
+    }
+  }
 
-  loader->MarkSyncDone();
+  {
+    csRef<iMeshFactLoaderIterator> loaderMeshFactories = loader->GetLoaderMeshFactories();
+    while(loaderMeshFactories->HasNext())
+    {
+      meshFactories.Add(loaderMeshFactories->Next());
+    }
+  }
+
+  {
+    csRef<iMeshLoaderIterator> loaderMeshes = loader->GetLoaderMeshes();
+    while(loaderMeshes->HasNext())
+    {
+      meshes.Add(loaderMeshes->Next());
+    }
+  }
+
+  {
+    csRef<iCamposLoaderIterator> loaderCameraPositions = loader->GetLoaderCameraPositions();
+    while(loaderCameraPositions->HasNext())
+    {
+      cameraPositions.Add(loaderCameraPositions->Next());
+    }
+  }
+
+  {
+    csRef<iMaterialLoaderIterator> loaderMaterials = loader->GetLoaderMaterials();
+    while(loaderMaterials->HasNext())
+    {
+      materials->Add(loaderMaterials->Next());
+    }
+  }
+
+  {
+    csRef<iSharedVarLoaderIterator> loaderSharedVariables = loader->GetLoaderSharedVariables();
+    while(loaderSharedVariables->HasNext())
+    {
+      sharedVariables->Add(loaderSharedVariables->Next());
+    }
+  }
+
+  {
+    csRef<iTextureLoaderIterator> loaderTextures = loader->GetLoaderTextures();
+    while(loaderTextures->HasNext())
+    {
+      iTextureWrapper* txt = loaderTextures->Next();
+      textures->Add(txt);
+      newTextures.Push(txt);
+    }
+  }
+
+  if(!runNow)
+  {
+    if(precache && tman->GetThreadCount() > 1)
+    {
+      // Precache a texture.
+      if(!newTextures.IsEmpty())
+      {
+        csRef<iTextureWrapper> tex = newTextures.Pop();
+        if(tex->GetTextureHandle())
+        {
+          tex->GetTextureHandle()->Precache();
+        }
+      }
+    }
+  
+    // Schedule another run.
+    SyncEngineLists(loader, false);
+  }
 
   return true;
 }
@@ -972,14 +1025,13 @@ void csEngine::UpdateStandardRenderPriorities ()
 {
   if (!renderPrioritiesDirty)
     return;
+  renderPrioritiesDirty = false;
 
   renderPrioritySky = GetRenderPriority ("sky");
   renderPriorityPortal = GetRenderPriority ("portal");
   renderPriorityWall = GetRenderPriority ("wall");
   renderPriorityObject = GetRenderPriority ("object");
   renderPriorityAlpha = GetRenderPriority ("alpha");
-
-  renderPrioritiesDirty = false;
 }
 
 long csEngine::GetRenderPriority (const char *name) const
@@ -1089,8 +1141,8 @@ bool csEngine::Prepare (iProgressMeter *meter)
 
 void csEngine::RemoveLight (iLight* light)
 {
-  if (light->GetMovable ()->GetSectors ()->GetCount() > 0)
-    light->GetMovable ()->GetSectors ()->Get(0)->GetLights ()->Remove (light);
+  if (light->GetSector ())
+    light->GetSector ()->GetLights ()->Remove (light);
 }
 
 void csEngine::SetVFSCacheManager (const char* vfspath)
@@ -1227,6 +1279,15 @@ void csEngine::PrecacheDraw (iCollection* collection)
     iSector* s = sectors.Get (sn);
     if (!collection || collection->IsParentOf(s->QueryObject ()))
       s->PrecacheDraw ();
+  }
+
+  while(!newTextures.IsEmpty())
+  {
+    csRef<iTextureWrapper> tex = newTextures.Pop();
+    if(tex->GetTextureHandle() && (!collection || collection->IsParentOf(tex->QueryObject())))
+    {
+      tex->GetTextureHandle()->Precache();
+    }
   }
 }
 
@@ -2786,7 +2847,7 @@ public:
   	const char* filename, bool dontWaitForLoad = false);
   virtual iLight* FindLight (const char *name);
   virtual iShader* FindShader (const char* name);
-  virtual iGeneralMeshSubMesh* FindSubmesh(iGeneralMeshState* state, const char* factname, const char* name)
+  virtual iGeneralMeshSubMesh* FindSubmesh(iGeneralMeshState* state, const char* name)
   { return 0; }
   virtual bool CheckDupes () const { return false; }
   virtual iCollection* GetCollection () const { return collection; }

@@ -281,21 +281,21 @@ void csGLTextureManager::UnsetTexture (GLenum target, GLuint texture)
 
   if (csGLGraphics3D::ext->CS_GL_ARB_multitexture)
   {
-    int oldIU = -1;
+    int oldTU = -1;
     for (int u = 0; u < statecache->GetNumImageUnits(); u++)
     {
       if (statecache->GetTexture (target, u) == texture)
       {
-	if (oldIU == -1)
-          oldIU = statecache->GetCurrentImageUnit ();
-        statecache->SetCurrentImageUnit (u);
+	if (oldTU == -1)
+          oldTU = statecache->GetCurrentTU ();
+        statecache->SetCurrentTU (u);
 	statecache->SetTexture (target, 0);
       }
     }
-    if (oldIU != -1)
+    if (oldTU != -1)
     {
-      statecache->SetCurrentImageUnit (oldIU);
-      statecache->ActivateImageUnit ();
+      statecache->SetCurrentTU (oldTU);
+      statecache->ActivateTU (csGLStateCache::activateImage);
     }
   }
   else

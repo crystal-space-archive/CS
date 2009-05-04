@@ -161,8 +161,6 @@ CS_VATTRIB_SPECIFIC_NUM = _ivideo.CS_VATTRIB_SPECIFIC_NUM
 CS_VATTRIB_GENERIC_FIRST = _ivideo.CS_VATTRIB_GENERIC_FIRST
 CS_VATTRIB_GENERIC_LAST = _ivideo.CS_VATTRIB_GENERIC_LAST
 CS_VATTRIB_GENERIC_NUM = _ivideo.CS_VATTRIB_GENERIC_NUM
-CS_IATTRIB_FIRST = _ivideo.CS_IATTRIB_FIRST
-CS_IATTRIB_LAST = _ivideo.CS_IATTRIB_LAST
 CS_VATTRIB_UNUSED = _ivideo.CS_VATTRIB_UNUSED
 CS_VATTRIB_INVALID = _ivideo.CS_VATTRIB_INVALID
 CS_VATTRIB_POSITION = _ivideo.CS_VATTRIB_POSITION
@@ -197,7 +195,6 @@ CS_VATTRIB_12 = _ivideo.CS_VATTRIB_12
 CS_VATTRIB_13 = _ivideo.CS_VATTRIB_13
 CS_VATTRIB_14 = _ivideo.CS_VATTRIB_14
 CS_VATTRIB_15 = _ivideo.CS_VATTRIB_15
-CS_IATTRIB_OBJECT2WORLD = _ivideo.CS_IATTRIB_OBJECT2WORLD
 CS_MIXMODE_TYPE_AUTO = _ivideo.CS_MIXMODE_TYPE_AUTO
 CS_MIXMODE_TYPE_BLENDOP = _ivideo.CS_MIXMODE_TYPE_BLENDOP
 CS_MIXMODE_FLAG_BLENDOP_ALPHA = _ivideo.CS_MIXMODE_FLAG_BLENDOP_ALPHA
@@ -404,7 +401,6 @@ class iGraphics3D(core.iBase):
     def GetProjectionMatrix(*args): return _ivideo.iGraphics3D_GetProjectionMatrix(*args)
     def SetProjectionMatrix(*args): return _ivideo.iGraphics3D_SetProjectionMatrix(*args)
     def SetTextureComparisonModes(*args): return _ivideo.iGraphics3D_SetTextureComparisonModes(*args)
-    def CopyFromRenderTargets(*args): return _ivideo.iGraphics3D_CopyFromRenderTargets(*args)
     scfGetVersion = staticmethod(_ivideo.iGraphics3D_scfGetVersion)
     __swig_destroy__ = _ivideo.delete_iGraphics3D
     __del__ = lambda self : None;
@@ -451,24 +447,6 @@ cullNormal = _ivideo.cullNormal
 cullFlipped = _ivideo.cullFlipped
 cullDisabled = _ivideo.cullDisabled
 GetFlippedCullMode = _ivideo.GetFlippedCullMode
-atfGreaterEqual = _ivideo.atfGreaterEqual
-atfGreater = _ivideo.atfGreater
-atfLowerEqual = _ivideo.atfLowerEqual
-atfLower = _ivideo.atfLower
-class AlphaTestOptions(object):
-    thisown = _swig_property(lambda x: x.this.own(), lambda x, v: x.this.own(v), doc='The membership flag')
-    __repr__ = _swig_repr
-    threshold = _swig_property(_ivideo.AlphaTestOptions_threshold_get, _ivideo.AlphaTestOptions_threshold_set)
-    func = _swig_property(_ivideo.AlphaTestOptions_func_get, _ivideo.AlphaTestOptions_func_set)
-    def __init__(self, *args): 
-        this = _ivideo.new_AlphaTestOptions(*args)
-        try: self.this.append(this)
-        except: self.this = this
-    __swig_destroy__ = _ivideo.delete_AlphaTestOptions
-    __del__ = lambda self : None;
-AlphaTestOptions_swigregister = _ivideo.AlphaTestOptions_swigregister
-AlphaTestOptions_swigregister(AlphaTestOptions)
-
 class RenderMeshModes(object):
     thisown = _swig_property(lambda x: x.this.own(), lambda x, v: x.this.own(v), doc='The membership flag')
     __repr__ = _swig_repr
@@ -483,14 +461,8 @@ class RenderMeshModes(object):
     renderPrio = _swig_property(_ivideo.RenderMeshModes_renderPrio_get, _ivideo.RenderMeshModes_renderPrio_set)
     cullMode = _swig_property(_ivideo.RenderMeshModes_cullMode_get, _ivideo.RenderMeshModes_cullMode_set)
     alphaType = _swig_property(_ivideo.RenderMeshModes_alphaType_get, _ivideo.RenderMeshModes_alphaType_set)
-    alphaTest = _swig_property(_ivideo.RenderMeshModes_alphaTest_get, _ivideo.RenderMeshModes_alphaTest_set)
     zoffset = _swig_property(_ivideo.RenderMeshModes_zoffset_get, _ivideo.RenderMeshModes_zoffset_set)
     buffers = _swig_property(_ivideo.RenderMeshModes_buffers_get, _ivideo.RenderMeshModes_buffers_set)
-    doInstancing = _swig_property(_ivideo.RenderMeshModes_doInstancing_get, _ivideo.RenderMeshModes_doInstancing_set)
-    instParamNum = _swig_property(_ivideo.RenderMeshModes_instParamNum_get, _ivideo.RenderMeshModes_instParamNum_set)
-    instParamsTargets = _swig_property(_ivideo.RenderMeshModes_instParamsTargets_get, _ivideo.RenderMeshModes_instParamsTargets_set)
-    instanceNum = _swig_property(_ivideo.RenderMeshModes_instanceNum_get, _ivideo.RenderMeshModes_instanceNum_set)
-    instParams = _swig_property(_ivideo.RenderMeshModes_instParams_get, _ivideo.RenderMeshModes_instParams_set)
 RenderMeshModes_swigregister = _ivideo.RenderMeshModes_swigregister
 RenderMeshModes_swigregister(RenderMeshModes)
 

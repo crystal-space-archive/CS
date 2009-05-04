@@ -25,7 +25,6 @@
 #include "imesh/genmesh.h"
 #include "iutil/object.h"
 #include "iutil/stringarray.h"
-#include "iutil/vfs.h"
 #include "ivaria/reporter.h"
 #include "ivideo/material.h"
 
@@ -52,7 +51,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
   {
     csRef<iSector> s;
     {
-      CS::Threading::ScopedReadLock lock(loader->sectorsLock);
+      CS::Threading::MutexScopedLock lock(loader->sectorsLock);
       for(size_t i=0; i<loader->loaderSectors.GetSize(); i++)
       {
         if(!strcmp(loader->loaderSectors[i]->QueryObject()->GetName(), name))
@@ -87,7 +86,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
     while(!mat.IsValid())
     {
       {
-        CS::Threading::ScopedReadLock lock(loader->materialsLock);
+        CS::Threading::MutexScopedLock lock(loader->materialsLock);
         for(size_t i=0; i<loader->loaderMaterials.GetSize(); i++)
         {
           if(!strcmp(loader->loaderMaterials[i]->QueryObject()->GetName(), name))
@@ -169,7 +168,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
     while(!fact.IsValid())
     {
       {
-        CS::Threading::ScopedReadLock lock(loader->meshfactsLock);
+        CS::Threading::MutexScopedLock lock(loader->meshfactsLock);
         for(size_t i=0; i<loader->loaderMeshFactories.GetSize(); i++)
         {
           if(!strcmp(loader->loaderMeshFactories[i]->QueryObject()->GetName(), name))
@@ -235,7 +234,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
       }
 
       {
-        CS::Threading::ScopedReadLock lock(loader->meshesLock);
+        CS::Threading::MutexScopedLock lock(loader->meshesLock);
         for(size_t i=0; i<loader->loaderMeshes.GetSize(); i++)
         {
           if(!strcmp(loader->loaderMeshes[i]->QueryObject()->GetName(), name))
@@ -281,7 +280,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
     while(!light.IsValid())
     {
       {
-        CS::Threading::ScopedReadLock lock(loader->lightsLock);
+        CS::Threading::MutexScopedLock lock(loader->lightsLock);
         light = loader->loadedLights.Get(csString(name), 0);
       }
 
@@ -396,7 +395,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
     while(!result.IsValid())
     {
       {
-        CS::Threading::ScopedReadLock lock(loader->texturesLock);
+        CS::Threading::MutexScopedLock lock(loader->texturesLock);
         for(size_t i=0; i<loader->loaderTextures.GetSize(); i++)
         {
           if(loader->loaderTextures[i]->QueryObject()->GetName() &&
@@ -436,7 +435,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
         name);
       csRef<iThreadManager> tman = csQueryRegistry<iThreadManager>(object_reg);
       csRef<iThreadReturn> itr = csPtr<iThreadReturn>(new csLoaderReturn(tman));
-      loader->LoadTextureTC(itr, false, loader->GetVFS()->GetCwd(), name, name, CS_TEXTURE_3D, tm, true, false, true, collection,
+      loader->LoadTextureTC(itr, name, name, CS_TEXTURE_3D, tm, true, false, true, collection,
         KEEP_ALL, do_verbose);
       result = scfQueryInterfaceSafe<iTextureWrapper>(itr->GetResultRefPtr());
     }
@@ -450,10 +449,10 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
     return result;
   }
 
-  iGeneralMeshSubMesh* csLoaderContext::FindSubmesh(iGeneralMeshState* state, const char* factname, const char* name)
+  iGeneralMeshSubMesh* csLoaderContext::FindSubmesh(iGeneralMeshState* state, const char* name)
   {
     csRef<iGeneralMeshSubMesh> submesh = state->FindSubMesh(name);
-    if(FindAvailSubmesh(csString(factname).AppendFmt(":%s", name)))
+    if(FindAvailSubmesh(name))
     {
       while(!submesh.IsValid())
       {
@@ -526,7 +525,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
 
     if(doc->GetNode("params"))
     {
-      ParseAvailableSubmeshes(doc->GetNode("params"), doc->GetAttributeValue("name"));
+      ParseAvailableSubmeshes(doc->GetNode("params"));
     }
 
     csRef<iDocumentNodeIterator> itr = doc->GetNodes("meshfact");
@@ -536,7 +535,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
     }
   }
 
-  void csLoaderContext::ParseAvailableSubmeshes(iDocumentNode* doc, const char* factname)
+  void csLoaderContext::ParseAvailableSubmeshes(iDocumentNode* doc)
   {
     csRef<iDocumentNodeIterator> itr = doc->GetNodes("submesh");
     while(itr->HasNext())
@@ -545,7 +544,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
       if(submesh->GetAttributeValue("name"))
       {
         CS::Threading::MutexScopedLock lock(submeshObjects);
-        availSubmeshes.Push(csString(factname).AppendFmt(":%s", submesh->GetAttributeValue("name")));
+        availSubmeshes.Push(submesh->GetAttributeValue("name"));
       }
     }
   }

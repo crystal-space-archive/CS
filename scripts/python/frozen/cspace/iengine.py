@@ -884,7 +884,6 @@ class csHitBeamResult(object):
     r = _swig_property(_iengine.csHitBeamResult_r_get, _iengine.csHitBeamResult_r_set)
     polygon_idx = _swig_property(_iengine.csHitBeamResult_polygon_idx_get, _iengine.csHitBeamResult_polygon_idx_set)
     material = _swig_property(_iengine.csHitBeamResult_material_get, _iengine.csHitBeamResult_material_set)
-    materials = _swig_property(_iengine.csHitBeamResult_materials_get, _iengine.csHitBeamResult_materials_set)
     facehit = _swig_property(_iengine.csHitBeamResult_facehit_get, _iengine.csHitBeamResult_facehit_set)
     hit = _swig_property(_iengine.csHitBeamResult_hit_get, _iengine.csHitBeamResult_hit_set)
     def __init__(self, *args): 
@@ -1343,10 +1342,8 @@ class iRenderManagerTargets(core.iBase):
     def __init__(self): raise AttributeError, "No constructor defined"
     __repr__ = _swig_repr
     updateOnce = _iengine.iRenderManagerTargets_updateOnce
-    assumeAlwaysUsed = _iengine.iRenderManagerTargets_assumeAlwaysUsed
     def RegisterRenderTarget(*args): return _iengine.iRenderManagerTargets_RegisterRenderTarget(*args)
     def UnregisterRenderTarget(*args): return _iengine.iRenderManagerTargets_UnregisterRenderTarget(*args)
-    def MarkAsUsed(*args): return _iengine.iRenderManagerTargets_MarkAsUsed(*args)
     scfGetVersion = staticmethod(_iengine.iRenderManagerTargets_scfGetVersion)
     __swig_destroy__ = _iengine.delete_iRenderManagerTargets
     __del__ = lambda self : None;

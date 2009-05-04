@@ -146,7 +146,7 @@ template <typename T> T SwigValueInit() {
     #ifdef _MSC_VER
     #include <io.h>
     #include <stdarg.h>
-    #if defined(_DEBUG) && !defined(DEBUG_PYTHON)
+    #ifndef DEBUG_PYTHON
     #undef _DEBUG
     #define RESTORE__DEBUG
     #endif
@@ -2497,193 +2497,190 @@ SWIG_Python_MustGetPtr(PyObject *obj, swig_type_info *ty, int argnum, int flags)
 /* -------- TYPES TABLE (BEGIN) -------- */
 
 #define SWIGTYPE_p_AllocatorType swig_types[0]
-#define SWIGTYPE_p_CS__Graphics__AlphaTestOptions swig_types[1]
-#define SWIGTYPE_p_CS__Graphics__CoreRenderMesh swig_types[2]
-#define SWIGTYPE_p_CS__Graphics__RenderMesh swig_types[3]
-#define SWIGTYPE_p_CS__Graphics__RenderMeshIndexRange swig_types[4]
-#define SWIGTYPE_p_CS__Graphics__RenderMeshModes swig_types[5]
-#define SWIGTYPE_p_CS__Graphics__TextureComparisonMode swig_types[6]
-#define SWIGTYPE_p_CS__Math__Matrix4 swig_types[7]
-#define SWIGTYPE_p_CS__Memory__AllocatorMalloc swig_types[8]
-#define SWIGTYPE_p_CS__Memory__CustomAllocated swig_types[9]
-#define SWIGTYPE_p_CS__StringIDTCS__StringSetTag__General_t swig_types[10]
-#define SWIGTYPE_p_CS__StringIDTCS__StringSetTag__ShaderVar_t swig_types[11]
-#define SWIGTYPE_p_CS__StructuredTextureFormat swig_types[12]
-#define SWIGTYPE_p_CS__Utility__StringSetTCS__StringSetTag__General_t swig_types[13]
-#define SWIGTYPE_p_CapacityHandlerType swig_types[14]
-#define SWIGTYPE_p_ContainedType swig_types[15]
-#define SWIGTYPE_p_ElementHandlerType swig_types[16]
-#define SWIGTYPE_p_FileFormatDescription swig_types[17]
-#define SWIGTYPE_p_HashType swig_types[18]
-#define SWIGTYPE_p_KeyType swig_types[19]
-#define SWIGTYPE_p_TagType swig_types[20]
-#define SWIGTYPE_p_ThisType swig_types[21]
-#define SWIGTYPE_p_ValueType swig_types[22]
-#define SWIGTYPE_p__1_basetype swig_types[23]
-#define SWIGTYPE_p__csKeyCharType swig_types[24]
-#define SWIGTYPE_p__csKeyEventType swig_types[25]
-#define SWIGTYPE_p__csKeyModifierNumType swig_types[26]
-#define SWIGTYPE_p__csKeyModifierType swig_types[27]
-#define SWIGTYPE_p__csKeyModifiers swig_types[28]
-#define SWIGTYPE_p__csMouseCursorID swig_types[29]
-#define SWIGTYPE_p__csMouseEventType swig_types[30]
-#define SWIGTYPE_p_bool swig_types[31]
-#define SWIGTYPE_p_char swig_types[32]
-#define SWIGTYPE_p_csAlphaMode swig_types[33]
-#define SWIGTYPE_p_csArrayCapacityFixedGrowT16_t swig_types[34]
-#define SWIGTYPE_p_csArrayCapacityVariableGrow swig_types[35]
-#define SWIGTYPE_p_csArrayTcsImageIOFileFormatDescription_const_p_csArrayElementHandlerTcsImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[36]
-#define SWIGTYPE_p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[37]
-#define SWIGTYPE_p_csArrayTcsRefTiShader_t_csArrayElementHandlerTcsRefTiShader_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[38]
-#define SWIGTYPE_p_csArrayTcsVector2_csArrayElementHandlerTcsVector2_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[39]
-#define SWIGTYPE_p_csArrayTcsVector3_csArrayElementHandlerTcsVector3_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[40]
-#define SWIGTYPE_p_csArrayTcsVector4_csArrayElementHandlerTcsVector4_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[41]
-#define SWIGTYPE_p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[42]
-#define SWIGTYPE_p_csArrayTunsigned_int_csArrayElementHandlerTunsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[43]
-#define SWIGTYPE_p_csBitArray swig_types[44]
-#define SWIGTYPE_p_csBitmapMetrics swig_types[45]
-#define SWIGTYPE_p_csBox3 swig_types[46]
-#define SWIGTYPE_p_csConfigFile swig_types[47]
-#define SWIGTYPE_p_csFlags swig_types[48]
-#define SWIGTYPE_p_csGlyphMetrics swig_types[49]
-#define SWIGTYPE_p_csGraphics3DCaps swig_types[50]
-#define SWIGTYPE_p_csHashTcsRefTiShader_t_CS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_csArrayElementHandlerTCS__Container__HashElementTcsRefTiShader_t_CS__StringIDTCS__StringSetTag__General_t_t_t_t swig_types[51]
-#define SWIGTYPE_p_csImageBase swig_types[52]
-#define SWIGTYPE_p_csImageMemory swig_types[53]
-#define SWIGTYPE_p_csObject swig_types[54]
-#define SWIGTYPE_p_csPixelCoord swig_types[55]
-#define SWIGTYPE_p_csPlane3 swig_types[56]
-#define SWIGTYPE_p_csPtrTiShaderPriorityList_t swig_types[57]
-#define SWIGTYPE_p_csRGBcolor swig_types[58]
-#define SWIGTYPE_p_csRect swig_types[59]
-#define SWIGTYPE_p_csRefArrayTcsShaderVariable_t swig_types[60]
-#define SWIGTYPE_p_csRefArrayTiObject_t swig_types[61]
-#define SWIGTYPE_p_csRefArrayTiShader_t swig_types[62]
-#define SWIGTYPE_p_csRefTcsRenderBufferHolder_t swig_types[63]
-#define SWIGTYPE_p_csRefTiShaderVariableContext_t swig_types[64]
-#define SWIGTYPE_p_csRefTiShader_t swig_types[65]
-#define SWIGTYPE_p_csRenderBufferHolder swig_types[66]
-#define SWIGTYPE_p_csRenderBufferName swig_types[67]
-#define SWIGTYPE_p_csRenderTargetAttachment swig_types[68]
-#define SWIGTYPE_p_csReversibleTransform swig_types[69]
-#define SWIGTYPE_p_csSetTCS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t swig_types[70]
-#define SWIGTYPE_p_csShaderMetadata swig_types[71]
-#define SWIGTYPE_p_csShaderTagPresence swig_types[72]
-#define SWIGTYPE_p_csShaderVariable swig_types[73]
-#define SWIGTYPE_p_csShaderVariableStack swig_types[74]
-#define SWIGTYPE_p_csSimpleRenderMesh swig_types[75]
-#define SWIGTYPE_p_csVector2 swig_types[76]
-#define SWIGTYPE_p_csVector3 swig_types[77]
-#define SWIGTYPE_p_csVector4 swig_types[78]
-#define SWIGTYPE_p_csVertexAttrib swig_types[79]
-#define SWIGTYPE_p_float swig_types[80]
-#define SWIGTYPE_p_iAnimatedImage swig_types[81]
-#define SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[82]
-#define SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[83]
-#define SWIGTYPE_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[84]
-#define SWIGTYPE_p_iBase swig_types[85]
-#define SWIGTYPE_p_iCacheManager swig_types[86]
-#define SWIGTYPE_p_iClipper2D swig_types[87]
-#define SWIGTYPE_p_iCommandLineParser swig_types[88]
-#define SWIGTYPE_p_iComponent swig_types[89]
-#define SWIGTYPE_p_iConfigFile swig_types[90]
-#define SWIGTYPE_p_iConfigIterator swig_types[91]
-#define SWIGTYPE_p_iConfigManager swig_types[92]
-#define SWIGTYPE_p_iDataBuffer swig_types[93]
-#define SWIGTYPE_p_iDebugHelper swig_types[94]
-#define SWIGTYPE_p_iDocument swig_types[95]
-#define SWIGTYPE_p_iDocumentAttribute swig_types[96]
-#define SWIGTYPE_p_iDocumentAttributeIterator swig_types[97]
-#define SWIGTYPE_p_iDocumentNode swig_types[98]
-#define SWIGTYPE_p_iDocumentNodeIterator swig_types[99]
-#define SWIGTYPE_p_iDocumentSystem swig_types[100]
-#define SWIGTYPE_p_iEvent swig_types[101]
-#define SWIGTYPE_p_iEventAttributeIterator swig_types[102]
-#define SWIGTYPE_p_iEventCord swig_types[103]
-#define SWIGTYPE_p_iEventHandler swig_types[104]
-#define SWIGTYPE_p_iEventNameRegistry swig_types[105]
-#define SWIGTYPE_p_iEventOutlet swig_types[106]
-#define SWIGTYPE_p_iEventPlug swig_types[107]
-#define SWIGTYPE_p_iEventQueue swig_types[108]
-#define SWIGTYPE_p_iFactory swig_types[109]
-#define SWIGTYPE_p_iFile swig_types[110]
-#define SWIGTYPE_p_iFont swig_types[111]
-#define SWIGTYPE_p_iFontDeleteNotify swig_types[112]
-#define SWIGTYPE_p_iFontServer swig_types[113]
-#define SWIGTYPE_p_iGeneralFactoryState swig_types[114]
-#define SWIGTYPE_p_iGraphics2D swig_types[115]
-#define SWIGTYPE_p_iGraphics3D swig_types[116]
-#define SWIGTYPE_p_iHalo swig_types[117]
-#define SWIGTYPE_p_iHierarchicalCache swig_types[118]
-#define SWIGTYPE_p_iImage swig_types[119]
-#define SWIGTYPE_p_iImageIO swig_types[120]
-#define SWIGTYPE_p_iJoystickDriver swig_types[121]
-#define SWIGTYPE_p_iKeyComposer swig_types[122]
-#define SWIGTYPE_p_iKeyboardDriver swig_types[123]
-#define SWIGTYPE_p_iLoaderContext swig_types[124]
-#define SWIGTYPE_p_iMaterial swig_types[125]
-#define SWIGTYPE_p_iMaterialWrapper swig_types[126]
-#define SWIGTYPE_p_iMouseDriver swig_types[127]
-#define SWIGTYPE_p_iNativeWindow swig_types[128]
-#define SWIGTYPE_p_iNativeWindowManager swig_types[129]
-#define SWIGTYPE_p_iObject swig_types[130]
-#define SWIGTYPE_p_iObjectIterator swig_types[131]
-#define SWIGTYPE_p_iObjectNameChangeListener swig_types[132]
-#define SWIGTYPE_p_iObjectRegistry swig_types[133]
-#define SWIGTYPE_p_iObjectRegistryIterator swig_types[134]
-#define SWIGTYPE_p_iPath swig_types[135]
-#define SWIGTYPE_p_iPluginIterator swig_types[136]
-#define SWIGTYPE_p_iPluginManager swig_types[137]
-#define SWIGTYPE_p_iPortalContainer swig_types[138]
-#define SWIGTYPE_p_iProcTexture swig_types[139]
-#define SWIGTYPE_p_iReporter swig_types[140]
-#define SWIGTYPE_p_iReporterIterator swig_types[141]
-#define SWIGTYPE_p_iReporterListener swig_types[142]
-#define SWIGTYPE_p_iSCF swig_types[143]
-#define SWIGTYPE_p_iShader swig_types[144]
-#define SWIGTYPE_p_iShaderCompiler swig_types[145]
-#define SWIGTYPE_p_iShaderManager swig_types[146]
-#define SWIGTYPE_p_iShaderPriorityList swig_types[147]
-#define SWIGTYPE_p_iShaderVarStringSet swig_types[148]
-#define SWIGTYPE_p_iShaderVariableAccessor swig_types[149]
-#define SWIGTYPE_p_iShaderVariableContext swig_types[150]
-#define SWIGTYPE_p_iString swig_types[151]
-#define SWIGTYPE_p_iStringArray swig_types[152]
-#define SWIGTYPE_p_iStringSet swig_types[153]
-#define SWIGTYPE_p_iStringSetBaseTCS__StringSetTag__General_t swig_types[154]
-#define SWIGTYPE_p_iStringSetBaseTCS__StringSetTag__ShaderVar_t swig_types[155]
-#define SWIGTYPE_p_iTextureHandle swig_types[156]
-#define SWIGTYPE_p_iTextureManager swig_types[157]
-#define SWIGTYPE_p_iTriangleMesh swig_types[158]
-#define SWIGTYPE_p_iVFS swig_types[159]
-#define SWIGTYPE_p_iVirtualClock swig_types[160]
-#define SWIGTYPE_p_int swig_types[161]
-#define SWIGTYPE_p_int16_t swig_types[162]
-#define SWIGTYPE_p_int64_t swig_types[163]
-#define SWIGTYPE_p_int8_t swig_types[164]
-#define SWIGTYPE_p_long_long swig_types[165]
-#define SWIGTYPE_p_p_csShaderVariable swig_types[166]
-#define SWIGTYPE_p_p_iRenderBuffer swig_types[167]
-#define SWIGTYPE_p_p_iTextureHandle swig_types[168]
-#define SWIGTYPE_p_p_p_csShaderVariable swig_types[169]
-#define SWIGTYPE_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[170]
-#define SWIGTYPE_p_scfImplementation1TcsImageBase_iImage_t swig_types[171]
-#define SWIGTYPE_p_scfImplementation1TcsObject_iObject_t swig_types[172]
-#define SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[173]
-#define SWIGTYPE_p_scfImplementationExt1TcsPath_csObject_iPath_t swig_types[174]
-#define SWIGTYPE_p_size_t swig_types[175]
-#define SWIGTYPE_p_uint16_t swig_types[176]
-#define SWIGTYPE_p_uint32_t swig_types[177]
-#define SWIGTYPE_p_uint64_t swig_types[178]
-#define SWIGTYPE_p_uint8_t swig_types[179]
-#define SWIGTYPE_p_unsigned_char swig_types[180]
-#define SWIGTYPE_p_unsigned_int swig_types[181]
-#define SWIGTYPE_p_unsigned_long swig_types[182]
-#define SWIGTYPE_p_unsigned_long_long swig_types[183]
-#define SWIGTYPE_p_void swig_types[184]
-#define SWIGTYPE_p_wchar_t swig_types[185]
-static swig_type_info *swig_types[187];
-static swig_module_info swig_module = {swig_types, 186, 0, 0, 0, 0};
+#define SWIGTYPE_p_CS__Graphics__CoreRenderMesh swig_types[1]
+#define SWIGTYPE_p_CS__Graphics__RenderMesh swig_types[2]
+#define SWIGTYPE_p_CS__Graphics__RenderMeshIndexRange swig_types[3]
+#define SWIGTYPE_p_CS__Graphics__RenderMeshModes swig_types[4]
+#define SWIGTYPE_p_CS__Graphics__TextureComparisonMode swig_types[5]
+#define SWIGTYPE_p_CS__Math__Matrix4 swig_types[6]
+#define SWIGTYPE_p_CS__Memory__AllocatorMalloc swig_types[7]
+#define SWIGTYPE_p_CS__Memory__CustomAllocated swig_types[8]
+#define SWIGTYPE_p_CS__StringIDTCS__StringSetTag__General_t swig_types[9]
+#define SWIGTYPE_p_CS__StringIDTCS__StringSetTag__ShaderVar_t swig_types[10]
+#define SWIGTYPE_p_CS__StructuredTextureFormat swig_types[11]
+#define SWIGTYPE_p_CS__Utility__StringSetTCS__StringSetTag__General_t swig_types[12]
+#define SWIGTYPE_p_CapacityHandlerType swig_types[13]
+#define SWIGTYPE_p_ContainedType swig_types[14]
+#define SWIGTYPE_p_ElementHandlerType swig_types[15]
+#define SWIGTYPE_p_FileFormatDescription swig_types[16]
+#define SWIGTYPE_p_HashType swig_types[17]
+#define SWIGTYPE_p_KeyType swig_types[18]
+#define SWIGTYPE_p_TagType swig_types[19]
+#define SWIGTYPE_p_ThisType swig_types[20]
+#define SWIGTYPE_p_ValueType swig_types[21]
+#define SWIGTYPE_p__1_basetype swig_types[22]
+#define SWIGTYPE_p__csKeyCharType swig_types[23]
+#define SWIGTYPE_p__csKeyEventType swig_types[24]
+#define SWIGTYPE_p__csKeyModifierNumType swig_types[25]
+#define SWIGTYPE_p__csKeyModifierType swig_types[26]
+#define SWIGTYPE_p__csKeyModifiers swig_types[27]
+#define SWIGTYPE_p__csMouseCursorID swig_types[28]
+#define SWIGTYPE_p__csMouseEventType swig_types[29]
+#define SWIGTYPE_p_bool swig_types[30]
+#define SWIGTYPE_p_char swig_types[31]
+#define SWIGTYPE_p_csAlphaMode swig_types[32]
+#define SWIGTYPE_p_csArrayCapacityFixedGrowT16_t swig_types[33]
+#define SWIGTYPE_p_csArrayCapacityVariableGrow swig_types[34]
+#define SWIGTYPE_p_csArrayTcsImageIOFileFormatDescription_const_p_csArrayElementHandlerTcsImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[35]
+#define SWIGTYPE_p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[36]
+#define SWIGTYPE_p_csArrayTcsRefTiShader_t_csArrayElementHandlerTcsRefTiShader_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[37]
+#define SWIGTYPE_p_csArrayTcsVector2_csArrayElementHandlerTcsVector2_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[38]
+#define SWIGTYPE_p_csArrayTcsVector3_csArrayElementHandlerTcsVector3_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[39]
+#define SWIGTYPE_p_csArrayTcsVector4_csArrayElementHandlerTcsVector4_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[40]
+#define SWIGTYPE_p_csArrayTiLight_p_csArrayElementHandlerTiLight_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[41]
+#define SWIGTYPE_p_csArrayTunsigned_int_csArrayElementHandlerTunsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT16_t_t swig_types[42]
+#define SWIGTYPE_p_csBitArray swig_types[43]
+#define SWIGTYPE_p_csBitmapMetrics swig_types[44]
+#define SWIGTYPE_p_csBox3 swig_types[45]
+#define SWIGTYPE_p_csConfigFile swig_types[46]
+#define SWIGTYPE_p_csFlags swig_types[47]
+#define SWIGTYPE_p_csGlyphMetrics swig_types[48]
+#define SWIGTYPE_p_csGraphics3DCaps swig_types[49]
+#define SWIGTYPE_p_csHashTcsRefTiShader_t_CS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_csArrayElementHandlerTCS__Container__HashElementTcsRefTiShader_t_CS__StringIDTCS__StringSetTag__General_t_t_t_t swig_types[50]
+#define SWIGTYPE_p_csImageBase swig_types[51]
+#define SWIGTYPE_p_csImageMemory swig_types[52]
+#define SWIGTYPE_p_csObject swig_types[53]
+#define SWIGTYPE_p_csPixelCoord swig_types[54]
+#define SWIGTYPE_p_csPlane3 swig_types[55]
+#define SWIGTYPE_p_csPtrTiShaderPriorityList_t swig_types[56]
+#define SWIGTYPE_p_csRGBcolor swig_types[57]
+#define SWIGTYPE_p_csRect swig_types[58]
+#define SWIGTYPE_p_csRefArrayTcsShaderVariable_t swig_types[59]
+#define SWIGTYPE_p_csRefArrayTiObject_t swig_types[60]
+#define SWIGTYPE_p_csRefArrayTiShader_t swig_types[61]
+#define SWIGTYPE_p_csRefTcsRenderBufferHolder_t swig_types[62]
+#define SWIGTYPE_p_csRefTiShaderVariableContext_t swig_types[63]
+#define SWIGTYPE_p_csRefTiShader_t swig_types[64]
+#define SWIGTYPE_p_csRenderBufferHolder swig_types[65]
+#define SWIGTYPE_p_csRenderBufferName swig_types[66]
+#define SWIGTYPE_p_csReversibleTransform swig_types[67]
+#define SWIGTYPE_p_csSetTCS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t swig_types[68]
+#define SWIGTYPE_p_csShaderMetadata swig_types[69]
+#define SWIGTYPE_p_csShaderTagPresence swig_types[70]
+#define SWIGTYPE_p_csShaderVariable swig_types[71]
+#define SWIGTYPE_p_csShaderVariableStack swig_types[72]
+#define SWIGTYPE_p_csSimpleRenderMesh swig_types[73]
+#define SWIGTYPE_p_csVector2 swig_types[74]
+#define SWIGTYPE_p_csVector3 swig_types[75]
+#define SWIGTYPE_p_csVector4 swig_types[76]
+#define SWIGTYPE_p_csVertexAttrib swig_types[77]
+#define SWIGTYPE_p_float swig_types[78]
+#define SWIGTYPE_p_iAnimatedImage swig_types[79]
+#define SWIGTYPE_p_iArrayChangeAllTcsShaderVariable_p_t swig_types[80]
+#define SWIGTYPE_p_iArrayChangeElementsTcsShaderVariable_p_t swig_types[81]
+#define SWIGTYPE_p_iArrayReadOnlyTcsShaderVariable_p_t swig_types[82]
+#define SWIGTYPE_p_iBase swig_types[83]
+#define SWIGTYPE_p_iCacheManager swig_types[84]
+#define SWIGTYPE_p_iClipper2D swig_types[85]
+#define SWIGTYPE_p_iCommandLineParser swig_types[86]
+#define SWIGTYPE_p_iComponent swig_types[87]
+#define SWIGTYPE_p_iConfigFile swig_types[88]
+#define SWIGTYPE_p_iConfigIterator swig_types[89]
+#define SWIGTYPE_p_iConfigManager swig_types[90]
+#define SWIGTYPE_p_iDataBuffer swig_types[91]
+#define SWIGTYPE_p_iDebugHelper swig_types[92]
+#define SWIGTYPE_p_iDocument swig_types[93]
+#define SWIGTYPE_p_iDocumentAttribute swig_types[94]
+#define SWIGTYPE_p_iDocumentAttributeIterator swig_types[95]
+#define SWIGTYPE_p_iDocumentNode swig_types[96]
+#define SWIGTYPE_p_iDocumentNodeIterator swig_types[97]
+#define SWIGTYPE_p_iDocumentSystem swig_types[98]
+#define SWIGTYPE_p_iEvent swig_types[99]
+#define SWIGTYPE_p_iEventAttributeIterator swig_types[100]
+#define SWIGTYPE_p_iEventCord swig_types[101]
+#define SWIGTYPE_p_iEventHandler swig_types[102]
+#define SWIGTYPE_p_iEventNameRegistry swig_types[103]
+#define SWIGTYPE_p_iEventOutlet swig_types[104]
+#define SWIGTYPE_p_iEventPlug swig_types[105]
+#define SWIGTYPE_p_iEventQueue swig_types[106]
+#define SWIGTYPE_p_iFactory swig_types[107]
+#define SWIGTYPE_p_iFile swig_types[108]
+#define SWIGTYPE_p_iFont swig_types[109]
+#define SWIGTYPE_p_iFontDeleteNotify swig_types[110]
+#define SWIGTYPE_p_iFontServer swig_types[111]
+#define SWIGTYPE_p_iGeneralFactoryState swig_types[112]
+#define SWIGTYPE_p_iGraphics2D swig_types[113]
+#define SWIGTYPE_p_iGraphics3D swig_types[114]
+#define SWIGTYPE_p_iHalo swig_types[115]
+#define SWIGTYPE_p_iHierarchicalCache swig_types[116]
+#define SWIGTYPE_p_iImage swig_types[117]
+#define SWIGTYPE_p_iImageIO swig_types[118]
+#define SWIGTYPE_p_iJoystickDriver swig_types[119]
+#define SWIGTYPE_p_iKeyComposer swig_types[120]
+#define SWIGTYPE_p_iKeyboardDriver swig_types[121]
+#define SWIGTYPE_p_iLoaderContext swig_types[122]
+#define SWIGTYPE_p_iMaterial swig_types[123]
+#define SWIGTYPE_p_iMaterialWrapper swig_types[124]
+#define SWIGTYPE_p_iMouseDriver swig_types[125]
+#define SWIGTYPE_p_iNativeWindow swig_types[126]
+#define SWIGTYPE_p_iNativeWindowManager swig_types[127]
+#define SWIGTYPE_p_iObject swig_types[128]
+#define SWIGTYPE_p_iObjectIterator swig_types[129]
+#define SWIGTYPE_p_iObjectNameChangeListener swig_types[130]
+#define SWIGTYPE_p_iObjectRegistry swig_types[131]
+#define SWIGTYPE_p_iObjectRegistryIterator swig_types[132]
+#define SWIGTYPE_p_iPath swig_types[133]
+#define SWIGTYPE_p_iPluginIterator swig_types[134]
+#define SWIGTYPE_p_iPluginManager swig_types[135]
+#define SWIGTYPE_p_iPortalContainer swig_types[136]
+#define SWIGTYPE_p_iProcTexture swig_types[137]
+#define SWIGTYPE_p_iReporter swig_types[138]
+#define SWIGTYPE_p_iReporterIterator swig_types[139]
+#define SWIGTYPE_p_iReporterListener swig_types[140]
+#define SWIGTYPE_p_iSCF swig_types[141]
+#define SWIGTYPE_p_iShader swig_types[142]
+#define SWIGTYPE_p_iShaderCompiler swig_types[143]
+#define SWIGTYPE_p_iShaderManager swig_types[144]
+#define SWIGTYPE_p_iShaderPriorityList swig_types[145]
+#define SWIGTYPE_p_iShaderVarStringSet swig_types[146]
+#define SWIGTYPE_p_iShaderVariableAccessor swig_types[147]
+#define SWIGTYPE_p_iShaderVariableContext swig_types[148]
+#define SWIGTYPE_p_iString swig_types[149]
+#define SWIGTYPE_p_iStringArray swig_types[150]
+#define SWIGTYPE_p_iStringSet swig_types[151]
+#define SWIGTYPE_p_iStringSetBaseTCS__StringSetTag__General_t swig_types[152]
+#define SWIGTYPE_p_iStringSetBaseTCS__StringSetTag__ShaderVar_t swig_types[153]
+#define SWIGTYPE_p_iTextureHandle swig_types[154]
+#define SWIGTYPE_p_iTextureManager swig_types[155]
+#define SWIGTYPE_p_iTriangleMesh swig_types[156]
+#define SWIGTYPE_p_iVFS swig_types[157]
+#define SWIGTYPE_p_iVirtualClock swig_types[158]
+#define SWIGTYPE_p_int swig_types[159]
+#define SWIGTYPE_p_int16_t swig_types[160]
+#define SWIGTYPE_p_int64_t swig_types[161]
+#define SWIGTYPE_p_int8_t swig_types[162]
+#define SWIGTYPE_p_long_long swig_types[163]
+#define SWIGTYPE_p_p_csShaderVariable swig_types[164]
+#define SWIGTYPE_p_p_iRenderBuffer swig_types[165]
+#define SWIGTYPE_p_p_iTextureHandle swig_types[166]
+#define SWIGTYPE_p_scfImplementation1TcsConfigFile_iConfigFile_t swig_types[167]
+#define SWIGTYPE_p_scfImplementation1TcsImageBase_iImage_t swig_types[168]
+#define SWIGTYPE_p_scfImplementation1TcsObject_iObject_t swig_types[169]
+#define SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t swig_types[170]
+#define SWIGTYPE_p_scfImplementationExt1TcsPath_csObject_iPath_t swig_types[171]
+#define SWIGTYPE_p_size_t swig_types[172]
+#define SWIGTYPE_p_uint16_t swig_types[173]
+#define SWIGTYPE_p_uint32_t swig_types[174]
+#define SWIGTYPE_p_uint64_t swig_types[175]
+#define SWIGTYPE_p_uint8_t swig_types[176]
+#define SWIGTYPE_p_unsigned_char swig_types[177]
+#define SWIGTYPE_p_unsigned_int swig_types[178]
+#define SWIGTYPE_p_unsigned_long swig_types[179]
+#define SWIGTYPE_p_unsigned_long_long swig_types[180]
+#define SWIGTYPE_p_void swig_types[181]
+#define SWIGTYPE_p_wchar_t swig_types[182]
+static swig_type_info *swig_types[184];
+static swig_module_info swig_module = {swig_types, 183, 0, 0, 0, 0};
 #define SWIG_TypeQuery(name) SWIG_TypeQueryModule(&swig_module, &swig_module, name)
 #define SWIG_MangledTypeQuery(name) SWIG_MangledTypeQueryModule(&swig_module, &swig_module, name)
 
@@ -3234,16 +3231,16 @@ SWIGINTERN int iGraphics3D_scfGetVersion(){ return scfInterfaceTraits<iGraphics3
 SWIGINTERN void delete_iGraphics3D(iGraphics3D *self){ if (self) self->DecRef (); }
 
 SWIGINTERNINLINE PyObject *
-SWIG_From_size_t  (size_t value)
+SWIG_From_unsigned_SS_int  (unsigned int value)
 {    
-  return SWIG_From_unsigned_SS_long  (static_cast< unsigned long >(value));
+  return SWIG_From_unsigned_SS_long  (value);
 }
 
 
 SWIGINTERNINLINE PyObject *
-SWIG_From_unsigned_SS_int  (unsigned int value)
+SWIG_From_size_t  (size_t value)
 {    
-  return SWIG_From_unsigned_SS_long  (value);
+  return SWIG_From_unsigned_SS_long  (static_cast< unsigned long >(value));
 }
 
 SWIGINTERN int iFont_scfGetVersion(){ return scfInterfaceTraits<iFont>::GetVersion(); }
@@ -10831,183 +10828,6 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_iGraphics3D_CopyFromRenderTargets__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iGraphics3D *arg1 = (iGraphics3D *) 0 ;
-  size_t arg2 ;
-  csRenderTargetAttachment *arg3 = (csRenderTargetAttachment *) 0 ;
-  iTextureHandle **arg4 = (iTextureHandle **) 0 ;
-  int *arg5 = (int *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  size_t val2 ;
-  int ecode2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  void *argp5 = 0 ;
-  int res5 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  PyObject * obj4 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"iGraphics3D_CopyFromRenderTargets",5,5,&obj0,&obj1,&obj2,&obj3,&obj4)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_CopyFromRenderTargets" "', argument " "1"" of type '" "iGraphics3D *""'"); 
-  }
-  arg1 = reinterpret_cast< iGraphics3D * >(argp1);
-  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGraphics3D_CopyFromRenderTargets" "', argument " "2"" of type '" "size_t""'");
-  } 
-  arg2 = static_cast< size_t >(val2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_csRenderTargetAttachment, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics3D_CopyFromRenderTargets" "', argument " "3"" of type '" "csRenderTargetAttachment *""'"); 
-  }
-  arg3 = reinterpret_cast< csRenderTargetAttachment * >(argp3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4,SWIGTYPE_p_p_iTextureHandle, 0 |  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGraphics3D_CopyFromRenderTargets" "', argument " "4"" of type '" "iTextureHandle **""'"); 
-  }
-  arg4 = reinterpret_cast< iTextureHandle ** >(argp4);
-  res5 = SWIG_ConvertPtr(obj4, &argp5,SWIGTYPE_p_int, 0 |  0 );
-  if (!SWIG_IsOK(res5)) {
-    SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iGraphics3D_CopyFromRenderTargets" "', argument " "5"" of type '" "int *""'"); 
-  }
-  arg5 = reinterpret_cast< int * >(argp5);
-  (arg1)->CopyFromRenderTargets(arg2,arg3,arg4,arg5);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iGraphics3D_CopyFromRenderTargets__SWIG_1(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  iGraphics3D *arg1 = (iGraphics3D *) 0 ;
-  size_t arg2 ;
-  csRenderTargetAttachment *arg3 = (csRenderTargetAttachment *) 0 ;
-  iTextureHandle **arg4 = (iTextureHandle **) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  size_t val2 ;
-  int ecode2 = 0 ;
-  void *argp3 = 0 ;
-  int res3 = 0 ;
-  void *argp4 = 0 ;
-  int res4 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  PyObject * obj2 = 0 ;
-  PyObject * obj3 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"iGraphics3D_CopyFromRenderTargets",4,4,&obj0,&obj1,&obj2,&obj3)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_CopyFromRenderTargets" "', argument " "1"" of type '" "iGraphics3D *""'"); 
-  }
-  arg1 = reinterpret_cast< iGraphics3D * >(argp1);
-  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGraphics3D_CopyFromRenderTargets" "', argument " "2"" of type '" "size_t""'");
-  } 
-  arg2 = static_cast< size_t >(val2);
-  res3 = SWIG_ConvertPtr(obj2, &argp3,SWIGTYPE_p_csRenderTargetAttachment, 0 |  0 );
-  if (!SWIG_IsOK(res3)) {
-    SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics3D_CopyFromRenderTargets" "', argument " "3"" of type '" "csRenderTargetAttachment *""'"); 
-  }
-  arg3 = reinterpret_cast< csRenderTargetAttachment * >(argp3);
-  res4 = SWIG_ConvertPtr(obj3, &argp4,SWIGTYPE_p_p_iTextureHandle, 0 |  0 );
-  if (!SWIG_IsOK(res4)) {
-    SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGraphics3D_CopyFromRenderTargets" "', argument " "4"" of type '" "iTextureHandle **""'"); 
-  }
-  arg4 = reinterpret_cast< iTextureHandle ** >(argp4);
-  (arg1)->CopyFromRenderTargets(arg2,arg3,arg4);
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_iGraphics3D_CopyFromRenderTargets(PyObject *self, PyObject *args) {
-  int argc;
-  PyObject *argv[6];
-  int ii;
-  
-  if (!PyTuple_Check(args)) SWIG_fail;
-  argc = (int)PyObject_Length(args);
-  for (ii = 0; (ii < argc) && (ii < 5); ii++) {
-    argv[ii] = PyTuple_GET_ITEM(args,ii);
-  }
-  if (argc == 4) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iGraphics3D, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      {
-        int res = SWIG_AsVal_size_t(argv[1], NULL);
-        _v = SWIG_CheckState(res);
-      }
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csRenderTargetAttachment, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          void *vptr = 0;
-          int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_p_iTextureHandle, 0);
-          _v = SWIG_CheckState(res);
-          if (_v) {
-            return _wrap_iGraphics3D_CopyFromRenderTargets__SWIG_1(self, args);
-          }
-        }
-      }
-    }
-  }
-  if (argc == 5) {
-    int _v;
-    void *vptr = 0;
-    int res = SWIG_ConvertPtr(argv[0], &vptr, SWIGTYPE_p_iGraphics3D, 0);
-    _v = SWIG_CheckState(res);
-    if (_v) {
-      {
-        int res = SWIG_AsVal_size_t(argv[1], NULL);
-        _v = SWIG_CheckState(res);
-      }
-      if (_v) {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(argv[2], &vptr, SWIGTYPE_p_csRenderTargetAttachment, 0);
-        _v = SWIG_CheckState(res);
-        if (_v) {
-          void *vptr = 0;
-          int res = SWIG_ConvertPtr(argv[3], &vptr, SWIGTYPE_p_p_iTextureHandle, 0);
-          _v = SWIG_CheckState(res);
-          if (_v) {
-            void *vptr = 0;
-            int res = SWIG_ConvertPtr(argv[4], &vptr, SWIGTYPE_p_int, 0);
-            _v = SWIG_CheckState(res);
-            if (_v) {
-              return _wrap_iGraphics3D_CopyFromRenderTargets__SWIG_0(self, args);
-            }
-          }
-        }
-      }
-    }
-  }
-  
-fail:
-  SWIG_SetErrorMsg(PyExc_NotImplementedError,"Wrong number of arguments for overloaded function 'iGraphics3D_CopyFromRenderTargets'.\n  Possible C/C++ prototypes are:\n""    CopyFromRenderTargets(iGraphics3D *,size_t,csRenderTargetAttachment *,iTextureHandle **,int *)\n""    CopyFromRenderTargets(iGraphics3D *,size_t,csRenderTargetAttachment *,iTextureHandle **)\n");
-  return NULL;
-}
-
-
 SWIGINTERN PyObject *_wrap_iGraphics3D_scfGetVersion(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   int result;
@@ -11470,154 +11290,6 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_AlphaTestOptions_threshold_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::AlphaTestOptions *arg1 = (CS::Graphics::AlphaTestOptions *) 0 ;
-  float arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  float val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"AlphaTestOptions_threshold_set",2,2,&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__AlphaTestOptions, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "AlphaTestOptions_threshold_set" "', argument " "1"" of type '" "CS::Graphics::AlphaTestOptions *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::AlphaTestOptions * >(argp1);
-  ecode2 = SWIG_AsVal_float(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "AlphaTestOptions_threshold_set" "', argument " "2"" of type '" "float""'");
-  } 
-  arg2 = static_cast< float >(val2);
-  if (arg1) (arg1)->threshold = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_AlphaTestOptions_threshold_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::AlphaTestOptions *arg1 = (CS::Graphics::AlphaTestOptions *) 0 ;
-  float result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"AlphaTestOptions_threshold_get",1,1,&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__AlphaTestOptions, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "AlphaTestOptions_threshold_get" "', argument " "1"" of type '" "CS::Graphics::AlphaTestOptions *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::AlphaTestOptions * >(argp1);
-  result = (float) ((arg1)->threshold);
-  resultobj = SWIG_From_float(static_cast< float >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_AlphaTestOptions_func_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::AlphaTestOptions *arg1 = (CS::Graphics::AlphaTestOptions *) 0 ;
-  CS::Graphics::AlphaTestFunction arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  int val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"AlphaTestOptions_func_set",2,2,&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__AlphaTestOptions, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "AlphaTestOptions_func_set" "', argument " "1"" of type '" "CS::Graphics::AlphaTestOptions *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::AlphaTestOptions * >(argp1);
-  ecode2 = SWIG_AsVal_int(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "AlphaTestOptions_func_set" "', argument " "2"" of type '" "CS::Graphics::AlphaTestFunction""'");
-  } 
-  arg2 = static_cast< CS::Graphics::AlphaTestFunction >(val2);
-  if (arg1) (arg1)->func = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_AlphaTestOptions_func_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::AlphaTestOptions *arg1 = (CS::Graphics::AlphaTestOptions *) 0 ;
-  CS::Graphics::AlphaTestFunction result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"AlphaTestOptions_func_get",1,1,&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__AlphaTestOptions, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "AlphaTestOptions_func_get" "', argument " "1"" of type '" "CS::Graphics::AlphaTestOptions *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::AlphaTestOptions * >(argp1);
-  result = (CS::Graphics::AlphaTestFunction) ((arg1)->func);
-  resultobj = SWIG_From_int(static_cast< int >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_new_AlphaTestOptions(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::AlphaTestOptions *result = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"new_AlphaTestOptions",0,0)) SWIG_fail;
-  result = (CS::Graphics::AlphaTestOptions *)new CS::Graphics::AlphaTestOptions();
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_CS__Graphics__AlphaTestOptions, SWIG_POINTER_NEW |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_delete_AlphaTestOptions(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::AlphaTestOptions *arg1 = (CS::Graphics::AlphaTestOptions *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"delete_AlphaTestOptions",1,1,&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__AlphaTestOptions, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_AlphaTestOptions" "', argument " "1"" of type '" "CS::Graphics::AlphaTestOptions *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::AlphaTestOptions * >(argp1);
-  delete arg1;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *AlphaTestOptions_swigregister(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *obj;
-  if (!PyArg_UnpackTuple(args,(char*)"swigregister", 1, 1,&obj)) return NULL;
-  SWIG_TypeNewClientData(SWIGTYPE_p_CS__Graphics__AlphaTestOptions, SWIG_NewClientData(obj));
-  return SWIG_Py_Void();
-}
-
 SWIGINTERN PyObject *_wrap_new_RenderMeshModes__SWIG_0(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   CS::Graphics::RenderMeshModes *result = 0 ;
@@ -11971,59 +11643,6 @@ fail:
 }
 
 
-SWIGINTERN PyObject *_wrap_RenderMeshModes_alphaTest_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  CS::Graphics::AlphaTestOptions *arg2 = (CS::Graphics::AlphaTestOptions *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_alphaTest_set",2,2,&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_alphaTest_set" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_CS__Graphics__AlphaTestOptions, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "RenderMeshModes_alphaTest_set" "', argument " "2"" of type '" "CS::Graphics::AlphaTestOptions *""'"); 
-  }
-  arg2 = reinterpret_cast< CS::Graphics::AlphaTestOptions * >(argp2);
-  if (arg1) (arg1)->alphaTest = *arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_alphaTest_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  CS::Graphics::AlphaTestOptions *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_alphaTest_get",1,1,&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_alphaTest_get" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  result = (CS::Graphics::AlphaTestOptions *)& ((arg1)->alphaTest);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_CS__Graphics__AlphaTestOptions, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
 SWIGINTERN PyObject *_wrap_RenderMeshModes_zoffset_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
   PyObject *resultobj = 0;
   CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
@@ -12124,271 +11743,6 @@ SWIGINTERN PyObject *_wrap_RenderMeshModes_buffers_get(PyObject *SWIGUNUSEDPARM(
   arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
   result = (csRef<csRenderBufferHolder > *)& ((arg1)->buffers);
   resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csRefTcsRenderBufferHolder_t, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_doInstancing_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  bool arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  bool val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_doInstancing_set",2,2,&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_doInstancing_set" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  ecode2 = SWIG_AsVal_bool(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "RenderMeshModes_doInstancing_set" "', argument " "2"" of type '" "bool""'");
-  } 
-  arg2 = static_cast< bool >(val2);
-  if (arg1) (arg1)->doInstancing = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_doInstancing_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  bool result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_doInstancing_get",1,1,&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_doInstancing_get" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  result = (bool) ((arg1)->doInstancing);
-  resultobj = SWIG_From_bool(static_cast< bool >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_instParamNum_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  size_t arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  size_t val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_instParamNum_set",2,2,&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instParamNum_set" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "RenderMeshModes_instParamNum_set" "', argument " "2"" of type '" "size_t""'");
-  } 
-  arg2 = static_cast< size_t >(val2);
-  if (arg1) (arg1)->instParamNum = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_instParamNum_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  size_t result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_instParamNum_get",1,1,&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instParamNum_get" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  result =  ((arg1)->instParamNum);
-  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_instParamsTargets_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  csVertexAttrib *arg2 = (csVertexAttrib *) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_instParamsTargets_set",2,2,&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instParamsTargets_set" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_csVertexAttrib, SWIG_POINTER_DISOWN |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "RenderMeshModes_instParamsTargets_set" "', argument " "2"" of type '" "csVertexAttrib const *""'"); 
-  }
-  arg2 = reinterpret_cast< csVertexAttrib * >(argp2);
-  if (arg1) (arg1)->instParamsTargets = (csVertexAttrib const *)arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_instParamsTargets_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  csVertexAttrib *result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_instParamsTargets_get",1,1,&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instParamsTargets_get" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  result = (csVertexAttrib *) ((arg1)->instParamsTargets);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVertexAttrib, 0 |  0 );
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_instanceNum_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  size_t arg2 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  size_t val2 ;
-  int ecode2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_instanceNum_set",2,2,&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instanceNum_set" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  ecode2 = SWIG_AsVal_size_t(obj1, &val2);
-  if (!SWIG_IsOK(ecode2)) {
-    SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "RenderMeshModes_instanceNum_set" "', argument " "2"" of type '" "size_t""'");
-  } 
-  arg2 = static_cast< size_t >(val2);
-  if (arg1) (arg1)->instanceNum = arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_instanceNum_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  size_t result;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_instanceNum_get",1,1,&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instanceNum_get" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  result =  ((arg1)->instanceNum);
-  resultobj = SWIG_From_size_t(static_cast< size_t >(result));
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_instParams_set(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  csShaderVariable ***arg2 = (csShaderVariable ***) 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  void *argp2 = 0 ;
-  int res2 = 0 ;
-  PyObject * obj0 = 0 ;
-  PyObject * obj1 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_instParams_set",2,2,&obj0,&obj1)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instParams_set" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  res2 = SWIG_ConvertPtr(obj1, &argp2,SWIGTYPE_p_p_p_csShaderVariable, 0 |  0 );
-  if (!SWIG_IsOK(res2)) {
-    SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "RenderMeshModes_instParams_set" "', argument " "2"" of type '" "csShaderVariable **const *""'"); 
-  }
-  arg2 = reinterpret_cast< csShaderVariable *** >(argp2);
-  if (arg1) (arg1)->instParams = (csShaderVariable **const *)arg2;
-  
-  resultobj = SWIG_Py_Void();
-  return resultobj;
-fail:
-  return NULL;
-}
-
-
-SWIGINTERN PyObject *_wrap_RenderMeshModes_instParams_get(PyObject *SWIGUNUSEDPARM(self), PyObject *args) {
-  PyObject *resultobj = 0;
-  CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
-  csShaderVariable ***result = 0 ;
-  void *argp1 = 0 ;
-  int res1 = 0 ;
-  PyObject * obj0 = 0 ;
-  
-  if(!PyArg_UnpackTuple(args,(char *)"RenderMeshModes_instParams_get",1,1,&obj0)) SWIG_fail;
-  res1 = SWIG_ConvertPtr(obj0, &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
-  if (!SWIG_IsOK(res1)) {
-    SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instParams_get" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
-  }
-  arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
-  result = (csShaderVariable ***) ((arg1)->instParams);
-  resultobj = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_p_p_csShaderVariable, 0 |  0 );
   return resultobj;
 fail:
   return NULL;
@@ -23396,7 +22750,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"iGraphics3D_GetProjectionMatrix", _wrap_iGraphics3D_GetProjectionMatrix, METH_VARARGS, NULL},
 	 { (char *)"iGraphics3D_SetProjectionMatrix", _wrap_iGraphics3D_SetProjectionMatrix, METH_VARARGS, NULL},
 	 { (char *)"iGraphics3D_SetTextureComparisonModes", _wrap_iGraphics3D_SetTextureComparisonModes, METH_VARARGS, NULL},
-	 { (char *)"iGraphics3D_CopyFromRenderTargets", _wrap_iGraphics3D_CopyFromRenderTargets, METH_VARARGS, NULL},
 	 { (char *)"iGraphics3D_scfGetVersion", _wrap_iGraphics3D_scfGetVersion, METH_VARARGS, NULL},
 	 { (char *)"delete_iGraphics3D", _wrap_delete_iGraphics3D, METH_VARARGS, NULL},
 	 { (char *)"iGraphics3D_swigregister", iGraphics3D_swigregister, METH_VARARGS, NULL},
@@ -23407,13 +22760,6 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"delete_iNativeWindow", _wrap_delete_iNativeWindow, METH_VARARGS, NULL},
 	 { (char *)"iNativeWindow_swigregister", iNativeWindow_swigregister, METH_VARARGS, NULL},
 	 { (char *)"GetFlippedCullMode", _wrap_GetFlippedCullMode, METH_VARARGS, NULL},
-	 { (char *)"AlphaTestOptions_threshold_set", _wrap_AlphaTestOptions_threshold_set, METH_VARARGS, NULL},
-	 { (char *)"AlphaTestOptions_threshold_get", _wrap_AlphaTestOptions_threshold_get, METH_VARARGS, NULL},
-	 { (char *)"AlphaTestOptions_func_set", _wrap_AlphaTestOptions_func_set, METH_VARARGS, NULL},
-	 { (char *)"AlphaTestOptions_func_get", _wrap_AlphaTestOptions_func_get, METH_VARARGS, NULL},
-	 { (char *)"new_AlphaTestOptions", _wrap_new_AlphaTestOptions, METH_VARARGS, NULL},
-	 { (char *)"delete_AlphaTestOptions", _wrap_delete_AlphaTestOptions, METH_VARARGS, NULL},
-	 { (char *)"AlphaTestOptions_swigregister", AlphaTestOptions_swigregister, METH_VARARGS, NULL},
 	 { (char *)"new_RenderMeshModes", _wrap_new_RenderMeshModes, METH_VARARGS, NULL},
 	 { (char *)"delete_RenderMeshModes", _wrap_delete_RenderMeshModes, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshModes_z_buf_mode_set", _wrap_RenderMeshModes_z_buf_mode_set, METH_VARARGS, NULL},
@@ -23426,22 +22772,10 @@ static PyMethodDef SwigMethods[] = {
 	 { (char *)"RenderMeshModes_cullMode_get", _wrap_RenderMeshModes_cullMode_get, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshModes_alphaType_set", _wrap_RenderMeshModes_alphaType_set, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshModes_alphaType_get", _wrap_RenderMeshModes_alphaType_get, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_alphaTest_set", _wrap_RenderMeshModes_alphaTest_set, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_alphaTest_get", _wrap_RenderMeshModes_alphaTest_get, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshModes_zoffset_set", _wrap_RenderMeshModes_zoffset_set, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshModes_zoffset_get", _wrap_RenderMeshModes_zoffset_get, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshModes_buffers_set", _wrap_RenderMeshModes_buffers_set, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshModes_buffers_get", _wrap_RenderMeshModes_buffers_get, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_doInstancing_set", _wrap_RenderMeshModes_doInstancing_set, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_doInstancing_get", _wrap_RenderMeshModes_doInstancing_get, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_instParamNum_set", _wrap_RenderMeshModes_instParamNum_set, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_instParamNum_get", _wrap_RenderMeshModes_instParamNum_get, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_instParamsTargets_set", _wrap_RenderMeshModes_instParamsTargets_set, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_instParamsTargets_get", _wrap_RenderMeshModes_instParamsTargets_get, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_instanceNum_set", _wrap_RenderMeshModes_instanceNum_set, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_instanceNum_get", _wrap_RenderMeshModes_instanceNum_get, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_instParams_set", _wrap_RenderMeshModes_instParams_set, METH_VARARGS, NULL},
-	 { (char *)"RenderMeshModes_instParams_get", _wrap_RenderMeshModes_instParams_get, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshModes_swigregister", RenderMeshModes_swigregister, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshIndexRange_start_set", _wrap_RenderMeshIndexRange_start_set, METH_VARARGS, NULL},
 	 { (char *)"RenderMeshIndexRange_start_get", _wrap_RenderMeshIndexRange_start_get, METH_VARARGS, NULL},
@@ -24022,7 +23356,6 @@ static void *_p_scfImplementationExt0TcsImageMemory_csImageBase_tTo_p_iImage(voi
     return (void *)((iImage *) (scfImplementation1<csImageBase,iImage > *)(csImageBase *) ((scfImplementationExt0<csImageMemory,csImageBase > *) x));
 }
 static swig_type_info _swigt__p_AllocatorType = {"_p_AllocatorType", "AllocatorType *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_CS__Graphics__AlphaTestOptions = {"_p_CS__Graphics__AlphaTestOptions", "CS::Graphics::AlphaTestOptions *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_CS__Graphics__CoreRenderMesh = {"_p_CS__Graphics__CoreRenderMesh", "CS::Graphics::CoreRenderMesh *|csCoreRenderMesh *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_CS__Graphics__RenderMesh = {"_p_CS__Graphics__RenderMesh", "CS::Graphics::RenderMesh *|csRenderMesh *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_CS__Graphics__RenderMeshIndexRange = {"_p_CS__Graphics__RenderMeshIndexRange", "CS::Graphics::RenderMeshIndexRange *", 0, 0, (void*)0, 0};
@@ -24085,7 +23418,6 @@ static swig_type_info _swigt__p_csRefTiShaderVariableContext_t = {"_p_csRefTiSha
 static swig_type_info _swigt__p_csRefTiShader_t = {"_p_csRefTiShader_t", "csRef<iShader > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRenderBufferHolder = {"_p_csRenderBufferHolder", "csRenderBufferHolder *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csRenderBufferName = {"_p_csRenderBufferName", "csRenderBufferName *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_csRenderTargetAttachment = {"_p_csRenderTargetAttachment", "enum csRenderTargetAttachment *|csRenderTargetAttachment *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csReversibleTransform = {"_p_csReversibleTransform", "csReversibleTransform *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csSetTCS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t = {"_p_csSetTCS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t", "csSet<CS::StringID<CS::StringSetTag::General > > *|csSet<csStringID > *|csSet<CS::StringID<CS::StringSetTag::General >,CS::Memory::AllocatorMalloc > *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_csShaderMetadata = {"_p_csShaderMetadata", "csShaderMetadata *", 0, 0, (void*)0, 0};
@@ -24195,7 +23527,6 @@ static swig_type_info _swigt__p_long_long = {"_p_long_long", "longlong *|long lo
 static swig_type_info _swigt__p_p_csShaderVariable = {"_p_p_csShaderVariable", "csShaderVariable **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_iRenderBuffer = {"_p_p_iRenderBuffer", "iRenderBuffer **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_iTextureHandle = {"_p_p_iTextureHandle", "iTextureHandle **", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_p_p_csShaderVariable = {"_p_p_p_csShaderVariable", "csShaderVariable ***", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_size_t = {"_p_size_t", "size_t *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint16_t = {"_p_uint16_t", "uint16 *|uint16_t *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint32_t = {"_p_uint32_t", "uint32_t *|uint32 *", 0, 0, (void*)0, 0};
@@ -24210,7 +23541,6 @@ static swig_type_info _swigt__p_wchar_t = {"_p_wchar_t", "wchar_t *", 0, 0, (voi
 
 static swig_type_info *swig_type_initial[] = {
   &_swigt__p_AllocatorType,
-  &_swigt__p_CS__Graphics__AlphaTestOptions,
   &_swigt__p_CS__Graphics__CoreRenderMesh,
   &_swigt__p_CS__Graphics__RenderMesh,
   &_swigt__p_CS__Graphics__RenderMeshIndexRange,
@@ -24277,7 +23607,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_csRefTiShader_t,
   &_swigt__p_csRenderBufferHolder,
   &_swigt__p_csRenderBufferName,
-  &_swigt__p_csRenderTargetAttachment,
   &_swigt__p_csReversibleTransform,
   &_swigt__p_csSetTCS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,
   &_swigt__p_csShaderMetadata,
@@ -24378,7 +23707,6 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_p_csShaderVariable,
   &_swigt__p_p_iRenderBuffer,
   &_swigt__p_p_iTextureHandle,
-  &_swigt__p_p_p_csShaderVariable,
   &_swigt__p_scfImplementation1TcsConfigFile_iConfigFile_t,
   &_swigt__p_scfImplementation1TcsImageBase_iImage_t,
   &_swigt__p_scfImplementation1TcsObject_iObject_t,
@@ -24398,7 +23726,6 @@ static swig_type_info *swig_type_initial[] = {
 };
 
 static swig_cast_info _swigc__p_AllocatorType[] = {  {&_swigt__p_AllocatorType, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_CS__Graphics__AlphaTestOptions[] = {  {&_swigt__p_CS__Graphics__AlphaTestOptions, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__Graphics__CoreRenderMesh[] = {  {&_swigt__p_CS__Graphics__CoreRenderMesh, 0, 0, 0},  {&_swigt__p_CS__Graphics__RenderMesh, _p_CS__Graphics__RenderMeshTo_p_CS__Graphics__CoreRenderMesh, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__Graphics__RenderMesh[] = {  {&_swigt__p_CS__Graphics__RenderMesh, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_CS__Graphics__RenderMeshIndexRange[] = {  {&_swigt__p_CS__Graphics__RenderMeshIndexRange, 0, 0, 0},{0, 0, 0, 0}};
@@ -24461,7 +23788,6 @@ static swig_cast_info _swigc__p_csRefTiShaderVariableContext_t[] = {  {&_swigt__
 static swig_cast_info _swigc__p_csRefTiShader_t[] = {  {&_swigt__p_csRefTiShader_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRenderBufferHolder[] = {  {&_swigt__p_csRenderBufferHolder, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csRenderBufferName[] = {  {&_swigt__p_csRenderBufferName, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_csRenderTargetAttachment[] = {  {&_swigt__p_csRenderTargetAttachment, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csReversibleTransform[] = {  {&_swigt__p_csReversibleTransform, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csSetTCS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t[] = {  {&_swigt__p_csSetTCS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_csShaderMetadata[] = {  {&_swigt__p_csShaderMetadata, 0, 0, 0},{0, 0, 0, 0}};
@@ -24571,7 +23897,6 @@ static swig_cast_info _swigc__p_long_long[] = {  {&_swigt__p_long_long, 0, 0, 0}
 static swig_cast_info _swigc__p_p_csShaderVariable[] = {  {&_swigt__p_p_csShaderVariable, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iRenderBuffer[] = {  {&_swigt__p_p_iRenderBuffer, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTextureHandle[] = {  {&_swigt__p_p_iTextureHandle, 0, 0, 0},{0, 0, 0, 0}};
-static swig_cast_info _swigc__p_p_p_csShaderVariable[] = {  {&_swigt__p_p_p_csShaderVariable, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_size_t[] = {  {&_swigt__p_size_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint16_t[] = {  {&_swigt__p_uint16_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint32_t[] = {  {&_swigt__p_uint32_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -24586,7 +23911,6 @@ static swig_cast_info _swigc__p_wchar_t[] = {  {&_swigt__p_wchar_t, 0, 0, 0},{0,
 
 static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_AllocatorType,
-  _swigc__p_CS__Graphics__AlphaTestOptions,
   _swigc__p_CS__Graphics__CoreRenderMesh,
   _swigc__p_CS__Graphics__RenderMesh,
   _swigc__p_CS__Graphics__RenderMeshIndexRange,
@@ -24653,7 +23977,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_csRefTiShader_t,
   _swigc__p_csRenderBufferHolder,
   _swigc__p_csRenderBufferName,
-  _swigc__p_csRenderTargetAttachment,
   _swigc__p_csReversibleTransform,
   _swigc__p_csSetTCS__StringIDTCS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,
   _swigc__p_csShaderMetadata,
@@ -24754,7 +24077,6 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_p_csShaderVariable,
   _swigc__p_p_iRenderBuffer,
   _swigc__p_p_iTextureHandle,
-  _swigc__p_p_p_csShaderVariable,
   _swigc__p_scfImplementation1TcsConfigFile_iConfigFile_t,
   _swigc__p_scfImplementation1TcsImageBase_iImage_t,
   _swigc__p_scfImplementation1TcsObject_iObject_t,
@@ -25318,8 +24640,6 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "CS_VATTRIB_GENERIC_FIRST",SWIG_From_int(static_cast< int >(100)));
   SWIG_Python_SetConstant(d, "CS_VATTRIB_GENERIC_LAST",SWIG_From_int(static_cast< int >((100+15))));
   SWIG_Python_SetConstant(d, "CS_VATTRIB_GENERIC_NUM",SWIG_From_int(static_cast< int >(((100+15) -100+1))));
-  SWIG_Python_SetConstant(d, "CS_IATTRIB_FIRST",SWIG_From_int(static_cast< int >(200)));
-  SWIG_Python_SetConstant(d, "CS_IATTRIB_LAST",SWIG_From_int(static_cast< int >((200+0))));
   SWIG_Python_SetConstant(d, "CS_VATTRIB_UNUSED",SWIG_From_int(static_cast< int >(CS_VATTRIB_UNUSED)));
   SWIG_Python_SetConstant(d, "CS_VATTRIB_INVALID",SWIG_From_int(static_cast< int >(CS_VATTRIB_INVALID)));
   SWIG_Python_SetConstant(d, "CS_VATTRIB_POSITION",SWIG_From_int(static_cast< int >(CS_VATTRIB_POSITION)));
@@ -25354,7 +24674,6 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "CS_VATTRIB_13",SWIG_From_int(static_cast< int >(CS_VATTRIB_13)));
   SWIG_Python_SetConstant(d, "CS_VATTRIB_14",SWIG_From_int(static_cast< int >(CS_VATTRIB_14)));
   SWIG_Python_SetConstant(d, "CS_VATTRIB_15",SWIG_From_int(static_cast< int >(CS_VATTRIB_15)));
-  SWIG_Python_SetConstant(d, "CS_IATTRIB_OBJECT2WORLD",SWIG_From_int(static_cast< int >(CS_IATTRIB_OBJECT2WORLD)));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_AUTO",SWIG_From_int(static_cast< int >((0x00000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_TYPE_BLENDOP",SWIG_From_int(static_cast< int >((0x40000000))));
   SWIG_Python_SetConstant(d, "CS_MIXMODE_FLAG_BLENDOP_ALPHA",SWIG_From_int(static_cast< int >((0x08000000))));
@@ -25446,10 +24765,6 @@ SWIGEXPORT void SWIG_init(void) {
   SWIG_Python_SetConstant(d, "cullNormal",SWIG_From_int(static_cast< int >(CS::Graphics::cullNormal)));
   SWIG_Python_SetConstant(d, "cullFlipped",SWIG_From_int(static_cast< int >(CS::Graphics::cullFlipped)));
   SWIG_Python_SetConstant(d, "cullDisabled",SWIG_From_int(static_cast< int >(CS::Graphics::cullDisabled)));
-  SWIG_Python_SetConstant(d, "atfGreaterEqual",SWIG_From_int(static_cast< int >(CS::Graphics::atfGreaterEqual)));
-  SWIG_Python_SetConstant(d, "atfGreater",SWIG_From_int(static_cast< int >(CS::Graphics::atfGreater)));
-  SWIG_Python_SetConstant(d, "atfLowerEqual",SWIG_From_int(static_cast< int >(CS::Graphics::atfLowerEqual)));
-  SWIG_Python_SetConstant(d, "atfLower",SWIG_From_int(static_cast< int >(CS::Graphics::atfLower)));
   SWIG_Python_SetConstant(d, "CSFONT_LARGE",SWIG_FromCharPtr("*large"));
   SWIG_Python_SetConstant(d, "CSFONT_ITALIC",SWIG_FromCharPtr("*italic"));
   SWIG_Python_SetConstant(d, "CSFONT_COURIER",SWIG_FromCharPtr("*courier"));

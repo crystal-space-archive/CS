@@ -101,13 +101,14 @@ CS_PLUGIN_NAMESPACE_BEGIN(XMLShader)
       csAlphaMode alphaMode;
       csZBufMode zMode;
       bool overrideZmode;
-      CS::Graphics::MeshCullMode cullMode;
+      bool flipCulling;
       bool zoffset;
 
-      ShaderPass () : cullMode (CS::Graphics::cullNormal), zoffset (false), minLights (0)
+      ShaderPass () : zoffset (false), minLights (0)
       { 
         mixMode = CS_FX_MESH;
         overrideZmode = false;
+        flipCulling = false;
       }
 
       // writemasks

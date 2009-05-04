@@ -71,18 +71,16 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
                                                      Interface>
   {
   public:
-    csLoaderIterator(csRefArray<T>* objects, CS::Threading::ReadWriteMutex* lock) :
+    csLoaderIterator(csRefArray<T>* objects, CS::Threading::Mutex* lock) :
         scfImplementation1<csLoaderIterator<T, Interface>,
                            Interface> (this),
-        rwl(lock), lk(*lock), objects(objects), itr(objects->GetIterator())
+        lock(*lock), objects(objects), itr(objects->GetIterator())
         {
         }
 
         virtual ~csLoaderIterator()
         {
-          rwl->UpgradeUnlockAndWriteLock();
           objects->Empty();
-          rwl->WriteUnlockAndUpgradeLock();
         }
 
         T* Next()
@@ -96,20 +94,25 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
         }
 
   private:
-    CS::Threading::ReadWriteMutex* rwl;
-    CS::Threading::ScopedUpgradeableLock lk;
+    CS::Threading::MutexScopedLock lock;
     csRefArray<T>* objects;
     typename csRefArray<T>::Iterator itr;
   };
 
   class csThreadedLoader : public ThreadedCallable<csThreadedLoader>,
-                           public scfImplementation2<csThreadedLoader,
+                           public scfImplementation3<csThreadedLoader,
                                                      iThreadedLoader,
-                                                     iComponent>
+                                                     iComponent,
+                                                     iEventHandler>
   {
+    typedef csThreadedLoader ThisType;
   public:
     csThreadedLoader(iBase *p);
     virtual ~csThreadedLoader();
+
+    bool HandleEvent(iEvent&);
+    CS_EVENTHANDLER_NAMES("crystalspace.level.loader.threaded")
+    CS_EVENTHANDLER_NIL_CONSTRAINTS
 
     virtual bool Initialize(iObjectRegistry *object_reg);
 
@@ -158,166 +161,134 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
       return csPtr<iSharedVarLoaderIterator>(itr);
     }
 
-    THREADED_CALLABLE_DECL4(csThreadedLoader, LoadImage, csLoaderReturn, const char*, cwd,
-      const char*, fname, int, Format, bool, do_verbose, THREADED, false, false)
+    THREADED_CALLABLE_DECL3(csThreadedLoader, LoadImage, csLoaderReturn, const char*, fname,
+      int, Format, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL4(csThreadedLoader, LoadImage, csLoaderReturn, const char*, cwd,
-    csRef<iDataBuffer>, buf, int, Format, bool, do_verbose, THREADED, false, false)
+    THREADED_CALLABLE_DECL3(csThreadedLoader, LoadImage, csLoaderReturn, csRef<iDataBuffer>, buf,
+      int, Format, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL6(csThreadedLoader, LoadTexture, csLoaderReturn, const char*, cwd, const char*, Filename,
+    THREADED_CALLABLE_DECL5(csThreadedLoader, LoadTexture, csLoaderReturn, const char*, Filename,
     int, Flags, csRef<iTextureManager>, texman, csRef<iImage>*, image, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL6(csThreadedLoader, LoadTexture, csLoaderReturn, const char*, cwd, csRef<iDataBuffer>, buf,
+    THREADED_CALLABLE_DECL5(csThreadedLoader, LoadTexture, csLoaderReturn, csRef<iDataBuffer>, buf,
     int, Flags, csRef<iTextureManager>, texman, csRef<iImage>*, image, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL9(csThreadedLoader, LoadTexture, csLoaderReturn, const char*, cwd, const char*, Name,
+    THREADED_CALLABLE_DECL8(csThreadedLoader, LoadTexture, csLoaderReturn, const char*, Name,
     csRef<iDataBuffer>, buf, int, Flags, csRef<iTextureManager>, texman, bool, reg, bool, create_material, bool,
     free_image, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL11(csThreadedLoader, LoadTexture, csLoaderReturn, const char*, cwd, const char*, Name,
+    THREADED_CALLABLE_DECL10(csThreadedLoader, LoadTexture, csLoaderReturn, const char*, Name,
     const char*, FileName, int, Flags, csRef<iTextureManager>, texman, bool, reg, bool, create_material,
     bool, free_image, csRef<iCollection>, collection, uint, keepFlags, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL3(csThreadedLoader, LoadSoundSysData, csLoaderReturn, const char*, cwd, const char*, fname,
+    THREADED_CALLABLE_DECL2(csThreadedLoader, LoadSoundSysData, csLoaderReturn, const char*, fname,
     bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL4(csThreadedLoader, LoadSoundStream, csLoaderReturn, const char*, cwd, const char*, fname,
+    THREADED_CALLABLE_DECL3(csThreadedLoader, LoadSoundStream, csLoaderReturn, const char*, fname,
     int, mode3d, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL4(csThreadedLoader, LoadSoundWrapper, csLoaderReturn, const char*, cwd, const char*, name,
+    THREADED_CALLABLE_DECL3(csThreadedLoader, LoadSoundWrapper, csLoaderReturn, const char*, name,
     const char*, fname, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL4(csThreadedLoader, LoadMeshObjectFactory, csLoaderReturn, const char*, cwd, const char*, fname,
+    THREADED_CALLABLE_DECL3(csThreadedLoader, LoadMeshObjectFactory, csLoaderReturn, const char*, fname,
     csRef<iStreamSource>, ssource, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL4(csThreadedLoader, LoadMeshObject, csLoaderReturn, const char*, cwd, const char*, fname,
+    THREADED_CALLABLE_DECL3(csThreadedLoader, LoadMeshObject, csLoaderReturn, const char*, fname,
     csRef<iStreamSource>, ssource, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL4(csThreadedLoader, LoadShader, csLoaderReturn, const char*, cwd, const char*, filename,
+    THREADED_CALLABLE_DECL3(csThreadedLoader, LoadShader, csLoaderReturn, const char*, filename,
     bool, registerShader, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL8(csThreadedLoader, LoadMapFile, csLoaderReturn, const char*, cwd, const char*, filename,
+    THREADED_CALLABLE_DECL7(csThreadedLoader, LoadMapFile, csLoaderReturn, const char*, filename,
     bool, clearEngine, csRef<iCollection>, collection, csRef<iStreamSource>, ssource, csRef<iMissingLoaderData>,
     missingdata, uint, keepFlags, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL8(csThreadedLoader, LoadMap, csLoaderReturn, const char*, cwd, csRef<iDocumentNode>, world_node,
+    THREADED_CALLABLE_DECL7(csThreadedLoader, LoadMap, csLoaderReturn, csRef<iDocumentNode>, world_node,
     bool, clearEngine, csRef<iCollection>, collection, csRef<iStreamSource>, ssource, csRef<iMissingLoaderData>,
     missingdata, uint, keepFlags, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL7(csThreadedLoader, LoadLibraryFile, csLoaderReturn, const char*, cwd, const char*, filename,
+    THREADED_CALLABLE_DECL6(csThreadedLoader, LoadLibraryFile, csLoaderReturn, const char*, filename,
     csRef<iCollection>, collection, csRef<iStreamSource>, ssource, csRef<iMissingLoaderData>, missingdata, uint,
     keepFlags, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL7(csThreadedLoader, LoadLibrary, csLoaderReturn, const char*, cwd, csRef<iDocumentNode>, lib_node,
+    THREADED_CALLABLE_DECL6(csThreadedLoader, LoadLibrary, csLoaderReturn, csRef<iDocumentNode>, lib_node,
     csRef<iCollection>, collection, csRef<iStreamSource>, ssource, csRef<iMissingLoaderData>, missingdata, uint,
     keepFlags, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL7(csThreadedLoader, LoadFile, csLoaderReturn, const char*, cwd, const char*, fname,
+    THREADED_CALLABLE_DECL6(csThreadedLoader, LoadFile, csLoaderReturn, const char*, fname,
     csRef<iCollection>, collection, csRef<iStreamSource>, ssource, csRef<iMissingLoaderData>, missingdata, uint,
     keepFlags, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL7(csThreadedLoader, LoadBuffer, csLoaderReturn, const char*, cwd, csRef<iDataBuffer>, buffer,
+    THREADED_CALLABLE_DECL6(csThreadedLoader, LoadBuffer, csLoaderReturn, csRef<iDataBuffer>, buffer,
     csRef<iCollection>, collection, csRef<iStreamSource>, ssource, csRef<iMissingLoaderData>, missingdata, uint,
     keepFlags, bool, do_verbose, THREADED, false, false)
 
-    THREADED_CALLABLE_DECL8(csThreadedLoader, LoadNode, csLoaderReturn, const char*, cwd, csRef<iDocumentNode>,
-    node, csRef<iCollection>, collection, csRef<iSector>, sector, csRef<iStreamSource>, ssource, csRef<iMissingLoaderData>,
+    THREADED_CALLABLE_DECL6(csThreadedLoader, LoadNode, csLoaderReturn, csRef<iDocumentNode>,
+    node, csRef<iCollection>, collection, csRef<iStreamSource>, ssource, csRef<iMissingLoaderData>,
     missingdata, uint, keepFlags, bool, do_verbose, THREADED, false, false)
 
     void AddSectorToList(iSector* obj)
     {
-      {
-        CS::Threading::ScopedWriteLock lock(sectorsLock);
-        loaderSectors.Push(obj);
-        obj->DecRef(); // Compensate for CreateSector IncRef().
-      }
-      MarkSyncNeeded();
+      CS::Threading::MutexScopedLock lock(sectorsLock);
+      loaderSectors.Push(obj);
+      obj->DecRef(); // Compensate for CreateSector IncRef().
     }
 
     void AddMeshFactToList(iMeshFactoryWrapper* obj)
     {
-      {
-        CS::Threading::ScopedWriteLock lock(meshfactsLock);
-        loaderMeshFactories.Push(obj);
-      }
-      MarkSyncNeeded();
+      CS::Threading::MutexScopedLock lock(meshfactsLock);
+      loaderMeshFactories.Push(obj);
     }
 
     void AddMeshToList(iMeshWrapper* obj)
     {
-      {
-        CS::Threading::ScopedWriteLock lock(meshesLock);
-        loaderMeshes.Push(obj);
-      }
-      MarkSyncNeeded();
+      CS::Threading::MutexScopedLock lock(meshesLock);
+      loaderMeshes.Push(obj);
     }
 
     void AddCamposToList(iCameraPosition* obj)
     {
-      {
-        CS::Threading::ScopedWriteLock lock(camposLock);
-        loaderCameraPositions.Push(obj);
-      }
-      MarkSyncNeeded();
+      CS::Threading::MutexScopedLock lock(camposLock);
+      loaderCameraPositions.Push(obj);
     }
 
     void AddTextureToList(iTextureWrapper* obj)
     {
-      {
-        CS::Threading::ScopedWriteLock lock(texturesLock);
-        loaderTextures.Push(obj);
-      }
-      MarkSyncNeeded();
+      CS::Threading::MutexScopedLock lock(texturesLock);
+      loaderTextures.Push(obj);
     }
 
     void AddMaterialToList(iMaterialWrapper* obj)
     {
-      {
-        CS::Threading::ScopedWriteLock lock(materialsLock);
-        loaderMaterials.Push(obj);
-      }
-      MarkSyncNeeded();
+      CS::Threading::MutexScopedLock lock(materialsLock);
+      loaderMaterials.Push(obj);
     }
 
     void AddSharedVarToList(iSharedVariable* obj)
     {
-      {
-        CS::Threading::ScopedWriteLock lock(sharedvarLock);
-        loaderSharedVariables.Push(obj);
-      }
-      MarkSyncNeeded();
+      CS::Threading::MutexScopedLock lock(sharedvarLock);
+      loaderSharedVariables.Push(obj);
     }
 
     void AddLightToList(iLight* obj, const char* name)
     {
-      {
-        CS::Threading::ScopedWriteLock lock(lightsLock);
-        loadedLights.Put(csString(name), obj);
-      }
-      MarkSyncNeeded();
+      CS::Threading::MutexScopedLock lock(lightsLock);
+      loadedLights.Put(csString(name), obj);
     }
-
-    void MarkSyncDone()
-    {
-      CS::Threading::ScopedWriteLock lock(listSyncLock);
-      listSync = false;
-    }
-
-    iVFS* GetVFS() const { return vfs; }
 
   protected:
 
     friend class csLoaderContext;
 
     // Shared lists and locks.
-    CS::Threading::ReadWriteMutex sectorsLock;
-    CS::Threading::ReadWriteMutex meshfactsLock;
-    CS::Threading::ReadWriteMutex meshesLock;
-    CS::Threading::ReadWriteMutex camposLock;
-    CS::Threading::ReadWriteMutex texturesLock;
-    CS::Threading::ReadWriteMutex materialsLock;
-    CS::Threading::ReadWriteMutex sharedvarLock;
-    CS::Threading::ReadWriteMutex lightsLock;
+    CS::Threading::Mutex sectorsLock;
+    CS::Threading::Mutex meshfactsLock;
+    CS::Threading::Mutex meshesLock;
+    CS::Threading::Mutex camposLock;
+    CS::Threading::Mutex texturesLock;
+    CS::Threading::Mutex materialsLock;
+    CS::Threading::Mutex sharedvarLock;
+    CS::Threading::Mutex lightsLock;
 
     // Final objects.
     csRefArray<iSector> loaderSectors;
@@ -344,7 +315,7 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
 
     bool FindLoadedMeshObject(const char* name)
     {
-      CS::Threading::ScopedReadLock lock(meshesLock);
+      CS::Threading::MutexScopedLock lock(meshesLock);
       for(size_t i=0; i<loaderMeshes.GetSize(); i++)
       {
         if(csString(name).Compare(loaderMeshes[i]->QueryObject()->GetName()))
@@ -472,31 +443,8 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
     csRef<iSndSysManager> SndSysManager;
     // Sound renderer
     csRef<iSndSysRenderer> SndSysRenderer;
-
-    // For checking whether to schedule a engine list sync.
-    CS::Threading::ReadWriteMutex listSyncLock;
-    bool listSync;
-
-    void MarkSyncNeeded()
-    {
-      bool syncNow = false;
-      {
-        CS::Threading::ScopedUpgradeableLock sLock(listSyncLock);
-        if(!listSync)
-        {
-          listSyncLock.UpgradeUnlockAndWriteLock();
-          if(!listSync)
-          {
-            listSync = true;
-            syncNow = true;
-          }
-          listSyncLock.WriteUnlockAndUpgradeLock();
-        }
-      }
-
-      if(syncNow)
-        Engine->SyncEngineLists(this);
-    }
+    // Frame event.
+    csEventID ProcessPerFrame;
 
     // ----------------------------------------------- //
     struct ProxyKeyColour
@@ -532,10 +480,10 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
     bool LoadProxyTextures(csSafeCopyArray<ProxyTexture> &proxyTextures,
       csWeakRefArray<iMaterialWrapper> &materialArray);
 
-    THREADED_CALLABLE_DECL7(csThreadedLoader, FindOrLoadMeshFactory, csLoaderReturn,
-      const char*, name, csRef<iLoaderContext>, ldr_context, csRef<iDocumentNode>,
-      meshfactnode, csRef<iMeshFactoryWrapper>, parent, csReversibleTransform*,
-      transf, csRef<iStreamSource>, ssource, const char*, path, THREADED, false, false);
+    THREADED_CALLABLE_DECL6(csThreadedLoader, FindOrLoadMeshFactory, csLoaderReturn,csRef<iLoaderContext>,
+      ldr_context, csRef<iDocumentNode>, meshfactnode, csRef<iMeshFactoryWrapper>, parent,
+      csReversibleTransform*, transf, csRef<iStreamSource>, ssource, const char*, path,
+      THREADED, false, false);
 
     /**
     * Load a Mesh Object Factory from the map file.
@@ -563,10 +511,10 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
     * The parent is not 0 if this mesh is going to be part of a hierarchical
     * mesh.
     */
-    THREADED_CALLABLE_DECL8(csThreadedLoader, LoadMeshObject, csLoaderReturn,
+    THREADED_CALLABLE_DECL7(csThreadedLoader, LoadMeshObject, csLoaderReturn,
       csRef<iLoaderContext>, ldr_context, csRef<iMeshWrapper>, mesh, csRef<iMeshWrapper>, parent,
       csRef<iDocumentNode>, node, csRef<iStreamSource>, ssource, csRef<iSector>, sector, csString,
-      name, const char*, cwd, THREADED, false, false);
+      name, THREADED, false, false);
 
     THREADED_CALLABLE_DECL2(csThreadedLoader, AddObjectToSector, csLoaderReturn,
       csRef<iMovable>, movable, csRef<iSector>, sector, MED, false, false);
@@ -600,9 +548,9 @@ CS_PLUGIN_NAMESPACE_BEGIN(csparser)
       iStreamSource* ssource, iMissingLoaderData* missingdata, csRefArray<iThreadReturn>& threadReturns,
       csRefArray<iDocumentNode>& libs, csArray<csString>& libIDs, bool loadProxyTex = true, bool do_verbose = false);
 
-    THREADED_CALLABLE_DECL5(csThreadedLoader, LoadLibraryFromNode, csLoaderReturn,
+    THREADED_CALLABLE_DECL4(csThreadedLoader, LoadLibraryFromNode, csLoaderReturn,
       csRef<iLoaderContext>, ldr_context, csRef<iDocumentNode>, child, 
-      csRefArray<iDocumentNode>*, libs, csArray<csString>*, libIDs, const char*, cwd, THREADED, false, false);
+      csRefArray<iDocumentNode>*, libs, csArray<csString>*, libIDs, THREADED, false, false);
 
     /// Lock on pushing lib nodes and id to lists.
     CS::Threading::Mutex preParseLibsLock;

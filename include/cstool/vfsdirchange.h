@@ -60,20 +60,6 @@ public:
     vfs->ChDir (dir);
     popCount++;
   }
-
-  /**
-   * As above, except that the full path is treated as the directory to
-   * change to.
-   */
-  void ChangeToFull (const char* filename)
-  {
-    if (!vfs) return;
-
-    vfs->PushDir ();
-    vfs->ChDir (filename);
-    popCount++;
-  }
-
   /**
    * Just pushes the current directory, but doesn't change it in anyway - 
    * useful when you want to call ChDir() or ChDirAuto() manually for some

@@ -466,7 +466,7 @@ struct csAlphaMode
   {
     /// Ignore alpha
     alphaNone = 1,
-    /// Binary alpha (alpha test is used)
+    /// Binary alpha (pixels with alpha >0.5 are drawn, all others not)
     alphaBinary,
     /// 'Smooth' alpha (colors are mixed based on a pixel's alpha value)
     alphaSmooth
@@ -788,7 +788,7 @@ namespace CS
  */
 struct iGraphics3D : public virtual iBase
 {
-  SCF_INTERFACE(iGraphics3D, 4, 0, 1);
+  SCF_INTERFACE(iGraphics3D, 4, 0, 0);
   
   /// Open the 3D graphics display.
   virtual bool Open () = 0;
@@ -1156,21 +1156,6 @@ struct iGraphics3D : public virtual iBase
   virtual void SetTextureComparisonModes (int* units, 
     CS::Graphics::TextureComparisonMode* texCompare,
     int count) = 0;
-  
-  /**
-   * Copy the contents of the given render target attachments to the specified
-   * textures.
-   * \param num Number of attachment/texture pairs.
-   * \param attachments Array of attachments from which to copy.
-   * \param textures Array of texture to copy to.
-   * \param subtextures Optional array of subtextures
-   *   (cube map faces/volume slices) to copy to. If none is given a
-   *   subtexture 0 is assumed for all targets.
-   */
-  virtual void CopyFromRenderTargets (size_t num, 
-    csRenderTargetAttachment* attachments,
-    iTextureHandle** textures,
-    int* subtextures = 0) = 0;
 };
 
 /** @} */

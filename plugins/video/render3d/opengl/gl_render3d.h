@@ -63,14 +63,6 @@ struct iTextureManager;
 
 struct iEvent;
 
-namespace CS
-{
-namespace Graphics
-{
-  struct AlphaTestOptions;
-}
-}
-
 CS_PLUGIN_NAMESPACE_BEGIN(gl3d)
 {
 
@@ -537,8 +529,7 @@ public:
   iTextureManager* GetTextureManager () 
   { return txtmgr; }
 
-  void SetMixMode (uint mode, csAlphaMode::AlphaType alphaType,
-    const CS::Graphics::AlphaTestOptions& alphaTest);
+  void SetMixMode (uint mode, csAlphaMode::AlphaType alphaType);
   void SetGlOrtho (bool inverted);
   float GetAspect () const { return aspect; }
 
@@ -649,10 +640,6 @@ public:
     int* subtexture = 0) const;
   void UnsetRenderTargets();
 
-  void CopyFromRenderTargets (size_t num, 
-    csRenderTargetAttachment* attachments,
-    iTextureHandle** textures,
-    int* subtextures = 0);
 
   /// Begin drawing in the renderer
   bool BeginDraw (int drawflags);

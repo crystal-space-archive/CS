@@ -71,62 +71,6 @@ namespace Graphics
     // Should not happen ...
     return cullNormal;
   }
-  
-  /**
-   * Alpha test function.
-   * The alpha test function specifies how the source pixel alpha value 
-   * (left side of comparison) and alpha test threshold value (right side of
-   * comparison) are compared. If the comparison is \c true, the pixel is
-   * drawn; otherwise, it is discarded.
-   */
-  enum AlphaTestFunction
-  {
-    /**
-     * Draw pixel if source alpha value is greater or equal than the threshold
-     * value.
-     */
-    atfGreaterEqual,
-    /**
-     * Draw pixel if source alpha value is greater than the threshold
-     * value.
-     */
-    atfGreater,
-    /**
-     * Draw pixel if source alpha value is lower or equal than the threshold
-     * value.
-     */
-    atfLowerEqual,
-    /**
-     * Draw pixel if source alpha value is lower than the threshold
-     * value.
-     */
-    atfLower
-  };
-  
-  /**
-   * Alpha test options.
-   * These options take effect if:
-   * - The mixmode alpha test type (bits #CS_MIXMODE_ALPHATEST_MASK)
-   *   is #CS_MIXMODE_ALPHATEST_ENABLE.
-   * - The alpha test type (bits #CS_MIXMODE_ALPHATEST_MASK)
-   *   is #CS_MIXMODE_ALPHATEST_AUTO and the alpha type used is 
-   *   csAlphaMode::alphaBinary.
-   */
-  struct AlphaTestOptions
-  {
-    /**
-     * Threshold value the source pixel alpha is compared against.
-     * Default is 0.5
-     */
-    float threshold;
-    /**
-     * Comparison between source pixel alpha and threshold value.
-     * Default atfGreaterEqual
-     */
-    AlphaTestFunction func;
-    
-    AlphaTestOptions() : threshold (0.5f), func (atfGreaterEqual) {}
-  };
 
   /**
    * Mesh render mode information. Contains the Z, mix and alpha modes to use
@@ -137,7 +81,7 @@ namespace Graphics
   struct RenderMeshModes
   {
     RenderMeshModes () : z_buf_mode ((csZBufMode)~0), mixmode (CS_FX_COPY),
-      renderPrio (-1), cullMode (cullNormal),
+      renderPrio (-1), flipCulling (false), cullMode (cullNormal),
       alphaType (csAlphaMode::alphaNone), zoffset (false), doInstancing (false)
     {
     }
@@ -146,16 +90,11 @@ namespace Graphics
       z_buf_mode (x.z_buf_mode),
       mixmode (x.mixmode),
       renderPrio (x.renderPrio),
+      flipCulling (x.flipCulling),
       cullMode (x.cullMode),
       alphaType (x.alphaType),
-      alphaTest (x.alphaTest),
       zoffset (x.zoffset),
-      buffers (x.buffers),
-      doInstancing (x.doInstancing),
-      instParamNum (x.instParamNum),
-      instParamsTargets (x.instParamsTargets),
-      instanceNum (x.instanceNum),
-      instParams (x.instParams)	
+      buffers (x.buffers)
     {
     }
 
@@ -170,22 +109,32 @@ namespace Graphics
     /// Mesh render priority
     RenderPriority renderPrio;
 
+    // Deprecated in 1.3.
+    // ***NOTE*** Though deprecated, actual compiler-based deprecation is not
+    // presently enabled since the inline constructors references this variable
+    // and cause a Niagara of warnings to flood the build. Worse, even if
+    // external projects fix their own code to avoid this variable, they still
+    // get penalized by warnings because of the constructors (over which code
+    // external projects have no control). One way to avoid this problem would be
+    // to un-inline the constructors and then disable the deprecation warning
+    // only when compiling the implementation file containing the constructors. A
+    // potential difficulty with this approach, however, is that there is no
+    // obvious location in the CS/libs hierarchy for such an implementation file
+    // to reside.  Since it is considered very unlikely that external projects
+    // will be accessing this variable, and since un-inlining the constructors is
+    // perhaps unnecessarily complicated, the decision was made instead to remove
+    // the compiler-based deprecation attribute, but retain the
+    // documentation-based deprecation warning. If real-world experience shows
+    // that removing the compiler attribute was the wrong approach, then the
+    // un-inlining approach can instead be implemented.
+    // CS_DEPRECATED_VAR_MSG("Use cullMode instead", bool flipCulling );
+    bool flipCulling;
+    
     /// Mesh culling mode
     MeshCullMode cullMode;
 
-    /**
-     * Alpha mode this mesh is drawn.
-     * 
-     * - If the mixmode mode type (bits #CS_MIXMODE_TYPE_MASK) is
-     *   #CS_MIXMODE_TYPE_AUTO, the alpha type affects blending.
-     * - If the mixmode alpha test type (bits #CS_MIXMODE_ALPHATEST_MASK)
-     *   is #CS_MIXMODE_ALPHATEST_AUTO, the alpha type affects whether alpha
-     *   test is used or not.
-     */
+    /// Alpha mode this mesh is drawn.
     csAlphaMode::AlphaType alphaType;
-    
-    /// Alpha test setting (take effect when mixmode enables alpha test)
-    AlphaTestOptions alphaTest;
     
     /// Whether Z value offsetting should be enabled.
     bool zoffset;

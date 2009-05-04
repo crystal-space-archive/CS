@@ -226,7 +226,6 @@ void csMaterialList::NameChanged (iObject* object, const char* oldname,
 {
   csRef<iMaterialWrapper> mat = scfQueryInterface<iMaterialWrapper> (object);
   CS_ASSERT (mat != 0);
-  CS::Threading::ScopedWriteLock lock(matLock);
   if (oldname) mat_hash.Delete (oldname, mat);
   if (newname) mat_hash.Put (newname, mat);
 }
@@ -237,7 +236,6 @@ iMaterialWrapper *csMaterialList::NewMaterial (iMaterial *material,
   csRef<iMaterialWrapper> tm;
   tm.AttachNew (new csMaterialWrapper (this, material));
   tm->QueryObject ()->SetName (name);
-  CS::Threading::ScopedWriteLock lock(matLock);
   if (name)
     mat_hash.Put (name, tm);
   list.Push (tm);
@@ -256,7 +254,6 @@ csPtr<iMaterialWrapper> csMaterialList::CreateMaterial (iMaterial* material,
 
 int csMaterialList::Add (iMaterialWrapper *obj)
 {
-  CS::Threading::ScopedWriteLock lock(matLock);
   const char* name = obj->QueryObject ()->GetName ();
   if (name)
     mat_hash.Put (name, obj);
@@ -264,23 +261,9 @@ int csMaterialList::Add (iMaterialWrapper *obj)
   return (int)list.Push (obj);
 }
 
-void csMaterialList::AddBatch (csRef<iMaterialLoaderIterator> itr)
-{
-  CS::Threading::ScopedWriteLock lock(matLock);
-  while(itr->HasNext())
-  {
-    iMaterialWrapper* obj = itr->Next();
-    const char* name = obj->QueryObject ()->GetName ();
-    if (name)
-      mat_hash.Put (name, obj);
-    obj->QueryObject ()->AddNameChangeListener (listener);
-    list.Push (obj);
-  }
-}
-
 bool csMaterialList::Remove (iMaterialWrapper *obj)
 {
-  CS::Threading::ScopedWriteLock lock(matLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   const char* name = obj->QueryObject ()->GetName ();
   if (name)
     mat_hash.Delete (name, obj);
@@ -290,7 +273,7 @@ bool csMaterialList::Remove (iMaterialWrapper *obj)
 
 bool csMaterialList::Remove (int n)
 {
-  CS::Threading::ScopedWriteLock lock(matLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   iMaterialWrapper* obj = list[n];
   const char* name = obj->QueryObject ()->GetName ();
   if (name)
@@ -301,7 +284,7 @@ bool csMaterialList::Remove (int n)
 
 void csMaterialList::RemoveAll ()
 {
-  CS::Threading::ScopedWriteLock lock(matLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   size_t i;
   for (i = 0 ; i < list.GetSize () ; i++)
     list[i]->QueryObject ()->RemoveNameChangeListener (listener);
@@ -309,26 +292,13 @@ void csMaterialList::RemoveAll ()
   mat_hash.DeleteAll ();
 }
 
-int csMaterialList::GetCount () const
-{
-  CS::Threading::ScopedReadLock lock(matLock);
-  return (int)list.GetSize ();
-}
-
-iMaterialWrapper* csMaterialList::Get (int n) const
-{
-  CS::Threading::ScopedReadLock lock(matLock);
-  return list[n];
-}
-
 int csMaterialList::Find (iMaterialWrapper *obj) const
 {
-  CS::Threading::ScopedReadLock lock(matLock);
   return (int)list.Find (obj);
 }
 
 iMaterialWrapper *csMaterialList::FindByName (const char *Name) const
 {
-  CS::Threading::ScopedReadLock lock(matLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   return mat_hash.Get (Name, 0);
 }

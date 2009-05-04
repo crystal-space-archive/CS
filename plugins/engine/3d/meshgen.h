@@ -23,7 +23,6 @@
 #include "csutil/array.h"
 #include "csutil/weakref.h"
 #include "csutil/parray.h"
-#include "csutil/randomgen.h"
 #include "csutil/refarr.h"
 #include "csutil/hash.h"
 #include "csutil/set.h"
@@ -62,9 +61,6 @@ struct csMGInstVertexInfo
 {
   csRef<csShaderVariable> transformVar;
   csRef<csShaderVariable> fadeFactorVar;
-  csRef<csShaderVariable> windVar;
-  csRef<csShaderVariable> windSpeedVar;
-  float windRandVar;
 };
 
 /**
@@ -116,11 +112,6 @@ private:
   csArray<csVector2> *positions;
   int celldim;
 
-  /// For wind.
-  csVector3 wind_direction;
-  float wind_bias;
-  float wind_speed;
-
   csStringID colldetID;
 
   void AddSVToMesh (iMeshWrapper* mesh, csShaderVariable* sv); 
@@ -169,15 +160,6 @@ public:
   {
     default_material_factor = factor;
   }
-
-  const csVector3& GetWindDirection() const { return wind_direction; }
-  virtual void SetWindDirection (float x, float z);
-
-  const float& GetWindBias() const { return wind_bias; }
-  virtual void SetWindBias (float bias);
-
-  const float& GetWindSpeed() const { return wind_speed; }
-  virtual void SetWindSpeed (float speed);
 
   void AddPosition (const csVector2 &pos);
 
@@ -259,11 +241,6 @@ struct csMGPosition
   float random;
 
   /**
-   * The distance at which we were added. Used for density scaling.
-   */
-  float addedDist;
-
-  /**
    * Last used mixmode.
    */
   uint last_mixmode;
@@ -303,28 +280,6 @@ struct csMGPositionBlock
 };
 
 /**
- * A map of available positions.
- */
-class PositionMap
-{
-public:
-  PositionMap(const csBox2& box);
-
-  /**
-   * Get a random available position. 
-   * \param xpos X position.
-   * \param zpos Z position.
-   * \param radius The radius from the (x, z) coordinates to mark off as used.
-   * \param minRadius The minimum radius used by all geometries.
-   */
-  bool GetRandomPosition(float& xpos, float& zpos, float& radius, float& minRadius);
-
-private:
-  csArray<csVector4> freeAreas;
-  csRandomGen posGen;
-};
-
-/**
  * The 2D x/z plane of the box used by the mesh generator is divided
  * in cells.
  */
@@ -339,17 +294,12 @@ struct csMGCell
   csMGPositionBlock* block;
 
   /**
-   * A map of all available positions.
-   */
-  PositionMap* positionMap;
-
-  /**
    * An array of meshes that are relevant in this cell (for calculating the
    * beam downwards).
    */
   csRefArray<iMeshWrapper> meshes;
 
-  csMGCell () : block (0), positionMap (0) { }
+  csMGCell () : block (0) { }
 };
 
 /**
@@ -366,9 +316,6 @@ private:
   /// The maximum radius for all geometries.
   float total_max_dist;
   float sq_total_max_dist;
-
-  /// The minimum radius of all geometries.
-  float minRadius;
 
   /// Random generator.
   csRandomFloatGen random;
@@ -479,9 +426,6 @@ private:
   void SetFade (csMGPosition& p, float factor);
   void SetFade (iMeshWrapper* mesh, uint mode);
 
-  /// Set wind data for a mesh.
-  void SetWindData (csMGPosition& p);
-
   /// Statistics.
   size_t CountPositions (int cidx, csMGCell& cell);
   size_t CountAllPositions ();
@@ -495,8 +439,6 @@ public:
   csRef<iShaderVarStringSet> SVstrings;
   CS::ShaderVarStringID varTransform;
   CS::ShaderVarStringID varFadeFactor;
-  CS::ShaderVarStringID varWind;
-  CS::ShaderVarStringID varWindSpeed;
 
   csMeshGenerator (csEngine* engine);
   virtual ~csMeshGenerator ();

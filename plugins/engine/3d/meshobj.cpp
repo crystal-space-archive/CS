@@ -190,24 +190,17 @@ bool csMeshWrapper::SomeParentHasStaticLOD () const
 
 void csMeshWrapper::MoveToSector (iSector *s)
 {
-  // Only move if the meshwrapper is valid.
-  iMeshWrapper* mw = (iMeshWrapper*)this;
-  if(!mw->GetMeshObject())
-    return;
-
   // Only add this mesh to a sector if the parent is the engine.
   // Otherwise we have a hierarchical object and in that case
   // the parent object controls this.
-  if (!movable.GetParent ())
-    s->GetMeshes ()->Add (mw);
-
+  if (!movable.GetParent ()) s->GetMeshes ()->Add ((iMeshWrapper*)this);
   // If we are a portal container then we have to register ourselves
   // to the sector.
   if (portal_container)
-    ((csSector*)s)->RegisterPortalMesh (mw);
+    ((csSector*)s)->RegisterPortalMesh ((iMeshWrapper*)this);
 
   // Fire the new mesh callbacks in the sector.
-  ((csSector*)s)->FireNewMesh (mw);
+  ((csSector*)s)->FireNewMesh ((iMeshWrapper*)this);
 
   const csRefArray<iSceneNode>& children = movable.GetChildren ();
   size_t i;
@@ -783,7 +776,7 @@ csHitBeamResult csMeshWrapper::HitBeam (
   {
     if (do_material)
     {
-      rc.hit = meshobj->HitBeamObject (startObj, endObj, rc.isect, &rc.r, 0, &rc.material, &rc.materials);
+      rc.hit = meshobj->HitBeamObject (startObj, endObj, rc.isect, &rc.r, 0, &rc.material);
     }
     else
     {
@@ -1086,7 +1079,6 @@ void csMeshList::NameChanged (iObject* object, const char* oldname,
 {
   csRef<iMeshWrapper> mesh = scfQueryInterface<iMeshWrapper> (object);
   CS_ASSERT (mesh != 0);
-  CS::Threading::ScopedWriteLock lock(meshLock);
   if (oldname) meshes_hash.Delete (oldname, mesh);
   if (newname) meshes_hash.Put (newname, mesh);
 }
@@ -1095,33 +1087,17 @@ int csMeshList::Add (iMeshWrapper *obj)
 {
   PrepareMesh (obj);
   const char* name = obj->QueryObject ()->GetName ();
-  CS::Threading::ScopedWriteLock lock(meshLock);
   if (name)
     meshes_hash.Put (name, obj);
   obj->QueryObject ()->AddNameChangeListener (listener);
   return (int)list.Push (obj);
 }
 
-void csMeshList::AddBatch (csRef<iMeshLoaderIterator> itr)
-{
-  CS::Threading::ScopedWriteLock lock(meshLock);
-  while(itr->HasNext())
-  {
-    iMeshWrapper* obj = itr->Next();
-    PrepareMesh (obj);
-    const char* name = obj->QueryObject ()->GetName ();
-    if (name)
-      meshes_hash.Put (name, obj);
-    obj->QueryObject ()->AddNameChangeListener (listener);
-    list.Push (obj);
-  }
-}
-
 bool csMeshList::Remove (iMeshWrapper *obj)
 {
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   FreeMesh (obj);
   const char* name = obj->QueryObject ()->GetName ();
-  CS::Threading::ScopedWriteLock lock(meshLock);
   if (name)
     meshes_hash.Delete (name, obj);
   obj->QueryObject ()->RemoveNameChangeListener (listener);
@@ -1131,7 +1107,7 @@ bool csMeshList::Remove (iMeshWrapper *obj)
 
 bool csMeshList::Remove (int n)
 {
-  CS::Threading::ScopedWriteLock lock(meshLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   FreeMesh (list[n]);
   iMeshWrapper* obj = list[n];
   const char* name = obj->QueryObject ()->GetName ();
@@ -1144,7 +1120,7 @@ bool csMeshList::Remove (int n)
 
 void csMeshList::RemoveAll ()
 {
-  CS::Threading::ScopedWriteLock lock(meshLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   size_t i;
   for (i = 0 ; i < list.GetSize () ; i++)
   {
@@ -1155,26 +1131,14 @@ void csMeshList::RemoveAll ()
   list.DeleteAll ();
 }
 
-int csMeshList::GetCount () const
-{
-  CS::Threading::ScopedReadLock lock(meshLock);
-  return (int)list.GetSize ();
-}
-iMeshWrapper* csMeshList::Get (int n) const
-{
-  CS::Threading::ScopedReadLock lock(meshLock);
-  return list.Get (n);
-}
-
 int csMeshList::Find (iMeshWrapper *obj) const
 {
-  CS::Threading::ScopedReadLock lock(meshLock);
   return (int)list.Find (obj);
 }
 
 iMeshWrapper *csMeshList::FindByName (const char *Name) const
 {
-  CS::Threading::ScopedReadLock lock(meshLock);
+  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   return meshes_hash.Get (Name, 0);
 }
 
