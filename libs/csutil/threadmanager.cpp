@@ -40,8 +40,9 @@ csThreadManager::csThreadManager(iObjectRegistry* objReg) : scfImplementationTyp
   }
 
   // Have 'processor count' extra processing threads.
-  threadQueue.AttachNew(new ThreadedJobQueue(ceil(threadCount/2.0f), THREAD_PRIO_NORMAL,
-    threadCount == 1 ? 0 : ceil(threadCount/2.0f)));
+  size_t threadCountHalf = size_t (ceil (threadCount/2.0f));
+  threadQueue.AttachNew(new ThreadedJobQueue(threadCountHalf, THREAD_PRIO_LOW,
+    threadCount == 1 ? 0 : threadCountHalf));
   listQueue.AttachNew(new ListAccessQueue());
 
   // Event handler.
@@ -51,9 +52,7 @@ csThreadManager::csThreadManager(iObjectRegistry* objReg) : scfImplementationTyp
   if(eventQueue.IsValid())
   {
     ProcessPerFrame = csevFrame(objReg);
-    ProcessWhileWait = csevThreadWait(objReg);
     eventQueue->RegisterListener(tMEventHandler, ProcessPerFrame);
-    eventQueue->RegisterListener(tMEventHandler, ProcessWhileWait);
   }
 }
 
@@ -80,54 +79,89 @@ void csThreadManager::Process(uint num)
   listQueue->ProcessQueue(num);  
 }
 
-void csThreadManager::Wait(csRef<iThreadReturn> result)
-{
-  if(!result->IsFinished())
-  {
-    if(!IsMainThread())
-    {
-      AtomicOperations::Increment(&waiting);
-    }
-
-    while(!result->IsFinished())
-    {
-      if(IsMainThread())
-      {
-        csRef<iEvent> evt = eventQueue->CreateBroadcastEvent(ProcessWhileWait);
-        eventQueue->Dispatch(*evt);
-      }
-    }
-
-    if(!IsMainThread())
-    {
-      AtomicOperations::Decrement(&waiting);
-    }
-  }
-}
-
 bool csThreadManager::Wait(csRefArray<iThreadReturn>& threadReturns)
 {
   bool success = true;
 
+  if(!IsMainThread())
+  {
+    AtomicOperations::Increment(&waiting);
+  }
+
   while(threadReturns.GetSize() != 0)
   {
-    if(threadReturns[0]->IsFinished())
+    Condition* c;
+    Mutex* m;
+    if(IsMainThread())
     {
-      success &= threadReturns[0]->WasSuccessful();
-      threadReturns.DeleteIndexFast(0);
+      c = &waitingMain;
+      m = &waitingMainLock;
     }
     else
     {
+      c = new Condition();
+      m = new Mutex();
+    }
+
+    threadReturns[0]->SetWaitPtrs(c, m);
+
+    while(!threadReturns[0]->IsFinished())
+    {
+      MutexScopedLock lock(*m);
       if(IsMainThread())
       {
-        csRef<iEvent> evt = eventQueue->CreateBroadcastEvent(ProcessWhileWait);
-        eventQueue->Dispatch(*evt);
+        if(listQueue->GetQueueCount() > 0)
+        {
+          m->Unlock();
+          listQueue->ProcessQueue(1);
+          m->Lock();
+        }
+        else
+        {
+          c->Wait(*m);
+        }
       }
       else
       {
-        threadQueue->PopAndRun();
+        MutexScopedLock lock(waitingThreadsLock);
+        if(threadQueue->GetQueueCount() > 0)
+        {
+          waitingThreadsLock.Unlock();
+          m->Unlock();
+          threadQueue->PopAndRun();
+          m->Lock();
+          waitingThreadsLock.Lock();
+        }
+        else
+        {
+          waitingThreads.Push(c);
+          waitingThreadsLock.Unlock();
+
+          {
+            c->Wait(*m);
+          }
+
+          waitingThreadsLock.Lock();
+          waitingThreads.Delete(c);
+        }
       }
     }
+
+    threadReturns[0]->SetWaitPtrs(0, 0);
+
+    if(!IsMainThread())
+    {
+      delete c;
+      delete m;
+    }
+
+    success &= threadReturns[0]->WasSuccessful();
+    threadReturns.DeleteIndexFast(0);
+  }
+
+  if(!IsMainThread())
+  {
+    AtomicOperations::Decrement(&waiting);
   }
 
   return success;
