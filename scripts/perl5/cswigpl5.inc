@@ -307166,33 +307166,6 @@ XS(_wrap_iEngine_RemoveDelayedRemoves) {
 }
 
 
-XS(_wrap_iEngine_DeleteAll) {
-  {
-    iEngine *arg1 = (iEngine *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iEngine_DeleteAll(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_DeleteAll" "', argument " "1"" of type '" "iEngine *""'"); 
-    }
-    arg1 = reinterpret_cast< iEngine * >(argp1);
-    (arg1)->DeleteAll();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iEngine_ResetWorldSpecificSettings) {
   {
     iEngine *arg1 = (iEngine *) 0 ;
@@ -360199,7 +360172,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEngine_RemoveObject", _wrap_iEngine_RemoveObject},
 {"cspacec::iEngine_DelayedRemoveObject", _wrap_iEngine_DelayedRemoveObject},
 {"cspacec::iEngine_RemoveDelayedRemoves", _wrap_iEngine_RemoveDelayedRemoves},
-{"cspacec::iEngine_DeleteAll", _wrap_iEngine_DeleteAll},
 {"cspacec::iEngine_ResetWorldSpecificSettings", _wrap_iEngine_ResetWorldSpecificSettings},
 {"cspacec::iEngine_FireStartFrame", _wrap_iEngine_FireStartFrame},
 {"cspacec::iEngine_CreatePerspectiveCamera", _wrap_iEngine_CreatePerspectiveCamera},
