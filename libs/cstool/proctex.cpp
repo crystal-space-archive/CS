@@ -146,26 +146,30 @@ csProcTexture::~csProcTexture ()
 
 }
 
-iEventHandler* csProcTexture::SetupProcEventHandler (
+THREADED_CALLABLE_IMPL1(csProcTexture, SetupProcEventHandler,
 	iObjectRegistry* object_reg)
 {
   csRef<iEventHandler> proceh = csQueryRegistryTagInterface<iEventHandler>
   	(object_reg, "crystalspace.proctex.eventhandler");
-  if (proceh) return proceh;
-  proceh = csPtr<iEventHandler> (new csProcTexEventHandler (object_reg));
-  csRef<iEventQueue> q (csQueryRegistry<iEventQueue> (object_reg));
-  if (q != 0)
+  if (!proceh)
   {
-    q->RegisterListener (proceh, csevFrame(object_reg));
-    object_reg->Register (proceh, "crystalspace.proctex.eventhandler");
+    proceh = csPtr<iEventHandler> (new csProcTexEventHandler (object_reg));
+    csRef<iEventQueue> q (csQueryRegistry<iEventQueue> (object_reg));
+    if (q != 0)
+    {
+      q->RegisterListener (proceh, csevFrame(object_reg));
+      object_reg->Register (proceh, "crystalspace.proctex.eventhandler");
+    }
   }
-  return proceh;
+
+  ret->SetResult(csRef<iBase>(proceh));
+  return true;
 }
 
 struct csProcTexCallback : 
   public scfImplementation2<csProcTexCallback, iTextureCallback, iProcTexCallback>
 {
-  csRef<csProcTexture> pt;
+  csWeakRef<csProcTexture> pt;
   csProcTexCallback () : scfImplementationType (this) { }
   virtual ~csProcTexCallback () { }
   virtual void UseTexture (iTextureWrapper*);
@@ -190,31 +194,17 @@ iTextureWrapper* csProcTexture::CreateTexture (iObjectRegistry* object_reg)
   csRef<iTextureManager> texman = csQueryRegistry<iTextureManager> (object_reg);
   if (proc_image)
   {
-    if(tldr.IsValid())
-    {
-      tex = engine->GetTextureList()->CreateTexture (proc_image);
-      tldr->AddTextureToList(tex);
-    }
-    else
-    {
-      tex = engine->GetTextureList()->NewTexture (proc_image);
-    }
+    tex = engine->GetTextureList()->CreateTexture (proc_image);
+    tldr->AddTextureToList(tex);
     tex->SetFlags (CS_TEXTURE_3D | texFlags);
     proc_image = 0;
   }
   else
   {
     csRef<iTextureHandle> texHandle = g3d->GetTextureManager()->CreateTexture (mat_w, mat_h,
-      csimg2D, "rgb8", CS_TEXTURE_3D | texFlags);
-    if(tldr.IsValid())
-    {
-      tex = engine->GetTextureList()->CreateTexture (texHandle);
-      tldr->AddTextureToList(tex);
-    }
-    else
-    {
-      tex = engine->GetTextureList()->NewTexture (texHandle);
-    }
+    csimg2D, "rgb8", CS_TEXTURE_3D | texFlags);
+    tex = engine->GetTextureList()->CreateTexture (texHandle);
+    tldr->AddTextureToList(tex);
   }
 
   return tex;
@@ -223,7 +213,9 @@ iTextureWrapper* csProcTexture::CreateTexture (iObjectRegistry* object_reg)
 bool csProcTexture::Initialize (iObjectRegistry* object_reg)
 {
   csProcTexture::object_reg = object_reg;
-  proceh = SetupProcEventHandler (object_reg);
+  csRef<iThreadReturn> itr = SetupProcEventHandler (object_reg);
+  itr->Wait(false);
+  proceh = scfQueryInterface<iEventHandler>(itr->GetResultRefPtr());
 
   g3d = csQueryRegistry<iGraphics3D> (object_reg);
   g2d = csQueryRegistry<iGraphics2D> (object_reg);

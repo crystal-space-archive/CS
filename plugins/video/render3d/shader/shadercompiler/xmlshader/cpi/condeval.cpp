@@ -107,7 +107,18 @@ struct SliceAllocator
   static const size_t valueSetsPerSlice = 32;
   static const size_t sliceSize = valueSetsPerSlice * sizeof (ValueSet);
 
-  typedef csFixedSizeAllocator<sliceSize, TempHeapAlloc> BlockAlloc;
+  struct BlockAlloc : public CS::Memory::AllocatorSafe<csFixedSizeAllocator<sliceSize,
+    TempHeapAlloc> >
+  {
+    BlockAlloc (size_t n) : AllocatorSafeType (n) {}
+
+    void Compact()
+    {
+      CS::Threading::RecursiveMutexScopedLock lock(mutex);
+      WrappedAllocatorType::Compact ();
+    }
+  };
+
   CS_DECLARE_STATIC_CLASSVAR_REF (sliceAlloc, SliceAlloc, 
     BlockAlloc);
 
@@ -157,7 +168,7 @@ CS_IMPLEMENT_STATIC_CLASSVAR_REF(SliceAllocatorBool, sliceAlloc,
 IMPLEMENT_STATIC_CLASSVAR_DIRECT(Variables, ValAlloc);
 void Variables::ValAllocKill()
 {
-  ValAlloc().~csBlockAllocator();
+  ValAlloc().~ValBlockAlloc();
 }
 
 CS_IMPLEMENT_STATIC_CLASSVAR(Variables, def,
@@ -934,6 +945,11 @@ bool csConditionEvaluator::Evaluate (csConditionID condition,
 				     const CS::Graphics::RenderMeshModes& modes,
 				     const csShaderVariableStack* stack)
 {
+  /* Assert we don't evaluate without an EnterEvaluation()
+     (otherwise, evaluation cache won't be cleared, causing problems down
+     the road) */
+  CS_ASSERT(evalDepth > 0);
+
   if (condition == csCondAlwaysTrue)
     return true;
   else if (condition == csCondAlwaysFalse)
@@ -1784,7 +1800,7 @@ ConditionsReader::ConditionsReader (csConditionEvaluator& evaluator,
   savedConds.SetPos (savedConds.GetSize() - sizeof (uint32));
   uint32 numCondsLE;
   if (savedConds.Read ((char*)&numCondsLE, sizeof (numCondsLE))
-    != sizeof (sizeof (numCondsLE))) return;
+    != sizeof (numCondsLE)) return;
   numCondsLE = csLittleEndian::UInt32 (numCondsLE);
   savedConds.SetPos (0);
   
@@ -1819,10 +1835,10 @@ bool ConditionsReader::ReadCondition (iFile* cacheFile,
   cond.right.type = (OperandType)head.rightType;
     
   if (!ReadCondOperand (cacheFile, strStore, cond.left,
-      head.flags & ConditionHeader::leftHasIndices))
+      (head.flags & ConditionHeader::leftHasIndices) != 0))
     return false;
   if (!ReadCondOperand (cacheFile, strStore, cond.right,
-      head.flags & ConditionHeader::rightHasIndices))
+      (head.flags & ConditionHeader::rightHasIndices) != 0))
     return false;
   return true;
 }

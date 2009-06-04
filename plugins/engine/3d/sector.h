@@ -75,12 +75,62 @@ private:
   csSector* sector;
 };
 
+CS_PLUGIN_NAMESPACE_BEGIN(Engine)
+{
+  struct LightExtraAABBNodeData
+  {
+    /// Light types flags
+    enum
+    {
+      ltStatic = 1,
+      ltDynamic = 2
+    };
+    uint32 lightTypes;
+    
+    static uint GetLightType (csLightDynamicType dynType)
+    {
+      if (dynType == CS_LIGHT_DYNAMICTYPE_DYNAMIC)
+        return ltDynamic;
+      else
+        return ltStatic;
+    }
+    static uint GetLightType (csLight* light)
+    {
+      return GetLightType (light->csLight::GetDynamicType());
+    }
+    
+    LightExtraAABBNodeData() : lightTypes (0) {}
+  
+    void LeafAddObject (csLight* light)
+    {
+      lightTypes |= GetLightType (light);
+    }
+    
+    void LeafUpdateObjects (csLight** lights, uint numLights)
+    {
+      lightTypes = 0;
+      for (uint i = 0; i < numLights; i++)
+      {
+        lightTypes |= GetLightType (lights[i]);
+      }
+    }
+    
+    void NodeUpdate (const LightExtraAABBNodeData& child1,
+      const LightExtraAABBNodeData& child2)
+    {
+      lightTypes = child1.lightTypes | child2.lightTypes;
+    }
+  };
+}
+CS_PLUGIN_NAMESPACE_END(Engine)
+
 /// A list of lights for a sector.
 class csSectorLightList : public csLightList
 {
 public:
   typedef CS::Geometry::AABBTree<
-    CS_PLUGIN_NAMESPACE_NAME(Engine)::csLight, 2>  LightAABBTree;
+    CS_PLUGIN_NAMESPACE_NAME(Engine)::csLight, 2,
+    CS_PLUGIN_NAMESPACE_NAME(Engine)::LightExtraAABBNodeData>  LightAABBTree;
   /// constructor
   csSectorLightList (csSector* s);
   /// destructor
@@ -306,6 +356,7 @@ public:
   }
   iMeshGenerator* GetMeshGeneratorByName (const char* name);
   void RemoveMeshGenerator (size_t idx);
+  void RemoveMeshGenerator (const char* name);
   void RemoveMeshGenerators ();
   /** @} */
 
@@ -555,7 +606,7 @@ class csSectorList : public scfImplementation1<csSectorList, iSectorList>
 private:
   csRefArrayObject<iSector> list;
   csHash<iSector*, csString> sectors_hash;
-  mutable CS::Threading::RecursiveMutex removeLock;
+  mutable CS::Threading::ReadWriteMutex sectorLock;
 
   class NameChangeListener : public scfImplementation1<NameChangeListener,
   	iObjectNameChangeListener>
@@ -592,9 +643,10 @@ public:
   /// Override FreeSector.
   virtual void FreeSector (iSector* item);
 
-  virtual int GetCount () const { return (int)list.GetSize (); }
-  virtual iSector *Get (int n) const { return list.Get (n); }
+  virtual int GetCount () const;
+  virtual iSector *Get (int n) const;
   virtual int Add (iSector *obj);
+  void AddBatch (csRef<iSectorLoaderIterator> itr);
   virtual bool Remove (iSector *obj);
   virtual bool Remove (int n);
   virtual void RemoveAll ();

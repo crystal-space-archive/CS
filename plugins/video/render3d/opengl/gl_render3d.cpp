@@ -38,6 +38,7 @@
 #include "csgeom/projections.h"
 #include "csgfx/imagememory.h"
 #include "csgfx/renderbuffer.h"
+#include "csgfx/vertexlistwalker.h"
 #include "csplugincommon/opengl/assumedstate.h"
 #include "csplugincommon/opengl/glhelper.h"
 #include "csplugincommon/opengl/glstates.h"
@@ -62,6 +63,54 @@ CS_IMPLEMENT_PLUGIN
 
 CS_PLUGIN_NAMESPACE_BEGIN(gl3d)
 {
+
+void csGLGraphics3D::BufferShadowDataHelper::RenderBufferDestroyed (
+  iRenderBuffer* buffer)
+{
+  shadowedBuffers.DeleteAll (buffer);
+}
+    
+iRenderBuffer* csGLGraphics3D::BufferShadowDataHelper::GetSupportedRenderBuffer (
+  iRenderBuffer* originalBuffer)
+{
+  CS_ASSERT(!originalBuffer->IsIndexBuffer());
+
+  ShadowedBuffer& shadowData = shadowedBuffers.GetOrCreate (originalBuffer);
+  if (!shadowData.shadowBuffer
+      || (shadowData.originalBufferVersion != originalBuffer->GetVersion()))
+  {
+    if (shadowData.IsNew())
+      originalBuffer->SetCallback (this);
+  
+    if (!shadowData.shadowBuffer
+        || (shadowData.shadowBuffer->GetComponentCount()
+	  != originalBuffer->GetComponentCount())
+	|| (shadowData.shadowBuffer->GetElementCount()
+	  != originalBuffer->GetElementCount()))
+    {
+      shadowData.shadowBuffer = csRenderBuffer::CreateRenderBuffer (
+        originalBuffer->GetElementCount(),
+        originalBuffer->GetBufferType(),
+        CS_BUFCOMP_FLOAT,
+        originalBuffer->GetComponentCount());
+    }
+    shadowData.originalBufferVersion = originalBuffer->GetVersion();
+    
+    // The vertex list walker actually already does all the conversion we need
+    csVertexListWalker<float> src (originalBuffer);
+    csRenderBufferLock<float> dst (shadowData.shadowBuffer);
+    size_t copySize = sizeof(float) * shadowData.shadowBuffer->GetComponentCount();
+    for (size_t i = 0; i < dst.GetSize(); i++)
+    {
+      memcpy ((float*)(dst++), (const float*)src, copySize);
+      ++src;
+    }
+  }
+  
+  return shadowData.shadowBuffer;
+}
+
+//---------------------------------------------------------------------------
 
 CS_DECLARE_PROFILER
 CS_DECLARE_PROFILER_ZONE(csGLGraphics3D_DrawMesh);
@@ -129,6 +178,7 @@ csGLGraphics3D::csGLGraphics3D (iBase *parent) :
   cliptype = CS_CLIPPER_NONE;
 
   r2tbackend = 0;
+  bufferShadowDataHelper.AttachNew (new BufferShadowDataHelper);
 }
 
 csGLGraphics3D::~csGLGraphics3D()
@@ -294,7 +344,8 @@ static GLenum CSblendOpToGLblendOp (uint csop)
   }
 }
 
-void csGLGraphics3D::SetMixMode (uint mode, csAlphaMode::AlphaType alphaType)
+void csGLGraphics3D::SetMixMode (uint mode, csAlphaMode::AlphaType alphaType,
+				 const CS::Graphics::AlphaTestOptions& alphaTest)
 {
   bool doAlphaTest;
   switch (mode & CS_MIXMODE_ALPHATEST_MASK)
@@ -347,7 +398,15 @@ void csGLGraphics3D::SetMixMode (uint mode, csAlphaMode::AlphaType alphaType)
   if (doAlphaTest)
   {
     statecache->Enable_GL_ALPHA_TEST ();
-    statecache->SetAlphaFunc (GL_GEQUAL, 0.5f);
+    GLenum alphaFunc = GL_GEQUAL;
+    switch (alphaTest.func)
+    {
+      case CS::Graphics::atfGreaterEqual:	/* already set */ break;
+      case CS::Graphics::atfGreater:		alphaFunc = GL_GREATER; break;
+      case CS::Graphics::atfLowerEqual:	alphaFunc = GL_LEQUAL; break;
+      case CS::Graphics::atfLower:		alphaFunc = GL_LESS; break;
+    }
+    statecache->SetAlphaFunc (alphaFunc, alphaTest.threshold);
   }
   else
     statecache->Disable_GL_ALPHA_TEST ();
@@ -983,8 +1042,8 @@ bool csGLGraphics3D::Open ()
     {
       for (int u = numImageUnits - 1; u >= 0; u--)
       {
-        statecache->SetCurrentTU (u);
-        statecache->ActivateTU (csGLStateCache::activateTexEnv);
+        statecache->SetCurrentImageUnit (u);
+        statecache->ActivateImageUnit ();
         glTexEnvf (GL_TEXTURE_FILTER_CONTROL_EXT, 
 	        GL_TEXTURE_LOD_BIAS_EXT, textureLodBias); 
       }
@@ -1276,6 +1335,88 @@ void csGLGraphics3D::UnsetRenderTargets()
   needViewportUpdate = true;
 }
 
+void csGLGraphics3D::CopyFromRenderTargets (size_t num,
+  csRenderTargetAttachment* attachments,
+  iTextureHandle** textures,
+  int* subtextures)
+{
+  for (size_t i = 0; i < num; i++)
+  {
+    /* CopyTex(Sub)Image 'chooses' the attachment accorings of the format
+       of the texture copied to; thus, ignore the specified attachment
+       for now ... */
+    iTextureHandle* tex = textures[i];
+    int subtexture = subtextures ? subtextures[i] : 0;
+  
+    csGLBasicTextureHandle* tex_mm = static_cast<csGLBasicTextureHandle*> (tex);
+    tex_mm->Precache ();
+    // Texture is in tha cache, update texture directly.
+    ActivateTexture (tex_mm);
+  
+    GLenum internalFormat = 0;
+  
+    GLenum textarget = tex_mm->GetGLTextureTarget();
+    if ((textarget != GL_TEXTURE_2D)
+	&& (textarget != GL_TEXTURE_3D)  
+	&& (textarget != GL_TEXTURE_RECTANGLE_ARB) 
+	&& (textarget != GL_TEXTURE_CUBE_MAP))
+      return;
+      
+    int txt_w, txt_h;
+    tex_mm->GetRendererDimensions (txt_w, txt_h);
+
+    bool handle_subtexture = (textarget == GL_TEXTURE_CUBE_MAP);
+    bool handle_3d = (textarget == GL_TEXTURE_3D);
+    /* Reportedly, some drivers crash if using CopyTexImage on a texture
+      * size larger than the framebuffer. Use CopyTexSubImage then. */
+    bool needSubImage = (txt_w > viewwidth) 
+      || (txt_h > viewheight);
+    // Texture was not used as a render target before.
+    // Make some necessary adjustments.
+    if (needSubImage)
+    {
+      int orgX = 0;
+      int orgY = scrheight - (csMin (txt_h, viewheight));
+    
+      if (handle_subtexture)
+	glCopyTexSubImage2D (
+	  GL_TEXTURE_CUBE_MAP_POSITIVE_X_ARB + subtexture,
+	  0, 0, 0, orgX, orgY, 
+	  csMin (txt_w, viewwidth), 
+	  csMin (txt_h, viewheight));
+      else if (handle_3d)
+	ext->glCopyTexSubImage3D (textarget, 0, 0, 0, orgX, orgY,
+	  subtexture,
+	  csMin (txt_w, viewwidth),
+	  csMin (txt_h, viewheight));
+      else
+	glCopyTexSubImage2D (textarget, 0, 0, 0, orgX, orgY, 
+	  csMin (txt_w, viewwidth),
+	  csMin (txt_h, viewheight));
+    }
+    else
+    {
+      int orgX = 0;
+      int orgY = scrheight - txt_h;
+    
+      glGetTexLevelParameteriv ((textarget == GL_TEXTURE_CUBE_MAP) 
+	  ? GL_TEXTURE_CUBE_MAP_POSITIVE_X_ARB : textarget, 
+	0, GL_TEXTURE_INTERNAL_FORMAT, (GLint*)&internalFormat);
+      
+      if (handle_subtexture)
+	glCopyTexSubImage2D (GL_TEXTURE_CUBE_MAP_POSITIVE_X_ARB + subtexture, 
+	  0, 0, 0, orgX, orgY, txt_w, txt_h);
+      else if (handle_3d)
+	ext->glCopyTexSubImage3D (textarget, 0, 0, 0, orgX, orgY,
+	  subtexture, txt_w, txt_h);
+      else
+	glCopyTexSubImage2D (textarget, 0,
+	  0, 0, orgX, orgY, txt_w, txt_h);
+    }
+    tex_mm->RegenerateMipmaps();
+  }
+}
+
 bool csGLGraphics3D::BeginDraw (int drawflags)
 {
   (void)drawflagNames; // Pacify compiler when CS_DEBUG not defined.
@@ -1385,9 +1526,10 @@ bool csGLGraphics3D::BeginDraw (int drawflags)
       statecache->Disable_GL_ALPHA_TEST ();
       if (ext->CS_GL_ARB_multitexture)
       {
-        statecache->SetCurrentTU (0);
-        statecache->ActivateTU (csGLStateCache::activateImage
-          | csGLStateCache::activateTexCoord);
+        statecache->SetCurrentImageUnit (0);
+        statecache->ActivateImageUnit ();
+        statecache->SetCurrentTCUnit (0);
+        statecache->ActivateTCUnit (csGLStateCache::activateTexCoord);
       }
       statecache->Disable_GL_POLYGON_OFFSET_FILL ();
 
@@ -1409,7 +1551,8 @@ bool csGLGraphics3D::BeginDraw (int drawflags)
 
       SetZMode (CS_ZBUF_NONE);
       
-      SetMixMode (CS_FX_ALPHA, csAlphaMode::alphaSmooth); 
+      SetMixMode (CS_FX_ALPHA, csAlphaMode::alphaSmooth,
+	CS::Graphics::AlphaTestOptions ()); 
       // So alpha blending works w/ 2D drawing
       glColor4f (1.0f, 1.0f, 1.0f, 1.0f);
     }
@@ -1527,7 +1670,7 @@ bool csGLGraphics3D::ActivateBuffers (csRenderBufferHolder *holder,
   queueEntry.attrib = CS_VATTRIB_SECONDARY_COLOR;
   changeQueue.Push (queueEntry);
   
-  for (int i = 0; i < 8; i++)
+  for (int i = 0; i < csMin (numTCUnits, 8); i++)
   {
     queueEntry.buffer = holder->GetRenderBuffer (mapping[CS_VATTRIB_TEXCOORD0+i]);
     queueEntry.attrib = (csVertexAttrib)(CS_VATTRIB_TEXCOORD0+i);
@@ -1565,16 +1708,12 @@ void csGLGraphics3D::DeactivateBuffers (csVertexAttrib *attribs, unsigned int co
     statecache->Disable_GL_VERTEX_ARRAY ();
     statecache->Disable_GL_NORMAL_ARRAY ();
     statecache->Disable_GL_COLOR_ARRAY ();
-    statecache->Disable_GL_TEXTURE_COORD_ARRAY ();
     if (ext->CS_GL_EXT_secondary_color)
       statecache->Disable_GL_SECONDARY_COLOR_ARRAY_EXT ();
-    if (ext->CS_GL_ARB_multitexture)
+    for (i = numTCUnits; i-- > 0;)
     {
-      for (i = numTCUnits; i-- > 0;)
-      {
-        statecache->SetCurrentTU (i);
-        statecache->Disable_GL_TEXTURE_COORD_ARRAY ();
-      }
+      statecache->SetCurrentTCUnit (i);
+      statecache->Disable_GL_TEXTURE_COORD_ARRAY ();
     }
     if (ext->glDisableVertexAttribArrayARB)
     {
@@ -1618,8 +1757,8 @@ bool csGLGraphics3D::ActivateTexture (iTextureHandle *txthandle, int unit)
 {
   if (ext->CS_GL_ARB_multitexture)
   {
-    statecache->SetCurrentTU (unit);
-    statecache->ActivateTU (csGLStateCache::activateTexEnable);
+    statecache->SetCurrentImageUnit (unit);
+    statecache->ActivateImageUnit ();
   }
   else if (unit != 0) return false;
 
@@ -1662,15 +1801,37 @@ void csGLGraphics3D::DeactivateTexture (int unit)
 {
   if (ext->CS_GL_ARB_multitexture)
   {
-    statecache->SetCurrentTU (unit);
+    statecache->SetCurrentImageUnit (unit);
   }
   else if (unit != 0) return;
 
-  statecache->Disable_GL_TEXTURE_1D ();
-  statecache->Disable_GL_TEXTURE_2D ();
-  statecache->Disable_GL_TEXTURE_3D ();
-  statecache->Disable_GL_TEXTURE_CUBE_MAP ();
-  statecache->Disable_GL_TEXTURE_RECTANGLE_ARB ();
+  if (imageUnits[unit].texture == 0) return;
+
+  switch (imageUnits[unit].texture->texType)
+  {
+    case iTextureHandle::texType1D:
+      statecache->Disable_GL_TEXTURE_1D ();
+      statecache->SetTexture (GL_TEXTURE_1D, 0);
+      break;
+    case iTextureHandle::texType2D:
+      statecache->Disable_GL_TEXTURE_2D ();
+      statecache->SetTexture (GL_TEXTURE_2D, 0);
+      break;
+    case iTextureHandle::texType3D:
+      statecache->Disable_GL_TEXTURE_3D ();
+      statecache->SetTexture (GL_TEXTURE_3D, 0);
+      break;
+    case iTextureHandle::texTypeCube:
+      statecache->Disable_GL_TEXTURE_CUBE_MAP ();
+      statecache->SetTexture (GL_TEXTURE_CUBE_MAP, 0);
+      break;
+    case iTextureHandle::texTypeRect:
+      statecache->Disable_GL_TEXTURE_RECTANGLE_ARB ();
+      statecache->SetTexture (GL_TEXTURE_RECTANGLE_ARB, 0);
+      break;
+    default:
+      break;
+  }
 
   imageUnits[unit].texture = 0;
 }
@@ -1714,8 +1875,8 @@ void csGLGraphics3D::SetTextureComparisonModes (int* units,
       
       if (ext->CS_GL_ARB_multitexture)
       {
-	statecache->SetCurrentTU (unit);
-	statecache->ActivateTU (csGLStateCache::activateImage);
+	statecache->SetCurrentImageUnit (unit);
+	statecache->ActivateImageUnit ();
       }
       else if (unit != 0) continue;
       
@@ -1731,8 +1892,8 @@ void csGLGraphics3D::SetTextureComparisonModes (int* units,
       
       if (ext->CS_GL_ARB_multitexture)
       {
-	statecache->SetCurrentTU (unit);
-	statecache->ActivateTU (csGLStateCache::activateTexEnv);
+	statecache->SetCurrentImageUnit (unit);
+	statecache->ActivateImageUnit ();
       }
       else if (unit != 0) continue;
       
@@ -1811,7 +1972,9 @@ void csGLGraphics3D::SetupInstance (size_t instParamNum,
           if ((target >= CS_VATTRIB_TEXCOORD0) 
             && (target <= CS_VATTRIB_TEXCOORD7))
           {
-            size_t maxN = csMin (3, numTCUnits - (target - CS_VATTRIB_TEXCOORD0));
+            // numTCUnits is type GLint, while target is an enumerated
+            // type. These are not necessarily the same.
+            size_t maxN = csMin (3,csVertexAttrib(numTCUnits) - (target - CS_VATTRIB_TEXCOORD0));
             GLenum tu = GL_TEXTURE0 + (target - CS_VATTRIB_TEXCOORD0);
             for (size_t n = 0; n < maxN; n++)
             {
@@ -1900,6 +2063,9 @@ void csGLGraphics3D::TeardownInstance (size_t instParamNum,
         glPopMatrix ();
       }
       break;
+    default:
+      /* Nothing to do */
+      break;
     }
   }
 }
@@ -1937,9 +2103,6 @@ void csGLGraphics3D::DrawMesh (const csCoreRenderMesh* mymesh,
     glMultMatrixf (matrix);
   }
 
-  needColorFixup = (modes.mixmode & CS_FX_MASK_ALPHA) != 0;
-  if (needColorFixup)
-    alphaScale = 1.0f - (modes.mixmode & CS_FX_MASK_ALPHA) / 255.0f;
   ApplyBufferChanges();
 
   iRenderBuffer* iIndexbuf = (modes.buffers
@@ -2070,9 +2233,6 @@ void csGLGraphics3D::DrawMesh (const csCoreRenderMesh* mymesh,
   else
     mirrorflag = mymesh->do_mirror;
     
-  if (modes.flipCulling)
-    mirrorflag = !mirrorflag;
-    
   GLenum cullFace;
   statecache->GetCullFace (cullFace);
     
@@ -2102,26 +2262,25 @@ void csGLGraphics3D::DrawMesh (const csCoreRenderMesh* mymesh,
   else
     statecache->Disable_GL_POLYGON_OFFSET_FILL ();
 
-  GLenum compType;
-  bool normalized;
+  GLenum compType = compGLtypes[iIndexbuf->GetComponentType()];
   void* bufData =
-    RenderLock (iIndexbuf, CS_GLBUF_RENDERLOCK_ELEMENTS, compType, normalized);
+    RenderLock (iIndexbuf, CS_GLBUF_RENDERLOCK_ELEMENTS);
   statecache->ApplyBufferBinding (csGLStateCacheContext::boIndexArray);
   if (bufData != (void*)-1)
   {
-    SetMixMode (mixmode, modes.alphaType);
+    SetMixMode (mixmode, modes.alphaType, modes.alphaTest);
 
     if ((current_zmode == CS_ZBUF_MESH) || (current_zmode == CS_ZBUF_MESH2))
     {
       CS_ASSERT_MSG ("Meshes can't have zmesh zmode. You deserve some spanking", 
-	(modes.z_buf_mode != CS_ZBUF_MESH) && 
-	(modes.z_buf_mode != CS_ZBUF_MESH2));
-        SetZModeInternal ((current_zmode == CS_ZBUF_MESH2) ? 
-	  GetZModePass2 (modes.z_buf_mode) : modes.z_buf_mode);
+        (modes.z_buf_mode != CS_ZBUF_MESH) && 
+        (modes.z_buf_mode != CS_ZBUF_MESH2));
+      SetZModeInternal ((current_zmode == CS_ZBUF_MESH2) ? 
+        GetZModePass2 (modes.z_buf_mode) : modes.z_buf_mode);
       /*if (current_zmode == CS_ZBUF_MESH2)
       {
-        glPolygonOffset (0.15f, 6.0f); 
-        statecache->Enable_GL_POLYGON_OFFSET_FILL ();
+      glPolygonOffset (0.15f, 6.0f); 
+      statecache->Enable_GL_POLYGON_OFFSET_FILL ();
       }*/
     }
 
@@ -2129,56 +2288,56 @@ void csGLGraphics3D::DrawMesh (const csCoreRenderMesh* mymesh,
       CS_PROFILER_ZONE(csGLGraphics3D_DrawMesh_DrawElements);
       if (mymesh->multiRanges && mymesh->rangesNum)
       {
-	size_t num_tri = 0;
-	for (size_t r = 0; r < mymesh->rangesNum; r++)
-	{
-	  CS::Graphics::RenderMeshIndexRange range = mymesh->multiRanges[r];
-	  if (bugplug) num_tri += (range.end-range.start)/primNum_divider - primNum_sub;
-	  glDrawRangeElements (primitivetype, (GLuint)iIndexbuf->GetRangeStart(), 
-	    (GLuint)iIndexbuf->GetRangeEnd(), range.end - range.start,
-	    compType, 
+        size_t num_tri = 0;
+        for (size_t r = 0; r < mymesh->rangesNum; r++)
+        {
+          CS::Graphics::RenderMeshIndexRange range = mymesh->multiRanges[r];
+          if (bugplug) num_tri += (range.end-range.start)/primNum_divider - primNum_sub;
+          glDrawRangeElements (primitivetype, (GLuint)iIndexbuf->GetRangeStart(), 
+            (GLuint)iIndexbuf->GetRangeEnd(), range.end - range.start,
+            compType, 
             ((uint8*)bufData) + (indexCompsBytes * range.start));
-	}
-	if (bugplug)
-	{
-	  bugplug->AddCounter ("Triangle Count", (int)num_tri);
-	  bugplug->AddCounter ("Mesh Count", 1);
-	}
+        }
+        if (bugplug)
+        {
+          bugplug->AddCounter ("Triangle Count", (int)num_tri);
+          bugplug->AddCounter ("Mesh Count", 1);
+        }
       }
       else
       {
-	if (bugplug)
-	{
-	  size_t num_tri = (mymesh->indexend-mymesh->indexstart)/primNum_divider - primNum_sub;
-	  bugplug->AddCounter ("Triangle Count", (int)num_tri);
-	  bugplug->AddCounter ("Mesh Count", 1);
-	}
+        if (bugplug)
+        {
+          size_t num_tri = (mymesh->indexend-mymesh->indexstart)/primNum_divider - primNum_sub;
+          bugplug->AddCounter ("Triangle Count", (int)num_tri);
+          bugplug->AddCounter ("Mesh Count", 1);
+        }
 
-  if (modes.doInstancing)
-  {
-    const size_t instParamNum = modes.instParamNum;
-    const csVertexAttrib* const instParamsTargets = modes.instParamsTargets;
-    for (size_t n = 0; n < modes.instanceNum; n++)
-    {
-      SetupInstance (instParamNum, instParamsTargets, modes.instParams[n]);
-      glDrawRangeElements (primitivetype, (GLuint)iIndexbuf->GetRangeStart(), 
-        (GLuint)iIndexbuf->GetRangeEnd(), mymesh->indexend - mymesh->indexstart,
-        compType, 
-        ((uint8*)bufData) + (indexCompsBytes * mymesh->indexstart));
-      TeardownInstance (instParamNum, instParamsTargets);
-    }
-  }
-  else
-  {
-    // @@@ Temporary comment. If runnung Ubuntu 8.04 on a machine with Intel
-    // hardware and you get an error that traces back to the function below.
-    // Please see: http://trac.crystalspace3d.org/trac/CS/ticket/551 in the
-    // first instance.
-    glDrawRangeElements (primitivetype, (GLuint)iIndexbuf->GetRangeStart(), 
-      (GLuint)iIndexbuf->GetRangeEnd(), mymesh->indexend - mymesh->indexstart,
-      compType, 
-      ((uint8*)bufData) + (indexCompsBytes * mymesh->indexstart));
-  }
+        if (modes.doInstancing)
+        {
+          const size_t instParamNum = modes.instParamNum;
+          const csVertexAttrib* const instParamsTargets = modes.instParamsTargets;
+          for (size_t n = 0; n < modes.instanceNum; n++)
+          {
+            SetupInstance (instParamNum, instParamsTargets, modes.instParams[n]);
+            glDrawRangeElements (primitivetype, (GLuint)iIndexbuf->GetRangeStart(), 
+              (GLuint)iIndexbuf->GetRangeEnd(), mymesh->indexend - mymesh->indexstart,
+              compType, 
+              ((uint8*)bufData) + (indexCompsBytes * mymesh->indexstart));
+            TeardownInstance (instParamNum, instParamsTargets);
+          }
+        }
+        else
+        {
+          // @@@ Temporary comment. If runnung Ubuntu 8.04 on a machine with Intel
+          // hardware and you get an error that traces back to the function below.
+          // Please see: http://trac.crystalspace3d.org/trac/CS/ticket/551 in the
+          // first instance.
+          glDrawRangeElements (primitivetype, (GLuint)iIndexbuf->GetRangeStart(), 
+            (GLuint)iIndexbuf->GetRangeEnd(), mymesh->indexend - mymesh->indexstart,
+            compType, 
+            ((uint8*)bufData) + (indexCompsBytes * mymesh->indexstart));
+        }
       }
     }
   }
@@ -2245,9 +2404,11 @@ void csGLGraphics3D::DrawPixmap (iTextureHandle *hTex,
   // OpenGL blend mode so that it handles the transparent pixels correctly
   if ((hTex->GetKeyColor () || Alpha) ||
     (current_drawflags & CSDRAW_2DGRAPHICS)) // In 2D mode we always want to blend
-    SetMixMode (CS_FX_ALPHA, hTex->GetAlphaType());
+    SetMixMode (CS_FX_ALPHA, hTex->GetAlphaType(),
+      CS::Graphics::AlphaTestOptions());
   else
-    SetMixMode (CS_FX_COPY, hTex->GetAlphaType());
+    SetMixMode (CS_FX_COPY, hTex->GetAlphaType(),
+      CS::Graphics::AlphaTestOptions());
 
   glColor4f (1.0, 1.0, 1.0, Alpha ? (1.0 - BYTE_TO_FLOAT (Alpha)) : 1.0);
   ActivateTexture (hTex);
@@ -2481,14 +2642,8 @@ void csGLGraphics3D::ClosePortal ()
 }
 
 void* csGLGraphics3D::RenderLock (iRenderBuffer* buffer, 
-				  csGLRenderBufferLockType type, 
-                                  GLenum& compGLType, bool& normalized)
+				  csGLRenderBufferLockType type)
 {
-  csRenderBufferComponentType compType = buffer->GetComponentType();
-  normalized = (compType != CS_BUFCOMP_FLOAT) 
-    && (compType != CS_BUFCOMP_DOUBLE)
-    && (compType & CS_BUFCOMP_NORMALIZED);
-  compGLType = compGLtypes[compType];
   if (vboManager.IsValid())
     return vboManager->RenderLock (buffer, type);
   else
@@ -2532,53 +2687,108 @@ void csGLGraphics3D::ApplyBufferChanges()
     if (changeEntry.buffer.IsValid())
     {
       iRenderBuffer *buffer = changeEntry.buffer;
-      csRef<iRenderBuffer> bufferRef;
-
-      if (needColorFixup && (att == CS_VATTRIB_COLOR))
-      {
-        AssignSpecBuffer (att-CS_VATTRIB_SPECIFIC_FIRST, 0);
-        buffer = DoColorFixup (buffer);
-      }
 
       if (CS_VATTRIB_IS_GENERIC (att)) 
         AssignGenericBuffer (att-CS_VATTRIB_GENERIC_FIRST, buffer);
       else               
         AssignSpecBuffer (att-CS_VATTRIB_SPECIFIC_FIRST, buffer);      
 
-      GLenum compType;
-      bool normalized;
-      void *data =
-	RenderLock (buffer, CS_GLBUF_RENDERLOCK_ARRAY, compType, normalized);
+      csRenderBufferComponentType compType = buffer->GetComponentType();
+      csRenderBufferComponentType compTypeBase = csRenderBufferComponentType(compType & ~CS_BUFCOMP_NORMALIZED);
+      bool isFloat = (compType == CS_BUFCOMP_FLOAT) 
+	|| (compType == CS_BUFCOMP_DOUBLE);
+      bool normalized = !isFloat && (compType & CS_BUFCOMP_NORMALIZED);
+
+      /* Normalization/data type fixup:
+         Specialized attribs treat vertex data as generally either normalized
+         or not normalized. If the actual data doesn't fit that conversion
+         is needed.
+         The specialized vertex array functions also don't support all data
+         types. */
+      const uint wants_short_int =
+        (1 << CS_BUFCOMP_SHORT) | (1 << CS_BUFCOMP_INT);
+      const uint wants_byte_short_int = wants_short_int |
+        (1 << CS_BUFCOMP_BYTE);
+      switch (att)
+      {
+      case CS_VATTRIB_POSITION:
+	if (!isFloat && (normalized
+	    || (((1 << compTypeBase) & wants_short_int) == 0)))
+        {
+          // Set up shadow buffer
+          buffer = bufferShadowDataHelper->GetSupportedRenderBuffer (buffer);
+          compType = buffer->GetComponentType();
+        }
+        break;
+      case CS_VATTRIB_NORMAL:
+	if (!isFloat && (!normalized
+	    || (((1 << compTypeBase) & wants_byte_short_int) == 0)))
+        {
+          // Set up shadow buffer
+          buffer = bufferShadowDataHelper->GetSupportedRenderBuffer (buffer);
+          compType = buffer->GetComponentType();
+        }
+        break;
+      case CS_VATTRIB_COLOR:
+        if (!isFloat && !normalized)
+        {
+          // Set up shadow buffer
+          buffer = bufferShadowDataHelper->GetSupportedRenderBuffer (buffer);
+          compType = buffer->GetComponentType();
+        }
+        break;
+      case CS_VATTRIB_SECONDARY_COLOR:
+        if (ext->CS_GL_EXT_secondary_color)
+        {
+	  if (!isFloat && !normalized)
+	  {
+	    // Set up shadow buffer
+	    buffer = bufferShadowDataHelper->GetSupportedRenderBuffer (buffer);
+	    compType = buffer->GetComponentType();
+	  }
+        }
+        break;
+      default:
+        if (att >= CS_VATTRIB_TEXCOORD0 && att <= CS_VATTRIB_TEXCOORD7)
+        {
+	if (!isFloat && (normalized
+	    || (((1 << compTypeBase) & wants_short_int) == 0)))
+	  {
+	    // Set up shadow buffer
+	    buffer = bufferShadowDataHelper->GetSupportedRenderBuffer (buffer);
+	    compType = buffer->GetComponentType();
+	  }
+        }
+      }
+	
+      GLenum compGLType = compGLtypes[compType];
+      void *data = RenderLock (buffer, CS_GLBUF_RENDERLOCK_ARRAY);
 
       if (data == (void*)-1) continue;
 
       switch (att)
       {
       case CS_VATTRIB_POSITION:
-	// @@@ FIXME: How to deal with normalized buffers?
         statecache->Enable_GL_VERTEX_ARRAY ();
         statecache->SetVertexPointer (buffer->GetComponentCount (),
-          compType, (GLsizei)buffer->GetStride (), data);
+          compGLType, (GLsizei)buffer->GetStride (), data);
         break;
       case CS_VATTRIB_NORMAL:
-	// @@@ FIXME: How to deal with unnormalized buffers?
 	statecache->Enable_GL_NORMAL_ARRAY ();
-        statecache->SetNormalPointer (compType, (GLsizei)buffer->GetStride (), 
+        statecache->SetNormalPointer (compGLType, (GLsizei)buffer->GetStride (), 
           data);
         break;
       case CS_VATTRIB_COLOR:
-	// @@@ FIXME: How to deal with unnormalized buffers?
 	statecache->Enable_GL_COLOR_ARRAY ();
         statecache->SetColorPointer (buffer->GetComponentCount (),
-          compType, (GLsizei)buffer->GetStride (), data);
+          compGLType, (GLsizei)buffer->GetStride (), data);
         break;
       case CS_VATTRIB_SECONDARY_COLOR:
         if (ext->CS_GL_EXT_secondary_color)
         {
-	  // @@@ FIXME: How to deal with unnormalized buffers?
 	  statecache->Enable_GL_SECONDARY_COLOR_ARRAY_EXT ();
 	  statecache->SetSecondaryColorPointerExt (buffer->GetComponentCount (),
-	    compType, (GLsizei)buffer->GetStride (), data);
+	    compGLType, (GLsizei)buffer->GetStride (), data);
         }
         break;
       default:
@@ -2588,12 +2798,11 @@ void csGLGraphics3D::ApplyBufferChanges()
           unsigned int unit = att- CS_VATTRIB_TEXCOORD0;
           if (ext->CS_GL_ARB_multitexture)
           {
-            statecache->SetCurrentTU (unit);
+            statecache->SetCurrentTCUnit (unit);
           } 
-	  // @@@ FIXME: How to deal with normalized buffers?
 	  statecache->Enable_GL_TEXTURE_COORD_ARRAY ();
           statecache->SetTexCoordPointer (buffer->GetComponentCount (),
-            compType, (GLsizei)buffer->GetStride (), data);
+            compGLType, (GLsizei)buffer->GetStride (), data);
         }
         else if (CS_VATTRIB_IS_GENERIC(att))
         {
@@ -2607,7 +2816,7 @@ void csGLGraphics3D::ApplyBufferChanges()
 	      activeVertexAttribs |= (1 << index);
 	    }
 	    ext->glVertexAttribPointerARB(index, buffer->GetComponentCount (),
-              compType, normalized, (GLsizei)buffer->GetStride (), data);
+              compGLType, normalized, (GLsizei)buffer->GetStride (), data);
 	  }
         }
         else
@@ -2641,7 +2850,7 @@ void csGLGraphics3D::ApplyBufferChanges()
           unsigned int unit = att- CS_VATTRIB_TEXCOORD0;
           if (ext->CS_GL_ARB_multitexture)
           {
-            statecache->SetCurrentTU (unit);
+            statecache->SetCurrentTCUnit (unit);
           }
           statecache->Disable_GL_TEXTURE_COORD_ARRAY ();
         }
@@ -2681,86 +2890,6 @@ void csGLGraphics3D::ApplyBufferChanges()
     }
   }
   changeQueue.Empty();
-}
-
-template<typename T, typename T2>
-static void DoFixup (iRenderBuffer* src, T* dest, const T2 scales[], 
-                     size_t comps = (size_t)~0, const T* defaultComps = 0)
-{
-  const size_t elems = src->GetElementCount();
-  const size_t srcComps = src->GetComponentCount();
-  if (comps == (size_t)~0) comps = srcComps;
-  csRenderBufferLock<uint8, iRenderBuffer*> srcPtr (src, CS_BUF_LOCK_READ);
-  const size_t srcStride = src->GetElementDistance();
-  for (size_t e = 0; e < elems; e++)
-  {
-    T* s = (T*)(srcPtr + e * srcStride);
-    for (size_t c = 0; c < comps; c++)
-    {
-      *dest++ = (T)((c < srcComps ? *s++ : defaultComps[c]) * scales[c]);
-    }
-  }
-}
-
-csRef<iRenderBuffer> csGLGraphics3D::DoColorFixup (iRenderBuffer* buffer)
-{
-  if (!colorScrap.IsValid()
-    || (colorScrap->GetElementCount() < buffer->GetElementCount())
-    || (colorScrap->GetComponentType() != buffer->GetComponentType()))
-  {
-    colorScrap = csRenderBuffer::CreateRenderBuffer (buffer->GetElementCount(),
-      CS_BUF_STREAM, buffer->GetComponentType(), 4);
-  }
-
-  const float componentScale[] = {1.0f, 1.0f, 1.0f, alphaScale};
-  const char defComponentsB[] = {0, 0, 0, 0x7f};
-  const unsigned char defComponentsUB[] = {0, 0, 0, 0xff};
-  const short defComponentsS[] = {0, 0, 0, 0x7fff};
-  const unsigned short defComponentsUS[] = {0, 0, 0, 0xffff};
-  const int defComponentsI[] = {0, 0, 0, 0x7fffffff};
-  const unsigned int defComponentsUI[] = {0, 0, 0, 0xffffffff};
-  const float defComponentsF[] = {0.0f, 0.0f, 0.0f, 1.0f};
-  const double defComponentsD[] = {0.0, 0.0, 0.0, 1.0};
-
-  switch (colorScrap->GetComponentType())
-  {
-    case CS_BUFCOMP_BYTE:
-      DoFixup (buffer, csRenderBufferLock<char> (colorScrap).Lock(),
-        componentScale, 4, defComponentsB);
-      break;
-    case CS_BUFCOMP_UNSIGNED_BYTE:
-      DoFixup (buffer, csRenderBufferLock<unsigned char> (colorScrap).Lock(),
-        componentScale, 4, defComponentsUB);
-      break;
-    case CS_BUFCOMP_SHORT:
-      DoFixup (buffer, csRenderBufferLock<short> (colorScrap).Lock(),
-        componentScale, 4, defComponentsS);
-      break;
-    case CS_BUFCOMP_UNSIGNED_SHORT:
-      DoFixup (buffer, csRenderBufferLock<unsigned short> (colorScrap).Lock(),
-        componentScale, 4, defComponentsUS);
-      break;
-    case CS_BUFCOMP_INT:
-      DoFixup (buffer, csRenderBufferLock<int> (colorScrap).Lock(),
-        componentScale, 4, defComponentsI);
-      break;
-    case CS_BUFCOMP_UNSIGNED_INT:
-      DoFixup (buffer, csRenderBufferLock<unsigned int> (colorScrap).Lock(),
-        componentScale, 4, defComponentsUI);
-      break;
-    case CS_BUFCOMP_FLOAT:
-      DoFixup (buffer, csRenderBufferLock<float> (colorScrap).Lock(),
-        componentScale, 4, defComponentsF);
-      break;
-    case CS_BUFCOMP_DOUBLE:
-      DoFixup (buffer, csRenderBufferLock<double> (colorScrap).Lock(),
-        componentScale, 4, defComponentsD);
-      break;
-    default:
-      CS_ASSERT(false); // Should never happen.
-      break;
-  }
-  return colorScrap;
 }
 
 void csGLGraphics3D::Draw2DPolygon (csVector2* poly, int num_poly,
@@ -3303,9 +3432,10 @@ void csGLGraphics3D::DrawSimpleMesh (const csSimpleRenderMesh& mesh,
     }
     if (ext->CS_GL_ARB_multitexture)
     {
-      statecache->SetCurrentTU (0);
-      statecache->ActivateTU (csGLStateCache::activateImage
-        | csGLStateCache::activateTexCoord);
+      statecache->SetCurrentImageUnit (0);
+      statecache->ActivateImageUnit ();
+      statecache->SetCurrentTCUnit (0);
+      statecache->ActivateTCUnit (csGLStateCache::activateTexCoord);
     }
     if (mesh.texture)
     {
@@ -3507,8 +3637,8 @@ csOpenGLHalo::csOpenGLHalo (float iR, float iG, float iB,
   // Create handle
   glGenTextures (1, &halohandle);
   // Activate handle
-  csGLGraphics3D::statecache->SetCurrentTU (0);
-  csGLGraphics3D::statecache->ActivateTU (csGLStateCache::activateImage);
+  csGLGraphics3D::statecache->SetCurrentImageUnit (0);
+  csGLGraphics3D::statecache->ActivateImageUnit ();
   csGLGraphics3D::statecache->SetTexture (GL_TEXTURE_2D, halohandle);
 
   // Jaddajaddajadda
@@ -3593,11 +3723,12 @@ void csOpenGLHalo::Draw (float x, float y, float w, float h, float iIntensity,
   float hw = (float)G3D->GetWidth() * 0.5f;
   float hh = (float)G3D->GetHeight() * 0.5f;
 
-  int oldTU = G3D->statecache->GetCurrentTU ();
-  if (G3D->ext->CS_GL_ARB_multitexture)
-    G3D->statecache->SetCurrentTU (0);
-  G3D->statecache->ActivateTU (csGLStateCache::activateImage
-    | csGLStateCache::activateTexCoord);
+  int oldIU = G3D->statecache->GetCurrentImageUnit ();
+  int oldTCU = G3D->statecache->GetCurrentTCUnit ();
+  G3D->statecache->SetCurrentImageUnit (0);
+  G3D->statecache->ActivateImageUnit ();
+  G3D->statecache->SetCurrentTCUnit (0);
+  G3D->statecache->ActivateTCUnit (csGLStateCache::activateTexCoord);
 
   
   //csGLGraphics3D::SetGLZBufferFlags (CS_ZBUF_NONE);
@@ -3616,7 +3747,8 @@ void csOpenGLHalo::Draw (float x, float y, float w, float h, float iIntensity,
   G3D->SetGlOrtho (false);
   //glTranslatef (0, 0, 0);
 
-  G3D->SetMixMode (dstblend, csAlphaMode::alphaSmooth);
+  G3D->SetMixMode (dstblend, csAlphaMode::alphaSmooth,
+    CS::Graphics::AlphaTestOptions());
 
   glColor4f (R, G, B, iIntensity);
 
@@ -3640,10 +3772,10 @@ void csOpenGLHalo::Draw (float x, float y, float w, float h, float iIntensity,
   csGLGraphics3D::statecache->SetTexture (GL_TEXTURE_2D, 0);
   if (!texEnabled)
     csGLGraphics3D::statecache->Disable_GL_TEXTURE_2D ();
-  if (G3D->ext->CS_GL_ARB_multitexture)
-    G3D->statecache->SetCurrentTU (oldTU);
-  G3D->statecache->ActivateTU (csGLStateCache::activateImage
-    | csGLStateCache::activateTexCoord);
+  G3D->statecache->SetCurrentImageUnit (oldIU);
+  G3D->statecache->ActivateImageUnit ();
+  G3D->statecache->SetCurrentTCUnit (oldTCU);
+  G3D->statecache->ActivateTCUnit (csGLStateCache::activateTexCoord);
 }
 
 iHalo *csGLGraphics3D::CreateHalo (float iR, float iG, float iB,
