@@ -130739,6 +130739,71 @@ XS(_wrap_iView_GetMeshFilter) {
 }
 
 
+XS(_wrap_iView_GetCustomMatrixCamera) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iCustomMatrixCamera *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iView_GetCustomMatrixCamera(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_GetCustomMatrixCamera" "', argument " "1"" of type '" "iView *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    result = (iCustomMatrixCamera *)(arg1)->GetCustomMatrixCamera();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iCustomMatrixCamera, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iView_SetCustomMatrixCamera) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    iCustomMatrixCamera *arg2 = (iCustomMatrixCamera *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iView_SetCustomMatrixCamera(self,c);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_SetCustomMatrixCamera" "', argument " "1"" of type '" "iView *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCustomMatrixCamera, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iView_SetCustomMatrixCamera" "', argument " "2"" of type '" "iCustomMatrixCamera *""'"); 
+    }
+    arg2 = reinterpret_cast< iCustomMatrixCamera * >(argp2);
+    (arg1)->SetCustomMatrixCamera(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iView_scfGetVersion) {
   {
     int argvi = 0;
@@ -186840,6 +186905,136 @@ XS(_wrap_csSimpleRenderMesh_indices_get) {
 }
 
 
+XS(_wrap_csSimpleRenderMesh_indexStart_set) {
+  {
+    csSimpleRenderMesh *arg1 = (csSimpleRenderMesh *) 0 ;
+    uint arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csSimpleRenderMesh_indexStart_set(self,indexStart);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csSimpleRenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSimpleRenderMesh_indexStart_set" "', argument " "1"" of type '" "csSimpleRenderMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< csSimpleRenderMesh * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csSimpleRenderMesh_indexStart_set" "', argument " "2"" of type '" "uint""'");
+    } 
+    arg2 = static_cast< uint >(val2);
+    if (arg1) (arg1)->indexStart = arg2;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csSimpleRenderMesh_indexStart_get) {
+  {
+    csSimpleRenderMesh *arg1 = (csSimpleRenderMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    uint result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csSimpleRenderMesh_indexStart_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csSimpleRenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSimpleRenderMesh_indexStart_get" "', argument " "1"" of type '" "csSimpleRenderMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< csSimpleRenderMesh * >(argp1);
+    result = (uint) ((arg1)->indexStart);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csSimpleRenderMesh_indexEnd_set) {
+  {
+    csSimpleRenderMesh *arg1 = (csSimpleRenderMesh *) 0 ;
+    uint arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csSimpleRenderMesh_indexEnd_set(self,indexEnd);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csSimpleRenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSimpleRenderMesh_indexEnd_set" "', argument " "1"" of type '" "csSimpleRenderMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< csSimpleRenderMesh * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csSimpleRenderMesh_indexEnd_set" "', argument " "2"" of type '" "uint""'");
+    } 
+    arg2 = static_cast< uint >(val2);
+    if (arg1) (arg1)->indexEnd = arg2;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csSimpleRenderMesh_indexEnd_get) {
+  {
+    csSimpleRenderMesh *arg1 = (csSimpleRenderMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    uint result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csSimpleRenderMesh_indexEnd_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csSimpleRenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSimpleRenderMesh_indexEnd_get" "', argument " "1"" of type '" "csSimpleRenderMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< csSimpleRenderMesh * >(argp1);
+    result = (uint) ((arg1)->indexEnd);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csSimpleRenderMesh_vertexCount_set) {
   {
     csSimpleRenderMesh *arg1 = (csSimpleRenderMesh *) 0 ;
@@ -191771,6 +191966,220 @@ XS(_wrap_iGraphics3D_CopyFromRenderTargets) {
   }
   
   croak("No matching function for overloaded 'iGraphics3D_CopyFromRenderTargets'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iGraphics3D_DrawSimpleMeshes__SWIG_0) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    csSimpleRenderMesh *arg2 = (csSimpleRenderMesh *) 0 ;
+    size_t arg3 ;
+    uint arg4 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    size_t val3 ;
+    int ecode3 = 0 ;
+    unsigned long val4 ;
+    int ecode4 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iGraphics3D_DrawSimpleMeshes(self,meshes,numMeshes,flags);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_DrawSimpleMeshes" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csSimpleRenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics3D_DrawSimpleMeshes" "', argument " "2"" of type '" "csSimpleRenderMesh const *""'"); 
+    }
+    arg2 = reinterpret_cast< csSimpleRenderMesh * >(argp2);
+    ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGraphics3D_DrawSimpleMeshes" "', argument " "3"" of type '" "size_t""'");
+    } 
+    arg3 = static_cast< size_t >(val3);
+    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGraphics3D_DrawSimpleMeshes" "', argument " "4"" of type '" "uint""'");
+    } 
+    arg4 = static_cast< uint >(val4);
+    (arg1)->DrawSimpleMeshes((csSimpleRenderMesh const *)arg2,arg3,arg4);
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_DrawSimpleMeshes__SWIG_1) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    csSimpleRenderMesh *arg2 = (csSimpleRenderMesh *) 0 ;
+    size_t arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    size_t val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iGraphics3D_DrawSimpleMeshes(self,meshes,numMeshes);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_DrawSimpleMeshes" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csSimpleRenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics3D_DrawSimpleMeshes" "', argument " "2"" of type '" "csSimpleRenderMesh const *""'"); 
+    }
+    arg2 = reinterpret_cast< csSimpleRenderMesh * >(argp2);
+    ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGraphics3D_DrawSimpleMeshes" "', argument " "3"" of type '" "size_t""'");
+    } 
+    arg3 = static_cast< size_t >(val3);
+    (arg1)->DrawSimpleMeshes((csSimpleRenderMesh const *)arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_DrawSimpleMeshes) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics3D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csSimpleRenderMesh, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 4) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics3D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csSimpleRenderMesh, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_DrawSimpleMeshes__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics3D_DrawSimpleMeshes__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iGraphics3D_DrawSimpleMeshes'");
   XSRETURN(0);
 }
 
@@ -362555,6 +362964,71 @@ XS(_wrap_csView_SetPerspectiveCamera) {
 }
 
 
+XS(_wrap_csView_GetCustomMatrixCamera) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iCustomMatrixCamera *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csView_GetCustomMatrixCamera(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_GetCustomMatrixCamera" "', argument " "1"" of type '" "csView *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    result = (iCustomMatrixCamera *)(arg1)->GetCustomMatrixCamera();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iCustomMatrixCamera, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csView_SetCustomMatrixCamera) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    iCustomMatrixCamera *arg2 = (iCustomMatrixCamera *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csView_SetCustomMatrixCamera(self,c);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_SetCustomMatrixCamera" "', argument " "1"" of type '" "csView *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCustomMatrixCamera, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csView_SetCustomMatrixCamera" "', argument " "2"" of type '" "iCustomMatrixCamera *""'"); 
+    }
+    arg2 = reinterpret_cast< iCustomMatrixCamera * >(argp2);
+    (arg1)->SetCustomMatrixCamera(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csView_GetContext) {
   {
     csView *arg1 = (csView *) 0 ;
@@ -385988,6 +386462,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iView_Draw", _wrap_iView_Draw},
 {"cspacec::iView_SetAutoResize", _wrap_iView_SetAutoResize},
 {"cspacec::iView_GetMeshFilter", _wrap_iView_GetMeshFilter},
+{"cspacec::iView_GetCustomMatrixCamera", _wrap_iView_GetCustomMatrixCamera},
+{"cspacec::iView_SetCustomMatrixCamera", _wrap_iView_SetCustomMatrixCamera},
 {"cspacec::iView_scfGetVersion", _wrap_iView_scfGetVersion},
 {"cspacec::delete_iView", _wrap_delete_iView},
 {"cspacec::iBugPlugRenderObject_Render", _wrap_iBugPlugRenderObject_Render},
@@ -386879,6 +387355,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csSimpleRenderMesh_indexCount_get", _wrap_csSimpleRenderMesh_indexCount_get},
 {"cspacec::csSimpleRenderMesh_indices_set", _wrap_csSimpleRenderMesh_indices_set},
 {"cspacec::csSimpleRenderMesh_indices_get", _wrap_csSimpleRenderMesh_indices_get},
+{"cspacec::csSimpleRenderMesh_indexStart_set", _wrap_csSimpleRenderMesh_indexStart_set},
+{"cspacec::csSimpleRenderMesh_indexStart_get", _wrap_csSimpleRenderMesh_indexStart_get},
+{"cspacec::csSimpleRenderMesh_indexEnd_set", _wrap_csSimpleRenderMesh_indexEnd_set},
+{"cspacec::csSimpleRenderMesh_indexEnd_get", _wrap_csSimpleRenderMesh_indexEnd_get},
 {"cspacec::csSimpleRenderMesh_vertexCount_set", _wrap_csSimpleRenderMesh_vertexCount_set},
 {"cspacec::csSimpleRenderMesh_vertexCount_get", _wrap_csSimpleRenderMesh_vertexCount_get},
 {"cspacec::csSimpleRenderMesh_vertices_set", _wrap_csSimpleRenderMesh_vertices_set},
@@ -386967,6 +387447,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics3D_SetProjectionMatrix", _wrap_iGraphics3D_SetProjectionMatrix},
 {"cspacec::iGraphics3D_SetTextureComparisonModes", _wrap_iGraphics3D_SetTextureComparisonModes},
 {"cspacec::iGraphics3D_CopyFromRenderTargets", _wrap_iGraphics3D_CopyFromRenderTargets},
+{"cspacec::iGraphics3D_DrawSimpleMeshes", _wrap_iGraphics3D_DrawSimpleMeshes},
 {"cspacec::iGraphics3D_scfGetVersion", _wrap_iGraphics3D_scfGetVersion},
 {"cspacec::delete_iGraphics3D", _wrap_delete_iGraphics3D},
 {"cspacec::iNativeWindowManager_Alert", _wrap_iNativeWindowManager_Alert},
@@ -390182,6 +390663,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csView_SetCamera", _wrap_csView_SetCamera},
 {"cspacec::csView_GetPerspectiveCamera", _wrap_csView_GetPerspectiveCamera},
 {"cspacec::csView_SetPerspectiveCamera", _wrap_csView_SetPerspectiveCamera},
+{"cspacec::csView_GetCustomMatrixCamera", _wrap_csView_GetCustomMatrixCamera},
+{"cspacec::csView_SetCustomMatrixCamera", _wrap_csView_SetCustomMatrixCamera},
 {"cspacec::csView_GetContext", _wrap_csView_GetContext},
 {"cspacec::csView_SetContext", _wrap_csView_SetContext},
 {"cspacec::csView_SetRectangle", _wrap_csView_SetRectangle},
