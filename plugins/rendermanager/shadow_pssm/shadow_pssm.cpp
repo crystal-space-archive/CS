@@ -84,24 +84,26 @@ public:
     const LayerConfigType& layerConfig)
     : rmanager (rmanager), lightPersistent (lightPersistent),
       layerConfig (layerConfig),
-    recurseCount (0)
+    recurseCount (0), maxPortalRecurse (rmanager->maxPortalRecurse)
   {
-
   }
+
   StandardContextSetup (const StandardContextSetup& other)
     : rmanager (other.rmanager), 
       lightPersistent (other.lightPersistent),
       layerConfig (other.layerConfig),
-      recurseCount (other.recurseCount)
+      recurseCount (other.recurseCount),
+      maxPortalRecurse (other.maxPortalRecurse)
   {
   }
+
   template<typename T2>
   StandardContextSetup (const T2& other,
     typename LightSetupType::PersistentData& lightPersistent,
     const LayerConfigType& layerConfig)
     : rmanager (other.rmanager), 
       lightPersistent (lightPersistent), layerConfig (layerConfig),
-      recurseCount (other.recurseCount)
+      recurseCount (other.recurseCount), maxPortalRecurse(other.maxPortalRecurse)
   {
   }
   
@@ -111,8 +113,7 @@ public:
     CS::RenderManager::RenderView* rview = context.renderView;
     iSector* sector = rview->GetThisSector ();
 
-    // @@@ FIXME: Of course, don't hardcode.
-    if (recurseCount > 30) return;
+    if (recurseCount > maxPortalRecurse) return;
     
     typename ShadowType::ShadowParameters shadowViewSetup (
       WrapShadowParams<ShadowType>::Create (
@@ -177,6 +178,10 @@ public:
     SetupStandardTicket (context, shaderManager,
       lightSetup.GetPostLightingLayers());
   
+  
+    RMShadowedPSSM::AutoFramebufferTexType fxFB (
+      rmanager->framebufferTexPersistent);
+    
     switch (rmanager->refrRefrShadows)
     {
       case 0:
@@ -189,10 +194,17 @@ public:
 	   rmanager->renderLayerRefract);
 	  RMShadowedPSSM::AutoReflectRefractType_UU fxRR (
 	    rmanager->reflectRefractPersistent, ctxRefl, ctxRefr);
+	    
+	  // Set up a functor that combines the AutoFX functors
+	  typedef CS::Meta::CompositeFunctorType2<
+	    RMShadowedPSSM::AutoReflectRefractType_UU,
+	    RMShadowedPSSM::AutoFramebufferTexType> FXFunctor;
+	  FXFunctor fxf (fxRR, fxFB);
+	  
 	  typedef TraverseUsedSVSets<RenderTreeType,
-	    RMShadowedPSSM::AutoReflectRefractType_UU> SVTraverseType;
+	    FXFunctor> SVTraverseType;
 	  SVTraverseType svTraverser
-	    (fxRR, shaderManager->GetSVNameStringset ()->GetSize ());
+	    (fxf, shaderManager->GetSVNameStringset ()->GetSize ());
 	  // And do the iteration
 	  ForEachMeshNode (context, svTraverser);
 	}
@@ -207,10 +219,17 @@ public:
 	   rmanager->renderLayerRefract);
 	  RMShadowedPSSM::AutoReflectRefractType_SU fxRR (
 	    rmanager->reflectRefractPersistent, ctxRefl, ctxRefr);
+	    
+	  // Set up a functor that combines the AutoFX functors
+	  typedef CS::Meta::CompositeFunctorType2<
+	    RMShadowedPSSM::AutoReflectRefractType_SU,
+	    RMShadowedPSSM::AutoFramebufferTexType> FXFunctor;
+	  FXFunctor fxf (fxRR, fxFB);
+	  
 	  typedef TraverseUsedSVSets<RenderTreeType,
-	    RMShadowedPSSM::AutoReflectRefractType_SU> SVTraverseType;
+	    FXFunctor> SVTraverseType;
 	  SVTraverseType svTraverser
-	    (fxRR, shaderManager->GetSVNameStringset ()->GetSize ());
+	    (fxf, shaderManager->GetSVNameStringset ()->GetSize ());
 	  // And do the iteration
 	  ForEachMeshNode (context, svTraverser);
 	}
@@ -225,10 +244,17 @@ public:
 	   rmanager->renderLayerRefract);
 	  RMShadowedPSSM::AutoReflectRefractType_US fxRR (
 	    rmanager->reflectRefractPersistent, ctxRefl, ctxRefr);
+	    
+	  // Set up a functor that combines the AutoFX functors
+	  typedef CS::Meta::CompositeFunctorType2<
+	    RMShadowedPSSM::AutoReflectRefractType_US,
+	    RMShadowedPSSM::AutoFramebufferTexType> FXFunctor;
+	  FXFunctor fxf (fxRR, fxFB);
+	  
 	  typedef TraverseUsedSVSets<RenderTreeType,
-	    RMShadowedPSSM::AutoReflectRefractType_US> SVTraverseType;
+	    FXFunctor> SVTraverseType;
 	  SVTraverseType svTraverser
-	    (fxRR, shaderManager->GetSVNameStringset ()->GetSize ());
+	    (fxf, shaderManager->GetSVNameStringset ()->GetSize ());
 	  // And do the iteration
 	  ForEachMeshNode (context, svTraverser);
 	}
@@ -243,10 +269,17 @@ public:
 	   rmanager->renderLayerRefract);
 	  RMShadowedPSSM::AutoReflectRefractType_SS fxRR (
 	    rmanager->reflectRefractPersistent, ctxRefl, ctxRefr);
+	    
+	  // Set up a functor that combines the AutoFX functors
+	  typedef CS::Meta::CompositeFunctorType2<
+	    RMShadowedPSSM::AutoReflectRefractType_SS,
+	    RMShadowedPSSM::AutoFramebufferTexType> FXFunctor;
+	  FXFunctor fxf (fxRR, fxFB);
+	  
 	  typedef TraverseUsedSVSets<RenderTreeType,
-	    RMShadowedPSSM::AutoReflectRefractType_SS> SVTraverseType;
+	    FXFunctor> SVTraverseType;
 	  SVTraverseType svTraverser
-	    (fxRR, shaderManager->GetSVNameStringset ()->GetSize ());
+	    (fxf, shaderManager->GetSVNameStringset ()->GetSize ());
 	  // And do the iteration
 	  ForEachMeshNode (context, svTraverser);
 	}
@@ -268,6 +301,7 @@ public:
   typename LightSetupType::PersistentData& lightPersistent;
   const LayerConfigType& layerConfig;
   int recurseCount;
+  int maxPortalRecurse;
 };
 
 
@@ -287,11 +321,11 @@ bool RMShadowedPSSM::RenderView (iView* view)
   rview.AttachNew (new (treePersistent.renderViewPool) 
     CS::RenderManager::RenderView(view));
 #include "csutil/custom_new_enable.h"
-  iCamera* c = view->GetCamera ();
+  iPerspectiveCamera* c = view->GetPerspectiveCamera ();
   iGraphics3D* G3D = rview->GetGraphics3D ();
   int frameWidth = G3D->GetWidth ();
   int frameHeight = G3D->GetHeight ();
-  c->SetViewportSize (frameWidth, frameHeight);
+  c->GetCamera()->SetViewportSize (frameWidth, frameHeight);
   view->GetEngine ()->UpdateNewFrame ();  
   view->GetEngine ()->FireStartFrame (rview);
 
@@ -327,7 +361,7 @@ bool RMShadowedPSSM::RenderView (iView* view)
 
     contextSetup (*startContext, portalData);
   
-    targets.PrepareQueues (shaderManager);
+    targets.StartRendering (shaderManager);
     targets.EnqueueTargets (renderTree, shaderManager, renderLayer, contextsScannedForTargets);  
   }
 
@@ -340,8 +374,8 @@ bool RMShadowedPSSM::RenderView (iView* view)
     HandleTarget (renderTree, ts);
   }
 
-
-  targets.PostCleanupQueues ();
+  targets.FinishRendering ();
+  
   // Render all contexts, back to front
   {
     view->GetContext()->SetZMode (CS_ZBUF_MESH);
@@ -452,7 +486,7 @@ bool RMShadowedPSSM::Initialize(iObjectRegistry* objectReg)
   csRef<iLoader> loader (csQueryRegistry<iLoader> (objectReg));
   if (!layersValid)
   {
-    if (!loader->LoadShader ("/shader/lighting/lighting_default.xml"))
+    if (!loader->LoadShader ("/shader/lighting/lighting_default.xml").IsValid())
     {
       csReport (objectReg, CS_REPORTER_SEVERITY_WARNING,
 	"crystalspace.rendermanager.test1",
@@ -465,6 +499,7 @@ bool RMShadowedPSSM::Initialize(iObjectRegistry* objectReg)
     CS::RenderManager::AddDefaultBaseLayers (objectReg, renderLayer);
   }
   
+  maxPortalRecurse = cfg->GetInt("RenderManager.ShadowPSSM.MaxPortalRecurse", 30);
   
   csRef<iGraphics3D> g3d = csQueryRegistry<iGraphics3D> (objectReg);
   treePersistent.Initialize (shaderManager);
@@ -499,6 +534,8 @@ bool RMShadowedPSSM::Initialize(iObjectRegistry* objectReg)
   lightPersistent.Initialize (objectReg, treePersistent.debugPersist);
   lightPersistent_unshadowed.Initialize (objectReg, treePersistent.debugPersist);
   reflectRefractPersistent.Initialize (objectReg, treePersistent.debugPersist,
+    &postEffects);
+  framebufferTexPersistent.Initialize (objectReg,
     &postEffects);
     
   refrRefrShadows = 0;

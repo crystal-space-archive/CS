@@ -54,17 +54,15 @@ public:
 
   StandardContextSetup (RMUnshadowed* rmanager, const LayerConfigType& layerConfig)
     : rmanager (rmanager), layerConfig (layerConfig),
-    recurseCount (0)
+    recurseCount (0), maxPortalRecurse (rmanager->maxPortalRecurse)
   {
-
   }
 
   StandardContextSetup (const StandardContextSetup& other,
       const LayerConfigType& layerConfig)
     : rmanager (other.rmanager), layerConfig (layerConfig),
-      recurseCount (other.recurseCount)
+      recurseCount (other.recurseCount), maxPortalRecurse(other.maxPortalRecurse)
   {
-
   }
 
 
@@ -74,8 +72,7 @@ public:
     CS::RenderManager::RenderView* rview = context.renderView;
     iSector* sector = rview->GetThisSector ();
 
-    // @@@ FIXME: Of course, don't hardcode.
-    if (recurseCount > 30) return;
+    if (recurseCount > maxPortalRecurse) return;
     
     iShaderManager* shaderManager = rmanager->shaderManager;
 
@@ -144,10 +141,20 @@ public:
         rmanager->renderLayerRefract);
       RMUnshadowed::AutoReflectRefractType fxRR (
         rmanager->reflectRefractPersistent, ctxRefl, ctxRefr);
+        
+      RMUnshadowed::AutoFramebufferTexType fxFB (
+        rmanager->framebufferTexPersistent);
+      
+      // Set up a functor that combines the AutoFX functors
+      typedef CS::Meta::CompositeFunctorType2<
+        RMUnshadowed::AutoReflectRefractType,
+        RMUnshadowed::AutoFramebufferTexType> FXFunctor;
+      FXFunctor fxf (fxRR, fxFB);
+      
       typedef TraverseUsedSVSets<RenderTreeType,
-        RMUnshadowed::AutoReflectRefractType> SVTraverseType;
+        FXFunctor> SVTraverseType;
       SVTraverseType svTraverser
-        (fxRR, shaderManager->GetSVNameStringset ()->GetSize ());
+        (fxf, shaderManager->GetSVNameStringset ()->GetSize ());
       // And do the iteration
       ForEachMeshNode (context, svTraverser);
     }
@@ -164,6 +171,7 @@ private:
   RMUnshadowed* rmanager;
   const LayerConfigType& layerConfig;
   int recurseCount;
+  int maxPortalRecurse;
 };
 
 
@@ -201,6 +209,7 @@ bool RMUnshadowed::RenderView (iView* view)
   portalPersistent.UpdateNewFrame ();
   lightPersistent.UpdateNewFrame ();
   reflectRefractPersistent.UpdateNewFrame ();
+  framebufferTexPersistent.UpdateNewFrame ();
 
   iSector* startSector = rview->GetThisSector ();
 
@@ -222,7 +231,7 @@ bool RMUnshadowed::RenderView (iView* view)
 
     contextSetup (*startContext, portalData);
   
-    targets.PrepareQueues (shaderManager);
+    targets.StartRendering (shaderManager);
     targets.EnqueueTargets (renderTree, shaderManager, renderLayer, contextsScannedForTargets);
   }
 
@@ -235,8 +244,8 @@ bool RMUnshadowed::RenderView (iView* view)
     HandleTarget (renderTree, ts);
   }
 
+  targets.FinishRendering ();
 
-  targets.PostCleanupQueues ();
   // Render all contexts, back to front
   {
     view->GetContext()->SetZMode (CS_ZBUF_MESH);
@@ -360,6 +369,7 @@ bool RMUnshadowed::Initialize(iObjectRegistry* objectReg)
     CS::RenderManager::AddDefaultBaseLayers (objectReg, renderLayer);
   }
   
+  maxPortalRecurse = cfg->GetInt("RenderManager.Unshadowed.MaxPortalRecurse", 30);
   
   csRef<iGraphics3D> g3d = csQueryRegistry<iGraphics3D> (objectReg);
   treePersistent.Initialize (shaderManager);
@@ -392,6 +402,8 @@ bool RMUnshadowed::Initialize(iObjectRegistry* objectReg)
     treePersistent.debugPersist);
   lightPersistent.Initialize (objectReg, treePersistent.debugPersist);
   reflectRefractPersistent.Initialize (objectReg, treePersistent.debugPersist,
+    &postEffects);
+  framebufferTexPersistent.Initialize (objectReg,
     &postEffects);
   
   return true;

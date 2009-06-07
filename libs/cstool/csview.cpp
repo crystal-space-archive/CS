@@ -75,9 +75,20 @@ iPerspectiveCamera *csView::GetPerspectiveCamera ()
 void csView::SetPerspectiveCamera (iPerspectiveCamera* c)
 {
   CS_ASSERT_MSG("Null camera not allowed.", c != NULL); 
-  Camera = scfQueryInterface<iCamera>(c);
+  Camera = c->GetCamera();
 }
 
+iCustomMatrixCamera* csView::GetCustomMatrixCamera ()
+{
+  csRef<iCustomMatrixCamera> cmcam = scfQueryInterfaceSafe<iCustomMatrixCamera>(Camera);
+  return cmcam;
+}
+
+void csView::SetCustomMatrixCamera (iCustomMatrixCamera* c)
+{
+  CS_ASSERT_MSG("Null camera not allowed.", c != 0); 
+  Camera = c->GetCamera();
+}
 
 iGraphics3D* csView::GetContext ()
 {
@@ -136,10 +147,10 @@ void csView::UpdateView ()
   float scale_x = ((float)G3D->GetWidth ())  / ((float)OldWidth);
   float scale_y = ((float)G3D->GetHeight ()) / ((float)OldHeight);
 
-  Camera->SetPerspectiveCenter (Camera->GetShiftX() * scale_x,
-                                Camera->GetShiftY() * scale_y);
+  GetPerspectiveCamera()->SetPerspectiveCenter (GetPerspectiveCamera()->GetShiftX() * scale_x,
+                                GetPerspectiveCamera()->GetShiftY() * scale_y);
 
-  Camera->SetFOVAngle (Camera->GetFOVAngle(), G3D->GetWidth());
+  GetPerspectiveCamera()->SetFOVAngle (GetPerspectiveCamera()->GetFOVAngle(), G3D->GetWidth());
 
   OldWidth = G3D->GetWidth ();
   OldHeight = G3D->GetHeight ();

@@ -107,6 +107,10 @@ public:
   iTextureHandle* GetRenderTarget (csRenderTargetAttachment attachment = rtaColor0,
     int* subtexture = 0) const;
   void UnsetRenderTargets();
+  void CopyFromRenderTargets (size_t num, 
+    csRenderTargetAttachment* attachments,
+    iTextureHandle** textures,
+    int* subtextures = 0) {}
   
   bool BeginDraw (int DrawFlags);
   void FinishDraw ();
@@ -167,6 +171,8 @@ public:
   void SetWorldToCamera (const csReversibleTransform& w2c) { this->w2c = w2c; }
   const csReversibleTransform& GetWorldToCamera () { return w2c; }
   void DrawSimpleMesh (const csSimpleRenderMesh& /*mesh*/, uint /*flags*/ = 0) { }
+  void DrawSimpleMeshes (const csSimpleRenderMesh* /*meshes*/,
+    size_t /*numMeshes*/, uint /*flags*/ = 0) { }
 
   bool PerformExtension (char const* /*command*/, ...) { return false; }
   bool PerformExtensionV (char const* /*command*/, va_list /*args*/)
