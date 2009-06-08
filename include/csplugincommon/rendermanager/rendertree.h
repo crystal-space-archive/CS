@@ -69,7 +69,52 @@ namespace RenderManager
       float aspect;
     };
     csArray<DebugTexture> debugTextures;
+    DebugPersistent& debugPersist;
+    
+    RenderTreeBase (DebugPersistent& debugPersist)
+    : debugPersist (debugPersist) {}
   public:
+    /**\name Debugging helpers: toggling of debugging features
+     * @{ */
+    /**
+     * Register a debug flag, returns a numeric ID.
+     * \remark Flag names are hierarchical. The hierarchy levels are
+     *   separated by dots. If a flag is set or unset, all flags below in the
+     *   hierarchy are set or unset as well.
+     */
+    uint RegisterDebugFlag (const char* string)
+    { return debugPersist.RegisterDebugFlag (string); }
+    /**
+     * Query whether a debug flag was registered and return its ID or
+     * (uint)-1 if not registered.
+     */
+    uint QueryDebugFlag (const char* string)
+    { return debugPersist.QueryDebugFlag (string); }
+    
+    /// Check whether a debug flag is enabled
+    bool IsDebugFlagEnabled (uint flag) const
+    { return debugPersist.IsDebugFlagEnabled (flag); }
+    /**
+     * Enable or disable a debug flag.
+     * \remark Flag names are hierarchical. The hierarchy levels are
+     *   separated by dots. If a flag is set or unset, all flags below in the
+     *   hierarchy are set or unset as well.
+     */
+    void EnableDebugFlag (uint flag, bool state)
+    { debugPersist.EnableDebugFlag (flag, state); }
+    /**
+     * Enable or disable a debug flag.
+     * \remark Flag names are hierarchical. The hierarchy levels are
+     *   separated by dots. If a flag is set or unset, all flags below in the
+     *   hierarchy are set or unset as well.
+     */
+    void EnableDebugFlag (const char* flagStr, bool state)
+    {
+      uint flag = RegisterDebugFlag (flagStr);
+      EnableDebugFlag (flag, state); 
+    }
+    /** @} */
+ 
     //@{
     /**\name Debugging helpers: debugging textures
      */
@@ -186,7 +231,13 @@ namespace RenderManager
     typedef RenderTree<TreeTraitsType> RealTreeType;
 
     //---- Internal types
-    typedef csRedBlackTreeMap<typename TreeTraitsType::MeshNodeKeyType, MeshNode*> MeshNodeTreeType;
+    typedef csFixedSizeAllocator<
+      csRedBlackTreeMap<typename TreeTraitsType::MeshNodeKeyType,
+        MeshNode*>::allocationUnitSize> MeshNodeTreeBlockAlloc;
+    typedef CS::Memory::AllocatorRef<MeshNodeTreeBlockAlloc>
+      MeshNodeTreeBlockRefAlloc;
+    typedef csRedBlackTreeMap<typename TreeTraitsType::MeshNodeKeyType, MeshNode*,
+      MeshNodeTreeBlockRefAlloc> MeshNodeTreeType;
     typedef typename MeshNodeTreeType::Iterator MeshNodeTreeIteratorType;
     typedef csArray<ContextNode*> ContextNodeArrayType;
     typedef typename ContextNodeArrayType::Iterator ContextNodeArrayIteratorType;
@@ -226,7 +277,7 @@ namespace RenderManager
 
       csBlockAllocator<MeshNode> meshNodeAllocator;
       csBlockAllocator<ContextNode> contextNodeAllocator;
-      
+      MeshNodeTreeBlockAlloc meshNodeTreeAlloc;
 
       CS::ShaderVarStringID svObjectToWorldName;
       CS::ShaderVarStringID svObjectToWorldInvName;
@@ -269,6 +320,20 @@ namespace RenderManager
 
         /// "Local ID" in the context; used for array indexing
         size_t contextLocalId;
+        
+        /**\name Copying render target contents before rendering the mesh.
+         * Setting these fields has the render target contents copied to the
+         * given texture just before the mesh is rendered.
+         * @{ */
+        /// Number of attachment/texture pairs.
+        size_t preCopyNum;
+        /// Array of attachments to be copied.
+        csRenderTargetAttachment preCopyAttachments[rtaNumAttachments];
+        /// Array of textures to be copied to.
+        iTextureHandle* preCopyTextures[rtaNumAttachments];
+        /** @} */
+        
+        SingleMesh () : preCopyNum (0) {}
       };
 
       //-- Types
@@ -370,8 +435,10 @@ namespace RenderManager
       /// Total number of render meshes within the context
       size_t totalRenderMeshes;
       
-      ContextNode(TreeType& owner) 
-        : owner (owner), drawFlags (0), totalRenderMeshes (0) 
+      ContextNode(TreeType& owner, MeshNodeTreeBlockAlloc& meshNodeAlloc) 
+        : owner (owner), drawFlags (0), 
+          meshNodes (MeshNodeTreeBlockRefAlloc (meshNodeAlloc)),
+          totalRenderMeshes (0) 
       {}
       
       /**
@@ -472,7 +539,7 @@ namespace RenderManager
 
     //---- Methods
     RenderTree (PersistentData& dataStorage)
-      : persistentData (dataStorage)
+      : RenderTreeBase (dataStorage.debugPersist), persistentData (dataStorage)
     {
     }
 
@@ -491,7 +558,8 @@ namespace RenderManager
     ContextNode* CreateContext (RenderView* rw, ContextNode* insertAfter = 0)
     {
       // Create an initial context
-      ContextNode* newCtx = persistentData.contextNodeAllocator.Alloc (*this);
+      ContextNode* newCtx = persistentData.contextNodeAllocator.Alloc (*this,
+        persistentData.meshNodeTreeAlloc);
       newCtx->renderView = rw;
       newCtx->cameraTransform = rw->GetCamera ()->GetTransform ();
       newCtx->sector = rw->GetThisSector();
@@ -559,47 +627,6 @@ namespace RenderManager
       persistentData.meshNodeAllocator.Free (meshNode);
     }
 
-
-    /**\name Debugging helpers: toggling of debugging features
-     * @{ */
-    /**
-     * Register a debug flag, returns a numeric ID.
-     * \remark Flag names are hierarchical. The hierarchy levels are
-     *   separated by dots. If a flag is set or unset, all flags below in the
-     *   hierarchy are set or unset as well.
-     */
-    uint RegisterDebugFlag (const char* string)
-    { return persistentData.debugPersist.RegisterDebugFlag (string); }
-    /**
-     * Query whether a debug flag was registered and return its ID or
-     * (uint)-1 if not registered.
-     */
-    uint QueryDebugFlag (const char* string)
-    { return persistentData.debugPersist.QueryDebugFlag (string); }
-    
-    /// Check whether a debug flag is enabled
-    bool IsDebugFlagEnabled (uint flag) const
-    { return persistentData.debugPersist.IsDebugFlagEnabled (flag); }
-    /**
-     * Enable or disable a debug flag.
-     * \remark Flag names are hierarchical. The hierarchy levels are
-     *   separated by dots. If a flag is set or unset, all flags below in the
-     *   hierarchy are set or unset as well.
-     */
-    void EnableDebugFlag (uint flag, bool state)
-    { persistentData.debugPersist.EnableDebugFlag (flag, state); }
-    /**
-     * Enable or disable a debug flag.
-     * \remark Flag names are hierarchical. The hierarchy levels are
-     *   separated by dots. If a flag is set or unset, all flags below in the
-     *   hierarchy are set or unset as well.
-     */
-    void EnableDebugFlag (const char* flagStr, bool state)
-    {
-      uint flag = RegisterDebugFlag (flag);
-      EnableDebugFlag (flag, state); 
-    }
-    /** @} */
     
     /// Debugging helper: whether debug screen clearing is enabled
     bool IsDebugClearEnabled () const
