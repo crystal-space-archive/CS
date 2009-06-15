@@ -82,6 +82,7 @@
   INTERFACE_APPLY(iParticleBuiltinEmitterFactory)
   INTERFACE_APPLY(iParticleBuiltinEffectorForce)
   INTERFACE_APPLY(iParticleBuiltinEffectorLinColor)
+  INTERFACE_APPLY(iParticleBuiltinEffectorLinear)
   INTERFACE_APPLY(iParticleBuiltinEffectorFactory)
   INTERFACE_APPLY(iMeshObject)
   INTERFACE_APPLY(iMeshObjectFactory)
@@ -226,8 +227,6 @@
   INTERFACE_APPLY(iEventOutlet)
   INTERFACE_APPLY(iFactory)
   INTERFACE_APPLY(iFile)
-  INTERFACE_APPLY(iImage)
-  INTERFACE_APPLY(iImageIO)
   INTERFACE_APPLY(iJoystickDriver)
   INTERFACE_APPLY(iKeyboardDriver)
   INTERFACE_APPLY(iMouseDriver)
@@ -252,6 +251,8 @@
 #define CSTOOL_APPLY_FOR_EACH_INTERFACE
 
 %define CSGFX_APPLY_FOR_EACH_INTERFACE
+  INTERFACE_APPLY(iImage)
+  INTERFACE_APPLY(iImageIO)
   INTERFACE_APPLY(iShaderVarStringSet)
 %enddef
 

@@ -155,7 +155,6 @@ void csGenmeshMeshObject::SetAnimationControl (
 	iGenMeshAnimationControl* ac)
 {
   anim_ctrl = ac;
-  anim_ctrl2 = scfQueryInterfaceSafe<iGenMeshAnimationControl1_4> (anim_ctrl);
   if (ac)
   {
     anim_ctrl_verts = ac->AnimatesVertices ();
@@ -330,11 +329,8 @@ csRenderMesh** csGenmeshMeshObject::GetRenderMeshes (
   CS::RenderViewClipper::CalculateClipSettings (rview->GetRenderContext (),
       frustum_mask, clip_portal, clip_plane, clip_z_plane);
 
-  if (anim_ctrl2)
-    anim_ctrl2->Update (vc->GetCurrentTicks (), factory->GetVertexCount(), 
-      factory->GetShapeNumber());
-  else if (anim_ctrl)
-    anim_ctrl->Update (vc->GetCurrentTicks ());
+  anim_ctrl->Update (vc->GetCurrentTicks (), factory->GetVertexCount(), 
+    factory->GetShapeNumber());
     
   iRenderBuffer* positions = GetPositions();
 
@@ -468,7 +464,7 @@ bool csGenmeshMeshObject::HitBeamOutline (const csVector3& start,
 
 bool csGenmeshMeshObject::HitBeamObject (const csVector3& start,
   const csVector3& end, csVector3& isect, float *pr, int* polygon_idx,
-  iMaterialWrapper** material)
+  iMaterialWrapper** material, csArray<iMaterialWrapper*>* materials)
 {
   if (polygon_idx) *polygon_idx = -1;
   // This is the slow version. Use for an accurate hit on the object.

@@ -71,7 +71,7 @@ class WeaverShader : public scfImplementationExt3<WeaverShader,
 
 protected:
   void InternalRemove() { SelfDestruct(); }
-
+  
   bool GeneratePasses (iDocumentNode* passgenNode,
     const FileAliases& aliases, 
     Synthesizer::DocNodeArray& nonPassNodes,
@@ -87,6 +87,8 @@ protected:
   
   csRef<iDocument> DoSynthesis (iDocumentNode* source,
     iHierarchicalCache* cacheTo, int forcepriority);
+
+  csRef<iDocumentNode> GetNodeOrFromFile (iDocumentNode* node);
 public:
   CS_LEAKGUARD_DECLARE (WeaverShader);
 
@@ -134,11 +136,6 @@ public:
   virtual bool DeactivatePass (size_t ticket)
   {
     return realShader->DeactivatePass (ticket);
-  }
-
-  virtual const csShaderMetadata& GetMetadata (size_t ticket) const
-  {
-    return realShader->GetMetadata (ticket);
   }
 
   virtual const csShaderMetadata& GetMetadata () const
