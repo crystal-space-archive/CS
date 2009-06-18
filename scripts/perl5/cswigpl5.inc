@@ -25155,7 +25155,7 @@ XS(_wrap_delete_csPluginRequest) {
 }
 
 
-XS(_wrap_csInitializer_CreateEnvironment__SWIG_0) {
+XS(_wrap_csInitializer__CreateEnvironment2) {
   {
     int arg1 ;
     char **arg2 ;
@@ -25167,7 +25167,7 @@ XS(_wrap_csInitializer_CreateEnvironment__SWIG_0) {
     dXSARGS;
     
     if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: csInitializer_CreateEnvironment(argc,argv,scanDefaultPluginPaths);");
+      SWIG_croak("Usage: csInitializer__CreateEnvironment2(argc,argv,scanDefaultPluginPaths);");
     }
     {
       if (! SvROK (ST(0))) croak ("Argument must be an array reference");
@@ -25183,7 +25183,7 @@ XS(_wrap_csInitializer_CreateEnvironment__SWIG_0) {
     }
     ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csInitializer_CreateEnvironment" "', argument " "3"" of type '" "bool""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csInitializer__CreateEnvironment2" "', argument " "3"" of type '" "bool""'");
     } 
     arg3 = static_cast< bool >(val3);
     result = (iObjectRegistry *)csInitializer::CreateEnvironment(arg1,(char const *const (*))arg2,arg3);
@@ -25213,7 +25213,7 @@ XS(_wrap_csInitializer_CreateEnvironment__SWIG_0) {
 }
 
 
-XS(_wrap_csInitializer_CreateEnvironment__SWIG_1) {
+XS(_wrap_csInitializer__CreateEnvironment) {
   {
     int arg1 ;
     char **arg2 ;
@@ -25222,7 +25222,7 @@ XS(_wrap_csInitializer_CreateEnvironment__SWIG_1) {
     dXSARGS;
     
     if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: csInitializer_CreateEnvironment(argc,argv);");
+      SWIG_croak("Usage: csInitializer__CreateEnvironment(argc,argv);");
     }
     {
       if (! SvROK (ST(0))) croak ("Argument must be an array reference");
@@ -25258,91 +25258,6 @@ XS(_wrap_csInitializer_CreateEnvironment__SWIG_1) {
     }
     SWIG_croak_null();
   }
-}
-
-
-XS(_wrap_csInitializer_CreateEnvironment) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (items > 1) {
-        {
-          void *vptr = 0;
-          int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_p_char, 0);
-          _v = SWIG_CheckState(res);
-        }
-        if (!_v) goto check_1;
-        _ranki += _v*_pi;
-        _rankm += _pi;
-        _pi *= SWIG_MAXCASTRANK;
-      }
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_1:
-    
-    if (items == 2) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_CreateEnvironment__SWIG_1); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csInitializer_CreateEnvironment__SWIG_0); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'csInitializer_CreateEnvironment'");
-  XSRETURN(0);
 }
 
 
@@ -384990,7 +384905,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csPluginRequest_GetInterfaceID", _wrap_csPluginRequest_GetInterfaceID},
 {"cspacec::csPluginRequest_GetInterfaceVersion", _wrap_csPluginRequest_GetInterfaceVersion},
 {"cspacec::delete_csPluginRequest", _wrap_delete_csPluginRequest},
-{"cspacec::csInitializer_CreateEnvironment", _wrap_csInitializer_CreateEnvironment},
+{"cspacec::csInitializer__CreateEnvironment2", _wrap_csInitializer__CreateEnvironment2},
+{"cspacec::csInitializer__CreateEnvironment", _wrap_csInitializer__CreateEnvironment},
 {"cspacec::csInitializer_InitializeSCF", _wrap_csInitializer_InitializeSCF},
 {"cspacec::csInitializer_CreateObjectRegistry", _wrap_csInitializer_CreateObjectRegistry},
 {"cspacec::csInitializer_CreatePluginManager", _wrap_csInitializer_CreatePluginManager},
