@@ -41,6 +41,7 @@
 /awstut
 /basemapgen
 /ceguitest
+/collada2cs
 /colladatest
 /consoletest
 /crystalspace.jar
@@ -75,6 +76,7 @@
 /md22spr
 /md32spr
 /mdl2spr
+/optimisedata
 /out
 /partconv
 /partedit
@@ -86,6 +88,7 @@
 /pysimp
 /pycscegui.py
 /python.cex
+/shadertut
 /shagnetron
 /simdtest
 /simpcd
@@ -97,6 +100,7 @@
 /simpvs
 /sndtest
 /startme
+/threadtest
 /tri3dtest
 /unittest
 /viewmesh
