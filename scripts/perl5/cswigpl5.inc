@@ -345328,6 +345328,152 @@ XS(_wrap_iMeshFactoryWrapper_GetSVContext) {
 }
 
 
+XS(_wrap_iMeshFactoryWrapper_SetInstanceFactory) {
+  {
+    iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
+    iMeshFactoryWrapper *arg2 = (iMeshFactoryWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_SetInstanceFactory(self,meshfact);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshFactoryWrapper_SetInstanceFactory" "', argument " "1"" of type '" "iMeshFactoryWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshFactoryWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshFactoryWrapper_SetInstanceFactory" "', argument " "2"" of type '" "iMeshFactoryWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMeshFactoryWrapper * >(argp2);
+    (arg1)->SetInstanceFactory(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshFactoryWrapper_GetInstanceFactory) {
+  {
+    iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iMeshFactoryWrapper *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_GetInstanceFactory(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshFactoryWrapper_GetInstanceFactory" "', argument " "1"" of type '" "iMeshFactoryWrapper const *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshFactoryWrapper * >(argp1);
+    result = (iMeshFactoryWrapper *)((iMeshFactoryWrapper const *)arg1)->GetInstanceFactory();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMeshFactoryWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshFactoryWrapper_AddInstance) {
+  {
+    iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csMatrix3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_AddInstance(self,position,rotation);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshFactoryWrapper_AddInstance" "', argument " "1"" of type '" "iMeshFactoryWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshFactoryWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshFactoryWrapper_AddInstance" "', argument " "2"" of type '" "csVector3 &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshFactoryWrapper_AddInstance" "', argument " "2"" of type '" "csVector3 &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csMatrix3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iMeshFactoryWrapper_AddInstance" "', argument " "3"" of type '" "csMatrix3 &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshFactoryWrapper_AddInstance" "', argument " "3"" of type '" "csMatrix3 &""'"); 
+    }
+    arg3 = reinterpret_cast< csMatrix3 * >(argp3);
+    (arg1)->AddInstance(*arg2,*arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshFactoryWrapper_GetInstances) {
+  {
+    iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csShaderVariable *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_GetInstances(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshFactoryWrapper_GetInstances" "', argument " "1"" of type '" "iMeshFactoryWrapper const *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshFactoryWrapper * >(argp1);
+    result = (csShaderVariable *)((iMeshFactoryWrapper const *)arg1)->GetInstances();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csShaderVariable, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iMeshFactoryWrapper_scfGetVersion) {
   {
     int argvi = 0;
@@ -390088,6 +390234,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshFactoryWrapper_GetRenderPriority", _wrap_iMeshFactoryWrapper_GetRenderPriority},
 {"cspacec::iMeshFactoryWrapper_SetRenderPriorityRecursive", _wrap_iMeshFactoryWrapper_SetRenderPriorityRecursive},
 {"cspacec::iMeshFactoryWrapper_GetSVContext", _wrap_iMeshFactoryWrapper_GetSVContext},
+{"cspacec::iMeshFactoryWrapper_SetInstanceFactory", _wrap_iMeshFactoryWrapper_SetInstanceFactory},
+{"cspacec::iMeshFactoryWrapper_GetInstanceFactory", _wrap_iMeshFactoryWrapper_GetInstanceFactory},
+{"cspacec::iMeshFactoryWrapper_AddInstance", _wrap_iMeshFactoryWrapper_AddInstance},
+{"cspacec::iMeshFactoryWrapper_GetInstances", _wrap_iMeshFactoryWrapper_GetInstances},
 {"cspacec::iMeshFactoryWrapper_scfGetVersion", _wrap_iMeshFactoryWrapper_scfGetVersion},
 {"cspacec::delete_iMeshFactoryWrapper", _wrap_delete_iMeshFactoryWrapper},
 {"cspacec::iMeshList_GetCount", _wrap_iMeshList_GetCount},
