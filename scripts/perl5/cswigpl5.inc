@@ -344346,6 +344346,97 @@ XS(_wrap_iMeshWrapper_RemoveExtraRenderMesh) {
 }
 
 
+XS(_wrap_iMeshWrapper_AddInstance) {
+  {
+    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csMatrix3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    csShaderVariable *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iMeshWrapper_AddInstance(self,position,rotation);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_AddInstance" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_AddInstance" "', argument " "2"" of type '" "csVector3 &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_AddInstance" "', argument " "2"" of type '" "csVector3 &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csMatrix3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iMeshWrapper_AddInstance" "', argument " "3"" of type '" "csMatrix3 &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_AddInstance" "', argument " "3"" of type '" "csMatrix3 &""'"); 
+    }
+    arg3 = reinterpret_cast< csMatrix3 * >(argp3);
+    result = (csShaderVariable *)(arg1)->AddInstance(*arg2,*arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csShaderVariable, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshWrapper_RemoveInstance) {
+  {
+    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
+    csShaderVariable *arg2 = (csShaderVariable *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMeshWrapper_RemoveInstance(self,instance);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_RemoveInstance" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csShaderVariable, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_RemoveInstance" "', argument " "2"" of type '" "csShaderVariable *""'"); 
+    }
+    arg2 = reinterpret_cast< csShaderVariable * >(argp2);
+    (arg1)->RemoveInstance(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iMeshWrapper_scfGetVersion) {
   {
     int argvi = 0;
@@ -390208,6 +390299,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshWrapper_GetExtraRenderMeshPriority", _wrap_iMeshWrapper_GetExtraRenderMeshPriority},
 {"cspacec::iMeshWrapper_GetExtraRenderMeshZBufMode", _wrap_iMeshWrapper_GetExtraRenderMeshZBufMode},
 {"cspacec::iMeshWrapper_RemoveExtraRenderMesh", _wrap_iMeshWrapper_RemoveExtraRenderMesh},
+{"cspacec::iMeshWrapper_AddInstance", _wrap_iMeshWrapper_AddInstance},
+{"cspacec::iMeshWrapper_RemoveInstance", _wrap_iMeshWrapper_RemoveInstance},
 {"cspacec::iMeshWrapper_scfGetVersion", _wrap_iMeshWrapper_scfGetVersion},
 {"cspacec::delete_iMeshWrapper", _wrap_delete_iMeshWrapper},
 {"cspacec::iMeshFactoryWrapper_QueryObject", _wrap_iMeshFactoryWrapper_QueryObject},
