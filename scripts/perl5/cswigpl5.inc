@@ -59971,34 +59971,6 @@ XS(_wrap_iStringArray_GetSize) {
 }
 
 
-XS(_wrap_iStringArray_Length) {
-  {
-    iStringArray *arg1 = (iStringArray *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    size_t result;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iStringArray_Length(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStringArray, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStringArray_Length" "', argument " "1"" of type '" "iStringArray const *""'"); 
-    }
-    arg1 = reinterpret_cast< iStringArray * >(argp1);
-    result = ((iStringArray const *)arg1)->Length();
-    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iStringArray_Push) {
   {
     iStringArray *arg1 = (iStringArray *) 0 ;
@@ -60636,33 +60608,6 @@ XS(_wrap_iStringArray_Empty) {
     }
     arg1 = reinterpret_cast< iStringArray * >(argp1);
     (arg1)->Empty();
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iStringArray_DeleteAll) {
-  {
-    iStringArray *arg1 = (iStringArray *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iStringArray_DeleteAll(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStringArray, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStringArray_DeleteAll" "', argument " "1"" of type '" "iStringArray *""'"); 
-    }
-    arg1 = reinterpret_cast< iStringArray * >(argp1);
-    (arg1)->DeleteAll();
     
     
     XSRETURN(argvi);
@@ -387040,7 +386985,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iConfigManager_scfGetVersion", _wrap_iConfigManager_scfGetVersion},
 {"cspacec::delete_iConfigManager", _wrap_delete_iConfigManager},
 {"cspacec::iStringArray_GetSize", _wrap_iStringArray_GetSize},
-{"cspacec::iStringArray_Length", _wrap_iStringArray_Length},
 {"cspacec::iStringArray_Push", _wrap_iStringArray_Push},
 {"cspacec::iStringArray_Pop", _wrap_iStringArray_Pop},
 {"cspacec::iStringArray_Get", _wrap_iStringArray_Get},
@@ -387052,7 +386996,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iStringArray_DeleteIndex", _wrap_iStringArray_DeleteIndex},
 {"cspacec::iStringArray_Insert", _wrap_iStringArray_Insert},
 {"cspacec::iStringArray_Empty", _wrap_iStringArray_Empty},
-{"cspacec::iStringArray_DeleteAll", _wrap_iStringArray_DeleteAll},
 {"cspacec::iStringArray_IsEmpty", _wrap_iStringArray_IsEmpty},
 {"cspacec::iStringArray_scfGetVersion", _wrap_iStringArray_scfGetVersion},
 {"cspacec::delete_iStringArray", _wrap_delete_iStringArray},
