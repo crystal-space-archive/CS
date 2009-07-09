@@ -29,6 +29,7 @@
 #include "csutil/weakref.h"
 #include "csutil/leakguard.h"
 #include "csutil/hash.h"
+#include "csutil/threading/rwmutex.h"
 #include "iutil/selfdestruct.h"
 #include "csgfx/shadervarcontext.h"
 #include "imesh/object.h"
@@ -44,6 +45,7 @@
 #include "scenenode.h"
 #include "light.h"
 
+struct iMeshLoaderIterator;
 struct iMeshWrapper;
 struct iMovable;
 struct iRenderView;
@@ -66,7 +68,7 @@ private:
   csRefArrayObject<iMeshWrapper, CS::Container::ArrayAllocDefault,
     csArrayCapacityVariableGrow> list;
   csHash<iMeshWrapper*, csString> meshes_hash;
-  mutable CS::Threading::RecursiveMutex removeLock;
+  mutable CS::Threading::ReadWriteMutex meshLock;
 
   class NameChangeListener : public scfImplementation1<NameChangeListener,
   	iObjectNameChangeListener>
@@ -104,9 +106,10 @@ public:
   /// Override FreeMesh
   virtual void FreeMesh (iMeshWrapper*) { }
 
-  virtual int GetCount () const { return (int)list.GetSize () ; }
-  virtual iMeshWrapper *Get (int n) const { return list.Get (n); }
+  virtual int GetCount () const;
+  virtual iMeshWrapper *Get (int n) const;
   virtual int Add (iMeshWrapper *obj);
+  void AddBatch (csRef<iMeshLoaderIterator> itr);
   virtual bool Remove (iMeshWrapper *obj);
   virtual bool Remove (int n);
   virtual void RemoveAll ();
@@ -131,7 +134,7 @@ class csMeshWrapper :
                                iMeshWrapper,
                                scfFakeInterface<iShaderVariableContext>,
                                iVisibilityObject,
-    		               iSceneNode,
+    		                       iSceneNode,
                                iSelfDestruct>,
   public CS::Graphics::OverlayShaderVariableContextImpl
 {
@@ -231,6 +234,10 @@ private:
   iCamera* last_camera;
   uint last_frame_number;
 
+  // Shadervars for instancing.
+  csRef<csShaderVariable> fadeFactors;
+  csRef<csShaderVariable> transformVars;
+
 public:
   CS_LEAKGUARD_DECLARE (csMeshWrapper);
 
@@ -282,11 +289,8 @@ public:
   csMeshWrapper (csEngine* engine, iMeshObject* meshobj = 0);
 
   /// Set the mesh factory.
-  virtual void SetFactory (iMeshFactoryWrapper* factory)
-  {
-    csMeshWrapper::factory = factory;
-    SetParentContext (factory ? factory->GetSVContext() : 0);
-  }
+  virtual void SetFactory (iMeshFactoryWrapper* factory);
+
   /// Get the mesh factory.
   virtual iMeshFactoryWrapper* GetFactory () const
   {
@@ -467,6 +471,9 @@ public:
   void UnsetLODFade ();
 
   void SetDefaultEnvironmentTexture ();
+
+  virtual csShaderVariable* AddInstance(csVector3& position, csMatrix3& rotation);
+  virtual void RemoveInstance(csShaderVariable* instance);
 
   //---------- Bounding volume and beam functions -----------------//
 

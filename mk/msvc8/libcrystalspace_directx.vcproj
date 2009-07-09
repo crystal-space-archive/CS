@@ -7,11 +7,11 @@
 	SccProjectName=""
 	SccLocalPath="">
 	<Platforms>
-		<Platform Name="Win32"/>
-		<Platform Name="x64"/>
-	</Platforms>
+  		<Platform Name="Win32"/>
+    		<Platform Name="x64"/>
+  	</Platforms>
 	<Configurations>
-      		<Configuration
+            		<Configuration
 			Name="Release (with static libs)|Win32"
 			OutputDirectory="..\..\out\release8\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\release8\build\libcrystalspace_directx\"
@@ -38,7 +38,7 @@
 				Detect64BitPortabilityProblems="false"
 				TreatWChar_tAsBuiltInType="false"
 				ForceConformanceInForLoopScope="true"
-				DebugInformationFormat="4"
+				DebugInformationFormat="3"
 				CompileAs="0"/>
 			<Tool
 				Name="VCCustomBuildTool"/>
@@ -56,7 +56,7 @@
 				TargetMachine="1"/>
 			<Tool
 				Name="VCLibrarianTool"
-				OutputFile="..\..\out\release8\libs\Win32\libcrystalspace_directx.lib"
+				OutputFile="..\..\out\release8\libs\libcrystalspace_directx.lib"
 				SuppressStartupBanner="TRUE"/>
 			<Tool
 				Name="VCMIDLTool"
@@ -83,7 +83,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-    		<Configuration
+      		<Configuration
 			Name="Release (with DLLs)|Win32"
 			OutputDirectory="..\..\out\release8\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\release8\build\libcrystalspace_directx\"
@@ -111,7 +111,7 @@
 				Detect64BitPortabilityProblems="false"
 				TreatWChar_tAsBuiltInType="false"
 				ForceConformanceInForLoopScope="true"
-				DebugInformationFormat="4"
+				DebugInformationFormat="3"
 				CompileAs="0"/>
 			<Tool
 				Name="VCCustomBuildTool"/>
@@ -123,7 +123,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD"
                         OutputFile="..\..\crystalspace_directx-1.9-vc8.dll"
-				ImportLibrary="..\..\out\release8\libs\Win32\libcrystalspace_directx.lib"
+				ImportLibrary="..\..\out\release8\libs\libcrystalspace_directx.lib"
 				ProgramDatabaseFile="..\..\out\release8\build\libcrystalspace_directx\Win32\crystalspace_directx-1.9-vc8.pdb"
 				AdditionalOptions=" "
 				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
@@ -158,7 +158,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-          		<Configuration
+                		<Configuration
 			Name="Debug (with static libs)|Win32"
 			OutputDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
@@ -201,7 +201,7 @@
 				TargetMachine="1"/>
 			<Tool
 				Name="VCLibrarianTool"
-				OutputFile="..\..\out\debug8\libs\Win32\libcrystalspace_directx_d.lib"
+				OutputFile="..\..\out\debug8\libs\libcrystalspace_directx_d.lib"
 				SuppressStartupBanner="TRUE"/>
 			<Tool
 				Name="VCMIDLTool"
@@ -228,7 +228,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-    		<Configuration
+      		<Configuration
 			Name="Debug (with DLLs)|Win32"
 			OutputDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
@@ -266,7 +266,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
                         OutputFile="..\..\crystalspace_directx-1.9-vc8_d.dll"
-				ImportLibrary="..\..\out\debug8\libs\Win32\libcrystalspace_directx_d.lib"
+				ImportLibrary="..\..\out\debug8\libs\libcrystalspace_directx_d.lib"
 				ProgramDatabaseFile="..\..\out\debug8\build\libcrystalspace_directx\Win32\crystalspace_directx-1.9-vc8_d.pdb"
 				AdditionalOptions=" "
 				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
@@ -301,7 +301,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-          		<Configuration
+                		<Configuration
 			Name="MemoryTracker (with static libs)|Win32"
 			OutputDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
@@ -344,7 +344,7 @@
 				TargetMachine="1"/>
 			<Tool
 				Name="VCLibrarianTool"
-				OutputFile="..\..\out\debug8\libs\Win32\libcrystalspace_directx_d.lib"
+				OutputFile="..\..\out\debug8\libs\libcrystalspace_directx_d.lib"
 				SuppressStartupBanner="TRUE"/>
 			<Tool
 				Name="VCMIDLTool"
@@ -371,7 +371,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-    		<Configuration
+      		<Configuration
 			Name="MemoryTracker (with DLLs)|Win32"
 			OutputDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
@@ -409,7 +409,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
                         OutputFile="..\..\crystalspace_directx-1.9-vc8_d.dll"
-				ImportLibrary="..\..\out\debug8\libs\Win32\libcrystalspace_directx_d.lib"
+				ImportLibrary="..\..\out\debug8\libs\libcrystalspace_directx_d.lib"
 				ProgramDatabaseFile="..\..\out\debug8\build\libcrystalspace_directx\Win32\crystalspace_directx-1.9-vc8_d.pdb"
 				AdditionalOptions=" "
 				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
@@ -444,7 +444,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-          		<Configuration
+                		<Configuration
 			Name="RefTracker (with static libs)|Win32"
 			OutputDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
@@ -487,7 +487,7 @@
 				TargetMachine="1"/>
 			<Tool
 				Name="VCLibrarianTool"
-				OutputFile="..\..\out\debug8\libs\Win32\libcrystalspace_directx_d.lib"
+				OutputFile="..\..\out\debug8\libs\libcrystalspace_directx_d.lib"
 				SuppressStartupBanner="TRUE"/>
 			<Tool
 				Name="VCMIDLTool"
@@ -514,7 +514,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-    		<Configuration
+      		<Configuration
 			Name="RefTracker (with DLLs)|Win32"
 			OutputDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
@@ -552,7 +552,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
                         OutputFile="..\..\crystalspace_directx-1.9-vc8_d.dll"
-				ImportLibrary="..\..\out\debug8\libs\Win32\libcrystalspace_directx_d.lib"
+				ImportLibrary="..\..\out\debug8\libs\libcrystalspace_directx_d.lib"
 				ProgramDatabaseFile="..\..\out\debug8\build\libcrystalspace_directx\Win32\crystalspace_directx-1.9-vc8_d.pdb"
 				AdditionalOptions=" "
 				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
@@ -587,7 +587,150 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-            		<Configuration
+                		<Configuration
+			Name="ThreadChecker (with static libs)|Win32"
+			OutputDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
+			IntermediateDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
+			ConfigurationType="4"
+			UseOfMFC="0"
+			ATLMinimizesCRunTimeLibraryUsage="FALSE">
+			<Tool
+				Name="VCCLCompilerTool"
+				Optimization="0"
+				MinimalRebuild="TRUE"
+				RuntimeTypeInfo="TRUE"
+				RuntimeLibrary="3"
+
+				ProgramDataBaseFileName="..\..\out\debug8\build\libcrystalspace_directx\Win32\crystalspace_directx.pdb"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;CS_CSPLUGINCOMMON_DX_LIB;WIN32"
+				OptimizeForProcessor="1"
+				AdditionalOptions=" "
+				AdditionalIncludeDirectories=".;..\..;..\..\include;..\..\win32libs\include;..\..\include\csutil\win32"
+				PrecompiledHeaderFile="..\..\out\debug8\build\libcrystalspace_directx\libcrystalspace_directx.pch"
+				AssemblerListingLocation="..\..\out\debug8\build\libcrystalspace_directx\"
+				ObjectFile="..\..\out\debug8\build\libcrystalspace_directx\"
+				WarningLevel="3"
+				SuppressStartupBanner="TRUE"
+				Detect64BitPortabilityProblems="false"
+				TreatWChar_tAsBuiltInType="false"
+				ForceConformanceInForLoopScope="true"
+				DebugInformationFormat="4"
+				CompileAs="0"/>
+			<Tool
+				Name="VCCustomBuildTool"/>
+			<Tool
+				Name="VCLinkerTool"
+				LinkIncremental="2"
+				GenerateDebugInformation="TRUE"
+				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
+				AdditionalOptions=" "
+				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
+				SuppressStartupBanner="TRUE"
+				AdditionalLibraryDirectories="..\..\win32libs\lib;..\..\libs\csutil\win32\libs"
+				TargetMachine="1"/>
+			<Tool
+				Name="VCLibrarianTool"
+				OutputFile="..\..\out\debug8\libs\libcrystalspace_directx_d.lib"
+				SuppressStartupBanner="TRUE"/>
+			<Tool
+				Name="VCMIDLTool"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;CS_CSPLUGINCOMMON_DX_LIB"
+				MkTypLibCompatible="TRUE"
+				SuppressStartupBanner="TRUE"
+				TargetEnvironment="1"
+				TypeLibraryName="..\..\out\debug8\build\libcrystalspace_directx\libcrystalspace_directx.tlb"/>
+			<Tool
+				Name="VCPostBuildEventTool"
+				CommandLine="md ..\..\out\debug8\bin 2&gt; nul&#x0D;&#x0A;copy /y &quot;$(TargetPath)&quot; ..\..\out\debug8\bin\&#x0D;&#x0A;"
+				/>
+			<Tool
+				Name="VCPreBuildEventTool"/>
+			<Tool
+				Name="VCPreLinkEventTool"/>
+			<Tool
+				Name="VCResourceCompilerTool"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;CS_CSPLUGINCOMMON_DX_LIB;PROJECTGEN_VERSION=8"
+				AdditionalIncludeDirectories=".;..\..\libs\csplugincommon\directx;..\..;..\..\include;..\..\win32libs\include;..\..\include\csutil\win32"
+				Culture="1033"/>
+			<Tool
+				Name="VCWebServiceProxyGeneratorTool"/>
+			<Tool
+				Name="VCWebDeploymentTool"/>
+		</Configuration>
+      		<Configuration
+			Name="ThreadChecker (with DLLs)|Win32"
+			OutputDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
+			IntermediateDirectory="..\..\out\debug8\build\libcrystalspace_directx\"
+			ConfigurationType="2"
+			UseOfMFC="0"
+			ATLMinimizesCRunTimeLibraryUsage="FALSE">
+			<Tool
+				Name="VCCLCompilerTool"
+				Optimization="0"
+				MinimalRebuild="TRUE"
+				RuntimeTypeInfo="TRUE"
+				RuntimeLibrary="3"
+
+
+				ProgramDatabaseFileName="..\..\out\debug8\build\libcrystalspace_directx\Win32\crystalspace_directx-1.9-vc8_d.pdb"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;CS_CSPLUGINCOMMON_DX_LIB;WIN32;CS_BUILD_SHARED_LIBS"
+				OptimizeForProcessor="1"
+				AdditionalOptions=" "
+				AdditionalIncludeDirectories=".;..\..;..\..\include;..\..\win32libs\include;..\..\include\csutil\win32"
+				PrecompiledHeaderFile="..\..\out\debug8\build\libcrystalspace_directx\libcrystalspace_directx.pch"
+				AssemblerListingLocation="..\..\out\debug8\build\libcrystalspace_directx\"
+				ObjectFile="..\..\out\debug8\build\libcrystalspace_directx\"
+				WarningLevel="3"
+				SuppressStartupBanner="TRUE"
+				Detect64BitPortabilityProblems="false"
+				TreatWChar_tAsBuiltInType="false"
+				ForceConformanceInForLoopScope="true"
+				DebugInformationFormat="4"
+				CompileAs="0"/>
+			<Tool
+				Name="VCCustomBuildTool"/>
+			<Tool
+				Name="VCLinkerTool"
+				LinkIncremental="2"
+				GenerateDebugInformation="TRUE"
+				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
+                        OutputFile="..\..\crystalspace_directx-1.9-vc8_d.dll"
+				ImportLibrary="..\..\out\debug8\libs\libcrystalspace_directx_d.lib"
+				ProgramDatabaseFile="..\..\out\debug8\build\libcrystalspace_directx\Win32\crystalspace_directx-1.9-vc8_d.pdb"
+				AdditionalOptions=" "
+				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
+				SuppressStartupBanner="TRUE"
+				AdditionalLibraryDirectories="..\..\win32libs\lib;..\..\libs\csutil\win32\libs"
+				TargetMachine="1"/>
+			<Tool
+				Name="VCLibrarianTool"
+				SuppressStartupBanner="TRUE"/>
+			<Tool
+				Name="VCMIDLTool"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;CS_CSPLUGINCOMMON_DX_LIB"
+				MkTypLibCompatible="TRUE"
+				SuppressStartupBanner="TRUE"
+				TargetEnvironment="1"
+				TypeLibraryName="..\..\out\debug8\build\libcrystalspace_directx\libcrystalspace_directx.tlb"/>
+			<Tool
+				Name="VCPostBuildEventTool"
+				CommandLine="md ..\..\out\debug8\bin 2&gt; nul&#x0D;&#x0A;copy /y &quot;$(TargetPath)&quot; ..\..\out\debug8\bin\&#x0D;&#x0A;"
+				/>
+			<Tool
+				Name="VCPreBuildEventTool"/>
+			<Tool
+				Name="VCPreLinkEventTool"/>
+			<Tool
+				Name="VCResourceCompilerTool"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;CS_CSPLUGINCOMMON_DX_LIB;PROJECTGEN_VERSION=8"
+				AdditionalIncludeDirectories=".;..\..\libs\csplugincommon\directx;..\..;..\..\include;..\..\win32libs\include;..\..\include\csutil\win32"
+				Culture="1033"/>
+			<Tool
+				Name="VCWebServiceProxyGeneratorTool"/>
+			<Tool
+				Name="VCWebDeploymentTool"/>
+		</Configuration>
+                        		<Configuration
 			Name="Release (with static libs)|x64"
 			OutputDirectory="..\..\out\release8-x64\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\release8-x64\build\libcrystalspace_directx\"
@@ -632,7 +775,7 @@
 				TargetMachine="17"/>
 			<Tool
 				Name="VCLibrarianTool"
-				OutputFile="..\..\out\release8-x64\libs\x64\libcrystalspace_directx.lib"
+				OutputFile="..\..\out\release8-x64\libs\libcrystalspace_directx.lib"
 				SuppressStartupBanner="TRUE"/>
 			<Tool
 				Name="VCMIDLTool"
@@ -659,7 +802,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-    		<Configuration
+      		<Configuration
 			Name="Release (with DLLs)|x64"
 			OutputDirectory="..\..\out\release8-x64\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\release8-x64\build\libcrystalspace_directx\"
@@ -699,7 +842,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD"
                         OutputFile="..\..\crystalspace_directx-1.9-vc8-x64.dll"
-				ImportLibrary="..\..\out\release8-x64\libs\x64\libcrystalspace_directx.lib"
+				ImportLibrary="..\..\out\release8-x64\libs\libcrystalspace_directx.lib"
 				ProgramDatabaseFile="..\..\out\release8-x64\build\libcrystalspace_directx\x64\crystalspace_directx-1.9-vc8-x64.pdb"
 				AdditionalOptions=" "
 				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
@@ -734,7 +877,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-          		<Configuration
+                		<Configuration
 			Name="Debug (with static libs)|x64"
 			OutputDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
@@ -777,7 +920,7 @@
 				TargetMachine="17"/>
 			<Tool
 				Name="VCLibrarianTool"
-				OutputFile="..\..\out\debug8-x64\libs\x64\libcrystalspace_directx_d.lib"
+				OutputFile="..\..\out\debug8-x64\libs\libcrystalspace_directx_d.lib"
 				SuppressStartupBanner="TRUE"/>
 			<Tool
 				Name="VCMIDLTool"
@@ -804,7 +947,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-    		<Configuration
+      		<Configuration
 			Name="Debug (with DLLs)|x64"
 			OutputDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
@@ -842,7 +985,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
                         OutputFile="..\..\crystalspace_directx-1.9-vc8-x64_d.dll"
-				ImportLibrary="..\..\out\debug8-x64\libs\x64\libcrystalspace_directx_d.lib"
+				ImportLibrary="..\..\out\debug8-x64\libs\libcrystalspace_directx_d.lib"
 				ProgramDatabaseFile="..\..\out\debug8-x64\build\libcrystalspace_directx\x64\crystalspace_directx-1.9-vc8-x64_d.pdb"
 				AdditionalOptions=" "
 				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
@@ -877,7 +1020,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-          		<Configuration
+                		<Configuration
 			Name="MemoryTracker (with static libs)|x64"
 			OutputDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
@@ -920,7 +1063,7 @@
 				TargetMachine="17"/>
 			<Tool
 				Name="VCLibrarianTool"
-				OutputFile="..\..\out\debug8-x64\libs\x64\libcrystalspace_directx_d.lib"
+				OutputFile="..\..\out\debug8-x64\libs\libcrystalspace_directx_d.lib"
 				SuppressStartupBanner="TRUE"/>
 			<Tool
 				Name="VCMIDLTool"
@@ -947,7 +1090,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-    		<Configuration
+      		<Configuration
 			Name="MemoryTracker (with DLLs)|x64"
 			OutputDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
@@ -985,7 +1128,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
                         OutputFile="..\..\crystalspace_directx-1.9-vc8-x64_d.dll"
-				ImportLibrary="..\..\out\debug8-x64\libs\x64\libcrystalspace_directx_d.lib"
+				ImportLibrary="..\..\out\debug8-x64\libs\libcrystalspace_directx_d.lib"
 				ProgramDatabaseFile="..\..\out\debug8-x64\build\libcrystalspace_directx\x64\crystalspace_directx-1.9-vc8-x64_d.pdb"
 				AdditionalOptions=" "
 				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
@@ -1020,7 +1163,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-          		<Configuration
+                		<Configuration
 			Name="RefTracker (with static libs)|x64"
 			OutputDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
@@ -1063,7 +1206,7 @@
 				TargetMachine="17"/>
 			<Tool
 				Name="VCLibrarianTool"
-				OutputFile="..\..\out\debug8-x64\libs\x64\libcrystalspace_directx_d.lib"
+				OutputFile="..\..\out\debug8-x64\libs\libcrystalspace_directx_d.lib"
 				SuppressStartupBanner="TRUE"/>
 			<Tool
 				Name="VCMIDLTool"
@@ -1090,7 +1233,7 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-    		<Configuration
+      		<Configuration
 			Name="RefTracker (with DLLs)|x64"
 			OutputDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
 			IntermediateDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
@@ -1128,7 +1271,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
                         OutputFile="..\..\crystalspace_directx-1.9-vc8-x64_d.dll"
-				ImportLibrary="..\..\out\debug8-x64\libs\x64\libcrystalspace_directx_d.lib"
+				ImportLibrary="..\..\out\debug8-x64\libs\libcrystalspace_directx_d.lib"
 				ProgramDatabaseFile="..\..\out\debug8-x64\build\libcrystalspace_directx\x64\crystalspace_directx-1.9-vc8-x64_d.pdb"
 				AdditionalOptions=" "
 				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
@@ -1163,7 +1306,150 @@
 			<Tool
 				Name="VCWebDeploymentTool"/>
 		</Configuration>
-      	</Configurations>
+                		<Configuration
+			Name="ThreadChecker (with static libs)|x64"
+			OutputDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
+			IntermediateDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
+			ConfigurationType="4"
+			UseOfMFC="0"
+			ATLMinimizesCRunTimeLibraryUsage="FALSE">
+			<Tool
+				Name="VCCLCompilerTool"
+				Optimization="0"
+				MinimalRebuild="TRUE"
+				RuntimeTypeInfo="TRUE"
+				RuntimeLibrary="3"
+
+				ProgramDataBaseFileName="..\..\out\debug8-x64\build\libcrystalspace_directx\x64\crystalspace_directx.pdb"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;CS_CSPLUGINCOMMON_DX_LIB;WIN32"
+				OptimizeForProcessor="1"
+				AdditionalOptions=" "
+				AdditionalIncludeDirectories=".;..\..;..\..\include;..\..\win32libs\include;..\..\include\csutil\win32"
+				PrecompiledHeaderFile="..\..\out\debug8-x64\build\libcrystalspace_directx\libcrystalspace_directx.pch"
+				AssemblerListingLocation="..\..\out\debug8-x64\build\libcrystalspace_directx\"
+				ObjectFile="..\..\out\debug8-x64\build\libcrystalspace_directx\"
+				WarningLevel="3"
+				SuppressStartupBanner="TRUE"
+				Detect64BitPortabilityProblems="false"
+				TreatWChar_tAsBuiltInType="false"
+				ForceConformanceInForLoopScope="true"
+				DebugInformationFormat="3"
+				CompileAs="0"/>
+			<Tool
+				Name="VCCustomBuildTool"/>
+			<Tool
+				Name="VCLinkerTool"
+				LinkIncremental="2"
+				GenerateDebugInformation="TRUE"
+				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
+				AdditionalOptions=" "
+				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
+				SuppressStartupBanner="TRUE"
+				AdditionalLibraryDirectories="..\..\win32libs\lib;..\..\libs\csutil\win32\libs"
+				TargetMachine="17"/>
+			<Tool
+				Name="VCLibrarianTool"
+				OutputFile="..\..\out\debug8-x64\libs\libcrystalspace_directx_d.lib"
+				SuppressStartupBanner="TRUE"/>
+			<Tool
+				Name="VCMIDLTool"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;CS_CSPLUGINCOMMON_DX_LIB"
+				MkTypLibCompatible="TRUE"
+				SuppressStartupBanner="TRUE"
+				TargetEnvironment="1"
+				TypeLibraryName="..\..\out\debug8-x64\build\libcrystalspace_directx\libcrystalspace_directx.tlb"/>
+			<Tool
+				Name="VCPostBuildEventTool"
+				CommandLine="md ..\..\out\debug8-x64\bin 2&gt; nul&#x0D;&#x0A;copy /y &quot;$(TargetPath)&quot; ..\..\out\debug8-x64\bin\&#x0D;&#x0A;"
+				/>
+			<Tool
+				Name="VCPreBuildEventTool"/>
+			<Tool
+				Name="VCPreLinkEventTool"/>
+			<Tool
+				Name="VCResourceCompilerTool"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;CS_CSPLUGINCOMMON_DX_LIB;PROJECTGEN_VERSION=8"
+				AdditionalIncludeDirectories=".;..\..\libs\csplugincommon\directx;..\..;..\..\include;..\..\win32libs\include;..\..\include\csutil\win32"
+				Culture="1033"/>
+			<Tool
+				Name="VCWebServiceProxyGeneratorTool"/>
+			<Tool
+				Name="VCWebDeploymentTool"/>
+		</Configuration>
+      		<Configuration
+			Name="ThreadChecker (with DLLs)|x64"
+			OutputDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
+			IntermediateDirectory="..\..\out\debug8-x64\build\libcrystalspace_directx\"
+			ConfigurationType="2"
+			UseOfMFC="0"
+			ATLMinimizesCRunTimeLibraryUsage="FALSE">
+			<Tool
+				Name="VCCLCompilerTool"
+				Optimization="0"
+				MinimalRebuild="TRUE"
+				RuntimeTypeInfo="TRUE"
+				RuntimeLibrary="3"
+
+
+				ProgramDatabaseFileName="..\..\out\debug8-x64\build\libcrystalspace_directx\x64\crystalspace_directx-1.9-vc8-x64_d.pdb"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;CS_CSPLUGINCOMMON_DX_LIB;WIN32;CS_BUILD_SHARED_LIBS"
+				OptimizeForProcessor="1"
+				AdditionalOptions=" "
+				AdditionalIncludeDirectories=".;..\..;..\..\include;..\..\win32libs\include;..\..\include\csutil\win32"
+				PrecompiledHeaderFile="..\..\out\debug8-x64\build\libcrystalspace_directx\libcrystalspace_directx.pch"
+				AssemblerListingLocation="..\..\out\debug8-x64\build\libcrystalspace_directx\"
+				ObjectFile="..\..\out\debug8-x64\build\libcrystalspace_directx\"
+				WarningLevel="3"
+				SuppressStartupBanner="TRUE"
+				Detect64BitPortabilityProblems="false"
+				TreatWChar_tAsBuiltInType="false"
+				ForceConformanceInForLoopScope="true"
+				DebugInformationFormat="3"
+				CompileAs="0"/>
+			<Tool
+				Name="VCCustomBuildTool"/>
+			<Tool
+				Name="VCLinkerTool"
+				LinkIncremental="2"
+				GenerateDebugInformation="TRUE"
+				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
+                        OutputFile="..\..\crystalspace_directx-1.9-vc8-x64_d.dll"
+				ImportLibrary="..\..\out\debug8-x64\libs\libcrystalspace_directx_d.lib"
+				ProgramDatabaseFile="..\..\out\debug8-x64\build\libcrystalspace_directx\x64\crystalspace_directx-1.9-vc8-x64_d.pdb"
+				AdditionalOptions=" "
+				AdditionalDependencies="dsound.lib ddraw.lib dinput.lib"
+				SuppressStartupBanner="TRUE"
+				AdditionalLibraryDirectories="..\..\win32libs\lib;..\..\libs\csutil\win32\libs"
+				TargetMachine="17"/>
+			<Tool
+				Name="VCLibrarianTool"
+				SuppressStartupBanner="TRUE"/>
+			<Tool
+				Name="VCMIDLTool"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;CS_CSPLUGINCOMMON_DX_LIB"
+				MkTypLibCompatible="TRUE"
+				SuppressStartupBanner="TRUE"
+				TargetEnvironment="1"
+				TypeLibraryName="..\..\out\debug8-x64\build\libcrystalspace_directx\libcrystalspace_directx.tlb"/>
+			<Tool
+				Name="VCPostBuildEventTool"
+				CommandLine="md ..\..\out\debug8-x64\bin 2&gt; nul&#x0D;&#x0A;copy /y &quot;$(TargetPath)&quot; ..\..\out\debug8-x64\bin\&#x0D;&#x0A;"
+				/>
+			<Tool
+				Name="VCPreBuildEventTool"/>
+			<Tool
+				Name="VCPreLinkEventTool"/>
+			<Tool
+				Name="VCResourceCompilerTool"
+				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;CS_CSPLUGINCOMMON_DX_LIB;PROJECTGEN_VERSION=8"
+				AdditionalIncludeDirectories=".;..\..\libs\csplugincommon\directx;..\..;..\..\include;..\..\win32libs\include;..\..\include\csutil\win32"
+				Culture="1033"/>
+			<Tool
+				Name="VCWebServiceProxyGeneratorTool"/>
+			<Tool
+				Name="VCWebDeploymentTool"/>
+		</Configuration>
+            	</Configurations>
 	<Files>
 		<Filter
 			Name="Source Files"
@@ -1189,6 +1475,13 @@
 			</File>
 			<File
 				RelativePath="..\..\libs\csplugincommon\directx\..\..\..\include\csplugincommon\directx\guids.h">
+			</File>
+		</Filter>
+		<Filter
+			Name="Resource Files"
+			Filter="">
+			<File
+				RelativePath="..\..\mk\msvc\libcrystalspace_directx.rc">
 			</File>
 		</Filter>
 	</Files>

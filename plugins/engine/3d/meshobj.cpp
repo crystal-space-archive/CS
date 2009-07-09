@@ -91,9 +91,82 @@ csMeshWrapper::csMeshWrapper (csEngine* engine, iMeshObject *meshobj)
   SetDefaultEnvironmentTexture ();
 }
 
+void csMeshWrapper::SetFactory (iMeshFactoryWrapper* factory)
+{
+  // Check if we're instancing, if so then set the shadervar and instance factory.
+  transformVars = factory->GetInstances();
+  if(transformVars)
+  {
+    GetSVContext()->AddVariable(transformVars);
+    factory = factory->GetInstanceFactory();
+
+    csRef<iShaderVarStringSet> SVstrings = csQueryRegistryTagInterface<iShaderVarStringSet> (
+    engine->objectRegistry, "crystalspace.shader.variablenameset");
+    CS::ShaderVarStringID varFadeFactor = SVstrings->Request ("alpha factor");
+
+    fadeFactors.AttachNew (new csShaderVariable (varFadeFactor));
+    fadeFactors->SetType (csShaderVariable::ARRAY);
+    fadeFactors->SetArraySize (0);
+
+    for(size_t i=0; i<transformVars->GetArraySize(); ++i)
+    {
+      csRef<csShaderVariable> fadeFactor;
+      fadeFactor.AttachNew(new csShaderVariable);
+      fadeFactor->SetValue(1.0f);
+      fadeFactors->AddVariableToArray(fadeFactor);
+    }
+
+    GetSVContext()->AddVariable(fadeFactors);
+  }
+
+  csMeshWrapper::factory = factory;
+  SetParentContext (factory ? factory->GetSVContext() : 0);
+}
+
 void csMeshWrapper::SelfDestruct ()
 {
   engine->GetMeshes ()->Remove (static_cast<iMeshWrapper*> (this));
+}
+
+csShaderVariable* csMeshWrapper::AddInstance(csVector3& position, csMatrix3& rotation)
+{
+  if(!transformVars.IsValid())
+  {
+    csRef<iShaderVarStringSet> SVstrings = csQueryRegistryTagInterface<iShaderVarStringSet>(
+      engine->objectRegistry, "crystalspace.shader.variablenameset");
+    CS::ShaderVarStringID varTransform = SVstrings->Request("instancing transforms");
+    CS::ShaderVarStringID varFadeFactor = SVstrings->Request ("alpha factor");
+
+    transformVars.AttachNew(new csShaderVariable(varTransform));
+    transformVars->SetType (csShaderVariable::ARRAY);
+    transformVars->SetArraySize (0);
+    GetSVContext()->AddVariable(transformVars);
+
+    fadeFactors.AttachNew (new csShaderVariable (varFadeFactor));
+    fadeFactors->SetType (csShaderVariable::ARRAY);
+    fadeFactors->SetArraySize (0);
+    GetSVContext()->AddVariable(fadeFactors);
+  }
+
+  csRef<csShaderVariable> fadeFactor;
+  fadeFactor.AttachNew(new csShaderVariable);
+  fadeFactor->SetValue(1.0f);
+  fadeFactors->AddVariableToArray(fadeFactor);
+
+  csRef<csShaderVariable> transformVar;
+  transformVar.AttachNew(new csShaderVariable);
+  csReversibleTransform tr(rotation.GetInverse(), position);
+  transformVar->SetValue (tr);
+  transformVars->AddVariableToArray(transformVar);
+
+  return transformVar;
+}
+
+void csMeshWrapper::RemoveInstance(csShaderVariable* instance)
+{
+  size_t element = transformVars->FindArrayElement(instance);
+  transformVars->RemoveFromArray(element);
+  fadeFactors->RemoveFromArray(element);
 }
 
 void csMeshWrapper::AddToSectorPortalLists ()
@@ -190,17 +263,24 @@ bool csMeshWrapper::SomeParentHasStaticLOD () const
 
 void csMeshWrapper::MoveToSector (iSector *s)
 {
+  // Only move if the meshwrapper is valid.
+  iMeshWrapper* mw = (iMeshWrapper*)this;
+  if(!mw->GetMeshObject())
+    return;
+
   // Only add this mesh to a sector if the parent is the engine.
   // Otherwise we have a hierarchical object and in that case
   // the parent object controls this.
-  if (!movable.GetParent ()) s->GetMeshes ()->Add ((iMeshWrapper*)this);
+  if (!movable.GetParent ())
+    s->GetMeshes ()->Add (mw);
+
   // If we are a portal container then we have to register ourselves
   // to the sector.
   if (portal_container)
-    ((csSector*)s)->RegisterPortalMesh ((iMeshWrapper*)this);
+    ((csSector*)s)->RegisterPortalMesh (mw);
 
   // Fire the new mesh callbacks in the sector.
-  ((csSector*)s)->FireNewMesh ((iMeshWrapper*)this);
+  ((csSector*)s)->FireNewMesh (mw);
 
   const csRefArray<iSceneNode>& children = movable.GetChildren ();
   size_t i;
@@ -776,7 +856,7 @@ csHitBeamResult csMeshWrapper::HitBeam (
   {
     if (do_material)
     {
-      rc.hit = meshobj->HitBeamObject (startObj, endObj, rc.isect, &rc.r, 0, &rc.material);
+      rc.hit = meshobj->HitBeamObject (startObj, endObj, rc.isect, &rc.r, 0, &rc.material, &rc.materials);
     }
     else
     {
@@ -1079,6 +1159,7 @@ void csMeshList::NameChanged (iObject* object, const char* oldname,
 {
   csRef<iMeshWrapper> mesh = scfQueryInterface<iMeshWrapper> (object);
   CS_ASSERT (mesh != 0);
+  CS::Threading::ScopedWriteLock lock(meshLock);
   if (oldname) meshes_hash.Delete (oldname, mesh);
   if (newname) meshes_hash.Put (newname, mesh);
 }
@@ -1087,17 +1168,33 @@ int csMeshList::Add (iMeshWrapper *obj)
 {
   PrepareMesh (obj);
   const char* name = obj->QueryObject ()->GetName ();
+  CS::Threading::ScopedWriteLock lock(meshLock);
   if (name)
     meshes_hash.Put (name, obj);
   obj->QueryObject ()->AddNameChangeListener (listener);
   return (int)list.Push (obj);
 }
 
+void csMeshList::AddBatch (csRef<iMeshLoaderIterator> itr)
+{
+  CS::Threading::ScopedWriteLock lock(meshLock);
+  while(itr->HasNext())
+  {
+    iMeshWrapper* obj = itr->Next();
+    PrepareMesh (obj);
+    const char* name = obj->QueryObject ()->GetName ();
+    if (name)
+      meshes_hash.Put (name, obj);
+    obj->QueryObject ()->AddNameChangeListener (listener);
+    list.Push (obj);
+  }
+}
+
 bool csMeshList::Remove (iMeshWrapper *obj)
 {
-  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
   FreeMesh (obj);
   const char* name = obj->QueryObject ()->GetName ();
+  CS::Threading::ScopedWriteLock lock(meshLock);
   if (name)
     meshes_hash.Delete (name, obj);
   obj->QueryObject ()->RemoveNameChangeListener (listener);
@@ -1107,7 +1204,7 @@ bool csMeshList::Remove (iMeshWrapper *obj)
 
 bool csMeshList::Remove (int n)
 {
-  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
+  CS::Threading::ScopedWriteLock lock(meshLock);
   FreeMesh (list[n]);
   iMeshWrapper* obj = list[n];
   const char* name = obj->QueryObject ()->GetName ();
@@ -1120,7 +1217,7 @@ bool csMeshList::Remove (int n)
 
 void csMeshList::RemoveAll ()
 {
-  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
+  CS::Threading::ScopedWriteLock lock(meshLock);
   size_t i;
   for (i = 0 ; i < list.GetSize () ; i++)
   {
@@ -1131,14 +1228,26 @@ void csMeshList::RemoveAll ()
   list.DeleteAll ();
 }
 
+int csMeshList::GetCount () const
+{
+  CS::Threading::ScopedReadLock lock(meshLock);
+  return (int)list.GetSize ();
+}
+iMeshWrapper* csMeshList::Get (int n) const
+{
+  CS::Threading::ScopedReadLock lock(meshLock);
+  return list.Get (n);
+}
+
 int csMeshList::Find (iMeshWrapper *obj) const
 {
+  CS::Threading::ScopedReadLock lock(meshLock);
   return (int)list.Find (obj);
 }
 
 iMeshWrapper *csMeshList::FindByName (const char *Name) const
 {
-  CS::Threading::RecursiveMutexScopedLock lock(removeLock);
+  CS::Threading::ScopedReadLock lock(meshLock);
   return meshes_hash.Get (Name, 0);
 }
 

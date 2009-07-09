@@ -46,7 +46,7 @@ CS_LEAKGUARD_IMPLEMENT (csXMLShaderTech);
 /* Magic value for tech + pass cache files.
  * The most significant byte serves as a "version", increase when the
  * cache file format changes. */
-static const uint32 cacheFileMagic = 0x06747863;
+static const uint32 cacheFileMagic = 0x07747863;
 
 //---------------------------------------------------------------------------
 
@@ -329,9 +329,14 @@ bool csXMLShaderTech::LoadPass (iDocumentNode *node, ShaderPass* pass,
     {
       if (attrib != CS_VATTRIB_UNUSED)
       {
-        parent->compiler->Report (CS_REPORTER_SEVERITY_WARNING,
-          "Shader '%s', pass %d: invalid instanceparam destination '%s'",
-          parent->GetName (), GetPassNumber (pass), dest);
+        SetFailReason ("invalid instanceparam destination.");
+        if(do_verbose)
+        {
+          parent->compiler->Report (CS_REPORTER_SEVERITY_WARNING,
+            "Shader '%s', pass %d: invalid instanceparam destination '%s'",
+            parent->GetName (), GetPassNumber (pass), dest);
+        }
+        return false;
       }
     }
   }
@@ -631,7 +636,44 @@ bool csXMLShaderTech::ParseModes (ShaderPass* pass,
   csRef<iDocumentNode> nodeFlipCulling = node->GetNode ("flipculling");
   if (nodeFlipCulling)
   {
-    h.synldr->ParseBool(nodeFlipCulling, pass->flipCulling, false);
+    bool flipCullFlag;
+    h.synldr->ParseBool(nodeFlipCulling, flipCullFlag, false);
+    pass->cullMode = flipCullFlag ? CS::Graphics::cullFlipped : CS::Graphics::cullNormal;
+    if (parent->compiler->do_verbose)
+    {
+      parent->compiler->Report (CS_REPORTER_SEVERITY_WARNING,
+	nodeFlipCulling,
+	"Shader '%s', pass %d: <flipculling> is deprecated",
+	parent->GetName (), GetPassNumber (pass));
+    }
+  }
+
+  csRef<iDocumentNode> nodeCullmode = node->GetNode ("cullmode");
+  if (nodeCullmode)
+  {
+    const char* cullModeStr = nodeCullmode->GetContentsValue();
+    if (cullModeStr)
+    {
+      if (strcmp (cullModeStr, "normal") == 0)
+      {
+	pass->cullMode = CS::Graphics::cullNormal;
+      }
+      else if (strcmp (cullModeStr, "flipped") == 0)
+      {
+	pass->cullMode = CS::Graphics::cullFlipped;
+      }
+      else if (strcmp (cullModeStr, "disabled") == 0)
+      {
+	pass->cullMode = CS::Graphics::cullDisabled;
+      }
+      else
+      {
+      parent->compiler->Report (CS_REPORTER_SEVERITY_WARNING,
+	nodeFlipCulling,
+	"Shader '%s', pass %d: invalid culling mode '%s'",
+	parent->GetName (), GetPassNumber (pass), cullModeStr);
+      }
+    }
   }
 
   csRef<iDocumentNode> nodeZOffset = node->GetNode ("zoffset");
@@ -831,10 +873,11 @@ enum
   cacheFlagWMA,
   
   cacheFlagOverrideZ,
-  cacheFlagFlipCulling,
   cacheFlagZoffset,
   
-  cacheFlagAlphaAuto
+  cacheFlagAlphaAuto,
+  
+  cacheFlagLast
 };
 
 bool csXMLShaderTech::WritePass (ShaderPass* pass, 
@@ -852,10 +895,10 @@ bool csXMLShaderTech::WritePass (ShaderPass* pass,
     if (pass->wmAlpha) cacheFlags |= 1 << cacheFlagWMA;
     
     if (pass->overrideZmode) cacheFlags |= 1 << cacheFlagOverrideZ;
-    if (pass->flipCulling) cacheFlags |= 1 << cacheFlagFlipCulling;
     if (pass->zoffset) cacheFlags |= 1 << cacheFlagZoffset;
     
     if (pass->alphaMode.autoAlphaMode) cacheFlags |= 1 << cacheFlagAlphaAuto;
+    cacheFlags |= uint (pass->cullMode) << cacheFlagLast;
     
     uint32 diskFlags = csLittleEndian::UInt32 (cacheFlags);
     if (cacheFile->Write ((char*)&diskFlags, sizeof (diskFlags))
@@ -1077,10 +1120,11 @@ bool csXMLShaderTech::ReadPass (ShaderPass* pass,
     pass->wmAlpha = (cacheFlags & (1 << cacheFlagWMA)) != 0;
     
     pass->overrideZmode = (cacheFlags & (1 << cacheFlagOverrideZ)) != 0;
-    pass->flipCulling = (cacheFlags & (1 << cacheFlagFlipCulling)) != 0;
     pass->zoffset = (cacheFlags & (1 << cacheFlagZoffset)) != 0;
     
     pass->alphaMode.autoAlphaMode = (cacheFlags & (1 << cacheFlagAlphaAuto)) != 0;
+
+    pass->cullMode = (CS::Graphics::MeshCullMode)((cacheFlags >> cacheFlagLast) & 0x3);
   }
   
   {
@@ -1914,7 +1958,7 @@ bool csXMLShaderTech::SetupPass (const csRenderMesh *mesh,
   if ((thispass->mixMode & CS_MIXMODE_TYPE_MASK) != CS_FX_MESH)
     modes.mixmode = thispass->mixMode;
 
-  modes.flipCulling = thispass->flipCulling;
+  modes.cullMode = thispass->cullMode;
   
   float alpha = 1.0f;
   if (modes.mixmode & CS_FX_MASK_ALPHA)
@@ -1953,6 +1997,7 @@ void csXMLShaderTech::SetupInstances (csRenderMeshModes& modes,
     thispass->instances_binds;
   if (instances_binds.GetSize() == 0)
   {
+    /* No instancing binds, disable instances */
     modes.doInstancing = false;
     return;
   }
@@ -1969,17 +2014,26 @@ void csXMLShaderTech::SetupInstances (csRenderMeshModes& modes,
     var = csGetShaderVariableFromStack (stack, instances_binds[i].variable);
     GetInstOuterVars().Push (var);
     if (var == 0) continue;
-    size_t varElems = 1;
     if (var->GetType() == csShaderVariable::ARRAY)
     {
-      varElems = var->GetArraySize();
+      size_t varElems = var->GetArraySize();
+      if (numInsts == 0)
+	// First SV array seen, use length as initial instance count
+	numInsts = varElems;
+      else
+	// Use lowest of all array sizes as instance count
+	numInsts = csMin (varElems, numInsts);
+      // An empty array means no instances, so we can break out
+      if (varElems == 0)
+      {
+	numVars = 0;
+	break;
+      }
     }
-    if (varElems == 0) continue;
     GetInstParamsTargets().Push (instances_binds[i].destination);
-    numInsts = csMax (varElems, numInsts);
     numVars++;
   }
-
+  
   // Pass two: fill arrays
   GetInstParams().SetSize (numInsts * numVars);
   GetInstParamPtrs().SetSize (numInsts);
@@ -1993,12 +2047,17 @@ void csXMLShaderTech::SetupInstances (csRenderMeshModes& modes,
       csShaderVariable* var = GetInstOuterVars()[i];
       if (var == 0) continue;
 
+      /* If a shader var contains an array, the elements of the array are used as
+	 the parameters for each instance.
+       */
       if (var->GetType() == csShaderVariable::ARRAY)
       {
         size_t varElems = var->GetArraySize();
         size_t n = csMin (varElems, instNum);
         var = var->GetArrayElement (n);
       }
+      /* Otherwise, the shader var is replicated across all instances.
+       */
       GetInstParams()[svPos] = var;
       svPos++;
     }

@@ -29,6 +29,7 @@
 #include "csutil/weakref.h"
 #include "csutil/leakguard.h"
 #include "csutil/hash.h"
+#include "csutil/threading/rwmutex.h"
 #include "iutil/selfdestruct.h"
 #include "csgfx/shadervarcontext.h"
 #include "imesh/object.h"
@@ -44,6 +45,7 @@
 #include "scenenode.h"
 #include "light.h"
 
+struct iMeshFactLoaderIterator;
 struct iMeshWrapper;
 struct iMovable;
 struct iRenderView;
@@ -68,7 +70,7 @@ private:
     csArrayCapacityFixedGrow<64> > list;
   csHash<iMeshFactoryWrapper*, csString>
   	factories_hash;
-  mutable CS::Threading::RecursiveMutex removeLock;
+  mutable CS::Threading::ReadWriteMutex meshFactLock;
 
   class NameChangeListener : public scfImplementation1<NameChangeListener,
   	iObjectNameChangeListener>
@@ -104,9 +106,10 @@ public:
   virtual void PrepareFactory (iMeshFactoryWrapper*) { }
   virtual void FreeFactory (iMeshFactoryWrapper*) { }
 
-  virtual int GetCount () const { return (int)list.GetSize (); }
-  virtual iMeshFactoryWrapper *Get (int n) const { return list.Get (n); }
+  virtual int GetCount () const;
+  virtual iMeshFactoryWrapper *Get (int n) const;
   virtual int Add (iMeshFactoryWrapper *obj);
+  void AddBatch (csRef<iMeshFactLoaderIterator> itr);
   virtual bool Remove (iMeshFactoryWrapper *obj);
   virtual bool Remove (int n);
   virtual void RemoveAll ();
@@ -172,6 +175,15 @@ private:
 
   /// Class for keeping track of imposter information.
   csImposterFactory* imposter_factory;
+
+  // Factory to be instanced.
+  iMeshFactoryWrapper* instanceFactory;
+
+  // Array of transform vars for the imposter instances.
+  csRef<csShaderVariable> transformVars;
+
+  // Instance transform shadervar.
+  CS::ShaderVarStringID varTransform;
 
 protected:
   virtual void InternalRemove() { SelfDestruct(); }
@@ -270,6 +282,36 @@ public:
     return render_priority;
   }
   void SetRenderPriorityRecursive (long rp);
+
+  /**
+   * Sets the instance factory.
+   */
+  virtual void SetInstanceFactory(iMeshFactoryWrapper* meshfact)
+  {
+    instanceFactory = meshfact;
+    meshFact = instanceFactory->GetMeshObjectFactory();
+  }
+
+  /**
+   * Returns the instance factory.
+   */
+  virtual iMeshFactoryWrapper* GetInstanceFactory() const
+  {
+    return instanceFactory;
+  }
+
+  /**
+   * Adds a (pseudo-)instance of the instance factory at the given position.
+   */
+  virtual void AddInstance(csVector3& position, csMatrix3& rotation);
+
+  /**
+   * Returns the instancing transforms array shadervar/
+   */
+  virtual csShaderVariable* GetInstances() const
+  {
+    return transformVars;
+  }
 
   //---------- iImposter Functions -----------------//
 
