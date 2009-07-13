@@ -57,10 +57,11 @@ namespace Threading
       MutexScopedLock lock (jobMutex);
       jobQueue.DeleteAll ();
       jobQueueL.DeleteAll ();
+
+      // Wait for all threads to finish their current job
+      shutdownQueue = true;
     }
 
-    // Wait for all threads to finish their current job
-    shutdownQueue = true;
     newJob.NotifyAll ();
     allThreads.WaitAll ();
 
@@ -78,13 +79,15 @@ namespace Threading
     if (!job)
       return;
 
-    MutexScopedLock lock (jobMutex);
-    if(lowPriority)
-      jobQueueL.Push (job);
-    else
-      jobQueue.Push (job);
+    {
+      MutexScopedLock lock (jobMutex);
+      if(lowPriority)
+        jobQueueL.Push (job);
+      else
+        jobQueue.Push (job);
+    }
     CS::Threading::AtomicOperations::Increment (&outstandingJobs);
-    newJob.NotifyOne ();
+    newJob.NotifyAll ();
   }
 
   void ThreadedJobQueue::PullAndRun (iJob* job)
@@ -99,8 +102,8 @@ namespace Threading
 
     if (jobUnqued)
     {
-      job->Run ();
       CS::Threading::AtomicOperations::Decrement (&outstandingJobs);
+      job->Run ();
       return;
     }
 
@@ -147,8 +150,8 @@ namespace Threading
     
     if(job.IsValid())
     {
-      job->Run ();
       CS::Threading::AtomicOperations::Decrement (&outstandingJobs);
+      job->Run ();
     }
   }
 
@@ -194,47 +197,48 @@ namespace Threading
     while (true)
     {
       {
-	// Check the running threads
-	MutexScopedLock lock (threadStateMutex);
-  
-	bool isRunning = false;
-	size_t index;
-  
-	for (size_t i = 0; i < numWorkerThreads; ++i)
-	{
-	  if (allThreadState[i]->currentJob == job)
-	  {
-	    isRunning = true;
-	    index = i;
-	    break;
-	  }
-	}
-  
-	if (isRunning)
-	{
-	  /* The job is currently running, so wait until it finished */
-	  while (allThreadState[index]->currentJob == job)
-	    allThreadState[index]->jobFinished.Wait (threadStateMutex);
-	  return;
-	}
+        // Check the running threads
+        MutexScopedLock lock (threadStateMutex);
+
+        bool isRunning = false;
+        size_t index;
+
+        for (size_t i = 0; i < numWorkerThreads; ++i)
+        {
+          if (allThreadState[i]->currentJob == job)
+          {
+            isRunning = true;
+            index = i;
+            break;
+          }
+        }
+
+        if (isRunning)
+        {
+          /* The job is currently running, so wait until it finished */
+          while (allThreadState[index]->currentJob == job)
+            allThreadState[index]->jobFinished.Wait (threadStateMutex);
+          return;
+        }
       }
-      
+
       {
-	MutexScopedLock lock (jobMutex);
-	// Check if in queue
-	bool jobUnqued = jobQueue.Contains (job) || jobQueueL.Contains (job);
-  
-	if (!jobUnqued)
-	  // Not queued or running at all (any more)
-	  return;
+        MutexScopedLock lock (jobMutex);
+        // Check if in queue
+        bool jobUnqued = jobQueue.Contains (job) || jobQueueL.Contains (job);
+
+        if (!jobUnqued)
+          // Not queued or running at all (any more)
+          return;
       }
-  
+
       /* The job is somewhere in a queue.
-       * Just wait for any job to finish and check everything again...
-       */
+      * Just wait for any job to finish and check everything again...
+      */
       if (!IsFinished())
       {
-	jobFinished.Wait (jobFinishedMutex);
+        MutexScopedLock lock(jobFinishedMutex);
+        jobFinished.Wait (jobFinishedMutex);
       }
     }
   }
@@ -278,8 +282,8 @@ namespace Threading
       // Execute it
       if (threadState->currentJob)
       {
-        threadState->currentJob->Run ();
         CS::Threading::AtomicOperations::Decrement (&(ownerQueue->outstandingJobs));
+        threadState->currentJob->Run ();
       }
 
       // Clean up

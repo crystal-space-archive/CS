@@ -361,7 +361,7 @@ private:
   friend struct csBinaryDocument;
 
   /// Owning node.
-  csBinaryDocNode* parentNode;
+  csRef<csBinaryDocNode> parentNode;
   /**
    * Where we are in the children list.
    */
@@ -537,9 +537,9 @@ private:
   csBdNode* root;	
   csBinaryDocNode::Pool nodePool;
   csBinaryDocAttribute::Pool attrPool;
-  
-  csBlockAllocator<csBdAttr>* attrAlloc;
-  csBlockAllocator<csBdNode>* nodeAlloc;
+
+  CS::Memory::BlockAllocatorSafe<csBdAttr> attrAlloc;
+  CS::Memory::BlockAllocatorSafe<csBdNode> nodeAlloc;
 
   csStringHash* outStrHash;
   iFile* outStrStorage;

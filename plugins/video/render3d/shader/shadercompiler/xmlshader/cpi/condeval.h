@@ -342,7 +342,7 @@ public:
     }
   };
 protected:
-  typedef csBlockAllocator<Values, TempHeapAlloc> ValBlockAlloc;
+  typedef CS::Memory::BlockAllocatorSafe<Values, TempHeapAlloc> ValBlockAlloc;
   DECLARE_STATIC_CLASSVAR_DIRECT(ValAlloc, ValBlockAlloc, ValAllocKill,
     (1024));
   static void ValAllocKill();
@@ -454,7 +454,7 @@ protected:
   class CowBlockAllocator
   {
   public:
-    typedef csFixedSizeAllocator<ValuesArrayWrapper::allocSize, 
+    typedef CS::Memory::FixedSizeAllocatorSafe<ValuesArrayWrapper::allocSize, 
       TempHeapAlloc> BlockAlloc;
   private:
     CS_DECLARE_STATIC_CLASSVAR_REF (allocator,
