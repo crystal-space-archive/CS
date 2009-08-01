@@ -80,6 +80,8 @@ CS_PLUGIN_NAMESPACE_BEGIN(XMLShader)
           csDirtyAccessArray<size_t, csArrayElementHandler<size_t>,
             CS::Memory::LocalBufferAllocator<size_t, 2,
             CS::Memory::AllocatorMalloc, true> > indices;
+            
+          SV() : id (CS::InvalidShaderVarStringID) {}
         };
         SV tex, fallback;
         int textureUnit;
@@ -101,14 +103,13 @@ CS_PLUGIN_NAMESPACE_BEGIN(XMLShader)
       csAlphaMode alphaMode;
       csZBufMode zMode;
       bool overrideZmode;
-      bool flipCulling;
+      CS::Graphics::MeshCullMode cullMode;
       bool zoffset;
 
-      ShaderPass () : zoffset (false), minLights (0)
+      ShaderPass () : cullMode (CS::Graphics::cullNormal), zoffset (false), minLights (0)
       { 
         mixMode = CS_FX_MESH;
         overrideZmode = false;
-        flipCulling = false;
       }
 
       // writemasks
