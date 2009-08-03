@@ -13245,7 +13245,7 @@ XS(_wrap_iSCF_GetPluginMetadata) {
     {
       csRef<iDocument> rf ((csRef<iDocument>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -14348,7 +14348,7 @@ XS(_wrap_iSCF_QueryClassList) {
     {
       csRef<iStringArray> rf ((csRef<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -15274,7 +15274,7 @@ XS(_wrap_iDebugHelper_StateTest) {
     {
       csRef<iString> rf ((csPtr<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -15354,7 +15354,7 @@ XS(_wrap_iDebugHelper_Dump__SWIG_0) {
     {
       csRef<iString> rf ((csPtr<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -26136,7 +26136,7 @@ XS(_wrap_iReporter_GetMessageIterator) {
     {
       csRef<iReporterIterator> rf ((csPtr<iReporterIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -27041,7 +27041,7 @@ XS(_wrap_iCacheManager_ReadCache) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28249,7 +28249,7 @@ XS(_wrap_iFile_GetAllData__SWIG_0) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28293,7 +28293,7 @@ XS(_wrap_iFile_GetAllData__SWIG_1) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28700,7 +28700,7 @@ XS(_wrap_iVFS_ExpandPath__SWIG_0) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28755,7 +28755,7 @@ XS(_wrap_iVFS_ExpandPath__SWIG_1) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28935,7 +28935,7 @@ XS(_wrap_iVFS_FindFiles) {
     {
       csRef<iStringArray> rf ((csPtr<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28996,7 +28996,7 @@ XS(_wrap_iVFS_Open) {
     {
       csRef<iFile> rf ((csPtr<iFile>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -29059,7 +29059,7 @@ XS(_wrap_iVFS_ReadFile__SWIG_0) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -29114,7 +29114,7 @@ XS(_wrap_iVFS_ReadFile__SWIG_1) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -29766,7 +29766,7 @@ XS(_wrap_iVFS_MountRoot) {
     {
       csRef<iStringArray> rf ((csRef<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -30462,7 +30462,7 @@ XS(_wrap_iVFS_GetRealPath) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -30506,7 +30506,7 @@ XS(_wrap_iVFS_GetMounts) {
     {
       csRef<iStringArray> rf ((csRef<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -30557,7 +30557,7 @@ XS(_wrap_iVFS_GetRealMountPaths) {
     {
       csRef<iStringArray> rf ((csRef<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -31070,7 +31070,7 @@ XS(_wrap_iObject_GetIterator) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -33143,7 +33143,7 @@ XS(_wrap_csQueryRegistryTag) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -37730,7 +37730,7 @@ XS(_wrap_iEventOutlet_CreateEvent) {
     {
       csRef<iEvent> rf ((csPtr<iEvent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -44326,7 +44326,7 @@ XS(_wrap_iEventQueue_CreateEventOutlet) {
     {
       csRef<iEventOutlet> rf ((csPtr<iEventOutlet>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -44448,7 +44448,7 @@ XS(_wrap_iEventQueue_CreateEvent) {
     {
       csRef<iEvent> rf ((csPtr<iEvent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -44502,7 +44502,7 @@ XS(_wrap_iEventQueue_CreateBroadcastEvent) {
     {
       csRef<iEvent> rf ((csPtr<iEvent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -44583,7 +44583,7 @@ XS(_wrap_iEventQueue_Get) {
     {
       csRef<iEvent> rf ((csPtr<iEvent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -45507,7 +45507,7 @@ XS(_wrap_csEventNameRegistry_GetRegistry) {
     {
       csRef<iEventNameRegistry> rf ((csRef<iEventNameRegistry>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -48259,7 +48259,7 @@ XS(_wrap_iPluginManager_GetPlugins) {
     {
       csRef<iPluginIterator> rf ((csPtr<iPluginIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -48816,7 +48816,7 @@ XS(_wrap_csLoadPluginAlways__SWIG_0) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -48871,7 +48871,7 @@ XS(_wrap_csLoadPluginAlways__SWIG_1) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -49748,7 +49748,7 @@ XS(_wrap_csObject_GetIterator) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -55718,7 +55718,7 @@ XS(_wrap_iConfigFile_Enumerate__SWIG_0) {
     {
       csRef<iConfigIterator> rf ((csPtr<iConfigIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -55762,7 +55762,7 @@ XS(_wrap_iConfigFile_Enumerate__SWIG_1) {
     {
       csRef<iConfigIterator> rf ((csPtr<iConfigIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -56664,7 +56664,7 @@ XS(_wrap_iConfigFile_GetTuple) {
     {
       csRef<iStringArray> rf ((csPtr<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -57577,7 +57577,7 @@ XS(_wrap_iConfigIterator_GetTuple) {
     {
       csRef<iStringArray> rf ((csPtr<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -59486,7 +59486,7 @@ XS(_wrap_iDocumentAttributeIterator_Next) {
     {
       csRef<iDocumentAttribute> rf ((csRef<iDocumentAttribute>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -59938,7 +59938,7 @@ XS(_wrap_iDocumentNodeIterator_Next) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60288,7 +60288,7 @@ XS(_wrap_iDocumentNode_GetParent) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60330,7 +60330,7 @@ XS(_wrap_iDocumentNode_GetNodes__SWIG_0) {
     {
       csRef<iDocumentNodeIterator> rf ((csRef<iDocumentNodeIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60381,7 +60381,7 @@ XS(_wrap_iDocumentNode_GetNodes__SWIG_1) {
     {
       csRef<iDocumentNodeIterator> rf ((csRef<iDocumentNodeIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60504,7 +60504,7 @@ XS(_wrap_iDocumentNode_GetNode) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60743,7 +60743,7 @@ XS(_wrap_iDocumentNode_CreateNodeBefore__SWIG_0) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60797,7 +60797,7 @@ XS(_wrap_iDocumentNode_CreateNodeBefore__SWIG_1) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -61016,7 +61016,7 @@ XS(_wrap_iDocumentNode_GetAttributes) {
     {
       csRef<iDocumentAttributeIterator> rf ((csRef<iDocumentAttributeIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -61067,7 +61067,7 @@ XS(_wrap_iDocumentNode_GetAttribute) {
     {
       csRef<iDocumentAttribute> rf ((csRef<iDocumentAttribute>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -61689,7 +61689,7 @@ XS(_wrap_iDocument_CreateRoot) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -61731,7 +61731,7 @@ XS(_wrap_iDocument_GetRoot) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -62799,7 +62799,7 @@ XS(_wrap_iDocumentSystem_CreateDocument) {
     {
       csRef<iDocument> rf ((csRef<iDocument>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -64002,7 +64002,7 @@ XS(_wrap_csConfigFile_Enumerate__SWIG_0) {
     {
       csRef<iConfigIterator> rf ((csPtr<iConfigIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -64046,7 +64046,7 @@ XS(_wrap_csConfigFile_Enumerate__SWIG_1) {
     {
       csRef<iConfigIterator> rf ((csPtr<iConfigIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -64821,7 +64821,7 @@ XS(_wrap_csConfigFile_GetTuple) {
     {
       csRef<iStringArray> rf ((csPtr<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66119,7 +66119,7 @@ XS(_wrap_csTinyDocumentSystem_CreateDocument) {
     {
       csRef<iDocument> rf ((csRef<iDocument>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66708,7 +66708,7 @@ XS(_wrap_iImage_GetMipmap) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66780,7 +66780,7 @@ XS(_wrap_iImage_GetRawData) {
     {
       csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66886,7 +66886,7 @@ XS(_wrap_iImage_GetSubImage) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66958,7 +66958,7 @@ XS(_wrap_iImage_GetCookedImageData) {
     {
       csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68529,7 +68529,7 @@ XS(_wrap_iImageIO_Load) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68637,7 +68637,7 @@ XS(_wrap_iImageIO_Save__SWIG_0) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68701,7 +68701,7 @@ XS(_wrap_iImageIO_Save__SWIG_1) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68773,7 +68773,7 @@ XS(_wrap_iImageIO_Save__SWIG_2) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68838,7 +68838,7 @@ XS(_wrap_iImageIO_Save__SWIG_3) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68892,7 +68892,7 @@ XS(_wrap_iImageIO_Save__SWIG_4) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -73894,7 +73894,7 @@ XS(_wrap_CS_LOAD_PLUGIN_ALWAYS) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -74979,7 +74979,7 @@ XS(_wrap_iLoader_LoadImage__SWIG_0) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75034,7 +75034,7 @@ XS(_wrap_iLoader_LoadImage__SWIG_1) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75111,7 +75111,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_0) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75186,7 +75186,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_1) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75251,7 +75251,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_2) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75306,7 +75306,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_3) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75359,7 +75359,7 @@ XS(_wrap_iLoader_LoadSoundSysData) {
     {
       csRef<iSndSysData> rf ((csPtr<iSndSysData>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75420,7 +75420,7 @@ XS(_wrap_iLoader_LoadSoundStream) {
     {
       csRef<iSndSysStream> rf ((csPtr<iSndSysStream>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75532,7 +75532,7 @@ XS(_wrap_iLoader_LoadImage__SWIG_2) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75586,7 +75586,7 @@ XS(_wrap_iLoader_LoadImage__SWIG_3) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75824,7 +75824,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_4) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75898,7 +75898,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_5) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75962,7 +75962,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_6) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76016,7 +76016,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_7) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76521,7 +76521,7 @@ XS(_wrap_iLoader_LoadMeshObjectFactory__SWIG_0) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76576,7 +76576,7 @@ XS(_wrap_iLoader_LoadMeshObjectFactory__SWIG_1) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76724,7 +76724,7 @@ XS(_wrap_iLoader_LoadMeshObject__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76779,7 +76779,7 @@ XS(_wrap_iLoader_LoadMeshObject__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76927,7 +76927,7 @@ XS(_wrap_iLoader_LoadShader__SWIG_0) {
     {
       csRef<iShader> rf ((csRef<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76982,7 +76982,7 @@ XS(_wrap_iLoader_LoadShader__SWIG_1) {
     {
       csRef<iShader> rf ((csRef<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -101018,7 +101018,7 @@ XS(_wrap_iLoaderPlugin_Parse) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -101146,7 +101146,7 @@ XS(_wrap_iBinaryLoaderPlugin_Parse) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -101281,7 +101281,7 @@ XS(_wrap_iSaver_SaveMapFile__SWIG_1) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -101569,7 +101569,7 @@ XS(_wrap_iSaver_SaveRegion__SWIG_0) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -103951,7 +103951,7 @@ XS(_wrap_iSndSysLoader_LoadSound__SWIG_0) {
     {
       csRef<iSndSysData> rf ((csPtr<iSndSysData>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -104005,7 +104005,7 @@ XS(_wrap_iSndSysLoader_LoadSound__SWIG_1) {
     {
       csRef<iSndSysData> rf ((csPtr<iSndSysData>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -104759,7 +104759,7 @@ XS(_wrap_iSndSysSource_GetStream) {
     {
       csRef<iSndSysStream> rf ((csRef<iSndSysStream>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -107672,7 +107672,7 @@ XS(_wrap_iSndSysRenderer_CreateStream) {
     {
       csRef<iSndSysStream> rf ((csPtr<iSndSysStream>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -107726,7 +107726,7 @@ XS(_wrap_iSndSysRenderer_CreateSource) {
     {
       csRef<iSndSysSource> rf ((csPtr<iSndSysSource>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -107846,7 +107846,7 @@ XS(_wrap_iSndSysRenderer_GetListener) {
     {
       csRef<iSndSysListener> rf ((csRef<iSndSysListener>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -110740,7 +110740,7 @@ XS(_wrap_iDecalManager_CreateDecalTemplate) {
     {
       csRef<iDecalTemplate> rf ((csRef<iDecalTemplate>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -118446,7 +118446,7 @@ XS(_wrap_iCollideSystem_CreateCollider__SWIG_0) {
     {
       csRef<iCollider> rf ((csPtr<iCollider>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -118498,7 +118498,7 @@ XS(_wrap_iCollideSystem_CreateCollider__SWIG_1) {
     {
       csRef<iCollider> rf ((csPtr<iCollider>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -118550,7 +118550,7 @@ XS(_wrap_iCollideSystem_CreateCollider__SWIG_2) {
     {
       csRef<iCollider> rf ((csPtr<iCollider>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -120288,7 +120288,7 @@ XS(_wrap_iDynamics_CreateSystem) {
     {
       csRef<iDynamicSystem> rf ((csPtr<iDynamicSystem>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -121155,7 +121155,7 @@ XS(_wrap_iDynamicSystem_CreateGroup) {
     {
       csRef<iBodyGroup> rf ((csPtr<iBodyGroup>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -121234,7 +121234,7 @@ XS(_wrap_iDynamicSystem_CreateJoint) {
     {
       csRef<iJoint> rf ((csPtr<iJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -124248,7 +124248,7 @@ XS(_wrap_iRigidBody_GetGroup) {
     {
       csRef<iBodyGroup> rf ((csRef<iBodyGroup>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -133861,7 +133861,7 @@ XS(_wrap_iODEDynamicSystemState_CreateBallJoint) {
     {
       csRef<iODEBallJoint> rf ((csPtr<iODEBallJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -133903,7 +133903,7 @@ XS(_wrap_iODEDynamicSystemState_CreateHingeJoint) {
     {
       csRef<iODEHingeJoint> rf ((csPtr<iODEHingeJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -133945,7 +133945,7 @@ XS(_wrap_iODEDynamicSystemState_CreateHinge2Joint) {
     {
       csRef<iODEHinge2Joint> rf ((csPtr<iODEHinge2Joint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -133987,7 +133987,7 @@ XS(_wrap_iODEDynamicSystemState_CreateAMotorJoint) {
     {
       csRef<iODEAMotorJoint> rf ((csPtr<iODEAMotorJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -134029,7 +134029,7 @@ XS(_wrap_iODEDynamicSystemState_CreateUniversalJoint) {
     {
       csRef<iODEUniversalJoint> rf ((csPtr<iODEUniversalJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -134071,7 +134071,7 @@ XS(_wrap_iODEDynamicSystemState_CreateSliderJoint) {
     {
       csRef<iODESliderJoint> rf ((csPtr<iODESliderJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -147666,7 +147666,7 @@ XS(_wrap_iSequenceManager_NewSequence) {
     {
       csRef<iSequence> rf ((csPtr<iSequence>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -148300,7 +148300,7 @@ XS(_wrap_iScriptValue_GetString) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -148370,7 +148370,7 @@ XS(_wrap_iScriptValue_GetObject) {
     {
       csRef<iScriptObject> rf ((csRef<iScriptObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -148468,7 +148468,7 @@ XS(_wrap_iScriptObject_GetClass) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -150978,7 +150978,7 @@ XS(_wrap_iScript_New__SWIG_0) {
     {
       csRef<iScriptObject> rf ((csPtr<iScriptObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -151033,7 +151033,7 @@ XS(_wrap_iScript_New__SWIG_1) {
     {
       csRef<iScriptObject> rf ((csPtr<iScriptObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -151310,7 +151310,7 @@ XS(_wrap_iScript_NewObject) {
     {
       csRef<iScriptObject> rf ((csRef<iScriptObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -153074,7 +153074,7 @@ XS(_wrap_iTerraFormer_GetSampler__SWIG_0) {
     {
       csRef<iTerraSampler> rf ((csPtr<iTerraSampler>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -153142,7 +153142,7 @@ XS(_wrap_iTerraFormer_GetSampler__SWIG_1) {
     {
       csRef<iTerraSampler> rf ((csPtr<iTerraSampler>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -160635,7 +160635,7 @@ XS(_wrap_csImageBase_GetMipmap) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -160743,7 +160743,7 @@ XS(_wrap_csImageBase_GetSubImage) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -160815,7 +160815,7 @@ XS(_wrap_csImageBase_GetCookedImageData) {
     {
       csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -162467,7 +162467,7 @@ XS(_wrap_csImageMemory_GetRawData) {
     {
       csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -163000,7 +163000,7 @@ XS(_wrap_csImageMemory_GetMipmap) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -163871,7 +163871,7 @@ XS(_wrap_csImageManipulate_Rescale__SWIG_0) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -163935,7 +163935,7 @@ XS(_wrap_csImageManipulate_Rescale__SWIG_1) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164109,7 +164109,7 @@ XS(_wrap_csImageManipulate_Mipmap__SWIG_0) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164163,7 +164163,7 @@ XS(_wrap_csImageManipulate_Mipmap__SWIG_1) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164306,7 +164306,7 @@ XS(_wrap_csImageManipulate_Blur__SWIG_0) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164350,7 +164350,7 @@ XS(_wrap_csImageManipulate_Blur__SWIG_1) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164495,7 +164495,7 @@ XS(_wrap_csImageManipulate_Crop) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164561,7 +164561,7 @@ XS(_wrap_csImageManipulate_Sharpen__SWIG_0) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164615,7 +164615,7 @@ XS(_wrap_csImageManipulate_Sharpen__SWIG_1) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164772,7 +164772,7 @@ XS(_wrap_csImageManipulate_TransformColor) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164818,7 +164818,7 @@ XS(_wrap_csImageManipulate_Gray) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -169047,7 +169047,7 @@ XS(_wrap_iGraphics2D_ScreenShot) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -170173,7 +170173,7 @@ XS(_wrap_iGraphics2D_CreateOffscreenCanvas) {
     {
       csRef<iGraphics2D> rf ((csPtr<iGraphics2D>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -179261,7 +179261,7 @@ XS(_wrap_iFont_GetGlyphBitmap) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -179326,7 +179326,7 @@ XS(_wrap_iFont_GetGlyphAlphaBitmap) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -179736,7 +179736,7 @@ XS(_wrap_iFontServer_LoadFont__SWIG_0) {
     {
       csRef<iFont> rf ((csPtr<iFont>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -179791,7 +179791,7 @@ XS(_wrap_iFontServer_LoadFont__SWIG_1) {
     {
       csRef<iFont> rf ((csPtr<iFont>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -182741,7 +182741,7 @@ XS(_wrap_iShaderCompiler_CompileShader__SWIG_0) {
     {
       csRef<iShader> rf ((csPtr<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -182805,7 +182805,7 @@ XS(_wrap_iShaderCompiler_CompileShader__SWIG_1) {
     {
       csRef<iShader> rf ((csPtr<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -185089,7 +185089,7 @@ XS(_wrap_iShaderArray_Pop) {
     {
       csRef<iShader> rf ((csRef<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -187999,7 +187999,7 @@ XS(_wrap_iSuperLightmap_Dump) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -188121,7 +188121,7 @@ XS(_wrap_iTextureManager_RegisterTexture__SWIG_0) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -188185,7 +188185,7 @@ XS(_wrap_iTextureManager_RegisterTexture__SWIG_1) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -188389,7 +188389,7 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_0) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -188484,7 +188484,7 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_1) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -243614,7 +243614,7 @@ XS(_wrap_iObjectModel_GetTriangleDataIterator) {
     {
       csRef<iTriangleMeshIterator> rf ((csPtr<iTriangleMeshIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -244909,7 +244909,7 @@ XS(_wrap_iGeneralMeshCommonState_GetRenderBufferName) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -257496,6 +257496,71 @@ XS(_wrap_iAnimatedMeshFactorySubMesh_GetBoneIndices) {
 }
 
 
+XS(_wrap_iAnimatedMeshFactorySubMesh_GetMaterial) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    iMaterialWrapper *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_GetMaterial(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_GetMaterial" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    result = (iMaterialWrapper *)((iAnimatedMeshFactorySubMesh const *)arg1)->GetMaterial();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactorySubMesh_SetMaterial) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_SetMaterial(self,material);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_SetMaterial" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactorySubMesh_SetMaterial" "', argument " "2"" of type '" "iMaterialWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
+    (arg1)->SetMaterial(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshFactorySubMesh_scfGetVersion) {
   {
     int result;
@@ -259136,7 +259201,7 @@ XS(_wrap_iSkeletonFactory2_CreateSkeleton) {
     {
       csRef<iSkeleton2> rf ((csPtr<iSkeleton2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -260532,7 +260597,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreateInstance) {
     {
       csRef<iSkeletonAnimPacket2> rf ((csPtr<iSkeletonAnimPacket2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -260821,7 +260886,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreateAnimationNode) {
     {
       csRef<iSkeletonAnimationNodeFactory2> rf ((csPtr<iSkeletonAnimationNodeFactory2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -260874,7 +260939,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreateBlendNode) {
     {
       csRef<iSkeletonBlendNodeFactory2> rf ((csPtr<iSkeletonBlendNodeFactory2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -260927,7 +260992,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreatePriorityNode) {
     {
       csRef<iSkeletonPriorityNodeFactory2> rf ((csPtr<iSkeletonPriorityNodeFactory2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -261019,7 +261084,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreateFSMNode) {
     {
       csRef<iSkeletonFSMNodeFactory2> rf ((csPtr<iSkeletonFSMNodeFactory2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -262006,7 +262071,7 @@ XS(_wrap_iSkeletonAnimNodeFactory2_CreateInstance) {
     {
       csRef<iSkeletonAnimNode2> rf ((csPtr<iSkeletonAnimNode2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -277483,7 +277548,7 @@ XS(_wrap_iSpriteCal3DState_GetSkeleton) {
     {
       csRef<iSkeleton> rf ((csPtr<iSkeleton>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -277734,7 +277799,7 @@ XS(_wrap_iMeshObject_Clone) {
     {
       csRef<iMeshObject> rf ((csPtr<iMeshObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -278736,7 +278801,7 @@ XS(_wrap_iMeshObjectFactory_NewInstance) {
     {
       csRef<iMeshObject> rf ((csPtr<iMeshObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -278778,7 +278843,7 @@ XS(_wrap_iMeshObjectFactory_Clone) {
     {
       csRef<iMeshObjectFactory> rf ((csPtr<iMeshObjectFactory>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -279186,7 +279251,7 @@ XS(_wrap_iMeshObjectType_NewFactory) {
     {
       csRef<iMeshObjectFactory> rf ((csPtr<iMeshObjectFactory>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -280148,7 +280213,7 @@ XS(_wrap_iThingFactoryState_AddPolygon) {
     }
     arg1 = reinterpret_cast< iThingFactoryState * >(argp1);
     {
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
       if (! SvROK (ST(1))) croak ("Argument must be an array reference");
       AV *av = (AV *) SvRV (ST(1));
       if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
@@ -283420,7 +283485,7 @@ XS(_wrap_iThingState_GetPolygonLightmap) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -287364,7 +287429,7 @@ XS(_wrap_iTerrainCellCollisionProperties_Clone) {
     {
       csRef<iTerrainCellCollisionProperties> rf ((csPtr<iTerrainCellCollisionProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -287789,7 +287854,7 @@ XS(_wrap_iTerrainCellRenderProperties_Clone) {
     {
       csRef<iTerrainCellRenderProperties> rf ((csPtr<iTerrainCellRenderProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -288322,7 +288387,7 @@ XS(_wrap_iTerrainCellFeederProperties_Clone) {
     {
       csRef<iTerrainCellFeederProperties> rf ((csPtr<iTerrainCellFeederProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -288921,7 +288986,7 @@ XS(_wrap_iTerrainDataFeeder_CreateProperties) {
     {
       csRef<iTerrainCellFeederProperties> rf ((csPtr<iTerrainCellFeederProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -289510,7 +289575,7 @@ XS(_wrap_iTerrainCollider_CreateProperties) {
     {
       csRef<iTerrainCellCollisionProperties> rf ((csPtr<iTerrainCellCollisionProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -290083,7 +290148,7 @@ XS(_wrap_iTerrainRenderer_CreateProperties) {
     {
       csRef<iTerrainCellRenderProperties> rf ((csPtr<iTerrainCellRenderProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -297980,7 +298045,7 @@ XS(_wrap_iParticleEmitter_Clone) {
     {
       csRef<iParticleEmitter> rf ((csPtr<iParticleEmitter>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -298423,7 +298488,7 @@ XS(_wrap_iParticleEffector_Clone) {
     {
       csRef<iParticleEffector> rf ((csPtr<iParticleEffector>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -300791,7 +300856,7 @@ XS(_wrap_iParticleBuiltinEmitterFactory_CreateSphere) {
     {
       csRef<iParticleBuiltinEmitterSphere> rf ((csPtr<iParticleBuiltinEmitterSphere>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -300833,7 +300898,7 @@ XS(_wrap_iParticleBuiltinEmitterFactory_CreateCone) {
     {
       csRef<iParticleBuiltinEmitterCone> rf ((csPtr<iParticleBuiltinEmitterCone>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -300875,7 +300940,7 @@ XS(_wrap_iParticleBuiltinEmitterFactory_CreateBox) {
     {
       csRef<iParticleBuiltinEmitterBox> rf ((csPtr<iParticleBuiltinEmitterBox>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -300917,7 +300982,7 @@ XS(_wrap_iParticleBuiltinEmitterFactory_CreateCylinder) {
     {
       csRef<iParticleBuiltinEmitterCylinder> rf ((csPtr<iParticleBuiltinEmitterCylinder>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -302530,7 +302595,7 @@ XS(_wrap_iParticleBuiltinEffectorFactory_CreateForce) {
     {
       csRef<iParticleBuiltinEffectorForce> rf ((csPtr<iParticleBuiltinEffectorForce>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -302572,7 +302637,7 @@ XS(_wrap_iParticleBuiltinEffectorFactory_CreateLinColor) {
     {
       csRef<iParticleBuiltinEffectorLinColor> rf ((csPtr<iParticleBuiltinEffectorLinColor>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -302642,7 +302707,7 @@ XS(_wrap_iParticleBuiltinEffectorFactory_CreateLinear) {
     {
       csRef<iParticleBuiltinEffectorLinear> rf ((csPtr<iParticleBuiltinEffectorLinear>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -312697,7 +312762,7 @@ XS(_wrap_iEngine_CreateBaseMaterial) {
     {
       csRef<iMaterial> rf ((csPtr<iMaterial>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -313868,7 +313933,7 @@ XS(_wrap_iEngine_CreateLight__SWIG_0) {
     {
       csRef<iLight> rf ((csPtr<iLight>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -313959,7 +314024,7 @@ XS(_wrap_iEngine_CreateLight__SWIG_1) {
     {
       csRef<iLight> rf ((csPtr<iLight>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314376,7 +314441,7 @@ XS(_wrap_iEngine_GetLightIterator__SWIG_0) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314420,7 +314485,7 @@ XS(_wrap_iEngine_GetLightIterator__SWIG_1) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314541,7 +314606,7 @@ XS(_wrap_iEngine_GetLightIteratorRegion) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314593,7 +314658,7 @@ XS(_wrap_iEngine_GetLightIteratorCollection__SWIG_0) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314637,7 +314702,7 @@ XS(_wrap_iEngine_GetLightIteratorCollection__SWIG_1) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -315678,7 +315743,7 @@ XS(_wrap_iEngine_GetNearbySectors__SWIG_0) {
     {
       csRef<iSectorIterator> rf ((csPtr<iSectorIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -315745,7 +315810,7 @@ XS(_wrap_iEngine_GetNearbySectors__SWIG_1) {
     {
       csRef<iSectorIterator> rf ((csPtr<iSectorIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316083,7 +316148,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316158,7 +316223,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316223,7 +316288,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_2) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316305,7 +316370,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_3) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316380,7 +316445,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_4) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316445,7 +316510,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_5) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316528,7 +316593,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_6) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316604,7 +316669,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_7) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316670,7 +316735,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_8) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316725,7 +316790,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_9) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317271,7 +317336,7 @@ XS(_wrap_iEngine_CreateSectorWallsMesh) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317334,7 +317399,7 @@ XS(_wrap_iEngine_CreateThingMesh) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317425,7 +317490,7 @@ XS(_wrap_iEngine_LoadMeshWrapper) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317549,7 +317614,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_0) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317626,7 +317691,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_1) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317701,7 +317766,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_2) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317768,7 +317833,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_3) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317852,7 +317917,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_4) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317932,7 +317997,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_5) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -318792,7 +318857,7 @@ XS(_wrap_iEngine_CreateMeshFactory__SWIG_0) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -318855,7 +318920,7 @@ XS(_wrap_iEngine_CreateMeshFactory__SWIG_1) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -318910,7 +318975,7 @@ XS(_wrap_iEngine_CreateMeshFactory__SWIG_2) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -319106,7 +319171,7 @@ XS(_wrap_iEngine_LoadMeshFactory) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -319726,7 +319791,7 @@ XS(_wrap_iEngine_GetCollections) {
     {
       csRef<iCollectionArray> rf ((csPtr<iCollectionArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -319949,7 +320014,7 @@ XS(_wrap_iEngine_CreateCamera) {
     {
       csRef<iCamera> rf ((csPtr<iCamera>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320445,7 +320510,7 @@ XS(_wrap_iEngine_CreatePortal__SWIG_0) {
     }
     arg4 = reinterpret_cast< iSector * >(argp4);
     {
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
       if (! SvROK (ST(4))) croak ("Argument must be an array reference");
       AV *av = (AV *) SvRV (ST(4));
       if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
@@ -320478,7 +320543,7 @@ XS(_wrap_iEngine_CreatePortal__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320572,7 +320637,7 @@ XS(_wrap_iEngine_CreatePortal__SWIG_1) {
     }
     arg5 = reinterpret_cast< iSector * >(argp5);
     {
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
       if (! SvROK (ST(5))) croak ("Argument must be an array reference");
       AV *av = (AV *) SvRV (ST(5));
       if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
@@ -320605,7 +320670,7 @@ XS(_wrap_iEngine_CreatePortal__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320850,7 +320915,7 @@ XS(_wrap_iEngine_CreatePortalContainer__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320915,7 +320980,7 @@ XS(_wrap_iEngine_CreatePortalContainer__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320970,7 +321035,7 @@ XS(_wrap_iEngine_CreatePortalContainer__SWIG_2) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322424,7 +322489,7 @@ XS(_wrap_iEngine_GetNearbyObjects__SWIG_0) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322501,7 +322566,7 @@ XS(_wrap_iEngine_GetNearbyObjects__SWIG_1) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322696,7 +322761,7 @@ XS(_wrap_iEngine_GetVisibleObjects__SWIG_0) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322761,7 +322826,7 @@ XS(_wrap_iEngine_GetVisibleMeshes__SWIG_0) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322826,7 +322891,7 @@ XS(_wrap_iEngine_GetVisibleObjects__SWIG_1) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322989,7 +323054,7 @@ XS(_wrap_iEngine_GetVisibleMeshes__SWIG_1) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -323133,7 +323198,7 @@ XS(_wrap_iEngine_CreateFrustumView) {
     {
       csRef<iFrustumView> rf ((csPtr<iFrustumView>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -329613,7 +329678,7 @@ XS(_wrap_iSceneNode_GetChildrenArray) {
     {
       csRef<iSceneNodeArray> rf ((csPtr<iSceneNodeArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -333204,7 +333269,7 @@ XS(_wrap_iMeshFactoryWrapper_CreateMeshWrapper) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -340804,7 +340869,7 @@ XS(_wrap_iPortalContainer_CreatePortal) {
     }
     arg1 = reinterpret_cast< iPortalContainer * >(argp1);
     {
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
       if (! SvROK (ST(1))) croak ("Argument must be an array reference");
       AV *av = (AV *) SvRV (ST(1));
       if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
@@ -341448,7 +341513,7 @@ XS(_wrap_iRenderLoopManager_Create) {
     {
       csRef<iRenderLoop> rf ((csPtr<iRenderLoop>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -341828,7 +341893,7 @@ XS(_wrap_iRenderLoopManager_Load) {
     {
       csRef<iRenderLoop> rf ((csPtr<iRenderLoop>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -355847,7 +355912,7 @@ XS(_wrap_GeneralMeshBuilder_CreateFactory__SWIG_0) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -355902,7 +355967,7 @@ XS(_wrap_GeneralMeshBuilder_CreateFactory__SWIG_1) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -356058,7 +356123,7 @@ XS(_wrap_GeneralMeshBuilder_CreateMesh__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -356132,7 +356197,7 @@ XS(_wrap_GeneralMeshBuilder_CreateMesh__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -356327,7 +356392,7 @@ XS(_wrap_GeneralMeshBuilder_CreateFactoryAndMesh__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -356403,7 +356468,7 @@ XS(_wrap_GeneralMeshBuilder_CreateFactoryAndMesh__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/home/vince/Projects/CrystalSpace/1.4/CS/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -375970,6 +376035,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactorySubMesh_GetIndices", _wrap_iAnimatedMeshFactorySubMesh_GetIndices},
 {"cspacec::iAnimatedMeshFactorySubMesh_GetIndexSetCount", _wrap_iAnimatedMeshFactorySubMesh_GetIndexSetCount},
 {"cspacec::iAnimatedMeshFactorySubMesh_GetBoneIndices", _wrap_iAnimatedMeshFactorySubMesh_GetBoneIndices},
+{"cspacec::iAnimatedMeshFactorySubMesh_GetMaterial", _wrap_iAnimatedMeshFactorySubMesh_GetMaterial},
+{"cspacec::iAnimatedMeshFactorySubMesh_SetMaterial", _wrap_iAnimatedMeshFactorySubMesh_SetMaterial},
 {"cspacec::iAnimatedMeshFactorySubMesh_scfGetVersion", _wrap_iAnimatedMeshFactorySubMesh_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshFactorySubMesh", _wrap_delete_iAnimatedMeshFactorySubMesh},
 {"cspacec::iAnimatedMesh_SetSkeleton", _wrap_iAnimatedMesh_SetSkeleton},
@@ -378288,42 +378355,42 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
   }
   
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_COMPILER_NAME", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("GCC"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PLATFORM_NAME", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("Unix"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PROCESSOR_SIZE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(64)));
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(32)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LONG_SIZE", TRUE | 0x2);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(8)));
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PROCESSOR_NAME", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("x86"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_WCHAR_T_SIZE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PACKAGE_NAME", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("crystalspace"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PACKAGE_VERSION", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("1.4.0"));
     SvREADONLY_on(sv);
@@ -378345,58 +378412,58 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_scfInterfaceMetadataList, (void*) "cspace::scfInterfaceMetadataList");
   SWIG_TypeClientData(SWIGTYPE_p_iBase, (void*) "cspace::iBase");
   SWIG_TypeClientData(SWIGTYPE_p_iSCF, (void*) "cspace::iSCF");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SCF_STATIC_CLASS_CONTEXT", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("*static*"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iFactory, (void*) "cspace::iFactory");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SCF_VERBOSE_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SCF_VERBOSE_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SCF_VERBOSE_PLUGIN_SCAN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SCF_VERBOSE_PLUGIN_SCAN)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SCF_VERBOSE_PLUGIN_LOAD", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SCF_VERBOSE_PLUGIN_LOAD)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SCF_VERBOSE_PLUGIN_REGISTER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SCF_VERBOSE_PLUGIN_REGISTER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SCF_VERBOSE_CLASS_REGISTER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SCF_VERBOSE_CLASS_REGISTER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SCF_VERBOSE_ALL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SCF_VERBOSE_ALL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_DBGHELP_BENCHMARK", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_DBGHELP_BENCHMARK)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_DBGHELP_TXTDUMP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_DBGHELP_TXTDUMP)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_DBGHELP_GFXDUMP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_DBGHELP_GFXDUMP)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_DBGHELP_STATETEST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_DBGHELP_STATETEST)));
     SvREADONLY_on(sv);
@@ -378417,27 +378484,27 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csPluginRequest, (void*) "cspace::csPluginRequest");
   SWIG_TypeClientData(SWIGTYPE_p_csInitializer, (void*) "cspace::csInitializer");
   SWIG_TypeClientData(SWIGTYPE_p_csArrayTcsPluginRequest_csArrayElementHandlerTcsPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, (void*) "cspace::csPluginRequestArray");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_REPORTER_SEVERITY_BUG", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_REPORTER_SEVERITY_ERROR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_REPORTER_SEVERITY_WARNING", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_REPORTER_SEVERITY_NOTIFY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(3)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_REPORTER_SEVERITY_DEBUG", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
@@ -378449,72 +378516,72 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iComponent, (void*) "cspace::iComponent");
   SWIG_TypeClientData(SWIGTYPE_p_iCacheManager, (void*) "cspace::iCacheManager");
   SWIG_TypeClientData(SWIGTYPE_p_csFileTime, (void*) "cspace::csFileTime");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_PATH_DIVIDER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_char  SWIG_PERL_CALL_ARGS_1(static_cast< char >(',')));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_PATH_SEPARATOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_char  SWIG_PERL_CALL_ARGS_1(static_cast< char >('/')));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_MAX_PATH_LEN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(256)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_FILE_MODE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x0000000f)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_FILE_READ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000000)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_FILE_WRITE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000001)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_FILE_APPEND", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000002)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_FILE_UNCOMPRESSED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x80000000)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_STATUS_OK", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_STATUS_OTHER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_STATUS_NOSPACE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_STATUS_RESOURCES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(3)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_STATUS_ACCESSDENIED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "VFS_STATUS_IOERROR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(5)));
     SvREADONLY_on(sv);
@@ -378528,32 +378595,32 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iObjectRegistry, (void*) "cspace::iObjectRegistry");
   SWIG_TypeClientData(SWIGTYPE_p_iObjectRegistryIterator, (void*) "cspace::iObjectRegistryIterator");
   SWIG_TypeClientData(SWIGTYPE_p_iVirtualClock, (void*) "cspace::iVirtualClock");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MAX_MOUSE_COUNT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MAX_MOUSE_AXES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(8)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MAX_MOUSE_BUTTONS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(10)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MAX_JOYSTICK_COUNT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(16)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MAX_JOYSTICK_BUTTONS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(32)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MAX_JOYSTICK_AXES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(8)));
     SvREADONLY_on(sv);
@@ -378563,87 +378630,87 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csMouseEventData, (void*) "cspace::csMouseEventData");
   SWIG_TypeClientData(SWIGTYPE_p_csJoystickEventData, (void*) "cspace::csJoystickEventData");
   SWIG_TypeClientData(SWIGTYPE_p_csCommandEventData, (void*) "cspace::csCommandEventData");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrNone", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrNone)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrLossy", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrLossy)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrNotFound", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrNotFound)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrMismatchInt", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrMismatchInt)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrMismatchUInt", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrMismatchUInt)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrMismatchFloat", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrMismatchFloat)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrMismatchBuffer", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrMismatchBuffer)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrMismatchEvent", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrMismatchEvent)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrMismatchIBase", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrMismatchIBase)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventErrUhOhUnknown", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventErrUhOhUnknown)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventAttrUnknown", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventAttrUnknown)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventAttrInt", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventAttrInt)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventAttrUInt", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventAttrUInt)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventAttrFloat", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventAttrFloat)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventAttrDatabuffer", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventAttrDatabuffer)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventAttrEvent", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventAttrEvent)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csEventAttriBase", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventAttriBase)));
     SvREADONLY_on(sv);
@@ -378657,333 +378724,333 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csJoystickEventHelper, (void*) "cspace::csJoystickEventHelper");
   SWIG_TypeClientData(SWIGTYPE_p_csInputEventHelper, (void*) "cspace::csInputEventHelper");
   SWIG_TypeClientData(SWIGTYPE_p_csCommandEventHelper, (void*) "cspace::csCommandEventHelper");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyEventTypeUp", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyEventTypeUp)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyEventTypeDown", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyEventTypeDown)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csMouseEventTypeMove", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csMouseEventTypeMove)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csMouseEventTypeUp", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csMouseEventTypeUp)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csMouseEventTypeDown", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csMouseEventTypeDown)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csMouseEventTypeClick", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csMouseEventTypeClick)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csMouseEventTypeDoubleClick", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csMouseEventTypeDoubleClick)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmbNone", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbNone)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmbLeft", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbLeft)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmbRight", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbRight)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmbMiddle", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbMiddle)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmbWheelUp", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbWheelUp)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmbWheelDown", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbWheelDown)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmbExtra1", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbExtra1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmbExtra2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbExtra2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierTypeShift", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierTypeShift)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierTypeCtrl", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierTypeCtrl)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierTypeAlt", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierTypeAlt)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierTypeCapsLock", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierTypeCapsLock)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierTypeNumLock", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierTypeNumLock)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierTypeScrollLock", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierTypeScrollLock)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierTypeLast", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierTypeLast)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierNumLeft", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierNumLeft)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierNumRight", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierNumRight)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierNumAny", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierNumAny)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p__csKeyModifiers, (void*) "cspace::csKeyModifiers");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_ESC", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(27)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_ENTER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_char  SWIG_PERL_CALL_ARGS_1(static_cast< char >('\n')));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_TAB", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_char  SWIG_PERL_CALL_ARGS_1(static_cast< char >('\t')));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_BACKSPACE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_char  SWIG_PERL_CALL_ARGS_1(static_cast< char >('\10')));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_SPACE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_char  SWIG_PERL_CALL_ARGS_1(static_cast< char >(' ')));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_SPECIAL_FIRST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x108000)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_SPECIAL_LAST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x10fffd)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_UP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x00)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_DOWN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x01)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_LEFT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x02)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_RIGHT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x03)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_PGUP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x04)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_PGDN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x05)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_HOME", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x06)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_END", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x07)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_INS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x08)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_DEL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x09)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_CONTEXT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x0a)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_PRINTSCREEN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x0b)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_PAUSE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x0c)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F1", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x10)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x11)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F3", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x12)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F4", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x13)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F5", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x14)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F6", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x15)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F7", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x16)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F8", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x17)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F9", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x18)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F10", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x19)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F11", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x1a)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_F12", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x108000+(0x1b)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_MODIFIER_FIRST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x2000)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_MODIFIER_LAST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x3fff)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_MODIFIERTYPE_SHIFT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(5)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSKEY_PAD_FLAG", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x4000)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyCharTypeNormal", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyCharTypeNormal)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csKeyCharTypeDead", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyCharTypeDead)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSEVTYPE_Keyboard", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000001)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSEVTYPE_Mouse", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000002)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSEVTYPE_Joystick", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000004)));
     SvREADONLY_on(sv);
@@ -378996,48 +379063,48 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iPluginManager, (void*) "cspace::iPluginManager");
   SWIG_TypeClientData(SWIGTYPE_p_scfImplementation1TcsObject_iObject_t, (void*) "cspace::scfObject");
   SWIG_TypeClientData(SWIGTYPE_p_csObject, (void*) "cspace::csObject");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "MAX_OUTPUT_VERTICES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(64)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIP_OUTSIDE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_CLIP_OUTSIDE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIP_CLIPPED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_CLIP_CLIPPED)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIP_INSIDE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_CLIP_INSIDE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csVertexStatus, (void*) "cspace::csVertexStatus");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VERTEX_ORIGINAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VERTEX_ORIGINAL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VERTEX_ONEDGE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VERTEX_ONEDGE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VERTEX_INSIDE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VERTEX_INSIDE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iClipper2D_clipperPoly", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iClipper2D::clipperPoly)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iClipper2D_clipperBox", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iClipper2D::clipperBox)));
     SvREADONLY_on(sv);
@@ -379045,48 +379112,48 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iClipper2D, (void*) "cspace::iClipper2D");
   SWIG_TypeClientData(SWIGTYPE_p_iPath, (void*) "cspace::iPath");
   SWIG_TypeClientData(SWIGTYPE_p_scfImplementationExt1TcsPath_csObject_iPath_t, (void*) "cspace::scfPath");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TRIMESH_CLOSED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_TRIMESH_CLOSED)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TRIMESH_NOTCLOSED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_TRIMESH_NOTCLOSED)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TRIMESH_CONVEX", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_TRIMESH_CONVEX)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TRIMESH_NOTCONVEX", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_TRIMESH_NOTCONVEX)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TRIMESH_DEFORMABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_TRIMESH_DEFORMABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iTriangleMesh, (void*) "cspace::iTriangleMesh");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csComposeNoChar", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csComposeNoChar)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csComposeNormalChar", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csComposeNormalChar)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csComposeComposedChar", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csComposeComposedChar)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csComposeUncomposeable", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csComposeUncomposeable)));
     SvREADONLY_on(sv);
@@ -379097,109 +379164,109 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iJoystickDriver, (void*) "cspace::iJoystickDriver");
   SWIG_TypeClientData(SWIGTYPE_p_iConfigFile, (void*) "cspace::iConfigFile");
   SWIG_TypeClientData(SWIGTYPE_p_iConfigIterator, (void*) "cspace::iConfigIterator");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_PriorityMin", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::PriorityMin)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_PriorityVeryLow", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::PriorityVeryLow)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_PriorityLow", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::PriorityLow)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_PriorityMedium", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::PriorityMedium)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_PriorityHigh", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::PriorityHigh)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_PriorityVeryHigh", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::PriorityVeryHigh)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_PriorityMax", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::PriorityMax)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_ConfigPriorityPlugin", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::ConfigPriorityPlugin)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_ConfigPriorityApplication", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::ConfigPriorityApplication)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_ConfigPriorityUserGlobal", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::ConfigPriorityUserGlobal)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_ConfigPriorityUserApp", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::ConfigPriorityUserApp)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iConfigManager_ConfigPriorityCmdLine", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iConfigManager::ConfigPriorityCmdLine)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iConfigManager, (void*) "cspace::iConfigManager");
   SWIG_TypeClientData(SWIGTYPE_p_iStringArray, (void*) "cspace::iStringArray");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_NODE_DOCUMENT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_NODE_DOCUMENT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_NODE_ELEMENT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_NODE_ELEMENT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_NODE_COMMENT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_NODE_COMMENT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_NODE_UNKNOWN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_NODE_UNKNOWN)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_NODE_TEXT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_NODE_TEXT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_NODE_DECLARATION", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_NODE_DECLARATION)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CHANGEABLE_NEVER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CHANGEABLE_NEWROOT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CHANGEABLE_YES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
@@ -379215,64 +379282,64 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csRadixSorter, (void*) "cspace::csRadixSorter");
   SWIG_TypeClientData(SWIGTYPE_p_csTinyDocumentSystem, (void*) "cspace::csTinyDocumentSystem");
   SWIG_TypeClientData(SWIGTYPE_p_iDataBuffer, (void*) "cspace::iDataBuffer");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_IMGFMT_MASK", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x0000ffff))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_IMGFMT_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x00000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_IMGFMT_TRUECOLOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x00000001))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_IMGFMT_PALETTED8", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x00000002))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_IMGFMT_ANY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(((0x0000ffff)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_IMGFMT_ALPHA", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x00010000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_IMGFMT_INVALID", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x80000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csimg2D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csimg2D)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csimg3D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csimg3D)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csimgCube", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csimgCube)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iImage, (void*) "cspace::iImage");
   SWIG_TypeClientData(SWIGTYPE_p_csArrayTcsImageIOFileFormatDescription_const_p_csArrayElementHandlerTcsImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, (void*) "cspace::csImageIOFileFormatDescriptions");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_IMAGEIO_LOAD", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_IMAGEIO_SAVE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
@@ -379284,24 +379351,24 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_CS__Geometry__TextureMapper, (void*) "cspace::TextureMapper");
   SWIG_TypeClientData(SWIGTYPE_p_CS__Geometry__TableTextureMapper, (void*) "cspace::TableTextureMapper");
   SWIG_TypeClientData(SWIGTYPE_p_CS__Geometry__DensityTextureMapper, (void*) "cspace::DensityTextureMapper");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "Primitives_CS_PRIMBOX_INSIDE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Geometry::Primitives::CS_PRIMBOX_INSIDE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "Primitives_CS_PRIMBOX_SMOOTH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Geometry::Primitives::CS_PRIMBOX_SMOOTH)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_CS__Geometry__Primitives, (void*) "cspace::Primitives");
   SWIG_TypeClientData(SWIGTYPE_p_csPrimitives, (void*) "cspace::csPrimitives");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "KEEP_ALL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "KEEP_USED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
@@ -379312,7 +379379,7 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iLoaderPlugin, (void*) "cspace::iLoaderPlugin");
   SWIG_TypeClientData(SWIGTYPE_p_iBinaryLoaderPlugin, (void*) "cspace::iBinaryLoaderPlugin");
   SWIG_TypeClientData(SWIGTYPE_p_iSaver, (void*) "cspace::iSaver");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SNDSYS_DATA_UNKNOWN_SIZE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(-1)));
     SvREADONLY_on(sv);
@@ -379321,17 +379388,17 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSoftwareFilter3DProperties, (void*) "cspace::iSndSysSoftwareFilter3DProperties");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSoftwareFilter3D, (void*) "cspace::iSndSysSoftwareFilter3D");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSoftwareOutputFilter, (void*) "cspace::iSndSysSoftwareOutputFilter");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SS_FILTER_LOC_RENDEROUT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SS_FILTER_LOC_RENDEROUT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SS_FILTER_LOC_SOURCEOUT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SS_FILTER_LOC_SOURCEOUT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SS_FILTER_LOC_SOURCEIN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SS_FILTER_LOC_SOURCEIN)));
     SvREADONLY_on(sv);
@@ -379341,7 +379408,7 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysLoader, (void*) "cspace::iSndSysLoader");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysWrapper, (void*) "cspace::iSndSysWrapper");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysManager, (void*) "cspace::iSndSysManager");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SNDSYS_SOURCE_DISTANCE_INFINITE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_double  SWIG_PERL_CALL_ARGS_1(static_cast< double >(-1.0)));
     SvREADONLY_on(sv);
@@ -379354,65 +379421,65 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSource3DDirectional, (void*) "cspace::iSndSysSource3DDirectional");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSource3DDoppler, (void*) "cspace::iSndSysSource3DDoppler");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysSourceSoftware3D, (void*) "cspace::iSndSysSourceSoftware3D");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSSNDSYS_SAMPLE_LITTLE_ENDIAN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSSNDSYS_SAMPLE_BIG_ENDIAN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x01)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSSNDSYS_SAMPLE_ENDIAN_MASK", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x01)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csSndSysSoundFormat, (void*) "cspace::csSndSysSoundFormat");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SNDSYS_STREAM_PAUSED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SNDSYS_STREAM_UNPAUSED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SNDSYS_STREAM_DONTLOOP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SNDSYS_STREAM_LOOP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SND3D_DISABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SND3D_DISABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SND3D_RELATIVE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SND3D_RELATIVE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SND3D_ABSOLUTE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SND3D_ABSOLUTE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysStream, (void*) "cspace::iSndSysStream");
   SWIG_TypeClientData(SWIGTYPE_p_iSndSysStreamCallback, (void*) "cspace::iSndSysStreamCallback");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SNDSYS_SOURCE_STOPPED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SNDSYS_SOURCE_PLAYING", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
@@ -379426,37 +379493,37 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iDecalTemplate, (void*) "cspace::iDecalTemplate");
   SWIG_TypeClientData(SWIGTYPE_p_iDecalBuilder, (void*) "cspace::iDecalBuilder");
   SWIG_TypeClientData(SWIGTYPE_p_iDecalManager, (void*) "cspace::iDecalManager");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csConPageUp", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csConPageUp)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csConPageDown", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csConPageDown)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csConVeryTop", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csConVeryTop)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csConVeryBottom", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csConVeryBottom)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csConNoCursor", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csConNoCursor)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csConNormalCursor", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csConNormalCursor)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csConInsertCursor", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csConInsertCursor)));
     SvREADONLY_on(sv);
@@ -379471,17 +379538,17 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iBugPlug, (void*) "cspace::iBugPlug");
   SWIG_TypeClientData(SWIGTYPE_p_csCollisionPair, (void*) "cspace::csCollisionPair");
   SWIG_TypeClientData(SWIGTYPE_p_csIntersectingTriangle, (void*) "cspace::csIntersectingTriangle");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESH_COLLIDER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MESH_COLLIDER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TERRAFORMER_COLLIDER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_TERRAFORMER_COLLIDER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TERRAIN_COLLIDER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_TERRAIN_COLLIDER)));
     SvREADONLY_on(sv);
@@ -379498,37 +379565,37 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iDynamicsCollisionCallback, (void*) "cspace::iDynamicsCollisionCallback");
   SWIG_TypeClientData(SWIGTYPE_p_iBodyGroup, (void*) "cspace::iBodyGroup");
   SWIG_TypeClientData(SWIGTYPE_p_iRigidBody, (void*) "cspace::iRigidBody");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "NO_GEOMETRY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(NO_GEOMETRY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "BOX_COLLIDER_GEOMETRY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(BOX_COLLIDER_GEOMETRY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "PLANE_COLLIDER_GEOMETRY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(PLANE_COLLIDER_GEOMETRY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "TRIMESH_COLLIDER_GEOMETRY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(TRIMESH_COLLIDER_GEOMETRY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CYLINDER_COLLIDER_GEOMETRY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CYLINDER_COLLIDER_GEOMETRY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CAPSULE_COLLIDER_GEOMETRY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CAPSULE_COLLIDER_GEOMETRY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SPHERE_COLLIDER_GEOMETRY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(SPHERE_COLLIDER_GEOMETRY)));
     SvREADONLY_on(sv);
@@ -379539,47 +379606,47 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iODEFrameUpdateCallback, (void*) "cspace::iODEFrameUpdateCallback");
   SWIG_TypeClientData(SWIGTYPE_p_iODEDynamicState, (void*) "cspace::iODEDynamicState");
   SWIG_TypeClientData(SWIGTYPE_p_iODEDynamicSystemState, (void*) "cspace::iODEDynamicSystemState");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_JOINT_TYPE_UNKNOWN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_JOINT_TYPE_UNKNOWN)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_JOINT_TYPE_BALL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_JOINT_TYPE_BALL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_JOINT_TYPE_HINGE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_JOINT_TYPE_HINGE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_JOINT_TYPE_SLIDER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_JOINT_TYPE_SLIDER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_JOINT_TYPE_CONTACT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_JOINT_TYPE_CONTACT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_JOINT_TYPE_UNIVERSAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_JOINT_TYPE_UNIVERSAL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_JOINT_TYPE_HINGE2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_JOINT_TYPE_HINGE2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_JOINT_TYPE_FIXED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_JOINT_TYPE_FIXED)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_JOINT_TYPE_AMOTOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_JOINT_TYPE_AMOTOR)));
     SvREADONLY_on(sv);
@@ -379588,22 +379655,22 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iODEGeneralJointState, (void*) "cspace::iODEGeneralJointState");
   SWIG_TypeClientData(SWIGTYPE_p_iODESliderJoint, (void*) "cspace::iODESliderJoint");
   SWIG_TypeClientData(SWIGTYPE_p_iODEUniversalJoint, (void*) "cspace::iODEUniversalJoint");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_AMOTOR_MODE_UNKNOWN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_AMOTOR_MODE_UNKNOWN)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_AMOTOR_MODE_USER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_AMOTOR_MODE_USER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_AMOTOR_MODE_EULER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_AMOTOR_MODE_EULER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ODE_AMOTOR_MODE_LAST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ODE_AMOTOR_MODE_LAST)));
     SvREADONLY_on(sv);
@@ -379612,17 +379679,17 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iODEHinge2Joint, (void*) "cspace::iODEHinge2Joint");
   SWIG_TypeClientData(SWIGTYPE_p_iODEHingeJoint, (void*) "cspace::iODEHingeJoint");
   SWIG_TypeClientData(SWIGTYPE_p_iODEBallJoint, (void*) "cspace::iODEBallJoint");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SEQUENCE_LIGHTCHANGE_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SEQUENCE_LIGHTCHANGE_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SEQUENCE_LIGHTCHANGE_LESS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SEQUENCE_LIGHTCHANGE_LESS)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SEQUENCE_LIGHTCHANGE_GREATER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SEQUENCE_LIGHTCHANGE_GREATER)));
     SvREADONLY_on(sv);
@@ -379640,32 +379707,32 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csSequenceOp, (void*) "cspace::csSequenceOp");
   SWIG_TypeClientData(SWIGTYPE_p_iSequence, (void*) "cspace::iSequence");
   SWIG_TypeClientData(SWIGTYPE_p_iSequenceManager, (void*) "cspace::iSequenceManager");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iScriptValue_tInt", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iScriptValue::tInt)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iScriptValue_tFloat", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iScriptValue::tFloat)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iScriptValue_tDouble", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iScriptValue::tDouble)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iScriptValue_tString", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iScriptValue::tString)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iScriptValue_tBool", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iScriptValue::tBool)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iScriptValue_tObject", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iScriptValue::tObject)));
     SvREADONLY_on(sv);
@@ -379679,93 +379746,93 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iTranslator, (void*) "cspace::iTranslator");
   SWIG_TypeClientData(SWIGTYPE_p_csRGBcolor, (void*) "cspace::csRGBcolor");
   SWIG_TypeClientData(SWIGTYPE_p_csRGBpixel, (void*) "cspace::csRGBpixel");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "R_COEF", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(173)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G_COEF", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(242)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "B_COEF", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(107)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "R_COEF_SQ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(299)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G_COEF_SQ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(587)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "B_COEF_SQ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(114)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iShaderVariableAccessor, (void*) "cspace::iShaderVariableAccessor");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_UNKNOWN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::UNKNOWN)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_INT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::INT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_FLOAT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::FLOAT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_TEXTURE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::TEXTURE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_RENDERBUFFER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::RENDERBUFFER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_VECTOR2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::VECTOR2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_VECTOR3", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::VECTOR3)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_VECTOR4", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::VECTOR4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_MATRIX", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::MATRIX)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_TRANSFORM", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::TRANSFORM)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_ARRAY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::ARRAY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csShaderVariable_COLOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csShaderVariable::COLOR)));
     SvREADONLY_on(sv);
@@ -379779,12 +379846,12 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_scfImplementationExt0TcsImageMemory_csImageBase_t, (void*) "cspace::csImageMemoryBase");
   SWIG_TypeClientData(SWIGTYPE_p_csImageMemory, (void*) "cspace::csImageMemory");
   SWIG_TypeClientData(SWIGTYPE_p_csImageManipulate, (void*) "cspace::csImageManipulate");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_WRITE_BASELINE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_WRITE_BASELINE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_WRITE_NOANTIALIAS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_WRITE_NOANTIALIAS)));
     SvREADONLY_on(sv);
@@ -379794,723 +379861,723 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csImageArea, (void*) "cspace::csImageArea");
   SWIG_TypeClientData(SWIGTYPE_p_iOffscreenCanvasCallback, (void*) "cspace::iOffscreenCanvasCallback");
   SWIG_TypeClientData(SWIGTYPE_p_iGraphics2D, (void*) "cspace::iGraphics2D");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSDRAW_2DGRAPHICS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000001)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSDRAW_3DGRAPHICS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000002)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSDRAW_CLEARZBUFFER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000010)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSDRAW_CLEARSCREEN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000020)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIPPER_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(-1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIPPER_OPTIONAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIPPER_TOPLEVEL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIPPER_REQUIRED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIP_NOT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIP_NEEDED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ZBUF_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ZBUF_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ZBUF_FILL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ZBUF_FILL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ZBUF_TEST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ZBUF_TEST)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ZBUF_USE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ZBUF_USE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ZBUF_EQUAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ZBUF_EQUAL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ZBUF_INVERT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ZBUF_INVERT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ZBUF_MESH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ZBUF_MESH)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ZBUF_MESH2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ZBUF_MESH2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_SPECIFIC_FIRST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_SPECIFIC_LAST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(15)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_GENERIC_FIRST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(100)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_GENERIC_LAST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((100+15))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_UNUSED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_UNUSED)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_INVALID", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_INVALID)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_POSITION", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_POSITION)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_WEIGHT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_WEIGHT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_NORMAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_NORMAL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_COLOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_COLOR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_PRIMARY_COLOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_PRIMARY_COLOR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_SECONDARY_COLOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_SECONDARY_COLOR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_FOGCOORD", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_FOGCOORD)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_TEXCOORD", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_TEXCOORD)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_TEXCOORD0", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_TEXCOORD0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_TEXCOORD1", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_TEXCOORD1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_TEXCOORD2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_TEXCOORD2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_TEXCOORD3", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_TEXCOORD3)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_TEXCOORD4", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_TEXCOORD4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_TEXCOORD5", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_TEXCOORD5)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_TEXCOORD6", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_TEXCOORD6)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_TEXCOORD7", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_TEXCOORD7)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_0", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_1", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_3", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_3)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_4", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_5", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_5)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_6", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_6)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_7", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_7)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_8", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_8)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_9", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_9)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_10", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_10)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_11", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_11)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_12", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_12)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_13", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_13)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_14", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_14)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_15", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_15)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_TYPE_AUTO", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x00000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_TYPE_BLENDOP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x40000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FLAG_BLENDOP_ALPHA", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x08000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_TYPE_MESH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x80000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_TYPE_MASK", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0xc0000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_ZERO", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_ZERO)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_ONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_ONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_SRCCOLOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_SRCCOLOR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_SRCCOLOR_INV", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_SRCCOLOR_INV)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_DSTCOLOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_DSTCOLOR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_DSTCOLOR_INV", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_DSTCOLOR_INV)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_SRCALPHA", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_SRCALPHA)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_SRCALPHA_INV", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_SRCALPHA_INV)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_DSTALPHA", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_DSTALPHA)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_DSTALPHA_INV", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_DSTALPHA_INV)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_COUNT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_COUNT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_FACT_MASK", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MIXMODE_FACT_MASK)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_ALPHATEST_AUTO", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x00000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_ALPHATEST_ENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x10000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_ALPHATEST_DISABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x20000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MIXMODE_ALPHATEST_MASK", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x30000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FX_COPY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(((0x00000000)|(0x00000000)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FX_MESH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(((0x80000000)))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FX_FLAT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x04000000))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FX_MASK_ALPHA", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0x000000FF))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FX_MASK_MIXMODE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((0xf8ffff00))));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csAlphaMode_alphaNone", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csAlphaMode::alphaNone)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csAlphaMode_alphaBinary", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csAlphaMode::alphaBinary)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csAlphaMode_alphaSmooth", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csAlphaMode::alphaSmooth)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csAlphaMode, (void*) "cspace::csAlphaMode");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTPARAM_POSITION", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTPARAM_DIFFUSE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTPARAM_SPECULAR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTPARAM_ATTENUATION", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(3)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SHADOW_VOLUME_BEGIN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SHADOW_VOLUME_PASS1", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SHADOW_VOLUME_PASS2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(3)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SHADOW_VOLUME_FAIL1", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SHADOW_VOLUME_FAIL2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(5)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SHADOW_VOLUME_USE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(6)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SHADOW_VOLUME_FINISH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(7)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_ZBUFFERMODE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_ZBUFFERMODE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_DITHERENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_DITHERENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_BILINEARMAPPINGENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_BILINEARMAPPINGENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_TRILINEARMAPPINGENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_TRILINEARMAPPINGENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_TRANSPARENCYENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_TRANSPARENCYENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_MIPMAPENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_MIPMAPENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_TEXTUREMAPPINGENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_TEXTUREMAPPINGENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_LIGHTINGENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_LIGHTINGENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_INTERLACINGENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_INTERLACINGENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_MMXENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_MMXENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_INTERPOLATIONSTEP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_INTERPOLATIONSTEP)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_MAXPOLYGONSTODRAW", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_MAXPOLYGONSTODRAW)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_GOURAUDENABLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_GOURAUDENABLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_EDGES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_EDGES)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csGraphics3DCaps, (void*) "cspace::csGraphics3DCaps");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESHTYPE_TRIANGLES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MESHTYPE_TRIANGLES)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESHTYPE_QUADS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MESHTYPE_QUADS)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESHTYPE_TRIANGLESTRIP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MESHTYPE_TRIANGLESTRIP)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESHTYPE_TRIANGLEFAN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MESHTYPE_TRIANGLEFAN)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESHTYPE_POINTS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MESHTYPE_POINTS)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESHTYPE_POINT_SPRITES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MESHTYPE_POINT_SPRITES)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESHTYPE_LINES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MESHTYPE_LINES)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESHTYPE_LINESTRIP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_MESHTYPE_LINESTRIP)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csSimpleMeshScreenspace", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csSimpleMeshScreenspace)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_OPENPORTAL_ZFILL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_OPENPORTAL_ZFILL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_OPENPORTAL_MIRROR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_OPENPORTAL_MIRROR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_OPENPORTAL_FLOAT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_OPENPORTAL_FLOAT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csSimpleRenderMesh, (void*) "cspace::csSimpleRenderMesh");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "rtaDepth", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(rtaDepth)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "rtaColor0", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(rtaColor0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "rtaNumAttachments", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(rtaNumAttachments)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iGraphics3D, (void*) "cspace::iGraphics3D");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcNone", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcNone)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcArrow", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcArrow)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcLens", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcLens)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcCross", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcCross)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcPen", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcPen)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcMove", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcMove)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcSizeNWSE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcSizeNWSE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcSizeNESW", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcSizeNESW)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcSizeNS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcSizeNS)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcSizeEW", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcSizeEW)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcStop", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcStop)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "csmcWait", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmcWait)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ALERT_ERROR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ALERT_WARNING", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ALERT_NOTE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(3)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iNativeWindowManager, (void*) "cspace::iNativeWindowManager");
   SWIG_TypeClientData(SWIGTYPE_p_iNativeWindow, (void*) "cspace::iNativeWindow");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "cullNormal", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Graphics::cullNormal)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "cullFlipped", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Graphics::cullFlipped)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "cullDisabled", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Graphics::cullDisabled)));
     SvREADONLY_on(sv);
@@ -380519,27 +380586,27 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_CS__Graphics__RenderMeshIndexRange, (void*) "cspace::RenderMeshIndexRange");
   SWIG_TypeClientData(SWIGTYPE_p_CS__Graphics__CoreRenderMesh, (void*) "cspace::CoreRenderMesh");
   SWIG_TypeClientData(SWIGTYPE_p_CS__Graphics__RenderMesh, (void*) "cspace::RenderMesh");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSFONT_LARGE", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("*large"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSFONT_ITALIC", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("*italic"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSFONT_COURIER", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("*courier"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CSFONT_SMALL", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("*small"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FONT_DEFAULT_GLYPH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0xffff)));
     SvREADONLY_on(sv);
@@ -380552,17 +380619,17 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iHalo, (void*) "cspace::iHalo");
   SWIG_TypeClientData(SWIGTYPE_p_iShaderVarStack, (void*) "cspace::iShaderVarStack");
   SWIG_TypeClientData(SWIGTYPE_p_iShaderVariableContext, (void*) "cspace::iShaderVariableContext");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "TagNeutral", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(TagNeutral)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "TagForbidden", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(TagForbidden)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "TagRequired", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(TagRequired)));
     SvREADONLY_on(sv);
@@ -380574,153 +380641,153 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iShaderCompiler, (void*) "cspace::iShaderCompiler");
   SWIG_TypeClientData(SWIGTYPE_p_csHashTcsRefTiShader_t_unsigned_long_CS__Memory__AllocatorMalloc_csArrayElementHandlerTCS__Container__HashElementTcsRefTiShader_t_unsigned_long_t_t_t, (void*) "cspace::csRefShaderStringIDHash");
   SWIG_TypeClientData(SWIGTYPE_p_csArrayTcsRefTiShader_t_csArrayElementHandlerTcsRefTiShader_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, (void*) "cspace::iShaderArray");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEX_IMG_1D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEX_IMG_1D)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEX_IMG_2D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEX_IMG_2D)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEX_IMG_3D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEX_IMG_3D)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEX_IMG_CUBEMAP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEX_IMG_CUBEMAP)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEX_IMG_RECT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEX_IMG_RECT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEXTURE_CUBE_POS_X", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEXTURE_CUBE_POS_X)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEXTURE_CUBE_NEG_X", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEXTURE_CUBE_NEG_X)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEXTURE_CUBE_POS_Y", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEXTURE_CUBE_POS_Y)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEXTURE_CUBE_NEG_Y", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEXTURE_CUBE_NEG_Y)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEXTURE_CUBE_POS_Z", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEXTURE_CUBE_POS_Z)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_CS_TEXTURE_CUBE_NEG_Z", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::CS_TEXTURE_CUBE_NEG_Z)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_RGBA8888", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::RGBA8888)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_BGRA8888", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::BGRA8888)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texType1D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texType1D)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texType2D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texType2D)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texType3D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texType3D)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texTypeCube", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texTypeCube)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_texTypeRect", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::texTypeRect)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_blitbufReadable", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::blitbufReadable)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_blitbufRetainArea", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::blitbufRetainArea)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_natureIndirect", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::natureIndirect)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTextureHandle_natureDirect", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTextureHandle::natureDirect)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iTextureHandle, (void*) "cspace::iTextureHandle");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_2D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000001)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_3D", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000002)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_NOMIPMAPS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000008)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_CLAMP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000010)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_NOFILTER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000020)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_NPOTS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000040)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_SCALE_UP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000080)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_SCALE_DOWN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000100)));
     SvREADONLY_on(sv);
@@ -380728,39 +380795,39 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iRendererLightmap, (void*) "cspace::iRendererLightmap");
   SWIG_TypeClientData(SWIGTYPE_p_iSuperLightmap, (void*) "cspace::iSuperLightmap");
   SWIG_TypeClientData(SWIGTYPE_p_iTextureManager, (void*) "cspace::iTextureManager");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MATERIAL_VARNAME_FLATCOLOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("mat flatcolor"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MATERIAL_TEXTURE_DIFFUSE", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("tex diffuse"));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iMaterial, (void*) "cspace::iMaterial");
   SWIG_TypeClientData(SWIGTYPE_p_csVector2, (void*) "cspace::csVector2");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_AXIS_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_AXIS_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_AXIS_X", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_AXIS_X)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_AXIS_Y", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_AXIS_Y)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_AXIS_Z", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_AXIS_Z)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_AXIS_W", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_AXIS_W)));
     SvREADONLY_on(sv);
@@ -380784,17 +380851,17 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csOrthoTransform, (void*) "cspace::csOrthoTransform");
   SWIG_TypeClientData(SWIGTYPE_p_csSphere, (void*) "cspace::csSphere");
   SWIG_TypeClientData(SWIGTYPE_p_csEllipsoid, (void*) "cspace::csEllipsoid");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POLY_IN", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_POLY_IN)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POLY_ON", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_POLY_ON)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POLY_OUT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_POLY_OUT)));
     SvREADONLY_on(sv);
@@ -380808,22 +380875,22 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csMath3, (void*) "cspace::csMath3");
   SWIG_TypeClientData(SWIGTYPE_p_csSquaredDist, (void*) "cspace::csSquaredDist");
   SWIG_TypeClientData(SWIGTYPE_p_csIntersect3, (void*) "cspace::csIntersect3");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POL_SAME_PLANE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_POL_SAME_PLANE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POL_FRONT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_POL_FRONT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POL_BACK", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_POL_BACK)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POL_SPLIT_NEEDED", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_POL_SPLIT_NEEDED)));
     SvREADONLY_on(sv);
@@ -380840,273 +380907,273 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_csCubicSpline, (void*) "cspace::csCubicSpline");
   SWIG_TypeClientData(SWIGTYPE_p_csBSpline, (void*) "cspace::csBSpline");
   SWIG_TypeClientData(SWIGTYPE_p_csCatmullRomSpline, (void*) "cspace::csCatmullRomSpline");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOUNDINGBOX_MAXVALUE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_double  SWIG_PERL_CALL_ARGS_1(static_cast< double >(1000000000.)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_xy", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_xy)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_xY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_xY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_Xy", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_Xy)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_XY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_XY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CENTER2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CENTER2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xy_Xy", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xy_Xy)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_Xy_xy", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_Xy_xy)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_Xy_XY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_Xy_XY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XY_Xy", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XY_Xy)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XY_xY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XY_xY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xY_XY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xY_XY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xY_xy", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xY_xy)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xy_xY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xy_xY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_csBox2, (void*) "cspace::csBox2");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_xyz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_xyz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_xyZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_xyZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_xYz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_xYz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_xYZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_xYZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_Xyz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_Xyz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_XyZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_XyZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_XYz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_XYz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CORNER_XYZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CORNER_XYZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_CENTER3", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_CENTER3)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_SIDE_x", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_SIDE_x)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_SIDE_X", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_SIDE_X)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_SIDE_y", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_SIDE_y)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_SIDE_Y", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_SIDE_Y)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_SIDE_z", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_SIDE_z)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_SIDE_Z", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_SIDE_Z)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_INSIDE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_INSIDE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_Xyz_xyz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_Xyz_xyz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xyz_Xyz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xyz_Xyz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xyz_xYz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xyz_xYz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xYz_xyz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xYz_xyz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xYz_XYz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xYz_XYz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XYz_xYz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XYz_xYz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XYz_Xyz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XYz_Xyz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_Xyz_XYz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_Xyz_XYz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_Xyz_XyZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_Xyz_XyZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XyZ_Xyz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XyZ_Xyz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XyZ_XYZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XyZ_XYZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XYZ_XyZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XYZ_XyZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XYZ_XYz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XYZ_XYz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XYz_XYZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XYz_XYZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XYZ_xYZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XYZ_xYZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xYZ_XYZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xYZ_XYZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xYZ_xYz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xYZ_xYz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xYz_xYZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xYz_xYZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xYZ_xyZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xYZ_xyZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xyZ_xYZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xyZ_xYZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xyZ_xyz", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xyZ_xyz)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xyz_xyZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xyz_xyZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_xyZ_XyZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_xyZ_XyZ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BOX_EDGE_XyZ_xyZ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BOX_EDGE_XyZ_xyZ)));
     SvREADONLY_on(sv);
@@ -381141,37 +381208,37 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iGenMeshAnimationControl1_4, (void*) "cspace::iGenMeshAnimationControl1_4");
   SWIG_TypeClientData(SWIGTYPE_p_iGenMeshAnimationControlFactory, (void*) "cspace::iGenMeshAnimationControlFactory");
   SWIG_TypeClientData(SWIGTYPE_p_iGenMeshAnimationControlType, (void*) "cspace::iGenMeshAnimationControlType");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BTT_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BTT_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BTT_SCRIPT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BTT_SCRIPT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BTT_RIGID_BODY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BTT_RIGID_BODY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BGT_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BGT_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BGT_BOX", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BGT_BOX)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BGT_SPHERE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BGT_SPHERE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_BGT_CYLINDER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_BGT_CYLINDER)));
     SvREADONLY_on(sv);
@@ -381203,12 +381270,12 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iSkeletonFactory2, (void*) "cspace::iSkeletonFactory2");
   SWIG_TypeClientData(SWIGTYPE_p_iSkeleton2, (void*) "cspace::iSkeleton2");
   SWIG_TypeClientData(SWIGTYPE_p_csSkeletalState2, (void*) "cspace::csSkeletalState2");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SYNC_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Animation::SYNC_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SYNC_FIRSTFRAME", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Animation::SYNC_FIRSTFRAME)));
     SvREADONLY_on(sv);
@@ -381238,52 +381305,52 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iSprite2DUVAnimation, (void*) "cspace::iSprite2DUVAnimation");
   SWIG_TypeClientData(SWIGTYPE_p_iSprite2DFactoryState, (void*) "cspace::iSprite2DFactoryState");
   SWIG_TypeClientData(SWIGTYPE_p_iSprite2DState, (void*) "cspace::iSprite2DState");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LIGHTING_HQ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SPR_LIGHTING_HQ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LIGHTING_LQ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SPR_LIGHTING_LQ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LIGHTING_FAST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SPR_LIGHTING_FAST)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LIGHTING_RANDOM", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_SPR_LIGHTING_RANDOM)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LIGHT_GLOBAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LIGHT_TEMPLATE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LIGHT_LOCAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LOD_GLOBAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LOD_TEMPLATE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_SPR_LOD_LOCAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
@@ -381297,48 +381364,48 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iSpriteCal3DFactoryState, (void*) "cspace::iSpriteCal3DFactoryState");
   SWIG_TypeClientData(SWIGTYPE_p_iAnimTimeUpdateHandler, (void*) "cspace::iAnimTimeUpdateHandler");
   SWIG_TypeClientData(SWIGTYPE_p_csSpriteCal3DActiveAnim, (void*) "cspace::csSpriteCal3DActiveAnim");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iSpriteCal3DState_C3D_ANIM_TYPE_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iSpriteCal3DState::C3D_ANIM_TYPE_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iSpriteCal3DState_C3D_ANIM_TYPE_IDLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iSpriteCal3DState::C3D_ANIM_TYPE_IDLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iSpriteCal3DState_C3D_ANIM_TYPE_TRAVEL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iSpriteCal3DState::C3D_ANIM_TYPE_TRAVEL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iSpriteCal3DState_C3D_ANIM_TYPE_CYCLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iSpriteCal3DState::C3D_ANIM_TYPE_CYCLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iSpriteCal3DState_C3D_ANIM_TYPE_STYLE_CYCLE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iSpriteCal3DState::C3D_ANIM_TYPE_STYLE_CYCLE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iSpriteCal3DState_C3D_ANIM_TYPE_ACTION", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iSpriteCal3DState::C3D_ANIM_TYPE_ACTION)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iSpriteCal3DState, (void*) "cspace::iSpriteCal3DState");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESH_STATICPOS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_MESH_STATICSHAPE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FACTORY_STATICSHAPE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
@@ -381348,37 +381415,37 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iMeshObjectFactory, (void*) "cspace::iMeshObjectFactory");
   SWIG_TypeClientData(SWIGTYPE_p_iMeshObjectType, (void*) "cspace::iMeshObjectType");
   SWIG_TypeClientData(SWIGTYPE_p_csPolygonRange, (void*) "cspace::csPolygonRange");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POLY_LIGHTING", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000001)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POLY_COLLDET", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000002)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POLY_VISCULL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000004)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_POLYINDEX_LAST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(-1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_THING_NOCOMPRESS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00010000)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_THING_MOVE_NEVER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_THING_MOVE_OCCASIONAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
@@ -381404,17 +381471,17 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iTerrainCellHeightDataCallback, (void*) "cspace::iTerrainCellHeightDataCallback");
   SWIG_TypeClientData(SWIGTYPE_p_iTerrainCellLoadCallback, (void*) "cspace::iTerrainCellLoadCallback");
   SWIG_TypeClientData(SWIGTYPE_p_iTerrainSystem, (void*) "cspace::iTerrainSystem");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTerrainCell_NotLoaded", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTerrainCell::NotLoaded)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTerrainCell_PreLoaded", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTerrainCell::PreLoaded)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "iTerrainCell_Loaded", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iTerrainCell::Loaded)));
     SvREADONLY_on(sv);
@@ -381422,97 +381489,97 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iTerrainCell, (void*) "cspace::iTerrainCell");
   SWIG_TypeClientData(SWIGTYPE_p_iTerrainFactoryCell, (void*) "cspace::iTerrainFactoryCell");
   SWIG_TypeClientData(SWIGTYPE_p_iTerrainFactory, (void*) "cspace::iTerrainFactory");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_SORT_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_SORT_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_SORT_DISTANCE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_SORT_DISTANCE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_SORT_DOT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_SORT_DOT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_CAMERAFACE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_CAMERAFACE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_CAMERAFACE_APPROX", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_CAMERAFACE_APPROX)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_ORIENT_COMMON", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_ORIENT_COMMON)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_ORIENT_COMMON_APPROX", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_ORIENT_COMMON_APPROX)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_ORIENT_VELOCITY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_ORIENT_VELOCITY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_ORIENT_SELF", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_ORIENT_SELF)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_ORIENT_SELF_FORWARD", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_ORIENT_SELF_FORWARD)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_ROTATE_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_ROTATE_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_ROTATE_TEXCOORD", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_ROTATE_TEXCOORD)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_ROTATE_VERTICES", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_ROTATE_VERTICES)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_INTEGRATE_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_INTEGRATE_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_INTEGRATE_LINEAR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_INTEGRATE_LINEAR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_INTEGRATE_BOTH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_INTEGRATE_BOTH)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_LOCAL_MODE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_LOCAL_MODE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_LOCAL_EMITTER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_LOCAL_EMITTER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_WORLD_MODE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_WORLD_MODE)));
     SvREADONLY_on(sv);
@@ -381525,17 +381592,17 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iParticleSystemBase, (void*) "cspace::iParticleSystemBase");
   SWIG_TypeClientData(SWIGTYPE_p_iParticleSystemFactory, (void*) "cspace::iParticleSystemFactory");
   SWIG_TypeClientData(SWIGTYPE_p_iParticleSystem, (void*) "cspace::iParticleSystem");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_BUILTIN_CENTER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_BUILTIN_CENTER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_BUILTIN_VOLUME", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_BUILTIN_VOLUME)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_BUILTIN_SURFACE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_BUILTIN_SURFACE)));
     SvREADONLY_on(sv);
@@ -381548,43 +381615,43 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iParticleBuiltinEmitterFactory, (void*) "cspace::iParticleBuiltinEmitterFactory");
   SWIG_TypeClientData(SWIGTYPE_p_iParticleBuiltinEffectorForce, (void*) "cspace::iParticleBuiltinEffectorForce");
   SWIG_TypeClientData(SWIGTYPE_p_iParticleBuiltinEffectorLinColor, (void*) "cspace::iParticleBuiltinEffectorLinColor");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_BUILTIN_SPIRAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_BUILTIN_SPIRAL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_BUILTIN_RADIALPOINT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_BUILTIN_RADIALPOINT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iParticleBuiltinEffectorVelocityField, (void*) "cspace::iParticleBuiltinEffectorVelocityField");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_MASK_MASS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_MASK_MASS)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_MASK_LINEARVELOCITY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_MASK_LINEARVELOCITY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_MASK_ANGULARVELOCITY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_MASK_ANGULARVELOCITY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_MASK_COLOR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_MASK_COLOR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_MASK_PARTICLESIZE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_MASK_PARTICLESIZE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PARTICLE_MASK_ALL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PARTICLE_MASK_ALL)));
     SvREADONLY_on(sv);
@@ -381595,72 +381662,72 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iFrustumViewUserdata, (void*) "cspace::iFrustumViewUserdata");
   SWIG_TypeClientData(SWIGTYPE_p_csFrustumContext, (void*) "cspace::csFrustumContext");
   SWIG_TypeClientData(SWIGTYPE_p_iFrustumView, (void*) "cspace::iFrustumView");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHT_ACTIVEHALO", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x80000000)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHT_DYNAMICTYPE_STATIC", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_LIGHT_DYNAMICTYPE_STATIC)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHT_DYNAMICTYPE_PSEUDO", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_LIGHT_DYNAMICTYPE_PSEUDO)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHT_DYNAMICTYPE_DYNAMIC", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_LIGHT_DYNAMICTYPE_DYNAMIC)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_DEFAULT_LIGHT_LEVEL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(20)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_NORMAL_LIGHT_LEVEL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(128)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ATTN_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ATTN_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ATTN_LINEAR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ATTN_LINEAR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ATTN_INVERSE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ATTN_INVERSE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ATTN_REALISTIC", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ATTN_REALISTIC)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ATTN_CLQ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_ATTN_CLQ)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHT_POINTLIGHT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_LIGHT_POINTLIGHT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHT_DIRECTIONAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_LIGHT_DIRECTIONAL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHT_SPOTLIGHT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_LIGHT_SPOTLIGHT)));
     SvREADONLY_on(sv);
@@ -381671,27 +381738,27 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iLightingProcessData, (void*) "cspace::iLightingProcessData");
   SWIG_TypeClientData(SWIGTYPE_p_iLightingProcessInfo, (void*) "cspace::iLightingProcessInfo");
   SWIG_TypeClientData(SWIGTYPE_p_iLightIterator, (void*) "cspace::iLightIterator");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_LINEAR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_LINEAR)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_CRYSTALSPACE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_CRYSTALSPACE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_EXP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_EXP)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_EXP2", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_EXP2)));
     SvREADONLY_on(sv);
@@ -381704,32 +381771,32 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iSector, (void*) "cspace::iSector");
   SWIG_TypeClientData(SWIGTYPE_p_iSectorList, (void*) "cspace::iSectorList");
   SWIG_TypeClientData(SWIGTYPE_p_iSectorIterator, (void*) "cspace::iSectorIterator");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENGINE_CACHE_READ", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENGINE_CACHE_WRITE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENGINE_CACHE_NOUPDATE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_RENDPRI_SORT_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_RENDPRI_SORT_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_RENDPRI_SORT_BACK2FRONT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_RENDPRI_SORT_BACK2FRONT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_RENDPRI_SORT_FRONT2BACK", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_RENDPRI_SORT_FRONT2BACK)));
     SvREADONLY_on(sv);
@@ -381751,57 +381818,57 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iArrayReadOnlyTiSceneNode_p_t, (void*) "cspace::iSceneNodeArrayReadOnly");
   SWIG_TypeClientData(SWIGTYPE_p_iSceneNodeArray, (void*) "cspace::iSceneNodeArray");
   SWIG_TypeClientData(SWIGTYPE_p_iSceneNode, (void*) "cspace::iSceneNode");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_DETAIL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_CAMERA", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_INVISIBLEMESH", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(8)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_NOSHADOWS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(16)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_NOLIGHTING", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(32)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_NOHITBEAM", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(64)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_NOCLIP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(128)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_NODECAL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(256)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_STATICLIT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(512)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTINGUPDATE_SORTRELEVANCE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTINGUPDATE_ALWAYSUPDATE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
@@ -381821,58 +381888,58 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iVisibilityObjectIterator, (void*) "cspace::iVisibilityObjectIterator");
   SWIG_TypeClientData(SWIGTYPE_p_iVisibilityCullerListener, (void*) "cspace::iVisibilityCullerListener");
   SWIG_TypeClientData(SWIGTYPE_p_iVisibilityCuller, (void*) "cspace::iVisibilityCuller");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CULLER_HINT_GOODOCCLUDER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_CULLER_HINT_BADOCCLUDER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(8)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
   SWIG_TypeClientData(SWIGTYPE_p_iVisibilityObject, (void*) "cspace::iVisibilityObject");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PORTAL_CLIPDEST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000001)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PORTAL_CLIPSTRADDLING", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000002)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PORTAL_ZFILL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000004)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PORTAL_WARP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000008)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PORTAL_MIRROR", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000010)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PORTAL_STATICDEST", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000020)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PORTAL_FLOAT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000040)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PORTAL_COLLDET", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000080)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PORTAL_VISCULL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000100)));
     SvREADONLY_on(sv);
@@ -381881,7 +381948,7 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iPortal, (void*) "cspace::iPortal");
   SWIG_TypeClientData(SWIGTYPE_p_iPortalContainer, (void*) "cspace::iPortalContainer");
   SWIG_TypeClientData(SWIGTYPE_p_iRenderStepContainer, (void*) "cspace::iRenderStepContainer");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_DEFAULT_RENDERLOOP_NAME", TRUE | 0x2);
     sv_setsv(sv, SWIG_FromCharPtr("*default"));
     SvREADONLY_on(sv);
@@ -381911,47 +381978,47 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_CS__Geometry__Capsule, (void*) "cspace::Capsule");
   SWIG_TypeClientData(SWIGTYPE_p_CS__Geometry__Sphere, (void*) "cspace::Sphere");
   SWIG_TypeClientData(SWIGTYPE_p_CS__Geometry__GeneralMeshBuilder, (void*) "cspace::GeneralMeshBuilder");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PEN_TA_TOP", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PEN_TA_TOP)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PEN_TA_BOT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PEN_TA_BOT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PEN_TA_LEFT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PEN_TA_LEFT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PEN_TA_RIGHT", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PEN_TA_RIGHT)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PEN_TA_CENTER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PEN_TA_CENTER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PEN_FILL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PEN_FILL)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PEN_SWAPCOLORS", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PEN_SWAPCOLORS)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PEN_TEXTURE_ONLY", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PEN_TEXTURE_ONLY)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "CS_PEN_TEXTURE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_PEN_TEXTURE)));
     SvREADONLY_on(sv);
@@ -381963,22 +382030,22 @@ XS(SWIG_init) {
   SWIG_TypeClientData(SWIGTYPE_p_iProcTexCallback, (void*) "cspace::iProcTexCallback");
   SWIG_TypeClientData(SWIGTYPE_p_csProcTexture, (void*) "cspace::csProcTexture");
   SWIG_TypeClientData(SWIGTYPE_p_csProcAnimated, (void*) "cspace::csProcAnimated");
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SimpleStaticLighter_CS_SHADOW_NONE", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Lighting::SimpleStaticLighter::CS_SHADOW_NONE)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SimpleStaticLighter_CS_SHADOW_CENTER", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Lighting::SimpleStaticLighter::CS_SHADOW_CENTER)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SimpleStaticLighter_CS_SHADOW_BOUNDINGBOX", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Lighting::SimpleStaticLighter::CS_SHADOW_BOUNDINGBOX)));
     SvREADONLY_on(sv);
   } while(0) /*@SWIG@*/;
-  /*@SWIG:/usr/local/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
+  /*@SWIG:/home/crystal/install/swig-1.3.33/share/swig/1.3.33/perl5/perltypemaps.swg,64,%set_constant@*/ do {
     SV *sv = get_sv((char*) SWIG_prefix "SimpleStaticLighter_CS_SHADOW_FULL", TRUE | 0x2);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::Lighting::SimpleStaticLighter::CS_SHADOW_FULL)));
     SvREADONLY_on(sv);
