@@ -83,6 +83,18 @@ void csXMLShaderCompiler::Report (int severity, const char* msg, ...)
   va_end (args);
 }
 
+void csXMLShaderCompiler::Report (int severity, iDocumentNode* node,
+							const char* msg, ...)
+{
+  va_list args;
+  va_start (args, msg);
+  csString formattedMsg;
+  formattedMsg.FormatV (msg, args);
+  synldr->Report ("crystalspace.graphics3d.shadercompiler.xmlshader", 
+    severity, node, "%s", formattedMsg.GetData());
+  va_end (args);
+}
+
 bool csXMLShaderCompiler::Initialize (iObjectRegistry* object_reg)
 {
   objectreg = object_reg;
@@ -198,22 +210,6 @@ bool csXMLShaderCompiler::PrecacheShader(iDocumentNode* templ,
   
   return result;
 }
-
-class csShaderPriorityList : public scfImplementation1<csShaderPriorityList, 
-                                                       iShaderPriorityList>
-{
-public:
-  csArray<int> priorities;
-  csShaderPriorityList () : scfImplementationType (this)
-  {
-  }
-  virtual ~csShaderPriorityList ()
-  {
-  }
-
-  virtual size_t GetCount () const { return priorities.GetSize (); }
-  virtual int GetPriority (size_t idx) const { return priorities[idx]; }
-};
 
 csPtr<iShaderPriorityList> csXMLShaderCompiler::GetPriorities (
 	iDocumentNode* templ)

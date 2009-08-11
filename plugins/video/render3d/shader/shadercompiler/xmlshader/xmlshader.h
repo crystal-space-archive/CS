@@ -74,6 +74,7 @@ public:
   bool PrecacheShader(iDocumentNode*, iHierarchicalCache*);
   
   void Report (int severity, const char* msg, ...);
+  void Report (int severity, iDocumentNode* node, const char* msg, ...);
 
   bool LoadSVBlock (iLoaderContext* ldr_context,
       iDocumentNode *node, iShaderVariableContext *context);
@@ -112,6 +113,22 @@ public:
 #define CS_TOKEN_ITEM_FILE \
   "plugins/video/render3d/shader/shadercompiler/xmlshader/xmlshader.tok"
 #include "cstool/tokenlist.h"
+};
+
+class csShaderPriorityList : public scfImplementation1<csShaderPriorityList, 
+                                                       iShaderPriorityList>
+{
+public:
+  csArray<int> priorities;
+  csShaderPriorityList () : scfImplementationType (this)
+  {
+  }
+  virtual ~csShaderPriorityList ()
+  {
+  }
+
+  virtual size_t GetCount () const { return priorities.GetSize (); }
+  virtual int GetPriority (size_t idx) const { return priorities[idx]; }
 };
 
 }
