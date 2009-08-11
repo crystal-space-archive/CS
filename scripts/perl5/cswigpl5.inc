@@ -393478,6 +393478,9 @@ XS(SWIG_init) {
     SV *sv = get_sv((char*) SWIG_prefix "iRenderManagerTargets_assumeAlwaysUsed", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iRenderManagerTargets::assumeAlwaysUsed)));
     SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iRenderManagerTargets_clearScreen", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iRenderManagerTargets::clearScreen)));
+    SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iRenderManagerTargets, (void*) "cspace::iRenderManagerTargets");
   SWIG_TypeClientData(SWIGTYPE_p_iRenderManagerPostEffects, (void*) "cspace::iRenderManagerPostEffects");
   SWIG_TypeClientData(SWIGTYPE_p_iArrayReadOnlyT_iCollection_p_t, (void*) "cspace::iSwigCollectionArray");
