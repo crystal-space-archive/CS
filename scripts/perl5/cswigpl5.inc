@@ -189290,6 +189290,43 @@ XS(_wrap_iNativeWindow_SetTitle) {
 }
 
 
+XS(_wrap_iNativeWindow_SetIcon) {
+  {
+    iNativeWindow *arg1 = (iNativeWindow *) 0 ;
+    iImage *arg2 = (iImage *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iNativeWindow_SetIcon(self,image);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iNativeWindow, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iNativeWindow_SetIcon" "', argument " "1"" of type '" "iNativeWindow *""'"); 
+    }
+    arg1 = reinterpret_cast< iNativeWindow * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iImage, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iNativeWindow_SetIcon" "', argument " "2"" of type '" "iImage *""'"); 
+    }
+    arg2 = reinterpret_cast< iImage * >(argp2);
+    (arg1)->SetIcon(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iNativeWindow) {
   {
     iNativeWindow *arg1 = (iNativeWindow *) 0 ;
@@ -387301,6 +387338,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iNativeWindowManager_Alert", _wrap_iNativeWindowManager_Alert},
 {"cspacec::delete_iNativeWindowManager", _wrap_delete_iNativeWindowManager},
 {"cspacec::iNativeWindow_SetTitle", _wrap_iNativeWindow_SetTitle},
+{"cspacec::iNativeWindow_SetIcon", _wrap_iNativeWindow_SetIcon},
 {"cspacec::delete_iNativeWindow", _wrap_delete_iNativeWindow},
 {"cspacec::GetFlippedCullMode", _wrap_GetFlippedCullMode},
 {"cspacec::AlphaTestOptions_threshold_set", _wrap_AlphaTestOptions_threshold_set},
@@ -393439,6 +393477,9 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "iRenderManagerTargets_assumeAlwaysUsed", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iRenderManagerTargets::assumeAlwaysUsed)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iRenderManagerTargets_clearScreen", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iRenderManagerTargets::clearScreen)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iRenderManagerTargets, (void*) "cspace::iRenderManagerTargets");
   SWIG_TypeClientData(SWIGTYPE_p_iRenderManagerPostEffects, (void*) "cspace::iRenderManagerPostEffects");
