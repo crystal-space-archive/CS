@@ -29,6 +29,7 @@
 #include "cstool/rviewclipper.h"
 #include "csutil/scfarray.h"
 
+#include "ivaria/reporter.h"
 #include "iengine/movable.h"
 #include "iengine/rview.h"
 #include "ivideo/graph3d.h"
@@ -63,9 +64,6 @@ csSprite2DMeshObject::csSprite2DMeshObject (csSprite2DMeshObjectFactory* factory
   material = factory->GetMaterialWrapper ();
   lighting = factory->HasLighting ();
   MixMode = factory->GetMixMode ();
-
-  scfVertices.AttachNew (new scfArrayWrap<iColoredVertices, 
-    csColoredVertices> (vertices));
 }
 
 csSprite2DMeshObject::~csSprite2DMeshObject ()
@@ -75,13 +73,13 @@ csSprite2DMeshObject::~csSprite2DMeshObject ()
 
 iColoredVertices* csSprite2DMeshObject::GetVertices ()
 {
-  if (scfVertices->GetSize () < 1)
+  if (!scfVertices.IsValid())
     return factory->GetVertices ();
   return scfVertices;
 }
 csColoredVertices* csSprite2DMeshObject::GetCsVertices ()
 {
-  if (vertices.GetSize () < 1)
+  if (!scfVertices.IsValid())
     return factory->GetCsVertices ();
   return &vertices;
 }
@@ -184,6 +182,14 @@ csRenderMesh** csSprite2DMeshObject::GetRenderMeshes (int &n,
 						      csVector3 offset)
 {
   SetupObject ();
+
+  if (!material)
+  {
+    csReport (factory->object_reg, CS_REPORTER_SEVERITY_ERROR,
+	"crystalspace.mesh.sprite2d",
+    	"Error! Trying to draw a sprite with no material!");
+    return 0;
+  }
 
   iCamera* camera = rview->GetCamera ();
 
@@ -576,6 +582,16 @@ iSprite2DUVAnimation *csSprite2DMeshObject::GetUVAnimation (
   return factory->GetUVAnimation (idx);
 }
 
+
+void csSprite2DMeshObject::EnsureVertexCopy ()
+{
+  if (!scfVertices.IsValid())
+  {
+    scfVertices.AttachNew (new scfArrayWrap<iColoredVertices, 
+      csColoredVertices> (vertices));
+    vertices = *(factory->GetCsVertices());
+  }
+}
 
 void csSprite2DMeshObject::uvAnimationControl::Advance (csTicks current_time)
 {
