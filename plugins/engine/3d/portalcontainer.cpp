@@ -1018,7 +1018,8 @@ bool csPortalContainer::HitBeamOutline (const csVector3& start,
 
 bool csPortalContainer::HitBeamObject (const csVector3& start,
 	const csVector3& end, csVector3& isect, float* pr,
-	int* polygon_idx, iMaterialWrapper** material)
+	int* polygon_idx, iMaterialWrapper** material,
+  csArray<iMaterialWrapper*>* materials)
 {
   if (material) *material = 0;
   Prepare ();
@@ -1172,7 +1173,7 @@ public:
 	    size_t lastVert = orgDest2D.GetVertexCount() - 1;
 	    for (size_t v = 0; v < orgDest2D.GetVertexCount(); v++)
 	    {
-	      if ((fabs(orgDest2D[lastVert].y - orgDest2D[v].y) > EPSILON) 
+	      if ((fabs(orgDest2D[lastVert].y - orgDest2D[v].y) > SMALL_EPSILON) 
 		&& ((y >= orgDest2D[lastVert].y && y <= orgDest2D[v].y)
 		|| (y <= orgDest2D[lastVert].y && y >= orgDest2D[v].y)))
 	      {
@@ -1268,6 +1269,7 @@ void csPortalContainer::ComputeScreenPolygons (iRenderView* rview,
 	  csPoly3D::Classify (*farplane, verts, num_verts) != CS_POL_FRONT)
         && DoPerspective (outlet, verts, num_verts, mirrored,
 	  camera_planes[i]) 
+	&& (poly2D.GetSignedArea() < 0)
         && outlet.ClipAgainst (rview->GetClipper ()))
       {
         outHelper.AddPoly (poly2D, poly3D);
@@ -1287,7 +1289,10 @@ void csPortalContainer::ComputeScreenPolygons (iRenderView* rview,
       int j;
       for (j = 0 ; j < num_vertices ; j++)
 	outlet.Add (camera_vertices[vt[j]]);
-      outHelper.AddPoly (poly2D, poly3D);
+      if (poly2D.GetSignedArea() < 0)
+	outHelper.AddPoly (poly2D, poly3D);
+      else
+	outHelper.AddEmpty ();
     }
   }
 }
