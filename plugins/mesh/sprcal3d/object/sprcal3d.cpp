@@ -97,7 +97,7 @@ static void ReportCalError (iObjectRegistry* objreg, const char* msgId,
     text << "]";
 
   csReport (objreg, CS_REPORTER_SEVERITY_ERROR, msgId,
-    text);
+    "%s", text.GetData());
 }
 
 //--------------------------------------------------------------------------
@@ -952,7 +952,7 @@ void csSpriteCal3DMeshObject::SetFactory (csSpriteCal3DMeshObjectFactory* tmpl)
     new_socket->SetMeshWrapper (0);
   }
 
-  skeleton = new csCal3dSkeleton (cal_skeleton, factory->skel_factory, this);
+  skeleton.AttachNew(new csCal3dSkeleton (cal_skeleton, factory->skel_factory, this));
 }
 
 
@@ -1169,7 +1169,7 @@ bool csSpriteCal3DMeshObject::HitBeamOutline (const csVector3& start,
 
 bool csSpriteCal3DMeshObject::HitBeamObject (const csVector3& start,
     const csVector3& end, csVector3& isect, float* pr, int* polygon_idx,
-    iMaterialWrapper** material)
+    iMaterialWrapper** material, csArray<iMaterialWrapper*>* materials)
 {
   if (material) *material = 0;
   //Checks all of the cal3d bounding boxes of each bone to see if they hit
@@ -2311,8 +2311,10 @@ csCal3dSkeleton::csCal3dSkeleton (CalSkeleton* skeleton,
   std::vector<CalBone*> cal_bones = skeleton->getVectorBone ();
   for (size_t i = 0; i < cal_bones.size (); i++)
   {
-    bones.Push (new csCal3dSkeletonBone (cal_bones[i],
-	  skel_factory->GetBone (i), this));
+    csRef<csCal3dSkeletonBone> bone;
+    bone.AttachNew(new csCal3dSkeletonBone (cal_bones[i],
+         skel_factory->GetBone (i), this));
+    bones.Push (bone);
   }
   for (size_t i = 0; i < cal_bones.size (); i++)
   {

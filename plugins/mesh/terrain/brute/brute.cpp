@@ -639,8 +639,7 @@ void csTerrBlock::DrawTest (iGraphics3D* g3d,
                             csReversibleTransform &transform,
                             iMovable *movable)
 {
-  if(detach)
-	  return;
+  if (detach) return;
 
   int clip_portal, clip_plane, clip_z_plane;
   if (!CS::RenderViewClipper::CullBBox (rview->GetRenderContext (),
@@ -2422,10 +2421,11 @@ bool csTerrainObject::HitBeamOutline (const csVector3& start,
 }
 
 bool csTerrainObject::HitBeamObject (const csVector3& start,
-                                      const csVector3& end, 
-                                      csVector3& isect, float* pr,
-                                      int* polygon_idx,
-				      iMaterialWrapper** material)
+                                     const csVector3& end, 
+                                     csVector3& isect, float* pr,
+                                     int* polygon_idx,
+				                             iMaterialWrapper** material,
+                                     csArray<iMaterialWrapper*>* materials)
 {
   if (polygon_idx) *polygon_idx = -1;
   csSegment3 seg (start, end);
