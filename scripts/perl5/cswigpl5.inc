@@ -274361,6 +274361,45 @@ XS(_wrap_iAnimatedMeshFactory_GetSocket) {
 }
 
 
+XS(_wrap_iAnimatedMeshFactory_FindSocket) {
+  {
+    iAnimatedMeshFactory *arg1 = (iAnimatedMeshFactory *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    uint result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_FindSocket(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_FindSocket" "', argument " "1"" of type '" "iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactory * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactory_FindSocket" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (uint)((iAnimatedMeshFactory const *)arg1)->FindSocket((char const *)arg2);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshFactory_scfGetVersion) {
   {
     int argvi = 0;
@@ -389533,6 +389572,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactory_CreateSocket", _wrap_iAnimatedMeshFactory_CreateSocket},
 {"cspacec::iAnimatedMeshFactory_GetSocketCount", _wrap_iAnimatedMeshFactory_GetSocketCount},
 {"cspacec::iAnimatedMeshFactory_GetSocket", _wrap_iAnimatedMeshFactory_GetSocket},
+{"cspacec::iAnimatedMeshFactory_FindSocket", _wrap_iAnimatedMeshFactory_FindSocket},
 {"cspacec::iAnimatedMeshFactory_scfGetVersion", _wrap_iAnimatedMeshFactory_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshFactory", _wrap_delete_iAnimatedMeshFactory},
 {"cspacec::iAnimatedMeshFactorySubMesh_GetIndices", _wrap_iAnimatedMeshFactorySubMesh_GetIndices},
