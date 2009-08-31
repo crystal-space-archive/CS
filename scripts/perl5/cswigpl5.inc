@@ -273174,16 +273174,23 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh__SWIG_0) {
   {
     iAnimatedMeshFactory *arg1 = (iAnimatedMeshFactory *) 0 ;
     iRenderBuffer *arg2 = (iRenderBuffer *) 0 ;
+    char *arg3 = (char *) 0 ;
+    bool arg4 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
     int res2 = 0 ;
+    int res3 ;
+    char *buf3 = 0 ;
+    int alloc3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
     int argvi = 0;
     iAnimatedMeshFactorySubMesh *result = 0 ;
     dXSARGS;
     
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iAnimatedMeshFactory_CreateSubMesh(self,indices);");
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_CreateSubMesh(self,indices,name,visible);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactory, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -273195,13 +273202,27 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "2"" of type '" "iRenderBuffer *""'"); 
     }
     arg2 = reinterpret_cast< iRenderBuffer * >(argp2);
-    result = (iAnimatedMeshFactorySubMesh *)(arg1)->CreateSubMesh(arg2);
+    res3 = SWIG_AsCharPtrAndSize(ST(2), &buf3, NULL, &alloc3);
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "3"" of type '" "char const *""'");
+    }
+    arg3 = reinterpret_cast< char * >(buf3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    result = (iAnimatedMeshFactorySubMesh *)(arg1)->CreateSubMesh(arg2,(char const *)arg3,arg4);
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 | SWIG_SHADOW); argvi++ ;
     
+    
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
     
     XSRETURN(argvi);
   fail:
     
+    
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
     
     SWIG_croak_null();
   }
@@ -273213,18 +273234,25 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh__SWIG_1) {
     iAnimatedMeshFactory *arg1 = (iAnimatedMeshFactory *) 0 ;
     csArray< iRenderBuffer * > *arg2 = 0 ;
     csArray< csArray< unsigned int > > *arg3 = 0 ;
+    char *arg4 = (char *) 0 ;
+    bool arg5 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
     int res2 = 0 ;
     void *argp3 ;
     int res3 = 0 ;
+    int res4 ;
+    char *buf4 = 0 ;
+    int alloc4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
     int argvi = 0;
     iAnimatedMeshFactorySubMesh *result = 0 ;
     dXSARGS;
     
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iAnimatedMeshFactory_CreateSubMesh(self,indices,boneIndices);");
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_CreateSubMesh(self,indices,boneIndices,name,visible);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactory, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -273247,15 +273275,29 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh__SWIG_1) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "3"" of type '" "csArray< csArray< unsigned int > > const &""'"); 
     }
     arg3 = reinterpret_cast< csArray< csArray< unsigned int > > * >(argp3);
-    result = (iAnimatedMeshFactorySubMesh *)(arg1)->CreateSubMesh((csArray< iRenderBuffer * > const &)*arg2,(csArray< csArray< unsigned int > > const &)*arg3);
+    res4 = SWIG_AsCharPtrAndSize(ST(3), &buf4, NULL, &alloc4);
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "4"" of type '" "char const *""'");
+    }
+    arg4 = reinterpret_cast< char * >(buf4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    result = (iAnimatedMeshFactorySubMesh *)(arg1)->CreateSubMesh((csArray< iRenderBuffer * > const &)*arg2,(csArray< csArray< unsigned int > > const &)*arg3,(char const *)arg4,arg5);
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 | SWIG_SHADOW); argvi++ ;
     
     
+    
+    if (alloc4 == SWIG_NEWOBJ) delete[] buf4;
     
     XSRETURN(argvi);
   fail:
     
     
+    
+    if (alloc4 == SWIG_NEWOBJ) delete[] buf4;
     
     SWIG_croak_null();
   }
@@ -273268,7 +273310,7 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh) {
   {
     unsigned long _index = 0;
     SWIG_TypeRank _rank = 0; 
-    if (items == 2) {
+    if (items == 4) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -273291,6 +273333,24 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh) {
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(2), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
       if (!_index || (_ranki < _rank)) {
         _rank = _ranki; _index = 1;
         if (_rank == _rankm) goto dispatch;
@@ -273298,7 +273358,7 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh) {
     }
   check_1:
     
-    if (items == 3) {
+    if (items == 5) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -273325,6 +273385,24 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh) {
         void *vptr = 0;
         int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csArrayT_csArrayT_unsigned_int_csArrayElementHandlerT_unsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_csArrayElementHandlerT_csArrayT_unsigned_int_csArrayElementHandlerT_unsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0);
         _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(3), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -273384,6 +273462,45 @@ XS(_wrap_iAnimatedMeshFactory_GetSubMesh) {
   fail:
     
     
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactory_FindSubMesh) {
+  {
+    iAnimatedMeshFactory *arg1 = (iAnimatedMeshFactory *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_FindSubMesh(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_FindSubMesh" "', argument " "1"" of type '" "iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactory * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactory_FindSubMesh" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = ((iAnimatedMeshFactory const *)arg1)->FindSubMesh((char const *)arg2);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     SWIG_croak_null();
   }
 }
@@ -274361,6 +274478,45 @@ XS(_wrap_iAnimatedMeshFactory_GetSocket) {
 }
 
 
+XS(_wrap_iAnimatedMeshFactory_FindSocket) {
+  {
+    iAnimatedMeshFactory *arg1 = (iAnimatedMeshFactory *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    uint result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_FindSocket(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_FindSocket" "', argument " "1"" of type '" "iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactory * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactory_FindSocket" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (uint)((iAnimatedMeshFactory const *)arg1)->FindSocket((char const *)arg2);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshFactory_scfGetVersion) {
   {
     int argvi = 0;
@@ -274572,6 +274728,34 @@ XS(_wrap_iAnimatedMeshFactorySubMesh_SetMaterial) {
     XSRETURN(argvi);
   fail:
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactorySubMesh_GetName) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_GetName(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_GetName" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    result = (char *)((iAnimatedMeshFactorySubMesh const *)arg1)->GetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -275037,6 +275221,109 @@ XS(_wrap_iAnimatedMeshSubMesh_IsRendering) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshSubMesh_GetShaderVariableContext) {
+  {
+    iAnimatedMeshSubMesh *arg1 = (iAnimatedMeshSubMesh *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    iShaderVariableContext *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshSubMesh_GetShaderVariableContext(self,buffer);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSubMesh_GetShaderVariableContext" "', argument " "1"" of type '" "iAnimatedMeshSubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSubMesh * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshSubMesh_GetShaderVariableContext" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (iShaderVariableContext *)((iAnimatedMeshSubMesh const *)arg1)->GetShaderVariableContext(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShaderVariableContext, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshSubMesh_GetMaterial) {
+  {
+    iAnimatedMeshSubMesh *arg1 = (iAnimatedMeshSubMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iMaterialWrapper *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshSubMesh_GetMaterial(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSubMesh_GetMaterial" "', argument " "1"" of type '" "iAnimatedMeshSubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSubMesh * >(argp1);
+    result = (iMaterialWrapper *)((iAnimatedMeshSubMesh const *)arg1)->GetMaterial();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshSubMesh_SetMaterial) {
+  {
+    iAnimatedMeshSubMesh *arg1 = (iAnimatedMeshSubMesh *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshSubMesh_SetMaterial(self,material);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSubMesh_SetMaterial" "', argument " "1"" of type '" "iAnimatedMeshSubMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSubMesh * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshSubMesh_SetMaterial" "', argument " "2"" of type '" "iMaterialWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
+    (arg1)->SetMaterial(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -389504,6 +389791,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_iAnimatedMeshSocket", _wrap_delete_iAnimatedMeshSocket},
 {"cspacec::iAnimatedMeshFactory_CreateSubMesh", _wrap_iAnimatedMeshFactory_CreateSubMesh},
 {"cspacec::iAnimatedMeshFactory_GetSubMesh", _wrap_iAnimatedMeshFactory_GetSubMesh},
+{"cspacec::iAnimatedMeshFactory_FindSubMesh", _wrap_iAnimatedMeshFactory_FindSubMesh},
 {"cspacec::iAnimatedMeshFactory_GetSubMeshCount", _wrap_iAnimatedMeshFactory_GetSubMeshCount},
 {"cspacec::iAnimatedMeshFactory_DeleteSubMesh", _wrap_iAnimatedMeshFactory_DeleteSubMesh},
 {"cspacec::iAnimatedMeshFactory_GetVertexCount", _wrap_iAnimatedMeshFactory_GetVertexCount},
@@ -389533,6 +389821,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactory_CreateSocket", _wrap_iAnimatedMeshFactory_CreateSocket},
 {"cspacec::iAnimatedMeshFactory_GetSocketCount", _wrap_iAnimatedMeshFactory_GetSocketCount},
 {"cspacec::iAnimatedMeshFactory_GetSocket", _wrap_iAnimatedMeshFactory_GetSocket},
+{"cspacec::iAnimatedMeshFactory_FindSocket", _wrap_iAnimatedMeshFactory_FindSocket},
 {"cspacec::iAnimatedMeshFactory_scfGetVersion", _wrap_iAnimatedMeshFactory_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshFactory", _wrap_delete_iAnimatedMeshFactory},
 {"cspacec::iAnimatedMeshFactorySubMesh_GetIndices", _wrap_iAnimatedMeshFactorySubMesh_GetIndices},
@@ -389540,6 +389829,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactorySubMesh_GetBoneIndices", _wrap_iAnimatedMeshFactorySubMesh_GetBoneIndices},
 {"cspacec::iAnimatedMeshFactorySubMesh_GetMaterial", _wrap_iAnimatedMeshFactorySubMesh_GetMaterial},
 {"cspacec::iAnimatedMeshFactorySubMesh_SetMaterial", _wrap_iAnimatedMeshFactorySubMesh_SetMaterial},
+{"cspacec::iAnimatedMeshFactorySubMesh_GetName", _wrap_iAnimatedMeshFactorySubMesh_GetName},
 {"cspacec::iAnimatedMeshFactorySubMesh_scfGetVersion", _wrap_iAnimatedMeshFactorySubMesh_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshFactorySubMesh", _wrap_delete_iAnimatedMeshFactorySubMesh},
 {"cspacec::iAnimatedMesh_SetSkeleton", _wrap_iAnimatedMesh_SetSkeleton},
@@ -389555,6 +389845,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshSubMesh_GetFactorySubMesh", _wrap_iAnimatedMeshSubMesh_GetFactorySubMesh},
 {"cspacec::iAnimatedMeshSubMesh_SetRendering", _wrap_iAnimatedMeshSubMesh_SetRendering},
 {"cspacec::iAnimatedMeshSubMesh_IsRendering", _wrap_iAnimatedMeshSubMesh_IsRendering},
+{"cspacec::iAnimatedMeshSubMesh_GetShaderVariableContext", _wrap_iAnimatedMeshSubMesh_GetShaderVariableContext},
+{"cspacec::iAnimatedMeshSubMesh_GetMaterial", _wrap_iAnimatedMeshSubMesh_GetMaterial},
+{"cspacec::iAnimatedMeshSubMesh_SetMaterial", _wrap_iAnimatedMeshSubMesh_SetMaterial},
 {"cspacec::iAnimatedMeshSubMesh_scfGetVersion", _wrap_iAnimatedMeshSubMesh_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshSubMesh", _wrap_delete_iAnimatedMeshSubMesh},
 {"cspacec::iAnimatedMeshMorphTarget_SetVertexOffsets", _wrap_iAnimatedMeshMorphTarget_SetVertexOffsets},
