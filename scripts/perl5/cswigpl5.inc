@@ -275265,6 +275265,71 @@ XS(_wrap_iAnimatedMeshSubMesh_GetShaderVariableContext) {
 }
 
 
+XS(_wrap_iAnimatedMeshSubMesh_GetMaterial) {
+  {
+    iAnimatedMeshSubMesh *arg1 = (iAnimatedMeshSubMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iMaterialWrapper *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshSubMesh_GetMaterial(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSubMesh_GetMaterial" "', argument " "1"" of type '" "iAnimatedMeshSubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSubMesh * >(argp1);
+    result = (iMaterialWrapper *)((iAnimatedMeshSubMesh const *)arg1)->GetMaterial();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshSubMesh_SetMaterial) {
+  {
+    iAnimatedMeshSubMesh *arg1 = (iAnimatedMeshSubMesh *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshSubMesh_SetMaterial(self,material);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSubMesh_SetMaterial" "', argument " "1"" of type '" "iAnimatedMeshSubMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSubMesh * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshSubMesh_SetMaterial" "', argument " "2"" of type '" "iMaterialWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
+    (arg1)->SetMaterial(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshSubMesh_scfGetVersion) {
   {
     int argvi = 0;
@@ -389781,6 +389846,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshSubMesh_SetRendering", _wrap_iAnimatedMeshSubMesh_SetRendering},
 {"cspacec::iAnimatedMeshSubMesh_IsRendering", _wrap_iAnimatedMeshSubMesh_IsRendering},
 {"cspacec::iAnimatedMeshSubMesh_GetShaderVariableContext", _wrap_iAnimatedMeshSubMesh_GetShaderVariableContext},
+{"cspacec::iAnimatedMeshSubMesh_GetMaterial", _wrap_iAnimatedMeshSubMesh_GetMaterial},
+{"cspacec::iAnimatedMeshSubMesh_SetMaterial", _wrap_iAnimatedMeshSubMesh_SetMaterial},
 {"cspacec::iAnimatedMeshSubMesh_scfGetVersion", _wrap_iAnimatedMeshSubMesh_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshSubMesh", _wrap_delete_iAnimatedMeshSubMesh},
 {"cspacec::iAnimatedMeshMorphTarget_SetVertexOffsets", _wrap_iAnimatedMeshMorphTarget_SetVertexOffsets},
