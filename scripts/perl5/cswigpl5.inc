@@ -196806,6 +196806,99 @@ XS(_wrap_delete_csShaderMetadata) {
 }
 
 
+XS(_wrap_iShaderPriorityList_GetCount) {
+  {
+    iShaderPriorityList *arg1 = (iShaderPriorityList *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iShaderPriorityList_GetCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderPriorityList, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderPriorityList_GetCount" "', argument " "1"" of type '" "iShaderPriorityList const *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderPriorityList * >(argp1);
+    result = ((iShaderPriorityList const *)arg1)->GetCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderPriorityList_GetPriority) {
+  {
+    iShaderPriorityList *arg1 = (iShaderPriorityList *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    int result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShaderPriorityList_GetPriority(self,idx);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderPriorityList, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderPriorityList_GetPriority" "', argument " "1"" of type '" "iShaderPriorityList const *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderPriorityList * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iShaderPriorityList_GetPriority" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (int)((iShaderPriorityList const *)arg1)->GetPriority(arg2);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_delete_iShaderPriorityList) {
+  {
+    iShaderPriorityList *arg1 = (iShaderPriorityList *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iShaderPriorityList(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderPriorityList, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iShaderPriorityList" "', argument " "1"" of type '" "iShaderPriorityList *""'"); 
+    }
+    arg1 = reinterpret_cast< iShaderPriorityList * >(argp1);
+    delete arg1;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iShader_QueryObject) {
   {
     iShader *arg1 = (iShader *) 0 ;
@@ -197321,6 +197414,209 @@ XS(_wrap_iShader_PushShaderVariables) {
 }
 
 
+XS(_wrap_iShader_GetPrioritiesTicket) {
+  {
+    iShader *arg1 = (iShader *) 0 ;
+    CS::Graphics::RenderMeshModes *arg2 = 0 ;
+    csShaderVariableStack *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iShader_GetPrioritiesTicket(self,modes,stack);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShader_GetPrioritiesTicket" "', argument " "1"" of type '" "iShader *""'"); 
+    }
+    arg1 = reinterpret_cast< iShader * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Graphics__RenderMeshModes,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShader_GetPrioritiesTicket" "', argument " "2"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShader_GetPrioritiesTicket" "', argument " "2"" of type '" "CS::Graphics::RenderMeshModes const &""'"); 
+    }
+    arg2 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csShaderVariableStack,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShader_GetPrioritiesTicket" "', argument " "3"" of type '" "csShaderVariableStack const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShader_GetPrioritiesTicket" "', argument " "3"" of type '" "csShaderVariableStack const &""'"); 
+    }
+    arg3 = reinterpret_cast< csShaderVariableStack * >(argp3);
+    result = (arg1)->GetPrioritiesTicket((CS::Graphics::RenderMeshModes const &)*arg2,(csShaderVariableStack const &)*arg3);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShader_GetAvailablePriorities) {
+  {
+    iShader *arg1 = (iShader *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    SwigValueWrapper< csPtr< iShaderPriorityList > > result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShader_GetAvailablePriorities(self,prioTicket);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShader_GetAvailablePriorities" "', argument " "1"" of type '" "iShader const *""'"); 
+    }
+    arg1 = reinterpret_cast< iShader * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iShader_GetAvailablePriorities" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = ((iShader const *)arg1)->GetAvailablePriorities(arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csPtr< iShaderPriorityList >(static_cast< const csPtr< iShaderPriorityList >& >(result))), SWIGTYPE_p_csPtrT_iShaderPriorityList_t, SWIG_POINTER_OWN | 0); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShader_GetTechniqueMetadata) {
+  {
+    iShader *arg1 = (iShader *) 0 ;
+    int arg2 ;
+    char *arg3 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int res3 ;
+    char *buf3 = 0 ;
+    int alloc3 = 0 ;
+    int argvi = 0;
+    SwigValueWrapper< csPtr< iString > > result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iShader_GetTechniqueMetadata(self,priority,dataKey);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShader_GetTechniqueMetadata" "', argument " "1"" of type '" "iShader const *""'"); 
+    }
+    arg1 = reinterpret_cast< iShader * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iShader_GetTechniqueMetadata" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    res3 = SWIG_AsCharPtrAndSize(ST(2), &buf3, NULL, &alloc3);
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iShader_GetTechniqueMetadata" "', argument " "3"" of type '" "char const *""'");
+    }
+    arg3 = reinterpret_cast< char * >(buf3);
+    result = ((iShader const *)arg1)->GetTechniqueMetadata(arg2,(char const *)arg3);
+    {
+      csRef<iString> rf ((csPtr<iString>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iString*) rf, SWIGTYPE_p_iString, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
+    
+    
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+    XSRETURN(argvi);
+  fail:
+    
+    
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShader_ForceTechnique) {
+  {
+    iShader *arg1 = (iShader *) 0 ;
+    int arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    SwigValueWrapper< csPtr< iShader > > result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShader_ForceTechnique(self,priority);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShader, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShader_ForceTechnique" "', argument " "1"" of type '" "iShader *""'"); 
+    }
+    arg1 = reinterpret_cast< iShader * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iShader_ForceTechnique" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    result = (arg1)->ForceTechnique(arg2);
+    {
+      csRef<iShader> rf ((csPtr<iShader>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iShader*) rf, SWIGTYPE_p_iShader, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iShader_scfGetVersion) {
   {
     int argvi = 0;
@@ -197356,99 +197652,6 @@ XS(_wrap_delete_iShader) {
     }
     arg1 = reinterpret_cast< iShader * >(argp1);
     delete_iShader(arg1);
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iShaderPriorityList_GetCount) {
-  {
-    iShaderPriorityList *arg1 = (iShaderPriorityList *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    size_t result;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: iShaderPriorityList_GetCount(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderPriorityList, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderPriorityList_GetCount" "', argument " "1"" of type '" "iShaderPriorityList const *""'"); 
-    }
-    arg1 = reinterpret_cast< iShaderPriorityList * >(argp1);
-    result = ((iShaderPriorityList const *)arg1)->GetCount();
-    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iShaderPriorityList_GetPriority) {
-  {
-    iShaderPriorityList *arg1 = (iShaderPriorityList *) 0 ;
-    size_t arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    size_t val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    int result;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iShaderPriorityList_GetPriority(self,idx);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderPriorityList, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderPriorityList_GetPriority" "', argument " "1"" of type '" "iShaderPriorityList const *""'"); 
-    }
-    arg1 = reinterpret_cast< iShaderPriorityList * >(argp1);
-    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iShaderPriorityList_GetPriority" "', argument " "2"" of type '" "size_t""'");
-    } 
-    arg2 = static_cast< size_t >(val2);
-    result = (int)((iShaderPriorityList const *)arg1)->GetPriority(arg2);
-    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_delete_iShaderPriorityList) {
-  {
-    iShaderPriorityList *arg1 = (iShaderPriorityList *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: delete_iShaderPriorityList(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iShaderPriorityList, SWIG_POINTER_DISOWN |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iShaderPriorityList" "', argument " "1"" of type '" "iShaderPriorityList *""'"); 
-    }
-    arg1 = reinterpret_cast< iShaderPriorityList * >(argp1);
-    delete arg1;
     
     
     XSRETURN(argvi);
@@ -353715,6 +353918,44 @@ XS(_wrap_iRenderManager_RenderView) {
 }
 
 
+XS(_wrap_iRenderManager_PrecacheView) {
+  {
+    iRenderManager *arg1 = (iRenderManager *) 0 ;
+    iView *arg2 = (iView *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iRenderManager_PrecacheView(self,view);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iRenderManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iRenderManager_PrecacheView" "', argument " "1"" of type '" "iRenderManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iRenderManager * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iRenderManager_PrecacheView" "', argument " "2"" of type '" "iView *""'"); 
+    }
+    arg2 = reinterpret_cast< iView * >(argp2);
+    result = (bool)(arg1)->PrecacheView(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iRenderManager_scfGetVersion) {
   {
     int argvi = 0;
@@ -388522,6 +388763,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csShaderMetadata_numberOfLights_get", _wrap_csShaderMetadata_numberOfLights_get},
 {"cspacec::new_csShaderMetadata", _wrap_new_csShaderMetadata},
 {"cspacec::delete_csShaderMetadata", _wrap_delete_csShaderMetadata},
+{"cspacec::iShaderPriorityList_GetCount", _wrap_iShaderPriorityList_GetCount},
+{"cspacec::iShaderPriorityList_GetPriority", _wrap_iShaderPriorityList_GetPriority},
+{"cspacec::delete_iShaderPriorityList", _wrap_delete_iShaderPriorityList},
 {"cspacec::iShader_QueryObject", _wrap_iShader_QueryObject},
 {"cspacec::iShader_GetFileName", _wrap_iShader_GetFileName},
 {"cspacec::iShader_SetFileName", _wrap_iShader_SetFileName},
@@ -388534,11 +388778,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iShader_GetUsedShaderVars", _wrap_iShader_GetUsedShaderVars},
 {"cspacec::iShader_GetMetadata", _wrap_iShader_GetMetadata},
 {"cspacec::iShader_PushShaderVariables", _wrap_iShader_PushShaderVariables},
+{"cspacec::iShader_GetPrioritiesTicket", _wrap_iShader_GetPrioritiesTicket},
+{"cspacec::iShader_GetAvailablePriorities", _wrap_iShader_GetAvailablePriorities},
+{"cspacec::iShader_GetTechniqueMetadata", _wrap_iShader_GetTechniqueMetadata},
+{"cspacec::iShader_ForceTechnique", _wrap_iShader_ForceTechnique},
 {"cspacec::iShader_scfGetVersion", _wrap_iShader_scfGetVersion},
 {"cspacec::delete_iShader", _wrap_delete_iShader},
-{"cspacec::iShaderPriorityList_GetCount", _wrap_iShaderPriorityList_GetCount},
-{"cspacec::iShaderPriorityList_GetPriority", _wrap_iShaderPriorityList_GetPriority},
-{"cspacec::delete_iShaderPriorityList", _wrap_delete_iShaderPriorityList},
 {"cspacec::iShaderCompiler_GetName", _wrap_iShaderCompiler_GetName},
 {"cspacec::iShaderCompiler_CompileShader", _wrap_iShaderCompiler_CompileShader},
 {"cspacec::iShaderCompiler_ValidateTemplate", _wrap_iShaderCompiler_ValidateTemplate},
@@ -391462,6 +391707,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iRenderLoopManager_scfGetVersion", _wrap_iRenderLoopManager_scfGetVersion},
 {"cspacec::delete_iRenderLoopManager", _wrap_delete_iRenderLoopManager},
 {"cspacec::iRenderManager_RenderView", _wrap_iRenderManager_RenderView},
+{"cspacec::iRenderManager_PrecacheView", _wrap_iRenderManager_PrecacheView},
 {"cspacec::iRenderManager_scfGetVersion", _wrap_iRenderManager_scfGetVersion},
 {"cspacec::delete_iRenderManager", _wrap_delete_iRenderManager},
 {"cspacec::iRenderManagerTargets_RegisterRenderTarget", _wrap_iRenderManagerTargets_RegisterRenderTarget},
@@ -393642,8 +393888,8 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iShaderManager, (void*) "cspace::iShaderManager");
   SWIG_TypeClientData(SWIGTYPE_p_csShaderMetadata, (void*) "cspace::csShaderMetadata");
-  SWIG_TypeClientData(SWIGTYPE_p_iShader, (void*) "cspace::iShader");
   SWIG_TypeClientData(SWIGTYPE_p_iShaderPriorityList, (void*) "cspace::iShaderPriorityList");
+  SWIG_TypeClientData(SWIGTYPE_p_iShader, (void*) "cspace::iShader");
   SWIG_TypeClientData(SWIGTYPE_p_iShaderCompiler, (void*) "cspace::iShaderCompiler");
   SWIG_TypeClientData(SWIGTYPE_p_csHashT_csRefT_iShader_t_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_csArrayElementHandlerT_CS__Container__HashElementT_csRefT_iShader_t_CS__StringIDT_CS__StringSetTag__General_t_t_t_t, (void*) "cspace::csRefShaderStringIDHash");
   SWIG_TypeClientData(SWIGTYPE_p_csArrayT_csRefT_iShader_t_csArrayElementHandlerT_csRefT_iShader_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, (void*) "cspace::iShaderArray");
@@ -393722,6 +393968,9 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_SCALE_DOWN", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000100)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "CS_TEXTURE_CREATE_CLEAR", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000200)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iTextureManager, (void*) "cspace::iTextureManager");
     SV *sv = get_sv((char*) SWIG_prefix "CS_MATERIAL_VARNAME_FLATCOLOR", TRUE | 0x2 | GV_ADDMULTI);
