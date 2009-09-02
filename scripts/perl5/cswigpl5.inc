@@ -15445,6 +15445,71 @@ XS(_wrap_iThreadReturn_SetWaitPtrs) {
 }
 
 
+XS(_wrap_iThreadReturn_SetJob) {
+  {
+    iThreadReturn *arg1 = (iThreadReturn *) 0 ;
+    iJob *arg2 = (iJob *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iThreadReturn_SetJob(self,job);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iThreadReturn, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iThreadReturn_SetJob" "', argument " "1"" of type '" "iThreadReturn *""'"); 
+    }
+    arg1 = reinterpret_cast< iThreadReturn * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iJob, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iThreadReturn_SetJob" "', argument " "2"" of type '" "iJob *""'"); 
+    }
+    arg2 = reinterpret_cast< iJob * >(argp2);
+    (arg1)->SetJob(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iThreadReturn_GetJob) {
+  {
+    iThreadReturn *arg1 = (iThreadReturn *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iJob *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iThreadReturn_GetJob(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iThreadReturn, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iThreadReturn_GetJob" "', argument " "1"" of type '" "iThreadReturn const *""'"); 
+    }
+    arg1 = reinterpret_cast< iThreadReturn * >(argp1);
+    result = (iJob *)((iThreadReturn const *)arg1)->GetJob();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iJob, 0 | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iThreadReturn) {
   {
     iThreadReturn *arg1 = (iThreadReturn *) 0 ;
@@ -70244,6 +70309,71 @@ XS(_wrap_csLoaderReturn_SetWaitPtrs) {
   fail:
     
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csLoaderReturn_SetJob) {
+  {
+    csLoaderReturn *arg1 = (csLoaderReturn *) 0 ;
+    iJob *arg2 = (iJob *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csLoaderReturn_SetJob(self,j);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csLoaderReturn, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csLoaderReturn_SetJob" "', argument " "1"" of type '" "csLoaderReturn *""'"); 
+    }
+    arg1 = reinterpret_cast< csLoaderReturn * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iJob, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csLoaderReturn_SetJob" "', argument " "2"" of type '" "iJob *""'"); 
+    }
+    arg2 = reinterpret_cast< iJob * >(argp2);
+    (arg1)->SetJob(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csLoaderReturn_GetJob) {
+  {
+    csLoaderReturn *arg1 = (csLoaderReturn *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iJob *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csLoaderReturn_GetJob(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csLoaderReturn, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csLoaderReturn_GetJob" "', argument " "1"" of type '" "csLoaderReturn const *""'"); 
+    }
+    arg1 = reinterpret_cast< csLoaderReturn * >(argp1);
+    result = (iJob *)((csLoaderReturn const *)arg1)->GetJob();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iJob, 0 | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -385974,6 +386104,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iThreadReturn_Copy", _wrap_iThreadReturn_Copy},
 {"cspacec::iThreadReturn_Wait", _wrap_iThreadReturn_Wait},
 {"cspacec::iThreadReturn_SetWaitPtrs", _wrap_iThreadReturn_SetWaitPtrs},
+{"cspacec::iThreadReturn_SetJob", _wrap_iThreadReturn_SetJob},
+{"cspacec::iThreadReturn_GetJob", _wrap_iThreadReturn_GetJob},
 {"cspacec::delete_iThreadReturn", _wrap_delete_iThreadReturn},
 {"cspacec::iThreadManager_Init", _wrap_iThreadManager_Init},
 {"cspacec::iThreadManager_Process", _wrap_iThreadManager_Process},
@@ -386888,6 +387020,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csLoaderReturn_Copy", _wrap_csLoaderReturn_Copy},
 {"cspacec::csLoaderReturn_Wait", _wrap_csLoaderReturn_Wait},
 {"cspacec::csLoaderReturn_SetWaitPtrs", _wrap_csLoaderReturn_SetWaitPtrs},
+{"cspacec::csLoaderReturn_SetJob", _wrap_csLoaderReturn_SetJob},
+{"cspacec::csLoaderReturn_GetJob", _wrap_csLoaderReturn_GetJob},
 {"cspacec::iSectorLoaderIterator_Next", _wrap_iSectorLoaderIterator_Next},
 {"cspacec::iSectorLoaderIterator_HasNext", _wrap_iSectorLoaderIterator_HasNext},
 {"cspacec::delete_iSectorLoaderIterator", _wrap_delete_iSectorLoaderIterator},
