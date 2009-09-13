@@ -13245,7 +13245,7 @@ XS(_wrap_iSCF_GetPluginMetadata) {
     {
       csRef<iDocument> rf ((csRef<iDocument>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -14348,7 +14348,7 @@ XS(_wrap_iSCF_QueryClassList) {
     {
       csRef<iStringArray> rf ((csRef<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -15274,7 +15274,7 @@ XS(_wrap_iDebugHelper_StateTest) {
     {
       csRef<iString> rf ((csPtr<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -15354,7 +15354,7 @@ XS(_wrap_iDebugHelper_Dump__SWIG_0) {
     {
       csRef<iString> rf ((csPtr<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -26136,7 +26136,7 @@ XS(_wrap_iReporter_GetMessageIterator) {
     {
       csRef<iReporterIterator> rf ((csPtr<iReporterIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -27041,7 +27041,7 @@ XS(_wrap_iCacheManager_ReadCache) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28249,7 +28249,7 @@ XS(_wrap_iFile_GetAllData__SWIG_0) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28293,7 +28293,7 @@ XS(_wrap_iFile_GetAllData__SWIG_1) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28700,7 +28700,7 @@ XS(_wrap_iVFS_ExpandPath__SWIG_0) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28755,7 +28755,7 @@ XS(_wrap_iVFS_ExpandPath__SWIG_1) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28935,7 +28935,7 @@ XS(_wrap_iVFS_FindFiles) {
     {
       csRef<iStringArray> rf ((csPtr<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -28996,7 +28996,7 @@ XS(_wrap_iVFS_Open) {
     {
       csRef<iFile> rf ((csPtr<iFile>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -29059,7 +29059,7 @@ XS(_wrap_iVFS_ReadFile__SWIG_0) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -29114,7 +29114,7 @@ XS(_wrap_iVFS_ReadFile__SWIG_1) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -29766,7 +29766,7 @@ XS(_wrap_iVFS_MountRoot) {
     {
       csRef<iStringArray> rf ((csRef<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -30462,7 +30462,7 @@ XS(_wrap_iVFS_GetRealPath) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -30506,7 +30506,7 @@ XS(_wrap_iVFS_GetMounts) {
     {
       csRef<iStringArray> rf ((csRef<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -30557,7 +30557,7 @@ XS(_wrap_iVFS_GetRealMountPaths) {
     {
       csRef<iStringArray> rf ((csRef<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -31070,7 +31070,7 @@ XS(_wrap_iObject_GetIterator) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -33143,7 +33143,7 @@ XS(_wrap_csQueryRegistryTag) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -37730,7 +37730,7 @@ XS(_wrap_iEventOutlet_CreateEvent) {
     {
       csRef<iEvent> rf ((csPtr<iEvent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -44326,7 +44326,7 @@ XS(_wrap_iEventQueue_CreateEventOutlet) {
     {
       csRef<iEventOutlet> rf ((csPtr<iEventOutlet>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -44448,7 +44448,7 @@ XS(_wrap_iEventQueue_CreateEvent) {
     {
       csRef<iEvent> rf ((csPtr<iEvent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -44502,7 +44502,7 @@ XS(_wrap_iEventQueue_CreateBroadcastEvent) {
     {
       csRef<iEvent> rf ((csPtr<iEvent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -44583,7 +44583,7 @@ XS(_wrap_iEventQueue_Get) {
     {
       csRef<iEvent> rf ((csPtr<iEvent>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -45507,7 +45507,7 @@ XS(_wrap_csEventNameRegistry_GetRegistry) {
     {
       csRef<iEventNameRegistry> rf ((csRef<iEventNameRegistry>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -48259,7 +48259,7 @@ XS(_wrap_iPluginManager_GetPlugins) {
     {
       csRef<iPluginIterator> rf ((csPtr<iPluginIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -48816,7 +48816,7 @@ XS(_wrap_csLoadPluginAlways__SWIG_0) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -48871,7 +48871,7 @@ XS(_wrap_csLoadPluginAlways__SWIG_1) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -49748,7 +49748,7 @@ XS(_wrap_csObject_GetIterator) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -55718,7 +55718,7 @@ XS(_wrap_iConfigFile_Enumerate__SWIG_0) {
     {
       csRef<iConfigIterator> rf ((csPtr<iConfigIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -55762,7 +55762,7 @@ XS(_wrap_iConfigFile_Enumerate__SWIG_1) {
     {
       csRef<iConfigIterator> rf ((csPtr<iConfigIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -56664,7 +56664,7 @@ XS(_wrap_iConfigFile_GetTuple) {
     {
       csRef<iStringArray> rf ((csPtr<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -57577,7 +57577,7 @@ XS(_wrap_iConfigIterator_GetTuple) {
     {
       csRef<iStringArray> rf ((csPtr<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -59486,7 +59486,7 @@ XS(_wrap_iDocumentAttributeIterator_Next) {
     {
       csRef<iDocumentAttribute> rf ((csRef<iDocumentAttribute>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -59938,7 +59938,7 @@ XS(_wrap_iDocumentNodeIterator_Next) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60288,7 +60288,7 @@ XS(_wrap_iDocumentNode_GetParent) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60330,7 +60330,7 @@ XS(_wrap_iDocumentNode_GetNodes__SWIG_0) {
     {
       csRef<iDocumentNodeIterator> rf ((csRef<iDocumentNodeIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60381,7 +60381,7 @@ XS(_wrap_iDocumentNode_GetNodes__SWIG_1) {
     {
       csRef<iDocumentNodeIterator> rf ((csRef<iDocumentNodeIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60504,7 +60504,7 @@ XS(_wrap_iDocumentNode_GetNode) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60743,7 +60743,7 @@ XS(_wrap_iDocumentNode_CreateNodeBefore__SWIG_0) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -60797,7 +60797,7 @@ XS(_wrap_iDocumentNode_CreateNodeBefore__SWIG_1) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -61016,7 +61016,7 @@ XS(_wrap_iDocumentNode_GetAttributes) {
     {
       csRef<iDocumentAttributeIterator> rf ((csRef<iDocumentAttributeIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -61067,7 +61067,7 @@ XS(_wrap_iDocumentNode_GetAttribute) {
     {
       csRef<iDocumentAttribute> rf ((csRef<iDocumentAttribute>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -61689,7 +61689,7 @@ XS(_wrap_iDocument_CreateRoot) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -61731,7 +61731,7 @@ XS(_wrap_iDocument_GetRoot) {
     {
       csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -62799,7 +62799,7 @@ XS(_wrap_iDocumentSystem_CreateDocument) {
     {
       csRef<iDocument> rf ((csRef<iDocument>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -64002,7 +64002,7 @@ XS(_wrap_csConfigFile_Enumerate__SWIG_0) {
     {
       csRef<iConfigIterator> rf ((csPtr<iConfigIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -64046,7 +64046,7 @@ XS(_wrap_csConfigFile_Enumerate__SWIG_1) {
     {
       csRef<iConfigIterator> rf ((csPtr<iConfigIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -64821,7 +64821,7 @@ XS(_wrap_csConfigFile_GetTuple) {
     {
       csRef<iStringArray> rf ((csPtr<iStringArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66119,7 +66119,7 @@ XS(_wrap_csTinyDocumentSystem_CreateDocument) {
     {
       csRef<iDocument> rf ((csRef<iDocument>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66708,7 +66708,7 @@ XS(_wrap_iImage_GetMipmap) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66780,7 +66780,7 @@ XS(_wrap_iImage_GetRawData) {
     {
       csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66886,7 +66886,7 @@ XS(_wrap_iImage_GetSubImage) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -66958,7 +66958,7 @@ XS(_wrap_iImage_GetCookedImageData) {
     {
       csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68529,7 +68529,7 @@ XS(_wrap_iImageIO_Load) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68637,7 +68637,7 @@ XS(_wrap_iImageIO_Save__SWIG_0) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68701,7 +68701,7 @@ XS(_wrap_iImageIO_Save__SWIG_1) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68773,7 +68773,7 @@ XS(_wrap_iImageIO_Save__SWIG_2) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68838,7 +68838,7 @@ XS(_wrap_iImageIO_Save__SWIG_3) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -68892,7 +68892,7 @@ XS(_wrap_iImageIO_Save__SWIG_4) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -73894,7 +73894,7 @@ XS(_wrap_CS_LOAD_PLUGIN_ALWAYS) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -74979,7 +74979,7 @@ XS(_wrap_iLoader_LoadImage__SWIG_0) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75034,7 +75034,7 @@ XS(_wrap_iLoader_LoadImage__SWIG_1) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75111,7 +75111,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_0) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75186,7 +75186,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_1) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75251,7 +75251,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_2) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75306,7 +75306,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_3) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75359,7 +75359,7 @@ XS(_wrap_iLoader_LoadSoundSysData) {
     {
       csRef<iSndSysData> rf ((csPtr<iSndSysData>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75420,7 +75420,7 @@ XS(_wrap_iLoader_LoadSoundStream) {
     {
       csRef<iSndSysStream> rf ((csPtr<iSndSysStream>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75532,7 +75532,7 @@ XS(_wrap_iLoader_LoadImage__SWIG_2) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75586,7 +75586,7 @@ XS(_wrap_iLoader_LoadImage__SWIG_3) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75824,7 +75824,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_4) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75898,7 +75898,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_5) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -75962,7 +75962,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_6) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76016,7 +76016,7 @@ XS(_wrap_iLoader_LoadTexture__SWIG_7) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76521,7 +76521,7 @@ XS(_wrap_iLoader_LoadMeshObjectFactory__SWIG_0) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76576,7 +76576,7 @@ XS(_wrap_iLoader_LoadMeshObjectFactory__SWIG_1) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76724,7 +76724,7 @@ XS(_wrap_iLoader_LoadMeshObject__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76779,7 +76779,7 @@ XS(_wrap_iLoader_LoadMeshObject__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76927,7 +76927,7 @@ XS(_wrap_iLoader_LoadShader__SWIG_0) {
     {
       csRef<iShader> rf ((csRef<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -76982,7 +76982,7 @@ XS(_wrap_iLoader_LoadShader__SWIG_1) {
     {
       csRef<iShader> rf ((csRef<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -101018,7 +101018,7 @@ XS(_wrap_iLoaderPlugin_Parse) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -101146,7 +101146,7 @@ XS(_wrap_iBinaryLoaderPlugin_Parse) {
     {
       csRef<iBase> rf ((csPtr<iBase>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -101281,7 +101281,7 @@ XS(_wrap_iSaver_SaveMapFile__SWIG_1) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -101569,7 +101569,7 @@ XS(_wrap_iSaver_SaveRegion__SWIG_0) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -103951,7 +103951,7 @@ XS(_wrap_iSndSysLoader_LoadSound__SWIG_0) {
     {
       csRef<iSndSysData> rf ((csPtr<iSndSysData>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -104005,7 +104005,7 @@ XS(_wrap_iSndSysLoader_LoadSound__SWIG_1) {
     {
       csRef<iSndSysData> rf ((csPtr<iSndSysData>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -104759,7 +104759,7 @@ XS(_wrap_iSndSysSource_GetStream) {
     {
       csRef<iSndSysStream> rf ((csRef<iSndSysStream>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -107672,7 +107672,7 @@ XS(_wrap_iSndSysRenderer_CreateStream) {
     {
       csRef<iSndSysStream> rf ((csPtr<iSndSysStream>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -107726,7 +107726,7 @@ XS(_wrap_iSndSysRenderer_CreateSource) {
     {
       csRef<iSndSysSource> rf ((csPtr<iSndSysSource>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -107846,7 +107846,7 @@ XS(_wrap_iSndSysRenderer_GetListener) {
     {
       csRef<iSndSysListener> rf ((csRef<iSndSysListener>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -110740,7 +110740,7 @@ XS(_wrap_iDecalManager_CreateDecalTemplate) {
     {
       csRef<iDecalTemplate> rf ((csRef<iDecalTemplate>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -118446,7 +118446,7 @@ XS(_wrap_iCollideSystem_CreateCollider__SWIG_0) {
     {
       csRef<iCollider> rf ((csPtr<iCollider>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -118498,7 +118498,7 @@ XS(_wrap_iCollideSystem_CreateCollider__SWIG_1) {
     {
       csRef<iCollider> rf ((csPtr<iCollider>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -118550,7 +118550,7 @@ XS(_wrap_iCollideSystem_CreateCollider__SWIG_2) {
     {
       csRef<iCollider> rf ((csPtr<iCollider>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -120288,7 +120288,7 @@ XS(_wrap_iDynamics_CreateSystem) {
     {
       csRef<iDynamicSystem> rf ((csPtr<iDynamicSystem>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -121155,7 +121155,7 @@ XS(_wrap_iDynamicSystem_CreateGroup) {
     {
       csRef<iBodyGroup> rf ((csPtr<iBodyGroup>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -121234,7 +121234,7 @@ XS(_wrap_iDynamicSystem_CreateJoint) {
     {
       csRef<iJoint> rf ((csPtr<iJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -124248,7 +124248,7 @@ XS(_wrap_iRigidBody_GetGroup) {
     {
       csRef<iBodyGroup> rf ((csRef<iBodyGroup>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -133861,7 +133861,7 @@ XS(_wrap_iODEDynamicSystemState_CreateBallJoint) {
     {
       csRef<iODEBallJoint> rf ((csPtr<iODEBallJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -133903,7 +133903,7 @@ XS(_wrap_iODEDynamicSystemState_CreateHingeJoint) {
     {
       csRef<iODEHingeJoint> rf ((csPtr<iODEHingeJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -133945,7 +133945,7 @@ XS(_wrap_iODEDynamicSystemState_CreateHinge2Joint) {
     {
       csRef<iODEHinge2Joint> rf ((csPtr<iODEHinge2Joint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -133987,7 +133987,7 @@ XS(_wrap_iODEDynamicSystemState_CreateAMotorJoint) {
     {
       csRef<iODEAMotorJoint> rf ((csPtr<iODEAMotorJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -134029,7 +134029,7 @@ XS(_wrap_iODEDynamicSystemState_CreateUniversalJoint) {
     {
       csRef<iODEUniversalJoint> rf ((csPtr<iODEUniversalJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -134071,7 +134071,7 @@ XS(_wrap_iODEDynamicSystemState_CreateSliderJoint) {
     {
       csRef<iODESliderJoint> rf ((csPtr<iODESliderJoint>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -147666,7 +147666,7 @@ XS(_wrap_iSequenceManager_NewSequence) {
     {
       csRef<iSequence> rf ((csPtr<iSequence>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -148300,7 +148300,7 @@ XS(_wrap_iScriptValue_GetString) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -148370,7 +148370,7 @@ XS(_wrap_iScriptValue_GetObject) {
     {
       csRef<iScriptObject> rf ((csRef<iScriptObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -148468,7 +148468,7 @@ XS(_wrap_iScriptObject_GetClass) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -150978,7 +150978,7 @@ XS(_wrap_iScript_New__SWIG_0) {
     {
       csRef<iScriptObject> rf ((csPtr<iScriptObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -151033,7 +151033,7 @@ XS(_wrap_iScript_New__SWIG_1) {
     {
       csRef<iScriptObject> rf ((csPtr<iScriptObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -151310,7 +151310,7 @@ XS(_wrap_iScript_NewObject) {
     {
       csRef<iScriptObject> rf ((csRef<iScriptObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -153074,7 +153074,7 @@ XS(_wrap_iTerraFormer_GetSampler__SWIG_0) {
     {
       csRef<iTerraSampler> rf ((csPtr<iTerraSampler>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -153142,7 +153142,7 @@ XS(_wrap_iTerraFormer_GetSampler__SWIG_1) {
     {
       csRef<iTerraSampler> rf ((csPtr<iTerraSampler>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -160635,7 +160635,7 @@ XS(_wrap_csImageBase_GetMipmap) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -160743,7 +160743,7 @@ XS(_wrap_csImageBase_GetSubImage) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -160815,7 +160815,7 @@ XS(_wrap_csImageBase_GetCookedImageData) {
     {
       csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -162467,7 +162467,7 @@ XS(_wrap_csImageMemory_GetRawData) {
     {
       csRef<iDataBuffer> rf ((csRef<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -163000,7 +163000,7 @@ XS(_wrap_csImageMemory_GetMipmap) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -163871,7 +163871,7 @@ XS(_wrap_csImageManipulate_Rescale__SWIG_0) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -163935,7 +163935,7 @@ XS(_wrap_csImageManipulate_Rescale__SWIG_1) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164109,7 +164109,7 @@ XS(_wrap_csImageManipulate_Mipmap__SWIG_0) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164163,7 +164163,7 @@ XS(_wrap_csImageManipulate_Mipmap__SWIG_1) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164306,7 +164306,7 @@ XS(_wrap_csImageManipulate_Blur__SWIG_0) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164350,7 +164350,7 @@ XS(_wrap_csImageManipulate_Blur__SWIG_1) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164495,7 +164495,7 @@ XS(_wrap_csImageManipulate_Crop) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164561,7 +164561,7 @@ XS(_wrap_csImageManipulate_Sharpen__SWIG_0) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164615,7 +164615,7 @@ XS(_wrap_csImageManipulate_Sharpen__SWIG_1) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164772,7 +164772,7 @@ XS(_wrap_csImageManipulate_TransformColor) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -164818,7 +164818,7 @@ XS(_wrap_csImageManipulate_Gray) {
     {
       csRef<iImage> rf ((csRef<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -169047,7 +169047,7 @@ XS(_wrap_iGraphics2D_ScreenShot) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -170173,7 +170173,7 @@ XS(_wrap_iGraphics2D_CreateOffscreenCanvas) {
     {
       csRef<iGraphics2D> rf ((csPtr<iGraphics2D>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -179261,7 +179261,7 @@ XS(_wrap_iFont_GetGlyphBitmap) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -179326,7 +179326,7 @@ XS(_wrap_iFont_GetGlyphAlphaBitmap) {
     {
       csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -179736,7 +179736,7 @@ XS(_wrap_iFontServer_LoadFont__SWIG_0) {
     {
       csRef<iFont> rf ((csPtr<iFont>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -179791,7 +179791,7 @@ XS(_wrap_iFontServer_LoadFont__SWIG_1) {
     {
       csRef<iFont> rf ((csPtr<iFont>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -182741,7 +182741,7 @@ XS(_wrap_iShaderCompiler_CompileShader__SWIG_0) {
     {
       csRef<iShader> rf ((csPtr<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -182805,7 +182805,7 @@ XS(_wrap_iShaderCompiler_CompileShader__SWIG_1) {
     {
       csRef<iShader> rf ((csPtr<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -185089,7 +185089,7 @@ XS(_wrap_iShaderArray_Pop) {
     {
       csRef<iShader> rf ((csRef<iShader>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -187999,7 +187999,7 @@ XS(_wrap_iSuperLightmap_Dump) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -188121,7 +188121,7 @@ XS(_wrap_iTextureManager_RegisterTexture__SWIG_0) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -188185,7 +188185,7 @@ XS(_wrap_iTextureManager_RegisterTexture__SWIG_1) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -188389,7 +188389,7 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_0) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -188484,7 +188484,7 @@ XS(_wrap_iTextureManager_CreateTexture__SWIG_1) {
     {
       csRef<iTextureHandle> rf ((csPtr<iTextureHandle>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -243614,7 +243614,7 @@ XS(_wrap_iObjectModel_GetTriangleDataIterator) {
     {
       csRef<iTriangleMeshIterator> rf ((csPtr<iTriangleMeshIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -244909,7 +244909,7 @@ XS(_wrap_iGeneralMeshCommonState_GetRenderBufferName) {
     {
       csRef<iString> rf ((csRef<iString>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -256156,16 +256156,23 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh__SWIG_0) {
   {
     iAnimatedMeshFactory *arg1 = (iAnimatedMeshFactory *) 0 ;
     iRenderBuffer *arg2 = (iRenderBuffer *) 0 ;
+    char *arg3 = (char *) 0 ;
+    bool arg4 ;
     iAnimatedMeshFactorySubMesh *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
     int res2 = 0 ;
+    int res3 ;
+    char *buf3 = 0 ;
+    int alloc3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iAnimatedMeshFactory_CreateSubMesh(self,indices);");
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_CreateSubMesh(self,indices,name,visible);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactory, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -256177,13 +256184,27 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "2"" of type '" "iRenderBuffer *""'"); 
     }
     arg2 = reinterpret_cast< iRenderBuffer * >(argp2);
-    result = (iAnimatedMeshFactorySubMesh *)(arg1)->CreateSubMesh(arg2);
+    res3 = SWIG_AsCharPtrAndSize(ST(2), &buf3, NULL, &alloc3);
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "3"" of type '" "char const *""'");
+    }
+    arg3 = reinterpret_cast< char * >(buf3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    result = (iAnimatedMeshFactorySubMesh *)(arg1)->CreateSubMesh(arg2,(char const *)arg3,arg4);
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 | SWIG_SHADOW); argvi++ ;
     
+    
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
     
     XSRETURN(argvi);
   fail:
     
+    
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
     
     SWIG_croak_null();
   }
@@ -256195,6 +256216,8 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh__SWIG_1) {
     iAnimatedMeshFactory *arg1 = (iAnimatedMeshFactory *) 0 ;
     csArray<iRenderBuffer * > *arg2 = 0 ;
     csArray<csArray<unsigned int > > *arg3 = 0 ;
+    char *arg4 = (char *) 0 ;
+    bool arg5 ;
     iAnimatedMeshFactorySubMesh *result = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -256202,11 +256225,16 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh__SWIG_1) {
     int res2 = 0 ;
     void *argp3 ;
     int res3 = 0 ;
+    int res4 ;
+    char *buf4 = 0 ;
+    int alloc4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iAnimatedMeshFactory_CreateSubMesh(self,indices,boneIndices);");
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_CreateSubMesh(self,indices,boneIndices,name,visible);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactory, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -256229,15 +256257,29 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh__SWIG_1) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "3"" of type '" "csArray<csArray<unsigned int > > const &""'"); 
     }
     arg3 = reinterpret_cast< csArray<csArray<unsigned int > > * >(argp3);
-    result = (iAnimatedMeshFactorySubMesh *)(arg1)->CreateSubMesh((csArray<iRenderBuffer * > const &)*arg2,(csArray<csArray<unsigned int > > const &)*arg3);
+    res4 = SWIG_AsCharPtrAndSize(ST(3), &buf4, NULL, &alloc4);
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "4"" of type '" "char const *""'");
+    }
+    arg4 = reinterpret_cast< char * >(buf4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iAnimatedMeshFactory_CreateSubMesh" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    result = (iAnimatedMeshFactorySubMesh *)(arg1)->CreateSubMesh((csArray<iRenderBuffer * > const &)*arg2,(csArray<csArray<unsigned int > > const &)*arg3,(char const *)arg4,arg5);
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 | SWIG_SHADOW); argvi++ ;
     
     
+    
+    if (alloc4 == SWIG_NEWOBJ) delete[] buf4;
     
     XSRETURN(argvi);
   fail:
     
     
+    
+    if (alloc4 == SWIG_NEWOBJ) delete[] buf4;
     
     SWIG_croak_null();
   }
@@ -256250,7 +256292,7 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh) {
   {
     unsigned long _index = 0;
     SWIG_TypeRank _rank = 0; 
-    if (items == 2) {
+    if (items == 4) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -256273,6 +256315,24 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh) {
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(2), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
       if (!_index || (_ranki < _rank)) {
         _rank = _ranki; _index = 1;
         if (_rank == _rankm) goto dispatch;
@@ -256280,7 +256340,7 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh) {
     }
   check_1:
     
-    if (items == 3) {
+    if (items == 5) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -256307,6 +256367,24 @@ XS(_wrap_iAnimatedMeshFactory_CreateSubMesh) {
         void *vptr = 0;
         int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csArrayTcsArrayTunsigned_int_csArrayElementHandlerTunsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_csArrayElementHandlerTcsArrayTunsigned_int_csArrayElementHandlerTunsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityDefault_t, 0);
         _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(3), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
       }
       if (!_v) goto check_2;
       _ranki += _v*_pi;
@@ -256366,6 +256444,45 @@ XS(_wrap_iAnimatedMeshFactory_GetSubMesh) {
   fail:
     
     
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactory_FindSubMesh) {
+  {
+    iAnimatedMeshFactory *arg1 = (iAnimatedMeshFactory *) 0 ;
+    char *arg2 = (char *) 0 ;
+    size_t result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_FindSubMesh(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_FindSubMesh" "', argument " "1"" of type '" "iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactory * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactory_FindSubMesh" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = ((iAnimatedMeshFactory const *)arg1)->FindSubMesh((char const *)arg2);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
     SWIG_croak_null();
   }
 }
@@ -257343,6 +257460,45 @@ XS(_wrap_iAnimatedMeshFactory_GetSocket) {
 }
 
 
+XS(_wrap_iAnimatedMeshFactory_FindSocket) {
+  {
+    iAnimatedMeshFactory *arg1 = (iAnimatedMeshFactory *) 0 ;
+    char *arg2 = (char *) 0 ;
+    uint result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_FindSocket(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_FindSocket" "', argument " "1"" of type '" "iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactory * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactory_FindSocket" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (uint)((iAnimatedMeshFactory const *)arg1)->FindSocket((char const *)arg2);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshFactory_scfGetVersion) {
   {
     int result;
@@ -257555,6 +257711,34 @@ XS(_wrap_iAnimatedMeshFactorySubMesh_SetMaterial) {
     XSRETURN(argvi);
   fail:
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactorySubMesh_GetName) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    char *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_GetName(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_GetName" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    result = (char *)((iAnimatedMeshFactorySubMesh const *)arg1)->GetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -258022,6 +258206,109 @@ XS(_wrap_iAnimatedMeshSubMesh_IsRendering) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshSubMesh_GetShaderVariableContext) {
+  {
+    iAnimatedMeshSubMesh *arg1 = (iAnimatedMeshSubMesh *) 0 ;
+    size_t arg2 ;
+    iShaderVariableContext *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshSubMesh_GetShaderVariableContext(self,buffer);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSubMesh_GetShaderVariableContext" "', argument " "1"" of type '" "iAnimatedMeshSubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSubMesh * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshSubMesh_GetShaderVariableContext" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (iShaderVariableContext *)((iAnimatedMeshSubMesh const *)arg1)->GetShaderVariableContext(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShaderVariableContext, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshSubMesh_GetMaterial) {
+  {
+    iAnimatedMeshSubMesh *arg1 = (iAnimatedMeshSubMesh *) 0 ;
+    iMaterialWrapper *result = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshSubMesh_GetMaterial(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSubMesh_GetMaterial" "', argument " "1"" of type '" "iAnimatedMeshSubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSubMesh * >(argp1);
+    result = (iMaterialWrapper *)((iAnimatedMeshSubMesh const *)arg1)->GetMaterial();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshSubMesh_SetMaterial) {
+  {
+    iAnimatedMeshSubMesh *arg1 = (iAnimatedMeshSubMesh *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshSubMesh_SetMaterial(self,material);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSubMesh_SetMaterial" "', argument " "1"" of type '" "iAnimatedMeshSubMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSubMesh * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshSubMesh_SetMaterial" "', argument " "2"" of type '" "iMaterialWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
+    (arg1)->SetMaterial(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -259201,7 +259488,7 @@ XS(_wrap_iSkeletonFactory2_CreateSkeleton) {
     {
       csRef<iSkeleton2> rf ((csPtr<iSkeleton2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -260597,7 +260884,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreateInstance) {
     {
       csRef<iSkeletonAnimPacket2> rf ((csPtr<iSkeletonAnimPacket2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -260886,7 +261173,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreateAnimationNode) {
     {
       csRef<iSkeletonAnimationNodeFactory2> rf ((csPtr<iSkeletonAnimationNodeFactory2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -260939,7 +261226,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreateBlendNode) {
     {
       csRef<iSkeletonBlendNodeFactory2> rf ((csPtr<iSkeletonBlendNodeFactory2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -260992,7 +261279,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreatePriorityNode) {
     {
       csRef<iSkeletonPriorityNodeFactory2> rf ((csPtr<iSkeletonPriorityNodeFactory2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -261084,7 +261371,7 @@ XS(_wrap_iSkeletonAnimPacketFactory2_CreateFSMNode) {
     {
       csRef<iSkeletonFSMNodeFactory2> rf ((csPtr<iSkeletonFSMNodeFactory2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -262071,7 +262358,7 @@ XS(_wrap_iSkeletonAnimNodeFactory2_CreateInstance) {
     {
       csRef<iSkeletonAnimNode2> rf ((csPtr<iSkeletonAnimNode2>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -277548,7 +277835,7 @@ XS(_wrap_iSpriteCal3DState_GetSkeleton) {
     {
       csRef<iSkeleton> rf ((csPtr<iSkeleton>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -277799,7 +278086,7 @@ XS(_wrap_iMeshObject_Clone) {
     {
       csRef<iMeshObject> rf ((csPtr<iMeshObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -278801,7 +279088,7 @@ XS(_wrap_iMeshObjectFactory_NewInstance) {
     {
       csRef<iMeshObject> rf ((csPtr<iMeshObject>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -278843,7 +279130,7 @@ XS(_wrap_iMeshObjectFactory_Clone) {
     {
       csRef<iMeshObjectFactory> rf ((csPtr<iMeshObjectFactory>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -279251,7 +279538,7 @@ XS(_wrap_iMeshObjectType_NewFactory) {
     {
       csRef<iMeshObjectFactory> rf ((csPtr<iMeshObjectFactory>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -280213,7 +280500,7 @@ XS(_wrap_iThingFactoryState_AddPolygon) {
     }
     arg1 = reinterpret_cast< iThingFactoryState * >(argp1);
     {
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
       if (! SvROK (ST(1))) croak ("Argument must be an array reference");
       AV *av = (AV *) SvRV (ST(1));
       if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
@@ -283485,7 +283772,7 @@ XS(_wrap_iThingState_GetPolygonLightmap) {
     {
       csRef<iImage> rf ((csPtr<iImage>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -287429,7 +287716,7 @@ XS(_wrap_iTerrainCellCollisionProperties_Clone) {
     {
       csRef<iTerrainCellCollisionProperties> rf ((csPtr<iTerrainCellCollisionProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -287854,7 +288141,7 @@ XS(_wrap_iTerrainCellRenderProperties_Clone) {
     {
       csRef<iTerrainCellRenderProperties> rf ((csPtr<iTerrainCellRenderProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -288387,7 +288674,7 @@ XS(_wrap_iTerrainCellFeederProperties_Clone) {
     {
       csRef<iTerrainCellFeederProperties> rf ((csPtr<iTerrainCellFeederProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -288986,7 +289273,7 @@ XS(_wrap_iTerrainDataFeeder_CreateProperties) {
     {
       csRef<iTerrainCellFeederProperties> rf ((csPtr<iTerrainCellFeederProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -289575,7 +289862,7 @@ XS(_wrap_iTerrainCollider_CreateProperties) {
     {
       csRef<iTerrainCellCollisionProperties> rf ((csPtr<iTerrainCellCollisionProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -290148,7 +290435,7 @@ XS(_wrap_iTerrainRenderer_CreateProperties) {
     {
       csRef<iTerrainCellRenderProperties> rf ((csPtr<iTerrainCellRenderProperties>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -298045,7 +298332,7 @@ XS(_wrap_iParticleEmitter_Clone) {
     {
       csRef<iParticleEmitter> rf ((csPtr<iParticleEmitter>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -298488,7 +298775,7 @@ XS(_wrap_iParticleEffector_Clone) {
     {
       csRef<iParticleEffector> rf ((csPtr<iParticleEffector>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -300856,7 +301143,7 @@ XS(_wrap_iParticleBuiltinEmitterFactory_CreateSphere) {
     {
       csRef<iParticleBuiltinEmitterSphere> rf ((csPtr<iParticleBuiltinEmitterSphere>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -300898,7 +301185,7 @@ XS(_wrap_iParticleBuiltinEmitterFactory_CreateCone) {
     {
       csRef<iParticleBuiltinEmitterCone> rf ((csPtr<iParticleBuiltinEmitterCone>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -300940,7 +301227,7 @@ XS(_wrap_iParticleBuiltinEmitterFactory_CreateBox) {
     {
       csRef<iParticleBuiltinEmitterBox> rf ((csPtr<iParticleBuiltinEmitterBox>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -300982,7 +301269,7 @@ XS(_wrap_iParticleBuiltinEmitterFactory_CreateCylinder) {
     {
       csRef<iParticleBuiltinEmitterCylinder> rf ((csPtr<iParticleBuiltinEmitterCylinder>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -302595,7 +302882,7 @@ XS(_wrap_iParticleBuiltinEffectorFactory_CreateForce) {
     {
       csRef<iParticleBuiltinEffectorForce> rf ((csPtr<iParticleBuiltinEffectorForce>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -302637,7 +302924,7 @@ XS(_wrap_iParticleBuiltinEffectorFactory_CreateLinColor) {
     {
       csRef<iParticleBuiltinEffectorLinColor> rf ((csPtr<iParticleBuiltinEffectorLinColor>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -302707,7 +302994,7 @@ XS(_wrap_iParticleBuiltinEffectorFactory_CreateLinear) {
     {
       csRef<iParticleBuiltinEffectorLinear> rf ((csPtr<iParticleBuiltinEffectorLinear>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -312762,7 +313049,7 @@ XS(_wrap_iEngine_CreateBaseMaterial) {
     {
       csRef<iMaterial> rf ((csPtr<iMaterial>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -313933,7 +314220,7 @@ XS(_wrap_iEngine_CreateLight__SWIG_0) {
     {
       csRef<iLight> rf ((csPtr<iLight>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314024,7 +314311,7 @@ XS(_wrap_iEngine_CreateLight__SWIG_1) {
     {
       csRef<iLight> rf ((csPtr<iLight>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314441,7 +314728,7 @@ XS(_wrap_iEngine_GetLightIterator__SWIG_0) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314485,7 +314772,7 @@ XS(_wrap_iEngine_GetLightIterator__SWIG_1) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314606,7 +314893,7 @@ XS(_wrap_iEngine_GetLightIteratorRegion) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314658,7 +314945,7 @@ XS(_wrap_iEngine_GetLightIteratorCollection__SWIG_0) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -314702,7 +314989,7 @@ XS(_wrap_iEngine_GetLightIteratorCollection__SWIG_1) {
     {
       csRef<iLightIterator> rf ((csPtr<iLightIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -315743,7 +316030,7 @@ XS(_wrap_iEngine_GetNearbySectors__SWIG_0) {
     {
       csRef<iSectorIterator> rf ((csPtr<iSectorIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -315810,7 +316097,7 @@ XS(_wrap_iEngine_GetNearbySectors__SWIG_1) {
     {
       csRef<iSectorIterator> rf ((csPtr<iSectorIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316148,7 +316435,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316223,7 +316510,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316288,7 +316575,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_2) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316370,7 +316657,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_3) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316445,7 +316732,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_4) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316510,7 +316797,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_5) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316593,7 +316880,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_6) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316669,7 +316956,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_7) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316735,7 +317022,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_8) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -316790,7 +317077,7 @@ XS(_wrap_iEngine_CreateMeshWrapper__SWIG_9) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317336,7 +317623,7 @@ XS(_wrap_iEngine_CreateSectorWallsMesh) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317399,7 +317686,7 @@ XS(_wrap_iEngine_CreateThingMesh) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317490,7 +317777,7 @@ XS(_wrap_iEngine_LoadMeshWrapper) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317614,7 +317901,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_0) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317691,7 +317978,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_1) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317766,7 +318053,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_2) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317833,7 +318120,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_3) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317917,7 +318204,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_4) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -317997,7 +318284,7 @@ XS(_wrap_iEngine_GetNearbyMeshes__SWIG_5) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -318857,7 +319144,7 @@ XS(_wrap_iEngine_CreateMeshFactory__SWIG_0) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -318920,7 +319207,7 @@ XS(_wrap_iEngine_CreateMeshFactory__SWIG_1) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -318975,7 +319262,7 @@ XS(_wrap_iEngine_CreateMeshFactory__SWIG_2) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -319171,7 +319458,7 @@ XS(_wrap_iEngine_LoadMeshFactory) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -319791,7 +320078,7 @@ XS(_wrap_iEngine_GetCollections) {
     {
       csRef<iCollectionArray> rf ((csPtr<iCollectionArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320014,7 +320301,7 @@ XS(_wrap_iEngine_CreateCamera) {
     {
       csRef<iCamera> rf ((csPtr<iCamera>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320510,7 +320797,7 @@ XS(_wrap_iEngine_CreatePortal__SWIG_0) {
     }
     arg4 = reinterpret_cast< iSector * >(argp4);
     {
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
       if (! SvROK (ST(4))) croak ("Argument must be an array reference");
       AV *av = (AV *) SvRV (ST(4));
       if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
@@ -320543,7 +320830,7 @@ XS(_wrap_iEngine_CreatePortal__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320637,7 +320924,7 @@ XS(_wrap_iEngine_CreatePortal__SWIG_1) {
     }
     arg5 = reinterpret_cast< iSector * >(argp5);
     {
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
       if (! SvROK (ST(5))) croak ("Argument must be an array reference");
       AV *av = (AV *) SvRV (ST(5));
       if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
@@ -320670,7 +320957,7 @@ XS(_wrap_iEngine_CreatePortal__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320915,7 +321202,7 @@ XS(_wrap_iEngine_CreatePortalContainer__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -320980,7 +321267,7 @@ XS(_wrap_iEngine_CreatePortalContainer__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -321035,7 +321322,7 @@ XS(_wrap_iEngine_CreatePortalContainer__SWIG_2) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322489,7 +322776,7 @@ XS(_wrap_iEngine_GetNearbyObjects__SWIG_0) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322566,7 +322853,7 @@ XS(_wrap_iEngine_GetNearbyObjects__SWIG_1) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322761,7 +323048,7 @@ XS(_wrap_iEngine_GetVisibleObjects__SWIG_0) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322826,7 +323113,7 @@ XS(_wrap_iEngine_GetVisibleMeshes__SWIG_0) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -322891,7 +323178,7 @@ XS(_wrap_iEngine_GetVisibleObjects__SWIG_1) {
     {
       csRef<iObjectIterator> rf ((csPtr<iObjectIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -323054,7 +323341,7 @@ XS(_wrap_iEngine_GetVisibleMeshes__SWIG_1) {
     {
       csRef<iMeshWrapperIterator> rf ((csPtr<iMeshWrapperIterator>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -323198,7 +323485,7 @@ XS(_wrap_iEngine_CreateFrustumView) {
     {
       csRef<iFrustumView> rf ((csPtr<iFrustumView>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -329678,7 +329965,7 @@ XS(_wrap_iSceneNode_GetChildrenArray) {
     {
       csRef<iSceneNodeArray> rf ((csPtr<iSceneNodeArray>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -333269,7 +333556,7 @@ XS(_wrap_iMeshFactoryWrapper_CreateMeshWrapper) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -340869,7 +341156,7 @@ XS(_wrap_iPortalContainer_CreatePortal) {
     }
     arg1 = reinterpret_cast< iPortalContainer * >(argp1);
     {
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,417,TYPEMAP_IN_ARRAY_BODY@*/
       if (! SvROK (ST(1))) croak ("Argument must be an array reference");
       AV *av = (AV *) SvRV (ST(1));
       if (SvTYPE (av) != SVt_PVAV) croak ("Argument must be an array reference");
@@ -341513,7 +341800,7 @@ XS(_wrap_iRenderLoopManager_Create) {
     {
       csRef<iRenderLoop> rf ((csPtr<iRenderLoop>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -341893,7 +342180,7 @@ XS(_wrap_iRenderLoopManager_Load) {
     {
       csRef<iRenderLoop> rf ((csPtr<iRenderLoop>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -355912,7 +356199,7 @@ XS(_wrap_GeneralMeshBuilder_CreateFactory__SWIG_0) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -355967,7 +356254,7 @@ XS(_wrap_GeneralMeshBuilder_CreateFactory__SWIG_1) {
     {
       csRef<iMeshFactoryWrapper> rf ((csPtr<iMeshFactoryWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -356123,7 +356410,7 @@ XS(_wrap_GeneralMeshBuilder_CreateMesh__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -356197,7 +356484,7 @@ XS(_wrap_GeneralMeshBuilder_CreateMesh__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -356392,7 +356679,7 @@ XS(_wrap_GeneralMeshBuilder_CreateFactoryAndMesh__SWIG_0) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -356468,7 +356755,7 @@ XS(_wrap_GeneralMeshBuilder_CreateFactoryAndMesh__SWIG_1) {
     {
       csRef<iMeshWrapper> rf ((csPtr<iMeshWrapper>&)result); /* explicit cast */
       ST(argvi) = sv_newmortal ();
-      /*@SWIG:/tmp/tmp1/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
+      /*@SWIG:/tmp/tmp2/V1.4/include/bindings/perl/perlpre.i,137,TYPEMAP_OUT_csRef_BODY@*/
       if (rf.IsValid ())
       {
         // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
@@ -376001,6 +376288,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_iAnimatedMeshSocket", _wrap_delete_iAnimatedMeshSocket},
 {"cspacec::iAnimatedMeshFactory_CreateSubMesh", _wrap_iAnimatedMeshFactory_CreateSubMesh},
 {"cspacec::iAnimatedMeshFactory_GetSubMesh", _wrap_iAnimatedMeshFactory_GetSubMesh},
+{"cspacec::iAnimatedMeshFactory_FindSubMesh", _wrap_iAnimatedMeshFactory_FindSubMesh},
 {"cspacec::iAnimatedMeshFactory_GetSubMeshCount", _wrap_iAnimatedMeshFactory_GetSubMeshCount},
 {"cspacec::iAnimatedMeshFactory_DeleteSubMesh", _wrap_iAnimatedMeshFactory_DeleteSubMesh},
 {"cspacec::iAnimatedMeshFactory_GetVertexCount", _wrap_iAnimatedMeshFactory_GetVertexCount},
@@ -376030,6 +376318,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactory_CreateSocket", _wrap_iAnimatedMeshFactory_CreateSocket},
 {"cspacec::iAnimatedMeshFactory_GetSocketCount", _wrap_iAnimatedMeshFactory_GetSocketCount},
 {"cspacec::iAnimatedMeshFactory_GetSocket", _wrap_iAnimatedMeshFactory_GetSocket},
+{"cspacec::iAnimatedMeshFactory_FindSocket", _wrap_iAnimatedMeshFactory_FindSocket},
 {"cspacec::iAnimatedMeshFactory_scfGetVersion", _wrap_iAnimatedMeshFactory_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshFactory", _wrap_delete_iAnimatedMeshFactory},
 {"cspacec::iAnimatedMeshFactorySubMesh_GetIndices", _wrap_iAnimatedMeshFactorySubMesh_GetIndices},
@@ -376037,6 +376326,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactorySubMesh_GetBoneIndices", _wrap_iAnimatedMeshFactorySubMesh_GetBoneIndices},
 {"cspacec::iAnimatedMeshFactorySubMesh_GetMaterial", _wrap_iAnimatedMeshFactorySubMesh_GetMaterial},
 {"cspacec::iAnimatedMeshFactorySubMesh_SetMaterial", _wrap_iAnimatedMeshFactorySubMesh_SetMaterial},
+{"cspacec::iAnimatedMeshFactorySubMesh_GetName", _wrap_iAnimatedMeshFactorySubMesh_GetName},
 {"cspacec::iAnimatedMeshFactorySubMesh_scfGetVersion", _wrap_iAnimatedMeshFactorySubMesh_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshFactorySubMesh", _wrap_delete_iAnimatedMeshFactorySubMesh},
 {"cspacec::iAnimatedMesh_SetSkeleton", _wrap_iAnimatedMesh_SetSkeleton},
@@ -376052,6 +376342,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshSubMesh_GetFactorySubMesh", _wrap_iAnimatedMeshSubMesh_GetFactorySubMesh},
 {"cspacec::iAnimatedMeshSubMesh_SetRendering", _wrap_iAnimatedMeshSubMesh_SetRendering},
 {"cspacec::iAnimatedMeshSubMesh_IsRendering", _wrap_iAnimatedMeshSubMesh_IsRendering},
+{"cspacec::iAnimatedMeshSubMesh_GetShaderVariableContext", _wrap_iAnimatedMeshSubMesh_GetShaderVariableContext},
+{"cspacec::iAnimatedMeshSubMesh_GetMaterial", _wrap_iAnimatedMeshSubMesh_GetMaterial},
+{"cspacec::iAnimatedMeshSubMesh_SetMaterial", _wrap_iAnimatedMeshSubMesh_SetMaterial},
 {"cspacec::iAnimatedMeshSubMesh_scfGetVersion", _wrap_iAnimatedMeshSubMesh_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshSubMesh", _wrap_delete_iAnimatedMeshSubMesh},
 {"cspacec::iAnimatedMeshMorphTarget_SetVertexOffsets", _wrap_iAnimatedMeshMorphTarget_SetVertexOffsets},
