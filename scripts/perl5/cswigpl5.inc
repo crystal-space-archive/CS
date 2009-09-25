@@ -183152,6 +183152,90 @@ XS(_wrap_iGraphics2D_GetFramebufferDimensions) {
 }
 
 
+XS(_wrap_iGraphics2D_GetHWRenderer) {
+  {
+    iGraphics2D *arg1 = (iGraphics2D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics2D_GetHWRenderer(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_GetHWRenderer" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics2D * >(argp1);
+    result = (char *)(arg1)->GetHWRenderer();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics2D_GetHWGLVersion) {
+  {
+    iGraphics2D *arg1 = (iGraphics2D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics2D_GetHWGLVersion(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_GetHWGLVersion" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics2D * >(argp1);
+    result = (char *)(arg1)->GetHWGLVersion();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics2D_GetHWVendor) {
+  {
+    iGraphics2D *arg1 = (iGraphics2D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics2D_GetHWVendor(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_GetHWVendor" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics2D * >(argp1);
+    result = (char *)(arg1)->GetHWVendor();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iGraphics2D_scfGetVersion) {
   {
     int argvi = 0;
@@ -388355,6 +388439,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics2D_SetViewport", _wrap_iGraphics2D_SetViewport},
 {"cspacec::iGraphics2D_GetViewport", _wrap_iGraphics2D_GetViewport},
 {"cspacec::iGraphics2D_GetFramebufferDimensions", _wrap_iGraphics2D_GetFramebufferDimensions},
+{"cspacec::iGraphics2D_GetHWRenderer", _wrap_iGraphics2D_GetHWRenderer},
+{"cspacec::iGraphics2D_GetHWGLVersion", _wrap_iGraphics2D_GetHWGLVersion},
+{"cspacec::iGraphics2D_GetHWVendor", _wrap_iGraphics2D_GetHWVendor},
 {"cspacec::iGraphics2D_scfGetVersion", _wrap_iGraphics2D_scfGetVersion},
 {"cspacec::delete_iGraphics2D", _wrap_delete_iGraphics2D},
 {"cspacec::csAlphaMode_autoAlphaMode_set", _wrap_csAlphaMode_autoAlphaMode_set},
