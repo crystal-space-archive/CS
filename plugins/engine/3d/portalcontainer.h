@@ -31,11 +31,10 @@
 #include "ivideo/rendermesh.h"
 #include "plugins/engine/3d/portal.h"
 
-class csMeshWrapper;
-class csMovable;
-
 CS_PLUGIN_NAMESPACE_BEGIN(Engine)
 {
+class csMeshWrapper;
+class csMovable;
 
 /**
  * A helper class for iTriangleMesh implementations used by csPortalContainer.
@@ -166,6 +165,7 @@ protected:
 public:
   /// Constructor.
   csPortalContainer (iEngine* engine, iObjectRegistry *object_reg);
+  using iMeshObject::SetMeshWrapper;
   void SetMeshWrapper (csMeshWrapper* meshwrapper)
   {
     csPortalContainer::meshwrapper = meshwrapper;
@@ -206,7 +206,7 @@ public:
   	const csVector3& end, csVector3& isect, float* pr);
   virtual bool HitBeamObject (const csVector3& start, const csVector3& end,
   	csVector3& isect, float* pr, int* polygon_idx = 0,
-	iMaterialWrapper** material = 0);
+	iMaterialWrapper** material = 0, csArray<iMaterialWrapper*>* materials = 0);
 
   virtual csRenderMesh** GetRenderMeshes (int& num, iRenderView* rview, 
     iMovable* movable, uint32 frustum_mask);
