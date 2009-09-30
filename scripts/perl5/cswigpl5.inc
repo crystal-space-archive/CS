@@ -343031,53 +343031,6 @@ XS(_wrap_iMeshWrapper_SetFactory) {
 }
 
 
-XS(_wrap_iMeshWrapper_SetLightingUpdate) {
-  {
-    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    int arg2 ;
-    int arg3 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int val2 ;
-    int ecode2 = 0 ;
-    int val3 ;
-    int ecode3 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iMeshWrapper_SetLightingUpdate(self,flags,num_lights);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_SetLightingUpdate" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
-    }
-    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
-    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iMeshWrapper_SetLightingUpdate" "', argument " "2"" of type '" "int""'");
-    } 
-    arg2 = static_cast< int >(val2);
-    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
-    if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iMeshWrapper_SetLightingUpdate" "', argument " "3"" of type '" "int""'");
-    } 
-    arg3 = static_cast< int >(val3);
-    (arg1)->SetLightingUpdate(arg2,arg3);
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iMeshWrapper_GetMovable) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
@@ -391702,7 +391655,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshWrapper_GetPortalContainer", _wrap_iMeshWrapper_GetPortalContainer},
 {"cspacec::iMeshWrapper_GetFactory", _wrap_iMeshWrapper_GetFactory},
 {"cspacec::iMeshWrapper_SetFactory", _wrap_iMeshWrapper_SetFactory},
-{"cspacec::iMeshWrapper_SetLightingUpdate", _wrap_iMeshWrapper_SetLightingUpdate},
 {"cspacec::iMeshWrapper_GetMovable", _wrap_iMeshWrapper_GetMovable},
 {"cspacec::iMeshWrapper_QuerySceneNode", _wrap_iMeshWrapper_QuerySceneNode},
 {"cspacec::iMeshWrapper_FindChildByName", _wrap_iMeshWrapper_FindChildByName},
@@ -394896,12 +394848,6 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_LIMITEDSHADOWCAST", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2048)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTINGUPDATE_SORTRELEVANCE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTINGUPDATE_ALWAYSUPDATE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iMeshDrawCallback, (void*) "cspace::iMeshDrawCallback");
   SWIG_TypeClientData(SWIGTYPE_p_csHitBeamResult, (void*) "cspace::csHitBeamResult");
