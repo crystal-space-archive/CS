@@ -116710,6 +116710,34 @@ XS(_wrap_iSndSysStream_RegisterFrameNotification) {
 }
 
 
+XS(_wrap_iSndSysStream_AlwaysStream) {
+  {
+    iSndSysStream *arg1 = (iSndSysStream *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysStream_AlwaysStream(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysStream, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysStream_AlwaysStream" "', argument " "1"" of type '" "iSndSysStream const *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysStream * >(argp1);
+    result = (bool)((iSndSysStream const *)arg1)->AlwaysStream();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSndSysStream_scfGetVersion) {
   {
     int argvi = 0;
@@ -273130,6 +273158,44 @@ XS(_wrap_iAnimatedMeshSocketFactory_GetName) {
 }
 
 
+XS(_wrap_iAnimatedMeshSocketFactory_SetName) {
+  {
+    iAnimatedMeshSocketFactory *arg1 = (iAnimatedMeshSocketFactory *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshSocketFactory_SetName(self,char const *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSocketFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSocketFactory_SetName" "', argument " "1"" of type '" "iAnimatedMeshSocketFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSocketFactory * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshSocketFactory_SetName" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    (arg1)->SetName((char const *)arg2);
+    
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshSocketFactory_GetTransform) {
   {
     iAnimatedMeshSocketFactory *arg1 = (iAnimatedMeshSocketFactory *) 0 ;
@@ -273223,6 +273289,43 @@ XS(_wrap_iAnimatedMeshSocketFactory_GetBone) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshSocketFactory_SetBone) {
+  {
+    iAnimatedMeshSocketFactory *arg1 = (iAnimatedMeshSocketFactory *) 0 ;
+    BoneID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshSocketFactory_SetBone(self,BoneID);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSocketFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSocketFactory_SetBone" "', argument " "1"" of type '" "iAnimatedMeshSocketFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshSocketFactory * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshSocketFactory_SetBone" "', argument " "2"" of type '" "BoneID""'");
+    } 
+    arg2 = static_cast< BoneID >(val2);
+    (arg1)->SetBone(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -387539,6 +387642,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysStream_RegisterCallback", _wrap_iSndSysStream_RegisterCallback},
 {"cspacec::iSndSysStream_UnregisterCallback", _wrap_iSndSysStream_UnregisterCallback},
 {"cspacec::iSndSysStream_RegisterFrameNotification", _wrap_iSndSysStream_RegisterFrameNotification},
+{"cspacec::iSndSysStream_AlwaysStream", _wrap_iSndSysStream_AlwaysStream},
 {"cspacec::iSndSysStream_scfGetVersion", _wrap_iSndSysStream_scfGetVersion},
 {"cspacec::delete_iSndSysStream", _wrap_delete_iSndSysStream},
 {"cspacec::iSndSysStreamCallback_StreamLoopNotification", _wrap_iSndSysStreamCallback_StreamLoopNotification},
@@ -390193,9 +390297,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::new_csAnimatedMeshBoneInfluence", _wrap_new_csAnimatedMeshBoneInfluence},
 {"cspacec::delete_csAnimatedMeshBoneInfluence", _wrap_delete_csAnimatedMeshBoneInfluence},
 {"cspacec::iAnimatedMeshSocketFactory_GetName", _wrap_iAnimatedMeshSocketFactory_GetName},
+{"cspacec::iAnimatedMeshSocketFactory_SetName", _wrap_iAnimatedMeshSocketFactory_SetName},
 {"cspacec::iAnimatedMeshSocketFactory_GetTransform", _wrap_iAnimatedMeshSocketFactory_GetTransform},
 {"cspacec::iAnimatedMeshSocketFactory_SetTransform", _wrap_iAnimatedMeshSocketFactory_SetTransform},
 {"cspacec::iAnimatedMeshSocketFactory_GetBone", _wrap_iAnimatedMeshSocketFactory_GetBone},
+{"cspacec::iAnimatedMeshSocketFactory_SetBone", _wrap_iAnimatedMeshSocketFactory_SetBone},
 {"cspacec::iAnimatedMeshSocketFactory_GetFactory", _wrap_iAnimatedMeshSocketFactory_GetFactory},
 {"cspacec::delete_iAnimatedMeshSocketFactory", _wrap_delete_iAnimatedMeshSocketFactory},
 {"cspacec::iAnimatedMeshSocket_GetName", _wrap_iAnimatedMeshSocket_GetName},
