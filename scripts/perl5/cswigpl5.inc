@@ -107378,6 +107378,34 @@ XS(_wrap_iSndSysStream_RegisterFrameNotification) {
 }
 
 
+XS(_wrap_iSndSysStream_AlwaysStream) {
+  {
+    iSndSysStream *arg1 = (iSndSysStream *) 0 ;
+    bool result;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysStream_AlwaysStream(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysStream, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysStream_AlwaysStream" "', argument " "1"" of type '" "iSndSysStream const *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysStream * >(argp1);
+    result = (bool)((iSndSysStream const *)arg1)->AlwaysStream();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSndSysStream_scfGetVersion) {
   {
     int result;
@@ -373712,6 +373740,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysStream_RegisterCallback", _wrap_iSndSysStream_RegisterCallback},
 {"cspacec::iSndSysStream_UnregisterCallback", _wrap_iSndSysStream_UnregisterCallback},
 {"cspacec::iSndSysStream_RegisterFrameNotification", _wrap_iSndSysStream_RegisterFrameNotification},
+{"cspacec::iSndSysStream_AlwaysStream", _wrap_iSndSysStream_AlwaysStream},
 {"cspacec::iSndSysStream_scfGetVersion", _wrap_iSndSysStream_scfGetVersion},
 {"cspacec::delete_iSndSysStream", _wrap_delete_iSndSysStream},
 {"cspacec::iSndSysStreamCallback_StreamLoopNotification", _wrap_iSndSysStreamCallback_StreamLoopNotification},
