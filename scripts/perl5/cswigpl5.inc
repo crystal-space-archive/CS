@@ -393650,6 +393650,9 @@ XS(SWIG_init) {
     SV *sv = get_sv((char*) SWIG_prefix "CSDRAW_NOCLIPCLEAR", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000040)));
     SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "CSDRAW_READBACK", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000080)));
+    SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_CLIPPER_NONE", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(-1)));
     SvREADONLY_on(sv);
