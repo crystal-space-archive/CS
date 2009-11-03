@@ -64,8 +64,10 @@
 /gfxtest
 /genmeshify
 /heightmapgen
+/heightmapproc
 /imptest
 /isotest
+/jobtest
 /joytest
 /jam
 /levtool
@@ -107,6 +109,7 @@
 /vsh
 /walktest
 /waterdemo
+/waterdemo2
 /win32libs
 /wxtest
 
