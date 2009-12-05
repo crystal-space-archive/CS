@@ -30249,44 +30249,6 @@ XS(_wrap_iVFS_GetCwd) {
 }
 
 
-XS(_wrap_iVFS_SetSyncDir) {
-  {
-    iVFS *arg1 = (iVFS *) 0 ;
-    char *arg2 = (char *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int res2 ;
-    char *buf2 = 0 ;
-    int alloc2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iVFS_SetSyncDir(self,Path);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVFS, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iVFS_SetSyncDir" "', argument " "1"" of type '" "iVFS *""'"); 
-    }
-    arg1 = reinterpret_cast< iVFS * >(argp1);
-    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iVFS_SetSyncDir" "', argument " "2"" of type '" "char const *""'");
-    }
-    arg2 = reinterpret_cast< char * >(buf2);
-    (arg1)->SetSyncDir((char const *)arg2);
-    
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    XSRETURN(argvi);
-  fail:
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iVFS_PushDir__SWIG_0) {
   {
     iVFS *arg1 = (iVFS *) 0 ;
@@ -392549,7 +392511,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_iFile", _wrap_delete_iFile},
 {"cspacec::iVFS_ChDir", _wrap_iVFS_ChDir},
 {"cspacec::iVFS_GetCwd", _wrap_iVFS_GetCwd},
-{"cspacec::iVFS_SetSyncDir", _wrap_iVFS_SetSyncDir},
 {"cspacec::iVFS_PushDir", _wrap_iVFS_PushDir},
 {"cspacec::iVFS_PopDir", _wrap_iVFS_PopDir},
 {"cspacec::iVFS_ExpandPath", _wrap_iVFS_ExpandPath},
