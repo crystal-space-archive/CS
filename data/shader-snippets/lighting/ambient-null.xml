@@ -18,6 +18,9 @@
 <snippet>
   <technique priority="100">
     <combiner name="cg" plugin="crystalspace.graphics3d.shader.combiner.glcg" />
+
+     <!-- Dummy input so this snippet can be used as a drop-in, even if lightmap TCs are explicitly specified -->
+    <input name="texCoordLM" type="texcoord2" default="value" private="yes" defval="0,0" />
     
     <block location="cg:vertexMain">
       ambient = float3(0);
