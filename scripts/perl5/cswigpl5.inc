@@ -121490,6 +121490,110 @@ XS(_wrap_iSndSysStream_AlwaysStream) {
 }
 
 
+XS(_wrap_iSndSysStream_GetLoopStart) {
+  {
+    iSndSysStream *arg1 = (iSndSysStream *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysStream_GetLoopStart(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysStream, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysStream_GetLoopStart" "', argument " "1"" of type '" "iSndSysStream *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysStream * >(argp1);
+    result = (arg1)->GetLoopStart();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysStream_GetLoopEnd) {
+  {
+    iSndSysStream *arg1 = (iSndSysStream *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysStream_GetLoopEnd(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysStream, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysStream_GetLoopEnd" "', argument " "1"" of type '" "iSndSysStream *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysStream * >(argp1);
+    result = (arg1)->GetLoopEnd();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysStream_SetLoopBoundaries) {
+  {
+    iSndSysStream *arg1 = (iSndSysStream *) 0 ;
+    size_t arg2 ;
+    size_t arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    size_t val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iSndSysStream_SetLoopBoundaries(self,startPosition,endPosition);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysStream, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysStream_SetLoopBoundaries" "', argument " "1"" of type '" "iSndSysStream *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysStream * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSndSysStream_SetLoopBoundaries" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iSndSysStream_SetLoopBoundaries" "', argument " "3"" of type '" "size_t""'");
+    } 
+    arg3 = static_cast< size_t >(val3);
+    result = (bool)(arg1)->SetLoopBoundaries(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSndSysStream_scfGetVersion) {
   {
     int argvi = 0;
@@ -394712,6 +394816,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysStream_UnregisterCallback", _wrap_iSndSysStream_UnregisterCallback},
 {"cspacec::iSndSysStream_RegisterFrameNotification", _wrap_iSndSysStream_RegisterFrameNotification},
 {"cspacec::iSndSysStream_AlwaysStream", _wrap_iSndSysStream_AlwaysStream},
+{"cspacec::iSndSysStream_GetLoopStart", _wrap_iSndSysStream_GetLoopStart},
+{"cspacec::iSndSysStream_GetLoopEnd", _wrap_iSndSysStream_GetLoopEnd},
+{"cspacec::iSndSysStream_SetLoopBoundaries", _wrap_iSndSysStream_SetLoopBoundaries},
 {"cspacec::iSndSysStream_scfGetVersion", _wrap_iSndSysStream_scfGetVersion},
 {"cspacec::delete_iSndSysStream", _wrap_delete_iSndSysStream},
 {"cspacec::iSndSysStreamCallback_StreamLoopNotification", _wrap_iSndSysStreamCallback_StreamLoopNotification},
