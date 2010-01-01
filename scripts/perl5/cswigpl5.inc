@@ -5716,6 +5716,86 @@ XS(_wrap_Vector2Array_Push) {
 }
 
 
+XS(_wrap_Vector2Array_Merge) {
+  {
+    csArray< csVector2 > *arg1 = (csArray< csVector2 > *) 0 ;
+    csArray< csVector2 > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: Vector2Array_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csVector2_csArrayElementHandlerT_csVector2_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "Vector2Array_Merge" "', argument " "1"" of type '" "csArray< csVector2 > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csVector2 > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csVector2_csArrayElementHandlerT_csVector2_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "Vector2Array_Merge" "', argument " "2"" of type '" "csArray< csVector2 > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Vector2Array_Merge" "', argument " "2"" of type '" "csArray< csVector2 > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csVector2 > * >(argp2);
+    (arg1)->Merge((csArray< csVector2 > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_Vector2Array_MergeSmart) {
+  {
+    csArray< csVector2 > *arg1 = (csArray< csVector2 > *) 0 ;
+    csArray< csVector2 > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: Vector2Array_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csVector2_csArrayElementHandlerT_csVector2_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "Vector2Array_MergeSmart" "', argument " "1"" of type '" "csArray< csVector2 > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csVector2 > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csVector2_csArrayElementHandlerT_csVector2_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "Vector2Array_MergeSmart" "', argument " "2"" of type '" "csArray< csVector2 > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Vector2Array_MergeSmart" "', argument " "2"" of type '" "csArray< csVector2 > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csVector2 > * >(argp2);
+    (arg1)->MergeSmart((csArray< csVector2 > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_Vector2Array_Pop) {
   {
     csArray< csVector2 > *arg1 = (csArray< csVector2 > *) 0 ;
@@ -7315,6 +7395,86 @@ XS(_wrap_Vector3Array_Push) {
     arg2 = reinterpret_cast< csVector3 * >(argp2);
     result = (arg1)->Push((csVector3 const &)*arg2);
     ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_Vector3Array_Merge) {
+  {
+    csArray< csVector3 > *arg1 = (csArray< csVector3 > *) 0 ;
+    csArray< csVector3 > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: Vector3Array_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csVector3_csArrayElementHandlerT_csVector3_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "Vector3Array_Merge" "', argument " "1"" of type '" "csArray< csVector3 > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csVector3 > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csVector3_csArrayElementHandlerT_csVector3_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "Vector3Array_Merge" "', argument " "2"" of type '" "csArray< csVector3 > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Vector3Array_Merge" "', argument " "2"" of type '" "csArray< csVector3 > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csVector3 > * >(argp2);
+    (arg1)->Merge((csArray< csVector3 > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_Vector3Array_MergeSmart) {
+  {
+    csArray< csVector3 > *arg1 = (csArray< csVector3 > *) 0 ;
+    csArray< csVector3 > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: Vector3Array_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csVector3_csArrayElementHandlerT_csVector3_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "Vector3Array_MergeSmart" "', argument " "1"" of type '" "csArray< csVector3 > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csVector3 > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csVector3_csArrayElementHandlerT_csVector3_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "Vector3Array_MergeSmart" "', argument " "2"" of type '" "csArray< csVector3 > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Vector3Array_MergeSmart" "', argument " "2"" of type '" "csArray< csVector3 > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csVector3 > * >(argp2);
+    (arg1)->MergeSmart((csArray< csVector3 > const &)*arg2);
+    
     
     
     XSRETURN(argvi);
@@ -8936,6 +9096,86 @@ XS(_wrap_Vector4Array_Push) {
 }
 
 
+XS(_wrap_Vector4Array_Merge) {
+  {
+    csArray< csVector4 > *arg1 = (csArray< csVector4 > *) 0 ;
+    csArray< csVector4 > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: Vector4Array_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csVector4_csArrayElementHandlerT_csVector4_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "Vector4Array_Merge" "', argument " "1"" of type '" "csArray< csVector4 > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csVector4 > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csVector4_csArrayElementHandlerT_csVector4_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "Vector4Array_Merge" "', argument " "2"" of type '" "csArray< csVector4 > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Vector4Array_Merge" "', argument " "2"" of type '" "csArray< csVector4 > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csVector4 > * >(argp2);
+    (arg1)->Merge((csArray< csVector4 > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_Vector4Array_MergeSmart) {
+  {
+    csArray< csVector4 > *arg1 = (csArray< csVector4 > *) 0 ;
+    csArray< csVector4 > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: Vector4Array_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csVector4_csArrayElementHandlerT_csVector4_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "Vector4Array_MergeSmart" "', argument " "1"" of type '" "csArray< csVector4 > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csVector4 > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csVector4_csArrayElementHandlerT_csVector4_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "Vector4Array_MergeSmart" "', argument " "2"" of type '" "csArray< csVector4 > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Vector4Array_MergeSmart" "', argument " "2"" of type '" "csArray< csVector4 > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csVector4 > * >(argp2);
+    (arg1)->MergeSmart((csArray< csVector4 > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_Vector4Array_Pop) {
   {
     csArray< csVector4 > *arg1 = (csArray< csVector4 > *) 0 ;
@@ -10533,6 +10773,86 @@ XS(_wrap_UIntArray_Push) {
     arg2 = &temp2;
     result = (arg1)->Push((unsigned int const &)*arg2);
     ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_UIntArray_Merge) {
+  {
+    csArray< unsigned int > *arg1 = (csArray< unsigned int > *) 0 ;
+    csArray< unsigned int > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: UIntArray_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_unsigned_int_csArrayElementHandlerT_unsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "UIntArray_Merge" "', argument " "1"" of type '" "csArray< unsigned int > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< unsigned int > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_unsigned_int_csArrayElementHandlerT_unsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "UIntArray_Merge" "', argument " "2"" of type '" "csArray< unsigned int > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "UIntArray_Merge" "', argument " "2"" of type '" "csArray< unsigned int > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< unsigned int > * >(argp2);
+    (arg1)->Merge((csArray< unsigned int > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_UIntArray_MergeSmart) {
+  {
+    csArray< unsigned int > *arg1 = (csArray< unsigned int > *) 0 ;
+    csArray< unsigned int > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: UIntArray_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_unsigned_int_csArrayElementHandlerT_unsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "UIntArray_MergeSmart" "', argument " "1"" of type '" "csArray< unsigned int > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< unsigned int > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_unsigned_int_csArrayElementHandlerT_unsigned_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "UIntArray_MergeSmart" "', argument " "2"" of type '" "csArray< unsigned int > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "UIntArray_MergeSmart" "', argument " "2"" of type '" "csArray< unsigned int > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< unsigned int > * >(argp2);
+    (arg1)->MergeSmart((csArray< unsigned int > const &)*arg2);
+    
     
     
     XSRETURN(argvi);
@@ -26729,6 +27049,86 @@ XS(_wrap_csPluginRequestArray_Push) {
     arg2 = reinterpret_cast< csPluginRequest * >(argp2);
     result = (arg1)->Push((csPluginRequest const &)*arg2);
     ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csPluginRequestArray_Merge) {
+  {
+    csArray< csPluginRequest > *arg1 = (csArray< csPluginRequest > *) 0 ;
+    csArray< csPluginRequest > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csPluginRequestArray_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csPluginRequest_csArrayElementHandlerT_csPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPluginRequestArray_Merge" "', argument " "1"" of type '" "csArray< csPluginRequest > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csPluginRequest > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csPluginRequest_csArrayElementHandlerT_csPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPluginRequestArray_Merge" "', argument " "2"" of type '" "csArray< csPluginRequest > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPluginRequestArray_Merge" "', argument " "2"" of type '" "csArray< csPluginRequest > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csPluginRequest > * >(argp2);
+    (arg1)->Merge((csArray< csPluginRequest > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csPluginRequestArray_MergeSmart) {
+  {
+    csArray< csPluginRequest > *arg1 = (csArray< csPluginRequest > *) 0 ;
+    csArray< csPluginRequest > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csPluginRequestArray_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csPluginRequest_csArrayElementHandlerT_csPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPluginRequestArray_MergeSmart" "', argument " "1"" of type '" "csArray< csPluginRequest > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csPluginRequest > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csPluginRequest_csArrayElementHandlerT_csPluginRequest_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPluginRequestArray_MergeSmart" "', argument " "2"" of type '" "csArray< csPluginRequest > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPluginRequestArray_MergeSmart" "', argument " "2"" of type '" "csArray< csPluginRequest > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csPluginRequest > * >(argp2);
+    (arg1)->MergeSmart((csArray< csPluginRequest > const &)*arg2);
+    
     
     
     XSRETURN(argvi);
@@ -171682,6 +172082,86 @@ XS(_wrap_csImageIOFileFormatDescriptions_Push) {
 }
 
 
+XS(_wrap_csImageIOFileFormatDescriptions_Merge) {
+  {
+    csArray< csImageIOFileFormatDescription const * > *arg1 = (csArray< csImageIOFileFormatDescription const * > *) 0 ;
+    csArray< csImageIOFileFormatDescription const * > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csImageIOFileFormatDescriptions_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csImageIOFileFormatDescription_const_p_csArrayElementHandlerT_csImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageIOFileFormatDescriptions_Merge" "', argument " "1"" of type '" "csArray< csImageIOFileFormatDescription const * > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csImageIOFileFormatDescription const * > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csImageIOFileFormatDescription_const_p_csArrayElementHandlerT_csImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csImageIOFileFormatDescriptions_Merge" "', argument " "2"" of type '" "csArray< csImageIOFileFormatDescription const * > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csImageIOFileFormatDescriptions_Merge" "', argument " "2"" of type '" "csArray< csImageIOFileFormatDescription const * > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csImageIOFileFormatDescription const * > * >(argp2);
+    (arg1)->Merge((csArray< csImageIOFileFormatDescription const * > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csImageIOFileFormatDescriptions_MergeSmart) {
+  {
+    csArray< csImageIOFileFormatDescription const * > *arg1 = (csArray< csImageIOFileFormatDescription const * > *) 0 ;
+    csArray< csImageIOFileFormatDescription const * > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csImageIOFileFormatDescriptions_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csImageIOFileFormatDescription_const_p_csArrayElementHandlerT_csImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csImageIOFileFormatDescriptions_MergeSmart" "', argument " "1"" of type '" "csArray< csImageIOFileFormatDescription const * > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csImageIOFileFormatDescription const * > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csImageIOFileFormatDescription_const_p_csArrayElementHandlerT_csImageIOFileFormatDescription_const_p_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csImageIOFileFormatDescriptions_MergeSmart" "', argument " "2"" of type '" "csArray< csImageIOFileFormatDescription const * > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csImageIOFileFormatDescriptions_MergeSmart" "', argument " "2"" of type '" "csArray< csImageIOFileFormatDescription const * > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csImageIOFileFormatDescription const * > * >(argp2);
+    (arg1)->MergeSmart((csArray< csImageIOFileFormatDescription const * > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csImageIOFileFormatDescriptions_Pop) {
   {
     csArray< csImageIOFileFormatDescription const * > *arg1 = (csArray< csImageIOFileFormatDescription const * > *) 0 ;
@@ -206144,6 +206624,86 @@ XS(_wrap_iShaderArray_Push) {
     arg2 = reinterpret_cast< csRef< iShader > * >(argp2);
     result = (arg1)->Push((csRef< iShader > const &)*arg2);
     ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderArray_Merge) {
+  {
+    csArray< csRef< iShader > > *arg1 = (csArray< csRef< iShader > > *) 0 ;
+    csArray< csRef< iShader > > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShaderArray_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csRefT_iShader_t_csArrayElementHandlerT_csRefT_iShader_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderArray_Merge" "', argument " "1"" of type '" "csArray< csRef< iShader > > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csRef< iShader > > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csRefT_iShader_t_csArrayElementHandlerT_csRefT_iShader_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderArray_Merge" "', argument " "2"" of type '" "csArray< csRef< iShader > > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShaderArray_Merge" "', argument " "2"" of type '" "csArray< csRef< iShader > > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csRef< iShader > > * >(argp2);
+    (arg1)->Merge((csArray< csRef< iShader > > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderArray_MergeSmart) {
+  {
+    csArray< csRef< iShader > > *arg1 = (csArray< csRef< iShader > > *) 0 ;
+    csArray< csRef< iShader > > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iShaderArray_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csRefT_iShader_t_csArrayElementHandlerT_csRefT_iShader_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iShaderArray_MergeSmart" "', argument " "1"" of type '" "csArray< csRef< iShader > > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csRef< iShader > > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csRefT_iShader_t_csArrayElementHandlerT_csRefT_iShader_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iShaderArray_MergeSmart" "', argument " "2"" of type '" "csArray< csRef< iShader > > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iShaderArray_MergeSmart" "', argument " "2"" of type '" "csArray< csRef< iShader > > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csRef< iShader > > * >(argp2);
+    (arg1)->MergeSmart((csArray< csRef< iShader > > const &)*arg2);
+    
     
     
     XSRETURN(argvi);
@@ -263524,6 +264084,86 @@ XS(_wrap_csIntArray_Push) {
 }
 
 
+XS(_wrap_csIntArray_Merge) {
+  {
+    csArray< int > *arg1 = (csArray< int > *) 0 ;
+    csArray< int > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csIntArray_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csIntArray_Merge" "', argument " "1"" of type '" "csArray< int > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< int > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntArray_Merge" "', argument " "2"" of type '" "csArray< int > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntArray_Merge" "', argument " "2"" of type '" "csArray< int > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< int > * >(argp2);
+    (arg1)->Merge((csArray< int > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csIntArray_MergeSmart) {
+  {
+    csArray< int > *arg1 = (csArray< int > *) 0 ;
+    csArray< int > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csIntArray_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csIntArray_MergeSmart" "', argument " "1"" of type '" "csArray< int > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< int > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntArray_MergeSmart" "', argument " "2"" of type '" "csArray< int > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntArray_MergeSmart" "', argument " "2"" of type '" "csArray< int > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< int > * >(argp2);
+    (arg1)->MergeSmart((csArray< int > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csIntArray_Pop) {
   {
     csArray< int > *arg1 = (csArray< int > *) 0 ;
@@ -264778,6 +265418,86 @@ XS(_wrap_csIntArrayArray_Push) {
     arg2 = reinterpret_cast< csArray< int,csArrayElementHandler< int >,CS::Container::ArrayAllocDefault,CS::Container::ArrayCapacityDefault > * >(argp2);
     result = (arg1)->Push((csArray< int,csArrayElementHandler< int >,CS::Container::ArrayAllocDefault,CS::Container::ArrayCapacityDefault > const &)*arg2);
     ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csIntArrayArray_Merge) {
+  {
+    csArray< csArray< int > > *arg1 = (csArray< csArray< int > > *) 0 ;
+    csArray< csArray< int > > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csIntArrayArray_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_csArrayElementHandlerT_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csIntArrayArray_Merge" "', argument " "1"" of type '" "csArray< csArray< int > > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csArray< int > > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_csArrayElementHandlerT_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntArrayArray_Merge" "', argument " "2"" of type '" "csArray< csArray< int > > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntArrayArray_Merge" "', argument " "2"" of type '" "csArray< csArray< int > > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csArray< int > > * >(argp2);
+    (arg1)->Merge((csArray< csArray< int > > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csIntArrayArray_MergeSmart) {
+  {
+    csArray< csArray< int > > *arg1 = (csArray< csArray< int > > *) 0 ;
+    csArray< csArray< int > > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csIntArrayArray_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_csArrayElementHandlerT_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csIntArrayArray_MergeSmart" "', argument " "1"" of type '" "csArray< csArray< int > > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csArray< int > > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_csArrayElementHandlerT_csArrayT_int_csArrayElementHandlerT_int_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntArrayArray_MergeSmart" "', argument " "2"" of type '" "csArray< csArray< int > > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntArrayArray_MergeSmart" "', argument " "2"" of type '" "csArray< csArray< int > > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csArray< int > > * >(argp2);
+    (arg1)->MergeSmart((csArray< csArray< int > > const &)*arg2);
+    
     
     
     XSRETURN(argvi);
@@ -303800,6 +304520,86 @@ XS(_wrap_csCharArrayArray_Push) {
     arg2 = reinterpret_cast< csArray< char,csArrayElementHandler< char >,CS::Container::ArrayAllocDefault,CS::Container::ArrayCapacityDefault > * >(argp2);
     result = (arg1)->Push((csArray< char,csArrayElementHandler< char >,CS::Container::ArrayAllocDefault,CS::Container::ArrayCapacityDefault > const &)*arg2);
     ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csCharArrayArray_Merge) {
+  {
+    csArray< csArray< char > > *arg1 = (csArray< csArray< char > > *) 0 ;
+    csArray< csArray< char > > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csCharArrayArray_Merge(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csArrayT_char_csArrayElementHandlerT_char_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_csArrayElementHandlerT_csArrayT_char_csArrayElementHandlerT_char_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csCharArrayArray_Merge" "', argument " "1"" of type '" "csArray< csArray< char > > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csArray< char > > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csArrayT_char_csArrayElementHandlerT_char_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_csArrayElementHandlerT_csArrayT_char_csArrayElementHandlerT_char_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csCharArrayArray_Merge" "', argument " "2"" of type '" "csArray< csArray< char > > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csCharArrayArray_Merge" "', argument " "2"" of type '" "csArray< csArray< char > > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csArray< char > > * >(argp2);
+    (arg1)->Merge((csArray< csArray< char > > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csCharArrayArray_MergeSmart) {
+  {
+    csArray< csArray< char > > *arg1 = (csArray< csArray< char > > *) 0 ;
+    csArray< csArray< char > > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csCharArrayArray_MergeSmart(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csArrayT_csArrayT_char_csArrayElementHandlerT_char_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_csArrayElementHandlerT_csArrayT_char_csArrayElementHandlerT_char_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csCharArrayArray_MergeSmart" "', argument " "1"" of type '" "csArray< csArray< char > > *""'"); 
+    }
+    arg1 = reinterpret_cast< csArray< csArray< char > > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csArrayT_csArrayT_char_csArrayElementHandlerT_char_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_csArrayElementHandlerT_csArrayT_char_csArrayElementHandlerT_char_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t_t_CS__Memory__AllocatorMalloc_csArrayCapacityFixedGrowT_16_t_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csCharArrayArray_MergeSmart" "', argument " "2"" of type '" "csArray< csArray< char > > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csCharArrayArray_MergeSmart" "', argument " "2"" of type '" "csArray< csArray< char > > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csArray< csArray< char > > * >(argp2);
+    (arg1)->MergeSmart((csArray< csArray< char > > const &)*arg2);
+    
     
     
     XSRETURN(argvi);
@@ -393428,6 +394228,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::Vector2Array_Get", _wrap_Vector2Array_Get},
 {"cspacec::Vector2Array_Put", _wrap_Vector2Array_Put},
 {"cspacec::Vector2Array_Push", _wrap_Vector2Array_Push},
+{"cspacec::Vector2Array_Merge", _wrap_Vector2Array_Merge},
+{"cspacec::Vector2Array_MergeSmart", _wrap_Vector2Array_MergeSmart},
 {"cspacec::Vector2Array_Pop", _wrap_Vector2Array_Pop},
 {"cspacec::Vector2Array_Top", _wrap_Vector2Array_Top},
 {"cspacec::Vector2Array_Insert", _wrap_Vector2Array_Insert},
@@ -393453,6 +394255,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::Vector3Array_Get", _wrap_Vector3Array_Get},
 {"cspacec::Vector3Array_Put", _wrap_Vector3Array_Put},
 {"cspacec::Vector3Array_Push", _wrap_Vector3Array_Push},
+{"cspacec::Vector3Array_Merge", _wrap_Vector3Array_Merge},
+{"cspacec::Vector3Array_MergeSmart", _wrap_Vector3Array_MergeSmart},
 {"cspacec::Vector3Array_Pop", _wrap_Vector3Array_Pop},
 {"cspacec::Vector3Array_Top", _wrap_Vector3Array_Top},
 {"cspacec::Vector3Array_Insert", _wrap_Vector3Array_Insert},
@@ -393478,6 +394282,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::Vector4Array_Get", _wrap_Vector4Array_Get},
 {"cspacec::Vector4Array_Put", _wrap_Vector4Array_Put},
 {"cspacec::Vector4Array_Push", _wrap_Vector4Array_Push},
+{"cspacec::Vector4Array_Merge", _wrap_Vector4Array_Merge},
+{"cspacec::Vector4Array_MergeSmart", _wrap_Vector4Array_MergeSmart},
 {"cspacec::Vector4Array_Pop", _wrap_Vector4Array_Pop},
 {"cspacec::Vector4Array_Top", _wrap_Vector4Array_Top},
 {"cspacec::Vector4Array_Insert", _wrap_Vector4Array_Insert},
@@ -393503,6 +394309,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::UIntArray_Get", _wrap_UIntArray_Get},
 {"cspacec::UIntArray_Put", _wrap_UIntArray_Put},
 {"cspacec::UIntArray_Push", _wrap_UIntArray_Push},
+{"cspacec::UIntArray_Merge", _wrap_UIntArray_Merge},
+{"cspacec::UIntArray_MergeSmart", _wrap_UIntArray_MergeSmart},
 {"cspacec::UIntArray_Pop", _wrap_UIntArray_Pop},
 {"cspacec::UIntArray_Top", _wrap_UIntArray_Top},
 {"cspacec::UIntArray_Insert", _wrap_UIntArray_Insert},
@@ -393759,6 +394567,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csPluginRequestArray_GetSize", _wrap_csPluginRequestArray_GetSize},
 {"cspacec::csPluginRequestArray_Get", _wrap_csPluginRequestArray_Get},
 {"cspacec::csPluginRequestArray_Push", _wrap_csPluginRequestArray_Push},
+{"cspacec::csPluginRequestArray_Merge", _wrap_csPluginRequestArray_Merge},
+{"cspacec::csPluginRequestArray_MergeSmart", _wrap_csPluginRequestArray_MergeSmart},
 {"cspacec::csPluginRequestArray_Pop", _wrap_csPluginRequestArray_Pop},
 {"cspacec::csPluginRequestArray_Top", _wrap_csPluginRequestArray_Top},
 {"cspacec::csPluginRequestArray_Insert", _wrap_csPluginRequestArray_Insert},
@@ -395683,6 +396493,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csImageIOFileFormatDescriptions_Get", _wrap_csImageIOFileFormatDescriptions_Get},
 {"cspacec::csImageIOFileFormatDescriptions_Put", _wrap_csImageIOFileFormatDescriptions_Put},
 {"cspacec::csImageIOFileFormatDescriptions_Push", _wrap_csImageIOFileFormatDescriptions_Push},
+{"cspacec::csImageIOFileFormatDescriptions_Merge", _wrap_csImageIOFileFormatDescriptions_Merge},
+{"cspacec::csImageIOFileFormatDescriptions_MergeSmart", _wrap_csImageIOFileFormatDescriptions_MergeSmart},
 {"cspacec::csImageIOFileFormatDescriptions_Pop", _wrap_csImageIOFileFormatDescriptions_Pop},
 {"cspacec::csImageIOFileFormatDescriptions_Top", _wrap_csImageIOFileFormatDescriptions_Top},
 {"cspacec::csImageIOFileFormatDescriptions_Insert", _wrap_csImageIOFileFormatDescriptions_Insert},
@@ -396269,6 +397081,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iShaderArray_Get", _wrap_iShaderArray_Get},
 {"cspacec::iShaderArray_Put", _wrap_iShaderArray_Put},
 {"cspacec::iShaderArray_Push", _wrap_iShaderArray_Push},
+{"cspacec::iShaderArray_Merge", _wrap_iShaderArray_Merge},
+{"cspacec::iShaderArray_MergeSmart", _wrap_iShaderArray_MergeSmart},
 {"cspacec::iShaderArray_Pop", _wrap_iShaderArray_Pop},
 {"cspacec::iShaderArray_Top", _wrap_iShaderArray_Top},
 {"cspacec::iShaderArray_Insert", _wrap_iShaderArray_Insert},
@@ -397098,6 +397912,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csIntArray_Get", _wrap_csIntArray_Get},
 {"cspacec::csIntArray_Put", _wrap_csIntArray_Put},
 {"cspacec::csIntArray_Push", _wrap_csIntArray_Push},
+{"cspacec::csIntArray_Merge", _wrap_csIntArray_Merge},
+{"cspacec::csIntArray_MergeSmart", _wrap_csIntArray_MergeSmart},
 {"cspacec::csIntArray_Pop", _wrap_csIntArray_Pop},
 {"cspacec::csIntArray_Top", _wrap_csIntArray_Top},
 {"cspacec::csIntArray_Insert", _wrap_csIntArray_Insert},
@@ -397119,6 +397935,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csIntArrayArray_Get", _wrap_csIntArrayArray_Get},
 {"cspacec::csIntArrayArray_Put", _wrap_csIntArrayArray_Put},
 {"cspacec::csIntArrayArray_Push", _wrap_csIntArrayArray_Push},
+{"cspacec::csIntArrayArray_Merge", _wrap_csIntArrayArray_Merge},
+{"cspacec::csIntArrayArray_MergeSmart", _wrap_csIntArrayArray_MergeSmart},
 {"cspacec::csIntArrayArray_Pop", _wrap_csIntArrayArray_Pop},
 {"cspacec::csIntArrayArray_Top", _wrap_csIntArrayArray_Top},
 {"cspacec::csIntArrayArray_Insert", _wrap_csIntArrayArray_Insert},
@@ -398038,6 +398856,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csCharArrayArray_Get", _wrap_csCharArrayArray_Get},
 {"cspacec::csCharArrayArray_Put", _wrap_csCharArrayArray_Put},
 {"cspacec::csCharArrayArray_Push", _wrap_csCharArrayArray_Push},
+{"cspacec::csCharArrayArray_Merge", _wrap_csCharArrayArray_Merge},
+{"cspacec::csCharArrayArray_MergeSmart", _wrap_csCharArrayArray_MergeSmart},
 {"cspacec::csCharArrayArray_Pop", _wrap_csCharArrayArray_Pop},
 {"cspacec::csCharArrayArray_Top", _wrap_csCharArrayArray_Top},
 {"cspacec::csCharArrayArray_Insert", _wrap_csCharArrayArray_Insert},
