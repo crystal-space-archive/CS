@@ -321825,6 +321825,70 @@ XS(_wrap_iParticleBuiltinEffectorLinColor_AddColor) {
 }
 
 
+XS(_wrap_iParticleBuiltinEffectorLinColor_RemoveColor) {
+  {
+    iParticleBuiltinEffectorLinColor *arg1 = (iParticleBuiltinEffectorLinColor *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinColor_RemoveColor(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinColor, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinColor_RemoveColor" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinColor *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinColor * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorLinColor_RemoveColor" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    (arg1)->RemoveColor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinColor_Clear) {
+  {
+    iParticleBuiltinEffectorLinColor *arg1 = (iParticleBuiltinEffectorLinColor *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinColor_Clear(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinColor, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinColor_Clear" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinColor *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinColor * >(argp1);
+    (arg1)->Clear();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iParticleBuiltinEffectorLinColor_SetColor) {
   {
     iParticleBuiltinEffectorLinColor *arg1 = (iParticleBuiltinEffectorLinColor *) 0 ;
@@ -321875,7 +321939,54 @@ XS(_wrap_iParticleBuiltinEffectorLinColor_SetColor) {
 }
 
 
-XS(_wrap_iParticleBuiltinEffectorLinColor_GetColor) {
+XS(_wrap_iParticleBuiltinEffectorLinColor_SetEndTTL) {
+  {
+    iParticleBuiltinEffectorLinColor *arg1 = (iParticleBuiltinEffectorLinColor *) 0 ;
+    size_t arg2 ;
+    float arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    float val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinColor_SetEndTTL(self,index,ttl);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinColor, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinColor_SetEndTTL" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinColor *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinColor * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorLinColor_SetEndTTL" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    ecode3 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iParticleBuiltinEffectorLinColor_SetEndTTL" "', argument " "3"" of type '" "float""'");
+    } 
+    arg3 = static_cast< float >(val3);
+    (arg1)->SetEndTTL(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinColor_GetColor__SWIG_0) {
   {
     iParticleBuiltinEffectorLinColor *arg1 = (iParticleBuiltinEffectorLinColor *) 0 ;
     size_t arg2 ;
@@ -321931,6 +322042,185 @@ XS(_wrap_iParticleBuiltinEffectorLinColor_GetColor) {
   fail:
     
     
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinColor_GetColor__SWIG_1) {
+  {
+    iParticleBuiltinEffectorLinColor *arg1 = (iParticleBuiltinEffectorLinColor *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    csColor4 *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinColor_GetColor(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinColor, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinColor_GetColor" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinColor const *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinColor * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorLinColor_GetColor" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    {
+      csColor4 const &_result_ref = ((iParticleBuiltinEffectorLinColor const *)arg1)->GetColor(arg2);
+      result = (csColor4 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColor4, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinColor_GetColor) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iParticleBuiltinEffectorLinColor, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 4) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iParticleBuiltinEffectorLinColor, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csColor4, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_float, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iParticleBuiltinEffectorLinColor_GetColor__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iParticleBuiltinEffectorLinColor_GetColor__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iParticleBuiltinEffectorLinColor_GetColor'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinColor_GetEndTTL) {
+  {
+    iParticleBuiltinEffectorLinColor *arg1 = (iParticleBuiltinEffectorLinColor *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinColor_GetEndTTL(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinColor, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinColor_GetEndTTL" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinColor const *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinColor * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorLinColor_GetEndTTL" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (float)((iParticleBuiltinEffectorLinColor const *)arg1)->GetEndTTL(arg2);
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
     
     
     SWIG_croak_null();
@@ -322845,6 +323135,70 @@ XS(_wrap_iParticleBuiltinEffectorLinear_AddParameterSet) {
 }
 
 
+XS(_wrap_iParticleBuiltinEffectorLinear_RemoveParameterSet) {
+  {
+    iParticleBuiltinEffectorLinear *arg1 = (iParticleBuiltinEffectorLinear *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinear_RemoveParameterSet(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinear, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinear_RemoveParameterSet" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinear *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinear * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorLinear_RemoveParameterSet" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    (arg1)->RemoveParameterSet(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinear_Clear) {
+  {
+    iParticleBuiltinEffectorLinear *arg1 = (iParticleBuiltinEffectorLinear *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinear_Clear(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinear, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinear_Clear" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinear *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinear * >(argp1);
+    (arg1)->Clear();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iParticleBuiltinEffectorLinear_SetParameterSet) {
   {
     iParticleBuiltinEffectorLinear *arg1 = (iParticleBuiltinEffectorLinear *) 0 ;
@@ -322895,7 +323249,54 @@ XS(_wrap_iParticleBuiltinEffectorLinear_SetParameterSet) {
 }
 
 
-XS(_wrap_iParticleBuiltinEffectorLinear_GetParameterSet) {
+XS(_wrap_iParticleBuiltinEffectorLinear_SetEndTTL) {
+  {
+    iParticleBuiltinEffectorLinear *arg1 = (iParticleBuiltinEffectorLinear *) 0 ;
+    size_t arg2 ;
+    float arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    float val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinear_SetEndTTL(self,index,ttl);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinear, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinear_SetEndTTL" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinear *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinear * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorLinear_SetEndTTL" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    ecode3 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iParticleBuiltinEffectorLinear_SetEndTTL" "', argument " "3"" of type '" "float""'");
+    } 
+    arg3 = static_cast< float >(val3);
+    (arg1)->SetEndTTL(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinear_GetParameterSet__SWIG_0) {
   {
     iParticleBuiltinEffectorLinear *arg1 = (iParticleBuiltinEffectorLinear *) 0 ;
     size_t arg2 ;
@@ -322951,6 +323352,185 @@ XS(_wrap_iParticleBuiltinEffectorLinear_GetParameterSet) {
   fail:
     
     
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinear_GetParameterSet__SWIG_1) {
+  {
+    iParticleBuiltinEffectorLinear *arg1 = (iParticleBuiltinEffectorLinear *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    csParticleParameterSet *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinear_GetParameterSet(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinear, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinear_GetParameterSet" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinear const *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinear * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorLinear_GetParameterSet" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    {
+      csParticleParameterSet const &_result_ref = ((iParticleBuiltinEffectorLinear const *)arg1)->GetParameterSet(arg2);
+      result = (csParticleParameterSet *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csParticleParameterSet, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinear_GetParameterSet) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iParticleBuiltinEffectorLinear, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 4) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iParticleBuiltinEffectorLinear, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csParticleParameterSet, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_float, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iParticleBuiltinEffectorLinear_GetParameterSet__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iParticleBuiltinEffectorLinear_GetParameterSet__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iParticleBuiltinEffectorLinear_GetParameterSet'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinear_GetEndTTL) {
+  {
+    iParticleBuiltinEffectorLinear *arg1 = (iParticleBuiltinEffectorLinear *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinear_GetEndTTL(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorLinear, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorLinear_GetEndTTL" "', argument " "1"" of type '" "iParticleBuiltinEffectorLinear const *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorLinear * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorLinear_GetEndTTL" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (float)((iParticleBuiltinEffectorLinear const *)arg1)->GetEndTTL(arg2);
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
     
     
     SWIG_croak_null();
@@ -399597,8 +400177,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleBuiltinEffectorForce_scfGetVersion", _wrap_iParticleBuiltinEffectorForce_scfGetVersion},
 {"cspacec::delete_iParticleBuiltinEffectorForce", _wrap_delete_iParticleBuiltinEffectorForce},
 {"cspacec::iParticleBuiltinEffectorLinColor_AddColor", _wrap_iParticleBuiltinEffectorLinColor_AddColor},
+{"cspacec::iParticleBuiltinEffectorLinColor_RemoveColor", _wrap_iParticleBuiltinEffectorLinColor_RemoveColor},
+{"cspacec::iParticleBuiltinEffectorLinColor_Clear", _wrap_iParticleBuiltinEffectorLinColor_Clear},
 {"cspacec::iParticleBuiltinEffectorLinColor_SetColor", _wrap_iParticleBuiltinEffectorLinColor_SetColor},
+{"cspacec::iParticleBuiltinEffectorLinColor_SetEndTTL", _wrap_iParticleBuiltinEffectorLinColor_SetEndTTL},
 {"cspacec::iParticleBuiltinEffectorLinColor_GetColor", _wrap_iParticleBuiltinEffectorLinColor_GetColor},
+{"cspacec::iParticleBuiltinEffectorLinColor_GetEndTTL", _wrap_iParticleBuiltinEffectorLinColor_GetEndTTL},
 {"cspacec::iParticleBuiltinEffectorLinColor_GetColorCount", _wrap_iParticleBuiltinEffectorLinColor_GetColorCount},
 {"cspacec::iParticleBuiltinEffectorLinColor_scfGetVersion", _wrap_iParticleBuiltinEffectorLinColor_scfGetVersion},
 {"cspacec::delete_iParticleBuiltinEffectorLinColor", _wrap_delete_iParticleBuiltinEffectorLinColor},
@@ -399627,8 +400211,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleBuiltinEffectorLinear_SetMask", _wrap_iParticleBuiltinEffectorLinear_SetMask},
 {"cspacec::iParticleBuiltinEffectorLinear_GetMask", _wrap_iParticleBuiltinEffectorLinear_GetMask},
 {"cspacec::iParticleBuiltinEffectorLinear_AddParameterSet", _wrap_iParticleBuiltinEffectorLinear_AddParameterSet},
+{"cspacec::iParticleBuiltinEffectorLinear_RemoveParameterSet", _wrap_iParticleBuiltinEffectorLinear_RemoveParameterSet},
+{"cspacec::iParticleBuiltinEffectorLinear_Clear", _wrap_iParticleBuiltinEffectorLinear_Clear},
 {"cspacec::iParticleBuiltinEffectorLinear_SetParameterSet", _wrap_iParticleBuiltinEffectorLinear_SetParameterSet},
+{"cspacec::iParticleBuiltinEffectorLinear_SetEndTTL", _wrap_iParticleBuiltinEffectorLinear_SetEndTTL},
 {"cspacec::iParticleBuiltinEffectorLinear_GetParameterSet", _wrap_iParticleBuiltinEffectorLinear_GetParameterSet},
+{"cspacec::iParticleBuiltinEffectorLinear_GetEndTTL", _wrap_iParticleBuiltinEffectorLinear_GetEndTTL},
 {"cspacec::iParticleBuiltinEffectorLinear_GetParameterSetCount", _wrap_iParticleBuiltinEffectorLinear_GetParameterSetCount},
 {"cspacec::iParticleBuiltinEffectorLinear_scfGetVersion", _wrap_iParticleBuiltinEffectorLinear_scfGetVersion},
 {"cspacec::delete_iParticleBuiltinEffectorLinear", _wrap_delete_iParticleBuiltinEffectorLinear},
