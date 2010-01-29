@@ -126744,7 +126744,7 @@ XS(_wrap_iConsoleOutput_SetCursorPos) {
     dXSARGS;
     
     if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iConsoleOutput_SetCursorPos(self,charNo);");
+      SWIG_croak("Usage: iConsoleOutput_SetCursorPos(self,byteNo);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iConsoleOutput, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
