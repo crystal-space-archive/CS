@@ -6,16 +6,16 @@
   </plugins>
   <shaders/>
   <textures>
-    <texture name='crystalin_body_h'>
-      <file>/lib/crystalin/crystalin_body_h.png</file>
+    <texture name='krystal_body_h'>
+      <file>/lib/krystal/krystal_body_h.png</file>
     </texture>
   </textures>
   <materials>
-    <material name='crystalin_material'>
-      <texture>crystalin_body_h</texture>
+    <material name='krystal_material'>
+      <texture>krystal_body_h</texture>
     </material>
   </materials>
   <sounds/>
-  <library>/lib/crystalin/skelcrystalin_rig</library>
-  <library>/lib/crystalin/crystalin</library>
+  <library>/lib/krystal/skelkrystal_rig</library>
+  <library>/lib/krystal/krystal</library>
 </library>

@@ -18,16 +18,16 @@
   License along with this library; if not, write to the Free
   Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
-#ifndef __CRYSTALIN_H__
-#define __CRYSTALIN_H__
+#ifndef __KRYSTAL_H__
+#define __KRYSTAL_H__
 
 #include "avatartest.h"
 
-class CrystalinScene : public AvatarScene
+class KrystalScene : public AvatarScene
 {
  public:
-  CrystalinScene (AvatarTest* avatarTest);
-  ~CrystalinScene ();
+  KrystalScene (AvatarTest* avatarTest);
+  ~KrystalScene ();
 
   // Camera related
   csVector3 GetCameraStart ();
@@ -55,4 +55,4 @@ class CrystalinScene : public AvatarScene
   csRef<iAnimatedMesh> animesh;
 };
 
-#endif // __CRYSTALIN_H__
+#endif // __KRYSTAL_H__

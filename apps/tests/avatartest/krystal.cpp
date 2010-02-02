@@ -18,26 +18,26 @@
   License along with this library; if not, write to the Free
   Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 */
-#include "crystalin.h"
+#include "krystal.h"
 
-CrystalinScene::CrystalinScene (AvatarTest* avatarTest)
+KrystalScene::KrystalScene (AvatarTest* avatarTest)
   : avatarTest (avatarTest)
 {
 }
 
-CrystalinScene::~CrystalinScene ()
+KrystalScene::~KrystalScene ()
 {
   // Remove the mesh from the scene
   csRef<iMeshObject> animeshObject = scfQueryInterface<iMeshObject> (animesh);
   avatarTest->engine->RemoveObject (animeshObject->GetMeshWrapper ());
 }
 
-csVector3 CrystalinScene::GetCameraStart ()
+csVector3 KrystalScene::GetCameraStart ()
 {
   return csVector3 (0.0f, 0.0f, -2.5f);
 }
 
-csVector3 CrystalinScene::GetCameraTarget ()
+csVector3 KrystalScene::GetCameraTarget ()
 {
   csRef<iMeshObject> animeshObject = scfQueryInterface<iMeshObject> (animesh);
   csVector3 avatarPosition = animeshObject->GetMeshWrapper ()->QuerySceneNode ()
@@ -46,38 +46,38 @@ csVector3 CrystalinScene::GetCameraTarget ()
   return avatarPosition;
 }
 
-void CrystalinScene::Frame ()
+void KrystalScene::Frame ()
 {
 }
 
-bool CrystalinScene::OnKeyboard (iEvent &ev)
+bool KrystalScene::OnKeyboard (iEvent &ev)
 {
   return false;
 }
 
-bool CrystalinScene::OnMouseDown (iEvent &ev)
+bool KrystalScene::OnMouseDown (iEvent &ev)
 {
   return false;
 }
 
-bool CrystalinScene::CreateAvatar ()
+bool KrystalScene::CreateAvatar ()
 {
-  printf ("Loading Crystalin...\n");
+  printf ("Loading Krystal...\n");
 
   // Load animesh factory
-  csLoadResult rc = avatarTest->loader->Load ("/lib/crystalin/crystalin.xml");
+  csLoadResult rc = avatarTest->loader->Load ("/lib/krystal/krystal.xml");
   if (!rc.success)
-    return avatarTest->ReportError ("Can't load Crystalin library file!");
+    return avatarTest->ReportError ("Can't load Krystal library file!");
 
   csRef<iMeshFactoryWrapper> meshfact =
-    avatarTest->engine->FindMeshFactory ("crystalin");
+    avatarTest->engine->FindMeshFactory ("krystal");
   if (!meshfact)
-    return avatarTest->ReportError ("Can't find Crystalin's mesh factory!");
+    return avatarTest->ReportError ("Can't find Krystal's mesh factory!");
 
   animeshFactory = scfQueryInterface<iAnimatedMeshFactory>
     (meshfact->GetMeshObjectFactory ());
   if (!animeshFactory)
-    return avatarTest->ReportError ("Can't find Crystalin's animesh factory!");
+    return avatarTest->ReportError ("Can't find Krystal's animesh factory!");
 
   // Create a new animation tree. The structure of the tree is:
   //   + Random node (root node)
@@ -159,7 +159,7 @@ bool CrystalinScene::CreateAvatar ()
 
   // Create the animated mesh
   csRef<iMeshWrapper> avatarMesh =
-    avatarTest->engine->CreateMeshWrapper (meshfact, "crystalin",
+    avatarTest->engine->CreateMeshWrapper (meshfact, "krystal",
 					   avatarTest->room, csVector3 (0.0f));
   animesh = scfQueryInterface<iAnimatedMesh> (avatarMesh->GetMeshObject ());
 
@@ -174,11 +174,11 @@ bool CrystalinScene::CreateAvatar ()
   return true;
 }
 
-void CrystalinScene::ResetScene ()
+void KrystalScene::ResetScene ()
 {
 }
 
-void CrystalinScene::DisplayKeys ()
+void KrystalScene::DisplayKeys ()
 {
   int x = 20;
   int y = 20;
@@ -189,7 +189,7 @@ void CrystalinScene::DisplayKeys ()
   avatarTest->WriteShadow (x - 5, y, fg, "Keys available:");
   y += lineSize;
 
-  avatarTest->WriteShadow (x, y, fg, "m: switch to frankie");
+  avatarTest->WriteShadow (x, y, fg, "m: switch to Frankie");
   y += lineSize;
 
   // Write FPS and other info
