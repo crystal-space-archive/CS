@@ -299790,6 +299790,43 @@ XS(_wrap_iSpriteCal3DFactoryState_RemoveAnimCallback) {
 }
 
 
+XS(_wrap_iSpriteCal3DFactoryState_AbsoluteRescaleFactory) {
+  {
+    iSpriteCal3DFactoryState *arg1 = (iSpriteCal3DFactoryState *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSpriteCal3DFactoryState_AbsoluteRescaleFactory(self,factor);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSpriteCal3DFactoryState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSpriteCal3DFactoryState_AbsoluteRescaleFactory" "', argument " "1"" of type '" "iSpriteCal3DFactoryState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSpriteCal3DFactoryState * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSpriteCal3DFactoryState_AbsoluteRescaleFactory" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->AbsoluteRescaleFactory(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSpriteCal3DFactoryState) {
   {
     iSpriteCal3DFactoryState *arg1 = (iSpriteCal3DFactoryState *) 0 ;
@@ -322479,6 +322516,80 @@ XS(_wrap_iParticleBuiltinEffectorVelocityField_GetFParameterCount) {
 }
 
 
+XS(_wrap_iParticleBuiltinEffectorVelocityField_AddFParameter) {
+  {
+    iParticleBuiltinEffectorVelocityField *arg1 = (iParticleBuiltinEffectorVelocityField *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorVelocityField_AddFParameter(self,value);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorVelocityField, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorVelocityField_AddFParameter" "', argument " "1"" of type '" "iParticleBuiltinEffectorVelocityField *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorVelocityField * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorVelocityField_AddFParameter" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->AddFParameter(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorVelocityField_RemoveFParameter) {
+  {
+    iParticleBuiltinEffectorVelocityField *arg1 = (iParticleBuiltinEffectorVelocityField *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorVelocityField_RemoveFParameter(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorVelocityField, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorVelocityField_RemoveFParameter" "', argument " "1"" of type '" "iParticleBuiltinEffectorVelocityField *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorVelocityField * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorVelocityField_RemoveFParameter" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    (arg1)->RemoveFParameter(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iParticleBuiltinEffectorVelocityField_SetVParameter) {
   {
     iParticleBuiltinEffectorVelocityField *arg1 = (iParticleBuiltinEffectorVelocityField *) 0 ;
@@ -322589,6 +322700,83 @@ XS(_wrap_iParticleBuiltinEffectorVelocityField_GetVParameterCount) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorVelocityField_AddVParameter) {
+  {
+    iParticleBuiltinEffectorVelocityField *arg1 = (iParticleBuiltinEffectorVelocityField *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorVelocityField_AddVParameter(self,value);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorVelocityField, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorVelocityField_AddVParameter" "', argument " "1"" of type '" "iParticleBuiltinEffectorVelocityField *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorVelocityField * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iParticleBuiltinEffectorVelocityField_AddVParameter" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iParticleBuiltinEffectorVelocityField_AddVParameter" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->AddVParameter((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorVelocityField_RemoveVParameter) {
+  {
+    iParticleBuiltinEffectorVelocityField *arg1 = (iParticleBuiltinEffectorVelocityField *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorVelocityField_RemoveVParameter(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iParticleBuiltinEffectorVelocityField, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iParticleBuiltinEffectorVelocityField_RemoveVParameter" "', argument " "1"" of type '" "iParticleBuiltinEffectorVelocityField *""'"); 
+    }
+    arg1 = reinterpret_cast< iParticleBuiltinEffectorVelocityField * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iParticleBuiltinEffectorVelocityField_RemoveVParameter" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    (arg1)->RemoveVParameter(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -399705,6 +399893,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSpriteCal3DFactoryState_GetCal3DCoreModel", _wrap_iSpriteCal3DFactoryState_GetCal3DCoreModel},
 {"cspacec::iSpriteCal3DFactoryState_RegisterAnimCallback", _wrap_iSpriteCal3DFactoryState_RegisterAnimCallback},
 {"cspacec::iSpriteCal3DFactoryState_RemoveAnimCallback", _wrap_iSpriteCal3DFactoryState_RemoveAnimCallback},
+{"cspacec::iSpriteCal3DFactoryState_AbsoluteRescaleFactory", _wrap_iSpriteCal3DFactoryState_AbsoluteRescaleFactory},
 {"cspacec::delete_iSpriteCal3DFactoryState", _wrap_delete_iSpriteCal3DFactoryState},
 {"cspacec::iAnimTimeUpdateHandler_UpdatePosition", _wrap_iAnimTimeUpdateHandler_UpdatePosition},
 {"cspacec::delete_iAnimTimeUpdateHandler", _wrap_delete_iAnimTimeUpdateHandler},
@@ -400191,9 +400380,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleBuiltinEffectorVelocityField_SetFParameter", _wrap_iParticleBuiltinEffectorVelocityField_SetFParameter},
 {"cspacec::iParticleBuiltinEffectorVelocityField_GetFParameter", _wrap_iParticleBuiltinEffectorVelocityField_GetFParameter},
 {"cspacec::iParticleBuiltinEffectorVelocityField_GetFParameterCount", _wrap_iParticleBuiltinEffectorVelocityField_GetFParameterCount},
+{"cspacec::iParticleBuiltinEffectorVelocityField_AddFParameter", _wrap_iParticleBuiltinEffectorVelocityField_AddFParameter},
+{"cspacec::iParticleBuiltinEffectorVelocityField_RemoveFParameter", _wrap_iParticleBuiltinEffectorVelocityField_RemoveFParameter},
 {"cspacec::iParticleBuiltinEffectorVelocityField_SetVParameter", _wrap_iParticleBuiltinEffectorVelocityField_SetVParameter},
 {"cspacec::iParticleBuiltinEffectorVelocityField_GetVParameter", _wrap_iParticleBuiltinEffectorVelocityField_GetVParameter},
 {"cspacec::iParticleBuiltinEffectorVelocityField_GetVParameterCount", _wrap_iParticleBuiltinEffectorVelocityField_GetVParameterCount},
+{"cspacec::iParticleBuiltinEffectorVelocityField_AddVParameter", _wrap_iParticleBuiltinEffectorVelocityField_AddVParameter},
+{"cspacec::iParticleBuiltinEffectorVelocityField_RemoveVParameter", _wrap_iParticleBuiltinEffectorVelocityField_RemoveVParameter},
 {"cspacec::delete_iParticleBuiltinEffectorVelocityField", _wrap_delete_iParticleBuiltinEffectorVelocityField},
 {"cspacec::csParticleParameterSet_mass_set", _wrap_csParticleParameterSet_mass_set},
 {"cspacec::csParticleParameterSet_mass_get", _wrap_csParticleParameterSet_mass_get},
