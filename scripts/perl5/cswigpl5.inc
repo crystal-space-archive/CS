@@ -2502,38 +2502,39 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_p_iSharedVariable swig_types[1043]
 #define SWIGTYPE_p_p_iTextureHandle swig_types[1044]
 #define SWIGTYPE_p_p_iTextureWrapper swig_types[1045]
-#define SWIGTYPE_p_p_p_csShaderVariable swig_types[1046]
-#define SWIGTYPE_p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1047]
-#define SWIGTYPE_p_p_void swig_types[1048]
-#define SWIGTYPE_p_scfFakeInterfaceT_csColliderWrapper_t swig_types[1049]
-#define SWIGTYPE_p_scfImplementation1T_csConfigFile_iConfigFile_t swig_types[1050]
-#define SWIGTYPE_p_scfImplementation1T_csImageBase_iImage_t swig_types[1051]
-#define SWIGTYPE_p_scfImplementation1T_csObject_iObject_t swig_types[1052]
-#define SWIGTYPE_p_scfImplementation1T_csTriangleMeshBox_iTriangleMesh_t swig_types[1053]
-#define SWIGTYPE_p_scfImplementation1T_csTriangleMeshPointer_iTriangleMesh_t swig_types[1054]
-#define SWIGTYPE_p_scfImplementation1T_csTriangleMesh_iTriangleMesh_t swig_types[1055]
-#define SWIGTYPE_p_scfImplementation1T_csView_iView_t swig_types[1056]
-#define SWIGTYPE_p_scfImplementationExt0T_csImageMemory_csImageBase_t swig_types[1057]
-#define SWIGTYPE_p_scfImplementationExt1T_csColliderWrapper_csObject_scfFakeInterfaceT_csColliderWrapper_t_t swig_types[1058]
-#define SWIGTYPE_p_scfImplementationExt1T_csPath_csObject_iPath_t swig_types[1059]
-#define SWIGTYPE_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1060]
-#define SWIGTYPE_p_scfInterfaceMetadata swig_types[1061]
-#define SWIGTYPE_p_scfInterfaceMetadataList swig_types[1062]
-#define SWIGTYPE_p_scfString swig_types[1063]
-#define SWIGTYPE_p_size_t swig_types[1064]
-#define SWIGTYPE_p_uint16_t swig_types[1065]
-#define SWIGTYPE_p_uint32_t swig_types[1066]
-#define SWIGTYPE_p_uint64_t swig_types[1067]
-#define SWIGTYPE_p_uint8_t swig_types[1068]
-#define SWIGTYPE_p_unsigned_char swig_types[1069]
-#define SWIGTYPE_p_unsigned_int swig_types[1070]
-#define SWIGTYPE_p_unsigned_long swig_types[1071]
-#define SWIGTYPE_p_unsigned_long_long swig_types[1072]
-#define SWIGTYPE_p_utf32_char swig_types[1073]
-#define SWIGTYPE_p_void swig_types[1074]
-#define SWIGTYPE_p_wchar_t swig_types[1075]
-static swig_type_info *swig_types[1077];
-static swig_module_info swig_module = {swig_types, 1076, 0, 0, 0, 0};
+#define SWIGTYPE_p_p_int swig_types[1046]
+#define SWIGTYPE_p_p_p_csShaderVariable swig_types[1047]
+#define SWIGTYPE_p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1048]
+#define SWIGTYPE_p_p_void swig_types[1049]
+#define SWIGTYPE_p_scfFakeInterfaceT_csColliderWrapper_t swig_types[1050]
+#define SWIGTYPE_p_scfImplementation1T_csConfigFile_iConfigFile_t swig_types[1051]
+#define SWIGTYPE_p_scfImplementation1T_csImageBase_iImage_t swig_types[1052]
+#define SWIGTYPE_p_scfImplementation1T_csObject_iObject_t swig_types[1053]
+#define SWIGTYPE_p_scfImplementation1T_csTriangleMeshBox_iTriangleMesh_t swig_types[1054]
+#define SWIGTYPE_p_scfImplementation1T_csTriangleMeshPointer_iTriangleMesh_t swig_types[1055]
+#define SWIGTYPE_p_scfImplementation1T_csTriangleMesh_iTriangleMesh_t swig_types[1056]
+#define SWIGTYPE_p_scfImplementation1T_csView_iView_t swig_types[1057]
+#define SWIGTYPE_p_scfImplementationExt0T_csImageMemory_csImageBase_t swig_types[1058]
+#define SWIGTYPE_p_scfImplementationExt1T_csColliderWrapper_csObject_scfFakeInterfaceT_csColliderWrapper_t_t swig_types[1059]
+#define SWIGTYPE_p_scfImplementationExt1T_csPath_csObject_iPath_t swig_types[1060]
+#define SWIGTYPE_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t swig_types[1061]
+#define SWIGTYPE_p_scfInterfaceMetadata swig_types[1062]
+#define SWIGTYPE_p_scfInterfaceMetadataList swig_types[1063]
+#define SWIGTYPE_p_scfString swig_types[1064]
+#define SWIGTYPE_p_size_t swig_types[1065]
+#define SWIGTYPE_p_uint16_t swig_types[1066]
+#define SWIGTYPE_p_uint32_t swig_types[1067]
+#define SWIGTYPE_p_uint64_t swig_types[1068]
+#define SWIGTYPE_p_uint8_t swig_types[1069]
+#define SWIGTYPE_p_unsigned_char swig_types[1070]
+#define SWIGTYPE_p_unsigned_int swig_types[1071]
+#define SWIGTYPE_p_unsigned_long swig_types[1072]
+#define SWIGTYPE_p_unsigned_long_long swig_types[1073]
+#define SWIGTYPE_p_utf32_char swig_types[1074]
+#define SWIGTYPE_p_void swig_types[1075]
+#define SWIGTYPE_p_wchar_t swig_types[1076]
+static swig_type_info *swig_types[1078];
+static swig_module_info swig_module = {swig_types, 1077, 0, 0, 0, 0};
 #define SWIG_TypeQuery(name) SWIG_TypeQueryModule(&swig_module, &swig_module, name)
 #define SWIG_MangledTypeQuery(name) SWIG_MangledTypeQueryModule(&swig_module, &swig_module, name)
 
@@ -145215,6 +145216,166 @@ XS(_wrap_iDynamicsSystemCollider_GetCapsuleGeometry) {
     
     XSRETURN(argvi);
   fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDynamicsSystemCollider_GetMeshGeometry) {
+  {
+    iDynamicsSystemCollider *arg1 = (iDynamicsSystemCollider *) 0 ;
+    csVector3 **arg2 = 0 ;
+    size_t *arg3 = 0 ;
+    int **arg4 = 0 ;
+    size_t *arg5 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    void *argp5 = 0 ;
+    int res5 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iDynamicsSystemCollider_GetMeshGeometry(self,vertices,vertexCount,indices,triangleCount);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicsSystemCollider, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicsSystemCollider_GetMeshGeometry" "', argument " "1"" of type '" "iDynamicsSystemCollider *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicsSystemCollider * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDynamicsSystemCollider_GetMeshGeometry" "', argument " "2"" of type '" "csVector3 *&""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicsSystemCollider_GetMeshGeometry" "', argument " "2"" of type '" "csVector3 *&""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 ** >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_size_t,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iDynamicsSystemCollider_GetMeshGeometry" "', argument " "3"" of type '" "size_t &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicsSystemCollider_GetMeshGeometry" "', argument " "3"" of type '" "size_t &""'"); 
+    }
+    arg3 = reinterpret_cast< size_t * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_p_int,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iDynamicsSystemCollider_GetMeshGeometry" "', argument " "4"" of type '" "int *&""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicsSystemCollider_GetMeshGeometry" "', argument " "4"" of type '" "int *&""'"); 
+    }
+    arg4 = reinterpret_cast< int ** >(argp4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_size_t,  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iDynamicsSystemCollider_GetMeshGeometry" "', argument " "5"" of type '" "size_t &""'"); 
+    }
+    if (!argp5) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicsSystemCollider_GetMeshGeometry" "', argument " "5"" of type '" "size_t &""'"); 
+    }
+    arg5 = reinterpret_cast< size_t * >(argp5);
+    result = (bool)(arg1)->GetMeshGeometry(*arg2,*arg3,*arg4,*arg5);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDynamicsSystemCollider_GetConvexMeshGeometry) {
+  {
+    iDynamicsSystemCollider *arg1 = (iDynamicsSystemCollider *) 0 ;
+    csVector3 **arg2 = 0 ;
+    size_t *arg3 = 0 ;
+    int **arg4 = 0 ;
+    size_t *arg5 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    void *argp5 = 0 ;
+    int res5 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iDynamicsSystemCollider_GetConvexMeshGeometry(self,vertices,vertexCount,indices,triangleCount);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicsSystemCollider, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicsSystemCollider_GetConvexMeshGeometry" "', argument " "1"" of type '" "iDynamicsSystemCollider *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicsSystemCollider * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDynamicsSystemCollider_GetConvexMeshGeometry" "', argument " "2"" of type '" "csVector3 *&""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicsSystemCollider_GetConvexMeshGeometry" "', argument " "2"" of type '" "csVector3 *&""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 ** >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_size_t,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iDynamicsSystemCollider_GetConvexMeshGeometry" "', argument " "3"" of type '" "size_t &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicsSystemCollider_GetConvexMeshGeometry" "', argument " "3"" of type '" "size_t &""'"); 
+    }
+    arg3 = reinterpret_cast< size_t * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_p_int,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iDynamicsSystemCollider_GetConvexMeshGeometry" "', argument " "4"" of type '" "int *&""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicsSystemCollider_GetConvexMeshGeometry" "', argument " "4"" of type '" "int *&""'"); 
+    }
+    arg4 = reinterpret_cast< int ** >(argp4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_size_t,  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iDynamicsSystemCollider_GetConvexMeshGeometry" "', argument " "5"" of type '" "size_t &""'"); 
+    }
+    if (!argp5) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicsSystemCollider_GetConvexMeshGeometry" "', argument " "5"" of type '" "size_t &""'"); 
+    }
+    arg5 = reinterpret_cast< size_t * >(argp5);
+    result = (bool)(arg1)->GetConvexMeshGeometry(*arg2,*arg3,*arg4,*arg5);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
     
     
     
@@ -392045,6 +392206,7 @@ static swig_type_info _swigt__p_p_iTextureWrapper = {"_p_p_iTextureWrapper", "iT
 static swig_type_info _swigt__p_p_csProcAnimated = {"_p_p_csProcAnimated", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t = {"_p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t", 0, 0, 0, 0, 0};
 static swig_type_info _swigt__p_p_csProcTexture = {"_p_p_csProcTexture", 0, 0, 0, 0, 0};
+static swig_type_info _swigt__p_p_int = {"_p_p_int", "int **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_p_csShaderVariable = {"_p_p_p_csShaderVariable", "csShaderVariable ***", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_p_void = {"_p_p_void", "void **", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_scfFakeInterfaceT_csColliderWrapper_t = {"_p_scfFakeInterfaceT_csColliderWrapper_t", "scfFakeInterface< csColliderWrapper > *", 0, 0, (void*)"cspace::scfFakecsColliderWrapper", 0};
@@ -393122,6 +393284,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_p_iSharedVariable,
   &_swigt__p_p_iTextureHandle,
   &_swigt__p_p_iTextureWrapper,
+  &_swigt__p_p_int,
   &_swigt__p_p_p_csShaderVariable,
   &_swigt__p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t,
   &_swigt__p_p_void,
@@ -394201,6 +394364,7 @@ static swig_cast_info _swigc__p_p_csProcAnimated[] = {{&_swigt__p_p_csProcAnimat
 static swig_cast_info _swigc__p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t[] = {{&_swigt__p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_csProcTexture[] = {{&_swigt__p_p_csProcTexture, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_iTextureWrapper[] = {  {&_swigt__p_p_csProcAnimated, _p_p_csProcAnimatedTo_p_p_iTextureWrapper, 0, 0},  {&_swigt__p_p_iTextureWrapper, 0, 0, 0},  {&_swigt__p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t, _p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_tTo_p_p_iTextureWrapper, 0, 0},  {&_swigt__p_p_csProcTexture, _p_p_csProcTextureTo_p_p_iTextureWrapper, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_p_int[] = {  {&_swigt__p_p_int, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_p_csShaderVariable[] = {  {&_swigt__p_p_p_csShaderVariable, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_p_void[] = {  {&_swigt__p_p_void, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_scfFakeInterfaceT_csColliderWrapper_t[] = {  {&_swigt__p_scfFakeInterfaceT_csColliderWrapper_t, 0, 0, 0},  {&_swigt__p_csColliderWrapper, _p_csColliderWrapperTo_p_scfFakeInterfaceT_csColliderWrapper_t, 0, 0},  {&_swigt__p_scfImplementationExt1T_csColliderWrapper_csObject_scfFakeInterfaceT_csColliderWrapper_t_t, _p_scfImplementationExt1T_csColliderWrapper_csObject_scfFakeInterfaceT_csColliderWrapper_t_tTo_p_scfFakeInterfaceT_csColliderWrapper_t, 0, 0},{0, 0, 0, 0}};
@@ -395278,6 +395442,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_p_iSharedVariable,
   _swigc__p_p_iTextureHandle,
   _swigc__p_p_iTextureWrapper,
+  _swigc__p_p_int,
   _swigc__p_p_p_csShaderVariable,
   _swigc__p_p_scfImplementationExt2T_csProcTexture_csObject_iTextureWrapper_iProcTexture_t,
   _swigc__p_p_void,
@@ -397165,6 +397330,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDynamicsSystemCollider_MakeDynamic", _wrap_iDynamicsSystemCollider_MakeDynamic},
 {"cspacec::iDynamicsSystemCollider_IsStatic", _wrap_iDynamicsSystemCollider_IsStatic},
 {"cspacec::iDynamicsSystemCollider_GetCapsuleGeometry", _wrap_iDynamicsSystemCollider_GetCapsuleGeometry},
+{"cspacec::iDynamicsSystemCollider_GetMeshGeometry", _wrap_iDynamicsSystemCollider_GetMeshGeometry},
+{"cspacec::iDynamicsSystemCollider_GetConvexMeshGeometry", _wrap_iDynamicsSystemCollider_GetConvexMeshGeometry},
 {"cspacec::delete_iDynamicsSystemCollider", _wrap_delete_iDynamicsSystemCollider},
 {"cspacec::iJoint_Attach", _wrap_iJoint_Attach},
 {"cspacec::iJoint_GetAttachedBody", _wrap_iJoint_GetAttachedBody},
