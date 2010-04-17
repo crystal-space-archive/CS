@@ -3788,6 +3788,8 @@ SWIGINTERN int iSprite3DState_scfGetVersion(){ return scfInterfaceTraits<iSprite
 SWIGINTERN void delete_iSprite3DState(iSprite3DState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSpriteCal3DState_scfGetVersion(){ return scfInterfaceTraits<iSpriteCal3DState>::GetVersion(); }
 SWIGINTERN void delete_iSpriteCal3DState(iSpriteCal3DState *self){ if (self) self->DecRef (); }
+SWIGINTERN int iMaterialArray_scfGetVersion(){ return scfInterfaceTraits<iMaterialArray>::GetVersion(); }
+SWIGINTERN void delete_iMaterialArray(iMaterialArray *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMeshObject_scfGetVersion(){ return scfInterfaceTraits<iMeshObject>::GetVersion(); }
 SWIGINTERN void delete_iMeshObject(iMeshObject *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMeshObjectFactory_scfGetVersion(){ return scfInterfaceTraits<iMeshObjectFactory>::GetVersion(); }
@@ -302994,17 +302996,17 @@ XS(_wrap_delete_iSpriteCal3DState) {
 }
 
 
-XS(_wrap_new_iMaterialArray) {
+XS(_wrap_iMaterialArray_scfGetVersion) {
   {
     int argvi = 0;
-    iMaterialArray *result = 0 ;
+    int result;
     dXSARGS;
     
     if ((items < 0) || (items > 0)) {
-      SWIG_croak("Usage: new_iMaterialArray();");
+      SWIG_croak("Usage: iMaterialArray_scfGetVersion();");
     }
-    result = (iMaterialArray *)new iMaterialArray();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialArray, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
+    result = (int)iMaterialArray_scfGetVersion();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -303028,7 +303030,7 @@ XS(_wrap_delete_iMaterialArray) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iMaterialArray" "', argument " "1"" of type '" "iMaterialArray *""'"); 
     }
     arg1 = reinterpret_cast< iMaterialArray * >(argp1);
-    delete arg1;
+    delete_iMaterialArray(arg1);
     
     
     XSRETURN(argvi);
@@ -400348,7 +400350,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSpriteCal3DState_GetCal3DModel", _wrap_iSpriteCal3DState_GetCal3DModel},
 {"cspacec::iSpriteCal3DState_scfGetVersion", _wrap_iSpriteCal3DState_scfGetVersion},
 {"cspacec::delete_iSpriteCal3DState", _wrap_delete_iSpriteCal3DState},
-{"cspacec::new_iMaterialArray", _wrap_new_iMaterialArray},
+{"cspacec::iMaterialArray_scfGetVersion", _wrap_iMaterialArray_scfGetVersion},
 {"cspacec::delete_iMaterialArray", _wrap_delete_iMaterialArray},
 {"cspacec::iMeshObjectDrawCallback_BeforeDrawing", _wrap_iMeshObjectDrawCallback_BeforeDrawing},
 {"cspacec::delete_iMeshObjectDrawCallback", _wrap_delete_iMeshObjectDrawCallback},
