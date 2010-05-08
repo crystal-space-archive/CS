@@ -302614,6 +302614,45 @@ XS(_wrap_iSpriteCal3DState_SetMaterial) {
 }
 
 
+XS(_wrap_iSpriteCal3DState_GetMaterial) {
+  {
+    iSpriteCal3DState *arg1 = (iSpriteCal3DState *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    iMaterialWrapper *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSpriteCal3DState_GetMaterial(self,mesh_name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSpriteCal3DState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSpriteCal3DState_GetMaterial" "', argument " "1"" of type '" "iSpriteCal3DState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSpriteCal3DState * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSpriteCal3DState_GetMaterial" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (iMaterialWrapper *)(arg1)->GetMaterial((char const *)arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSpriteCal3DState_SetTimeFactor) {
   {
     iSpriteCal3DState *arg1 = (iSpriteCal3DState *) 0 ;
@@ -400338,6 +400377,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSpriteCal3DState_ClearMorphTarget", _wrap_iSpriteCal3DState_ClearMorphTarget},
 {"cspacec::iSpriteCal3DState_FindSocket", _wrap_iSpriteCal3DState_FindSocket},
 {"cspacec::iSpriteCal3DState_SetMaterial", _wrap_iSpriteCal3DState_SetMaterial},
+{"cspacec::iSpriteCal3DState_GetMaterial", _wrap_iSpriteCal3DState_GetMaterial},
 {"cspacec::iSpriteCal3DState_SetTimeFactor", _wrap_iSpriteCal3DState_SetTimeFactor},
 {"cspacec::iSpriteCal3DState_GetTimeFactor", _wrap_iSpriteCal3DState_GetTimeFactor},
 {"cspacec::iSpriteCal3DState_GetAnimationTime", _wrap_iSpriteCal3DState_GetAnimationTime},
