@@ -16455,6 +16455,33 @@ XS(_wrap_iThreadManager_Exiting) {
 }
 
 
+XS(_wrap_iThreadManager_ProcessAll) {
+  {
+    iThreadManager *arg1 = (iThreadManager *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iThreadManager_ProcessAll(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iThreadManager, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iThreadManager_ProcessAll" "', argument " "1"" of type '" "iThreadManager *""'"); 
+    }
+    arg1 = reinterpret_cast< iThreadManager * >(argp1);
+    (arg1)->ProcessAll();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iThreadManager) {
   {
     iThreadManager *arg1 = (iThreadManager *) 0 ;
@@ -280292,7 +280319,7 @@ XS(_wrap_iAnimatedMeshSocketFactory_SetName) {
     dXSARGS;
     
     if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iAnimatedMeshSocketFactory_SetName(self,char const *);");
+      SWIG_croak("Usage: iAnimatedMeshSocketFactory_SetName(self,name);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSocketFactory, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -280360,7 +280387,7 @@ XS(_wrap_iAnimatedMeshSocketFactory_SetTransform) {
     dXSARGS;
     
     if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iAnimatedMeshSocketFactory_SetTransform(self,tf);");
+      SWIG_croak("Usage: iAnimatedMeshSocketFactory_SetTransform(self,transform);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSocketFactory, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -280428,7 +280455,7 @@ XS(_wrap_iAnimatedMeshSocketFactory_SetBone) {
     dXSARGS;
     
     if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iAnimatedMeshSocketFactory_SetBone(self,BoneID);");
+      SWIG_croak("Usage: iAnimatedMeshSocketFactory_SetBone(self,boneID);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshSocketFactory, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -282394,6 +282421,201 @@ XS(_wrap_iAnimatedMeshFactorySubMesh_GetName) {
     arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
     result = (char *)((iAnimatedMeshFactorySubMesh const *)arg1)->GetName();
     ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactorySubMesh_SetRendering) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_SetRendering(self,doRender);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_SetRendering" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshFactorySubMesh_SetRendering" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->SetRendering(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactorySubMesh_IsRendering) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_IsRendering(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_IsRendering" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    result = (bool)((iAnimatedMeshFactorySubMesh const *)arg1)->IsRendering();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactorySubMesh_SetRenderPriority) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    CS::Graphics::RenderPriority arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_SetRenderPriority(self,rp);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_SetRenderPriority" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshFactorySubMesh_SetRenderPriority" "', argument " "2"" of type '" "CS::Graphics::RenderPriority""'");
+    } 
+    arg2 = static_cast< CS::Graphics::RenderPriority >(val2);
+    (arg1)->SetRenderPriority(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactorySubMesh_GetRenderPriority) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    CS::Graphics::RenderPriority result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_GetRenderPriority(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_GetRenderPriority" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    result = (CS::Graphics::RenderPriority)((iAnimatedMeshFactorySubMesh const *)arg1)->GetRenderPriority();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactorySubMesh_SetZBufMode) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    csZBufMode arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_SetZBufMode(self,mode);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_SetZBufMode" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshFactorySubMesh_SetZBufMode" "', argument " "2"" of type '" "csZBufMode""'");
+    } 
+    arg2 = static_cast< csZBufMode >(val2);
+    (arg1)->SetZBufMode(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactorySubMesh_GetZBufMode) {
+  {
+    iAnimatedMeshFactorySubMesh *arg1 = (iAnimatedMeshFactorySubMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csZBufMode result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactorySubMesh_GetZBufMode(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iAnimatedMeshFactorySubMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactorySubMesh_GetZBufMode" "', argument " "1"" of type '" "iAnimatedMeshFactorySubMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< iAnimatedMeshFactorySubMesh * >(argp1);
+    result = (csZBufMode)((iAnimatedMeshFactorySubMesh const *)arg1)->GetZBufMode();
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -313722,6 +313944,81 @@ XS(_wrap_iTerrainSystem_RemoveCellHeightUpdateListener) {
 }
 
 
+XS(_wrap_iTerrainSystem_AddCell) {
+  {
+    iTerrainSystem *arg1 = (iTerrainSystem *) 0 ;
+    iTerrainFactoryCell *arg2 = (iTerrainFactoryCell *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    iTerrainCell *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainSystem_AddCell(self,iTerrainFactoryCell *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainSystem_AddCell" "', argument " "1"" of type '" "iTerrainSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainSystem * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainSystem_AddCell" "', argument " "2"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg2 = reinterpret_cast< iTerrainFactoryCell * >(argp2);
+    result = (iTerrainCell *)(arg1)->AddCell(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTerrainCell, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainSystem_RemoveCell) {
+  {
+    iTerrainSystem *arg1 = (iTerrainSystem *) 0 ;
+    iTerrainCell *arg2 = (iTerrainCell *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainSystem_RemoveCell(self,iTerrainCell *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainSystem_RemoveCell" "', argument " "1"" of type '" "iTerrainSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainSystem * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTerrainCell, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainSystem_RemoveCell" "', argument " "2"" of type '" "iTerrainCell *""'"); 
+    }
+    arg2 = reinterpret_cast< iTerrainCell * >(argp2);
+    (arg1)->RemoveCell(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iTerrainSystem_scfGetVersion) {
   {
     int argvi = 0;
@@ -317490,6 +317787,43 @@ XS(_wrap_iTerrainFactory_GetCell) {
   
   croak("No matching function for overloaded 'iTerrainFactory_GetCell'");
   XSRETURN(0);
+}
+
+
+XS(_wrap_iTerrainFactory_RemoveCell) {
+  {
+    iTerrainFactory *arg1 = (iTerrainFactory *) 0 ;
+    iTerrainFactoryCell *arg2 = (iTerrainFactoryCell *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactory_RemoveCell(self,iTerrainFactoryCell *);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactory_RemoveCell" "', argument " "1"" of type '" "iTerrainFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactory * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainFactory_RemoveCell" "', argument " "2"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg2 = reinterpret_cast< iTerrainFactoryCell * >(argp2);
+    (arg1)->RemoveCell(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
 }
 
 
@@ -395978,6 +396312,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iThreadManager_SetAlwaysRunNow", _wrap_iThreadManager_SetAlwaysRunNow},
 {"cspacec::iThreadManager_GetAlwaysRunNow", _wrap_iThreadManager_GetAlwaysRunNow},
 {"cspacec::iThreadManager_Exiting", _wrap_iThreadManager_Exiting},
+{"cspacec::iThreadManager_ProcessAll", _wrap_iThreadManager_ProcessAll},
 {"cspacec::delete_iThreadManager", _wrap_delete_iThreadManager},
 {"cspacec::iDebugHelper_GetSupportedTests", _wrap_iDebugHelper_GetSupportedTests},
 {"cspacec::iDebugHelper_StateTest", _wrap_iDebugHelper_StateTest},
@@ -399934,6 +400269,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactorySubMesh_GetMaterial", _wrap_iAnimatedMeshFactorySubMesh_GetMaterial},
 {"cspacec::iAnimatedMeshFactorySubMesh_SetMaterial", _wrap_iAnimatedMeshFactorySubMesh_SetMaterial},
 {"cspacec::iAnimatedMeshFactorySubMesh_GetName", _wrap_iAnimatedMeshFactorySubMesh_GetName},
+{"cspacec::iAnimatedMeshFactorySubMesh_SetRendering", _wrap_iAnimatedMeshFactorySubMesh_SetRendering},
+{"cspacec::iAnimatedMeshFactorySubMesh_IsRendering", _wrap_iAnimatedMeshFactorySubMesh_IsRendering},
+{"cspacec::iAnimatedMeshFactorySubMesh_SetRenderPriority", _wrap_iAnimatedMeshFactorySubMesh_SetRenderPriority},
+{"cspacec::iAnimatedMeshFactorySubMesh_GetRenderPriority", _wrap_iAnimatedMeshFactorySubMesh_GetRenderPriority},
+{"cspacec::iAnimatedMeshFactorySubMesh_SetZBufMode", _wrap_iAnimatedMeshFactorySubMesh_SetZBufMode},
+{"cspacec::iAnimatedMeshFactorySubMesh_GetZBufMode", _wrap_iAnimatedMeshFactorySubMesh_GetZBufMode},
 {"cspacec::iAnimatedMeshFactorySubMesh_scfGetVersion", _wrap_iAnimatedMeshFactorySubMesh_scfGetVersion},
 {"cspacec::delete_iAnimatedMeshFactorySubMesh", _wrap_delete_iAnimatedMeshFactorySubMesh},
 {"cspacec::iAnimatedMesh_SetSkeleton", _wrap_iAnimatedMesh_SetSkeleton},
@@ -400604,6 +400945,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainSystem_RemoveCellLoadListener", _wrap_iTerrainSystem_RemoveCellLoadListener},
 {"cspacec::iTerrainSystem_AddCellHeightUpdateListener", _wrap_iTerrainSystem_AddCellHeightUpdateListener},
 {"cspacec::iTerrainSystem_RemoveCellHeightUpdateListener", _wrap_iTerrainSystem_RemoveCellHeightUpdateListener},
+{"cspacec::iTerrainSystem_AddCell", _wrap_iTerrainSystem_AddCell},
+{"cspacec::iTerrainSystem_RemoveCell", _wrap_iTerrainSystem_RemoveCell},
 {"cspacec::iTerrainSystem_scfGetVersion", _wrap_iTerrainSystem_scfGetVersion},
 {"cspacec::delete_iTerrainSystem", _wrap_delete_iTerrainSystem},
 {"cspacec::iTerrainCell_GetLoadState", _wrap_iTerrainCell_GetLoadState},
@@ -400682,6 +401025,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainFactory_GetDefaultCell", _wrap_iTerrainFactory_GetDefaultCell},
 {"cspacec::iTerrainFactory_AddCell", _wrap_iTerrainFactory_AddCell},
 {"cspacec::iTerrainFactory_GetCell", _wrap_iTerrainFactory_GetCell},
+{"cspacec::iTerrainFactory_RemoveCell", _wrap_iTerrainFactory_RemoveCell},
 {"cspacec::iTerrainFactory_scfGetVersion", _wrap_iTerrainFactory_scfGetVersion},
 {"cspacec::delete_iTerrainFactory", _wrap_delete_iTerrainFactory},
 {"cspacec::csParticle_position_set", _wrap_csParticle_position_set},
