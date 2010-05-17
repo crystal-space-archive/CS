@@ -139201,6 +139201,43 @@ XS(_wrap_iDynamicSystem_AttachColliderCapsule) {
 }
 
 
+XS(_wrap_iDynamicSystem_AddBody) {
+  {
+    iDynamicSystem *arg1 = (iDynamicSystem *) 0 ;
+    iRigidBody *arg2 = (iRigidBody *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iDynamicSystem_AddBody(self,body);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicSystem_AddBody" "', argument " "1"" of type '" "iDynamicSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicSystem * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iRigidBody, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDynamicSystem_AddBody" "', argument " "2"" of type '" "iRigidBody *""'"); 
+    }
+    arg2 = reinterpret_cast< iRigidBody * >(argp2);
+    (arg1)->AddBody(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iDynamicSystem_scfGetVersion) {
   {
     int argvi = 0;
@@ -397798,6 +397835,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDynamicSystem_GetCollider", _wrap_iDynamicSystem_GetCollider},
 {"cspacec::iDynamicSystem_GetColliderCount", _wrap_iDynamicSystem_GetColliderCount},
 {"cspacec::iDynamicSystem_AttachColliderCapsule", _wrap_iDynamicSystem_AttachColliderCapsule},
+{"cspacec::iDynamicSystem_AddBody", _wrap_iDynamicSystem_AddBody},
 {"cspacec::iDynamicSystem_scfGetVersion", _wrap_iDynamicSystem_scfGetVersion},
 {"cspacec::delete_iDynamicSystem", _wrap_delete_iDynamicSystem},
 {"cspacec::iDynamicsMoveCallback_Execute", _wrap_iDynamicsMoveCallback_Execute},
