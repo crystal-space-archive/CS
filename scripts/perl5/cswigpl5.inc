@@ -286977,6 +286977,210 @@ XS(_wrap_iSkeletonAnimation2_GetDuration) {
 }
 
 
+XS(_wrap_iSkeletonAnimation2_SetKeyFrame) {
+  {
+    iSkeletonAnimation2 *arg1 = (iSkeletonAnimation2 *) 0 ;
+    CS::Animation::ChannelID arg2 ;
+    CS::Animation::KeyFrameID arg3 ;
+    csQuaternion *arg4 = 0 ;
+    csVector3 *arg5 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned int val3 ;
+    int ecode3 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
+    void *argp5 ;
+    int res5 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iSkeletonAnimation2_SetKeyFrame(self,channel,keyframe,rotation,offset);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimation2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimation2_SetKeyFrame" "', argument " "1"" of type '" "iSkeletonAnimation2 *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonAnimation2 * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonAnimation2_SetKeyFrame" "', argument " "2"" of type '" "CS::Animation::ChannelID""'");
+    } 
+    arg2 = static_cast< CS::Animation::ChannelID >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iSkeletonAnimation2_SetKeyFrame" "', argument " "3"" of type '" "CS::Animation::KeyFrameID""'");
+    } 
+    arg3 = static_cast< CS::Animation::KeyFrameID >(val3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_csQuaternion,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iSkeletonAnimation2_SetKeyFrame" "', argument " "4"" of type '" "csQuaternion const &""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSkeletonAnimation2_SetKeyFrame" "', argument " "4"" of type '" "csQuaternion const &""'"); 
+    }
+    arg4 = reinterpret_cast< csQuaternion * >(argp4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iSkeletonAnimation2_SetKeyFrame" "', argument " "5"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp5) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSkeletonAnimation2_SetKeyFrame" "', argument " "5"" of type '" "csVector3 const &""'"); 
+    }
+    arg5 = reinterpret_cast< csVector3 * >(argp5);
+    (arg1)->SetKeyFrame(arg2,arg3,(csQuaternion const &)*arg4,(csVector3 const &)*arg5);
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonAnimation2_SetFramesInBindSpace) {
+  {
+    iSkeletonAnimation2 *arg1 = (iSkeletonAnimation2 *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSkeletonAnimation2_SetFramesInBindSpace(self,isBindSpace);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimation2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimation2_SetFramesInBindSpace" "', argument " "1"" of type '" "iSkeletonAnimation2 *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonAnimation2 * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonAnimation2_SetFramesInBindSpace" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->SetFramesInBindSpace(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonAnimation2_GetFramesInBindSpace) {
+  {
+    iSkeletonAnimation2 *arg1 = (iSkeletonAnimation2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSkeletonAnimation2_GetFramesInBindSpace(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimation2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimation2_GetFramesInBindSpace" "', argument " "1"" of type '" "iSkeletonAnimation2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonAnimation2 * >(argp1);
+    result = (bool)((iSkeletonAnimation2 const *)arg1)->GetFramesInBindSpace();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonAnimation2_GetChannelCount) {
+  {
+    iSkeletonAnimation2 *arg1 = (iSkeletonAnimation2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSkeletonAnimation2_GetChannelCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimation2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimation2_GetChannelCount" "', argument " "1"" of type '" "iSkeletonAnimation2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonAnimation2 * >(argp1);
+    result = ((iSkeletonAnimation2 const *)arg1)->GetChannelCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonAnimation2_GetChannelBone) {
+  {
+    iSkeletonAnimation2 *arg1 = (iSkeletonAnimation2 *) 0 ;
+    CS::Animation::ChannelID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    BoneID result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSkeletonAnimation2_GetChannelBone(self,channel);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSkeletonAnimation2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonAnimation2_GetChannelBone" "', argument " "1"" of type '" "iSkeletonAnimation2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< iSkeletonAnimation2 * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iSkeletonAnimation2_GetChannelBone" "', argument " "2"" of type '" "CS::Animation::ChannelID""'");
+    } 
+    arg2 = static_cast< CS::Animation::ChannelID >(val2);
+    result = (BoneID)((iSkeletonAnimation2 const *)arg1)->GetChannelBone(arg2);
+    ST(argvi) = SWIG_From_unsigned_SS_int  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned int >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSkeletonAnimation2_scfGetVersion) {
   {
     int argvi = 0;
@@ -400092,6 +400296,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonAnimation2_GetTwoKeyFrames", _wrap_iSkeletonAnimation2_GetTwoKeyFrames},
 {"cspacec::iSkeletonAnimation2_BlendState", _wrap_iSkeletonAnimation2_BlendState},
 {"cspacec::iSkeletonAnimation2_GetDuration", _wrap_iSkeletonAnimation2_GetDuration},
+{"cspacec::iSkeletonAnimation2_SetKeyFrame", _wrap_iSkeletonAnimation2_SetKeyFrame},
+{"cspacec::iSkeletonAnimation2_SetFramesInBindSpace", _wrap_iSkeletonAnimation2_SetFramesInBindSpace},
+{"cspacec::iSkeletonAnimation2_GetFramesInBindSpace", _wrap_iSkeletonAnimation2_GetFramesInBindSpace},
+{"cspacec::iSkeletonAnimation2_GetChannelCount", _wrap_iSkeletonAnimation2_GetChannelCount},
+{"cspacec::iSkeletonAnimation2_GetChannelBone", _wrap_iSkeletonAnimation2_GetChannelBone},
 {"cspacec::iSkeletonAnimation2_scfGetVersion", _wrap_iSkeletonAnimation2_scfGetVersion},
 {"cspacec::delete_iSkeletonAnimation2", _wrap_delete_iSkeletonAnimation2},
 {"cspacec::iSkeletonAnimCallback2_AnimationFinished", _wrap_iSkeletonAnimCallback2_AnimationFinished},
