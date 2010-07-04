@@ -40893,7 +40893,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_0) {
     int arg5 ;
     int arg6 ;
     uint32 arg7 ;
-    uint arg8 ;
+    int arg8 ;
     bool arg9 ;
     uint32 arg10 ;
     csKeyModifiers *arg11 = 0 ;
@@ -40911,7 +40911,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_0) {
     int ecode6 = 0 ;
     unsigned long val7 ;
     int ecode7 = 0 ;
-    unsigned long val8 ;
+    int val8 ;
     int ecode8 = 0 ;
     bool val9 ;
     int ecode9 = 0 ;
@@ -40970,11 +40970,11 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint32""'");
     } 
     arg7 = static_cast< uint32 >(val7);
-    ecode8 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    ecode8 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
     if (!SWIG_IsOK(ecode8)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "int""'");
     } 
-    arg8 = static_cast< uint >(val8);
+    arg8 = static_cast< int >(val8);
     ecode9 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
     if (!SWIG_IsOK(ecode9)) {
       SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "bool""'");
@@ -41032,7 +41032,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
     int arg6 ;
     int arg7 ;
     uint32 arg8 ;
-    uint arg9 ;
+    int arg9 ;
     bool arg10 ;
     uint32 arg11 ;
     csKeyModifiers *arg12 = 0 ;
@@ -41052,7 +41052,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
     int ecode7 = 0 ;
     unsigned long val8 ;
     int ecode8 = 0 ;
-    unsigned long val9 ;
+    int val9 ;
     int ecode9 = 0 ;
     bool val10 ;
     int ecode10 = 0 ;
@@ -41122,11 +41122,11 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint32""'");
     } 
     arg8 = static_cast< uint32 >(val8);
-    ecode9 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    ecode9 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
     if (!SWIG_IsOK(ecode9)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "int""'");
     } 
-    arg9 = static_cast< uint >(val9);
+    arg9 = static_cast< int >(val9);
     ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
     if (!SWIG_IsOK(ecode10)) {
       SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csMouseEventHelper_NewEvent" "', argument " "10"" of type '" "bool""'");
@@ -41184,7 +41184,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
     int32 *arg6 = (int32 *) 0 ;
     uint8 arg7 ;
     uint32 arg8 ;
-    uint arg9 ;
+    int arg9 ;
     bool arg10 ;
     uint32 arg11 ;
     csKeyModifiers *arg12 = 0 ;
@@ -41204,7 +41204,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
     int res7 = 0 ;
     unsigned long val8 ;
     int ecode8 = 0 ;
-    unsigned long val9 ;
+    int val9 ;
     int ecode9 = 0 ;
     bool val10 ;
     int ecode10 = 0 ;
@@ -41280,11 +41280,11 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint32""'");
     } 
     arg8 = static_cast< uint32 >(val8);
-    ecode9 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    ecode9 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
     if (!SWIG_IsOK(ecode9)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "int""'");
     } 
-    arg9 = static_cast< uint >(val9);
+    arg9 = static_cast< int >(val9);
     ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
     if (!SWIG_IsOK(ecode10)) {
       SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csMouseEventHelper_NewEvent" "', argument " "10"" of type '" "bool""'");
@@ -41339,7 +41339,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_3) {
     int arg5 ;
     int arg6 ;
     uint32 arg7 ;
-    uint arg8 ;
+    int arg8 ;
     bool arg9 ;
     uint32 arg10 ;
     uint32 arg11 ;
@@ -41357,7 +41357,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_3) {
     int ecode6 = 0 ;
     unsigned long val7 ;
     int ecode7 = 0 ;
-    unsigned long val8 ;
+    int val8 ;
     int ecode8 = 0 ;
     bool val9 ;
     int ecode9 = 0 ;
@@ -41416,11 +41416,11 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_3) {
       SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csMouseEventHelper_NewEvent" "', argument " "7"" of type '" "uint32""'");
     } 
     arg7 = static_cast< uint32 >(val7);
-    ecode8 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    ecode8 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
     if (!SWIG_IsOK(ecode8)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "int""'");
     } 
-    arg8 = static_cast< uint >(val8);
+    arg8 = static_cast< int >(val8);
     ecode9 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
     if (!SWIG_IsOK(ecode9)) {
       SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "bool""'");
@@ -41475,7 +41475,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_4) {
     int arg6 ;
     int arg7 ;
     uint32 arg8 ;
-    uint arg9 ;
+    int arg9 ;
     bool arg10 ;
     uint32 arg11 ;
     uint32 arg12 ;
@@ -41495,7 +41495,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_4) {
     int ecode7 = 0 ;
     unsigned long val8 ;
     int ecode8 = 0 ;
-    unsigned long val9 ;
+    int val9 ;
     int ecode9 = 0 ;
     bool val10 ;
     int ecode10 = 0 ;
@@ -41565,11 +41565,11 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_4) {
       SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint32""'");
     } 
     arg8 = static_cast< uint32 >(val8);
-    ecode9 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    ecode9 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
     if (!SWIG_IsOK(ecode9)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "int""'");
     } 
-    arg9 = static_cast< uint >(val9);
+    arg9 = static_cast< int >(val9);
     ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
     if (!SWIG_IsOK(ecode10)) {
       SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csMouseEventHelper_NewEvent" "', argument " "10"" of type '" "bool""'");
@@ -41624,7 +41624,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_5) {
     int32 *arg6 = (int32 *) 0 ;
     uint8 arg7 ;
     uint32 arg8 ;
-    uint arg9 ;
+    int arg9 ;
     bool arg10 ;
     uint32 arg11 ;
     uint32 arg12 ;
@@ -41644,7 +41644,7 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_5) {
     int res7 = 0 ;
     unsigned long val8 ;
     int ecode8 = 0 ;
-    unsigned long val9 ;
+    int val9 ;
     int ecode9 = 0 ;
     bool val10 ;
     int ecode10 = 0 ;
@@ -41720,11 +41720,11 @@ XS(_wrap_csMouseEventHelper_NewEvent__SWIG_5) {
       SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csMouseEventHelper_NewEvent" "', argument " "8"" of type '" "uint32""'");
     } 
     arg8 = static_cast< uint32 >(val8);
-    ecode9 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    ecode9 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
     if (!SWIG_IsOK(ecode9)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csMouseEventHelper_NewEvent" "', argument " "9"" of type '" "int""'");
     } 
-    arg9 = static_cast< uint >(val9);
+    arg9 = static_cast< int >(val9);
     ecode10 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
     if (!SWIG_IsOK(ecode10)) {
       SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csMouseEventHelper_NewEvent" "', argument " "10"" of type '" "bool""'");
@@ -41848,7 +41848,7 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -41967,7 +41967,7 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -42094,7 +42094,7 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -42220,7 +42220,7 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -42349,7 +42349,7 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -42477,7 +42477,7 @@ XS(_wrap_csMouseEventHelper_NewEvent) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -42728,7 +42728,7 @@ XS(_wrap_csMouseEventHelper_GetButton) {
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
-    uint result;
+    int result;
     dXSARGS;
     
     if ((items < 1) || (items > 1)) {
@@ -42739,8 +42739,8 @@ XS(_wrap_csMouseEventHelper_GetButton) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMouseEventHelper_GetButton" "', argument " "1"" of type '" "iEvent const *""'"); 
     }
     arg1 = reinterpret_cast< iEvent * >(argp1);
-    result = (uint)csMouseEventHelper::GetButton((iEvent const *)arg1);
-    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    result = (int)csMouseEventHelper::GetButton((iEvent const *)arg1);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -402780,6 +402780,12 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "csmbExtra2", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbExtra2)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "csmbHWheelLeft", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbHWheelLeft)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "csmbHWheelRight", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csmbHWheelRight)));
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "csKeyModifierTypeShift", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csKeyModifierTypeShift)));
