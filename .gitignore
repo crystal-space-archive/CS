@@ -36,6 +36,7 @@
 /Makefile
 /asndtest
 /autom4te.cache
+/avatartest
 /awstest
 /awstut
 /basemapgen
@@ -54,6 +55,7 @@
 /csimagetool
 /cslight
 /cspace.py
+/csterrainedtest
 /csvid
 /cswseng
 /cswstest
