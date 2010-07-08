@@ -36,7 +36,8 @@
 /Makefile
 /asndtest
 /autom4te.cache
-/avatartest
+/awstest
+/awstut
 /basemapgen
 /ceguitest
 /collada2cs
@@ -53,7 +54,9 @@
 /csimagetool
 /cslight
 /cspace.py
-/csterrainedtest
+/csvid
+/cswseng
+/cswstest
 /distfieldgen
 /docconv
 /eventtest
