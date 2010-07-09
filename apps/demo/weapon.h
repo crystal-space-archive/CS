@@ -21,6 +21,8 @@
 
 #include "crystalspace.h"
 
+class Entity;
+
 class Weapon :  public scfImplementation1<Weapon,iEventHandler> 
 {
 private:
@@ -57,7 +59,7 @@ public:
   bool IsReady();
   bool Fire();
 
-  void ApplyDamage();
+  void ApplyDamage(Entity* entity);
 };
 
 #endif
