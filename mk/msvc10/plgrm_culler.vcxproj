@@ -1161,6 +1161,7 @@ copy /y "$(TargetPath)" ..\..\out\debug10-x64\bin\
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="..\..\mk\msvc\plugin_impl.cpp" />
+    <ClCompile Include="..\..\plugins\rendermanager\culler\chcpp.cpp" />
     <ClCompile Include="..\..\plugins\rendermanager\culler\frustvis.cpp" />
     <ClCompile Include="..\..\plugins\rendermanager\culler\rm_culler.cpp" />
   </ItemGroup>
@@ -1190,6 +1191,7 @@ copy /y "$(TargetPath)" ..\..\out\debug10-x64\bin\
     <ClInclude Include="..\..\plugins\rendermanager\culler\..\..\..\include\csplugincommon\rendermanager\svtraverse.h" />
     <ClInclude Include="..\..\plugins\rendermanager\culler\..\..\..\include\csplugincommon\rendermanager\texturecache.h" />
     <ClInclude Include="..\..\plugins\rendermanager\culler\..\..\..\include\csplugincommon\rendermanager\viscull.h" />
+    <ClInclude Include="..\..\plugins\rendermanager\culler\chcpp.h" />
     <ClInclude Include="..\..\plugins\rendermanager\culler\frustvis.h" />
     <ClInclude Include="..\..\plugins\rendermanager\culler\rm_culler.h" />
   </ItemGroup>
