@@ -167,6 +167,8 @@ bool Lod::OnInitialize (int /*argc*/, char* /*argv*/ [])
   // global configs). In addition it also supports specifying plugins
   // on the commandline.
   if (!csInitializer::RequestPlugins (GetObjectRegistry (),
+    CS_REQUEST_PLUGIN("crystalspace.documentsystem.multiplexer", iDocumentSystem),
+    CS_REQUEST_PLUGIN_TAG("crystalspace.documentsystem.tinyxml", iDocumentSystem, "iDocumentSystem.1"),
     CS_REQUEST_VFS,
     CS_REQUEST_OPENGL3D,
     CS_REQUEST_ENGINE,
@@ -175,6 +177,7 @@ bool Lod::OnInitialize (int /*argc*/, char* /*argv*/ [])
     CS_REQUEST_LEVELLOADER,
     CS_REQUEST_REPORTER,
     CS_REQUEST_REPORTERLISTENER,
+    CS_REQUEST_VFS,
     CS_REQUEST_END))
     return ReportError ("Failed to initialize plugins!");
 
@@ -274,9 +277,9 @@ public:
 };
 */
 
-void Lod::CreateLODs(const char* filename)
+void Lod::CreateLODs(const char* filename_in, const char* filename_out)
 {
-  loading = tloader->LoadFileWait("/lev/lodtest/", filename);
+  loading = tloader->LoadFileWait("/lev/lodtest/", filename_in);
   
   if (!loading->WasSuccessful())
   {
@@ -360,6 +363,7 @@ void Lod::CreateLODs(const char* filename)
     fstate->AddVertex(m.vertices[i], m.attr[i].uv, m.attr[i].normal, m.attr[i].color);
   */
   
+  /*
   LodGen lodgen;
   lodgen.Init(fstate);
   lodgen.GenerateLODs();
@@ -378,7 +382,103 @@ void Lod::CreateLODs(const char* filename)
     fstate->AddSlidingWindow(lodgen.GetSlidingWindow(i).start_index*3, lodgen.GetSlidingWindow(i).end_index*3);
   }
   
+  fstate->Invalidate();
+  */
+  
+  string path_filename_out = string("/lev/lodtest/") + filename_out;
+  Save(path_filename_out.c_str());
+  
   loading.Invalidate();
+}
+
+void Lod::Save(const char* filename)
+{
+  csRef<iVFS> vfs;
+  vfs = csQueryRegistry<iVFS> (GetObjectRegistry());
+  if (!vfs)
+  {
+    cout << "No iVFS!" << endl;
+    return;
+  }
+  
+  csRef<iDocumentSystem> xml(new csTinyDocumentSystem());
+  csRef<iDocument> doc = xml->CreateDocument();
+  csRef<iDocumentNode> root = doc->CreateRoot();
+  
+  iMeshObjectFactory* meshfact = imeshfactw->GetMeshObjectFactory();
+  
+  //Create the Tag for the MeshObj
+  csRef<iDocumentNode> factNode = root->CreateNodeBefore(CS_NODE_ELEMENT, 0);
+  factNode->SetValue("meshfact");
+  
+  //Add the mesh's name to the MeshObj tag
+  const char* name = imeshfactw->QueryObject()->GetName();
+  if (name && *name)
+    factNode->SetAttribute("name", name);
+  
+  csRef<iFactory> factory = scfQueryInterface<iFactory> (meshfact->GetMeshObjectType());
+  
+  const char* pluginname = factory->QueryClassID();
+  
+  if (!(pluginname && *pluginname)) return;
+  
+  csRef<iDocumentNode> pluginNode = factNode->CreateNodeBefore(CS_NODE_ELEMENT, 0);
+  pluginNode->SetValue("plugin");
+  
+  //Add the plugin tag
+  char loadername[128] = "";
+  csReplaceAll(loadername, pluginname, ".object.", ".loader.factory.", sizeof(loadername));
+  
+  /*
+  if (binary)
+    strcat(loadername, ".binary");
+  */
+  
+  pluginNode->CreateNodeBefore(CS_NODE_TEXT)->SetValue(loadername);
+  csRef<iPluginManager> plugin_mgr = csQueryRegistry<iPluginManager> (GetObjectRegistry ());
+  
+  char savername[128] = "";
+  
+  csReplaceAll(savername, pluginname, ".object.", ".saver.factory.", sizeof(savername));
+  
+  /*
+  if (binary)
+    strcat(savername, ".binary");
+  */
+  
+  //Invoke the iSaverPlugin::WriteDown
+  /*
+  if (binary)
+  {
+    csRef<iString> fname (new scfString(filename));
+    fname->Append(".binary", 7);
+    
+    csRef<iFile> file (vfs->Open(*fname, VFS_FILE_WRITE));
+    
+    csRef<iDocumentNode> paramsNode = 
+    factNode->CreateNodeBefore(CS_NODE_ELEMENT, 0);
+    paramsNode->SetValue("paramsfile");
+    
+    csRef<iDocumentNode> paramsdataNode = 
+    paramsNode->CreateNodeBefore(CS_NODE_TEXT, 0);
+    
+    paramsdataNode->SetValue(*fname);
+    
+    csRef<iBinarySaverPlugin> saver = csLoadPluginCheck<iBinarySaverPlugin> (plugin_mgr, savername);
+    if (saver)
+      saver->WriteDown(meshfact, file, 0);
+  }
+  else
+  {
+  */
+    csRef<iSaverPlugin> saver =  csLoadPluginCheck<iSaverPlugin> (plugin_mgr, savername);
+    if (saver) 
+      saver->WriteDown(meshfact, factNode, 0/*ssource*/);
+  //}
+  scfString str;
+  doc->Write(&str);
+  vfs->WriteFile(filename, str.GetData(), str.Length());
+  vfs->Sync();
 }
 
 bool Lod::SetupModules ()
@@ -413,12 +513,12 @@ bool Lod::SetupModules ()
   // We use the full window to draw the world.
   view->SetRectangle (0, 0, g2d->GetWidth (), g2d->GetHeight ());
  
-  CreateLODs("lodbarrel");
-  //CreateLODs("genMesh.002");
-  //CreateLODs("lodbox");
-  //CreateLODs("genbment2_tables");
-  //CreateLODs("simple");
-  //CreateLODs("kwartz.lib");
+  CreateLODs("lodbarrel", "lodbarrel_lod");
+  //CreateLODs("genMesh.002", "genMesh.002_lod");
+  //CreateLODs("lodbox", "lodbox_lod");
+  //CreateLODs("genbment2_tables", "genbment2_tables_lod");
+  //CreateLODs("simple", "simple_lod");
+  //CreateLODs("kwartz.lib", "kwartz_lod.lib");
 
   // Here we create our world.
   CreateRoom ();

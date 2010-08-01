@@ -81,7 +81,8 @@ private:
   void Frame ();
   
   csRef<iThreadReturn> loading;
-  void CreateLODs(const char* filename);
+  void CreateLODs(const char* filename_in, const char* filename_out);
+  void Save(const char* filename);
   
   /// Here we will create our little, simple world.
   void CreateRoom ();
