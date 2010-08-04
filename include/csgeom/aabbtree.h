@@ -263,6 +263,7 @@ namespace Geometry //@@Right?
       {
         if (node->IsObjectSlotFree ())
         {
+          
           node->AddLeafData (object);
           static_cast<NodeExtraData*> (node)->LeafAddObject (object);
         }
@@ -297,7 +298,7 @@ namespace Geometry //@@Right?
           // Assign first
           {
             size_t i = 0;
-            for (i = 0; i < oldNodeCount/2; ++i)
+            for (i = 0; i < (oldNodeCount+1)/2; ++i)
             {
               AddObjectRecursive (node1, oldNodeI[i]);
             }
