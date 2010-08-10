@@ -89489,7 +89489,7 @@
      </index>
      <material>skull_material</material>
    </submesh>
-   <tangents automatic="true"\>
+   <tangents automatic="true"/>
    <skeleton>krystal_rig</skeleton>
  </params>
 </meshfact>
