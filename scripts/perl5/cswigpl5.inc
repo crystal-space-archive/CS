@@ -282194,6 +282194,33 @@ XS(_wrap_iAnimatedMeshFactory_FindSocket) {
 }
 
 
+XS(_wrap_iAnimatedMeshFactory_ComputeTangents) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_ComputeTangents(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_ComputeTangents" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    (arg1)->ComputeTangents();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshSubMeshFactory_GetIndices) {
   {
     CS::Mesh::iAnimatedMeshSubMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshSubMeshFactory *) 0 ;
@@ -282865,6 +282892,34 @@ XS(_wrap_iAnimatedMesh_GetSocket) {
     XSRETURN(argvi);
   fail:
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMesh_GetAnimatedMeshFactory) {
+  {
+    CS::Mesh::iAnimatedMesh *arg1 = (CS::Mesh::iAnimatedMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    CS::Mesh::iAnimatedMeshFactory *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMesh_GetAnimatedMeshFactory(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMesh_GetAnimatedMeshFactory" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMesh * >(argp1);
+    result = (CS::Mesh::iAnimatedMeshFactory *)((CS::Mesh::iAnimatedMesh const *)arg1)->GetAnimatedMeshFactory();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -404332,6 +404387,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactory_GetSocketCount", _wrap_iAnimatedMeshFactory_GetSocketCount},
 {"cspacec::iAnimatedMeshFactory_GetSocket", _wrap_iAnimatedMeshFactory_GetSocket},
 {"cspacec::iAnimatedMeshFactory_FindSocket", _wrap_iAnimatedMeshFactory_FindSocket},
+{"cspacec::iAnimatedMeshFactory_ComputeTangents", _wrap_iAnimatedMeshFactory_ComputeTangents},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetIndices", _wrap_iAnimatedMeshSubMeshFactory_GetIndices},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetIndexSetCount", _wrap_iAnimatedMeshSubMeshFactory_GetIndexSetCount},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetBoneIndices", _wrap_iAnimatedMeshSubMeshFactory_GetBoneIndices},
@@ -404352,6 +404408,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMesh_GetMorphTargetWeight", _wrap_iAnimatedMesh_GetMorphTargetWeight},
 {"cspacec::iAnimatedMesh_GetSocketCount", _wrap_iAnimatedMesh_GetSocketCount},
 {"cspacec::iAnimatedMesh_GetSocket", _wrap_iAnimatedMesh_GetSocket},
+{"cspacec::iAnimatedMesh_GetAnimatedMeshFactory", _wrap_iAnimatedMesh_GetAnimatedMeshFactory},
 {"cspacec::iAnimatedMeshSubMesh_GetFactorySubMesh", _wrap_iAnimatedMeshSubMesh_GetFactorySubMesh},
 {"cspacec::iAnimatedMeshSubMesh_SetRendering", _wrap_iAnimatedMeshSubMesh_SetRendering},
 {"cspacec::iAnimatedMeshSubMesh_IsRendering", _wrap_iAnimatedMeshSubMesh_IsRendering},
