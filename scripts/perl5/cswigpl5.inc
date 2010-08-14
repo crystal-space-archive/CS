@@ -293044,6 +293044,34 @@ XS(_wrap_iSkeletonRagdollNodeFactory2_ClearChildNode) {
 }
 
 
+XS(_wrap_iSkeletonRagdollNodeFactory2_GetDynamicSystem) {
+  {
+    CS::Animation::iSkeletonRagdollNodeFactory2 *arg1 = (CS::Animation::iSkeletonRagdollNodeFactory2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iDynamicSystem *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSkeletonRagdollNodeFactory2_GetDynamicSystem(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iSkeletonRagdollNodeFactory2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSkeletonRagdollNodeFactory2_GetDynamicSystem" "', argument " "1"" of type '" "CS::Animation::iSkeletonRagdollNodeFactory2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Animation::iSkeletonRagdollNodeFactory2 * >(argp1);
+    result = (iDynamicSystem *)((CS::Animation::iSkeletonRagdollNodeFactory2 const *)arg1)->GetDynamicSystem();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iDynamicSystem, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSkeletonRagdollNode2_SetBodyChainState) {
   {
     CS::Animation::iSkeletonRagdollNode2 *arg1 = (CS::Animation::iSkeletonRagdollNode2 *) 0 ;
@@ -404661,6 +404689,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonRagdollNodeFactory2_SetChildNode", _wrap_iSkeletonRagdollNodeFactory2_SetChildNode},
 {"cspacec::iSkeletonRagdollNodeFactory2_GetChildNode", _wrap_iSkeletonRagdollNodeFactory2_GetChildNode},
 {"cspacec::iSkeletonRagdollNodeFactory2_ClearChildNode", _wrap_iSkeletonRagdollNodeFactory2_ClearChildNode},
+{"cspacec::iSkeletonRagdollNodeFactory2_GetDynamicSystem", _wrap_iSkeletonRagdollNodeFactory2_GetDynamicSystem},
 {"cspacec::iSkeletonRagdollNode2_SetBodyChainState", _wrap_iSkeletonRagdollNode2_SetBodyChainState},
 {"cspacec::iSkeletonRagdollNode2_GetBodyChainState", _wrap_iSkeletonRagdollNode2_GetBodyChainState},
 {"cspacec::iSkeletonRagdollNode2_GetBoneRigidBody", _wrap_iSkeletonRagdollNode2_GetBoneRigidBody},
