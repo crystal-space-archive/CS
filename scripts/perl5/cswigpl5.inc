@@ -291131,6 +291131,46 @@ XS(_wrap_iBodyBoneJoint_SetTransConstraints) {
 }
 
 
+XS(_wrap_iBodyBoneJoint_SetTransform) {
+  {
+    CS::Animation::iBodyBoneJoint *arg1 = (CS::Animation::iBodyBoneJoint *) 0 ;
+    csOrthoTransform *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iBodyBoneJoint_SetTransform(self,transform);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_SetTransform" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csOrthoTransform,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iBodyBoneJoint_SetTransform" "', argument " "2"" of type '" "csOrthoTransform const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iBodyBoneJoint_SetTransform" "', argument " "2"" of type '" "csOrthoTransform const &""'"); 
+    }
+    arg2 = reinterpret_cast< csOrthoTransform * >(argp2);
+    (arg1)->SetTransform((csOrthoTransform const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iBodyBoneJoint_GetBounce) {
   {
     CS::Animation::iBodyBoneJoint *arg1 = (CS::Animation::iBodyBoneJoint *) 0 ;
@@ -291145,10 +291185,10 @@ XS(_wrap_iBodyBoneJoint_GetBounce) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetBounce" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetBounce" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (arg1)->GetBounce();
+    result = ((CS::Animation::iBodyBoneJoint const *)arg1)->GetBounce();
     ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -291173,10 +291213,10 @@ XS(_wrap_iBodyBoneJoint_GetMaximumAngle) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetMaximumAngle" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetMaximumAngle" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (arg1)->GetMaximumAngle();
+    result = ((CS::Animation::iBodyBoneJoint const *)arg1)->GetMaximumAngle();
     ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -291201,10 +291241,10 @@ XS(_wrap_iBodyBoneJoint_GetMaximumDistance) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetMaximumDistance" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetMaximumDistance" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (arg1)->GetMaximumDistance();
+    result = ((CS::Animation::iBodyBoneJoint const *)arg1)->GetMaximumDistance();
     ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -291229,10 +291269,10 @@ XS(_wrap_iBodyBoneJoint_GetMinimumAngle) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetMinimumAngle" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetMinimumAngle" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (arg1)->GetMinimumAngle();
+    result = ((CS::Animation::iBodyBoneJoint const *)arg1)->GetMinimumAngle();
     ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -291257,10 +291297,10 @@ XS(_wrap_iBodyBoneJoint_GetMinimumDistance) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetMinimumDistance" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetMinimumDistance" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (arg1)->GetMinimumDistance();
+    result = ((CS::Animation::iBodyBoneJoint const *)arg1)->GetMinimumDistance();
     ST(argvi) = SWIG_NewPointerObj((new csVector3(static_cast< const csVector3& >(result))), SWIGTYPE_p_csVector3, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -291285,10 +291325,10 @@ XS(_wrap_iBodyBoneJoint_IsXRotConstrained) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsXRotConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsXRotConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (bool)(arg1)->IsXRotConstrained();
+    result = (bool)((CS::Animation::iBodyBoneJoint const *)arg1)->IsXRotConstrained();
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -291313,10 +291353,10 @@ XS(_wrap_iBodyBoneJoint_IsXTransConstrained) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsXTransConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsXTransConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (bool)(arg1)->IsXTransConstrained();
+    result = (bool)((CS::Animation::iBodyBoneJoint const *)arg1)->IsXTransConstrained();
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -291341,10 +291381,10 @@ XS(_wrap_iBodyBoneJoint_IsYRotConstrained) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsYRotConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsYRotConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (bool)(arg1)->IsYRotConstrained();
+    result = (bool)((CS::Animation::iBodyBoneJoint const *)arg1)->IsYRotConstrained();
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -291369,10 +291409,10 @@ XS(_wrap_iBodyBoneJoint_IsYTransConstrained) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsYTransConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsYTransConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (bool)(arg1)->IsYTransConstrained();
+    result = (bool)((CS::Animation::iBodyBoneJoint const *)arg1)->IsYTransConstrained();
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -291397,10 +291437,10 @@ XS(_wrap_iBodyBoneJoint_IsZRotConstrained) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsZRotConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsZRotConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (bool)(arg1)->IsZRotConstrained();
+    result = (bool)((CS::Animation::iBodyBoneJoint const *)arg1)->IsZRotConstrained();
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -291425,11 +291465,39 @@ XS(_wrap_iBodyBoneJoint_IsZTransConstrained) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsZTransConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_IsZTransConstrained" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
-    result = (bool)(arg1)->IsZTransConstrained();
+    result = (bool)((CS::Animation::iBodyBoneJoint const *)arg1)->IsZTransConstrained();
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iBodyBoneJoint_GetTransform) {
+  {
+    CS::Animation::iBodyBoneJoint *arg1 = (CS::Animation::iBodyBoneJoint *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csOrthoTransform result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iBodyBoneJoint_GetTransform(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneJoint, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneJoint_GetTransform" "', argument " "1"" of type '" "CS::Animation::iBodyBoneJoint const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Animation::iBodyBoneJoint * >(argp1);
+    result = ((CS::Animation::iBodyBoneJoint const *)arg1)->GetTransform();
+    ST(argvi) = SWIG_NewPointerObj((new csOrthoTransform(static_cast< const csOrthoTransform& >(result))), SWIGTYPE_p_csOrthoTransform, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -291775,10 +291843,10 @@ XS(_wrap_iBodyBoneCollider_GetGeometryType) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneCollider, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetGeometryType" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetGeometryType" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneCollider * >(argp1);
-    result = (csColliderGeometryType)(arg1)->GetGeometryType();
+    result = (csColliderGeometryType)((CS::Animation::iBodyBoneCollider const *)arg1)->GetGeometryType();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -291806,7 +291874,7 @@ XS(_wrap_iBodyBoneCollider_GetBoxGeometry) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneCollider, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetBoxGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetBoxGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneCollider * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
@@ -291817,7 +291885,7 @@ XS(_wrap_iBodyBoneCollider_GetBoxGeometry) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iBodyBoneCollider_GetBoxGeometry" "', argument " "2"" of type '" "csVector3 &""'"); 
     }
     arg2 = reinterpret_cast< csVector3 * >(argp2);
-    result = (bool)(arg1)->GetBoxGeometry(*arg2);
+    result = (bool)((CS::Animation::iBodyBoneCollider const *)arg1)->GetBoxGeometry(*arg2);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -291850,7 +291918,7 @@ XS(_wrap_iBodyBoneCollider_GetCapsuleGeometry) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneCollider, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetCapsuleGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetCapsuleGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneCollider * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_float,  0 );
@@ -291869,7 +291937,7 @@ XS(_wrap_iBodyBoneCollider_GetCapsuleGeometry) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iBodyBoneCollider_GetCapsuleGeometry" "', argument " "3"" of type '" "float &""'"); 
     }
     arg3 = reinterpret_cast< float * >(argp3);
-    result = (bool)(arg1)->GetCapsuleGeometry(*arg2,*arg3);
+    result = (bool)((CS::Animation::iBodyBoneCollider const *)arg1)->GetCapsuleGeometry(*arg2,*arg3);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -291901,7 +291969,7 @@ XS(_wrap_iBodyBoneCollider_GetConvexMeshGeometry) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneCollider, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetConvexMeshGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetConvexMeshGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneCollider * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_p_iMeshWrapper,  0 );
@@ -291912,7 +291980,7 @@ XS(_wrap_iBodyBoneCollider_GetConvexMeshGeometry) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iBodyBoneCollider_GetConvexMeshGeometry" "', argument " "2"" of type '" "iMeshWrapper *&""'"); 
     }
     arg2 = reinterpret_cast< iMeshWrapper ** >(argp2);
-    result = (bool)(arg1)->GetConvexMeshGeometry(*arg2);
+    result = (bool)((CS::Animation::iBodyBoneCollider const *)arg1)->GetConvexMeshGeometry(*arg2);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -291945,7 +292013,7 @@ XS(_wrap_iBodyBoneCollider_GetCylinderGeometry) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneCollider, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetCylinderGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetCylinderGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneCollider * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_float,  0 );
@@ -291964,7 +292032,7 @@ XS(_wrap_iBodyBoneCollider_GetCylinderGeometry) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iBodyBoneCollider_GetCylinderGeometry" "', argument " "3"" of type '" "float &""'"); 
     }
     arg3 = reinterpret_cast< float * >(argp3);
-    result = (bool)(arg1)->GetCylinderGeometry(*arg2,*arg3);
+    result = (bool)((CS::Animation::iBodyBoneCollider const *)arg1)->GetCylinderGeometry(*arg2,*arg3);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -291996,7 +292064,7 @@ XS(_wrap_iBodyBoneCollider_GetMeshGeometry) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneCollider, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetMeshGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetMeshGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneCollider * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_p_iMeshWrapper,  0 );
@@ -292007,7 +292075,7 @@ XS(_wrap_iBodyBoneCollider_GetMeshGeometry) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iBodyBoneCollider_GetMeshGeometry" "', argument " "2"" of type '" "iMeshWrapper *&""'"); 
     }
     arg2 = reinterpret_cast< iMeshWrapper ** >(argp2);
-    result = (bool)(arg1)->GetMeshGeometry(*arg2);
+    result = (bool)((CS::Animation::iBodyBoneCollider const *)arg1)->GetMeshGeometry(*arg2);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -292037,7 +292105,7 @@ XS(_wrap_iBodyBoneCollider_GetPlaneGeometry) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneCollider, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetPlaneGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetPlaneGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneCollider * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csPlane3,  0 );
@@ -292048,7 +292116,7 @@ XS(_wrap_iBodyBoneCollider_GetPlaneGeometry) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iBodyBoneCollider_GetPlaneGeometry" "', argument " "2"" of type '" "csPlane3 &""'"); 
     }
     arg2 = reinterpret_cast< csPlane3 * >(argp2);
-    result = (bool)(arg1)->GetPlaneGeometry(*arg2);
+    result = (bool)((CS::Animation::iBodyBoneCollider const *)arg1)->GetPlaneGeometry(*arg2);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -292078,7 +292146,7 @@ XS(_wrap_iBodyBoneCollider_GetSphereGeometry) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneCollider, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetSphereGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetSphereGeometry" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneCollider * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csSphere,  0 );
@@ -292089,7 +292157,7 @@ XS(_wrap_iBodyBoneCollider_GetSphereGeometry) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iBodyBoneCollider_GetSphereGeometry" "', argument " "2"" of type '" "csSphere &""'"); 
     }
     arg2 = reinterpret_cast< csSphere * >(argp2);
-    result = (bool)(arg1)->GetSphereGeometry(*arg2);
+    result = (bool)((CS::Animation::iBodyBoneCollider const *)arg1)->GetSphereGeometry(*arg2);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
@@ -292156,10 +292224,10 @@ XS(_wrap_iBodyBoneCollider_GetTransform) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Animation__iBodyBoneCollider, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetTransform" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBodyBoneCollider_GetTransform" "', argument " "1"" of type '" "CS::Animation::iBodyBoneCollider const *""'"); 
     }
     arg1 = reinterpret_cast< CS::Animation::iBodyBoneCollider * >(argp1);
-    result = (arg1)->GetTransform();
+    result = ((CS::Animation::iBodyBoneCollider const *)arg1)->GetTransform();
     ST(argvi) = SWIG_NewPointerObj((new csOrthoTransform(static_cast< const csOrthoTransform& >(result))), SWIGTYPE_p_csOrthoTransform, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -405453,6 +405521,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iBodyBoneJoint_SetMinimumDistance", _wrap_iBodyBoneJoint_SetMinimumDistance},
 {"cspacec::iBodyBoneJoint_SetRotConstraints", _wrap_iBodyBoneJoint_SetRotConstraints},
 {"cspacec::iBodyBoneJoint_SetTransConstraints", _wrap_iBodyBoneJoint_SetTransConstraints},
+{"cspacec::iBodyBoneJoint_SetTransform", _wrap_iBodyBoneJoint_SetTransform},
 {"cspacec::iBodyBoneJoint_GetBounce", _wrap_iBodyBoneJoint_GetBounce},
 {"cspacec::iBodyBoneJoint_GetMaximumAngle", _wrap_iBodyBoneJoint_GetMaximumAngle},
 {"cspacec::iBodyBoneJoint_GetMaximumDistance", _wrap_iBodyBoneJoint_GetMaximumDistance},
@@ -405464,6 +405533,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iBodyBoneJoint_IsYTransConstrained", _wrap_iBodyBoneJoint_IsYTransConstrained},
 {"cspacec::iBodyBoneJoint_IsZRotConstrained", _wrap_iBodyBoneJoint_IsZRotConstrained},
 {"cspacec::iBodyBoneJoint_IsZTransConstrained", _wrap_iBodyBoneJoint_IsZTransConstrained},
+{"cspacec::iBodyBoneJoint_GetTransform", _wrap_iBodyBoneJoint_GetTransform},
 {"cspacec::delete_iBodyBoneJoint", _wrap_delete_iBodyBoneJoint},
 {"cspacec::iBodyBoneCollider_SetBoxGeometry", _wrap_iBodyBoneCollider_SetBoxGeometry},
 {"cspacec::iBodyBoneCollider_SetCapsuleGeometry", _wrap_iBodyBoneCollider_SetCapsuleGeometry},
