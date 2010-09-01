@@ -1150,10 +1150,12 @@ copy /y "$(TargetPath)" ..\..\out\debug10-x64\bin\
     </ResourceCompile>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="..\..\apps\tests\hairtest\frankie.cpp" />
     <ClCompile Include="..\..\apps\tests\hairtest\hairtest.cpp" />
     <ClCompile Include="..\..\apps\tests\hairtest\krystal.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="..\..\apps\tests\hairtest\frankie.h" />
     <ClInclude Include="..\..\apps\tests\hairtest\hairtest.h" />
     <ClInclude Include="..\..\apps\tests\hairtest\krystal.h" />
   </ItemGroup>
