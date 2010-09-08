@@ -352754,6 +352754,46 @@ XS(_wrap_iMovable_TransformIdentity) {
 }
 
 
+XS(_wrap_iMovable_SetFullTransform) {
+  {
+    iMovable *arg1 = (iMovable *) 0 ;
+    csReversibleTransform *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMovable_SetFullTransform(self,t);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMovable, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMovable_SetFullTransform" "', argument " "1"" of type '" "iMovable *""'"); 
+    }
+    arg1 = reinterpret_cast< iMovable * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csReversibleTransform,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMovable_SetFullTransform" "', argument " "2"" of type '" "csReversibleTransform const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMovable_SetFullTransform" "', argument " "2"" of type '" "csReversibleTransform const &""'"); 
+    }
+    arg2 = reinterpret_cast< csReversibleTransform * >(argp2);
+    (arg1)->SetFullTransform((csReversibleTransform const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iMovable_scfGetVersion) {
   {
     int argvi = 0;
@@ -396454,6 +396494,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMovable_IsTransformIdentity", _wrap_iMovable_IsTransformIdentity},
 {"cspacec::iMovable_IsFullTransformIdentity", _wrap_iMovable_IsFullTransformIdentity},
 {"cspacec::iMovable_TransformIdentity", _wrap_iMovable_TransformIdentity},
+{"cspacec::iMovable_SetFullTransform", _wrap_iMovable_SetFullTransform},
 {"cspacec::iMovable_scfGetVersion", _wrap_iMovable_scfGetVersion},
 {"cspacec::delete_iMovable", _wrap_delete_iMovable},
 {"cspacec::iVisibilityObjectIterator_HasNext", _wrap_iVisibilityObjectIterator_HasNext},
