@@ -37561,6 +37561,53 @@ XS(_wrap_iEvent_Add__SWIG_5) {
 }
 
 
+XS(_wrap_iEvent_Add__SWIG_6) {
+  {
+    iEvent *arg1 = (iEvent *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *arg3 = (void *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int res3 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iEvent_Add(self,name,v);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEvent, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEvent_Add" "', argument " "1"" of type '" "iEvent *""'"); 
+    }
+    arg1 = reinterpret_cast< iEvent * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEvent_Add" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    res3 = SWIG_ConvertPtr(ST(2),SWIG_as_voidptrptr(&arg3), 0, 0);
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iEvent_Add" "', argument " "3"" of type '" "void *""'"); 
+    }
+    result = (bool)(arg1)->Add((char const *)arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iEvent_Add) {
   dXSARGS;
   
@@ -37742,7 +37789,8 @@ XS(_wrap_iEvent_Add) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        int res = SWIG_AsCharPtrAndSize(ST(2), 0, NULL, 0);
+        void *ptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &ptr, 0, 0);
         _v = SWIG_CheckState(res);
       }
       if (!_v) goto check_5;
@@ -37756,7 +37804,7 @@ XS(_wrap_iEvent_Add) {
     }
   check_5:
     
-    if (items == 4) {
+    if (items == 3) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -37779,19 +37827,8 @@ XS(_wrap_iEvent_Add) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *ptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &ptr, 0, 0);
+        int res = SWIG_AsCharPtrAndSize(ST(2), 0, NULL, 0);
         _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_6;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
-          _v = SWIG_CheckState(res);
-        }
       }
       if (!_v) goto check_6;
       _ranki += _v*_pi;
@@ -37804,6 +37841,54 @@ XS(_wrap_iEvent_Add) {
     }
   check_6:
     
+    if (items == 4) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEvent, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *ptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &ptr, 0, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_7;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 7;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_7:
+    
   dispatch:
     switch(_index) {
     case 1:
@@ -37815,8 +37900,10 @@ XS(_wrap_iEvent_Add) {
     case 4:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEvent_Add__SWIG_5); return;
     case 5:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEvent_Add__SWIG_2); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEvent_Add__SWIG_6); return;
     case 6:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEvent_Add__SWIG_2); return;
+    case 7:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEvent_Add__SWIG_3); return;
     }
   }
@@ -38567,6 +38654,58 @@ XS(_wrap_iEvent_Retrieve__SWIG_4) {
 }
 
 
+XS(_wrap_iEvent_Retrieve__SWIG_5) {
+  {
+    iEvent *arg1 = (iEvent *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void **arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    csEventError result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iEvent_Retrieve(self,name,v);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEvent, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEvent_Retrieve" "', argument " "1"" of type '" "iEvent const *""'"); 
+    }
+    arg1 = reinterpret_cast< iEvent * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEvent_Retrieve" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_p_void,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iEvent_Retrieve" "', argument " "3"" of type '" "void *&""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iEvent_Retrieve" "', argument " "3"" of type '" "void *&""'"); 
+    }
+    arg3 = reinterpret_cast< void ** >(argp3);
+    result = (csEventError)((iEvent const *)arg1)->Retrieve((char const *)arg2,*arg3);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iEvent_Retrieve) {
   dXSARGS;
   
@@ -38725,7 +38864,7 @@ XS(_wrap_iEvent_Retrieve) {
     }
   check_4:
     
-    if (items == 4) {
+    if (items == 3) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -38756,21 +38895,59 @@ XS(_wrap_iEvent_Retrieve) {
       _ranki += _v*_pi;
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_size_t, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_5;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
       if (!_index || (_ranki < _rank)) {
         _rank = _ranki; _index = 5;
         if (_rank == _rankm) goto dispatch;
       }
     }
   check_5:
+    
+    if (items == 4) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEvent, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_p_void, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_size_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_6;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 6;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_6:
     
   dispatch:
     switch(_index) {
@@ -38783,6 +38960,8 @@ XS(_wrap_iEvent_Retrieve) {
     case 4:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEvent_Retrieve__SWIG_4); return;
     case 5:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEvent_Retrieve__SWIG_5); return;
+    case 6:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEvent_Retrieve__SWIG_2); return;
     }
   }
@@ -397473,6 +397652,9 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "csEventAttriBase", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventAttriBase)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "csEventAttrRawPtr", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csEventAttrRawPtr)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iEvent, (void*) "cspace::iEvent");
   SWIG_TypeClientData(SWIGTYPE_p_iEventPlug, (void*) "cspace::iEventPlug");
