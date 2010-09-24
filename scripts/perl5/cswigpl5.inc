@@ -130588,7 +130588,7 @@ XS(_wrap_iView_SetRectangle__SWIG_0) {
     dXSARGS;
     
     if ((items < 6) || (items > 6)) {
-      SWIG_croak("Usage: iView_SetRectangle(self,x,y,w,h,restrict);");
+      SWIG_croak("Usage: iView_SetRectangle(self,x,y,w,h,restrictToScreen);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -261808,7 +261808,7 @@ XS(_wrap_delete_csPath) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_csPath" "', argument " "1"" of type '" "csPath *""'"); 
     }
     arg1 = reinterpret_cast< csPath * >(argp1);
-    delete arg1;
+    arg1->DecRef();
     
     
     XSRETURN(argvi);
@@ -365205,7 +365205,7 @@ XS(_wrap_csView_SetRectangle__SWIG_0) {
     dXSARGS;
     
     if ((items < 6) || (items > 6)) {
-      SWIG_croak("Usage: csView_SetRectangle(self,x,y,w,h,restrict);");
+      SWIG_croak("Usage: csView_SetRectangle(self,x,y,w,h,restrictToScreen);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
