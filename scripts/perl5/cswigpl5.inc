@@ -400530,6 +400530,9 @@ XS(SWIG_init) {
     SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_LIMITEDSHADOWCAST", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2048)));
     SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "CS_ENTITY_ALWAYSVISIBLE", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(4096)));
+    SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iMeshDrawCallback, (void*) "cspace::iMeshDrawCallback");
   SWIG_TypeClientData(SWIGTYPE_p_csHitBeamResult, (void*) "cspace::csHitBeamResult");
   SWIG_TypeClientData(SWIGTYPE_p_csScreenBoxResult, (void*) "cspace::csScreenBoxResult");
