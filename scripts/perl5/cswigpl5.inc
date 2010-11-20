@@ -162274,6 +162274,82 @@ XS(_wrap_iMovieRecorder_IsPaused) {
 }
 
 
+XS(_wrap_iMovieRecorder_SetRecordingFile) {
+  {
+    iMovieRecorder *arg1 = (iMovieRecorder *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMovieRecorder_SetRecordingFile(self,filename);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMovieRecorder, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMovieRecorder_SetRecordingFile" "', argument " "1"" of type '" "iMovieRecorder *""'"); 
+    }
+    arg1 = reinterpret_cast< iMovieRecorder * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMovieRecorder_SetRecordingFile" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    (arg1)->SetRecordingFile((char const *)arg2);
+    
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMovieRecorder_SetFilenameFormat) {
+  {
+    iMovieRecorder *arg1 = (iMovieRecorder *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMovieRecorder_SetFilenameFormat(self,format);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMovieRecorder, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMovieRecorder_SetFilenameFormat" "', argument " "1"" of type '" "iMovieRecorder *""'"); 
+    }
+    arg1 = reinterpret_cast< iMovieRecorder * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMovieRecorder_SetFilenameFormat" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    (arg1)->SetFilenameFormat((char const *)arg2);
+    
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iMovieRecorder_scfGetVersion) {
   {
     int argvi = 0;
@@ -393954,6 +394030,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMovieRecorder_Pause", _wrap_iMovieRecorder_Pause},
 {"cspacec::iMovieRecorder_UnPause", _wrap_iMovieRecorder_UnPause},
 {"cspacec::iMovieRecorder_IsPaused", _wrap_iMovieRecorder_IsPaused},
+{"cspacec::iMovieRecorder_SetRecordingFile", _wrap_iMovieRecorder_SetRecordingFile},
+{"cspacec::iMovieRecorder_SetFilenameFormat", _wrap_iMovieRecorder_SetFilenameFormat},
 {"cspacec::iMovieRecorder_scfGetVersion", _wrap_iMovieRecorder_scfGetVersion},
 {"cspacec::delete_iMovieRecorder", _wrap_delete_iMovieRecorder},
 {"cspacec::iMapNode_QueryObject", _wrap_iMapNode_QueryObject},
