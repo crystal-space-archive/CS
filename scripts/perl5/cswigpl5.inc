@@ -197753,6 +197753,71 @@ XS(_wrap_iGraphics3D_DrawMeshBasic) {
 }
 
 
+XS(_wrap_iGraphics3D_SetEdgeDrawing) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iGraphics3D_SetEdgeDrawing(self,flag);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_SetEdgeDrawing" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGraphics3D_SetEdgeDrawing" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->SetEdgeDrawing(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_GetEdgeDrawing) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics3D_GetEdgeDrawing(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_GetEdgeDrawing" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    result = (bool)(arg1)->GetEdgeDrawing();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iGraphics3D_scfGetVersion) {
   {
     int argvi = 0;
@@ -198763,6 +198828,136 @@ XS(_wrap_RenderMeshModes_mixmode_get) {
     }
     arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
     result = (uint) ((arg1)->mixmode);
+    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_RenderMeshModes_alphaToCoverage_set) {
+  {
+    CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: RenderMeshModes_alphaToCoverage_set(self,alphaToCoverage);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_alphaToCoverage_set" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "RenderMeshModes_alphaToCoverage_set" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    if (arg1) (arg1)->alphaToCoverage = arg2;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_RenderMeshModes_alphaToCoverage_get) {
+  {
+    CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: RenderMeshModes_alphaToCoverage_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_alphaToCoverage_get" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
+    result = (bool) ((arg1)->alphaToCoverage);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_RenderMeshModes_atcMixmode_set) {
+  {
+    CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
+    uint arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned long val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: RenderMeshModes_atcMixmode_set(self,atcMixmode);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_atcMixmode_set" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "RenderMeshModes_atcMixmode_set" "', argument " "2"" of type '" "uint""'");
+    } 
+    arg2 = static_cast< uint >(val2);
+    if (arg1) (arg1)->atcMixmode = arg2;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_RenderMeshModes_atcMixmode_get) {
+  {
+    CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    uint result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: RenderMeshModes_atcMixmode_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_atcMixmode_get" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
+    result = (uint) ((arg1)->atcMixmode);
     ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -394562,6 +394757,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics3D_OQBeginQuery", _wrap_iGraphics3D_OQBeginQuery},
 {"cspacec::iGraphics3D_OQEndQuery", _wrap_iGraphics3D_OQEndQuery},
 {"cspacec::iGraphics3D_DrawMeshBasic", _wrap_iGraphics3D_DrawMeshBasic},
+{"cspacec::iGraphics3D_SetEdgeDrawing", _wrap_iGraphics3D_SetEdgeDrawing},
+{"cspacec::iGraphics3D_GetEdgeDrawing", _wrap_iGraphics3D_GetEdgeDrawing},
 {"cspacec::iGraphics3D_scfGetVersion", _wrap_iGraphics3D_scfGetVersion},
 {"cspacec::delete_iGraphics3D", _wrap_delete_iGraphics3D},
 {"cspacec::iNativeWindowManager_Alert", _wrap_iNativeWindowManager_Alert},
@@ -394582,6 +394779,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::RenderMeshModes_z_buf_mode_get", _wrap_RenderMeshModes_z_buf_mode_get},
 {"cspacec::RenderMeshModes_mixmode_set", _wrap_RenderMeshModes_mixmode_set},
 {"cspacec::RenderMeshModes_mixmode_get", _wrap_RenderMeshModes_mixmode_get},
+{"cspacec::RenderMeshModes_alphaToCoverage_set", _wrap_RenderMeshModes_alphaToCoverage_set},
+{"cspacec::RenderMeshModes_alphaToCoverage_get", _wrap_RenderMeshModes_alphaToCoverage_get},
+{"cspacec::RenderMeshModes_atcMixmode_set", _wrap_RenderMeshModes_atcMixmode_set},
+{"cspacec::RenderMeshModes_atcMixmode_get", _wrap_RenderMeshModes_atcMixmode_get},
 {"cspacec::RenderMeshModes_renderPrio_set", _wrap_RenderMeshModes_renderPrio_set},
 {"cspacec::RenderMeshModes_renderPrio_get", _wrap_RenderMeshModes_renderPrio_get},
 {"cspacec::RenderMeshModes_cullMode_set", _wrap_RenderMeshModes_cullMode_set},
@@ -399516,18 +399717,6 @@ XS(SWIG_init) {
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(csAlphaMode::alphaSmooth)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_csAlphaMode, (void*) "cspace::csAlphaMode");
-    SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTPARAM_POSITION", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTPARAM_DIFFUSE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTPARAM_SPECULAR", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(2)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "CS_LIGHTPARAM_ATTENUATION", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(3)));
-    SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_SHADOW_VOLUME_BEGIN", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(1)));
     SvREADONLY_on(sv);
@@ -399548,45 +399737,6 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_SHADOW_VOLUME_FINISH", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(7)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_ZBUFFERMODE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_ZBUFFERMODE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_DITHERENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_DITHERENABLE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_BILINEARMAPPINGENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_BILINEARMAPPINGENABLE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_TRILINEARMAPPINGENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_TRILINEARMAPPINGENABLE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_TRANSPARENCYENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_TRANSPARENCYENABLE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_MIPMAPENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_MIPMAPENABLE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_TEXTUREMAPPINGENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_TEXTUREMAPPINGENABLE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_LIGHTINGENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_LIGHTINGENABLE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_INTERLACINGENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_INTERLACINGENABLE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_MMXENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_MMXENABLE)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_INTERPOLATIONSTEP", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_INTERPOLATIONSTEP)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_MAXPOLYGONSTODRAW", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_MAXPOLYGONSTODRAW)));
-    SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_GOURAUDENABLE", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_GOURAUDENABLE)));
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "G3DRENDERSTATE_EDGES", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(G3DRENDERSTATE_EDGES)));
