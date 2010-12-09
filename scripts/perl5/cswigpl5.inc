@@ -124950,6 +124950,33 @@ XS(_wrap_delete_iDecalTemplate) {
 }
 
 
+XS(_wrap_delete_iDecalAnimationControl) {
+  {
+    iDecalAnimationControl *arg1 = (iDecalAnimationControl *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: delete_iDecalAnimationControl(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDecalAnimationControl, SWIG_POINTER_DISOWN |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iDecalAnimationControl" "', argument " "1"" of type '" "iDecalAnimationControl *""'"); 
+    }
+    arg1 = reinterpret_cast< iDecalAnimationControl * >(argp1);
+    delete arg1;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iDecalAnimationControl_UpdateDecal) {
   {
     iDecalAnimationControl *arg1 = (iDecalAnimationControl *) 0 ;
@@ -125030,33 +125057,6 @@ XS(_wrap_iDecalAnimationControl_UpdateDecal) {
     
     
     
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_delete_iDecalAnimationControl) {
-  {
-    iDecalAnimationControl *arg1 = (iDecalAnimationControl *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: delete_iDecalAnimationControl(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDecalAnimationControl, SWIG_POINTER_DISOWN |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "delete_iDecalAnimationControl" "', argument " "1"" of type '" "iDecalAnimationControl *""'"); 
-    }
-    arg1 = reinterpret_cast< iDecalAnimationControl * >(argp1);
-    delete arg1;
-    
-    
-    XSRETURN(argvi);
-  fail:
     
     SWIG_croak_null();
   }
@@ -140478,6 +140478,43 @@ XS(_wrap_iDynamicSystem_AddBody) {
     }
     arg2 = reinterpret_cast< iRigidBody * >(argp2);
     (arg1)->AddBody(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDynamicSystem_AddJoint) {
+  {
+    iDynamicSystem *arg1 = (iDynamicSystem *) 0 ;
+    iJoint *arg2 = (iJoint *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iDynamicSystem_AddJoint(self,joint);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicSystem_AddJoint" "', argument " "1"" of type '" "iDynamicSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicSystem * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iJoint, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDynamicSystem_AddJoint" "', argument " "2"" of type '" "iJoint *""'"); 
+    }
+    arg2 = reinterpret_cast< iJoint * >(argp2);
+    (arg1)->AddJoint(arg2);
     
     
     
@@ -393913,8 +393950,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDecalTemplate_HasClipping", _wrap_iDecalTemplate_HasClipping},
 {"cspacec::iDecalTemplate_scfGetVersion", _wrap_iDecalTemplate_scfGetVersion},
 {"cspacec::delete_iDecalTemplate", _wrap_delete_iDecalTemplate},
-{"cspacec::iDecalAnimationControl_UpdateDecal", _wrap_iDecalAnimationControl_UpdateDecal},
 {"cspacec::delete_iDecalAnimationControl", _wrap_delete_iDecalAnimationControl},
+{"cspacec::iDecalAnimationControl_UpdateDecal", _wrap_iDecalAnimationControl_UpdateDecal},
 {"cspacec::delete_iDecalBuilder", _wrap_delete_iDecalBuilder},
 {"cspacec::iDecalBuilder_AddStaticPoly", _wrap_iDecalBuilder_AddStaticPoly},
 {"cspacec::iDecalBuilder_SetDecalAnimationControl", _wrap_iDecalBuilder_SetDecalAnimationControl},
@@ -394153,6 +394190,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDynamicSystem_GetColliderCount", _wrap_iDynamicSystem_GetColliderCount},
 {"cspacec::iDynamicSystem_AttachColliderCapsule", _wrap_iDynamicSystem_AttachColliderCapsule},
 {"cspacec::iDynamicSystem_AddBody", _wrap_iDynamicSystem_AddBody},
+{"cspacec::iDynamicSystem_AddJoint", _wrap_iDynamicSystem_AddJoint},
 {"cspacec::iDynamicSystem_scfGetVersion", _wrap_iDynamicSystem_scfGetVersion},
 {"cspacec::delete_iDynamicSystem", _wrap_delete_iDynamicSystem},
 {"cspacec::iDynamicsMoveCallback_Execute", _wrap_iDynamicsMoveCallback_Execute},
