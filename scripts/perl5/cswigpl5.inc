@@ -328712,6 +328712,74 @@ XS(_wrap_iEngine_RegisterRenderPriority__SWIG_0) {
     char *arg2 = (char *) 0 ;
     uint arg3 ;
     csRenderPrioritySorting arg4 ;
+    CS::RenderPriorityGrouping arg5 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    unsigned long val3 ;
+    int ecode3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iEngine_RegisterRenderPriority(self,name,priority,rendsort,grouping);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_RegisterRenderPriority" "', argument " "1"" of type '" "iEngine *""'"); 
+    }
+    arg1 = reinterpret_cast< iEngine * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEngine_RegisterRenderPriority" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iEngine_RegisterRenderPriority" "', argument " "3"" of type '" "uint""'");
+    } 
+    arg3 = static_cast< uint >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iEngine_RegisterRenderPriority" "', argument " "4"" of type '" "csRenderPrioritySorting""'");
+    } 
+    arg4 = static_cast< csRenderPrioritySorting >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iEngine_RegisterRenderPriority" "', argument " "5"" of type '" "CS::RenderPriorityGrouping""'");
+    } 
+    arg5 = static_cast< CS::RenderPriorityGrouping >(val5);
+    (arg1)->RegisterRenderPriority((char const *)arg2,arg3,arg4,arg5);
+    
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEngine_RegisterRenderPriority__SWIG_1) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    char *arg2 = (char *) 0 ;
+    uint arg3 ;
+    csRenderPrioritySorting arg4 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     int res2 ;
@@ -328764,7 +328832,7 @@ XS(_wrap_iEngine_RegisterRenderPriority__SWIG_0) {
 }
 
 
-XS(_wrap_iEngine_RegisterRenderPriority__SWIG_1) {
+XS(_wrap_iEngine_RegisterRenderPriority__SWIG_2) {
   {
     iEngine *arg1 = (iEngine *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -328906,11 +328974,72 @@ XS(_wrap_iEngine_RegisterRenderPriority) {
     }
   check_2:
     
+    if (items == 5) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEngine, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEngine_RegisterRenderPriority__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEngine_RegisterRenderPriority__SWIG_2); return;
     case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEngine_RegisterRenderPriority__SWIG_1); return;
+    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEngine_RegisterRenderPriority__SWIG_0); return;
     }
   }
@@ -329142,6 +329271,166 @@ XS(_wrap_iEngine_GetRenderPrioritySorting) {
   }
   
   croak("No matching function for overloaded 'iEngine_GetRenderPrioritySorting'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iEngine_GetRenderPriorityGrouping__SWIG_0) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    CS::RenderPriorityGrouping result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iEngine_GetRenderPriorityGrouping(self,name);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_GetRenderPriorityGrouping" "', argument " "1"" of type '" "iEngine const *""'"); 
+    }
+    arg1 = reinterpret_cast< iEngine * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEngine_GetRenderPriorityGrouping" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (CS::RenderPriorityGrouping)((iEngine const *)arg1)->GetRenderPriorityGrouping((char const *)arg2);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEngine_GetRenderPriorityGrouping__SWIG_1) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    CS::Graphics::RenderPriority arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    CS::RenderPriorityGrouping result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iEngine_GetRenderPriorityGrouping(self,priority);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_GetRenderPriorityGrouping" "', argument " "1"" of type '" "iEngine const *""'"); 
+    }
+    arg1 = reinterpret_cast< iEngine * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Graphics__RenderPriority,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iEngine_GetRenderPriorityGrouping" "', argument " "2"" of type '" "CS::Graphics::RenderPriority""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iEngine_GetRenderPriorityGrouping" "', argument " "2"" of type '" "CS::Graphics::RenderPriority""'");
+      } else {
+        arg2 = *(reinterpret_cast< CS::Graphics::RenderPriority * >(argp2));
+      }
+    }
+    result = (CS::RenderPriorityGrouping)((iEngine const *)arg1)->GetRenderPriorityGrouping(arg2);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEngine_GetRenderPriorityGrouping) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEngine, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__Graphics__RenderPriority, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iEngine, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEngine_GetRenderPriorityGrouping__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iEngine_GetRenderPriorityGrouping__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iEngine_GetRenderPriorityGrouping'");
   XSRETURN(0);
 }
 
@@ -397594,6 +397883,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEngine_RegisterDefaultRenderPriorities", _wrap_iEngine_RegisterDefaultRenderPriorities},
 {"cspacec::iEngine_GetRenderPriority", _wrap_iEngine_GetRenderPriority},
 {"cspacec::iEngine_GetRenderPrioritySorting", _wrap_iEngine_GetRenderPrioritySorting},
+{"cspacec::iEngine_GetRenderPriorityGrouping", _wrap_iEngine_GetRenderPriorityGrouping},
 {"cspacec::iEngine_GetSkyRenderPriority", _wrap_iEngine_GetSkyRenderPriority},
 {"cspacec::iEngine_GetPortalRenderPriority", _wrap_iEngine_GetPortalRenderPriority},
 {"cspacec::iEngine_GetWallRenderPriority", _wrap_iEngine_GetWallRenderPriority},
@@ -401068,6 +401358,12 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_RENDPRI_SORT_FRONT2BACK", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_RENDPRI_SORT_FRONT2BACK)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "rpgByLayer", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::rpgByLayer)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "rpgByMesh", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS::rpgByMesh)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iEngineFrameCallback, (void*) "cspace::iEngineFrameCallback");
   SWIG_TypeClientData(SWIGTYPE_p_iEngineSectorCallback, (void*) "cspace::iEngineSectorCallback");
