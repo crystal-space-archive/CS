@@ -63060,7 +63060,57 @@ XS(_wrap_iDocumentNode_GetAttribute) {
 }
 
 
-XS(_wrap_iDocumentNode_GetAttributeValue) {
+XS(_wrap_iDocumentNode_GetAttributeValue__SWIG_0) {
+  {
+    iDocumentNode *arg1 = (iDocumentNode *) 0 ;
+    char *arg2 = (char *) 0 ;
+    char *arg3 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int res3 ;
+    char *buf3 = 0 ;
+    int alloc3 = 0 ;
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iDocumentNode_GetAttributeValue(self,name,defaultValue);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocumentNode_GetAttributeValue" "', argument " "1"" of type '" "iDocumentNode *""'"); 
+    }
+    arg1 = reinterpret_cast< iDocumentNode * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDocumentNode_GetAttributeValue" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    res3 = SWIG_AsCharPtrAndSize(ST(2), &buf3, NULL, &alloc3);
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iDocumentNode_GetAttributeValue" "', argument " "3"" of type '" "char const *""'");
+    }
+    arg3 = reinterpret_cast< char * >(buf3);
+    result = (char *)(arg1)->GetAttributeValue((char const *)arg2,(char const *)arg3);
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDocumentNode_GetAttributeValue__SWIG_1) {
   {
     iDocumentNode *arg1 = (iDocumentNode *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -63099,7 +63149,142 @@ XS(_wrap_iDocumentNode_GetAttributeValue) {
 }
 
 
-XS(_wrap_iDocumentNode_GetAttributeValueAsInt) {
+XS(_wrap_iDocumentNode_GetAttributeValue) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(2), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocumentNode_GetAttributeValue__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocumentNode_GetAttributeValue__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iDocumentNode_GetAttributeValue'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iDocumentNode_GetAttributeValueAsInt__SWIG_0) {
+  {
+    iDocumentNode *arg1 = (iDocumentNode *) 0 ;
+    char *arg2 = (char *) 0 ;
+    int arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    int result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iDocumentNode_GetAttributeValueAsInt(self,name,defaultValue);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocumentNode_GetAttributeValueAsInt" "', argument " "1"" of type '" "iDocumentNode *""'"); 
+    }
+    arg1 = reinterpret_cast< iDocumentNode * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDocumentNode_GetAttributeValueAsInt" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iDocumentNode_GetAttributeValueAsInt" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    result = (int)(arg1)->GetAttributeValueAsInt((char const *)arg2,arg3);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDocumentNode_GetAttributeValueAsInt__SWIG_1) {
   {
     iDocumentNode *arg1 = (iDocumentNode *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -63138,7 +63323,144 @@ XS(_wrap_iDocumentNode_GetAttributeValueAsInt) {
 }
 
 
-XS(_wrap_iDocumentNode_GetAttributeValueAsFloat) {
+XS(_wrap_iDocumentNode_GetAttributeValueAsInt) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocumentNode_GetAttributeValueAsInt__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocumentNode_GetAttributeValueAsInt__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iDocumentNode_GetAttributeValueAsInt'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_iDocumentNode_GetAttributeValueAsFloat__SWIG_0) {
+  {
+    iDocumentNode *arg1 = (iDocumentNode *) 0 ;
+    char *arg2 = (char *) 0 ;
+    float arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    float val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iDocumentNode_GetAttributeValueAsFloat(self,name,defaultValue);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDocumentNode_GetAttributeValueAsFloat" "', argument " "1"" of type '" "iDocumentNode *""'"); 
+    }
+    arg1 = reinterpret_cast< iDocumentNode * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDocumentNode_GetAttributeValueAsFloat" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    ecode3 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iDocumentNode_GetAttributeValueAsFloat" "', argument " "3"" of type '" "float""'");
+    } 
+    arg3 = static_cast< float >(val3);
+    result = (float)(arg1)->GetAttributeValueAsFloat((char const *)arg2,arg3);
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDocumentNode_GetAttributeValueAsFloat__SWIG_1) {
   {
     iDocumentNode *arg1 = (iDocumentNode *) 0 ;
     char *arg2 = (char *) 0 ;
@@ -63177,6 +63499,94 @@ XS(_wrap_iDocumentNode_GetAttributeValueAsFloat) {
 }
 
 
+XS(_wrap_iDocumentNode_GetAttributeValueAsFloat) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iDocumentNode, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        int res = SWIG_AsCharPtrAndSize(ST(1), 0, NULL, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocumentNode_GetAttributeValueAsFloat__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iDocumentNode_GetAttributeValueAsFloat__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iDocumentNode_GetAttributeValueAsFloat'");
+  XSRETURN(0);
+}
+
+
 XS(_wrap_iDocumentNode_GetAttributeValueAsBool__SWIG_0) {
   {
     iDocumentNode *arg1 = (iDocumentNode *) 0 ;
@@ -63194,7 +63604,7 @@ XS(_wrap_iDocumentNode_GetAttributeValueAsBool__SWIG_0) {
     dXSARGS;
     
     if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iDocumentNode_GetAttributeValueAsBool(self,name,defaultvalue);");
+      SWIG_croak("Usage: iDocumentNode_GetAttributeValueAsBool(self,name,defaultValue);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDocumentNode, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -174849,43 +175259,6 @@ XS(_wrap_iImageIO_Load) {
     XSRETURN(argvi);
   fail:
     
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iImageIO_SetDithering) {
-  {
-    iImageIO *arg1 = (iImageIO *) 0 ;
-    bool arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    bool val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iImageIO_SetDithering(self,iEnable);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iImageIO, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iImageIO_SetDithering" "', argument " "1"" of type '" "iImageIO *""'"); 
-    }
-    arg1 = reinterpret_cast< iImageIO * >(argp1);
-    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iImageIO_SetDithering" "', argument " "2"" of type '" "bool""'");
-    } 
-    arg2 = static_cast< bool >(val2);
-    (arg1)->SetDithering(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
     
     
     SWIG_croak_null();
@@ -311064,6 +311437,71 @@ XS(_wrap_iTerrainCell_GetBaseMaterial) {
 }
 
 
+XS(_wrap_iTerrainCell_SetAlphaSplatMaterial) {
+  {
+    iTerrainCell *arg1 = (iTerrainCell *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCell_SetAlphaSplatMaterial(self,material);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCell_SetAlphaSplatMaterial" "', argument " "1"" of type '" "iTerrainCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCell * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainCell_SetAlphaSplatMaterial" "', argument " "2"" of type '" "iMaterialWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
+    (arg1)->SetAlphaSplatMaterial(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCell_GetAlphaSplatMaterial) {
+  {
+    iTerrainCell *arg1 = (iTerrainCell *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iMaterialWrapper *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainCell_GetAlphaSplatMaterial(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCell_GetAlphaSplatMaterial" "', argument " "1"" of type '" "iTerrainCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCell * >(argp1);
+    result = (iMaterialWrapper *)((iTerrainCell const *)arg1)->GetAlphaSplatMaterial();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iTerrainCell_CollideSegment) {
   {
     iTerrainCell *arg1 = (iTerrainCell *) 0 ;
@@ -312439,6 +312877,43 @@ XS(_wrap_iTerrainFactoryCell_SetBaseMaterial) {
 }
 
 
+XS(_wrap_iTerrainFactoryCell_SetAlphaSplatMaterial) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetAlphaSplatMaterial(self,material);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetAlphaSplatMaterial" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainFactoryCell_SetAlphaSplatMaterial" "', argument " "2"" of type '" "iMaterialWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
+    (arg1)->SetAlphaSplatMaterial(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iTerrainFactoryCell_GetName) {
   {
     iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
@@ -312697,6 +313172,34 @@ XS(_wrap_iTerrainFactoryCell_GetBaseMaterial) {
     }
     arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
     result = (iMaterialWrapper *)((iTerrainFactoryCell const *)arg1)->GetBaseMaterial();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetAlphaSplatMaterial) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iMaterialWrapper *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetAlphaSplatMaterial(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetAlphaSplatMaterial" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    result = (iMaterialWrapper *)((iTerrainFactoryCell const *)arg1)->GetAlphaSplatMaterial();
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
     
     XSRETURN(argvi);
@@ -395406,7 +395909,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_csImageIOFileFormatDescription", _wrap_delete_csImageIOFileFormatDescription},
 {"cspacec::iImageIO_GetDescription", _wrap_iImageIO_GetDescription},
 {"cspacec::iImageIO_Load", _wrap_iImageIO_Load},
-{"cspacec::iImageIO_SetDithering", _wrap_iImageIO_SetDithering},
 {"cspacec::iImageIO_Save", _wrap_iImageIO_Save},
 {"cspacec::iImageIO_scfGetVersion", _wrap_iImageIO_scfGetVersion},
 {"cspacec::delete_iImageIO", _wrap_delete_iImageIO},
@@ -397802,6 +398304,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCell_SetAlphaMask", _wrap_iTerrainCell_SetAlphaMask},
 {"cspacec::iTerrainCell_SetBaseMaterial", _wrap_iTerrainCell_SetBaseMaterial},
 {"cspacec::iTerrainCell_GetBaseMaterial", _wrap_iTerrainCell_GetBaseMaterial},
+{"cspacec::iTerrainCell_SetAlphaSplatMaterial", _wrap_iTerrainCell_SetAlphaSplatMaterial},
+{"cspacec::iTerrainCell_GetAlphaSplatMaterial", _wrap_iTerrainCell_GetAlphaSplatMaterial},
 {"cspacec::iTerrainCell_CollideSegment", _wrap_iTerrainCell_CollideSegment},
 {"cspacec::iTerrainCell_CollideTriangles", _wrap_iTerrainCell_CollideTriangles},
 {"cspacec::iTerrainCell_Collide", _wrap_iTerrainCell_Collide},
@@ -397822,6 +398326,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainFactoryCell_GetCollisionProperties", _wrap_iTerrainFactoryCell_GetCollisionProperties},
 {"cspacec::iTerrainFactoryCell_GetFeederProperties", _wrap_iTerrainFactoryCell_GetFeederProperties},
 {"cspacec::iTerrainFactoryCell_SetBaseMaterial", _wrap_iTerrainFactoryCell_SetBaseMaterial},
+{"cspacec::iTerrainFactoryCell_SetAlphaSplatMaterial", _wrap_iTerrainFactoryCell_SetAlphaSplatMaterial},
 {"cspacec::iTerrainFactoryCell_GetName", _wrap_iTerrainFactoryCell_GetName},
 {"cspacec::iTerrainFactoryCell_SetName", _wrap_iTerrainFactoryCell_SetName},
 {"cspacec::iTerrainFactoryCell_GetGridWidth", _wrap_iTerrainFactoryCell_GetGridWidth},
@@ -397831,6 +398336,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainFactoryCell_GetMaterialMapWidth", _wrap_iTerrainFactoryCell_GetMaterialMapWidth},
 {"cspacec::iTerrainFactoryCell_GetMaterialMapHeight", _wrap_iTerrainFactoryCell_GetMaterialMapHeight},
 {"cspacec::iTerrainFactoryCell_GetBaseMaterial", _wrap_iTerrainFactoryCell_GetBaseMaterial},
+{"cspacec::iTerrainFactoryCell_GetAlphaSplatMaterial", _wrap_iTerrainFactoryCell_GetAlphaSplatMaterial},
 {"cspacec::iTerrainFactoryCell_GetMaterialPersistent", _wrap_iTerrainFactoryCell_GetMaterialPersistent},
 {"cspacec::iTerrainFactoryCell_SetGridWidth", _wrap_iTerrainFactoryCell_SetGridWidth},
 {"cspacec::iTerrainFactoryCell_SetGridHeight", _wrap_iTerrainFactoryCell_SetGridHeight},
