@@ -198769,6 +198769,100 @@ XS(_wrap_iNativeWindow_SetIcon) {
 }
 
 
+XS(_wrap_iNativeWindow_IsWindowTransparencyAvailable) {
+  {
+    iNativeWindow *arg1 = (iNativeWindow *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iNativeWindow_IsWindowTransparencyAvailable(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iNativeWindow, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iNativeWindow_IsWindowTransparencyAvailable" "', argument " "1"" of type '" "iNativeWindow *""'"); 
+    }
+    arg1 = reinterpret_cast< iNativeWindow * >(argp1);
+    result = (bool)(arg1)->IsWindowTransparencyAvailable();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iNativeWindow_SetWindowTransparent) {
+  {
+    iNativeWindow *arg1 = (iNativeWindow *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iNativeWindow_SetWindowTransparent(self,transparent);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iNativeWindow, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iNativeWindow_SetWindowTransparent" "', argument " "1"" of type '" "iNativeWindow *""'"); 
+    }
+    arg1 = reinterpret_cast< iNativeWindow * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iNativeWindow_SetWindowTransparent" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    result = (bool)(arg1)->SetWindowTransparent(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iNativeWindow_GetWindowTransparent) {
+  {
+    iNativeWindow *arg1 = (iNativeWindow *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iNativeWindow_GetWindowTransparent(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iNativeWindow, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iNativeWindow_GetWindowTransparent" "', argument " "1"" of type '" "iNativeWindow *""'"); 
+    }
+    arg1 = reinterpret_cast< iNativeWindow * >(argp1);
+    result = (bool)(arg1)->GetWindowTransparent();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iNativeWindow) {
   {
     iNativeWindow *arg1 = (iNativeWindow *) 0 ;
@@ -396259,6 +396353,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_iNativeWindowManager", _wrap_delete_iNativeWindowManager},
 {"cspacec::iNativeWindow_SetTitle", _wrap_iNativeWindow_SetTitle},
 {"cspacec::iNativeWindow_SetIcon", _wrap_iNativeWindow_SetIcon},
+{"cspacec::iNativeWindow_IsWindowTransparencyAvailable", _wrap_iNativeWindow_IsWindowTransparencyAvailable},
+{"cspacec::iNativeWindow_SetWindowTransparent", _wrap_iNativeWindow_SetWindowTransparent},
+{"cspacec::iNativeWindow_GetWindowTransparent", _wrap_iNativeWindow_GetWindowTransparent},
 {"cspacec::delete_iNativeWindow", _wrap_delete_iNativeWindow},
 {"cspacec::new_RenderPriority", _wrap_new_RenderPriority},
 {"cspacec::RenderPriority_IsValid", _wrap_RenderPriority_IsValid},
