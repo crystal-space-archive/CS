@@ -198863,6 +198863,92 @@ XS(_wrap_iNativeWindow_GetWindowTransparent) {
 }
 
 
+XS(_wrap_iNativeWindow_SetWindowDecoration) {
+  {
+    iNativeWindow *arg1 = (iNativeWindow *) 0 ;
+    iNativeWindow::WindowDecoration arg2 ;
+    bool arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    bool val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iNativeWindow_SetWindowDecoration(self,decoration,flag);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iNativeWindow, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iNativeWindow_SetWindowDecoration" "', argument " "1"" of type '" "iNativeWindow *""'"); 
+    }
+    arg1 = reinterpret_cast< iNativeWindow * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iNativeWindow_SetWindowDecoration" "', argument " "2"" of type '" "iNativeWindow::WindowDecoration""'");
+    } 
+    arg2 = static_cast< iNativeWindow::WindowDecoration >(val2);
+    ecode3 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iNativeWindow_SetWindowDecoration" "', argument " "3"" of type '" "bool""'");
+    } 
+    arg3 = static_cast< bool >(val3);
+    result = (bool)(arg1)->SetWindowDecoration(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iNativeWindow_GetWindowDecoration) {
+  {
+    iNativeWindow *arg1 = (iNativeWindow *) 0 ;
+    iNativeWindow::WindowDecoration arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iNativeWindow_GetWindowDecoration(self,decoration);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iNativeWindow, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iNativeWindow_GetWindowDecoration" "', argument " "1"" of type '" "iNativeWindow *""'"); 
+    }
+    arg1 = reinterpret_cast< iNativeWindow * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iNativeWindow_GetWindowDecoration" "', argument " "2"" of type '" "iNativeWindow::WindowDecoration""'");
+    } 
+    arg2 = static_cast< iNativeWindow::WindowDecoration >(val2);
+    result = (bool)(arg1)->GetWindowDecoration(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iNativeWindow) {
   {
     iNativeWindow *arg1 = (iNativeWindow *) 0 ;
@@ -396356,6 +396442,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iNativeWindow_IsWindowTransparencyAvailable", _wrap_iNativeWindow_IsWindowTransparencyAvailable},
 {"cspacec::iNativeWindow_SetWindowTransparent", _wrap_iNativeWindow_SetWindowTransparent},
 {"cspacec::iNativeWindow_GetWindowTransparent", _wrap_iNativeWindow_GetWindowTransparent},
+{"cspacec::iNativeWindow_SetWindowDecoration", _wrap_iNativeWindow_SetWindowDecoration},
+{"cspacec::iNativeWindow_GetWindowDecoration", _wrap_iNativeWindow_GetWindowDecoration},
 {"cspacec::delete_iNativeWindow", _wrap_delete_iNativeWindow},
 {"cspacec::new_RenderPriority", _wrap_new_RenderPriority},
 {"cspacec::RenderPriority_IsValid", _wrap_RenderPriority_IsValid},
@@ -401507,6 +401595,12 @@ XS(SWIG_init) {
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(3)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iNativeWindowManager, (void*) "cspace::iNativeWindowManager");
+    SV *sv = get_sv((char*) SWIG_prefix "iNativeWindow_decoCaption", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iNativeWindow::decoCaption)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "iNativeWindow_decoClientFrame", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(iNativeWindow::decoClientFrame)));
+    SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iNativeWindow, (void*) "cspace::iNativeWindow");
   SWIG_TypeClientData(SWIGTYPE_p_CS__Graphics__RenderPriority, (void*) "cspace::RenderPriority");
     SV *sv = get_sv((char*) SWIG_prefix "cullNormal", TRUE | 0x2 | GV_ADDMULTI);
