@@ -215480,6 +215480,348 @@ XS(_wrap_csVector2_Norm) {
 }
 
 
+XS(_wrap_csVector2_InverseNorm) {
+  {
+    csVector2 *arg1 = (csVector2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csVector2_InverseNorm(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csVector2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector2_InverseNorm" "', argument " "1"" of type '" "csVector2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csVector2 * >(argp1);
+    result = (float)((csVector2 const *)arg1)->InverseNorm();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csVector2_Unit__SWIG_0) {
+  {
+    csVector2 *arg1 = 0 ;
+    void *argp1 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csVector2 result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csVector2_Unit(v);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csVector2,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector2_Unit" "', argument " "1"" of type '" "csVector2 const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csVector2_Unit" "', argument " "1"" of type '" "csVector2 const &""'"); 
+    }
+    arg1 = reinterpret_cast< csVector2 * >(argp1);
+    result = csVector2::Unit((csVector2 const &)*arg1);
+    ST(argvi) = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csVector2_Unit__SWIG_1) {
+  {
+    csVector2 *arg1 = (csVector2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csVector2 result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csVector2_Unit(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csVector2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector2_Unit" "', argument " "1"" of type '" "csVector2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csVector2 * >(argp1);
+    result = ((csVector2 const *)arg1)->Unit();
+    ST(argvi) = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csVector2_Unit) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csVector2_Unit__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csVector2_Unit__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csVector2_Unit'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_csVector2_Normalize) {
+  {
+    csVector2 *arg1 = (csVector2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csVector2_Normalize(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csVector2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector2_Normalize" "', argument " "1"" of type '" "csVector2 *""'"); 
+    }
+    arg1 = reinterpret_cast< csVector2 * >(argp1);
+    (arg1)->Normalize();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csVector2_IsZero__SWIG_0) {
+  {
+    csVector2 *arg1 = (csVector2 *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csVector2_IsZero(self,precision);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csVector2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector2_IsZero" "', argument " "1"" of type '" "csVector2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csVector2 * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csVector2_IsZero" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    result = (bool)((csVector2 const *)arg1)->IsZero(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csVector2_IsZero__SWIG_1) {
+  {
+    csVector2 *arg1 = (csVector2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csVector2_IsZero(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csVector2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector2_IsZero" "', argument " "1"" of type '" "csVector2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csVector2 * >(argp1);
+    result = (bool)((csVector2 const *)arg1)->IsZero();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csVector2_IsZero) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csVector2, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csVector2_IsZero__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_csVector2_IsZero__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'csVector2_IsZero'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_csVector2_UnitAxisClamped) {
+  {
+    csVector2 *arg1 = (csVector2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csVector2 result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csVector2_UnitAxisClamped(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csVector2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector2_UnitAxisClamped" "', argument " "1"" of type '" "csVector2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csVector2 * >(argp1);
+    result = ((csVector2 const *)arg1)->UnitAxisClamped();
+    ST(argvi) = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csVector2_SquaredNorm) {
   {
     csVector2 *arg1 = (csVector2 *) 0 ;
@@ -217459,6 +217801,34 @@ XS(_wrap_csVector3_Norm) {
     }
     arg1 = reinterpret_cast< csVector3 * >(argp1);
     result = (float)((csVector3 const *)arg1)->Norm();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csVector3_InverseNorm) {
+  {
+    csVector3 *arg1 = (csVector3 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csVector3_InverseNorm(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csVector3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector3_InverseNorm" "', argument " "1"" of type '" "csVector3 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csVector3 * >(argp1);
+    result = (float)((csVector3 const *)arg1)->InverseNorm();
     ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
     
     XSRETURN(argvi);
@@ -312891,6 +313261,71 @@ XS(_wrap_iTerrainCell_SetName) {
 }
 
 
+XS(_wrap_iTerrainCell_SetSplatBaseMaterial) {
+  {
+    iTerrainCell *arg1 = (iTerrainCell *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainCell_SetSplatBaseMaterial(self,material);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCell_SetSplatBaseMaterial" "', argument " "1"" of type '" "iTerrainCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCell * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainCell_SetSplatBaseMaterial" "', argument " "2"" of type '" "iMaterialWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
+    (arg1)->SetSplatBaseMaterial(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCell_GetSplatBaseMaterial) {
+  {
+    iTerrainCell *arg1 = (iTerrainCell *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iMaterialWrapper *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainCell_GetSplatBaseMaterial(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCell_GetSplatBaseMaterial" "', argument " "1"" of type '" "iTerrainCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCell * >(argp1);
+    result = (iMaterialWrapper *)((iTerrainCell const *)arg1)->GetSplatBaseMaterial();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iTerrainCell_scfGetVersion) {
   {
     int argvi = 0;
@@ -313677,6 +314112,71 @@ XS(_wrap_iTerrainFactoryCell_SetMaterialPersistent) {
     XSRETURN(argvi);
   fail:
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_SetSplatBaseMaterial) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    iMaterialWrapper *arg2 = (iMaterialWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_SetSplatBaseMaterial(self,material);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_SetSplatBaseMaterial" "', argument " "1"" of type '" "iTerrainFactoryCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMaterialWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iTerrainFactoryCell_SetSplatBaseMaterial" "', argument " "2"" of type '" "iMaterialWrapper *""'"); 
+    }
+    arg2 = reinterpret_cast< iMaterialWrapper * >(argp2);
+    (arg1)->SetSplatBaseMaterial(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_GetSplatBaseMaterial) {
+  {
+    iTerrainFactoryCell *arg1 = (iTerrainFactoryCell *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iMaterialWrapper *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_GetSplatBaseMaterial(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainFactoryCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainFactoryCell_GetSplatBaseMaterial" "', argument " "1"" of type '" "iTerrainFactoryCell const *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainFactoryCell * >(argp1);
+    result = (iMaterialWrapper *)((iTerrainFactoryCell const *)arg1)->GetSplatBaseMaterial();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMaterialWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -396738,6 +397238,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csVector2_Set", _wrap_csVector2_Set},
 {"cspacec::csVector2_Get", _wrap_csVector2_Get},
 {"cspacec::csVector2_Norm", _wrap_csVector2_Norm},
+{"cspacec::csVector2_InverseNorm", _wrap_csVector2_InverseNorm},
+{"cspacec::csVector2_Unit", _wrap_csVector2_Unit},
+{"cspacec::csVector2_Normalize", _wrap_csVector2_Normalize},
+{"cspacec::csVector2_IsZero", _wrap_csVector2_IsZero},
+{"cspacec::csVector2_UnitAxisClamped", _wrap_csVector2_UnitAxisClamped},
 {"cspacec::csVector2_SquaredNorm", _wrap_csVector2_SquaredNorm},
 {"cspacec::csVector2_Rotate", _wrap_csVector2_Rotate},
 {"cspacec::csVector2_IsLeft", _wrap_csVector2_IsLeft},
@@ -396767,6 +397272,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csVector3_Set", _wrap_csVector3_Set},
 {"cspacec::csVector3_Get", _wrap_csVector3_Get},
 {"cspacec::csVector3_Norm", _wrap_csVector3_Norm},
+{"cspacec::csVector3_InverseNorm", _wrap_csVector3_InverseNorm},
 {"cspacec::csVector3_SquaredNorm", _wrap_csVector3_SquaredNorm},
 {"cspacec::csVector3_Unit", _wrap_csVector3_Unit},
 {"cspacec::csVector3_Normalize", _wrap_csVector3_Normalize},
@@ -398505,6 +399011,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCell_GetFeederData", _wrap_iTerrainCell_GetFeederData},
 {"cspacec::iTerrainCell_SetFeederData", _wrap_iTerrainCell_SetFeederData},
 {"cspacec::iTerrainCell_SetName", _wrap_iTerrainCell_SetName},
+{"cspacec::iTerrainCell_SetSplatBaseMaterial", _wrap_iTerrainCell_SetSplatBaseMaterial},
+{"cspacec::iTerrainCell_GetSplatBaseMaterial", _wrap_iTerrainCell_GetSplatBaseMaterial},
 {"cspacec::iTerrainCell_scfGetVersion", _wrap_iTerrainCell_scfGetVersion},
 {"cspacec::delete_iTerrainCell", _wrap_delete_iTerrainCell},
 {"cspacec::iTerrainFactoryCell_GetRenderProperties", _wrap_iTerrainFactoryCell_GetRenderProperties},
@@ -398530,6 +399038,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainFactoryCell_SetMaterialMapWidth", _wrap_iTerrainFactoryCell_SetMaterialMapWidth},
 {"cspacec::iTerrainFactoryCell_SetMaterialMapHeight", _wrap_iTerrainFactoryCell_SetMaterialMapHeight},
 {"cspacec::iTerrainFactoryCell_SetMaterialPersistent", _wrap_iTerrainFactoryCell_SetMaterialPersistent},
+{"cspacec::iTerrainFactoryCell_SetSplatBaseMaterial", _wrap_iTerrainFactoryCell_SetSplatBaseMaterial},
+{"cspacec::iTerrainFactoryCell_GetSplatBaseMaterial", _wrap_iTerrainFactoryCell_GetSplatBaseMaterial},
 {"cspacec::iTerrainFactoryCell_scfGetVersion", _wrap_iTerrainFactoryCell_scfGetVersion},
 {"cspacec::delete_iTerrainFactoryCell", _wrap_delete_iTerrainFactoryCell},
 {"cspacec::iTerrainFactory_SetRenderer", _wrap_iTerrainFactory_SetRenderer},
