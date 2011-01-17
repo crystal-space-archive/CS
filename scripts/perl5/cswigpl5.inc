@@ -313326,6 +313326,62 @@ XS(_wrap_iTerrainCell_GetSplatBaseMaterial) {
 }
 
 
+XS(_wrap_iTerrainCell_GetTangentData) {
+  {
+    iTerrainCell *arg1 = (iTerrainCell *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csLockedNormalData result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainCell_GetTangentData(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCell_GetTangentData" "', argument " "1"" of type '" "iTerrainCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCell * >(argp1);
+    result = (arg1)->GetTangentData();
+    ST(argvi) = SWIG_NewPointerObj((new csLockedNormalData(static_cast< const csLockedNormalData& >(result))), SWIGTYPE_p_csLockedNormalData, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCell_GetBitangentData) {
+  {
+    iTerrainCell *arg1 = (iTerrainCell *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csLockedNormalData result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iTerrainCell_GetBitangentData(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iTerrainCell, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iTerrainCell_GetBitangentData" "', argument " "1"" of type '" "iTerrainCell *""'"); 
+    }
+    arg1 = reinterpret_cast< iTerrainCell * >(argp1);
+    result = (arg1)->GetBitangentData();
+    ST(argvi) = SWIG_NewPointerObj((new csLockedNormalData(static_cast< const csLockedNormalData& >(result))), SWIGTYPE_p_csLockedNormalData, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iTerrainCell_scfGetVersion) {
   {
     int argvi = 0;
@@ -399013,6 +399069,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCell_SetName", _wrap_iTerrainCell_SetName},
 {"cspacec::iTerrainCell_SetSplatBaseMaterial", _wrap_iTerrainCell_SetSplatBaseMaterial},
 {"cspacec::iTerrainCell_GetSplatBaseMaterial", _wrap_iTerrainCell_GetSplatBaseMaterial},
+{"cspacec::iTerrainCell_GetTangentData", _wrap_iTerrainCell_GetTangentData},
+{"cspacec::iTerrainCell_GetBitangentData", _wrap_iTerrainCell_GetBitangentData},
 {"cspacec::iTerrainCell_scfGetVersion", _wrap_iTerrainCell_scfGetVersion},
 {"cspacec::delete_iTerrainCell", _wrap_delete_iTerrainCell},
 {"cspacec::iTerrainFactoryCell_GetRenderProperties", _wrap_iTerrainFactoryCell_GetRenderProperties},
