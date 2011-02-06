@@ -276528,6 +276528,204 @@ XS(_wrap_iGenMeshAnimationControl_UpdateColors) {
 }
 
 
+XS(_wrap_iGenMeshAnimationControl_AnimatesBBoxRadius) {
+  {
+    iGenMeshAnimationControl *arg1 = (iGenMeshAnimationControl *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGenMeshAnimationControl_AnimatesBBoxRadius(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGenMeshAnimationControl, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGenMeshAnimationControl_AnimatesBBoxRadius" "', argument " "1"" of type '" "iGenMeshAnimationControl const *""'"); 
+    }
+    arg1 = reinterpret_cast< iGenMeshAnimationControl * >(argp1);
+    result = (bool)((iGenMeshAnimationControl const *)arg1)->AnimatesBBoxRadius();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGenMeshAnimationControl_UpdateBoundingBox) {
+  {
+    iGenMeshAnimationControl *arg1 = (iGenMeshAnimationControl *) 0 ;
+    csTicks arg2 ;
+    uint32 arg3 ;
+    csBox3 *arg4 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned long val3 ;
+    int ecode3 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
+    int argvi = 0;
+    csBox3 *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iGenMeshAnimationControl_UpdateBoundingBox(self,current,version_id,bbox);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGenMeshAnimationControl, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGenMeshAnimationControl_UpdateBoundingBox" "', argument " "1"" of type '" "iGenMeshAnimationControl *""'"); 
+    }
+    arg1 = reinterpret_cast< iGenMeshAnimationControl * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGenMeshAnimationControl_UpdateBoundingBox" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGenMeshAnimationControl_UpdateBoundingBox" "', argument " "3"" of type '" "uint32""'");
+    } 
+    arg3 = static_cast< uint32 >(val3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_csBox3,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGenMeshAnimationControl_UpdateBoundingBox" "', argument " "4"" of type '" "csBox3 const &""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGenMeshAnimationControl_UpdateBoundingBox" "', argument " "4"" of type '" "csBox3 const &""'"); 
+    }
+    arg4 = reinterpret_cast< csBox3 * >(argp4);
+    {
+      csBox3 const &_result_ref = (arg1)->UpdateBoundingBox(arg2,arg3,(csBox3 const &)*arg4);
+      result = (csBox3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csBox3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGenMeshAnimationControl_UpdateRadius) {
+  {
+    iGenMeshAnimationControl *arg1 = (iGenMeshAnimationControl *) 0 ;
+    csTicks arg2 ;
+    uint32 arg3 ;
+    float arg4 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned long val3 ;
+    int ecode3 = 0 ;
+    float val4 ;
+    int ecode4 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iGenMeshAnimationControl_UpdateRadius(self,current,version_id,radius);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGenMeshAnimationControl, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGenMeshAnimationControl_UpdateRadius" "', argument " "1"" of type '" "iGenMeshAnimationControl *""'"); 
+    }
+    arg1 = reinterpret_cast< iGenMeshAnimationControl * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGenMeshAnimationControl_UpdateRadius" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGenMeshAnimationControl_UpdateRadius" "', argument " "3"" of type '" "uint32""'");
+    } 
+    arg3 = static_cast< uint32 >(val3);
+    ecode4 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGenMeshAnimationControl_UpdateRadius" "', argument " "4"" of type '" "float""'");
+    } 
+    arg4 = static_cast< float >(val4);
+    result = (float)(arg1)->UpdateRadius(arg2,arg3,arg4);
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGenMeshAnimationControl_UpdateBoundingBoxes) {
+  {
+    iGenMeshAnimationControl *arg1 = (iGenMeshAnimationControl *) 0 ;
+    csTicks arg2 ;
+    uint32 arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    unsigned int val2 ;
+    int ecode2 = 0 ;
+    unsigned long val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    csBox3 *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iGenMeshAnimationControl_UpdateBoundingBoxes(self,current,version_id);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGenMeshAnimationControl, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGenMeshAnimationControl_UpdateBoundingBoxes" "', argument " "1"" of type '" "iGenMeshAnimationControl *""'"); 
+    }
+    arg1 = reinterpret_cast< iGenMeshAnimationControl * >(argp1);
+    ecode2 = SWIG_AsVal_unsigned_SS_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGenMeshAnimationControl_UpdateBoundingBoxes" "', argument " "2"" of type '" "csTicks""'");
+    } 
+    arg2 = static_cast< csTicks >(val2);
+    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iGenMeshAnimationControl_UpdateBoundingBoxes" "', argument " "3"" of type '" "uint32""'");
+    } 
+    arg3 = static_cast< uint32 >(val3);
+    result = (csBox3 *)(arg1)->UpdateBoundingBoxes(arg2,arg3);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csBox3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iGenMeshAnimationControl) {
   {
     iGenMeshAnimationControl *arg1 = (iGenMeshAnimationControl *) 0 ;
@@ -356392,6 +356590,46 @@ XS(_wrap_iMovable_SetFullTransform) {
 }
 
 
+XS(_wrap_iMovable_SetFullPosition) {
+  {
+    iMovable *arg1 = (iMovable *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMovable_SetFullPosition(self,v);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMovable, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMovable_SetFullPosition" "', argument " "1"" of type '" "iMovable *""'"); 
+    }
+    arg1 = reinterpret_cast< iMovable * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMovable_SetFullPosition" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMovable_SetFullPosition" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetFullPosition((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iMovable_scfGetVersion) {
   {
     int argvi = 0;
@@ -398748,6 +398986,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGenMeshAnimationControl_UpdateTexels", _wrap_iGenMeshAnimationControl_UpdateTexels},
 {"cspacec::iGenMeshAnimationControl_UpdateNormals", _wrap_iGenMeshAnimationControl_UpdateNormals},
 {"cspacec::iGenMeshAnimationControl_UpdateColors", _wrap_iGenMeshAnimationControl_UpdateColors},
+{"cspacec::iGenMeshAnimationControl_AnimatesBBoxRadius", _wrap_iGenMeshAnimationControl_AnimatesBBoxRadius},
+{"cspacec::iGenMeshAnimationControl_UpdateBoundingBox", _wrap_iGenMeshAnimationControl_UpdateBoundingBox},
+{"cspacec::iGenMeshAnimationControl_UpdateRadius", _wrap_iGenMeshAnimationControl_UpdateRadius},
+{"cspacec::iGenMeshAnimationControl_UpdateBoundingBoxes", _wrap_iGenMeshAnimationControl_UpdateBoundingBoxes},
 {"cspacec::delete_iGenMeshAnimationControl", _wrap_delete_iGenMeshAnimationControl},
 {"cspacec::iGenMeshAnimationControlFactory_CreateAnimationControl", _wrap_iGenMeshAnimationControlFactory_CreateAnimationControl},
 {"cspacec::iGenMeshAnimationControlFactory_Load", _wrap_iGenMeshAnimationControlFactory_Load},
@@ -400425,6 +400667,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMovable_IsFullTransformIdentity", _wrap_iMovable_IsFullTransformIdentity},
 {"cspacec::iMovable_TransformIdentity", _wrap_iMovable_TransformIdentity},
 {"cspacec::iMovable_SetFullTransform", _wrap_iMovable_SetFullTransform},
+{"cspacec::iMovable_SetFullPosition", _wrap_iMovable_SetFullPosition},
 {"cspacec::iMovable_scfGetVersion", _wrap_iMovable_scfGetVersion},
 {"cspacec::delete_iMovable", _wrap_delete_iMovable},
 {"cspacec::iVisibilityObjectIterator_HasNext", _wrap_iVisibilityObjectIterator_HasNext},
