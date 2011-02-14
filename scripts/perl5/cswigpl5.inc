@@ -200645,6 +200645,71 @@ XS(_wrap_RenderMeshModes_instParams_get) {
 }
 
 
+XS(_wrap_RenderMeshModes_instParamBuffers_set) {
+  {
+    CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
+    iRenderBuffer **arg2 = (iRenderBuffer **) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: RenderMeshModes_instParamBuffers_set(self,instParamBuffers);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instParamBuffers_set" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_p_iRenderBuffer, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "RenderMeshModes_instParamBuffers_set" "', argument " "2"" of type '" "iRenderBuffer **""'"); 
+    }
+    arg2 = reinterpret_cast< iRenderBuffer ** >(argp2);
+    if (arg1) (arg1)->instParamBuffers = arg2;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_RenderMeshModes_instParamBuffers_get) {
+  {
+    CS::Graphics::RenderMeshModes *arg1 = (CS::Graphics::RenderMeshModes *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    iRenderBuffer **result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: RenderMeshModes_instParamBuffers_get(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Graphics__RenderMeshModes, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "RenderMeshModes_instParamBuffers_get" "', argument " "1"" of type '" "CS::Graphics::RenderMeshModes *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Graphics::RenderMeshModes * >(argp1);
+    result = (iRenderBuffer **) ((arg1)->instParamBuffers);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_p_iRenderBuffer, 0 | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_RenderMeshIndexRange_start_set) {
   {
     CS::Graphics::RenderMeshIndexRange *arg1 = (CS::Graphics::RenderMeshIndexRange *) 0 ;
@@ -397780,6 +397845,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::RenderMeshModes_instanceNum_get", _wrap_RenderMeshModes_instanceNum_get},
 {"cspacec::RenderMeshModes_instParams_set", _wrap_RenderMeshModes_instParams_set},
 {"cspacec::RenderMeshModes_instParams_get", _wrap_RenderMeshModes_instParams_get},
+{"cspacec::RenderMeshModes_instParamBuffers_set", _wrap_RenderMeshModes_instParamBuffers_set},
+{"cspacec::RenderMeshModes_instParamBuffers_get", _wrap_RenderMeshModes_instParamBuffers_get},
 {"cspacec::RenderMeshIndexRange_start_set", _wrap_RenderMeshIndexRange_start_set},
 {"cspacec::RenderMeshIndexRange_start_get", _wrap_RenderMeshIndexRange_start_get},
 {"cspacec::RenderMeshIndexRange_end_set", _wrap_RenderMeshIndexRange_end_set},
@@ -402530,6 +402597,9 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_IATTRIB_LAST", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >((200+0))));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "CS_IATTRIB_NUM", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(((200+0) -200+1))));
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_VATTRIB_UNUSED", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_VATTRIB_UNUSED)));
