@@ -1224,6 +1224,7 @@ copy /y "$(TargetPath)" ..\..\out\debug10-x64\bin\
     <ClCompile Include="..\..\plugins\csparser\ldrplug.cpp" />
     <ClCompile Include="..\..\plugins\csparser\loadsnd.cpp" />
     <ClCompile Include="..\..\plugins\csparser\loadtex.cpp" />
+    <ClCompile Include="..\..\plugins\csparser\parse_meshgen.cpp" />
     <ClCompile Include="..\..\plugins\csparser\proxyimage.cpp" />
     <ClCompile Include="..\..\plugins\csparser\prsseq.cpp" />
     <ClCompile Include="..\..\plugins\csparser\prstex.cpp" />

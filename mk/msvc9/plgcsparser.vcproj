@@ -1553,6 +1553,9 @@
 				RelativePath="..\..\plugins\csparser\loadtex.cpp">
 			</File>
 			<File
+				RelativePath="..\..\plugins\csparser\parse_meshgen.cpp">
+			</File>
+			<File
 				RelativePath="..\..\plugins\csparser\proxyimage.cpp">
 			</File>
 			<File
