@@ -352794,6 +352794,44 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh__SWIG_0) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
     CS::Graphics::RenderMesh *arg2 = (CS::Graphics::RenderMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMeshWrapper_AddExtraRenderMesh(self,renderMesh);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__Graphics__RenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "2"" of type '" "CS::Graphics::RenderMesh *""'"); 
+    }
+    arg2 = reinterpret_cast< CS::Graphics::RenderMesh * >(argp2);
+    result = (arg1)->AddExtraRenderMesh(arg2);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshWrapper_AddExtraRenderMesh__SWIG_1) {
+  {
+    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
+    CS::Graphics::RenderMesh *arg2 = (CS::Graphics::RenderMesh *) 0 ;
     csZBufMode arg3 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
@@ -352838,74 +352876,13 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh__SWIG_0) {
 }
 
 
-XS(_wrap_iMeshWrapper_AddExtraRenderMesh__SWIG_1) {
-  {
-    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    CS::Graphics::RenderMesh *arg2 = (CS::Graphics::RenderMesh *) 0 ;
-    CS::Graphics::RenderPriority arg3 ;
-    csZBufMode arg4 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 = 0 ;
-    int res2 = 0 ;
-    void *argp3 ;
-    int res3 = 0 ;
-    int val4 ;
-    int ecode4 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 4) || (items > 4)) {
-      SWIG_croak("Usage: iMeshWrapper_AddExtraRenderMesh(self,renderMesh,priority,zBufMode);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
-    }
-    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__Graphics__RenderMesh, 0 |  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "2"" of type '" "CS::Graphics::RenderMesh *""'"); 
-    }
-    arg2 = reinterpret_cast< CS::Graphics::RenderMesh * >(argp2);
-    {
-      res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_CS__Graphics__RenderPriority,  0 );
-      if (!SWIG_IsOK(res3)) {
-        SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "3"" of type '" "CS::Graphics::RenderPriority""'"); 
-      }  
-      if (!argp3) {
-        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "3"" of type '" "CS::Graphics::RenderPriority""'");
-      } else {
-        arg3 = *(reinterpret_cast< CS::Graphics::RenderPriority * >(argp3));
-      }
-    }
-    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
-    if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iMeshWrapper_AddExtraRenderMesh" "', argument " "4"" of type '" "csZBufMode""'");
-    } 
-    arg4 = static_cast< csZBufMode >(val4);
-    (arg1)->AddExtraRenderMesh(arg2,arg3,arg4);
-    
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iMeshWrapper_AddExtraRenderMesh) {
   dXSARGS;
   
   {
     unsigned long _index = 0;
     SWIG_TypeRank _rank = 0; 
-    if (items == 3) {
+    if (items == 2) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -352923,16 +352900,6 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh) {
         void *vptr = 0;
         int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__Graphics__RenderMesh, 0);
         _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
-          _v = SWIG_CheckState(res);
-        }
       }
       if (!_v) goto check_1;
       _ranki += _v*_pi;
@@ -352945,7 +352912,7 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh) {
     }
   check_1:
     
-    if (items == 4) {
+    if (items == 3) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -352969,17 +352936,8 @@ XS(_wrap_iMeshWrapper_AddExtraRenderMesh) {
       _rankm += _pi;
       _pi *= SWIG_MAXCASTRANK;
       {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_CS__Graphics__RenderPriority, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
         {
-          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -353068,44 +353026,6 @@ XS(_wrap_iMeshWrapper_GetExtraRenderMeshCount) {
     
     XSRETURN(argvi);
   fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iMeshWrapper_GetExtraRenderMeshPriority) {
-  {
-    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
-    size_t arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    size_t val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    CS::Graphics::RenderPriority result;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iMeshWrapper_GetExtraRenderMeshPriority(self,idx);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_GetExtraRenderMeshPriority" "', argument " "1"" of type '" "iMeshWrapper const *""'"); 
-    }
-    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
-    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iMeshWrapper_GetExtraRenderMeshPriority" "', argument " "2"" of type '" "size_t""'");
-    } 
-    arg2 = static_cast< size_t >(val2);
-    result = ((iMeshWrapper const *)arg1)->GetExtraRenderMeshPriority(arg2);
-    ST(argvi) = SWIG_NewPointerObj((new CS::Graphics::RenderPriority(static_cast< const CS::Graphics::RenderPriority& >(result))), SWIGTYPE_p_CS__Graphics__RenderPriority, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
     
     SWIG_croak_null();
   }
@@ -354529,6 +354449,265 @@ XS(_wrap_iMeshFactoryWrapper_GetInstances) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iMeshFactoryWrapper_AddExtraRenderMesh) {
+  {
+    iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
+    CS::Graphics::RenderMesh *arg2 = (CS::Graphics::RenderMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_AddExtraRenderMesh(self,renderMesh);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshFactoryWrapper_AddExtraRenderMesh" "', argument " "1"" of type '" "iMeshFactoryWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshFactoryWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__Graphics__RenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshFactoryWrapper_AddExtraRenderMesh" "', argument " "2"" of type '" "CS::Graphics::RenderMesh *""'"); 
+    }
+    arg2 = reinterpret_cast< CS::Graphics::RenderMesh * >(argp2);
+    result = (arg1)->AddExtraRenderMesh(arg2);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshFactoryWrapper_GetExtraRenderMesh) {
+  {
+    iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    CS::Graphics::RenderMesh *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_GetExtraRenderMesh(self,idx);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshFactoryWrapper_GetExtraRenderMesh" "', argument " "1"" of type '" "iMeshFactoryWrapper const *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshFactoryWrapper * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iMeshFactoryWrapper_GetExtraRenderMesh" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (CS::Graphics::RenderMesh *)((iMeshFactoryWrapper const *)arg1)->GetExtraRenderMesh(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_CS__Graphics__RenderMesh, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshFactoryWrapper_GetExtraRenderMeshCount) {
+  {
+    iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_GetExtraRenderMeshCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshFactoryWrapper_GetExtraRenderMeshCount" "', argument " "1"" of type '" "iMeshFactoryWrapper const *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshFactoryWrapper * >(argp1);
+    result = ((iMeshFactoryWrapper const *)arg1)->GetExtraRenderMeshCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshFactoryWrapper_RemoveExtraRenderMesh__SWIG_0) {
+  {
+    iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
+    CS::Graphics::RenderMesh *arg2 = (CS::Graphics::RenderMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_RemoveExtraRenderMesh(self,renderMesh);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshFactoryWrapper_RemoveExtraRenderMesh" "', argument " "1"" of type '" "iMeshFactoryWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshFactoryWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_CS__Graphics__RenderMesh, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshFactoryWrapper_RemoveExtraRenderMesh" "', argument " "2"" of type '" "CS::Graphics::RenderMesh *""'"); 
+    }
+    arg2 = reinterpret_cast< CS::Graphics::RenderMesh * >(argp2);
+    (arg1)->RemoveExtraRenderMesh(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshFactoryWrapper_RemoveExtraRenderMesh__SWIG_1) {
+  {
+    iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_RemoveExtraRenderMesh(self,idx);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshFactoryWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshFactoryWrapper_RemoveExtraRenderMesh" "', argument " "1"" of type '" "iMeshFactoryWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshFactoryWrapper * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iMeshFactoryWrapper_RemoveExtraRenderMesh" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    (arg1)->RemoveExtraRenderMesh(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshFactoryWrapper_RemoveExtraRenderMesh) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iMeshFactoryWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_CS__Graphics__RenderMesh, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iMeshFactoryWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iMeshFactoryWrapper_RemoveExtraRenderMesh__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iMeshFactoryWrapper_RemoveExtraRenderMesh__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iMeshFactoryWrapper_RemoveExtraRenderMesh'");
+  XSRETURN(0);
 }
 
 
@@ -400647,7 +400826,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshWrapper_AddExtraRenderMesh", _wrap_iMeshWrapper_AddExtraRenderMesh},
 {"cspacec::iMeshWrapper_GetExtraRenderMesh", _wrap_iMeshWrapper_GetExtraRenderMesh},
 {"cspacec::iMeshWrapper_GetExtraRenderMeshCount", _wrap_iMeshWrapper_GetExtraRenderMeshCount},
-{"cspacec::iMeshWrapper_GetExtraRenderMeshPriority", _wrap_iMeshWrapper_GetExtraRenderMeshPriority},
 {"cspacec::iMeshWrapper_GetExtraRenderMeshZBufMode", _wrap_iMeshWrapper_GetExtraRenderMeshZBufMode},
 {"cspacec::iMeshWrapper_RemoveExtraRenderMesh", _wrap_iMeshWrapper_RemoveExtraRenderMesh},
 {"cspacec::iMeshWrapper_AddInstance", _wrap_iMeshWrapper_AddInstance},
@@ -400682,6 +400860,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshFactoryWrapper_GetInstanceFactory", _wrap_iMeshFactoryWrapper_GetInstanceFactory},
 {"cspacec::iMeshFactoryWrapper_AddInstance", _wrap_iMeshFactoryWrapper_AddInstance},
 {"cspacec::iMeshFactoryWrapper_GetInstances", _wrap_iMeshFactoryWrapper_GetInstances},
+{"cspacec::iMeshFactoryWrapper_AddExtraRenderMesh", _wrap_iMeshFactoryWrapper_AddExtraRenderMesh},
+{"cspacec::iMeshFactoryWrapper_GetExtraRenderMesh", _wrap_iMeshFactoryWrapper_GetExtraRenderMesh},
+{"cspacec::iMeshFactoryWrapper_GetExtraRenderMeshCount", _wrap_iMeshFactoryWrapper_GetExtraRenderMeshCount},
+{"cspacec::iMeshFactoryWrapper_RemoveExtraRenderMesh", _wrap_iMeshFactoryWrapper_RemoveExtraRenderMesh},
 {"cspacec::iMeshFactoryWrapper_scfGetVersion", _wrap_iMeshFactoryWrapper_scfGetVersion},
 {"cspacec::delete_iMeshFactoryWrapper", _wrap_delete_iMeshFactoryWrapper},
 {"cspacec::iMeshList_GetCount", _wrap_iMeshList_GetCount},
