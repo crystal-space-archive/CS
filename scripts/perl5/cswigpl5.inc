@@ -358581,15 +358581,18 @@ XS(_wrap_iVisibilityCuller_RenderViscull) {
   {
     iVisibilityCuller *arg1 = (iVisibilityCuller *) 0 ;
     iRenderView *arg2 = (iRenderView *) 0 ;
+    iShaderVariableContext *arg3 = (iShaderVariableContext *) 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
     int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
     int argvi = 0;
     dXSARGS;
     
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iVisibilityCuller_RenderViscull(self,rview);");
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iVisibilityCuller_RenderViscull(self,rview,shadervars);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVisibilityCuller, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -358601,12 +358604,19 @@ XS(_wrap_iVisibilityCuller_RenderViscull) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iVisibilityCuller_RenderViscull" "', argument " "2"" of type '" "iRenderView *""'"); 
     }
     arg2 = reinterpret_cast< iRenderView * >(argp2);
-    (arg1)->RenderViscull(arg2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iShaderVariableContext, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iVisibilityCuller_RenderViscull" "', argument " "3"" of type '" "iShaderVariableContext *""'"); 
+    }
+    arg3 = reinterpret_cast< iShaderVariableContext * >(argp3);
+    (arg1)->RenderViscull(arg2,arg3);
+    
     
     
     
     XSRETURN(argvi);
   fail:
+    
     
     
     SWIG_croak_null();
