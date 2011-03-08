@@ -2499,19 +2499,20 @@ SWIG_Perl_SetModule(swig_module_info *module) {
 #define SWIGTYPE_p_scfInterfaceMetadataList swig_types[1040]
 #define SWIGTYPE_p_scfString swig_types[1041]
 #define SWIGTYPE_p_size_t swig_types[1042]
-#define SWIGTYPE_p_uint16_t swig_types[1043]
-#define SWIGTYPE_p_uint32_t swig_types[1044]
-#define SWIGTYPE_p_uint64_t swig_types[1045]
-#define SWIGTYPE_p_uint8_t swig_types[1046]
-#define SWIGTYPE_p_unsigned_char swig_types[1047]
-#define SWIGTYPE_p_unsigned_int swig_types[1048]
-#define SWIGTYPE_p_unsigned_long swig_types[1049]
-#define SWIGTYPE_p_unsigned_long_long swig_types[1050]
-#define SWIGTYPE_p_utf32_char swig_types[1051]
-#define SWIGTYPE_p_void swig_types[1052]
-#define SWIGTYPE_p_wchar_t swig_types[1053]
-static swig_type_info *swig_types[1055];
-static swig_module_info swig_module = {swig_types, 1054, 0, 0, 0, 0};
+#define SWIGTYPE_p_tm swig_types[1043]
+#define SWIGTYPE_p_uint16_t swig_types[1044]
+#define SWIGTYPE_p_uint32_t swig_types[1045]
+#define SWIGTYPE_p_uint64_t swig_types[1046]
+#define SWIGTYPE_p_uint8_t swig_types[1047]
+#define SWIGTYPE_p_unsigned_char swig_types[1048]
+#define SWIGTYPE_p_unsigned_int swig_types[1049]
+#define SWIGTYPE_p_unsigned_long swig_types[1050]
+#define SWIGTYPE_p_unsigned_long_long swig_types[1051]
+#define SWIGTYPE_p_utf32_char swig_types[1052]
+#define SWIGTYPE_p_void swig_types[1053]
+#define SWIGTYPE_p_wchar_t swig_types[1054]
+static swig_type_info *swig_types[1056];
+static swig_module_info swig_module = {swig_types, 1055, 0, 0, 0, 0};
 #define SWIG_TypeQuery(name) SWIG_TypeQueryModule(&swig_module, &swig_module, name)
 #define SWIG_MangledTypeQuery(name) SWIG_MangledTypeQueryModule(&swig_module, &swig_module, name)
 
@@ -30295,6 +30296,49 @@ XS(_wrap_delete_csFileTime) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_ASSIGN_FILETIME) {
+  {
+    csFileTime *arg1 = 0 ;
+    tm *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: ASSIGN_FILETIME(ft,time);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csFileTime,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "ASSIGN_FILETIME" "', argument " "1"" of type '" "csFileTime &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "ASSIGN_FILETIME" "', argument " "1"" of type '" "csFileTime &""'"); 
+    }
+    arg1 = reinterpret_cast< csFileTime * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_tm,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "ASSIGN_FILETIME" "', argument " "2"" of type '" "tm const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "ASSIGN_FILETIME" "', argument " "2"" of type '" "tm const &""'"); 
+    }
+    arg2 = reinterpret_cast< tm * >(argp2);
+    CS::Deprecated::ASSIGN_FILETIME(*arg1,(tm const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -392100,6 +392144,7 @@ static swig_type_info _swigt__p_scfInterfaceMetadata = {"_p_scfInterfaceMetadata
 static swig_type_info _swigt__p_scfInterfaceMetadataList = {"_p_scfInterfaceMetadataList", "scfInterfaceMetadataList *", 0, 0, (void*)"cspace::scfInterfaceMetadataList", 0};
 static swig_type_info _swigt__p_scfString = {"_p_scfString", "scfString *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_size_t = {"_p_size_t", "size_t *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_tm = {"_p_tm", "tm *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint16_t = {"_p_uint16_t", "uint16 *|uint16_t *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint32_t = {"_p_uint32_t", "uint32_t *|uint32 *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint64_t = {"_p_uint64_t", "uint64_t *|uint64 *", 0, 0, (void*)0, 0};
@@ -393156,6 +393201,7 @@ static swig_type_info *swig_type_initial[] = {
   &_swigt__p_scfInterfaceMetadataList,
   &_swigt__p_scfString,
   &_swigt__p_size_t,
+  &_swigt__p_tm,
   &_swigt__p_uint16_t,
   &_swigt__p_uint32_t,
   &_swigt__p_uint64_t,
@@ -394212,6 +394258,7 @@ static swig_cast_info _swigc__p_scfInterfaceMetadata[] = {  {&_swigt__p_scfInter
 static swig_cast_info _swigc__p_scfInterfaceMetadataList[] = {  {&_swigt__p_scfInterfaceMetadataList, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_scfString[] = {  {&_swigt__p_scfString, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_size_t[] = {  {&_swigt__p_size_t, 0, 0, 0},{0, 0, 0, 0}};
+static swig_cast_info _swigc__p_tm[] = {  {&_swigt__p_tm, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint16_t[] = {  {&_swigt__p_uint16_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint32_t[] = {  {&_swigt__p_uint32_t, 0, 0, 0},{0, 0, 0, 0}};
 static swig_cast_info _swigc__p_uint64_t[] = {  {&_swigt__p_uint64_t, 0, 0, 0},{0, 0, 0, 0}};
@@ -395268,6 +395315,7 @@ static swig_cast_info *swig_cast_initial[] = {
   _swigc__p_scfInterfaceMetadataList,
   _swigc__p_scfString,
   _swigc__p_size_t,
+  _swigc__p_tm,
   _swigc__p_uint16_t,
   _swigc__p_uint32_t,
   _swigc__p_uint64_t,
@@ -395743,6 +395791,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csFileTime_year_get", _wrap_csFileTime_year_get},
 {"cspacec::new_csFileTime", _wrap_new_csFileTime},
 {"cspacec::delete_csFileTime", _wrap_delete_csFileTime},
+{"cspacec::ASSIGN_FILETIME", _wrap_ASSIGN_FILETIME},
 {"cspacec::iFile_GetName", _wrap_iFile_GetName},
 {"cspacec::iFile_GetSize", _wrap_iFile_GetSize},
 {"cspacec::iFile_GetStatus", _wrap_iFile_GetStatus},
