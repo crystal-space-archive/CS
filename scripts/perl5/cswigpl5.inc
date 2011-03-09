@@ -30257,7 +30257,7 @@ XS(_wrap_csFileTime_year_get) {
 }
 
 
-XS(_wrap_new_csFileTime) {
+XS(_wrap_new_csFileTime__SWIG_0) {
   {
     int argvi = 0;
     csFileTime *result = 0 ;
@@ -30272,6 +30272,86 @@ XS(_wrap_new_csFileTime) {
   fail:
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_new_csFileTime__SWIG_1) {
+  {
+    tm *arg1 = 0 ;
+    void *argp1 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csFileTime *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: new_csFileTime(time);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_tm,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "new_csFileTime" "', argument " "1"" of type '" "tm const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "new_csFileTime" "', argument " "1"" of type '" "tm const &""'"); 
+    }
+    arg1 = reinterpret_cast< tm * >(argp1);
+    result = (csFileTime *)new csFileTime((tm const &)*arg1);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csFileTime, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_new_csFileTime) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 0) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_tm, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csFileTime__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_new_csFileTime__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'new_csFileTime'");
+  XSRETURN(0);
 }
 
 
@@ -30296,49 +30376,6 @@ XS(_wrap_delete_csFileTime) {
     
     XSRETURN(argvi);
   fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_ASSIGN_FILETIME) {
-  {
-    csFileTime *arg1 = 0 ;
-    tm *arg2 = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    void *argp2 ;
-    int res2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: ASSIGN_FILETIME(ft,time);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csFileTime,  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "ASSIGN_FILETIME" "', argument " "1"" of type '" "csFileTime &""'"); 
-    }
-    if (!argp1) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "ASSIGN_FILETIME" "', argument " "1"" of type '" "csFileTime &""'"); 
-    }
-    arg1 = reinterpret_cast< csFileTime * >(argp1);
-    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_tm,  0 );
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "ASSIGN_FILETIME" "', argument " "2"" of type '" "tm const &""'"); 
-    }
-    if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "ASSIGN_FILETIME" "', argument " "2"" of type '" "tm const &""'"); 
-    }
-    arg2 = reinterpret_cast< tm * >(argp2);
-    CS::Deprecated::ASSIGN_FILETIME(*arg1,(tm const &)*arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
     
     SWIG_croak_null();
   }
@@ -357564,7 +357601,44 @@ XS(_wrap_iVisibilityCuller_VisTest__SWIG_2) {
 }
 
 
-XS(_wrap_iVisibilityCuller_PrecacheCulling) {
+XS(_wrap_iVisibilityCuller_PrecacheCulling__SWIG_0) {
+  {
+    iVisibilityCuller *arg1 = (iVisibilityCuller *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iVisibilityCuller_PrecacheCulling(self,state);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVisibilityCuller, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iVisibilityCuller_PrecacheCulling" "', argument " "1"" of type '" "iVisibilityCuller *""'"); 
+    }
+    arg1 = reinterpret_cast< iVisibilityCuller * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iVisibilityCuller_PrecacheCulling" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->PrecacheCulling(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iVisibilityCuller_PrecacheCulling__SWIG_1) {
   {
     iVisibilityCuller *arg1 = (iVisibilityCuller *) 0 ;
     void *argp1 = 0 ;
@@ -357588,6 +357662,78 @@ XS(_wrap_iVisibilityCuller_PrecacheCulling) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iVisibilityCuller_PrecacheCulling) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iVisibilityCuller, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iVisibilityCuller, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iVisibilityCuller_PrecacheCulling__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iVisibilityCuller_PrecacheCulling__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iVisibilityCuller_PrecacheCulling'");
+  XSRETURN(0);
 }
 
 
@@ -395791,7 +395937,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csFileTime_year_get", _wrap_csFileTime_year_get},
 {"cspacec::new_csFileTime", _wrap_new_csFileTime},
 {"cspacec::delete_csFileTime", _wrap_delete_csFileTime},
-{"cspacec::ASSIGN_FILETIME", _wrap_ASSIGN_FILETIME},
 {"cspacec::iFile_GetName", _wrap_iFile_GetName},
 {"cspacec::iFile_GetSize", _wrap_iFile_GetSize},
 {"cspacec::iFile_GetStatus", _wrap_iFile_GetStatus},
