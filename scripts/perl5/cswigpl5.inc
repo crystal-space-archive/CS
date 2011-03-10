@@ -357601,44 +357601,7 @@ XS(_wrap_iVisibilityCuller_VisTest__SWIG_2) {
 }
 
 
-XS(_wrap_iVisibilityCuller_PrecacheCulling__SWIG_0) {
-  {
-    iVisibilityCuller *arg1 = (iVisibilityCuller *) 0 ;
-    bool arg2 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    bool val2 ;
-    int ecode2 = 0 ;
-    int argvi = 0;
-    dXSARGS;
-    
-    if ((items < 2) || (items > 2)) {
-      SWIG_croak("Usage: iVisibilityCuller_PrecacheCulling(self,state);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVisibilityCuller, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iVisibilityCuller_PrecacheCulling" "', argument " "1"" of type '" "iVisibilityCuller *""'"); 
-    }
-    arg1 = reinterpret_cast< iVisibilityCuller * >(argp1);
-    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
-    if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iVisibilityCuller_PrecacheCulling" "', argument " "2"" of type '" "bool""'");
-    } 
-    arg2 = static_cast< bool >(val2);
-    (arg1)->PrecacheCulling(arg2);
-    
-    
-    
-    XSRETURN(argvi);
-  fail:
-    
-    
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_iVisibilityCuller_PrecacheCulling__SWIG_1) {
+XS(_wrap_iVisibilityCuller_PrecacheCulling) {
   {
     iVisibilityCuller *arg1 = (iVisibilityCuller *) 0 ;
     void *argp1 = 0 ;
@@ -357662,78 +357625,6 @@ XS(_wrap_iVisibilityCuller_PrecacheCulling__SWIG_1) {
     
     SWIG_croak_null();
   }
-}
-
-
-XS(_wrap_iVisibilityCuller_PrecacheCulling) {
-  dXSARGS;
-  
-  {
-    unsigned long _index = 0;
-    SWIG_TypeRank _rank = 0; 
-    if (items == 1) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iVisibilityCuller, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_1;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 1;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_1:
-    
-    if (items == 2) {
-      SWIG_TypeRank _ranki = 0;
-      SWIG_TypeRank _rankm = 0;
-      SWIG_TypeRank _pi = 1;
-      int _v = 0;
-      {
-        void *vptr = 0;
-        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iVisibilityCuller, 0);
-        _v = SWIG_CheckState(res);
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      {
-        {
-          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
-          _v = SWIG_CheckState(res);
-        }
-      }
-      if (!_v) goto check_2;
-      _ranki += _v*_pi;
-      _rankm += _pi;
-      _pi *= SWIG_MAXCASTRANK;
-      if (!_index || (_ranki < _rank)) {
-        _rank = _ranki; _index = 2;
-        if (_rank == _rankm) goto dispatch;
-      }
-    }
-  check_2:
-    
-  dispatch:
-    switch(_index) {
-    case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iVisibilityCuller_PrecacheCulling__SWIG_1); return;
-    case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iVisibilityCuller_PrecacheCulling__SWIG_0); return;
-    }
-  }
-  
-  croak("No matching function for overloaded 'iVisibilityCuller_PrecacheCulling'");
-  XSRETURN(0);
 }
 
 
@@ -358808,6 +358699,60 @@ XS(_wrap_iVisibilityCuller_RenderViscull) {
   fail:
     
     
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iVisibilityCuller_BeginPrecacheCulling) {
+  {
+    iVisibilityCuller *arg1 = (iVisibilityCuller *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iVisibilityCuller_BeginPrecacheCulling(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVisibilityCuller, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iVisibilityCuller_BeginPrecacheCulling" "', argument " "1"" of type '" "iVisibilityCuller *""'"); 
+    }
+    arg1 = reinterpret_cast< iVisibilityCuller * >(argp1);
+    (arg1)->BeginPrecacheCulling();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iVisibilityCuller_EndPrecacheCulling) {
+  {
+    iVisibilityCuller *arg1 = (iVisibilityCuller *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iVisibilityCuller_EndPrecacheCulling(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVisibilityCuller, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iVisibilityCuller_EndPrecacheCulling" "', argument " "1"" of type '" "iVisibilityCuller *""'"); 
+    }
+    arg1 = reinterpret_cast< iVisibilityCuller * >(argp1);
+    (arg1)->EndPrecacheCulling();
+    
+    
+    XSRETURN(argvi);
+  fail:
     
     SWIG_croak_null();
   }
@@ -401140,6 +401085,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iVisibilityCuller_IntersectSegment", _wrap_iVisibilityCuller_IntersectSegment},
 {"cspacec::iVisibilityCuller_ParseCullerParameters", _wrap_iVisibilityCuller_ParseCullerParameters},
 {"cspacec::iVisibilityCuller_RenderViscull", _wrap_iVisibilityCuller_RenderViscull},
+{"cspacec::iVisibilityCuller_BeginPrecacheCulling", _wrap_iVisibilityCuller_BeginPrecacheCulling},
+{"cspacec::iVisibilityCuller_EndPrecacheCulling", _wrap_iVisibilityCuller_EndPrecacheCulling},
 {"cspacec::iVisibilityCuller_scfGetVersion", _wrap_iVisibilityCuller_scfGetVersion},
 {"cspacec::delete_iVisibilityCuller", _wrap_delete_iVisibilityCuller},
 {"cspacec::iVisibilityObject_GetMovable", _wrap_iVisibilityObject_GetMovable},
