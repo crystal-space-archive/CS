@@ -118590,6 +118590,54 @@ XS(_wrap_iSaver_SavePortal) {
 }
 
 
+XS(_wrap_iSaver_SaveCameraPosition) {
+  {
+    iSaver *arg1 = (iSaver *) 0 ;
+    iCameraPosition *arg2 = (iCameraPosition *) 0 ;
+    iDocumentNode *arg3 = (iDocumentNode *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iSaver_SaveCameraPosition(self,position,parent);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSaver, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSaver_SaveCameraPosition" "', argument " "1"" of type '" "iSaver *""'"); 
+    }
+    arg1 = reinterpret_cast< iSaver * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCameraPosition, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSaver_SaveCameraPosition" "', argument " "2"" of type '" "iCameraPosition *""'"); 
+    }
+    arg2 = reinterpret_cast< iCameraPosition * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iSaver_SaveCameraPosition" "', argument " "3"" of type '" "iDocumentNode *""'"); 
+    }
+    arg3 = reinterpret_cast< iDocumentNode * >(argp3);
+    result = (bool)(arg1)->SaveCameraPosition(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSaver) {
   {
     iSaver *arg1 = (iSaver *) 0 ;
@@ -348421,7 +348469,7 @@ XS(_wrap_iCameraPosition_Load) {
     dXSARGS;
     
     if ((items < 3) || (items > 3)) {
-      SWIG_croak("Usage: iCameraPosition_Load(self,iCamera *,iEngine *);");
+      SWIG_croak("Usage: iCameraPosition_Load(self,camera,engine);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iCameraPosition, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -348539,6 +348587,43 @@ XS(_wrap_iCameraPosition_GetFarPlane) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iCameraPosition_Save) {
+  {
+    iCameraPosition *arg1 = (iCameraPosition *) 0 ;
+    iCamera *arg2 = (iCamera *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iCameraPosition_Save(self,camera);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iCameraPosition, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iCameraPosition_Save" "', argument " "1"" of type '" "iCameraPosition *""'"); 
+    }
+    arg1 = reinterpret_cast< iCameraPosition * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCamera, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iCameraPosition_Save" "', argument " "2"" of type '" "iCamera *""'"); 
+    }
+    arg2 = reinterpret_cast< iCamera * >(argp2);
+    (arg1)->Save(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -398717,6 +398802,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSaver_SaveCollectionFile", _wrap_iSaver_SaveCollectionFile},
 {"cspacec::iSaver_SaveCollection", _wrap_iSaver_SaveCollection},
 {"cspacec::iSaver_SavePortal", _wrap_iSaver_SavePortal},
+{"cspacec::iSaver_SaveCameraPosition", _wrap_iSaver_SaveCameraPosition},
 {"cspacec::delete_iSaver", _wrap_delete_iSaver},
 {"cspacec::iSndSysData_GetFormat", _wrap_iSndSysData_GetFormat},
 {"cspacec::iSndSysData_GetFrameCount", _wrap_iSndSysData_GetFrameCount},
@@ -402804,6 +402890,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iCameraPosition_SetFarPlane", _wrap_iCameraPosition_SetFarPlane},
 {"cspacec::iCameraPosition_ClearFarPlane", _wrap_iCameraPosition_ClearFarPlane},
 {"cspacec::iCameraPosition_GetFarPlane", _wrap_iCameraPosition_GetFarPlane},
+{"cspacec::iCameraPosition_Save", _wrap_iCameraPosition_Save},
 {"cspacec::iCameraPosition_scfGetVersion", _wrap_iCameraPosition_scfGetVersion},
 {"cspacec::delete_iCameraPosition", _wrap_delete_iCameraPosition},
 {"cspacec::iCameraPositionList_NewCameraPosition", _wrap_iCameraPositionList_NewCameraPosition},
