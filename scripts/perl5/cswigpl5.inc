@@ -403897,7 +403897,7 @@ XS(SWIG_init) {
     sv_setsv(sv, SWIG_FromCharPtr("crystalspace"));
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_PACKAGE_VERSION", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_FromCharPtr("1.9"));
+    sv_setsv(sv, SWIG_FromCharPtr("2.1"));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_csWrapPtr, (void*) "cspace::csWrapPtr");
   SWIG_TypeClientData(SWIGTYPE_p_CS__Memory__CustomAllocated, (void*) "cspace::CustomAllocated");
