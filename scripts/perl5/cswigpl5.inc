@@ -62505,6 +62505,54 @@ XS(_wrap_iStringArray_IsEmpty) {
 }
 
 
+XS(_wrap_iStringArray_Put) {
+  {
+    iStringArray *arg1 = (iStringArray *) 0 ;
+    size_t arg2 ;
+    char *arg3 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int res3 ;
+    char *buf3 = 0 ;
+    int alloc3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iStringArray_Put(self,n,value);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iStringArray, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iStringArray_Put" "', argument " "1"" of type '" "iStringArray *""'"); 
+    }
+    arg1 = reinterpret_cast< iStringArray * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iStringArray_Put" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    res3 = SWIG_AsCharPtrAndSize(ST(2), &buf3, NULL, &alloc3);
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iStringArray_Put" "', argument " "3"" of type '" "char const *""'");
+    }
+    arg3 = reinterpret_cast< char * >(buf3);
+    (arg1)->Put(arg2,(char const *)arg3);
+    
+    
+    
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+    XSRETURN(argvi);
+  fail:
+    
+    
+    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iStringArray_scfGetVersion) {
   {
     int argvi = 0;
@@ -398445,6 +398493,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iStringArray_Insert", _wrap_iStringArray_Insert},
 {"cspacec::iStringArray_Empty", _wrap_iStringArray_Empty},
 {"cspacec::iStringArray_IsEmpty", _wrap_iStringArray_IsEmpty},
+{"cspacec::iStringArray_Put", _wrap_iStringArray_Put},
 {"cspacec::iStringArray_scfGetVersion", _wrap_iStringArray_scfGetVersion},
 {"cspacec::delete_iStringArray", _wrap_delete_iStringArray},
 {"cspacec::iDocumentAttributeIterator_HasNext", _wrap_iDocumentAttributeIterator_HasNext},
