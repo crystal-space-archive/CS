@@ -219043,7 +219043,7 @@ XS(_wrap_csVector3_Get) {
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csVector3, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector3_Get" "', argument " "1"" of type '" "csVector3 *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csVector3_Get" "', argument " "1"" of type '" "csVector3 const *""'"); 
     }
     arg1 = reinterpret_cast< csVector3 * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_float, 0 |  0 );
@@ -219051,7 +219051,7 @@ XS(_wrap_csVector3_Get) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csVector3_Get" "', argument " "2"" of type '" "float *""'"); 
     }
     arg2 = reinterpret_cast< float * >(argp2);
-    (arg1)->Get(arg2);
+    ((csVector3 const *)arg1)->Get(arg2);
     
     
     
