@@ -345003,6 +345003,71 @@ XS(_wrap_iEngine_SyncEngineListsNow) {
 }
 
 
+XS(_wrap_iEngine_GetDefaultNearClipDistance) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iEngine_GetDefaultNearClipDistance(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_GetDefaultNearClipDistance" "', argument " "1"" of type '" "iEngine const *""'"); 
+    }
+    arg1 = reinterpret_cast< iEngine * >(argp1);
+    result = (float)((iEngine const *)arg1)->GetDefaultNearClipDistance();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEngine_SetDefaultNearClipDistance) {
+  {
+    iEngine *arg1 = (iEngine *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iEngine_SetDefaultNearClipDistance(self,dist);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iEngine, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iEngine_SetDefaultNearClipDistance" "', argument " "1"" of type '" "iEngine *""'"); 
+    }
+    arg1 = reinterpret_cast< iEngine * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iEngine_SetDefaultNearClipDistance" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetDefaultNearClipDistance(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iEngine_scfGetVersion) {
   {
     int argvi = 0;
@@ -347960,6 +348025,71 @@ XS(_wrap_iPerspectiveCamera_SetPerspectiveCenter) {
     XSRETURN(argvi);
   fail:
     
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iPerspectiveCamera_GetNearClipDistance) {
+  {
+    iPerspectiveCamera *arg1 = (iPerspectiveCamera *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iPerspectiveCamera_GetNearClipDistance(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iPerspectiveCamera, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iPerspectiveCamera_GetNearClipDistance" "', argument " "1"" of type '" "iPerspectiveCamera const *""'"); 
+    }
+    arg1 = reinterpret_cast< iPerspectiveCamera * >(argp1);
+    result = (float)((iPerspectiveCamera const *)arg1)->GetNearClipDistance();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iPerspectiveCamera_SetNearClipDistance) {
+  {
+    iPerspectiveCamera *arg1 = (iPerspectiveCamera *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iPerspectiveCamera_SetNearClipDistance(self,dist);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iPerspectiveCamera, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iPerspectiveCamera_SetNearClipDistance" "', argument " "1"" of type '" "iPerspectiveCamera *""'"); 
+    }
+    arg1 = reinterpret_cast< iPerspectiveCamera * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iPerspectiveCamera_SetNearClipDistance" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetNearClipDistance(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
     
     
     SWIG_croak_null();
@@ -402859,6 +402989,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEngine_SyncEngineLists", _wrap_iEngine_SyncEngineLists},
 {"cspacec::iEngine_SyncEngineListsWait", _wrap_iEngine_SyncEngineListsWait},
 {"cspacec::iEngine_SyncEngineListsNow", _wrap_iEngine_SyncEngineListsNow},
+{"cspacec::iEngine_GetDefaultNearClipDistance", _wrap_iEngine_GetDefaultNearClipDistance},
+{"cspacec::iEngine_SetDefaultNearClipDistance", _wrap_iEngine_SetDefaultNearClipDistance},
 {"cspacec::iEngine_scfGetVersion", _wrap_iEngine_scfGetVersion},
 {"cspacec::delete_iEngine", _wrap_delete_iEngine},
 {"cspacec::iLODControl_SetLOD", _wrap_iLODControl_SetLOD},
@@ -402920,6 +403052,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iPerspectiveCamera_GetShiftX", _wrap_iPerspectiveCamera_GetShiftX},
 {"cspacec::iPerspectiveCamera_GetShiftY", _wrap_iPerspectiveCamera_GetShiftY},
 {"cspacec::iPerspectiveCamera_SetPerspectiveCenter", _wrap_iPerspectiveCamera_SetPerspectiveCenter},
+{"cspacec::iPerspectiveCamera_GetNearClipDistance", _wrap_iPerspectiveCamera_GetNearClipDistance},
+{"cspacec::iPerspectiveCamera_SetNearClipDistance", _wrap_iPerspectiveCamera_SetNearClipDistance},
 {"cspacec::delete_iPerspectiveCamera", _wrap_delete_iPerspectiveCamera},
 {"cspacec::iCustomMatrixCamera_GetCamera", _wrap_iCustomMatrixCamera_GetCamera},
 {"cspacec::iCustomMatrixCamera_SetProjectionMatrix", _wrap_iCustomMatrixCamera_SetProjectionMatrix},
