@@ -251443,6 +251443,53 @@ XS(_wrap_delete_csSpline) {
 }
 
 
+XS(_wrap_csSpline_Setup) {
+  {
+    csSpline *arg1 = (csSpline *) 0 ;
+    int arg2 ;
+    int arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csSpline_Setup(self,d,p);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csSpline, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csSpline_Setup" "', argument " "1"" of type '" "csSpline *""'"); 
+    }
+    arg1 = reinterpret_cast< csSpline * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csSpline_Setup" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csSpline_Setup" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    (arg1)->Setup(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csSpline_GetDimensionCount) {
   {
     csSpline *arg1 = (csSpline *) 0 ;
@@ -252160,6 +252207,53 @@ XS(_wrap_delete_csCubicSpline) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csCubicSpline_Setup) {
+  {
+    csCubicSpline *arg1 = (csCubicSpline *) 0 ;
+    int arg2 ;
+    int arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csCubicSpline_Setup(self,d,p);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csCubicSpline, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csCubicSpline_Setup" "', argument " "1"" of type '" "csCubicSpline *""'"); 
+    }
+    arg1 = reinterpret_cast< csCubicSpline * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csCubicSpline_Setup" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csCubicSpline_Setup" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    (arg1)->Setup(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
     
     SWIG_croak_null();
   }
@@ -264993,6 +265087,43 @@ XS(_wrap_new_csPath) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csPath_Setup) {
+  {
+    csPath *arg1 = (csPath *) 0 ;
+    int arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csPath_Setup(self,p);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csPath, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPath_Setup" "', argument " "1"" of type '" "csPath *""'"); 
+    }
+    arg1 = reinterpret_cast< csPath * >(argp1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPath_Setup" "', argument " "2"" of type '" "int""'");
+    } 
+    arg2 = static_cast< int >(val2);
+    (arg1)->Setup(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -401546,6 +401677,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csQuaternion___mul__", _wrap_csQuaternion___mul__},
 {"cspacec::delete_csQuaternion", _wrap_delete_csQuaternion},
 {"cspacec::delete_csSpline", _wrap_delete_csSpline},
+{"cspacec::csSpline_Setup", _wrap_csSpline_Setup},
 {"cspacec::csSpline_GetDimensionCount", _wrap_csSpline_GetDimensionCount},
 {"cspacec::csSpline_GetPointCount", _wrap_csSpline_GetPointCount},
 {"cspacec::csSpline_InsertPoint", _wrap_csSpline_InsertPoint},
@@ -401565,6 +401697,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csSpline_GetInterpolatedDimension", _wrap_csSpline_GetInterpolatedDimension},
 {"cspacec::new_csCubicSpline", _wrap_new_csCubicSpline},
 {"cspacec::delete_csCubicSpline", _wrap_delete_csCubicSpline},
+{"cspacec::csCubicSpline_Setup", _wrap_csCubicSpline_Setup},
 {"cspacec::csCubicSpline_Calculate", _wrap_csCubicSpline_Calculate},
 {"cspacec::csCubicSpline_GetInterpolatedDimension", _wrap_csCubicSpline_GetInterpolatedDimension},
 {"cspacec::new_csBSpline", _wrap_new_csBSpline},
@@ -401707,6 +401840,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csSegment3_End", _wrap_csSegment3_End},
 {"cspacec::delete_csSegment3", _wrap_delete_csSegment3},
 {"cspacec::new_csPath", _wrap_new_csPath},
+{"cspacec::csPath_Setup", _wrap_csPath_Setup},
 {"cspacec::delete_csPath", _wrap_delete_csPath},
 {"cspacec::csPath_Length", _wrap_csPath_Length},
 {"cspacec::csPath_QueryObject", _wrap_csPath_QueryObject},
