@@ -287540,6 +287540,105 @@ XS(_wrap_iAnimatedMeshFactory_ComputeTangents) {
 }
 
 
+XS(_wrap_iAnimatedMeshFactory_SetBoneBoundingBox) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    CS::Animation::BoneID arg2 ;
+    csBox3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_SetBoneBoundingBox(self,bone,box);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_SetBoneBoundingBox" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Animation__BoneID,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactory_SetBoneBoundingBox" "', argument " "2"" of type '" "CS::Animation::BoneID""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAnimatedMeshFactory_SetBoneBoundingBox" "', argument " "2"" of type '" "CS::Animation::BoneID""'");
+      } else {
+        arg2 = *(reinterpret_cast< CS::Animation::BoneID * >(argp2));
+      }
+    }
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csBox3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAnimatedMeshFactory_SetBoneBoundingBox" "', argument " "3"" of type '" "csBox3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAnimatedMeshFactory_SetBoneBoundingBox" "', argument " "3"" of type '" "csBox3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csBox3 * >(argp3);
+    (arg1)->SetBoneBoundingBox(arg2,(csBox3 const &)*arg3);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactory_GetBoneBoundingBox) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    CS::Animation::BoneID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    csBox3 *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_GetBoneBoundingBox(self,bone);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_GetBoneBoundingBox" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Animation__BoneID,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMeshFactory_GetBoneBoundingBox" "', argument " "2"" of type '" "CS::Animation::BoneID""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAnimatedMeshFactory_GetBoneBoundingBox" "', argument " "2"" of type '" "CS::Animation::BoneID""'");
+      } else {
+        arg2 = *(reinterpret_cast< CS::Animation::BoneID * >(argp2));
+      }
+    }
+    {
+      csBox3 const &_result_ref = ((CS::Mesh::iAnimatedMeshFactory const *)arg1)->GetBoneBoundingBox(arg2);
+      result = (csBox3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csBox3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshSubMeshFactory_GetIndices) {
   {
     CS::Mesh::iAnimatedMeshSubMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshSubMeshFactory *) 0 ;
@@ -288268,6 +288367,132 @@ XS(_wrap_iAnimatedMesh_GetRenderBufferAccessor) {
     arg1 = reinterpret_cast< CS::Mesh::iAnimatedMesh * >(argp1);
     result = (iRenderBufferAccessor *)((CS::Mesh::iAnimatedMesh const *)arg1)->GetRenderBufferAccessor();
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iRenderBufferAccessor, 0 | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMesh_SetBoneBoundingBox) {
+  {
+    CS::Mesh::iAnimatedMesh *arg1 = (CS::Mesh::iAnimatedMesh *) 0 ;
+    CS::Animation::BoneID arg2 ;
+    csBox3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iAnimatedMesh_SetBoneBoundingBox(self,bone,box);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMesh_SetBoneBoundingBox" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMesh * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Animation__BoneID,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMesh_SetBoneBoundingBox" "', argument " "2"" of type '" "CS::Animation::BoneID""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAnimatedMesh_SetBoneBoundingBox" "', argument " "2"" of type '" "CS::Animation::BoneID""'");
+      } else {
+        arg2 = *(reinterpret_cast< CS::Animation::BoneID * >(argp2));
+      }
+    }
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csBox3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iAnimatedMesh_SetBoneBoundingBox" "', argument " "3"" of type '" "csBox3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAnimatedMesh_SetBoneBoundingBox" "', argument " "3"" of type '" "csBox3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csBox3 * >(argp3);
+    (arg1)->SetBoneBoundingBox(arg2,(csBox3 const &)*arg3);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMesh_GetBoneBoundingBox) {
+  {
+    CS::Mesh::iAnimatedMesh *arg1 = (CS::Mesh::iAnimatedMesh *) 0 ;
+    CS::Animation::BoneID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    csBox3 *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMesh_GetBoneBoundingBox(self,bone);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMesh_GetBoneBoundingBox" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMesh const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMesh * >(argp1);
+    {
+      res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_CS__Animation__BoneID,  0 );
+      if (!SWIG_IsOK(res2)) {
+        SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iAnimatedMesh_GetBoneBoundingBox" "', argument " "2"" of type '" "CS::Animation::BoneID""'"); 
+      }  
+      if (!argp2) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iAnimatedMesh_GetBoneBoundingBox" "', argument " "2"" of type '" "CS::Animation::BoneID""'");
+      } else {
+        arg2 = *(reinterpret_cast< CS::Animation::BoneID * >(argp2));
+      }
+    }
+    {
+      csBox3 const &_result_ref = ((CS::Mesh::iAnimatedMesh const *)arg1)->GetBoneBoundingBox(arg2);
+      result = (csBox3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csBox3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMesh_UnsetObjectBoundingBox) {
+  {
+    CS::Mesh::iAnimatedMesh *arg1 = (CS::Mesh::iAnimatedMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMesh_UnsetObjectBoundingBox(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMesh_UnsetObjectBoundingBox" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMesh * >(argp1);
+    (arg1)->UnsetObjectBoundingBox();
+    
     
     XSRETURN(argvi);
   fail:
@@ -403739,6 +403964,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactory_GetSocket", _wrap_iAnimatedMeshFactory_GetSocket},
 {"cspacec::iAnimatedMeshFactory_FindSocket", _wrap_iAnimatedMeshFactory_FindSocket},
 {"cspacec::iAnimatedMeshFactory_ComputeTangents", _wrap_iAnimatedMeshFactory_ComputeTangents},
+{"cspacec::iAnimatedMeshFactory_SetBoneBoundingBox", _wrap_iAnimatedMeshFactory_SetBoneBoundingBox},
+{"cspacec::iAnimatedMeshFactory_GetBoneBoundingBox", _wrap_iAnimatedMeshFactory_GetBoneBoundingBox},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetIndices", _wrap_iAnimatedMeshSubMeshFactory_GetIndices},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetIndexSetCount", _wrap_iAnimatedMeshSubMeshFactory_GetIndexSetCount},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetBoneIndices", _wrap_iAnimatedMeshSubMeshFactory_GetBoneIndices},
@@ -403761,6 +403988,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMesh_GetSocket", _wrap_iAnimatedMesh_GetSocket},
 {"cspacec::iAnimatedMesh_GetAnimatedMeshFactory", _wrap_iAnimatedMesh_GetAnimatedMeshFactory},
 {"cspacec::iAnimatedMesh_GetRenderBufferAccessor", _wrap_iAnimatedMesh_GetRenderBufferAccessor},
+{"cspacec::iAnimatedMesh_SetBoneBoundingBox", _wrap_iAnimatedMesh_SetBoneBoundingBox},
+{"cspacec::iAnimatedMesh_GetBoneBoundingBox", _wrap_iAnimatedMesh_GetBoneBoundingBox},
+{"cspacec::iAnimatedMesh_UnsetObjectBoundingBox", _wrap_iAnimatedMesh_UnsetObjectBoundingBox},
 {"cspacec::iAnimatedMeshSubMesh_GetFactorySubMesh", _wrap_iAnimatedMeshSubMesh_GetFactorySubMesh},
 {"cspacec::iAnimatedMeshSubMesh_SetRendering", _wrap_iAnimatedMeshSubMesh_SetRendering},
 {"cspacec::iAnimatedMeshSubMesh_IsRendering", _wrap_iAnimatedMeshSubMesh_IsRendering},
