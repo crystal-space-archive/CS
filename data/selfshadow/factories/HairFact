@@ -1,6 +1,7 @@
 <library>
   <meshfact name='HairFact'>
     <plugin>crystalspace.mesh.loader.factory.genmesh</plugin>
+    <priority>alpha</priority>
     <zuse/>
     <params>
       <v x="-0.162394" y="0.190267" z="0.826339" nx="0.595890" ny="0.353175" nz="0.721237"/>
