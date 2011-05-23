@@ -2,7 +2,7 @@
   <meshfact name='CloudFact'>
     <plugin>crystalspace.mesh.loader.factory.genmesh</plugin>
     <priority>alpha</priority>
-    <zuse/>
+    <ztest/>
     <params>
       <material>white_trans</material>		
       <v x="-0.698482" y="-1.155068" z="0.353997" nx="0.049068" ny="-0.998784" nz="0.004833"/>
