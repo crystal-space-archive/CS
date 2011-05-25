@@ -1,5 +1,5 @@
 /*
-    Copyright (C) 1998 by Jorrit Tyberghein
+    Copyright (C) 2011 by Alin Baciu
 
     This library is free software; you can redistribute it and/or
     modify it under the terms of the GNU Library General Public
@@ -20,31 +20,34 @@
 #define __CS_VPL_LOADER_H__
 
 /**\file
- * Sound system: loader 
+ * Video Player: loader 
  */
 
 #include "csutil/scf.h"
 #include "csutil/ref.h"
 
-/**\addtogroup sndsys
+enum VideoType
+{
+	AutoDetect	=1,
+	Theora		=2
+};
+/**\addtogroup vpl
  * @{ */
-
-struct iDataBuffer;
-struct iVPLData;
+struct iVPLCodec;
 
 /**
- * The sound loader is used to load sound files given a raw input data stream.
+ * The video loader is used to initialize the decoder
  */
 struct iVPLLoader : public virtual iBase
 {
-  SCF_INTERFACE(iVPLLoader,0,3,0);
+  SCF_INTERFACE(iVPLLoader,0,1,0);
 
-  /// Create a sound object from raw input data.
+  /// Create a codec object from raw input data.
   //
   //  Optional pDescription may point to a brief description that will follow this data
   //   through any streams or sources created from it, and may be useful for display or
   //   diagnostic purposes.
-  virtual csPtr<iVPLData> LoadSound (const char * pFileName, const char *pDescription=0) = 0;
+  virtual csPtr<iVPLCodec> LoadVideo (const char * pFileName, const char *pDescription=0, VideoType type=AutoDetect) = 0;
 };
 
 /** @} */
