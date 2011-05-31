@@ -26110,14 +26110,14 @@ XS(_wrap_csGetTicks) {
 XS(_wrap_csGetMicroTicks) {
   {
     int argvi = 0;
-    int64 result;
+    csMicroTicks result;
     dXSARGS;
     
     if ((items < 0) || (items > 0)) {
       SWIG_croak("Usage: csGetMicroTicks();");
     }
     result = csGetMicroTicks();
-    ST(argvi) = SWIG_NewPointerObj((new int64(static_cast< const int64& >(result))), SWIGTYPE_p_int64_t, SWIG_POINTER_OWN | 0); argvi++ ;
+    ST(argvi) = SWIG_NewPointerObj((new csMicroTicks(static_cast< const csMicroTicks& >(result))), SWIGTYPE_p_int64_t, SWIG_POINTER_OWN | 0); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -36034,6 +36034,90 @@ XS(_wrap_iVirtualClock_GetCurrentTicks) {
     arg1 = reinterpret_cast< iVirtualClock * >(argp1);
     result = (csTicks)((iVirtualClock const *)arg1)->GetCurrentTicks();
     ST(argvi) = SWIG_From_unsigned_SS_int  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned int >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iVirtualClock_GetElapsedMicroTicks) {
+  {
+    iVirtualClock *arg1 = (iVirtualClock *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csMicroTicks result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iVirtualClock_GetElapsedMicroTicks(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVirtualClock, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iVirtualClock_GetElapsedMicroTicks" "', argument " "1"" of type '" "iVirtualClock const *""'"); 
+    }
+    arg1 = reinterpret_cast< iVirtualClock * >(argp1);
+    result = ((iVirtualClock const *)arg1)->GetElapsedMicroTicks();
+    ST(argvi) = SWIG_NewPointerObj((new csMicroTicks(static_cast< const csMicroTicks& >(result))), SWIGTYPE_p_int64_t, SWIG_POINTER_OWN | 0); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iVirtualClock_GetElapsedSeconds) {
+  {
+    iVirtualClock *arg1 = (iVirtualClock *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iVirtualClock_GetElapsedSeconds(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVirtualClock, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iVirtualClock_GetElapsedSeconds" "', argument " "1"" of type '" "iVirtualClock *""'"); 
+    }
+    arg1 = reinterpret_cast< iVirtualClock * >(argp1);
+    result = (float)(arg1)->GetElapsedSeconds();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iVirtualClock_GetCurrentMicroTicks) {
+  {
+    iVirtualClock *arg1 = (iVirtualClock *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csMicroTicks result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iVirtualClock_GetCurrentMicroTicks(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVirtualClock, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iVirtualClock_GetCurrentMicroTicks" "', argument " "1"" of type '" "iVirtualClock const *""'"); 
+    }
+    arg1 = reinterpret_cast< iVirtualClock * >(argp1);
+    result = ((iVirtualClock const *)arg1)->GetCurrentMicroTicks();
+    ST(argvi) = SWIG_NewPointerObj((new csMicroTicks(static_cast< const csMicroTicks& >(result))), SWIGTYPE_p_int64_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -396474,7 +396558,7 @@ static swig_type_info _swigt__p_iVisibilityObject = {"_p_iVisibilityObject", "iV
 static swig_type_info _swigt__p_iVisibilityObjectIterator = {"_p_iVisibilityObjectIterator", "iVisibilityObjectIterator *", 0, 0, (void*)"cspace::iVisibilityObjectIterator", 0};
 static swig_type_info _swigt__p_int = {"_p_int", "int *|int32 *|scfInterfaceVersion *|int32_t *|csSoundSample *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_int16_t = {"_p_int16_t", "int16 *|int16_t *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_int64_t = {"_p_int64_t", "int64_t *|int64 *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_int64_t = {"_p_int64_t", "int64_t *|int64 *|csMicroTicks *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_int8_t = {"_p_int8_t", "int8 *|int8_t *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_intptr_t = {"_p_intptr_t", "intptr_t *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_long_long = {"_p_long_long", "longlong *|long long *", 0, 0, (void*)0, 0};
@@ -400275,6 +400359,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iVirtualClock_Resume", _wrap_iVirtualClock_Resume},
 {"cspacec::iVirtualClock_GetElapsedTicks", _wrap_iVirtualClock_GetElapsedTicks},
 {"cspacec::iVirtualClock_GetCurrentTicks", _wrap_iVirtualClock_GetCurrentTicks},
+{"cspacec::iVirtualClock_GetElapsedMicroTicks", _wrap_iVirtualClock_GetElapsedMicroTicks},
+{"cspacec::iVirtualClock_GetElapsedSeconds", _wrap_iVirtualClock_GetElapsedSeconds},
+{"cspacec::iVirtualClock_GetCurrentMicroTicks", _wrap_iVirtualClock_GetCurrentMicroTicks},
 {"cspacec::iVirtualClock_scfGetVersion", _wrap_iVirtualClock_scfGetVersion},
 {"cspacec::delete_iVirtualClock", _wrap_delete_iVirtualClock},
 {"cspacec::iEventAttributeIterator_HasNext", _wrap_iEventAttributeIterator_HasNext},
