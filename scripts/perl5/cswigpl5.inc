@@ -133142,6 +133142,88 @@ XS(_wrap_iView_SetHeight) {
 }
 
 
+XS(_wrap_iView_NormalizedToScreen) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    csVector2 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    csVector2 result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iView_NormalizedToScreen(self,pos);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_NormalizedToScreen" "', argument " "1"" of type '" "iView *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector2,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iView_NormalizedToScreen" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_NormalizedToScreen" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector2 * >(argp2);
+    result = (arg1)->NormalizedToScreen((csVector2 const &)*arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iView_ScreenToNormalized) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    csVector2 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    csVector2 result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iView_ScreenToNormalized(self,pos);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_ScreenToNormalized" "', argument " "1"" of type '" "iView *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector2,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iView_ScreenToNormalized" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_ScreenToNormalized" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector2 * >(argp2);
+    result = (arg1)->ScreenToNormalized((csVector2 const &)*arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iView_scfGetVersion) {
   {
     int argvi = 0;
@@ -372977,6 +373059,88 @@ XS(_wrap_csView_SetHeight) {
 }
 
 
+XS(_wrap_csView_NormalizedToScreen) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    csVector2 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    csVector2 result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csView_NormalizedToScreen(self,pos);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_NormalizedToScreen" "', argument " "1"" of type '" "csView *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector2,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csView_NormalizedToScreen" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_NormalizedToScreen" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector2 * >(argp2);
+    result = (arg1)->NormalizedToScreen((csVector2 const &)*arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csView_ScreenToNormalized) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    csVector2 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    csVector2 result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csView_ScreenToNormalized(self,pos);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_ScreenToNormalized" "', argument " "1"" of type '" "csView *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector2,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csView_ScreenToNormalized" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_ScreenToNormalized" "', argument " "2"" of type '" "csVector2 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector2 * >(argp2);
+    result = (arg1)->ScreenToNormalized((csVector2 const &)*arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csfxInterference) {
   {
     iGraphics2D *arg1 = (iGraphics2D *) 0 ;
@@ -401447,6 +401611,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iView_GetHeight", _wrap_iView_GetHeight},
 {"cspacec::iView_SetWidth", _wrap_iView_SetWidth},
 {"cspacec::iView_SetHeight", _wrap_iView_SetHeight},
+{"cspacec::iView_NormalizedToScreen", _wrap_iView_NormalizedToScreen},
+{"cspacec::iView_ScreenToNormalized", _wrap_iView_ScreenToNormalized},
 {"cspacec::iView_scfGetVersion", _wrap_iView_scfGetVersion},
 {"cspacec::delete_iView", _wrap_delete_iView},
 {"cspacec::iBugPlugRenderObject_Render", _wrap_iBugPlugRenderObject_Render},
@@ -405706,6 +405872,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csView_GetHeight", _wrap_csView_GetHeight},
 {"cspacec::csView_SetWidth", _wrap_csView_SetWidth},
 {"cspacec::csView_SetHeight", _wrap_csView_SetHeight},
+{"cspacec::csView_NormalizedToScreen", _wrap_csView_NormalizedToScreen},
+{"cspacec::csView_ScreenToNormalized", _wrap_csView_ScreenToNormalized},
 {"cspacec::csfxInterference", _wrap_csfxInterference},
 {"cspacec::csfxFadeOut", _wrap_csfxFadeOut},
 {"cspacec::csfxFadeTo", _wrap_csfxFadeTo},
