@@ -225080,6 +225080,46 @@ XS(_wrap_csMatrix3_Row1) {
 }
 
 
+XS(_wrap_csMatrix3_SetRow1) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csMatrix3_SetRow1(self,r);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_SetRow1" "', argument " "1"" of type '" "csMatrix3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csMatrix3_SetRow1" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMatrix3_SetRow1" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetRow1((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csMatrix3_Row2) {
   {
     csMatrix3 *arg1 = (csMatrix3 *) 0 ;
@@ -225108,6 +225148,46 @@ XS(_wrap_csMatrix3_Row2) {
 }
 
 
+XS(_wrap_csMatrix3_SetRow2) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csMatrix3_SetRow2(self,r);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_SetRow2" "', argument " "1"" of type '" "csMatrix3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csMatrix3_SetRow2" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMatrix3_SetRow2" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetRow2((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csMatrix3_Row3) {
   {
     csMatrix3 *arg1 = (csMatrix3 *) 0 ;
@@ -225130,6 +225210,46 @@ XS(_wrap_csMatrix3_Row3) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csMatrix3_SetRow3) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csMatrix3_SetRow3(self,r);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_SetRow3" "', argument " "1"" of type '" "csMatrix3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csMatrix3_SetRow3" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMatrix3_SetRow3" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetRow3((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -225174,6 +225294,56 @@ XS(_wrap_csMatrix3_Row) {
 }
 
 
+XS(_wrap_csMatrix3_SetRow) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    size_t arg2 ;
+    csVector3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csMatrix3_SetRow(self,n,r);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_SetRow" "', argument " "1"" of type '" "csMatrix3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csMatrix3_SetRow" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csMatrix3_SetRow" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMatrix3_SetRow" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    (arg1)->SetRow(arg2,(csVector3 const &)*arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csMatrix3_Col1) {
   {
     csMatrix3 *arg1 = (csMatrix3 *) 0 ;
@@ -225196,6 +225366,46 @@ XS(_wrap_csMatrix3_Col1) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csMatrix3_SetCol1) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csMatrix3_SetCol1(self,c);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_SetCol1" "', argument " "1"" of type '" "csMatrix3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csMatrix3_SetCol1" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMatrix3_SetCol1" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetCol1((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -225230,6 +225440,46 @@ XS(_wrap_csMatrix3_Col2) {
 }
 
 
+XS(_wrap_csMatrix3_SetCol2) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csMatrix3_SetCol2(self,c);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_SetCol2" "', argument " "1"" of type '" "csMatrix3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csMatrix3_SetCol2" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMatrix3_SetCol2" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetCol2((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csMatrix3_Col3) {
   {
     csMatrix3 *arg1 = (csMatrix3 *) 0 ;
@@ -225252,6 +225502,46 @@ XS(_wrap_csMatrix3_Col3) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csMatrix3_SetCol3) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csMatrix3_SetCol3(self,c);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_SetCol3" "', argument " "1"" of type '" "csMatrix3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csMatrix3_SetCol3" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMatrix3_SetCol3" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetCol3((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -225289,6 +225579,56 @@ XS(_wrap_csMatrix3_Col) {
     
     XSRETURN(argvi);
   fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csMatrix3_SetCol) {
+  {
+    csMatrix3 *arg1 = (csMatrix3 *) 0 ;
+    size_t arg2 ;
+    csVector3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csMatrix3_SetCol(self,n,c);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csMatrix3, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csMatrix3_SetCol" "', argument " "1"" of type '" "csMatrix3 *""'"); 
+    }
+    arg1 = reinterpret_cast< csMatrix3 * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csMatrix3_SetCol" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csMatrix3_SetCol" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csMatrix3_SetCol" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    (arg1)->SetCol(arg2,(csVector3 const &)*arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     
     SWIG_croak_null();
@@ -229915,6 +230255,7 @@ XS(_wrap_csReversibleTransform_LookAt) {
     void *argp3 ;
     int res3 = 0 ;
     int argvi = 0;
+    bool result;
     dXSARGS;
     
     if ((items < 3) || (items > 3)) {
@@ -229941,8 +230282,332 @@ XS(_wrap_csReversibleTransform_LookAt) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAt" "', argument " "3"" of type '" "csVector3 const &""'"); 
     }
     arg3 = reinterpret_cast< csVector3 * >(argp3);
-    (arg1)->LookAt((csVector3 const &)*arg2,(csVector3 const &)*arg3);
+    result = (bool)(arg1)->LookAt((csVector3 const &)*arg2,(csVector3 const &)*arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csReversibleTransform_LookAtZUpY) {
+  {
+    csReversibleTransform *arg1 = (csReversibleTransform *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csReversibleTransform_LookAtZUpY(self,v,up);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csReversibleTransform, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csReversibleTransform_LookAtZUpY" "', argument " "1"" of type '" "csReversibleTransform *""'"); 
+    }
+    arg1 = reinterpret_cast< csReversibleTransform * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csReversibleTransform_LookAtZUpY" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtZUpY" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csReversibleTransform_LookAtZUpY" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtZUpY" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    result = (bool)(arg1)->LookAtZUpY((csVector3 const &)*arg2,(csVector3 const &)*arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csReversibleTransform_LookAtZUpX) {
+  {
+    csReversibleTransform *arg1 = (csReversibleTransform *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csReversibleTransform_LookAtZUpX(self,v,up);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csReversibleTransform, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csReversibleTransform_LookAtZUpX" "', argument " "1"" of type '" "csReversibleTransform *""'"); 
+    }
+    arg1 = reinterpret_cast< csReversibleTransform * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csReversibleTransform_LookAtZUpX" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtZUpX" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csReversibleTransform_LookAtZUpX" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtZUpX" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    result = (bool)(arg1)->LookAtZUpX((csVector3 const &)*arg2,(csVector3 const &)*arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csReversibleTransform_LookAtYUpZ) {
+  {
+    csReversibleTransform *arg1 = (csReversibleTransform *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csReversibleTransform_LookAtYUpZ(self,v,up);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csReversibleTransform, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csReversibleTransform_LookAtYUpZ" "', argument " "1"" of type '" "csReversibleTransform *""'"); 
+    }
+    arg1 = reinterpret_cast< csReversibleTransform * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csReversibleTransform_LookAtYUpZ" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtYUpZ" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csReversibleTransform_LookAtYUpZ" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtYUpZ" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    result = (bool)(arg1)->LookAtYUpZ((csVector3 const &)*arg2,(csVector3 const &)*arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csReversibleTransform_LookAtYUpX) {
+  {
+    csReversibleTransform *arg1 = (csReversibleTransform *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csReversibleTransform_LookAtYUpX(self,v,up);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csReversibleTransform, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csReversibleTransform_LookAtYUpX" "', argument " "1"" of type '" "csReversibleTransform *""'"); 
+    }
+    arg1 = reinterpret_cast< csReversibleTransform * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csReversibleTransform_LookAtYUpX" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtYUpX" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csReversibleTransform_LookAtYUpX" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtYUpX" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    result = (bool)(arg1)->LookAtYUpX((csVector3 const &)*arg2,(csVector3 const &)*arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csReversibleTransform_LookAtXUpZ) {
+  {
+    csReversibleTransform *arg1 = (csReversibleTransform *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csReversibleTransform_LookAtXUpZ(self,v,up);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csReversibleTransform, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csReversibleTransform_LookAtXUpZ" "', argument " "1"" of type '" "csReversibleTransform *""'"); 
+    }
+    arg1 = reinterpret_cast< csReversibleTransform * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csReversibleTransform_LookAtXUpZ" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtXUpZ" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csReversibleTransform_LookAtXUpZ" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtXUpZ" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    result = (bool)(arg1)->LookAtXUpZ((csVector3 const &)*arg2,(csVector3 const &)*arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csReversibleTransform_LookAtXUpY) {
+  {
+    csReversibleTransform *arg1 = (csReversibleTransform *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: csReversibleTransform_LookAtXUpY(self,v,up);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csReversibleTransform, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csReversibleTransform_LookAtXUpY" "', argument " "1"" of type '" "csReversibleTransform *""'"); 
+    }
+    arg1 = reinterpret_cast< csReversibleTransform * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csReversibleTransform_LookAtXUpY" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtXUpY" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csReversibleTransform_LookAtXUpY" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csReversibleTransform_LookAtXUpY" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    result = (bool)(arg1)->LookAtXUpY((csVector3 const &)*arg2,(csVector3 const &)*arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
     
@@ -403135,13 +403800,21 @@ static swig_command_info swig_commands[] = {
 {"cspacec::new_csMatrix3", _wrap_new_csMatrix3},
 {"cspacec::csMatrix3_Description", _wrap_csMatrix3_Description},
 {"cspacec::csMatrix3_Row1", _wrap_csMatrix3_Row1},
+{"cspacec::csMatrix3_SetRow1", _wrap_csMatrix3_SetRow1},
 {"cspacec::csMatrix3_Row2", _wrap_csMatrix3_Row2},
+{"cspacec::csMatrix3_SetRow2", _wrap_csMatrix3_SetRow2},
 {"cspacec::csMatrix3_Row3", _wrap_csMatrix3_Row3},
+{"cspacec::csMatrix3_SetRow3", _wrap_csMatrix3_SetRow3},
 {"cspacec::csMatrix3_Row", _wrap_csMatrix3_Row},
+{"cspacec::csMatrix3_SetRow", _wrap_csMatrix3_SetRow},
 {"cspacec::csMatrix3_Col1", _wrap_csMatrix3_Col1},
+{"cspacec::csMatrix3_SetCol1", _wrap_csMatrix3_SetCol1},
 {"cspacec::csMatrix3_Col2", _wrap_csMatrix3_Col2},
+{"cspacec::csMatrix3_SetCol2", _wrap_csMatrix3_SetCol2},
 {"cspacec::csMatrix3_Col3", _wrap_csMatrix3_Col3},
+{"cspacec::csMatrix3_SetCol3", _wrap_csMatrix3_SetCol3},
 {"cspacec::csMatrix3_Col", _wrap_csMatrix3_Col},
+{"cspacec::csMatrix3_SetCol", _wrap_csMatrix3_SetCol},
 {"cspacec::csMatrix3_Set", _wrap_csMatrix3_Set},
 {"cspacec::csMatrix3___iadd__", _wrap_csMatrix3___iadd__},
 {"cspacec::csMatrix3___isub__", _wrap_csMatrix3___isub__},
@@ -403203,6 +403876,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csReversibleTransform_RotateOther", _wrap_csReversibleTransform_RotateOther},
 {"cspacec::csReversibleTransform_RotateThis", _wrap_csReversibleTransform_RotateThis},
 {"cspacec::csReversibleTransform_LookAt", _wrap_csReversibleTransform_LookAt},
+{"cspacec::csReversibleTransform_LookAtZUpY", _wrap_csReversibleTransform_LookAtZUpY},
+{"cspacec::csReversibleTransform_LookAtZUpX", _wrap_csReversibleTransform_LookAtZUpX},
+{"cspacec::csReversibleTransform_LookAtYUpZ", _wrap_csReversibleTransform_LookAtYUpZ},
+{"cspacec::csReversibleTransform_LookAtYUpX", _wrap_csReversibleTransform_LookAtYUpX},
+{"cspacec::csReversibleTransform_LookAtXUpZ", _wrap_csReversibleTransform_LookAtXUpZ},
+{"cspacec::csReversibleTransform_LookAtXUpY", _wrap_csReversibleTransform_LookAtXUpY},
 {"cspacec::csReversibleTransform___mul__", _wrap_csReversibleTransform___mul__},
 {"cspacec::csReversibleTransform___div__", _wrap_csReversibleTransform___div__},
 {"cspacec::delete_csReversibleTransform", _wrap_delete_csReversibleTransform},
