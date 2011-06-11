@@ -228465,6 +228465,46 @@ XS(_wrap_csTransform_GetFront) {
 }
 
 
+XS(_wrap_csTransform_SetFront) {
+  {
+    csTransform *arg1 = (csTransform *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csTransform_SetFront(self,v);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csTransform, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csTransform_SetFront" "', argument " "1"" of type '" "csTransform *""'"); 
+    }
+    arg1 = reinterpret_cast< csTransform * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csTransform_SetFront" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csTransform_SetFront" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetFront((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csTransform_GetUp) {
   {
     csTransform *arg1 = (csTransform *) 0 ;
@@ -228493,6 +228533,46 @@ XS(_wrap_csTransform_GetUp) {
 }
 
 
+XS(_wrap_csTransform_SetUp) {
+  {
+    csTransform *arg1 = (csTransform *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csTransform_SetUp(self,v);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csTransform, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csTransform_SetUp" "', argument " "1"" of type '" "csTransform *""'"); 
+    }
+    arg1 = reinterpret_cast< csTransform * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csTransform_SetUp" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csTransform_SetUp" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetUp((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csTransform_GetRight) {
   {
     csTransform *arg1 = (csTransform *) 0 ;
@@ -228515,6 +228595,46 @@ XS(_wrap_csTransform_GetRight) {
     
     XSRETURN(argvi);
   fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csTransform_SetRight) {
+  {
+    csTransform *arg1 = (csTransform *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csTransform_SetRight(self,v);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csTransform, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csTransform_SetRight" "', argument " "1"" of type '" "csTransform *""'"); 
+    }
+    arg1 = reinterpret_cast< csTransform * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csTransform_SetRight" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csTransform_SetRight" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetRight((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
     
     SWIG_croak_null();
   }
@@ -403862,8 +403982,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csTransform_Other2This", _wrap_csTransform_Other2This},
 {"cspacec::csTransform_GetReflect", _wrap_csTransform_GetReflect},
 {"cspacec::csTransform_GetFront", _wrap_csTransform_GetFront},
+{"cspacec::csTransform_SetFront", _wrap_csTransform_SetFront},
 {"cspacec::csTransform_GetUp", _wrap_csTransform_GetUp},
+{"cspacec::csTransform_SetUp", _wrap_csTransform_SetUp},
 {"cspacec::csTransform_GetRight", _wrap_csTransform_GetRight},
+{"cspacec::csTransform_SetRight", _wrap_csTransform_SetRight},
 {"cspacec::csTransform___mul__", _wrap_csTransform___mul__},
 {"cspacec::new_csReversibleTransform", _wrap_new_csReversibleTransform},
 {"cspacec::csReversibleTransform_GetT2O", _wrap_csReversibleTransform_GetT2O},
