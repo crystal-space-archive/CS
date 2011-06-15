@@ -24,8 +24,8 @@
     <input name="positionProj" type="position4_screen" />
     
     <block location="cg:fragmentMain">
-      float depth = positionProj.z*-0.5 - 0.5;
-      output = float4 (surface.a, surface.a, surface.a, surface.a);
+	  float value = surface.a;
+      output = float4(value);
     </block>
     
     <output name="output" type="rgba" />
