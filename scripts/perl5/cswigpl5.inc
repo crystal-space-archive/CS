@@ -3911,6 +3911,13 @@ SWIGCLASS_STATIC int _wrap_InvalidShaderVarStringID_get(pTHX_ SV *sv, MAGIC *SWI
 }
 
 
+SWIGCLASS_STATIC int _wrap_InvalidSubsetID_get(pTHX_ SV *sv, MAGIC *SWIGUNUSEDPARM(mg)) {
+  MAGIC_PPERL
+  sv_setsv(sv,SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(CS::Mesh::InvalidSubsetID)))  ;
+  return 1;
+}
+
+
 
 
 #ifdef PERL_OBJECT
@@ -288590,6 +288597,250 @@ XS(_wrap_iAnimatedMeshFactory_GetBoneBoundingBox) {
 }
 
 
+XS(_wrap_iAnimatedMeshFactory_AddSubset) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    CS::Mesh::SubsetID result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_AddSubset(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_AddSubset" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    result = (arg1)->AddSubset();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactory_AddSubsetVertex) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    CS::Mesh::SubsetID arg2 ;
+    size_t arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    size_t val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_AddSubsetVertex(self,subset,vertexIndex);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_AddSubsetVertex" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshFactory_AddSubsetVertex" "', argument " "2"" of type '" "CS::Mesh::SubsetID""'");
+    } 
+    arg2 = static_cast< CS::Mesh::SubsetID >(val2);
+    ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAnimatedMeshFactory_AddSubsetVertex" "', argument " "3"" of type '" "size_t""'");
+    } 
+    arg3 = static_cast< size_t >(val3);
+    (arg1)->AddSubsetVertex(arg2,arg3);
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactory_GetSubsetVertex) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    CS::Mesh::SubsetID arg2 ;
+    size_t arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    size_t val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_GetSubsetVertex(self,subset,vertexIndex);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_GetSubsetVertex" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshFactory_GetSubsetVertex" "', argument " "2"" of type '" "CS::Mesh::SubsetID""'");
+    } 
+    arg2 = static_cast< CS::Mesh::SubsetID >(val2);
+    ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iAnimatedMeshFactory_GetSubsetVertex" "', argument " "3"" of type '" "size_t""'");
+    } 
+    arg3 = static_cast< size_t >(val3);
+    result = ((CS::Mesh::iAnimatedMeshFactory const *)arg1)->GetSubsetVertex(arg2,arg3);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactory_GetSubsetVertexCount) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    CS::Mesh::SubsetID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_GetSubsetVertexCount(self,subset);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_GetSubsetVertexCount" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshFactory_GetSubsetVertexCount" "', argument " "2"" of type '" "CS::Mesh::SubsetID""'");
+    } 
+    arg2 = static_cast< CS::Mesh::SubsetID >(val2);
+    result = ((CS::Mesh::iAnimatedMeshFactory const *)arg1)->GetSubsetVertexCount(arg2);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactory_GetTopSubsetID) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    CS::Mesh::SubsetID result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_GetTopSubsetID(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_GetTopSubsetID" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    result = ((CS::Mesh::iAnimatedMeshFactory const *)arg1)->GetTopSubsetID();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactory_HasSubset) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_HasSubset(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_HasSubset" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    result = (bool)((CS::Mesh::iAnimatedMeshFactory const *)arg1)->HasSubset();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshFactory_ClearSubsets) {
+  {
+    CS::Mesh::iAnimatedMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshFactory *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshFactory_ClearSubsets(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshFactory_ClearSubsets" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshFactory *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshFactory * >(argp1);
+    (arg1)->ClearSubsets();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshSubMeshFactory_GetIndices) {
   {
     CS::Mesh::iAnimatedMeshSubMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshSubMeshFactory *) 0 ;
@@ -289761,6 +290012,109 @@ XS(_wrap_iAnimatedMeshMorphTarget_GetName) {
     arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshMorphTarget * >(argp1);
     result = (char *)((CS::Mesh::iAnimatedMeshMorphTarget const *)arg1)->GetName();
     ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshMorphTarget_AddSubset) {
+  {
+    CS::Mesh::iAnimatedMeshMorphTarget *arg1 = (CS::Mesh::iAnimatedMeshMorphTarget *) 0 ;
+    CS::Mesh::SubsetID arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshMorphTarget_AddSubset(self,subset);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshMorphTarget, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshMorphTarget_AddSubset" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshMorphTarget *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshMorphTarget * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshMorphTarget_AddSubset" "', argument " "2"" of type '" "CS::Mesh::SubsetID""'");
+    } 
+    arg2 = static_cast< CS::Mesh::SubsetID >(val2);
+    (arg1)->AddSubset(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshMorphTarget_GetSubset) {
+  {
+    CS::Mesh::iAnimatedMeshMorphTarget *arg1 = (CS::Mesh::iAnimatedMeshMorphTarget *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    CS::Mesh::SubsetID result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshMorphTarget_GetSubset(self,index);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshMorphTarget, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshMorphTarget_GetSubset" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshMorphTarget const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshMorphTarget * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshMorphTarget_GetSubset" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = ((CS::Mesh::iAnimatedMeshMorphTarget const *)arg1)->GetSubset(arg2);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iAnimatedMeshMorphTarget_GetSubsetCount) {
+  {
+    CS::Mesh::iAnimatedMeshMorphTarget *arg1 = (CS::Mesh::iAnimatedMeshMorphTarget *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMeshMorphTarget_GetSubsetCount(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshMorphTarget, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshMorphTarget_GetSubsetCount" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshMorphTarget const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshMorphTarget * >(argp1);
+    result = ((CS::Mesh::iAnimatedMeshMorphTarget const *)arg1)->GetSubsetCount();
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -397554,7 +397908,7 @@ static swig_type_info _swigt__p_scfImplementationExt3T_csProcTexture_csObject_iT
 static swig_type_info _swigt__p_scfInterfaceMetadata = {"_p_scfInterfaceMetadata", "scfInterfaceMetadata *", 0, 0, (void*)"cspace::scfInterfaceMetadata", 0};
 static swig_type_info _swigt__p_scfInterfaceMetadataList = {"_p_scfInterfaceMetadataList", "scfInterfaceMetadataList *", 0, 0, (void*)"cspace::scfInterfaceMetadataList", 0};
 static swig_type_info _swigt__p_scfString = {"_p_scfString", "scfString *", 0, 0, (void*)0, 0};
-static swig_type_info _swigt__p_size_t = {"_p_size_t", "size_t *", 0, 0, (void*)0, 0};
+static swig_type_info _swigt__p_size_t = {"_p_size_t", "size_t *|CS::Mesh::SubsetID *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_tm = {"_p_tm", "tm *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint16_t = {"_p_uint16_t", "uint16 *|uint16_t *", 0, 0, (void*)0, 0};
 static swig_type_info _swigt__p_uint32_t = {"_p_uint32_t", "uint32_t *|uint32 *", 0, 0, (void*)0, 0};
@@ -400773,6 +401127,7 @@ static swig_variable_info swig_variables[] = {
     { "cspacec::csInvalidStringID", MAGIC_CLASS swig_magic_readonly, MAGIC_CLASS _wrap_csInvalidStringID_get,&SWIGTYPE_p_CS__StringIDT_CS__StringSetTag__General_t },
     { "cspacec::CS_SNDSYS_STREAM_UNKNOWN_LENGTH", MAGIC_CLASS swig_magic_readonly, MAGIC_CLASS _wrap_CS_SNDSYS_STREAM_UNKNOWN_LENGTH_get,0 },
     { "cspacec::InvalidShaderVarStringID", MAGIC_CLASS swig_magic_readonly, MAGIC_CLASS _wrap_InvalidShaderVarStringID_get,&SWIGTYPE_p_CS__StringIDT_CS__StringSetTag__ShaderVar_t },
+    { "cspacec::InvalidSubsetID", MAGIC_CLASS swig_magic_readonly, MAGIC_CLASS _wrap_InvalidSubsetID_get,0 },
 {0,0,0,0}
 };
 static swig_command_info swig_commands[] = {
@@ -405021,6 +405376,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshFactory_ComputeTangents", _wrap_iAnimatedMeshFactory_ComputeTangents},
 {"cspacec::iAnimatedMeshFactory_SetBoneBoundingBox", _wrap_iAnimatedMeshFactory_SetBoneBoundingBox},
 {"cspacec::iAnimatedMeshFactory_GetBoneBoundingBox", _wrap_iAnimatedMeshFactory_GetBoneBoundingBox},
+{"cspacec::iAnimatedMeshFactory_AddSubset", _wrap_iAnimatedMeshFactory_AddSubset},
+{"cspacec::iAnimatedMeshFactory_AddSubsetVertex", _wrap_iAnimatedMeshFactory_AddSubsetVertex},
+{"cspacec::iAnimatedMeshFactory_GetSubsetVertex", _wrap_iAnimatedMeshFactory_GetSubsetVertex},
+{"cspacec::iAnimatedMeshFactory_GetSubsetVertexCount", _wrap_iAnimatedMeshFactory_GetSubsetVertexCount},
+{"cspacec::iAnimatedMeshFactory_GetTopSubsetID", _wrap_iAnimatedMeshFactory_GetTopSubsetID},
+{"cspacec::iAnimatedMeshFactory_HasSubset", _wrap_iAnimatedMeshFactory_HasSubset},
+{"cspacec::iAnimatedMeshFactory_ClearSubsets", _wrap_iAnimatedMeshFactory_ClearSubsets},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetIndices", _wrap_iAnimatedMeshSubMeshFactory_GetIndices},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetIndexSetCount", _wrap_iAnimatedMeshSubMeshFactory_GetIndexSetCount},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetBoneIndices", _wrap_iAnimatedMeshSubMeshFactory_GetBoneIndices},
@@ -405056,6 +405418,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshMorphTarget_GetVertexOffsets", _wrap_iAnimatedMeshMorphTarget_GetVertexOffsets},
 {"cspacec::iAnimatedMeshMorphTarget_Invalidate", _wrap_iAnimatedMeshMorphTarget_Invalidate},
 {"cspacec::iAnimatedMeshMorphTarget_GetName", _wrap_iAnimatedMeshMorphTarget_GetName},
+{"cspacec::iAnimatedMeshMorphTarget_AddSubset", _wrap_iAnimatedMeshMorphTarget_AddSubset},
+{"cspacec::iAnimatedMeshMorphTarget_GetSubset", _wrap_iAnimatedMeshMorphTarget_GetSubset},
+{"cspacec::iAnimatedMeshMorphTarget_GetSubsetCount", _wrap_iAnimatedMeshMorphTarget_GetSubsetCount},
 {"cspacec::csSprite2DVertexArrayReadOnly_GetSize", _wrap_csSprite2DVertexArrayReadOnly_GetSize},
 {"cspacec::csSprite2DVertexArrayReadOnly_Get", _wrap_csSprite2DVertexArrayReadOnly_Get},
 {"cspacec::csSprite2DVertexArrayReadOnly_Top", _wrap_csSprite2DVertexArrayReadOnly_Top},
