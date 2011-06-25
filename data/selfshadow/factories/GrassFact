@@ -1,8 +1,8 @@
 <library>
   <meshfact name='GrassFact'>
     <plugin>crystalspace.mesh.loader.factory.genmesh</plugin>
-    <priority>alpha</priority>    
-    <ztest/>
+    <priority>alpha</priority>
+    <zuse/>
     <params>
       <material>green_trans</material>
       <v x="-0.496421" y="0.581626" z="2.526024" nx="0.595890" ny="0.353175" nz="0.721237"/>
