@@ -189,15 +189,19 @@
 				>
 			</File>
 			<File
-				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggCodec.cpp"
-				>
-			</File>
-			<File
-				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggFile.cpp"
+				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggAudioMedia.cpp"
 				>
 			</File>
 			<File
 				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggLoader.cpp"
+				>
+			</File>
+			<File
+				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggMediaContainer.cpp"
+				>
+			</File>
+			<File
+				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggVideoMedia.cpp"
 				>
 			</File>
 		</Filter>
@@ -207,15 +211,19 @@
 			UniqueIdentifier="{93995380-89BD-4b04-88EB-625FBE52EBFB}"
 			>
 			<File
-				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggCodec.h"
-				>
-			</File>
-			<File
-				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggFile.h"
+				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggAudioMedia.h"
 				>
 			</File>
 			<File
 				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggLoader.h"
+				>
+			</File>
+			<File
+				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggMediaContainer.h"
+				>
+			</File>
+			<File
+				RelativePath="..\..\..\plugins\videodecode\element\thogg\thoggVideoMedia.h"
 				>
 			</File>
 		</Filter>
