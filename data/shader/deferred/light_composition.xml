@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <!--
-  Copyright (C) 2007 by Frank Richter
-	    (C) 2007 by Jorrit Tyberghein
-        (C) 2011 by Santiago Sanchez
+  (C) 2011 by Santiago Sanchez
 
   This library is free software; you can redistribute it and/or
   modify it under the terms of the GNU Library General Public
@@ -24,11 +22,7 @@
   Seidel, 2009.
 -->
 
-<shader compiler="xmlshader" name="deferred_light_composition">
-  
-  <shadervars>
-    
-  </shadervars>
+<shader compiler="xmlshader" name="deferred_light_composition">  
   
   <technique priority="200">
     <pass>
@@ -41,10 +35,10 @@
       <vp plugin="glcg" file="/shader/deferred/light_composition.cgvp" />
       
       <texture destination="DirectRadianceBuffer" name="tex direct radiance" />
-      <texture destination="GlobalIllumBuffer" name="tex global illumination" />
+      <texture destination="GlobalIllumBuffer" name="tex horizontal blur" />
       <texture destination="NormalBuffer" name="tex gbuffer 3" />
       <texture destination="DepthBuffer" name="tex gbuffer depth" />
-      <fp plugin="glcg" file="/shader/deferred/light_composition.cgfp" />
+      <fp plugin="glcg" file="/shader/deferred/light_composition.cgfp" />      
 
     </pass>
   </technique>
