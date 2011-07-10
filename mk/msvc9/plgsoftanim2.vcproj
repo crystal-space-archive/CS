@@ -61,7 +61,7 @@
 				PrecompiledHeaderFile="..\..\out\release9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\release9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\release9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\release9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\release9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -75,7 +75,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="NDEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -92,7 +92,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\release9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\release9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				OptimizeReferences="2"
 				EnableCOMDATFolding="2"
@@ -166,7 +166,7 @@
 				PrecompiledHeaderFile="..\..\out\release9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\release9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\release9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\release9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\release9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -180,7 +180,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="NDEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -197,7 +197,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\release9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\release9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				OptimizeReferences="2"
 				EnableCOMDATFolding="2"
@@ -269,7 +269,7 @@
 				PrecompiledHeaderFile="..\..\out\debug9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\debug9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\debug9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -283,7 +283,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -300,7 +300,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				ImportLibrary="..\..\out\debug9\build\plgsoftanim2\Win32\plgsoftanim2.lib"
 				TargetMachine="1"
@@ -370,7 +370,7 @@
 				PrecompiledHeaderFile="..\..\out\debug9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\debug9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\debug9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -384,7 +384,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -401,7 +401,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				ImportLibrary="..\..\out\debug9\build\plgsoftanim2\Win32\plgsoftanim2.lib"
 				TargetMachine="1"
@@ -471,7 +471,7 @@
 				PrecompiledHeaderFile="..\..\out\debug9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\debug9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\debug9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -485,7 +485,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_MEMORY_TRACKER;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -502,7 +502,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				ImportLibrary="..\..\out\debug9\build\plgsoftanim2\Win32\plgsoftanim2.lib"
 				TargetMachine="1"
@@ -572,7 +572,7 @@
 				PrecompiledHeaderFile="..\..\out\debug9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\debug9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\debug9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -586,7 +586,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_MEMORY_TRACKER;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -603,7 +603,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				ImportLibrary="..\..\out\debug9\build\plgsoftanim2\Win32\plgsoftanim2.lib"
 				TargetMachine="1"
@@ -673,7 +673,7 @@
 				PrecompiledHeaderFile="..\..\out\debug9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\debug9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\debug9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -687,7 +687,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_REF_TRACKER;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -704,7 +704,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				ImportLibrary="..\..\out\debug9\build\plgsoftanim2\Win32\plgsoftanim2.lib"
 				TargetMachine="1"
@@ -774,7 +774,7 @@
 				PrecompiledHeaderFile="..\..\out\debug9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\debug9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\debug9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -788,7 +788,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_REF_TRACKER;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -805,7 +805,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				ImportLibrary="..\..\out\debug9\build\plgsoftanim2\Win32\plgsoftanim2.lib"
 				TargetMachine="1"
@@ -875,7 +875,7 @@
 				PrecompiledHeaderFile="..\..\out\debug9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\debug9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\debug9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -889,7 +889,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -906,7 +906,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				ImportLibrary="..\..\out\debug9\build\plgsoftanim2\Win32\plgsoftanim2.lib"
 				TargetMachine="1"
@@ -976,7 +976,7 @@
 				PrecompiledHeaderFile="..\..\out\debug9\build\plgsoftanim2\plgsoftanim2.pch"
 				AssemblerListingLocation="..\..\out\debug9\build\plgsoftanim2\"
 				ObjectFile="..\..\out\debug9\build\plgsoftanim2\"
-				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				WarningLevel="3"
 				SuppressStartupBanner="true"
 				Detect64BitPortabilityProblems="false"
@@ -990,7 +990,7 @@
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;PROJECTGEN_VERSION=9"
 				Culture="1033"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x86\include;..\..\win32libs\include;..\..;..\..\include"
 			/>
 			<Tool
 				Name="VCPreLinkEventTool"
@@ -1007,7 +1007,7 @@
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				DelayLoadDLLs=""
 				GenerateDebugInformation="true"
-				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9\build\plgsoftanim2\Win32\softanim2.pdb"
 				LargeAddressAware="2"
 				ImportLibrary="..\..\out\debug9\build\plgsoftanim2\Win32\plgsoftanim2.lib"
 				TargetMachine="1"
@@ -1051,7 +1051,7 @@
 				EnableFunctionLevelLinking="TRUE"
 				RuntimeLibrary="2"
 				BufferSecurityCheck="FALSE"
-				ProgramDataBaseFileName="..\..\out\release9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\release9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="NDEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;WIN32;CS_USE_STATIC_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1078,7 +1078,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\release9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\release9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\release9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1114,7 +1114,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="NDEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
@@ -1140,7 +1140,7 @@
 				EnableFunctionLevelLinking="TRUE"
 				RuntimeLibrary="2"
 				BufferSecurityCheck="FALSE"
-				ProgramDataBaseFileName="..\..\out\release9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\release9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="NDEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;WIN32;CS_USE_SHARED_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1167,7 +1167,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\release9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\release9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\release9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1203,7 +1203,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="NDEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
@@ -1227,7 +1227,7 @@
 				MinimalRebuild="TRUE"
 				RuntimeTypeInfo="TRUE"
 				RuntimeLibrary="3"
-				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;WIN32;CS_USE_STATIC_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1252,7 +1252,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\debug9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1288,7 +1288,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
@@ -1312,7 +1312,7 @@
 				MinimalRebuild="TRUE"
 				RuntimeTypeInfo="TRUE"
 				RuntimeLibrary="3"
-				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;WIN32;CS_USE_SHARED_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1337,7 +1337,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\debug9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1373,7 +1373,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
@@ -1397,7 +1397,7 @@
 				MinimalRebuild="TRUE"
 				RuntimeTypeInfo="TRUE"
 				RuntimeLibrary="3"
-				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_MEMORY_TRACKER;_WINDOWS;WIN32;CS_USE_STATIC_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1422,7 +1422,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\debug9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1458,7 +1458,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_MEMORY_TRACKER;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
@@ -1482,7 +1482,7 @@
 				MinimalRebuild="TRUE"
 				RuntimeTypeInfo="TRUE"
 				RuntimeLibrary="3"
-				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_MEMORY_TRACKER;_WINDOWS;WIN32;CS_USE_SHARED_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1507,7 +1507,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\debug9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1543,7 +1543,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_MEMORY_TRACKER;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
@@ -1567,7 +1567,7 @@
 				MinimalRebuild="TRUE"
 				RuntimeTypeInfo="TRUE"
 				RuntimeLibrary="3"
-				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_REF_TRACKER;_WINDOWS;WIN32;CS_USE_STATIC_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1592,7 +1592,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\debug9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1628,7 +1628,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_REF_TRACKER;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
@@ -1652,7 +1652,7 @@
 				MinimalRebuild="TRUE"
 				RuntimeTypeInfo="TRUE"
 				RuntimeLibrary="3"
-				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_REF_TRACKER;_WINDOWS;WIN32;CS_USE_SHARED_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1677,7 +1677,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\debug9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1713,7 +1713,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_REF_TRACKER;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
@@ -1737,7 +1737,7 @@
 				MinimalRebuild="TRUE"
 				RuntimeTypeInfo="TRUE"
 				RuntimeLibrary="3"
-				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;WIN32;CS_USE_STATIC_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1762,7 +1762,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\debug9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1798,7 +1798,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
@@ -1822,7 +1822,7 @@
 				MinimalRebuild="TRUE"
 				RuntimeTypeInfo="TRUE"
 				RuntimeLibrary="3"
-				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDataBaseFileName="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;WIN32;CS_USE_SHARED_LIBS"
 				OptimizeForProcessor="1"
 				AdditionalOptions=" "
@@ -1847,7 +1847,7 @@
 				GenerateDebugInformation="TRUE"
 				IgnoreDefaultLibraryNames="LIBC,LIBCD,LIBCMT,LIBCMTD,MSVCRT"
 				OutputFile="..\..\softanim2.dll"
-				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim.pdb"
+				ProgramDatabaseFile="..\..\out\debug9-x64\build\plgsoftanim2\x64\softanim2.pdb"
 				IgnoreImportLibrary="TRUE"
 				DelayLoadDLLs=""
 				ImportLibrary="..\..\out\debug9-x64\build\plgsoftanim2\x64\plgsoftanim2.lib"
@@ -1883,7 +1883,7 @@
 			<Tool
 				Name="VCResourceCompilerTool"
 				PreprocessorDefinitions="_DEBUG;CS_DEBUG;CS_WIN32_CSCONFIG;__CRYSTAL_SPACE__;CS_SUPPORTS_MMX;CS_THREAD_CHECKER;_WINDOWS;_WIN64;PROJECTGEN_VERSION=9"
-				AdditionalIncludeDirectories=".;..\..\plugins\physics\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
+				AdditionalIncludeDirectories=".;..\..\plugins\physics2\softanim;..\..\winlibs\x64\include;..\..\win32libs\include;..\..;..\..\include"
 				Culture="1033"
 			/>
 			<Tool
