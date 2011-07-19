@@ -1537,9 +1537,6 @@
 			<File
 				RelativePath="..\..\plugins\editor\damn\damnresourcemanager.cpp">
 			</File>
-			<File
-				RelativePath="..\..\plugins\editor\damn\memcache.cpp">
-			</File>
 		</Filter>
 		<Filter
 			Name="Header Files"
@@ -1549,9 +1546,6 @@
 			</File>
 			<File
 				RelativePath="..\..\plugins\editor\damn\damnresourcemanager.h">
-			</File>
-			<File
-				RelativePath="..\..\plugins\editor\damn\memcache.h">
 			</File>
 		</Filter>
 		<Filter
