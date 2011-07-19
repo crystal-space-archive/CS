@@ -42,8 +42,6 @@
 #include <tr1/functional>
 #endif
 
-#include "memcache.h"
-
 namespace CS { namespace Network { namespace HTTP {
   struct iHTTPConnectionFactory;
 }}}
@@ -67,6 +65,7 @@ public:
   virtual csRef<iLoadingResource> Get (CS::Resource::TypeID type, const char* name);
   
   virtual void Add (iResource* resource) {}
+  virtual void Remove (iResource* resource) {}
   
   // iFormatAbstractor
   virtual void AddAbstraction (const char* type, const char* format);
