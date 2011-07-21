@@ -45,7 +45,7 @@ FILEFLAGS 0x0
   "    <classes>",
   "      <class>",
   "        <name>crystalspace.collision.opcode2</name>",
-  "        <implementation>csOPCODECollisionSystem</implementation>",
+  "        <implementation>csOpcodeCollisionSystem</implementation>",
   "        <description>OPCODE collision system</description>",
   "      </class>",
   "    </classes>",
