@@ -38,13 +38,16 @@ struct iAction : public virtual iBase
 
   /**
    * Does the action.
-   * \return An action representing the inverse operation that can be used
-   *         to undo the action, or 0 if the action cannot be undone.
    */
-  virtual csPtr<iAction> Do () = 0;
+  virtual bool Do () = 0;
+  
+  /**
+   * Undoes the action.
+   */
+  virtual bool Undo () = 0;
 
   /// Get a user-friendly description of the action.
-  virtual const wxChar* GetDescription () const = 0;
+  virtual const char* GetDescription () const = 0;
 };
 
 } // namespace EditorApp
