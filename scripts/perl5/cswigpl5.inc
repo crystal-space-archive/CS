@@ -332101,7 +332101,7 @@ XS(_wrap_iSector_FollowSegment__SWIG_0) {
     dXSARGS;
     
     if ((items < 9) || (items > 9)) {
-      SWIG_croak("Usage: iSector_FollowSegment(self,t,new_position,mirror,only_portals,transversed_portals,portal_meshes,firstIndex,lastIndex);");
+      SWIG_croak("Usage: iSector_FollowSegment(self,t,new_position,mirror,only_portals,crossed_portals,portal_meshes,firstIndex,lastIndex);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -332225,7 +332225,7 @@ XS(_wrap_iSector_FollowSegment__SWIG_1) {
     dXSARGS;
     
     if ((items < 8) || (items > 8)) {
-      SWIG_croak("Usage: iSector_FollowSegment(self,t,new_position,mirror,only_portals,transversed_portals,portal_meshes,firstIndex);");
+      SWIG_croak("Usage: iSector_FollowSegment(self,t,new_position,mirror,only_portals,crossed_portals,portal_meshes,firstIndex);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -332339,7 +332339,7 @@ XS(_wrap_iSector_FollowSegment__SWIG_2) {
     dXSARGS;
     
     if ((items < 7) || (items > 7)) {
-      SWIG_croak("Usage: iSector_FollowSegment(self,t,new_position,mirror,only_portals,transversed_portals,portal_meshes);");
+      SWIG_croak("Usage: iSector_FollowSegment(self,t,new_position,mirror,only_portals,crossed_portals,portal_meshes);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -332443,7 +332443,7 @@ XS(_wrap_iSector_FollowSegment__SWIG_3) {
     dXSARGS;
     
     if ((items < 6) || (items > 6)) {
-      SWIG_croak("Usage: iSector_FollowSegment(self,t,new_position,mirror,only_portals,transversed_portals);");
+      SWIG_croak("Usage: iSector_FollowSegment(self,t,new_position,mirror,only_portals,crossed_portals);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
