@@ -24,12 +24,12 @@
 
 
 #include "ieditor/space.h"
-
+#include "ieditor/context.h"
 
 namespace CS {
 namespace EditorApp {
 
-class SpaceManager : public scfImplementation1<SpaceManager,iSpaceManager>
+class SpaceManager : public scfImplementation2<SpaceManager,iSpaceManager,iContextListener>
 {
 public:
   SpaceManager (iObjectRegistry* obj_reg, wxWindow* parent);
@@ -40,11 +40,18 @@ public:
   
   //iSpaceManager
   virtual bool Register (const char*);
+  virtual bool Register(iHeader*);
+  virtual bool Register(iPanel*);
   virtual const csHash<csRef<iSpaceFactory>, csString>& GetAll();
+  
+  //iContext
+  virtual void OnChanged (iContext*);
   
 private:
   iObjectRegistry* object_reg;
   csHash<csRef<iSpaceFactory>, csString> factories;
+  
+  csHash<csRef<iHeader>, csString> headers;
 };
 
 } // namespace EditorApp
