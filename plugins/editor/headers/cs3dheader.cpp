@@ -22,6 +22,7 @@
 #include "iutil/plugin.h"
 
 #include "ieditor/space.h"
+#include "ieditor/layout.h"
 
 #include "cs3dheader.h"
 
@@ -46,13 +47,18 @@ bool CS3DHeader::Initialize (iObjectRegistry* obj_reg)
   return mgr->Register(this);
 }
 
-void CS3DHeader::Draw(iContext*, iLayout*)
+void CS3DHeader::Draw(iContext*, iLayout* layout)
 {
   printf("CS3DHeader::Draw\n");
+  layout->AppendMenu("crystalspace.editor.plugin.core.cs3dmenu", "View");
+  layout->AppendSeperator();
+  layout->AppendOperator("cs.editor.operator.select", "Select", "");
 }
+
 void CS3DHeader::Prepend(iLayoutExtension*)
 {
 }
+
 void CS3DHeader::Append(iLayoutExtension*)
 {
 }

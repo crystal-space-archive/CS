@@ -52,7 +52,7 @@ void StatusBar::OnSize (wxSizeEvent& event)
   GetFieldRect(Field_Gauge, gaugeRect);
 
   gauge->SetSize(gaugeRect);
-
+  Layout();
   event.Skip();
 }
 

@@ -38,14 +38,14 @@ struct iLayout : public virtual iBase
 {
   SCF_INTERFACE (iLayout, 0, 0, 1);
 
-  virtual iOperator* AppendOperator(const char* id, const char* label, const char* icon);
-  virtual iMenu* AppendMenu(const char* id, const char* label);
-  virtual iProperty* AppendProperty(iResource*, const char* id);
-  virtual void AppendLabel(const char* label);
-  virtual void AppendSeperator();
+  virtual iOperator* AppendOperator(const char* id, const char* label, const char* icon) = 0;
+  virtual iMenu* AppendMenu(const char* id, const char* label) = 0;
+  virtual iProperty* AppendProperty(iResource*, const char* id) = 0;
+  virtual void AppendLabel(const char* label) = 0;
+  virtual void AppendSeperator() = 0;
 
-  virtual iLayout* Row();
-  virtual iLayout* Column();
+  virtual iLayout* Row() = 0;
+  virtual iLayout* Column() = 0;
 };
 
 
