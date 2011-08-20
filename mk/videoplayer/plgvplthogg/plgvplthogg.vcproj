@@ -177,6 +177,10 @@
 		</Configuration>
 	</Configurations>
 	<References>
+		<ProjectReference
+			ReferencedProjectIdentifier="{E7377DA9-5852-4C0A-873D-F1B7A0F6E37C}"
+			RelativePathToProject="..\plgvplparser\plgvplparser.vcproj"
+		/>
 	</References>
 	<Files>
 		<Filter
