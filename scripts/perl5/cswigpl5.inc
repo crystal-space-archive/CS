@@ -23843,6 +23843,362 @@ XS(_wrap_csStringIDSet_Delete) {
 }
 
 
+XS(_wrap_csStringIDSet_Union) {
+  {
+    csSet< csStringID > *arg1 = (csSet< csStringID > *) 0 ;
+    csSet< csStringID > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csStringIDSet_Union(self,otherSet);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csStringIDSet_Union" "', argument " "1"" of type '" "csSet< csStringID > *""'"); 
+    }
+    arg1 = reinterpret_cast< csSet< csStringID > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csStringIDSet_Union" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csStringIDSet_Union" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csSet< csStringID > * >(argp2);
+    (arg1)->Union((csSet< csStringID > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_Union__SWIG_1) {
+  {
+    csSet< csStringID > *arg1 = 0 ;
+    csSet< csStringID > *arg2 = 0 ;
+    void *argp1 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    csSet< csStringID > result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: Union(s1,s2);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "Union" "', argument " "1"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Union" "', argument " "1"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    arg1 = reinterpret_cast< csSet< csStringID > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "Union" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Union" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csSet< csStringID > * >(argp2);
+    result = Union((csSet< CS::StringID< CS::StringSetTag::General > > const &)*arg1,(csSet< CS::StringID< CS::StringSetTag::General > > const &)*arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csSet< csStringID >(static_cast< const csSet< csStringID >& >(result))), SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_Union) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_Union__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'Union'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_Intersect__SWIG_1) {
+  {
+    csSet< csStringID > *arg1 = 0 ;
+    csSet< csStringID > *arg2 = 0 ;
+    void *argp1 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    csSet< csStringID > result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: Intersect(s1,s2);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "Intersect" "', argument " "1"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Intersect" "', argument " "1"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    arg1 = reinterpret_cast< csSet< csStringID > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "Intersect" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Intersect" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csSet< csStringID > * >(argp2);
+    result = Intersect((csSet< CS::StringID< CS::StringSetTag::General > > const &)*arg1,(csSet< CS::StringID< CS::StringSetTag::General > > const &)*arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csSet< csStringID >(static_cast< const csSet< csStringID >& >(result))), SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_Intersect) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_Intersect__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'Intersect'");
+  XSRETURN(0);
+}
+
+
+XS(_wrap_csStringIDSet_Subtract) {
+  {
+    csSet< csStringID > *arg1 = (csSet< csStringID > *) 0 ;
+    csSet< csStringID > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csStringIDSet_Subtract(self,otherSet);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csStringIDSet_Subtract" "', argument " "1"" of type '" "csSet< csStringID > *""'"); 
+    }
+    arg1 = reinterpret_cast< csSet< csStringID > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csStringIDSet_Subtract" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csStringIDSet_Subtract" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csSet< csStringID > * >(argp2);
+    (arg1)->Subtract((csSet< csStringID > const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_Subtract__SWIG_1) {
+  {
+    csSet< csStringID > *arg1 = 0 ;
+    csSet< csStringID > *arg2 = 0 ;
+    void *argp1 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    csSet< csStringID > result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: Subtract(s1,s2);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "Subtract" "', argument " "1"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Subtract" "', argument " "1"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    arg1 = reinterpret_cast< csSet< csStringID > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "Subtract" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "Subtract" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csSet< csStringID > * >(argp2);
+    result = Subtract((csSet< CS::StringID< CS::StringSetTag::General > > const &)*arg1,(csSet< CS::StringID< CS::StringSetTag::General > > const &)*arg2);
+    ST(argvi) = SWIG_NewPointerObj((new csSet< csStringID >(static_cast< const csSet< csStringID >& >(result))), SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_Subtract) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_Subtract__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'Subtract'");
+  XSRETURN(0);
+}
+
+
 XS(_wrap_csStringIDSet_GetSize) {
   {
     csSet< csStringID > *arg1 = (csSet< csStringID > *) 0 ;
@@ -401539,6 +401895,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csStringIDSet_DeleteAll", _wrap_csStringIDSet_DeleteAll},
 {"cspacec::csStringIDSet_Empty", _wrap_csStringIDSet_Empty},
 {"cspacec::csStringIDSet_Delete", _wrap_csStringIDSet_Delete},
+{"cspacec::csStringIDSet_Union", _wrap_csStringIDSet_Union},
+{"cspacec::Union", _wrap_Union},
+{"cspacec::Intersect", _wrap_Intersect},
+{"cspacec::csStringIDSet_Subtract", _wrap_csStringIDSet_Subtract},
+{"cspacec::Subtract", _wrap_Subtract},
 {"cspacec::csStringIDSet_GetSize", _wrap_csStringIDSet_GetSize},
 {"cspacec::csStringIDSet_IsEmpty", _wrap_csStringIDSet_IsEmpty},
 {"cspacec::delete_csStringIDSet", _wrap_delete_csStringIDSet},
