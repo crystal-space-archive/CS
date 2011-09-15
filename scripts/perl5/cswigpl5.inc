@@ -23975,6 +23975,47 @@ XS(_wrap_Union) {
 }
 
 
+XS(_wrap_csStringIDSet_TestIntersect) {
+  {
+    csSet< csStringID > *arg1 = (csSet< csStringID > *) 0 ;
+    csSet< csStringID > *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csStringIDSet_TestIntersect(self,other);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csStringIDSet_TestIntersect" "', argument " "1"" of type '" "csSet< csStringID > const *""'"); 
+    }
+    arg1 = reinterpret_cast< csSet< csStringID > * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csSetT_CS__StringIDT_CS__StringSetTag__General_t_CS__Memory__AllocatorMalloc_t,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csStringIDSet_TestIntersect" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csStringIDSet_TestIntersect" "', argument " "2"" of type '" "csSet< csStringID > const &""'"); 
+    }
+    arg2 = reinterpret_cast< csSet< csStringID > * >(argp2);
+    result = (bool)((csSet< csStringID > const *)arg1)->TestIntersect((csSet< csStringID > const &)*arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_Intersect__SWIG_1) {
   {
     csSet< csStringID > *arg1 = 0 ;
@@ -401897,6 +401938,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csStringIDSet_Delete", _wrap_csStringIDSet_Delete},
 {"cspacec::csStringIDSet_Union", _wrap_csStringIDSet_Union},
 {"cspacec::Union", _wrap_Union},
+{"cspacec::csStringIDSet_TestIntersect", _wrap_csStringIDSet_TestIntersect},
 {"cspacec::Intersect", _wrap_Intersect},
 {"cspacec::csStringIDSet_Subtract", _wrap_csStringIDSet_Subtract},
 {"cspacec::Subtract", _wrap_Subtract},
