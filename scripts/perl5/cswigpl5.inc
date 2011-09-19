@@ -372903,34 +372903,6 @@ XS(_wrap_csColliderActor_SetCD) {
 }
 
 
-XS(_wrap_csColliderActor_CheckRevertMove) {
-  {
-    csColliderActor *arg1 = (csColliderActor *) 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int argvi = 0;
-    bool result;
-    dXSARGS;
-    
-    if ((items < 1) || (items > 1)) {
-      SWIG_croak("Usage: csColliderActor_CheckRevertMove(self);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csColliderActor, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csColliderActor_CheckRevertMove" "', argument " "1"" of type '" "csColliderActor const *""'"); 
-    }
-    arg1 = reinterpret_cast< csColliderActor * >(argp1);
-    result = (bool)((csColliderActor const *)arg1)->CheckRevertMove();
-    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
-    
-    XSRETURN(argvi);
-  fail:
-    
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_csColliderActor_EnableHitMeshes) {
   {
     csColliderActor *arg1 = (csColliderActor *) 0 ;
@@ -407512,7 +407484,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csColliderActor_SetOnGround", _wrap_csColliderActor_SetOnGround},
 {"cspacec::csColliderActor_HasCD", _wrap_csColliderActor_HasCD},
 {"cspacec::csColliderActor_SetCD", _wrap_csColliderActor_SetCD},
-{"cspacec::csColliderActor_CheckRevertMove", _wrap_csColliderActor_CheckRevertMove},
 {"cspacec::csColliderActor_EnableHitMeshes", _wrap_csColliderActor_EnableHitMeshes},
 {"cspacec::csColliderActor_CheckHitMeshes", _wrap_csColliderActor_CheckHitMeshes},
 {"cspacec::csColliderActor_GetHitMeshes", _wrap_csColliderActor_GetHitMeshes},
