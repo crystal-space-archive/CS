@@ -200025,6 +200025,71 @@ XS(_wrap_iGraphics3D_GetEdgeDrawing) {
 }
 
 
+XS(_wrap_iGraphics3D_SetTessellation) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    bool arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    bool val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iGraphics3D_SetTessellation(self,flag);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_SetTessellation" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    ecode2 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iGraphics3D_SetTessellation" "', argument " "2"" of type '" "bool""'");
+    } 
+    arg2 = static_cast< bool >(val2);
+    (arg1)->SetTessellation(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics3D_GetTessellation) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iGraphics3D_GetTessellation(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_GetTessellation" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    result = (bool)(arg1)->GetTessellation();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iGraphics3D_scfGetVersion) {
   {
     int argvi = 0;
@@ -404308,6 +404373,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics3D_DrawMeshBasic", _wrap_iGraphics3D_DrawMeshBasic},
 {"cspacec::iGraphics3D_SetEdgeDrawing", _wrap_iGraphics3D_SetEdgeDrawing},
 {"cspacec::iGraphics3D_GetEdgeDrawing", _wrap_iGraphics3D_GetEdgeDrawing},
+{"cspacec::iGraphics3D_SetTessellation", _wrap_iGraphics3D_SetTessellation},
+{"cspacec::iGraphics3D_GetTessellation", _wrap_iGraphics3D_GetTessellation},
 {"cspacec::iGraphics3D_scfGetVersion", _wrap_iGraphics3D_scfGetVersion},
 {"cspacec::delete_iGraphics3D", _wrap_delete_iGraphics3D},
 {"cspacec::iNativeWindowManager_Alert", _wrap_iNativeWindowManager_Alert},
