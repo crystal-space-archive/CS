@@ -142729,6 +142729,77 @@ XS(_wrap_iDynamicSystem_AddJoint) {
 }
 
 
+XS(_wrap_iDynamicSystem_SetPhysicsOrigin) {
+  {
+    iDynamicSystem *arg1 = (iDynamicSystem *) 0 ;
+    csVector3 *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iDynamicSystem_SetPhysicsOrigin(self,origin);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicSystem_SetPhysicsOrigin" "', argument " "1"" of type '" "iDynamicSystem *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicSystem * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iDynamicSystem_SetPhysicsOrigin" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iDynamicSystem_SetPhysicsOrigin" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    (arg1)->SetPhysicsOrigin((csVector3 const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDynamicSystem_GetPhysicsOrigin) {
+  {
+    iDynamicSystem *arg1 = (iDynamicSystem *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csVector3 *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iDynamicSystem_GetPhysicsOrigin(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iDynamicSystem, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iDynamicSystem_GetPhysicsOrigin" "', argument " "1"" of type '" "iDynamicSystem const *""'"); 
+    }
+    arg1 = reinterpret_cast< iDynamicSystem * >(argp1);
+    {
+      csVector3 const &_result_ref = ((iDynamicSystem const *)arg1)->GetPhysicsOrigin();
+      result = (csVector3 *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csVector3, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iDynamicSystem_scfGetVersion) {
   {
     int argvi = 0;
@@ -403444,6 +403515,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDynamicSystem_AttachColliderCapsule", _wrap_iDynamicSystem_AttachColliderCapsule},
 {"cspacec::iDynamicSystem_AddBody", _wrap_iDynamicSystem_AddBody},
 {"cspacec::iDynamicSystem_AddJoint", _wrap_iDynamicSystem_AddJoint},
+{"cspacec::iDynamicSystem_SetPhysicsOrigin", _wrap_iDynamicSystem_SetPhysicsOrigin},
+{"cspacec::iDynamicSystem_GetPhysicsOrigin", _wrap_iDynamicSystem_GetPhysicsOrigin},
 {"cspacec::iDynamicSystem_scfGetVersion", _wrap_iDynamicSystem_scfGetVersion},
 {"cspacec::delete_iDynamicSystem", _wrap_delete_iDynamicSystem},
 {"cspacec::iDynamicsMoveCallback_Execute", _wrap_iDynamicsMoveCallback_Execute},
