@@ -50,6 +50,7 @@
 /csbias
 /csceguiconftest
 /csdemo
+/cseditor
 /csfedit
 /csfgen
 /csimagetool
@@ -96,6 +97,7 @@
 /pycscegui.py
 /pysimp
 /python.cex
+/selfshadowdemo
 /shadertut
 /shagnetron
 /simdtest
@@ -109,6 +111,7 @@
 /smoketest
 /sndtest
 /startme
+/tessellationtest
 /threadtest
 /transparentwindow
 /tri3dtest
