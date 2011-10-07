@@ -290205,6 +290205,33 @@ XS(_wrap_iAnimatedMesh_UnsetObjectBoundingBox) {
 }
 
 
+XS(_wrap_iAnimatedMesh_ClearMorphTargetWeights) {
+  {
+    CS::Mesh::iAnimatedMesh *arg1 = (CS::Mesh::iAnimatedMesh *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iAnimatedMesh_ClearMorphTargetWeights(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMesh, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMesh_ClearMorphTargetWeights" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMesh *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMesh * >(argp1);
+    (arg1)->ClearMorphTargetWeights();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMeshSubMesh_GetFactorySubMesh) {
   {
     CS::Mesh::iAnimatedMeshSubMesh *arg1 = (CS::Mesh::iAnimatedMeshSubMesh *) 0 ;
@@ -406030,6 +406057,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMesh_SetBoneBoundingBox", _wrap_iAnimatedMesh_SetBoneBoundingBox},
 {"cspacec::iAnimatedMesh_GetBoneBoundingBox", _wrap_iAnimatedMesh_GetBoneBoundingBox},
 {"cspacec::iAnimatedMesh_UnsetObjectBoundingBox", _wrap_iAnimatedMesh_UnsetObjectBoundingBox},
+{"cspacec::iAnimatedMesh_ClearMorphTargetWeights", _wrap_iAnimatedMesh_ClearMorphTargetWeights},
 {"cspacec::iAnimatedMeshSubMesh_GetFactorySubMesh", _wrap_iAnimatedMeshSubMesh_GetFactorySubMesh},
 {"cspacec::iAnimatedMeshSubMesh_SetRendering", _wrap_iAnimatedMeshSubMesh_SetRendering},
 {"cspacec::iAnimatedMeshSubMesh_IsRendering", _wrap_iAnimatedMeshSubMesh_IsRendering},
