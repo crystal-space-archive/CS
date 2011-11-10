@@ -388794,10 +388794,10 @@ XS(_wrap_iPen_Write) {
     arg4 = static_cast< uint >(val4);
     res5 = SWIG_AsCharPtrAndSize(ST(4), &buf5, NULL, &alloc5);
     if (!SWIG_IsOK(res5)) {
-      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iPen_Write" "', argument " "5"" of type '" "char *""'");
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iPen_Write" "', argument " "5"" of type '" "char const *""'");
     }
     arg5 = reinterpret_cast< char * >(buf5);
-    (arg1)->Write(arg2,arg3,arg4,arg5);
+    (arg1)->Write(arg2,arg3,arg4,(char const *)arg5);
     
     
     
@@ -388894,10 +388894,10 @@ XS(_wrap_iPen_WriteBoxed) {
     arg8 = static_cast< uint >(val8);
     res9 = SWIG_AsCharPtrAndSize(ST(8), &buf9, NULL, &alloc9);
     if (!SWIG_IsOK(res9)) {
-      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iPen_WriteBoxed" "', argument " "9"" of type '" "char *""'");
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iPen_WriteBoxed" "', argument " "9"" of type '" "char const *""'");
     }
     arg9 = reinterpret_cast< char * >(buf9);
-    (arg1)->WriteBoxed(arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9);
+    (arg1)->WriteBoxed(arg2,arg3,arg4,arg5,arg6,arg7,arg8,(char const *)arg9);
     
     
     
@@ -390622,10 +390622,10 @@ XS(_wrap_csPen_Write) {
     arg4 = static_cast< uint >(val4);
     res5 = SWIG_AsCharPtrAndSize(ST(4), &buf5, NULL, &alloc5);
     if (!SWIG_IsOK(res5)) {
-      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csPen_Write" "', argument " "5"" of type '" "char *""'");
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csPen_Write" "', argument " "5"" of type '" "char const *""'");
     }
     arg5 = reinterpret_cast< char * >(buf5);
-    (arg1)->Write(arg2,arg3,arg4,arg5);
+    (arg1)->Write(arg2,arg3,arg4,(char const *)arg5);
     
     
     
@@ -390722,10 +390722,10 @@ XS(_wrap_csPen_WriteBoxed) {
     arg8 = static_cast< uint >(val8);
     res9 = SWIG_AsCharPtrAndSize(ST(8), &buf9, NULL, &alloc9);
     if (!SWIG_IsOK(res9)) {
-      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "csPen_WriteBoxed" "', argument " "9"" of type '" "char *""'");
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "csPen_WriteBoxed" "', argument " "9"" of type '" "char const *""'");
     }
     arg9 = reinterpret_cast< char * >(buf9);
-    (arg1)->WriteBoxed(arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9);
+    (arg1)->WriteBoxed(arg2,arg3,arg4,arg5,arg6,arg7,arg8,(char const *)arg9);
     
     
     
@@ -390747,24 +390747,6 @@ XS(_wrap_csPen_WriteBoxed) {
     
     
     if (alloc9 == SWIG_NEWOBJ) delete[] buf9;
-    SWIG_croak_null();
-  }
-}
-
-
-XS(_wrap_new_csMemoryPen) {
-  {
-    int argvi = 0;
-    csMemoryPen *result = 0 ;
-    dXSARGS;
-    
-    if ((items < 0) || (items > 0)) {
-      SWIG_croak("Usage: new_csMemoryPen();");
-    }
-    result = (csMemoryPen *)new csMemoryPen();
-    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csMemoryPen, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
-    XSRETURN(argvi);
-  fail:
     SWIG_croak_null();
   }
 }
@@ -408190,7 +408172,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csPen_DrawTriangle", _wrap_csPen_DrawTriangle},
 {"cspacec::csPen_Write", _wrap_csPen_Write},
 {"cspacec::csPen_WriteBoxed", _wrap_csPen_WriteBoxed},
-{"cspacec::new_csMemoryPen", _wrap_new_csMemoryPen},
 {"cspacec::delete_csMemoryPen", _wrap_delete_csMemoryPen},
 {"cspacec::csMemoryPen_Clear", _wrap_csMemoryPen_Clear},
 {"cspacec::csMemoryPen_Draw", _wrap_csMemoryPen_Draw},
