@@ -32195,6 +32195,208 @@ XS(_wrap_iFile_GetAllData) {
 }
 
 
+XS(_wrap_iFile_GetPartialData__SWIG_0) {
+  {
+    iFile *arg1 = (iFile *) 0 ;
+    size_t arg2 ;
+    size_t arg3 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    size_t val3 ;
+    int ecode3 = 0 ;
+    int argvi = 0;
+    SwigValueWrapper< csPtr< iDataBuffer > > result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iFile_GetPartialData(self,offset,size);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iFile, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iFile_GetPartialData" "', argument " "1"" of type '" "iFile *""'"); 
+    }
+    arg1 = reinterpret_cast< iFile * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iFile_GetPartialData" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iFile_GetPartialData" "', argument " "3"" of type '" "size_t""'");
+    } 
+    arg3 = static_cast< size_t >(val3);
+    result = (arg1)->GetPartialData(arg2,arg3);
+    {
+      csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iDataBuffer*) rf, SWIGTYPE_p_iDataBuffer, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iFile_GetPartialData__SWIG_1) {
+  {
+    iFile *arg1 = (iFile *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    SwigValueWrapper< csPtr< iDataBuffer > > result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iFile_GetPartialData(self,offset);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iFile, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iFile_GetPartialData" "', argument " "1"" of type '" "iFile *""'"); 
+    }
+    arg1 = reinterpret_cast< iFile * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iFile_GetPartialData" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (arg1)->GetPartialData(arg2);
+    {
+      csRef<iDataBuffer> rf ((csPtr<iDataBuffer>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iDataBuffer*) rf, SWIGTYPE_p_iDataBuffer, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iFile_GetPartialData) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iFile, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iFile, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iFile_GetPartialData__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iFile_GetPartialData__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iFile_GetPartialData'");
+  XSRETURN(0);
+}
+
+
 XS(_wrap_iFile_scfGetVersion) {
   {
     int argvi = 0;
@@ -402555,6 +402757,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iFile_GetPos", _wrap_iFile_GetPos},
 {"cspacec::iFile_SetPos", _wrap_iFile_SetPos},
 {"cspacec::iFile_GetAllData", _wrap_iFile_GetAllData},
+{"cspacec::iFile_GetPartialData", _wrap_iFile_GetPartialData},
 {"cspacec::iFile_scfGetVersion", _wrap_iFile_scfGetVersion},
 {"cspacec::delete_iFile", _wrap_delete_iFile},
 {"cspacec::iVFS_ChDir", _wrap_iVFS_ChDir},
