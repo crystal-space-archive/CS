@@ -1532,20 +1532,20 @@
 				RelativePath="..\..\mk\msvc\plugin_impl.cpp">
 			</File>
 			<File
-				RelativePath="..\..\plugins\editor\damn\damnpanel.cpp">
+				RelativePath="..\..\plugins\editor\damn\damnresourcemanager.cpp">
 			</File>
 			<File
-				RelativePath="..\..\plugins\editor\damn\damnresourcemanager.cpp">
+				RelativePath="..\..\plugins\editor\damn\damnspace.cpp">
 			</File>
 		</Filter>
 		<Filter
 			Name="Header Files"
 			Filter="">
 			<File
-				RelativePath="..\..\plugins\editor\damn\damnpanel.h">
+				RelativePath="..\..\plugins\editor\damn\damnresourcemanager.h">
 			</File>
 			<File
-				RelativePath="..\..\plugins\editor\damn\damnresourcemanager.h">
+				RelativePath="..\..\plugins\editor\damn\damnspace.h">
 			</File>
 		</Filter>
 		<Filter
