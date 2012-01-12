@@ -412567,9 +412567,6 @@ XS(SWIG_init) {
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(0x00000400)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_iTextureManager, (void*) "cspace::iTextureManager");
-    SV *sv = get_sv((char*) SWIG_prefix "CS_MATERIAL_VARNAME_FLATCOLOR", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_FromCharPtr("mat flatcolor"));
-    SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_MATERIAL_TEXTURE_DIFFUSE", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_FromCharPtr("tex diffuse"));
     SvREADONLY_on(sv);
