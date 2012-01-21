@@ -33,4 +33,12 @@
   <block location="cg:fragmentMain">
     ModelView = fragmentIn.ModelView;
   </block>
+
+  <block location="glsl:vertexMain">
+    ModelView = gl_ModelViewMatrix;
+  </block>
+  
+  <block location="glsl:fragmentMain">
+    ModelView = gl_ModelViewMatrix;
+  </block>
 </input>
