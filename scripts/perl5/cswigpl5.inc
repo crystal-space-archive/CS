@@ -388177,10 +388177,10 @@ XS(_wrap_delete_GeneralMeshBuilder) {
 XS(_wrap_csPenCoordinate_x_set) {
   {
     csPenCoordinate *arg1 = (csPenCoordinate *) 0 ;
-    uint arg2 ;
+    int arg2 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -388193,11 +388193,11 @@ XS(_wrap_csPenCoordinate_x_set) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPenCoordinate_x_set" "', argument " "1"" of type '" "csPenCoordinate *""'"); 
     }
     arg1 = reinterpret_cast< csPenCoordinate * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPenCoordinate_x_set" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPenCoordinate_x_set" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
+    arg2 = static_cast< int >(val2);
     if (arg1) (arg1)->x = arg2;
     
     
@@ -388217,7 +388217,7 @@ XS(_wrap_csPenCoordinate_x_get) {
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
-    uint result;
+    int result;
     dXSARGS;
     
     if ((items < 1) || (items > 1)) {
@@ -388228,8 +388228,8 @@ XS(_wrap_csPenCoordinate_x_get) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPenCoordinate_x_get" "', argument " "1"" of type '" "csPenCoordinate *""'"); 
     }
     arg1 = reinterpret_cast< csPenCoordinate * >(argp1);
-    result = (uint) ((arg1)->x);
-    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    result = (int) ((arg1)->x);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -388242,10 +388242,10 @@ XS(_wrap_csPenCoordinate_x_get) {
 XS(_wrap_csPenCoordinate_y_set) {
   {
     csPenCoordinate *arg1 = (csPenCoordinate *) 0 ;
-    uint arg2 ;
+    int arg2 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -388258,11 +388258,11 @@ XS(_wrap_csPenCoordinate_y_set) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPenCoordinate_y_set" "', argument " "1"" of type '" "csPenCoordinate *""'"); 
     }
     arg1 = reinterpret_cast< csPenCoordinate * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPenCoordinate_y_set" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPenCoordinate_y_set" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
+    arg2 = static_cast< int >(val2);
     if (arg1) (arg1)->y = arg2;
     
     
@@ -388282,7 +388282,7 @@ XS(_wrap_csPenCoordinate_y_get) {
     void *argp1 = 0 ;
     int res1 = 0 ;
     int argvi = 0;
-    uint result;
+    int result;
     dXSARGS;
     
     if ((items < 1) || (items > 1)) {
@@ -388293,8 +388293,8 @@ XS(_wrap_csPenCoordinate_y_get) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPenCoordinate_y_get" "', argument " "1"" of type '" "csPenCoordinate *""'"); 
     }
     arg1 = reinterpret_cast< csPenCoordinate * >(argp1);
-    result = (uint) ((arg1)->y);
-    ST(argvi) = SWIG_From_unsigned_SS_long  SWIG_PERL_CALL_ARGS_1(static_cast< unsigned long >(result)); argvi++ ;
+    result = (int) ((arg1)->y);
+    ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
     
     XSRETURN(argvi);
   fail:
@@ -388306,11 +388306,11 @@ XS(_wrap_csPenCoordinate_y_get) {
 
 XS(_wrap_new_csPenCoordinate) {
   {
-    uint arg1 ;
-    uint arg2 ;
-    unsigned long val1 ;
+    int arg1 ;
+    int arg2 ;
+    int val1 ;
     int ecode1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
     int argvi = 0;
     csPenCoordinate *result = 0 ;
@@ -388319,16 +388319,16 @@ XS(_wrap_new_csPenCoordinate) {
     if ((items < 2) || (items > 2)) {
       SWIG_croak("Usage: new_csPenCoordinate(x,y);");
     }
-    ecode1 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
+    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
     if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csPenCoordinate" "', argument " "1"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csPenCoordinate" "', argument " "1"" of type '" "int""'");
     } 
-    arg1 = static_cast< uint >(val1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    arg1 = static_cast< int >(val1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csPenCoordinate" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csPenCoordinate" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
+    arg2 = static_cast< int >(val2);
     result = (csPenCoordinate *)new csPenCoordinate(arg1,arg2);
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csPenCoordinate, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
     
@@ -388501,17 +388501,17 @@ XS(_wrap_csPenCoordinatePair_c2_get) {
 
 XS(_wrap_new_csPenCoordinatePair) {
   {
-    uint arg1 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    unsigned long val1 ;
+    int arg1 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int val1 ;
     int ecode1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
     int argvi = 0;
     csPenCoordinatePair *result = 0 ;
@@ -388520,26 +388520,26 @@ XS(_wrap_new_csPenCoordinatePair) {
     if ((items < 4) || (items > 4)) {
       SWIG_croak("Usage: new_csPenCoordinatePair(x1,y1,x2,y2);");
     }
-    ecode1 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
+    ecode1 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(0), &val1);
     if (!SWIG_IsOK(ecode1)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csPenCoordinatePair" "', argument " "1"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode1), "in method '" "new_csPenCoordinatePair" "', argument " "1"" of type '" "int""'");
     } 
-    arg1 = static_cast< uint >(val1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    arg1 = static_cast< int >(val1);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csPenCoordinatePair" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "new_csPenCoordinatePair" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "new_csPenCoordinatePair" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "new_csPenCoordinatePair" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "new_csPenCoordinatePair" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "new_csPenCoordinatePair" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
+    arg4 = static_cast< int >(val4);
     result = (csPenCoordinatePair *)new csPenCoordinatePair(arg1,arg2,arg3,arg4);
     ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csPenCoordinatePair, SWIG_OWNER | SWIG_SHADOW); argvi++ ;
     
@@ -389513,22 +389513,102 @@ XS(_wrap_csPen_SetTransform) {
 }
 
 
+XS(_wrap_csPen_ClipLine) {
+  {
+    csPen *arg1 = (csPen *) 0 ;
+    int *arg2 = 0 ;
+    int *arg3 = 0 ;
+    int *arg4 = 0 ;
+    int *arg5 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    void *argp5 = 0 ;
+    int res5 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: csPen_ClipLine(self,x1,y1,x2,y2);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csPen, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_ClipLine" "', argument " "1"" of type '" "csPen *""'"); 
+    }
+    arg1 = reinterpret_cast< csPen * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPen_ClipLine" "', argument " "2"" of type '" "int &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPen_ClipLine" "', argument " "2"" of type '" "int &""'"); 
+    }
+    arg2 = reinterpret_cast< int * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csPen_ClipLine" "', argument " "3"" of type '" "int &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPen_ClipLine" "', argument " "3"" of type '" "int &""'"); 
+    }
+    arg3 = reinterpret_cast< int * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csPen_ClipLine" "', argument " "4"" of type '" "int &""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPen_ClipLine" "', argument " "4"" of type '" "int &""'"); 
+    }
+    arg4 = reinterpret_cast< int * >(argp4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csPen_ClipLine" "', argument " "5"" of type '" "int &""'"); 
+    }
+    if (!argp5) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPen_ClipLine" "', argument " "5"" of type '" "int &""'"); 
+    }
+    arg5 = reinterpret_cast< int * >(argp5);
+    result = (bool)(arg1)->ClipLine(*arg2,*arg3,*arg4,*arg5);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csPen_DrawLine__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -389541,26 +389621,26 @@ XS(_wrap_csPen_DrawLine__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawLine" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawLine" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawLine" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawLine" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawLine" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawLine" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawLine" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawLine" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawLine" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
+    arg5 = static_cast< int >(val5);
     (arg1)->DrawLine(arg2,arg3,arg4,arg5);
     
     
@@ -389672,7 +389752,7 @@ XS(_wrap_csPen_DrawLine) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -389682,7 +389762,7 @@ XS(_wrap_csPen_DrawLine) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -389692,7 +389772,7 @@ XS(_wrap_csPen_DrawLine) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -389702,7 +389782,7 @@ XS(_wrap_csPen_DrawLine) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -389734,19 +389814,19 @@ XS(_wrap_csPen_DrawLine) {
 XS(_wrap_csPen_DrawThickLine) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -389759,26 +389839,26 @@ XS(_wrap_csPen_DrawThickLine) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawThickLine" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawThickLine" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawThickLine" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawThickLine" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawThickLine" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawThickLine" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawThickLine" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawThickLine" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawThickLine" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
+    arg5 = static_cast< int >(val5);
     (arg1)->DrawThickLine(arg2,arg3,arg4,arg5);
     
     
@@ -389881,13 +389961,13 @@ XS(_wrap_csPen_DrawThickLines) {
 XS(_wrap_csPen_DrawPoint__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
+    int arg2 ;
+    int arg3 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -389900,16 +389980,16 @@ XS(_wrap_csPen_DrawPoint__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawPoint" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawPoint" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawPoint" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawPoint" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawPoint" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
+    arg3 = static_cast< int >(val3);
     (arg1)->DrawPoint(arg2,arg3);
     
     
@@ -390017,7 +390097,7 @@ XS(_wrap_csPen_DrawPoint) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390027,7 +390107,7 @@ XS(_wrap_csPen_DrawPoint) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390059,19 +390139,19 @@ XS(_wrap_csPen_DrawPoint) {
 XS(_wrap_csPen_DrawRect__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -390084,26 +390164,26 @@ XS(_wrap_csPen_DrawRect__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawRect" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawRect" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawRect" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawRect" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawRect" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawRect" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawRect" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawRect" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawRect" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
+    arg5 = static_cast< int >(val5);
     (arg1)->DrawRect(arg2,arg3,arg4,arg5);
     
     
@@ -390215,7 +390295,7 @@ XS(_wrap_csPen_DrawRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390225,7 +390305,7 @@ XS(_wrap_csPen_DrawRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390235,7 +390315,7 @@ XS(_wrap_csPen_DrawRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390245,7 +390325,7 @@ XS(_wrap_csPen_DrawRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390277,20 +390357,20 @@ XS(_wrap_csPen_DrawRect) {
 XS(_wrap_csPen_DrawMiteredRect__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
     uint arg6 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
     unsigned long val6 ;
     int ecode6 = 0 ;
@@ -390305,26 +390385,26 @@ XS(_wrap_csPen_DrawMiteredRect__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawMiteredRect" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawMiteredRect" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawMiteredRect" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawMiteredRect" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawMiteredRect" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawMiteredRect" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawMiteredRect" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawMiteredRect" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawMiteredRect" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
+    arg5 = static_cast< int >(val5);
     ecode6 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
     if (!SWIG_IsOK(ecode6)) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_DrawMiteredRect" "', argument " "6"" of type '" "uint""'");
@@ -390463,7 +390543,7 @@ XS(_wrap_csPen_DrawMiteredRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390473,7 +390553,7 @@ XS(_wrap_csPen_DrawMiteredRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390483,7 +390563,7 @@ XS(_wrap_csPen_DrawMiteredRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390493,7 +390573,7 @@ XS(_wrap_csPen_DrawMiteredRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390535,20 +390615,20 @@ XS(_wrap_csPen_DrawMiteredRect) {
 XS(_wrap_csPen_DrawRoundedRect__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
     uint arg6 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
     unsigned long val6 ;
     int ecode6 = 0 ;
@@ -390563,26 +390643,26 @@ XS(_wrap_csPen_DrawRoundedRect__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawRoundedRect" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawRoundedRect" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawRoundedRect" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawRoundedRect" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawRoundedRect" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawRoundedRect" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawRoundedRect" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawRoundedRect" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawRoundedRect" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
+    arg5 = static_cast< int >(val5);
     ecode6 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
     if (!SWIG_IsOK(ecode6)) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_DrawRoundedRect" "', argument " "6"" of type '" "uint""'");
@@ -390721,7 +390801,7 @@ XS(_wrap_csPen_DrawRoundedRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390731,7 +390811,7 @@ XS(_wrap_csPen_DrawRoundedRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390741,7 +390821,7 @@ XS(_wrap_csPen_DrawRoundedRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390751,7 +390831,7 @@ XS(_wrap_csPen_DrawRoundedRect) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -390793,21 +390873,21 @@ XS(_wrap_csPen_DrawRoundedRect) {
 XS(_wrap_csPen_DrawArc__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
     float arg6 ;
     float arg7 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
     float val6 ;
     int ecode6 = 0 ;
@@ -390824,26 +390904,26 @@ XS(_wrap_csPen_DrawArc__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawArc" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawArc" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawArc" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawArc" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawArc" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawArc" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawArc" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawArc" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawArc" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
+    arg5 = static_cast< int >(val5);
     ecode6 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
     if (!SWIG_IsOK(ecode6)) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_DrawArc" "', argument " "6"" of type '" "float""'");
@@ -390880,20 +390960,20 @@ XS(_wrap_csPen_DrawArc__SWIG_0) {
 XS(_wrap_csPen_DrawArc__SWIG_1) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
     float arg6 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
     float val6 ;
     int ecode6 = 0 ;
@@ -390908,26 +390988,26 @@ XS(_wrap_csPen_DrawArc__SWIG_1) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawArc" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawArc" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawArc" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawArc" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawArc" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawArc" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawArc" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawArc" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawArc" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
+    arg5 = static_cast< int >(val5);
     ecode6 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
     if (!SWIG_IsOK(ecode6)) {
       SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_DrawArc" "', argument " "6"" of type '" "float""'");
@@ -390957,19 +391037,19 @@ XS(_wrap_csPen_DrawArc__SWIG_1) {
 XS(_wrap_csPen_DrawArc__SWIG_2) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -390982,26 +391062,26 @@ XS(_wrap_csPen_DrawArc__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawArc" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawArc" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawArc" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawArc" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawArc" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawArc" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawArc" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawArc" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawArc" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
+    arg5 = static_cast< int >(val5);
     (arg1)->DrawArc(arg2,arg3,arg4,arg5);
     
     
@@ -391313,7 +391393,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391323,7 +391403,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391333,7 +391413,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391343,7 +391423,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391374,7 +391454,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391384,7 +391464,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391394,7 +391474,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391404,7 +391484,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391445,7 +391525,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391455,7 +391535,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391465,7 +391545,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391475,7 +391555,7 @@ XS(_wrap_csPen_DrawArc) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391535,25 +391615,25 @@ XS(_wrap_csPen_DrawArc) {
 XS(_wrap_csPen_DrawTriangle__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
-    uint arg2 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
-    uint arg6 ;
-    uint arg7 ;
+    int arg2 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
+    int arg6 ;
+    int arg7 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
-    unsigned long val2 ;
+    int val2 ;
     int ecode2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
-    unsigned long val6 ;
+    int val6 ;
     int ecode6 = 0 ;
-    unsigned long val7 ;
+    int val7 ;
     int ecode7 = 0 ;
     int argvi = 0;
     dXSARGS;
@@ -391566,36 +391646,36 @@ XS(_wrap_csPen_DrawTriangle__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_DrawTriangle" "', argument " "1"" of type '" "csPen *""'"); 
     }
     arg1 = reinterpret_cast< csPen * >(argp1);
-    ecode2 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    ecode2 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
     if (!SWIG_IsOK(ecode2)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawTriangle" "', argument " "2"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_DrawTriangle" "', argument " "2"" of type '" "int""'");
     } 
-    arg2 = static_cast< uint >(val2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    arg2 = static_cast< int >(val2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawTriangle" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_DrawTriangle" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawTriangle" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_DrawTriangle" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawTriangle" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_DrawTriangle" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
-    ecode6 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    arg5 = static_cast< int >(val5);
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
     if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_DrawTriangle" "', argument " "6"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_DrawTriangle" "', argument " "6"" of type '" "int""'");
     } 
-    arg6 = static_cast< uint >(val6);
-    ecode7 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
+    arg6 = static_cast< int >(val6);
+    ecode7 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
     if (!SWIG_IsOK(ecode7)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csPen_DrawTriangle" "', argument " "7"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csPen_DrawTriangle" "', argument " "7"" of type '" "int""'");
     } 
-    arg7 = static_cast< uint >(val7);
+    arg7 = static_cast< int >(val7);
     (arg1)->DrawTriangle(arg2,arg3,arg4,arg5,arg6,arg7);
     
     
@@ -391755,7 +391835,7 @@ XS(_wrap_csPen_DrawTriangle) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(1), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391765,7 +391845,7 @@ XS(_wrap_csPen_DrawTriangle) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391775,7 +391855,7 @@ XS(_wrap_csPen_DrawTriangle) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391785,7 +391865,7 @@ XS(_wrap_csPen_DrawTriangle) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391795,7 +391875,7 @@ XS(_wrap_csPen_DrawTriangle) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391805,7 +391885,7 @@ XS(_wrap_csPen_DrawTriangle) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -391838,16 +391918,16 @@ XS(_wrap_csPen_Write__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
     iFont *arg2 = (iFont *) 0 ;
-    uint arg3 ;
-    uint arg4 ;
+    int arg3 ;
+    int arg4 ;
     char *arg5 = (char *) 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
     int res2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
     int res5 ;
     char *buf5 = 0 ;
@@ -391868,16 +391948,16 @@ XS(_wrap_csPen_Write__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPen_Write" "', argument " "2"" of type '" "iFont *""'"); 
     }
     arg2 = reinterpret_cast< iFont * >(argp2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_Write" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_Write" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_Write" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_Write" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
+    arg4 = static_cast< int >(val4);
     res5 = SWIG_AsCharPtrAndSize(ST(4), &buf5, NULL, &alloc5);
     if (!SWIG_IsOK(res5)) {
       SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csPen_Write" "', argument " "5"" of type '" "char const *""'");
@@ -392041,7 +392121,7 @@ XS(_wrap_csPen_Write) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -392051,7 +392131,7 @@ XS(_wrap_csPen_Write) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -392092,16 +392172,16 @@ XS(_wrap_csPen_WriteLines__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
     iFont *arg2 = (iFont *) 0 ;
-    uint arg3 ;
-    uint arg4 ;
+    int arg3 ;
+    int arg4 ;
     csStringArray *arg5 = 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 = 0 ;
     int res2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
     void *argp5 ;
     int res5 = 0 ;
@@ -392121,16 +392201,16 @@ XS(_wrap_csPen_WriteLines__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPen_WriteLines" "', argument " "2"" of type '" "iFont *""'"); 
     }
     arg2 = reinterpret_cast< iFont * >(argp2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_WriteLines" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_WriteLines" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_WriteLines" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_WriteLines" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
+    arg4 = static_cast< int >(val4);
     res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_csStringArray,  0 );
     if (!SWIG_IsOK(res5)) {
       SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csPen_WriteLines" "', argument " "5"" of type '" "csStringArray const &""'"); 
@@ -392300,7 +392380,7 @@ XS(_wrap_csPen_WriteLines) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -392310,7 +392390,7 @@ XS(_wrap_csPen_WriteLines) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -392352,10 +392432,10 @@ XS(_wrap_csPen_WriteBoxed__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
     iFont *arg2 = (iFont *) 0 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
-    uint arg6 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
+    int arg6 ;
     uint arg7 ;
     uint arg8 ;
     char *arg9 = (char *) 0 ;
@@ -392363,13 +392443,13 @@ XS(_wrap_csPen_WriteBoxed__SWIG_0) {
     int res1 = 0 ;
     void *argp2 = 0 ;
     int res2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
-    unsigned long val6 ;
+    int val6 ;
     int ecode6 = 0 ;
     unsigned long val7 ;
     int ecode7 = 0 ;
@@ -392394,26 +392474,26 @@ XS(_wrap_csPen_WriteBoxed__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPen_WriteBoxed" "', argument " "2"" of type '" "iFont *""'"); 
     }
     arg2 = reinterpret_cast< iFont * >(argp2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_WriteBoxed" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_WriteBoxed" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_WriteBoxed" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_WriteBoxed" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_WriteBoxed" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_WriteBoxed" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
-    ecode6 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    arg5 = static_cast< int >(val5);
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
     if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_WriteBoxed" "', argument " "6"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_WriteBoxed" "', argument " "6"" of type '" "int""'");
     } 
-    arg6 = static_cast< uint >(val6);
+    arg6 = static_cast< int >(val6);
     ecode7 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
     if (!SWIG_IsOK(ecode7)) {
       SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csPen_WriteBoxed" "', argument " "7"" of type '" "uint""'");
@@ -392635,7 +392715,7 @@ XS(_wrap_csPen_WriteBoxed) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -392645,7 +392725,7 @@ XS(_wrap_csPen_WriteBoxed) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -392655,7 +392735,7 @@ XS(_wrap_csPen_WriteBoxed) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -392665,7 +392745,7 @@ XS(_wrap_csPen_WriteBoxed) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -392726,10 +392806,10 @@ XS(_wrap_csPen_WriteLinesBoxed__SWIG_0) {
   {
     csPen *arg1 = (csPen *) 0 ;
     iFont *arg2 = (iFont *) 0 ;
-    uint arg3 ;
-    uint arg4 ;
-    uint arg5 ;
-    uint arg6 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
+    int arg6 ;
     uint arg7 ;
     uint arg8 ;
     csStringArray *arg9 = 0 ;
@@ -392737,13 +392817,13 @@ XS(_wrap_csPen_WriteLinesBoxed__SWIG_0) {
     int res1 = 0 ;
     void *argp2 = 0 ;
     int res2 = 0 ;
-    unsigned long val3 ;
+    int val3 ;
     int ecode3 = 0 ;
-    unsigned long val4 ;
+    int val4 ;
     int ecode4 = 0 ;
-    unsigned long val5 ;
+    int val5 ;
     int ecode5 = 0 ;
-    unsigned long val6 ;
+    int val6 ;
     int ecode6 = 0 ;
     unsigned long val7 ;
     int ecode7 = 0 ;
@@ -392767,26 +392847,26 @@ XS(_wrap_csPen_WriteLinesBoxed__SWIG_0) {
       SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPen_WriteLinesBoxed" "', argument " "2"" of type '" "iFont *""'"); 
     }
     arg2 = reinterpret_cast< iFont * >(argp2);
-    ecode3 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
     if (!SWIG_IsOK(ecode3)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_WriteLinesBoxed" "', argument " "3"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csPen_WriteLinesBoxed" "', argument " "3"" of type '" "int""'");
     } 
-    arg3 = static_cast< uint >(val3);
-    ecode4 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_WriteLinesBoxed" "', argument " "4"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csPen_WriteLinesBoxed" "', argument " "4"" of type '" "int""'");
     } 
-    arg4 = static_cast< uint >(val4);
-    ecode5 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_WriteLinesBoxed" "', argument " "5"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csPen_WriteLinesBoxed" "', argument " "5"" of type '" "int""'");
     } 
-    arg5 = static_cast< uint >(val5);
-    ecode6 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    arg5 = static_cast< int >(val5);
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
     if (!SWIG_IsOK(ecode6)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_WriteLinesBoxed" "', argument " "6"" of type '" "uint""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csPen_WriteLinesBoxed" "', argument " "6"" of type '" "int""'");
     } 
-    arg6 = static_cast< uint >(val6);
+    arg6 = static_cast< int >(val6);
     ecode7 = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
     if (!SWIG_IsOK(ecode7)) {
       SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csPen_WriteLinesBoxed" "', argument " "7"" of type '" "uint""'");
@@ -393014,7 +393094,7 @@ XS(_wrap_csPen_WriteLinesBoxed) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -393024,7 +393104,7 @@ XS(_wrap_csPen_WriteLinesBoxed) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -393034,7 +393114,7 @@ XS(_wrap_csPen_WriteLinesBoxed) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -393044,7 +393124,7 @@ XS(_wrap_csPen_WriteLinesBoxed) {
       _pi *= SWIG_MAXCASTRANK;
       {
         {
-          int res = SWIG_AsVal_unsigned_SS_long SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
+          int res = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), NULL);
           _v = SWIG_CheckState(res);
         }
       }
@@ -410482,6 +410562,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csPen_SetOrigin", _wrap_csPen_SetOrigin},
 {"cspacec::csPen_Translate", _wrap_csPen_Translate},
 {"cspacec::csPen_SetTransform", _wrap_csPen_SetTransform},
+{"cspacec::csPen_ClipLine", _wrap_csPen_ClipLine},
 {"cspacec::csPen_DrawLine", _wrap_csPen_DrawLine},
 {"cspacec::csPen_DrawThickLine", _wrap_csPen_DrawThickLine},
 {"cspacec::csPen_DrawLines", _wrap_csPen_DrawLines},
