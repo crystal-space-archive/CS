@@ -388436,6 +388436,53 @@ XS(_wrap_iPen_Translate) {
 }
 
 
+XS(_wrap_iPen_Rotate) {
+  {
+    iPen *arg1 = (iPen *) 0 ;
+    float *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float temp2 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    SV * _saved[1] ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iPen_Rotate(self,a);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iPen, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iPen_Rotate" "', argument " "1"" of type '" "iPen *""'"); 
+    }
+    arg1 = reinterpret_cast< iPen * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iPen_Rotate" "', argument " "2"" of type '" "float""'");
+    } 
+    temp2 = static_cast< float >(val2);
+    arg2 = &temp2;
+    _saved[0] = ST(1);
+    (arg1)->Rotate((float const &)*arg2);
+    
+    if (SWIG_IsTmpObj(res2)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1((*arg2)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res2) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg2), SWIGTYPE_p_float, new_flags); argvi++  ;
+    }
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iPen_DrawLine) {
   {
     iPen *arg1 = (iPen *) 0 ;
@@ -389987,6 +390034,53 @@ XS(_wrap_csPen_Translate) {
     arg2 = reinterpret_cast< csVector3 * >(argp2);
     (arg1)->Translate((csVector3 const &)*arg2);
     
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csPen_Rotate) {
+  {
+    csPen *arg1 = (csPen *) 0 ;
+    float *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float temp2 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    SV * _saved[1] ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csPen_Rotate(self,a);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csPen, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen_Rotate" "', argument " "1"" of type '" "csPen *""'"); 
+    }
+    arg1 = reinterpret_cast< csPen * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "csPen_Rotate" "', argument " "2"" of type '" "float""'");
+    } 
+    temp2 = static_cast< float >(val2);
+    arg2 = &temp2;
+    _saved[0] = ST(1);
+    (arg1)->Rotate((float const &)*arg2);
+    
+    if (SWIG_IsTmpObj(res2)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1((*arg2)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res2) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg2), SWIGTYPE_p_float, new_flags); argvi++  ;
+    }
     
     
     XSRETURN(argvi);
@@ -407301,6 +407395,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iPen_PopTransform", _wrap_iPen_PopTransform},
 {"cspacec::iPen_SetOrigin", _wrap_iPen_SetOrigin},
 {"cspacec::iPen_Translate", _wrap_iPen_Translate},
+{"cspacec::iPen_Rotate", _wrap_iPen_Rotate},
 {"cspacec::iPen_DrawLine", _wrap_iPen_DrawLine},
 {"cspacec::iPen_DrawPoint", _wrap_iPen_DrawPoint},
 {"cspacec::iPen_DrawRect", _wrap_iPen_DrawRect},
@@ -407327,6 +407422,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csPen_PopTransform", _wrap_csPen_PopTransform},
 {"cspacec::csPen_SetOrigin", _wrap_csPen_SetOrigin},
 {"cspacec::csPen_Translate", _wrap_csPen_Translate},
+{"cspacec::csPen_Rotate", _wrap_csPen_Rotate},
 {"cspacec::csPen_DrawLine", _wrap_csPen_DrawLine},
 {"cspacec::csPen_DrawThickLine", _wrap_csPen_DrawThickLine},
 {"cspacec::csPen_DrawPoint", _wrap_csPen_DrawPoint},
