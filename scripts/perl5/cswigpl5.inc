@@ -194004,7 +194004,7 @@ XS(_wrap_iGraphics2D_GetHWVendor) {
 }
 
 
-XS(_wrap_iGraphics2D_Draw3DLine__SWIG_0) {
+XS(_wrap_iGraphics2D_DrawLineProjected__SWIG_0) {
   {
     iGraphics2D *arg1 = (iGraphics2D *) 0 ;
     csVector3 *arg2 = 0 ;
@@ -194025,40 +194025,40 @@ XS(_wrap_iGraphics2D_Draw3DLine__SWIG_0) {
     dXSARGS;
     
     if ((items < 5) || (items > 5)) {
-      SWIG_croak("Usage: iGraphics2D_Draw3DLine(self,v1,v2,fov,color);");
+      SWIG_croak("Usage: iGraphics2D_DrawLineProjected(self,v1,v2,fov,color);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_Draw3DLine" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "1"" of type '" "iGraphics2D *""'"); 
     }
     arg1 = reinterpret_cast< iGraphics2D * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics2D_Draw3DLine" "', argument " "2"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "2"" of type '" "csVector3 const &""'"); 
     }
     if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_Draw3DLine" "', argument " "2"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_DrawLineProjected" "', argument " "2"" of type '" "csVector3 const &""'"); 
     }
     arg2 = reinterpret_cast< csVector3 * >(argp2);
     res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
     if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics2D_Draw3DLine" "', argument " "3"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "3"" of type '" "csVector3 const &""'"); 
     }
     if (!argp3) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_Draw3DLine" "', argument " "3"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_DrawLineProjected" "', argument " "3"" of type '" "csVector3 const &""'"); 
     }
     arg3 = reinterpret_cast< csVector3 * >(argp3);
     ecode4 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
     if (!SWIG_IsOK(ecode4)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGraphics2D_Draw3DLine" "', argument " "4"" of type '" "float""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "4"" of type '" "float""'");
     } 
     arg4 = static_cast< float >(val4);
     ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iGraphics2D_Draw3DLine" "', argument " "5"" of type '" "int""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "5"" of type '" "int""'");
     } 
     arg5 = static_cast< int >(val5);
-    (arg1)->Draw3DLine((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4,arg5);
+    (arg1)->DrawLineProjected((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4,arg5);
     
     
     
@@ -194077,7 +194077,7 @@ XS(_wrap_iGraphics2D_Draw3DLine__SWIG_0) {
 }
 
 
-XS(_wrap_iGraphics2D_Draw3DLine__SWIG_1) {
+XS(_wrap_iGraphics2D_DrawLineProjected__SWIG_1) {
   {
     iGraphics2D *arg1 = (iGraphics2D *) 0 ;
     csVector3 *arg2 = 0 ;
@@ -194098,43 +194098,43 @@ XS(_wrap_iGraphics2D_Draw3DLine__SWIG_1) {
     dXSARGS;
     
     if ((items < 5) || (items > 5)) {
-      SWIG_croak("Usage: iGraphics2D_Draw3DLine(self,v1,v2,projection,color);");
+      SWIG_croak("Usage: iGraphics2D_DrawLineProjected(self,v1,v2,projection,color);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_Draw3DLine" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "1"" of type '" "iGraphics2D *""'"); 
     }
     arg1 = reinterpret_cast< iGraphics2D * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics2D_Draw3DLine" "', argument " "2"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "2"" of type '" "csVector3 const &""'"); 
     }
     if (!argp2) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_Draw3DLine" "', argument " "2"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_DrawLineProjected" "', argument " "2"" of type '" "csVector3 const &""'"); 
     }
     arg2 = reinterpret_cast< csVector3 * >(argp2);
     res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
     if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics2D_Draw3DLine" "', argument " "3"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "3"" of type '" "csVector3 const &""'"); 
     }
     if (!argp3) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_Draw3DLine" "', argument " "3"" of type '" "csVector3 const &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_DrawLineProjected" "', argument " "3"" of type '" "csVector3 const &""'"); 
     }
     arg3 = reinterpret_cast< csVector3 * >(argp3);
     res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_CS__Math__Matrix4,  0 );
     if (!SWIG_IsOK(res4)) {
-      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGraphics2D_Draw3DLine" "', argument " "4"" of type '" "CS::Math::Matrix4 const &""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "4"" of type '" "CS::Math::Matrix4 const &""'"); 
     }
     if (!argp4) {
-      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_Draw3DLine" "', argument " "4"" of type '" "CS::Math::Matrix4 const &""'"); 
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_DrawLineProjected" "', argument " "4"" of type '" "CS::Math::Matrix4 const &""'"); 
     }
     arg4 = reinterpret_cast< CS::Math::Matrix4 * >(argp4);
     ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
     if (!SWIG_IsOK(ecode5)) {
-      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iGraphics2D_Draw3DLine" "', argument " "5"" of type '" "int""'");
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iGraphics2D_DrawLineProjected" "', argument " "5"" of type '" "int""'");
     } 
     arg5 = static_cast< int >(val5);
-    (arg1)->Draw3DLine((csVector3 const &)*arg2,(csVector3 const &)*arg3,(CS::Math::Matrix4 const &)*arg4,arg5);
+    (arg1)->DrawLineProjected((csVector3 const &)*arg2,(csVector3 const &)*arg3,(CS::Math::Matrix4 const &)*arg4,arg5);
     
     
     
@@ -194153,7 +194153,7 @@ XS(_wrap_iGraphics2D_Draw3DLine__SWIG_1) {
 }
 
 
-XS(_wrap_iGraphics2D_Draw3DLine) {
+XS(_wrap_iGraphics2D_DrawLineProjected) {
   dXSARGS;
   
   {
@@ -194279,13 +194279,13 @@ XS(_wrap_iGraphics2D_Draw3DLine) {
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics2D_Draw3DLine__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics2D_DrawLineProjected__SWIG_1); return;
     case 2:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics2D_Draw3DLine__SWIG_0); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics2D_DrawLineProjected__SWIG_0); return;
     }
   }
   
-  croak("No matching function for overloaded 'iGraphics2D_Draw3DLine'");
+  croak("No matching function for overloaded 'iGraphics2D_DrawLineProjected'");
   XSRETURN(0);
 }
 
@@ -407347,7 +407347,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics2D_GetHWRenderer", _wrap_iGraphics2D_GetHWRenderer},
 {"cspacec::iGraphics2D_GetHWGLVersion", _wrap_iGraphics2D_GetHWGLVersion},
 {"cspacec::iGraphics2D_GetHWVendor", _wrap_iGraphics2D_GetHWVendor},
-{"cspacec::iGraphics2D_Draw3DLine", _wrap_iGraphics2D_Draw3DLine},
+{"cspacec::iGraphics2D_DrawLineProjected", _wrap_iGraphics2D_DrawLineProjected},
 {"cspacec::iGraphics2D_scfGetVersion", _wrap_iGraphics2D_scfGetVersion},
 {"cspacec::delete_iGraphics2D", _wrap_delete_iGraphics2D},
 {"cspacec::csAlphaMode_autoAlphaMode_set", _wrap_csAlphaMode_autoAlphaMode_set},
@@ -413528,8 +413528,8 @@ XS(SWIG_init) {
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_NONE", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_NONE)));
     SvREADONLY_on(sv);
-    SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_LINEAR", TRUE | 0x2 | GV_ADDMULTI);
-    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_LINEAR)));
+    SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_LINEAR_CRYSTALSPACE", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_LINEAR_CRYSTALSPACE)));
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_CRYSTALSPACE", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_CRYSTALSPACE)));
@@ -413539,6 +413539,9 @@ XS(SWIG_init) {
     SvREADONLY_on(sv);
     SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_EXP2", TRUE | 0x2 | GV_ADDMULTI);
     sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_EXP2)));
+    SvREADONLY_on(sv);
+    SV *sv = get_sv((char*) SWIG_prefix "CS_FOG_MODE_LINEAR", TRUE | 0x2 | GV_ADDMULTI);
+    sv_setsv(sv, SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(CS_FOG_MODE_LINEAR)));
     SvREADONLY_on(sv);
   SWIG_TypeClientData(SWIGTYPE_p_csFog, (void*) "cspace::csFog");
   SWIG_TypeClientData(SWIGTYPE_p_iSectorCallback, (void*) "cspace::iSectorCallback");
