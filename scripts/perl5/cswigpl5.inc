@@ -54386,7 +54386,7 @@ XS(_wrap_iClipper2D_Clip__SWIG_0) {
     arg1 = reinterpret_cast< iClipper2D * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csVector2, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iClipper2D_Clip" "', argument " "2"" of type '" "csVector2 *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iClipper2D_Clip" "', argument " "2"" of type '" "csVector2 const *""'"); 
     }
     arg2 = reinterpret_cast< csVector2 * >(argp2);
     ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
@@ -54407,7 +54407,7 @@ XS(_wrap_iClipper2D_Clip__SWIG_0) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iClipper2D_Clip" "', argument " "5"" of type '" "size_t &""'"); 
     }
     arg5 = reinterpret_cast< size_t * >(argp5);
-    result = (arg1)->Clip(arg2,arg3,arg4,*arg5);
+    result = (arg1)->Clip((csVector2 const *)arg2,arg3,arg4,*arg5);
     ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
@@ -54460,7 +54460,7 @@ XS(_wrap_iClipper2D_Clip__SWIG_1) {
     arg1 = reinterpret_cast< iClipper2D * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csVector2, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iClipper2D_Clip" "', argument " "2"" of type '" "csVector2 *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iClipper2D_Clip" "', argument " "2"" of type '" "csVector2 const *""'"); 
     }
     arg2 = reinterpret_cast< csVector2 * >(argp2);
     ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
@@ -54489,7 +54489,7 @@ XS(_wrap_iClipper2D_Clip__SWIG_1) {
       SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iClipper2D_Clip" "', argument " "6"" of type '" "csBox2 &""'"); 
     }
     arg6 = reinterpret_cast< csBox2 * >(argp6);
-    result = (arg1)->Clip(arg2,arg3,arg4,*arg5,*arg6);
+    result = (arg1)->Clip((csVector2 const *)arg2,arg3,arg4,*arg5,*arg6);
     ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
@@ -54544,7 +54544,7 @@ XS(_wrap_iClipper2D_Clip__SWIG_2) {
     arg1 = reinterpret_cast< iClipper2D * >(argp1);
     res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csVector2, 0 |  0 );
     if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iClipper2D_Clip" "', argument " "2"" of type '" "csVector2 *""'"); 
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iClipper2D_Clip" "', argument " "2"" of type '" "csVector2 const *""'"); 
     }
     arg2 = reinterpret_cast< csVector2 * >(argp2);
     ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
@@ -54570,7 +54570,7 @@ XS(_wrap_iClipper2D_Clip__SWIG_2) {
       SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iClipper2D_Clip" "', argument " "6"" of type '" "csVertexStatus *""'"); 
     }
     arg6 = reinterpret_cast< csVertexStatus * >(argp6);
-    result = (arg1)->Clip(arg2,arg3,arg4,*arg5,arg6);
+    result = (arg1)->Clip((csVector2 const *)arg2,arg3,arg4,*arg5,arg6);
     ST(argvi) = SWIG_NewPointerObj((new uint8(static_cast< const uint8& >(result))), SWIGTYPE_p_uint8_t, SWIG_POINTER_OWN | 0); argvi++ ;
     
     
