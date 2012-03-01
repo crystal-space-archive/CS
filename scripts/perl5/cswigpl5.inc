@@ -394066,6 +394066,77 @@ XS(_wrap_csPen3D_SetTransform) {
 }
 
 
+XS(_wrap_csPen3D_SetLocal2ObjectTransform) {
+  {
+    csPen3D *arg1 = (csPen3D *) 0 ;
+    csReversibleTransform *arg2 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csPen3D_SetLocal2ObjectTransform(self,trans);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csPen3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen3D_SetLocal2ObjectTransform" "', argument " "1"" of type '" "csPen3D *""'"); 
+    }
+    arg1 = reinterpret_cast< csPen3D * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csReversibleTransform,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csPen3D_SetLocal2ObjectTransform" "', argument " "2"" of type '" "csReversibleTransform const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csPen3D_SetLocal2ObjectTransform" "', argument " "2"" of type '" "csReversibleTransform const &""'"); 
+    }
+    arg2 = reinterpret_cast< csReversibleTransform * >(argp2);
+    (arg1)->SetLocal2ObjectTransform((csReversibleTransform const &)*arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csPen3D_GetLocal2ObjectTransform) {
+  {
+    csPen3D *arg1 = (csPen3D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csReversibleTransform *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csPen3D_GetLocal2ObjectTransform(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csPen3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csPen3D_GetLocal2ObjectTransform" "', argument " "1"" of type '" "csPen3D const *""'"); 
+    }
+    arg1 = reinterpret_cast< csPen3D * >(argp1);
+    {
+      csReversibleTransform const &_result_ref = ((csPen3D const *)arg1)->GetLocal2ObjectTransform();
+      result = (csReversibleTransform *) &_result_ref;
+    }
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csReversibleTransform, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csPen3D_DrawLine__SWIG_0) {
   {
     csPen3D *arg1 = (csPen3D *) 0 ;
@@ -410876,6 +410947,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csPen3D_SetMixMode", _wrap_csPen3D_SetMixMode},
 {"cspacec::csPen3D_SetColor", _wrap_csPen3D_SetColor},
 {"cspacec::csPen3D_SetTransform", _wrap_csPen3D_SetTransform},
+{"cspacec::csPen3D_SetLocal2ObjectTransform", _wrap_csPen3D_SetLocal2ObjectTransform},
+{"cspacec::csPen3D_GetLocal2ObjectTransform", _wrap_csPen3D_GetLocal2ObjectTransform},
 {"cspacec::csPen3D_DrawLine", _wrap_csPen3D_DrawLine},
 {"cspacec::csPen3D_DrawLines", _wrap_csPen3D_DrawLines},
 {"cspacec::csPen3D_DrawBox", _wrap_csPen3D_DrawBox},
