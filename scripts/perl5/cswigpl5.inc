@@ -171951,6 +171951,71 @@ XS(_wrap_delete_iBlob) {
 }
 
 
+XS(_wrap_iBlobViewPort_SetScrollSpeed) {
+  {
+    iBlobViewPort *arg1 = (iBlobViewPort *) 0 ;
+    float arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    float val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iBlobViewPort_SetScrollSpeed(self,factor);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iBlobViewPort, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBlobViewPort_SetScrollSpeed" "', argument " "1"" of type '" "iBlobViewPort *""'"); 
+    }
+    arg1 = reinterpret_cast< iBlobViewPort * >(argp1);
+    ecode2 = SWIG_AsVal_float SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iBlobViewPort_SetScrollSpeed" "', argument " "2"" of type '" "float""'");
+    } 
+    arg2 = static_cast< float >(val2);
+    (arg1)->SetScrollSpeed(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iBlobViewPort_GetScrollSpeed) {
+  {
+    iBlobViewPort *arg1 = (iBlobViewPort *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iBlobViewPort_GetScrollSpeed(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iBlobViewPort, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iBlobViewPort_GetScrollSpeed" "', argument " "1"" of type '" "iBlobViewPort const *""'"); 
+    }
+    arg1 = reinterpret_cast< iBlobViewPort * >(argp1);
+    result = (float)((iBlobViewPort const *)arg1)->GetScrollSpeed();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iBlobViewPort_Scroll) {
   {
     iBlobViewPort *arg1 = (iBlobViewPort *) 0 ;
@@ -412286,6 +412351,8 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iBlob_StopAnimations", _wrap_iBlob_StopAnimations},
 {"cspacec::iBlob_scfGetVersion", _wrap_iBlob_scfGetVersion},
 {"cspacec::delete_iBlob", _wrap_delete_iBlob},
+{"cspacec::iBlobViewPort_SetScrollSpeed", _wrap_iBlobViewPort_SetScrollSpeed},
+{"cspacec::iBlobViewPort_GetScrollSpeed", _wrap_iBlobViewPort_GetScrollSpeed},
 {"cspacec::iBlobViewPort_Scroll", _wrap_iBlobViewPort_Scroll},
 {"cspacec::iBlobViewPort_GetScrollX", _wrap_iBlobViewPort_GetScrollX},
 {"cspacec::iBlobViewPort_GetScrollY", _wrap_iBlobViewPort_GetScrollY},
