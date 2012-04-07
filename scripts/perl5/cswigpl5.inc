@@ -2579,6 +2579,10 @@ SWIGEXPORT void SWIG_init (CV *cv, CPerlObj *);
 
 #include "crystalspace.h"
 
+// Deprecated gmeshskelanim interfaces
+#include "imesh/gmeshskel2.h"
+#include "imesh/skeleton.h"
+
 
 SWIGINTERNINLINE SV *
 SWIG_FromCharPtrAndSize(const char* carray, size_t size)
@@ -2994,6 +2998,7 @@ SWIGINTERN csWrapPtr iBase_QueryInterface(iBase *self,char const *iface,int ifac
       return csWrapPtr (iface, iface_ver, csPtr<iBase> (0));
   }
 SWIGINTERN int iBase_scfGetVersion(){ return scfInterfaceTraits<iBase>::GetVersion(); }
+SWIGINTERN char const *iBase_scfGetName(){ return scfInterfaceTraits<iBase>::GetName(); }
 
 SWIGINTERN int
 SWIG_AsVal_bool SWIG_PERL_DECL_ARGS_2(SV *obj, bool* val)
@@ -3012,12 +3017,16 @@ SWIG_AsVal_bool SWIG_PERL_DECL_ARGS_2(SV *obj, bool* val)
 }
 
 SWIGINTERN int iSCF_scfGetVersion(){ return scfInterfaceTraits<iSCF>::GetVersion(); }
+SWIGINTERN char const *iSCF_scfGetName(){ return scfInterfaceTraits<iSCF>::GetName(); }
 SWIGINTERN void delete_iSCF(iSCF *self){ if (self) self->DecRef (); }
 SWIGINTERN int iFactory_scfGetVersion(){ return scfInterfaceTraits<iFactory>::GetVersion(); }
+SWIGINTERN char const *iFactory_scfGetName(){ return scfInterfaceTraits<iFactory>::GetName(); }
 SWIGINTERN void delete_iFactory(iFactory *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDebugHelper_scfGetVersion(){ return scfInterfaceTraits<iDebugHelper>::GetVersion(); }
+SWIGINTERN char const *iDebugHelper_scfGetName(){ return scfInterfaceTraits<iDebugHelper>::GetName(); }
 SWIGINTERN void delete_iDebugHelper(iDebugHelper *self){ if (self) self->DecRef (); }
 SWIGINTERN int iCommandLineParser_scfGetVersion(){ return scfInterfaceTraits<iCommandLineParser>::GetVersion(); }
+SWIGINTERN char const *iCommandLineParser_scfGetName(){ return scfInterfaceTraits<iCommandLineParser>::GetName(); }
 SWIGINTERN void delete_iCommandLineParser(iCommandLineParser *self){ if (self) self->DecRef (); }
 
 SWIGINTERN int
@@ -3054,8 +3063,10 @@ SWIG_From_float  SWIG_PERL_DECL_ARGS_1(float value)
 SWIGINTERN csColor csColor_operator_Sa_(csColor const *self,csColor const &c){ return *self + c; }
 SWIGINTERN csColor csColor_operator_Ss_(csColor const *self,csColor const &c){ return *self - c; }
 SWIGINTERN int iStringSet_scfGetVersion(){ return scfInterfaceTraits<iStringSet>::GetVersion(); }
+SWIGINTERN char const *iStringSet_scfGetName(){ return scfInterfaceTraits<iStringSet>::GetName(); }
 SWIGINTERN void delete_iStringSet(iStringSet *self){ if (self) self->DecRef (); }
 SWIGINTERN int iString_scfGetVersion(){ return scfInterfaceTraits<iString>::GetVersion(); }
+SWIGINTERN char const *iString_scfGetName(){ return scfInterfaceTraits<iString>::GetName(); }
 SWIGINTERN void delete_iString(iString *self){ if (self) self->DecRef (); }
 
 SWIGINTERN int
@@ -3117,14 +3128,19 @@ SWIG_AsVal_unsigned_SS_char SWIG_PERL_DECL_ARGS_2(SV * obj, unsigned char *val)
 }
 
 SWIGINTERN int iReporterListener_scfGetVersion(){ return scfInterfaceTraits<iReporterListener>::GetVersion(); }
+SWIGINTERN char const *iReporterListener_scfGetName(){ return scfInterfaceTraits<iReporterListener>::GetName(); }
 SWIGINTERN void delete_iReporterListener(iReporterListener *self){ if (self) self->DecRef (); }
 SWIGINTERN int iReporterIterator_scfGetVersion(){ return scfInterfaceTraits<iReporterIterator>::GetVersion(); }
+SWIGINTERN char const *iReporterIterator_scfGetName(){ return scfInterfaceTraits<iReporterIterator>::GetName(); }
 SWIGINTERN void delete_iReporterIterator(iReporterIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iReporter_scfGetVersion(){ return scfInterfaceTraits<iReporter>::GetVersion(); }
+SWIGINTERN char const *iReporter_scfGetName(){ return scfInterfaceTraits<iReporter>::GetName(); }
 SWIGINTERN void delete_iReporter(iReporter *self){ if (self) self->DecRef (); }
 SWIGINTERN int iComponent_scfGetVersion(){ return scfInterfaceTraits<iComponent>::GetVersion(); }
+SWIGINTERN char const *iComponent_scfGetName(){ return scfInterfaceTraits<iComponent>::GetName(); }
 SWIGINTERN void delete_iComponent(iComponent *self){ if (self) self->DecRef (); }
 SWIGINTERN int iCacheManager_scfGetVersion(){ return scfInterfaceTraits<iCacheManager>::GetVersion(); }
+SWIGINTERN char const *iCacheManager_scfGetName(){ return scfInterfaceTraits<iCacheManager>::GetName(); }
 SWIGINTERN void delete_iCacheManager(iCacheManager *self){ if (self) self->DecRef (); }
 
 SWIGINTERNINLINE SV *
@@ -3134,16 +3150,20 @@ SWIG_From_char  SWIG_PERL_DECL_ARGS_1(char c)
 }
 
 SWIGINTERN int iFile_scfGetVersion(){ return scfInterfaceTraits<iFile>::GetVersion(); }
+SWIGINTERN char const *iFile_scfGetName(){ return scfInterfaceTraits<iFile>::GetName(); }
 SWIGINTERN void delete_iFile(iFile *self){ if (self) self->DecRef (); }
 SWIGINTERN int iVFS_scfGetVersion(){ return scfInterfaceTraits<iVFS>::GetVersion(); }
+SWIGINTERN char const *iVFS_scfGetName(){ return scfInterfaceTraits<iVFS>::GetName(); }
 SWIGINTERN void delete_iVFS(iVFS *self){ if (self) self->DecRef (); }
 SWIGINTERN csWrapPtr iObject_GetChild__SWIG_0(iObject *self,char const *iface,int iface_ver,char const *name=0){
     return csWrapPtr (iface, iface_ver, csRef<iBase> (
       self->GetChild(iSCF::SCF->GetInterfaceID (iface), iface_ver, name)));
   }
 SWIGINTERN int iObject_scfGetVersion(){ return scfInterfaceTraits<iObject>::GetVersion(); }
+SWIGINTERN char const *iObject_scfGetName(){ return scfInterfaceTraits<iObject>::GetName(); }
 SWIGINTERN void delete_iObject(iObject *self){ if (self) self->DecRef (); }
 SWIGINTERN int iObjectIterator_scfGetVersion(){ return scfInterfaceTraits<iObjectIterator>::GetVersion(); }
+SWIGINTERN char const *iObjectIterator_scfGetName(){ return scfInterfaceTraits<iObjectIterator>::GetName(); }
 SWIGINTERN void delete_iObjectIterator(iObjectIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN csWrapPtr iObjectRegistry_Get__SWIG_1(iObjectRegistry *self,char const *iface,int iface_ver){
     csPtr<iBase> b (self->Get(iface, iSCF::SCF->GetInterfaceID(iface), 
@@ -3156,33 +3176,44 @@ SWIGINTERN csWrapPtr iObjectRegistry_Get__SWIG_2(iObjectRegistry *self,char cons
     return csWrapPtr (iface, iface_ver, b);
   }
 SWIGINTERN int iObjectRegistry_scfGetVersion(){ return scfInterfaceTraits<iObjectRegistry>::GetVersion(); }
+SWIGINTERN char const *iObjectRegistry_scfGetName(){ return scfInterfaceTraits<iObjectRegistry>::GetName(); }
 SWIGINTERN void delete_iObjectRegistry(iObjectRegistry *self){ if (self) self->DecRef (); }
 SWIGINTERN int iVirtualClock_scfGetVersion(){ return scfInterfaceTraits<iVirtualClock>::GetVersion(); }
+SWIGINTERN char const *iVirtualClock_scfGetName(){ return scfInterfaceTraits<iVirtualClock>::GetName(); }
 SWIGINTERN void delete_iVirtualClock(iVirtualClock *self){ if (self) self->DecRef (); }
 SWIGINTERN int iEventAttributeIterator_scfGetVersion(){ return scfInterfaceTraits<iEventAttributeIterator>::GetVersion(); }
+SWIGINTERN char const *iEventAttributeIterator_scfGetName(){ return scfInterfaceTraits<iEventAttributeIterator>::GetName(); }
 SWIGINTERN void delete_iEventAttributeIterator(iEventAttributeIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN csEventError iEvent_RetrieveString(iEvent *self,char const *name,char *&v){
 		return self->Retrieve(name,(const char *&)v);
 	}
 SWIGINTERN int iEvent_scfGetVersion(){ return scfInterfaceTraits<iEvent>::GetVersion(); }
+SWIGINTERN char const *iEvent_scfGetName(){ return scfInterfaceTraits<iEvent>::GetName(); }
 SWIGINTERN void delete_iEvent(iEvent *self){ if (self) self->DecRef (); }
 SWIGINTERN int iEventPlug_scfGetVersion(){ return scfInterfaceTraits<iEventPlug>::GetVersion(); }
+SWIGINTERN char const *iEventPlug_scfGetName(){ return scfInterfaceTraits<iEventPlug>::GetName(); }
 SWIGINTERN void delete_iEventPlug(iEventPlug *self){ if (self) self->DecRef (); }
 SWIGINTERN int iEventOutlet_scfGetVersion(){ return scfInterfaceTraits<iEventOutlet>::GetVersion(); }
+SWIGINTERN char const *iEventOutlet_scfGetName(){ return scfInterfaceTraits<iEventOutlet>::GetName(); }
 SWIGINTERN void delete_iEventOutlet(iEventOutlet *self){ if (self) self->DecRef (); }
 SWIGINTERN int iEventQueue_scfGetVersion(){ return scfInterfaceTraits<iEventQueue>::GetVersion(); }
+SWIGINTERN char const *iEventQueue_scfGetName(){ return scfInterfaceTraits<iEventQueue>::GetName(); }
 SWIGINTERN void delete_iEventQueue(iEventQueue *self){ if (self) self->DecRef (); }
 SWIGINTERN int iEventNameRegistry_scfGetVersion(){ return scfInterfaceTraits<iEventNameRegistry>::GetVersion(); }
+SWIGINTERN char const *iEventNameRegistry_scfGetName(){ return scfInterfaceTraits<iEventNameRegistry>::GetName(); }
 SWIGINTERN void delete_iEventNameRegistry(iEventNameRegistry *self){ if (self) self->DecRef (); }
 SWIGINTERN int iEventHandler_scfGetVersion(){ return scfInterfaceTraits<iEventHandler>::GetVersion(); }
+SWIGINTERN char const *iEventHandler_scfGetName(){ return scfInterfaceTraits<iEventHandler>::GetName(); }
 SWIGINTERN void delete_iEventHandler(iEventHandler *self){ if (self) self->DecRef (); }
 SWIGINTERN int iPluginIterator_scfGetVersion(){ return scfInterfaceTraits<iPluginIterator>::GetVersion(); }
+SWIGINTERN char const *iPluginIterator_scfGetName(){ return scfInterfaceTraits<iPluginIterator>::GetName(); }
 SWIGINTERN void delete_iPluginIterator(iPluginIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN csWrapPtr iPluginManager_LoadPlugin__SWIG_0(iPluginManager *self,char const *id,char const *iface,int iface_ver,bool init=true,bool report=true){
     return csWrapPtr (iface, iface_ver, csPtr<iBase> (self->LoadPlugin (id,
                                 init,report)));
   }
 SWIGINTERN int iPluginManager_scfGetVersion(){ return scfInterfaceTraits<iPluginManager>::GetVersion(); }
+SWIGINTERN char const *iPluginManager_scfGetName(){ return scfInterfaceTraits<iPluginManager>::GetName(); }
 SWIGINTERN void delete_iPluginManager(iPluginManager *self){ if (self) self->DecRef (); }
 
 SWIGINTERNINLINE SV *
@@ -3192,33 +3223,46 @@ SWIG_From_unsigned_SS_char  SWIG_PERL_DECL_ARGS_1(unsigned char value)
 }
 
 SWIGINTERN int iPath_scfGetVersion(){ return scfInterfaceTraits<iPath>::GetVersion(); }
+SWIGINTERN char const *iPath_scfGetName(){ return scfInterfaceTraits<iPath>::GetName(); }
 SWIGINTERN void delete_iPath(iPath *self){ if (self) self->DecRef (); }
 SWIGINTERN csVector3 *iTriangleMesh_GetVertexByIndex(iTriangleMesh *self,int index){ return &(self->GetVertices()[index]); }
 SWIGINTERN csTriangle *iTriangleMesh_GetTriangleByIndex(iTriangleMesh *self,int index){ return &(self->GetTriangles()[index]); }
 SWIGINTERN int iTriangleMesh_scfGetVersion(){ return scfInterfaceTraits<iTriangleMesh>::GetVersion(); }
+SWIGINTERN char const *iTriangleMesh_scfGetName(){ return scfInterfaceTraits<iTriangleMesh>::GetName(); }
 SWIGINTERN void delete_iTriangleMesh(iTriangleMesh *self){ if (self) self->DecRef (); }
 SWIGINTERN bool iKeyboardDriver_GetKeyState__SWIG_1(iKeyboardDriver *self,char const *key){ return self->GetKeyState ((int) key[0]); }
 SWIGINTERN int iKeyboardDriver_scfGetVersion(){ return scfInterfaceTraits<iKeyboardDriver>::GetVersion(); }
+SWIGINTERN char const *iKeyboardDriver_scfGetName(){ return scfInterfaceTraits<iKeyboardDriver>::GetName(); }
 SWIGINTERN void delete_iKeyboardDriver(iKeyboardDriver *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMouseDriver_scfGetVersion(){ return scfInterfaceTraits<iMouseDriver>::GetVersion(); }
+SWIGINTERN char const *iMouseDriver_scfGetName(){ return scfInterfaceTraits<iMouseDriver>::GetName(); }
 SWIGINTERN void delete_iMouseDriver(iMouseDriver *self){ if (self) self->DecRef (); }
 SWIGINTERN int iJoystickDriver_scfGetVersion(){ return scfInterfaceTraits<iJoystickDriver>::GetVersion(); }
+SWIGINTERN char const *iJoystickDriver_scfGetName(){ return scfInterfaceTraits<iJoystickDriver>::GetName(); }
 SWIGINTERN void delete_iJoystickDriver(iJoystickDriver *self){ if (self) self->DecRef (); }
 SWIGINTERN int iConfigFile_scfGetVersion(){ return scfInterfaceTraits<iConfigFile>::GetVersion(); }
+SWIGINTERN char const *iConfigFile_scfGetName(){ return scfInterfaceTraits<iConfigFile>::GetName(); }
 SWIGINTERN void delete_iConfigFile(iConfigFile *self){ if (self) self->DecRef (); }
 SWIGINTERN int iConfigIterator_scfGetVersion(){ return scfInterfaceTraits<iConfigIterator>::GetVersion(); }
+SWIGINTERN char const *iConfigIterator_scfGetName(){ return scfInterfaceTraits<iConfigIterator>::GetName(); }
 SWIGINTERN void delete_iConfigIterator(iConfigIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iConfigManager_scfGetVersion(){ return scfInterfaceTraits<iConfigManager>::GetVersion(); }
+SWIGINTERN char const *iConfigManager_scfGetName(){ return scfInterfaceTraits<iConfigManager>::GetName(); }
 SWIGINTERN void delete_iConfigManager(iConfigManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iStringArray_scfGetVersion(){ return scfInterfaceTraits<iStringArray>::GetVersion(); }
+SWIGINTERN char const *iStringArray_scfGetName(){ return scfInterfaceTraits<iStringArray>::GetName(); }
 SWIGINTERN void delete_iStringArray(iStringArray *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDocumentAttributeIterator_scfGetVersion(){ return scfInterfaceTraits<iDocumentAttributeIterator>::GetVersion(); }
+SWIGINTERN char const *iDocumentAttributeIterator_scfGetName(){ return scfInterfaceTraits<iDocumentAttributeIterator>::GetName(); }
 SWIGINTERN void delete_iDocumentAttributeIterator(iDocumentAttributeIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDocumentAttribute_scfGetVersion(){ return scfInterfaceTraits<iDocumentAttribute>::GetVersion(); }
+SWIGINTERN char const *iDocumentAttribute_scfGetName(){ return scfInterfaceTraits<iDocumentAttribute>::GetName(); }
 SWIGINTERN void delete_iDocumentAttribute(iDocumentAttribute *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDocumentNodeIterator_scfGetVersion(){ return scfInterfaceTraits<iDocumentNodeIterator>::GetVersion(); }
+SWIGINTERN char const *iDocumentNodeIterator_scfGetName(){ return scfInterfaceTraits<iDocumentNodeIterator>::GetName(); }
 SWIGINTERN void delete_iDocumentNodeIterator(iDocumentNodeIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDocumentNode_scfGetVersion(){ return scfInterfaceTraits<iDocumentNode>::GetVersion(); }
+SWIGINTERN char const *iDocumentNode_scfGetName(){ return scfInterfaceTraits<iDocumentNode>::GetName(); }
 SWIGINTERN void delete_iDocumentNode(iDocumentNode *self){ if (self) self->DecRef (); }
 SWIGINTERN scfString *iDocument_Write__SWIG_3(iDocument *self){
      scfString *dest_str = new scfString();
@@ -3226,10 +3270,13 @@ SWIGINTERN scfString *iDocument_Write__SWIG_3(iDocument *self){
      return dest_str;
   }
 SWIGINTERN int iDocument_scfGetVersion(){ return scfInterfaceTraits<iDocument>::GetVersion(); }
+SWIGINTERN char const *iDocument_scfGetName(){ return scfInterfaceTraits<iDocument>::GetName(); }
 SWIGINTERN void delete_iDocument(iDocument *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDocumentSystem_scfGetVersion(){ return scfInterfaceTraits<iDocumentSystem>::GetVersion(); }
+SWIGINTERN char const *iDocumentSystem_scfGetName(){ return scfInterfaceTraits<iDocumentSystem>::GetName(); }
 SWIGINTERN void delete_iDocumentSystem(iDocumentSystem *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDataBuffer_scfGetVersion(){ return scfInterfaceTraits<iDataBuffer>::GetVersion(); }
+SWIGINTERN char const *iDataBuffer_scfGetName(){ return scfInterfaceTraits<iDataBuffer>::GetName(); }
 SWIGINTERN void delete_iDataBuffer(iDataBuffer *self){ if (self) self->DecRef (); }
 
   /// note that these values are only valid until the next call.
@@ -3509,153 +3556,227 @@ object->GetChild instead\n");
   }
 
 SWIGINTERN int iMissingLoaderData_scfGetVersion(){ return scfInterfaceTraits<iMissingLoaderData>::GetVersion(); }
+SWIGINTERN char const *iMissingLoaderData_scfGetName(){ return scfInterfaceTraits<iMissingLoaderData>::GetName(); }
 SWIGINTERN void delete_iMissingLoaderData(iMissingLoaderData *self){ if (self) self->DecRef (); }
 SWIGINTERN int iLoader_scfGetVersion(){ return scfInterfaceTraits<iLoader>::GetVersion(); }
+SWIGINTERN char const *iLoader_scfGetName(){ return scfInterfaceTraits<iLoader>::GetName(); }
 SWIGINTERN void delete_iLoader(iLoader *self){ if (self) self->DecRef (); }
 SWIGINTERN int iLoaderPlugin_scfGetVersion(){ return scfInterfaceTraits<iLoaderPlugin>::GetVersion(); }
+SWIGINTERN char const *iLoaderPlugin_scfGetName(){ return scfInterfaceTraits<iLoaderPlugin>::GetName(); }
 SWIGINTERN void delete_iLoaderPlugin(iLoaderPlugin *self){ if (self) self->DecRef (); }
 SWIGINTERN int iBinaryLoaderPlugin_scfGetVersion(){ return scfInterfaceTraits<iBinaryLoaderPlugin>::GetVersion(); }
+SWIGINTERN char const *iBinaryLoaderPlugin_scfGetName(){ return scfInterfaceTraits<iBinaryLoaderPlugin>::GetName(); }
 SWIGINTERN void delete_iBinaryLoaderPlugin(iBinaryLoaderPlugin *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysData_scfGetVersion(){ return scfInterfaceTraits<iSndSysData>::GetVersion(); }
+SWIGINTERN char const *iSndSysData_scfGetName(){ return scfInterfaceTraits<iSndSysData>::GetName(); }
 SWIGINTERN void delete_iSndSysData(iSndSysData *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysSoftwareFilter3D_scfGetVersion(){ return scfInterfaceTraits<iSndSysSoftwareFilter3D>::GetVersion(); }
+SWIGINTERN char const *iSndSysSoftwareFilter3D_scfGetName(){ return scfInterfaceTraits<iSndSysSoftwareFilter3D>::GetName(); }
 SWIGINTERN void delete_iSndSysSoftwareFilter3D(iSndSysSoftwareFilter3D *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysListener_scfGetVersion(){ return scfInterfaceTraits<iSndSysListener>::GetVersion(); }
+SWIGINTERN char const *iSndSysListener_scfGetName(){ return scfInterfaceTraits<iSndSysListener>::GetName(); }
 SWIGINTERN void delete_iSndSysListener(iSndSysListener *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysLoader_scfGetVersion(){ return scfInterfaceTraits<iSndSysLoader>::GetVersion(); }
+SWIGINTERN char const *iSndSysLoader_scfGetName(){ return scfInterfaceTraits<iSndSysLoader>::GetName(); }
 SWIGINTERN void delete_iSndSysLoader(iSndSysLoader *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysWrapper_scfGetVersion(){ return scfInterfaceTraits<iSndSysWrapper>::GetVersion(); }
+SWIGINTERN char const *iSndSysWrapper_scfGetName(){ return scfInterfaceTraits<iSndSysWrapper>::GetName(); }
 SWIGINTERN void delete_iSndSysWrapper(iSndSysWrapper *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysManager_scfGetVersion(){ return scfInterfaceTraits<iSndSysManager>::GetVersion(); }
+SWIGINTERN char const *iSndSysManager_scfGetName(){ return scfInterfaceTraits<iSndSysManager>::GetName(); }
 SWIGINTERN void delete_iSndSysManager(iSndSysManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysSource_scfGetVersion(){ return scfInterfaceTraits<iSndSysSource>::GetVersion(); }
+SWIGINTERN char const *iSndSysSource_scfGetName(){ return scfInterfaceTraits<iSndSysSource>::GetName(); }
 SWIGINTERN void delete_iSndSysSource(iSndSysSource *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysSource3D_scfGetVersion(){ return scfInterfaceTraits<iSndSysSource3D>::GetVersion(); }
+SWIGINTERN char const *iSndSysSource3D_scfGetName(){ return scfInterfaceTraits<iSndSysSource3D>::GetName(); }
 SWIGINTERN void delete_iSndSysSource3D(iSndSysSource3D *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysStream_scfGetVersion(){ return scfInterfaceTraits<iSndSysStream>::GetVersion(); }
+SWIGINTERN char const *iSndSysStream_scfGetName(){ return scfInterfaceTraits<iSndSysStream>::GetName(); }
 SWIGINTERN void delete_iSndSysStream(iSndSysStream *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysRenderer_scfGetVersion(){ return scfInterfaceTraits<iSndSysRenderer>::GetVersion(); }
+SWIGINTERN char const *iSndSysRenderer_scfGetName(){ return scfInterfaceTraits<iSndSysRenderer>::GetName(); }
 SWIGINTERN void delete_iSndSysRenderer(iSndSysRenderer *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSndSysSoftwareDriver_scfGetVersion(){ return scfInterfaceTraits<iSndSysSoftwareDriver>::GetVersion(); }
+SWIGINTERN char const *iSndSysSoftwareDriver_scfGetName(){ return scfInterfaceTraits<iSndSysSoftwareDriver>::GetName(); }
 SWIGINTERN void delete_iSndSysSoftwareDriver(iSndSysSoftwareDriver *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDecalTemplate_scfGetVersion(){ return scfInterfaceTraits<iDecalTemplate>::GetVersion(); }
+SWIGINTERN char const *iDecalTemplate_scfGetName(){ return scfInterfaceTraits<iDecalTemplate>::GetName(); }
 SWIGINTERN void delete_iDecalTemplate(iDecalTemplate *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDecalManager_scfGetVersion(){ return scfInterfaceTraits<iDecalManager>::GetVersion(); }
+SWIGINTERN char const *iDecalManager_scfGetName(){ return scfInterfaceTraits<iDecalManager>::GetName(); }
 SWIGINTERN void delete_iDecalManager(iDecalManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iConsoleOutput_scfGetVersion(){ return scfInterfaceTraits<iConsoleOutput>::GetVersion(); }
+SWIGINTERN char const *iConsoleOutput_scfGetName(){ return scfInterfaceTraits<iConsoleOutput>::GetName(); }
 SWIGINTERN void delete_iConsoleOutput(iConsoleOutput *self){ if (self) self->DecRef (); }
 SWIGINTERN int iConsoleExecCallback_scfGetVersion(){ return scfInterfaceTraits<iConsoleExecCallback>::GetVersion(); }
+SWIGINTERN char const *iConsoleExecCallback_scfGetName(){ return scfInterfaceTraits<iConsoleExecCallback>::GetName(); }
 SWIGINTERN void delete_iConsoleExecCallback(iConsoleExecCallback *self){ if (self) self->DecRef (); }
 SWIGINTERN int iConsoleInput_scfGetVersion(){ return scfInterfaceTraits<iConsoleInput>::GetVersion(); }
+SWIGINTERN char const *iConsoleInput_scfGetName(){ return scfInterfaceTraits<iConsoleInput>::GetName(); }
 SWIGINTERN void delete_iConsoleInput(iConsoleInput *self){ if (self) self->DecRef (); }
 SWIGINTERN int iStandardReporterListener_scfGetVersion(){ return scfInterfaceTraits<iStandardReporterListener>::GetVersion(); }
+SWIGINTERN char const *iStandardReporterListener_scfGetName(){ return scfInterfaceTraits<iStandardReporterListener>::GetName(); }
 SWIGINTERN void delete_iStandardReporterListener(iStandardReporterListener *self){ if (self) self->DecRef (); }
 SWIGINTERN int iView_scfGetVersion(){ return scfInterfaceTraits<iView>::GetVersion(); }
+SWIGINTERN char const *iView_scfGetName(){ return scfInterfaceTraits<iView>::GetName(); }
 SWIGINTERN void delete_iView(iView *self){ if (self) self->DecRef (); }
 SWIGINTERN int iBugPlug_scfGetVersion(){ return scfInterfaceTraits<iBugPlug>::GetVersion(); }
+SWIGINTERN char const *iBugPlug_scfGetName(){ return scfInterfaceTraits<iBugPlug>::GetName(); }
 SWIGINTERN void delete_iBugPlug(iBugPlug *self){ if (self) self->DecRef (); }
 SWIGINTERN int iCollider_scfGetVersion(){ return scfInterfaceTraits<iCollider>::GetVersion(); }
+SWIGINTERN char const *iCollider_scfGetName(){ return scfInterfaceTraits<iCollider>::GetName(); }
 SWIGINTERN void delete_iCollider(iCollider *self){ if (self) self->DecRef (); }
 SWIGINTERN csCollisionPair *iCollideSystem_GetCollisionPairByIndex(iCollideSystem *self,int index){ return self->GetCollisionPairs() + index; }
 SWIGINTERN int iCollideSystem_scfGetVersion(){ return scfInterfaceTraits<iCollideSystem>::GetVersion(); }
+SWIGINTERN char const *iCollideSystem_scfGetName(){ return scfInterfaceTraits<iCollideSystem>::GetName(); }
 SWIGINTERN void delete_iCollideSystem(iCollideSystem *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDynamics_scfGetVersion(){ return scfInterfaceTraits<iDynamics>::GetVersion(); }
+SWIGINTERN char const *iDynamics_scfGetName(){ return scfInterfaceTraits<iDynamics>::GetName(); }
 SWIGINTERN void delete_iDynamics(iDynamics *self){ if (self) self->DecRef (); }
 SWIGINTERN int iDynamicSystem_scfGetVersion(){ return scfInterfaceTraits<iDynamicSystem>::GetVersion(); }
+SWIGINTERN char const *iDynamicSystem_scfGetName(){ return scfInterfaceTraits<iDynamicSystem>::GetName(); }
 SWIGINTERN void delete_iDynamicSystem(iDynamicSystem *self){ if (self) self->DecRef (); }
 SWIGINTERN int iBodyGroup_scfGetVersion(){ return scfInterfaceTraits<iBodyGroup>::GetVersion(); }
+SWIGINTERN char const *iBodyGroup_scfGetName(){ return scfInterfaceTraits<iBodyGroup>::GetName(); }
 SWIGINTERN void delete_iBodyGroup(iBodyGroup *self){ if (self) self->DecRef (); }
 SWIGINTERN int iJoint_scfGetVersion(){ return scfInterfaceTraits<iJoint>::GetVersion(); }
+SWIGINTERN char const *iJoint_scfGetName(){ return scfInterfaceTraits<iJoint>::GetName(); }
 SWIGINTERN void delete_iJoint(iJoint *self){ if (self) self->DecRef (); }
 SWIGINTERN int iODEDynamicState_scfGetVersion(){ return scfInterfaceTraits<iODEDynamicState>::GetVersion(); }
+SWIGINTERN char const *iODEDynamicState_scfGetName(){ return scfInterfaceTraits<iODEDynamicState>::GetName(); }
 SWIGINTERN void delete_iODEDynamicState(iODEDynamicState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iODEDynamicSystemState_scfGetVersion(){ return scfInterfaceTraits<iODEDynamicSystemState>::GetVersion(); }
+SWIGINTERN char const *iODEDynamicSystemState_scfGetName(){ return scfInterfaceTraits<iODEDynamicSystemState>::GetName(); }
 SWIGINTERN void delete_iODEDynamicSystemState(iODEDynamicSystemState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iODEJointState_scfGetVersion(){ return scfInterfaceTraits<iODEJointState>::GetVersion(); }
+SWIGINTERN char const *iODEJointState_scfGetName(){ return scfInterfaceTraits<iODEJointState>::GetName(); }
 SWIGINTERN void delete_iODEJointState(iODEJointState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iODESliderJoint_scfGetVersion(){ return scfInterfaceTraits<iODESliderJoint>::GetVersion(); }
+SWIGINTERN char const *iODESliderJoint_scfGetName(){ return scfInterfaceTraits<iODESliderJoint>::GetName(); }
 SWIGINTERN void delete_iODESliderJoint(iODESliderJoint *self){ if (self) self->DecRef (); }
 SWIGINTERN int iODEUniversalJoint_scfGetVersion(){ return scfInterfaceTraits<iODEUniversalJoint>::GetVersion(); }
+SWIGINTERN char const *iODEUniversalJoint_scfGetName(){ return scfInterfaceTraits<iODEUniversalJoint>::GetName(); }
 SWIGINTERN void delete_iODEUniversalJoint(iODEUniversalJoint *self){ if (self) self->DecRef (); }
 SWIGINTERN int iODEAMotorJoint_scfGetVersion(){ return scfInterfaceTraits<iODEAMotorJoint>::GetVersion(); }
+SWIGINTERN char const *iODEAMotorJoint_scfGetName(){ return scfInterfaceTraits<iODEAMotorJoint>::GetName(); }
 SWIGINTERN void delete_iODEAMotorJoint(iODEAMotorJoint *self){ if (self) self->DecRef (); }
 SWIGINTERN int iODEHinge2Joint_scfGetVersion(){ return scfInterfaceTraits<iODEHinge2Joint>::GetVersion(); }
+SWIGINTERN char const *iODEHinge2Joint_scfGetName(){ return scfInterfaceTraits<iODEHinge2Joint>::GetName(); }
 SWIGINTERN void delete_iODEHinge2Joint(iODEHinge2Joint *self){ if (self) self->DecRef (); }
 SWIGINTERN int iODEHingeJoint_scfGetVersion(){ return scfInterfaceTraits<iODEHingeJoint>::GetVersion(); }
+SWIGINTERN char const *iODEHingeJoint_scfGetName(){ return scfInterfaceTraits<iODEHingeJoint>::GetName(); }
 SWIGINTERN void delete_iODEHingeJoint(iODEHingeJoint *self){ if (self) self->DecRef (); }
 SWIGINTERN int iODEBallJoint_scfGetVersion(){ return scfInterfaceTraits<iODEBallJoint>::GetVersion(); }
+SWIGINTERN char const *iODEBallJoint_scfGetName(){ return scfInterfaceTraits<iODEBallJoint>::GetName(); }
 SWIGINTERN void delete_iODEBallJoint(iODEBallJoint *self){ if (self) self->DecRef (); }
 SWIGINTERN int iEngineSequenceManager_scfGetVersion(){ return scfInterfaceTraits<iEngineSequenceManager>::GetVersion(); }
+SWIGINTERN char const *iEngineSequenceManager_scfGetName(){ return scfInterfaceTraits<iEngineSequenceManager>::GetName(); }
 SWIGINTERN void delete_iEngineSequenceManager(iEngineSequenceManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMovieRecorder_scfGetVersion(){ return scfInterfaceTraits<iMovieRecorder>::GetVersion(); }
+SWIGINTERN char const *iMovieRecorder_scfGetName(){ return scfInterfaceTraits<iMovieRecorder>::GetName(); }
 SWIGINTERN void delete_iMovieRecorder(iMovieRecorder *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMapNode_scfGetVersion(){ return scfInterfaceTraits<iMapNode>::GetVersion(); }
+SWIGINTERN char const *iMapNode_scfGetName(){ return scfInterfaceTraits<iMapNode>::GetName(); }
 SWIGINTERN void delete_iMapNode(iMapNode *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSequenceOperation_scfGetVersion(){ return scfInterfaceTraits<iSequenceOperation>::GetVersion(); }
+SWIGINTERN char const *iSequenceOperation_scfGetName(){ return scfInterfaceTraits<iSequenceOperation>::GetName(); }
 SWIGINTERN void delete_iSequenceOperation(iSequenceOperation *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSequenceCondition_scfGetVersion(){ return scfInterfaceTraits<iSequenceCondition>::GetVersion(); }
+SWIGINTERN char const *iSequenceCondition_scfGetName(){ return scfInterfaceTraits<iSequenceCondition>::GetName(); }
 SWIGINTERN void delete_iSequenceCondition(iSequenceCondition *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSequence_scfGetVersion(){ return scfInterfaceTraits<iSequence>::GetVersion(); }
+SWIGINTERN char const *iSequence_scfGetName(){ return scfInterfaceTraits<iSequence>::GetName(); }
 SWIGINTERN void delete_iSequence(iSequence *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSequenceManager_scfGetVersion(){ return scfInterfaceTraits<iSequenceManager>::GetVersion(); }
+SWIGINTERN char const *iSequenceManager_scfGetName(){ return scfInterfaceTraits<iSequenceManager>::GetName(); }
 SWIGINTERN void delete_iSequenceManager(iSequenceManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iImageModifier_scfGetVersion(){ return scfInterfaceTraits<iImageModifier>::GetVersion(); }
+SWIGINTERN char const *iImageModifier_scfGetName(){ return scfInterfaceTraits<iImageModifier>::GetName(); }
 SWIGINTERN void delete_iImageModifier(iImageModifier *self){ if (self) self->DecRef (); }
 SWIGINTERN int iBlobImage_scfGetVersion(){ return scfInterfaceTraits<iBlobImage>::GetVersion(); }
+SWIGINTERN char const *iBlobImage_scfGetName(){ return scfInterfaceTraits<iBlobImage>::GetName(); }
 SWIGINTERN void delete_iBlobImage(iBlobImage *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMovingObject_scfGetVersion(){ return scfInterfaceTraits<iMovingObject>::GetVersion(); }
+SWIGINTERN char const *iMovingObject_scfGetName(){ return scfInterfaceTraits<iMovingObject>::GetName(); }
 SWIGINTERN void delete_iMovingObject(iMovingObject *self){ if (self) self->DecRef (); }
 SWIGINTERN int iGeom_scfGetVersion(){ return scfInterfaceTraits<iGeom>::GetVersion(); }
+SWIGINTERN char const *iGeom_scfGetName(){ return scfInterfaceTraits<iGeom>::GetName(); }
 SWIGINTERN void delete_iGeom(iGeom *self){ if (self) self->DecRef (); }
 SWIGINTERN int iBlob_scfGetVersion(){ return scfInterfaceTraits<iBlob>::GetVersion(); }
+SWIGINTERN char const *iBlob_scfGetName(){ return scfInterfaceTraits<iBlob>::GetName(); }
 SWIGINTERN void delete_iBlob(iBlob *self){ if (self) self->DecRef (); }
 SWIGINTERN int iBlobViewPort_scfGetVersion(){ return scfInterfaceTraits<iBlobViewPort>::GetVersion(); }
+SWIGINTERN char const *iBlobViewPort_scfGetName(){ return scfInterfaceTraits<iBlobViewPort>::GetName(); }
 SWIGINTERN void delete_iBlobViewPort(iBlobViewPort *self){ if (self) self->DecRef (); }
 SWIGINTERN int iBlobManager_scfGetVersion(){ return scfInterfaceTraits<iBlobManager>::GetVersion(); }
+SWIGINTERN char const *iBlobManager_scfGetName(){ return scfInterfaceTraits<iBlobManager>::GetName(); }
 SWIGINTERN void delete_iBlobManager(iBlobManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iScriptObject_scfGetVersion(){ return scfInterfaceTraits<iScriptObject>::GetVersion(); }
+SWIGINTERN char const *iScriptObject_scfGetName(){ return scfInterfaceTraits<iScriptObject>::GetName(); }
 SWIGINTERN void delete_iScriptObject(iScriptObject *self){ if (self) self->DecRef (); }
 SWIGINTERN int iScript_scfGetVersion(){ return scfInterfaceTraits<iScript>::GetVersion(); }
+SWIGINTERN char const *iScript_scfGetName(){ return scfInterfaceTraits<iScript>::GetName(); }
 SWIGINTERN void delete_iScript(iScript *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSimpleFormerState_scfGetVersion(){ return scfInterfaceTraits<iSimpleFormerState>::GetVersion(); }
+SWIGINTERN char const *iSimpleFormerState_scfGetName(){ return scfInterfaceTraits<iSimpleFormerState>::GetName(); }
 SWIGINTERN void delete_iSimpleFormerState(iSimpleFormerState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerraFormer_scfGetVersion(){ return scfInterfaceTraits<iTerraFormer>::GetVersion(); }
+SWIGINTERN char const *iTerraFormer_scfGetName(){ return scfInterfaceTraits<iTerraFormer>::GetName(); }
 SWIGINTERN void delete_iTerraFormer(iTerraFormer *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerraSampler_scfGetVersion(){ return scfInterfaceTraits<iTerraSampler>::GetVersion(); }
+SWIGINTERN char const *iTerraSampler_scfGetName(){ return scfInterfaceTraits<iTerraSampler>::GetName(); }
 SWIGINTERN void delete_iTerraSampler(iTerraSampler *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTranslator_scfGetVersion(){ return scfInterfaceTraits<iTranslator>::GetVersion(); }
+SWIGINTERN char const *iTranslator_scfGetName(){ return scfInterfaceTraits<iTranslator>::GetName(); }
 SWIGINTERN void delete_iTranslator(iTranslator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iImage_scfGetVersion(){ return scfInterfaceTraits<iImage>::GetVersion(); }
+SWIGINTERN char const *iImage_scfGetName(){ return scfInterfaceTraits<iImage>::GetName(); }
 SWIGINTERN void delete_iImage(iImage *self){ if (self) self->DecRef (); }
 SWIGINTERN int iImageIO_scfGetVersion(){ return scfInterfaceTraits<iImageIO>::GetVersion(); }
+SWIGINTERN char const *iImageIO_scfGetName(){ return scfInterfaceTraits<iImageIO>::GetName(); }
 SWIGINTERN void delete_iImageIO(iImageIO *self){ if (self) self->DecRef (); }
 SWIGINTERN int iAnimatedImage_scfGetVersion(){ return scfInterfaceTraits<iAnimatedImage>::GetVersion(); }
+SWIGINTERN char const *iAnimatedImage_scfGetName(){ return scfInterfaceTraits<iAnimatedImage>::GetName(); }
 SWIGINTERN void delete_iAnimatedImage(iAnimatedImage *self){ if (self) self->DecRef (); }
 SWIGINTERN int iProcTexture_scfGetVersion(){ return scfInterfaceTraits<iProcTexture>::GetVersion(); }
+SWIGINTERN char const *iProcTexture_scfGetName(){ return scfInterfaceTraits<iProcTexture>::GetName(); }
 SWIGINTERN void delete_iProcTexture(iProcTexture *self){ if (self) self->DecRef (); }
 SWIGINTERN int iShaderVarStringSet_scfGetVersion(){ return scfInterfaceTraits<iShaderVarStringSet>::GetVersion(); }
+SWIGINTERN char const *iShaderVarStringSet_scfGetName(){ return scfInterfaceTraits<iShaderVarStringSet>::GetName(); }
 SWIGINTERN void delete_iShaderVarStringSet(iShaderVarStringSet *self){ if (self) self->DecRef (); }
 SWIGINTERN int iGraphics2D_scfGetVersion(){ return scfInterfaceTraits<iGraphics2D>::GetVersion(); }
+SWIGINTERN char const *iGraphics2D_scfGetName(){ return scfInterfaceTraits<iGraphics2D>::GetName(); }
 SWIGINTERN void delete_iGraphics2D(iGraphics2D *self){ if (self) self->DecRef (); }
 SWIGINTERN int iGraphics3D_scfGetVersion(){ return scfInterfaceTraits<iGraphics3D>::GetVersion(); }
+SWIGINTERN char const *iGraphics3D_scfGetName(){ return scfInterfaceTraits<iGraphics3D>::GetName(); }
 SWIGINTERN void delete_iGraphics3D(iGraphics3D *self){ if (self) self->DecRef (); }
 SWIGINTERN int iFont_scfGetVersion(){ return scfInterfaceTraits<iFont>::GetVersion(); }
+SWIGINTERN char const *iFont_scfGetName(){ return scfInterfaceTraits<iFont>::GetName(); }
 SWIGINTERN void delete_iFont(iFont *self){ if (self) self->DecRef (); }
 SWIGINTERN int iFontServer_scfGetVersion(){ return scfInterfaceTraits<iFontServer>::GetVersion(); }
+SWIGINTERN char const *iFontServer_scfGetName(){ return scfInterfaceTraits<iFontServer>::GetName(); }
 SWIGINTERN void delete_iFontServer(iFontServer *self){ if (self) self->DecRef (); }
 SWIGINTERN int iHalo_scfGetVersion(){ return scfInterfaceTraits<iHalo>::GetVersion(); }
+SWIGINTERN char const *iHalo_scfGetName(){ return scfInterfaceTraits<iHalo>::GetName(); }
 SWIGINTERN void delete_iHalo(iHalo *self){ if (self) self->DecRef (); }
 SWIGINTERN int iShaderVariableContext_scfGetVersion(){ return scfInterfaceTraits<iShaderVariableContext>::GetVersion(); }
+SWIGINTERN char const *iShaderVariableContext_scfGetName(){ return scfInterfaceTraits<iShaderVariableContext>::GetName(); }
 SWIGINTERN void delete_iShaderVariableContext(iShaderVariableContext *self){ if (self) self->DecRef (); }
 SWIGINTERN int iShaderManager_scfGetVersion(){ return scfInterfaceTraits<iShaderManager>::GetVersion(); }
+SWIGINTERN char const *iShaderManager_scfGetName(){ return scfInterfaceTraits<iShaderManager>::GetName(); }
 SWIGINTERN void delete_iShaderManager(iShaderManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iShader_scfGetVersion(){ return scfInterfaceTraits<iShader>::GetVersion(); }
+SWIGINTERN char const *iShader_scfGetName(){ return scfInterfaceTraits<iShader>::GetName(); }
 SWIGINTERN void delete_iShader(iShader *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTextureHandle_scfGetVersion(){ return scfInterfaceTraits<iTextureHandle>::GetVersion(); }
+SWIGINTERN char const *iTextureHandle_scfGetName(){ return scfInterfaceTraits<iTextureHandle>::GetName(); }
 SWIGINTERN void delete_iTextureHandle(iTextureHandle *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTextureManager_scfGetVersion(){ return scfInterfaceTraits<iTextureManager>::GetVersion(); }
+SWIGINTERN char const *iTextureManager_scfGetName(){ return scfInterfaceTraits<iTextureManager>::GetName(); }
 SWIGINTERN void delete_iTextureManager(iTextureManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMaterial_scfGetVersion(){ return scfInterfaceTraits<iMaterial>::GetVersion(); }
+SWIGINTERN char const *iMaterial_scfGetName(){ return scfInterfaceTraits<iMaterial>::GetName(); }
 SWIGINTERN void delete_iMaterial(iMaterial *self){ if (self) self->DecRef (); }
 SWIGINTERN csVector2 csVector2_operator_Sa___SWIG_1(csVector2 const *self,csVector2 const &v){ return *self + v; }
 SWIGINTERN csVector2 csVector2_operator_Ss_(csVector2 const *self,csVector2 const &v){ return *self - v; }
@@ -3724,12 +3845,16 @@ SWIGINTERN bool csBox3_operator_Sg_(csBox3 const *self,csBox3 const &b){ return 
 SWIGINTERN csBox3 csBox3_operator_Sa___SWIG_1(csBox3 const *self,csVector3 const &point){ return *self + point; }
 SWIGINTERN bool csBox3_operator_Sl___SWIG_1(csBox3 const *self,csVector3 const &point){ return point < *self; }
 SWIGINTERN int iObjectModelListener_scfGetVersion(){ return scfInterfaceTraits<iObjectModelListener>::GetVersion(); }
+SWIGINTERN char const *iObjectModelListener_scfGetName(){ return scfInterfaceTraits<iObjectModelListener>::GetName(); }
 SWIGINTERN void delete_iObjectModelListener(iObjectModelListener *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTriangleMeshIterator_scfGetVersion(){ return scfInterfaceTraits<iTriangleMeshIterator>::GetVersion(); }
+SWIGINTERN char const *iTriangleMeshIterator_scfGetName(){ return scfInterfaceTraits<iTriangleMeshIterator>::GetName(); }
 SWIGINTERN void delete_iTriangleMeshIterator(iTriangleMeshIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iObjectModel_scfGetVersion(){ return scfInterfaceTraits<iObjectModel>::GetVersion(); }
+SWIGINTERN char const *iObjectModel_scfGetName(){ return scfInterfaceTraits<iObjectModel>::GetName(); }
 SWIGINTERN void delete_iObjectModel(iObjectModel *self){ if (self) self->DecRef (); }
 SWIGINTERN int iGeneralMeshState_scfGetVersion(){ return scfInterfaceTraits<iGeneralMeshState>::GetVersion(); }
+SWIGINTERN char const *iGeneralMeshState_scfGetName(){ return scfInterfaceTraits<iGeneralMeshState>::GetName(); }
 SWIGINTERN void delete_iGeneralMeshState(iGeneralMeshState *self){ if (self) self->DecRef (); }
 SWIGINTERN csVector3 *iGeneralFactoryState_GetVertexByIndex(iGeneralFactoryState *self,int index){ return &(self->GetVertices()[index]); }
 SWIGINTERN csVector2 *iGeneralFactoryState_GetTexelByIndex(iGeneralFactoryState *self,int index){ return &(self->GetTexels()[index]); }
@@ -3737,162 +3862,238 @@ SWIGINTERN csVector3 *iGeneralFactoryState_GetNormalByIndex(iGeneralFactoryState
 SWIGINTERN csTriangle *iGeneralFactoryState_GetTriangleByIndex(iGeneralFactoryState *self,int index){ return &(self->GetTriangles()[index]); }
 SWIGINTERN csColor *iGeneralFactoryState_GetColorByIndex(iGeneralFactoryState *self,int index){ return &(self->GetColors()[index]); }
 SWIGINTERN int iGeneralFactoryState_scfGetVersion(){ return scfInterfaceTraits<iGeneralFactoryState>::GetVersion(); }
+SWIGINTERN char const *iGeneralFactoryState_scfGetName(){ return scfInterfaceTraits<iGeneralFactoryState>::GetName(); }
 SWIGINTERN void delete_iGeneralFactoryState(iGeneralFactoryState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSkeletonBone_scfGetVersion(){ return scfInterfaceTraits<iSkeletonBone>::GetVersion(); }
+SWIGINTERN char const *iSkeletonBone_scfGetName(){ return scfInterfaceTraits<iSkeletonBone>::GetName(); }
 SWIGINTERN void delete_iSkeletonBone(iSkeletonBone *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSkeleton_scfGetVersion(){ return scfInterfaceTraits<iSkeleton>::GetVersion(); }
+SWIGINTERN char const *iSkeleton_scfGetName(){ return scfInterfaceTraits<iSkeleton>::GetName(); }
 SWIGINTERN void delete_iSkeleton(iSkeleton *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSkeletonSocket_scfGetVersion(){ return scfInterfaceTraits<iSkeletonSocket>::GetVersion(); }
+SWIGINTERN char const *iSkeletonSocket_scfGetName(){ return scfInterfaceTraits<iSkeletonSocket>::GetName(); }
 SWIGINTERN void delete_iSkeletonSocket(iSkeletonSocket *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSkeletonBoneRagdollInfo_scfGetVersion(){ return scfInterfaceTraits<iSkeletonBoneRagdollInfo>::GetVersion(); }
+SWIGINTERN char const *iSkeletonBoneRagdollInfo_scfGetName(){ return scfInterfaceTraits<iSkeletonBoneRagdollInfo>::GetName(); }
 SWIGINTERN void delete_iSkeletonBoneRagdollInfo(iSkeletonBoneRagdollInfo *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSkeletonBoneFactory_scfGetVersion(){ return scfInterfaceTraits<iSkeletonBoneFactory>::GetVersion(); }
+SWIGINTERN char const *iSkeletonBoneFactory_scfGetName(){ return scfInterfaceTraits<iSkeletonBoneFactory>::GetName(); }
 SWIGINTERN void delete_iSkeletonBoneFactory(iSkeletonBoneFactory *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSkeletonSocketFactory_scfGetVersion(){ return scfInterfaceTraits<iSkeletonSocketFactory>::GetVersion(); }
+SWIGINTERN char const *iSkeletonSocketFactory_scfGetName(){ return scfInterfaceTraits<iSkeletonSocketFactory>::GetName(); }
 SWIGINTERN void delete_iSkeletonSocketFactory(iSkeletonSocketFactory *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSkeletonFactory_scfGetVersion(){ return scfInterfaceTraits<iSkeletonFactory>::GetVersion(); }
+SWIGINTERN char const *iSkeletonFactory_scfGetName(){ return scfInterfaceTraits<iSkeletonFactory>::GetName(); }
 SWIGINTERN void delete_iSkeletonFactory(iSkeletonFactory *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSkeletonGraveyard_scfGetVersion(){ return scfInterfaceTraits<iSkeletonGraveyard>::GetVersion(); }
+SWIGINTERN char const *iSkeletonGraveyard_scfGetName(){ return scfInterfaceTraits<iSkeletonGraveyard>::GetName(); }
 SWIGINTERN void delete_iSkeletonGraveyard(iSkeletonGraveyard *self){ if (self) self->DecRef (); }
 SWIGINTERN int iGenMeshSkeletonControlState_scfGetVersion(){ return scfInterfaceTraits<iGenMeshSkeletonControlState>::GetVersion(); }
+SWIGINTERN char const *iGenMeshSkeletonControlState_scfGetName(){ return scfInterfaceTraits<iGenMeshSkeletonControlState>::GetName(); }
 SWIGINTERN void delete_iGenMeshSkeletonControlState(iGenMeshSkeletonControlState *self){ if (self) self->DecRef (); }
 SWIGINTERN csSprite2DVertex *iSprite2DState_GetVertexByIndex(iSprite2DState *self,int index){ return &self->GetVertices()->Get(index); }
 SWIGINTERN int iSprite2DState_GetVertexCount(iSprite2DState *self){ return self->GetVertices()->GetSize(); }
 SWIGINTERN int iSprite2DState_scfGetVersion(){ return scfInterfaceTraits<iSprite2DState>::GetVersion(); }
+SWIGINTERN char const *iSprite2DState_scfGetName(){ return scfInterfaceTraits<iSprite2DState>::GetName(); }
 SWIGINTERN void delete_iSprite2DState(iSprite2DState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSprite3DState_scfGetVersion(){ return scfInterfaceTraits<iSprite3DState>::GetVersion(); }
+SWIGINTERN char const *iSprite3DState_scfGetName(){ return scfInterfaceTraits<iSprite3DState>::GetName(); }
 SWIGINTERN void delete_iSprite3DState(iSprite3DState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSpriteCal3DState_scfGetVersion(){ return scfInterfaceTraits<iSpriteCal3DState>::GetVersion(); }
+SWIGINTERN char const *iSpriteCal3DState_scfGetName(){ return scfInterfaceTraits<iSpriteCal3DState>::GetName(); }
 SWIGINTERN void delete_iSpriteCal3DState(iSpriteCal3DState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMaterialArray_scfGetVersion(){ return scfInterfaceTraits<iMaterialArray>::GetVersion(); }
+SWIGINTERN char const *iMaterialArray_scfGetName(){ return scfInterfaceTraits<iMaterialArray>::GetName(); }
 SWIGINTERN void delete_iMaterialArray(iMaterialArray *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMeshObject_scfGetVersion(){ return scfInterfaceTraits<iMeshObject>::GetVersion(); }
+SWIGINTERN char const *iMeshObject_scfGetName(){ return scfInterfaceTraits<iMeshObject>::GetName(); }
 SWIGINTERN void delete_iMeshObject(iMeshObject *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMeshObjectFactory_scfGetVersion(){ return scfInterfaceTraits<iMeshObjectFactory>::GetVersion(); }
+SWIGINTERN char const *iMeshObjectFactory_scfGetName(){ return scfInterfaceTraits<iMeshObjectFactory>::GetName(); }
 SWIGINTERN void delete_iMeshObjectFactory(iMeshObjectFactory *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMeshObjectType_scfGetVersion(){ return scfInterfaceTraits<iMeshObjectType>::GetVersion(); }
+SWIGINTERN char const *iMeshObjectType_scfGetName(){ return scfInterfaceTraits<iMeshObjectType>::GetName(); }
 SWIGINTERN void delete_iMeshObjectType(iMeshObjectType *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainObjectState_scfGetVersion(){ return scfInterfaceTraits<iTerrainObjectState>::GetVersion(); }
+SWIGINTERN char const *iTerrainObjectState_scfGetName(){ return scfInterfaceTraits<iTerrainObjectState>::GetName(); }
 SWIGINTERN void delete_iTerrainObjectState(iTerrainObjectState *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainFactoryState_scfGetVersion(){ return scfInterfaceTraits<iTerrainFactoryState>::GetVersion(); }
+SWIGINTERN char const *iTerrainFactoryState_scfGetName(){ return scfInterfaceTraits<iTerrainFactoryState>::GetName(); }
 SWIGINTERN void delete_iTerrainFactoryState(iTerrainFactoryState *self){ if (self) self->DecRef (); }
 SWIGINTERN float csLockedHeightData_Get(csLockedHeightData *self,int x,int y){ return self->data[y*self->pitch+x]; }
 SWIGINTERN void csLockedHeightData_Set(csLockedHeightData *self,int x,int y,float val){ self->data[y*self->pitch+x] = val; }
 SWIGINTERN unsigned char csLockedMaterialMap_Get(csLockedMaterialMap *self,int x,int y){ return self->data[y*self->pitch+x]; }
 SWIGINTERN void csLockedMaterialMap_Set(csLockedMaterialMap *self,int x,int y,unsigned char val){ self->data[y*self->pitch+x] = val; }
 SWIGINTERN int iTerrainCellCollisionProperties_scfGetVersion(){ return scfInterfaceTraits<iTerrainCellCollisionProperties>::GetVersion(); }
+SWIGINTERN char const *iTerrainCellCollisionProperties_scfGetName(){ return scfInterfaceTraits<iTerrainCellCollisionProperties>::GetName(); }
 SWIGINTERN void delete_iTerrainCellCollisionProperties(iTerrainCellCollisionProperties *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainCellRenderProperties_scfGetVersion(){ return scfInterfaceTraits<iTerrainCellRenderProperties>::GetVersion(); }
+SWIGINTERN char const *iTerrainCellRenderProperties_scfGetName(){ return scfInterfaceTraits<iTerrainCellRenderProperties>::GetName(); }
 SWIGINTERN void delete_iTerrainCellRenderProperties(iTerrainCellRenderProperties *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainCellFeederProperties_scfGetVersion(){ return scfInterfaceTraits<iTerrainCellFeederProperties>::GetVersion(); }
+SWIGINTERN char const *iTerrainCellFeederProperties_scfGetName(){ return scfInterfaceTraits<iTerrainCellFeederProperties>::GetName(); }
 SWIGINTERN void delete_iTerrainCellFeederProperties(iTerrainCellFeederProperties *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainDataFeeder_scfGetVersion(){ return scfInterfaceTraits<iTerrainDataFeeder>::GetVersion(); }
+SWIGINTERN char const *iTerrainDataFeeder_scfGetName(){ return scfInterfaceTraits<iTerrainDataFeeder>::GetName(); }
 SWIGINTERN void delete_iTerrainDataFeeder(iTerrainDataFeeder *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainCollider_scfGetVersion(){ return scfInterfaceTraits<iTerrainCollider>::GetVersion(); }
+SWIGINTERN char const *iTerrainCollider_scfGetName(){ return scfInterfaceTraits<iTerrainCollider>::GetName(); }
 SWIGINTERN void delete_iTerrainCollider(iTerrainCollider *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainRenderer_scfGetVersion(){ return scfInterfaceTraits<iTerrainRenderer>::GetVersion(); }
+SWIGINTERN char const *iTerrainRenderer_scfGetName(){ return scfInterfaceTraits<iTerrainRenderer>::GetName(); }
 SWIGINTERN void delete_iTerrainRenderer(iTerrainRenderer *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainCellHeightDataCallback_scfGetVersion(){ return scfInterfaceTraits<iTerrainCellHeightDataCallback>::GetVersion(); }
+SWIGINTERN char const *iTerrainCellHeightDataCallback_scfGetName(){ return scfInterfaceTraits<iTerrainCellHeightDataCallback>::GetName(); }
 SWIGINTERN void delete_iTerrainCellHeightDataCallback(iTerrainCellHeightDataCallback *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainCellLoadCallback_scfGetVersion(){ return scfInterfaceTraits<iTerrainCellLoadCallback>::GetVersion(); }
+SWIGINTERN char const *iTerrainCellLoadCallback_scfGetName(){ return scfInterfaceTraits<iTerrainCellLoadCallback>::GetName(); }
 SWIGINTERN void delete_iTerrainCellLoadCallback(iTerrainCellLoadCallback *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainSystem_scfGetVersion(){ return scfInterfaceTraits<iTerrainSystem>::GetVersion(); }
+SWIGINTERN char const *iTerrainSystem_scfGetName(){ return scfInterfaceTraits<iTerrainSystem>::GetName(); }
 SWIGINTERN void delete_iTerrainSystem(iTerrainSystem *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainCell_scfGetVersion(){ return scfInterfaceTraits<iTerrainCell>::GetVersion(); }
+SWIGINTERN char const *iTerrainCell_scfGetName(){ return scfInterfaceTraits<iTerrainCell>::GetName(); }
 SWIGINTERN void delete_iTerrainCell(iTerrainCell *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainFactoryCell_scfGetVersion(){ return scfInterfaceTraits<iTerrainFactoryCell>::GetVersion(); }
+SWIGINTERN char const *iTerrainFactoryCell_scfGetName(){ return scfInterfaceTraits<iTerrainFactoryCell>::GetName(); }
 SWIGINTERN void delete_iTerrainFactoryCell(iTerrainFactoryCell *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTerrainFactory_scfGetVersion(){ return scfInterfaceTraits<iTerrainFactory>::GetVersion(); }
+SWIGINTERN char const *iTerrainFactory_scfGetName(){ return scfInterfaceTraits<iTerrainFactory>::GetName(); }
 SWIGINTERN void delete_iTerrainFactory(iTerrainFactory *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleEmitter_scfGetVersion(){ return scfInterfaceTraits<iParticleEmitter>::GetVersion(); }
+SWIGINTERN char const *iParticleEmitter_scfGetName(){ return scfInterfaceTraits<iParticleEmitter>::GetName(); }
 SWIGINTERN void delete_iParticleEmitter(iParticleEmitter *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleEffector_scfGetVersion(){ return scfInterfaceTraits<iParticleEffector>::GetVersion(); }
+SWIGINTERN char const *iParticleEffector_scfGetName(){ return scfInterfaceTraits<iParticleEffector>::GetName(); }
 SWIGINTERN void delete_iParticleEffector(iParticleEffector *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleSystemBase_scfGetVersion(){ return scfInterfaceTraits<iParticleSystemBase>::GetVersion(); }
+SWIGINTERN char const *iParticleSystemBase_scfGetName(){ return scfInterfaceTraits<iParticleSystemBase>::GetName(); }
 SWIGINTERN void delete_iParticleSystemBase(iParticleSystemBase *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleSystemFactory_scfGetVersion(){ return scfInterfaceTraits<iParticleSystemFactory>::GetVersion(); }
+SWIGINTERN char const *iParticleSystemFactory_scfGetName(){ return scfInterfaceTraits<iParticleSystemFactory>::GetName(); }
 SWIGINTERN void delete_iParticleSystemFactory(iParticleSystemFactory *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleSystem_scfGetVersion(){ return scfInterfaceTraits<iParticleSystem>::GetVersion(); }
+SWIGINTERN char const *iParticleSystem_scfGetName(){ return scfInterfaceTraits<iParticleSystem>::GetName(); }
 SWIGINTERN void delete_iParticleSystem(iParticleSystem *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEmitterBase_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEmitterBase>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEmitterBase_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEmitterBase>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEmitterBase(iParticleBuiltinEmitterBase *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEmitterSphere_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEmitterSphere>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEmitterSphere_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEmitterSphere>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEmitterSphere(iParticleBuiltinEmitterSphere *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEmitterCone_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEmitterCone>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEmitterCone_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEmitterCone>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEmitterCone(iParticleBuiltinEmitterCone *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEmitterBox_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEmitterBox>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEmitterBox_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEmitterBox>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEmitterBox(iParticleBuiltinEmitterBox *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEmitterCylinder_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEmitterCylinder>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEmitterCylinder_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEmitterCylinder>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEmitterCylinder(iParticleBuiltinEmitterCylinder *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEmitterFactory_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEmitterFactory>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEmitterFactory_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEmitterFactory>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEmitterFactory(iParticleBuiltinEmitterFactory *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEffectorForce_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEffectorForce>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEffectorForce_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEffectorForce>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEffectorForce(iParticleBuiltinEffectorForce *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEffectorLinColor_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEffectorLinColor>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEffectorLinColor_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEffectorLinColor>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEffectorLinColor(iParticleBuiltinEffectorLinColor *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEffectorLinear_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEffectorLinear>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEffectorLinear_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEffectorLinear>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEffectorLinear(iParticleBuiltinEffectorLinear *self){ if (self) self->DecRef (); }
 SWIGINTERN int iParticleBuiltinEffectorFactory_scfGetVersion(){ return scfInterfaceTraits<iParticleBuiltinEffectorFactory>::GetVersion(); }
+SWIGINTERN char const *iParticleBuiltinEffectorFactory_scfGetName(){ return scfInterfaceTraits<iParticleBuiltinEffectorFactory>::GetName(); }
 SWIGINTERN void delete_iParticleBuiltinEffectorFactory(iParticleBuiltinEffectorFactory *self){ if (self) self->DecRef (); }
 SWIGINTERN int iLight_scfGetVersion(){ return scfInterfaceTraits<iLight>::GetVersion(); }
+SWIGINTERN char const *iLight_scfGetName(){ return scfInterfaceTraits<iLight>::GetName(); }
 SWIGINTERN void delete_iLight(iLight *self){ if (self) self->DecRef (); }
 SWIGINTERN int iLightList_scfGetVersion(){ return scfInterfaceTraits<iLightList>::GetVersion(); }
+SWIGINTERN char const *iLightList_scfGetName(){ return scfInterfaceTraits<iLightList>::GetName(); }
 SWIGINTERN void delete_iLightList(iLightList *self){ if (self) self->DecRef (); }
 SWIGINTERN int iLightIterator_scfGetVersion(){ return scfInterfaceTraits<iLightIterator>::GetVersion(); }
+SWIGINTERN char const *iLightIterator_scfGetName(){ return scfInterfaceTraits<iLightIterator>::GetName(); }
 SWIGINTERN void delete_iLightIterator(iLightIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSector_scfGetVersion(){ return scfInterfaceTraits<iSector>::GetVersion(); }
+SWIGINTERN char const *iSector_scfGetName(){ return scfInterfaceTraits<iSector>::GetName(); }
 SWIGINTERN void delete_iSector(iSector *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSectorList_scfGetVersion(){ return scfInterfaceTraits<iSectorList>::GetVersion(); }
+SWIGINTERN char const *iSectorList_scfGetName(){ return scfInterfaceTraits<iSectorList>::GetName(); }
 SWIGINTERN void delete_iSectorList(iSectorList *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSectorIterator_scfGetVersion(){ return scfInterfaceTraits<iSectorIterator>::GetVersion(); }
+SWIGINTERN char const *iSectorIterator_scfGetName(){ return scfInterfaceTraits<iSectorIterator>::GetName(); }
 SWIGINTERN void delete_iSectorIterator(iSectorIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iEngine_scfGetVersion(){ return scfInterfaceTraits<iEngine>::GetVersion(); }
+SWIGINTERN char const *iEngine_scfGetName(){ return scfInterfaceTraits<iEngine>::GetName(); }
 SWIGINTERN void delete_iEngine(iEngine *self){ if (self) self->DecRef (); }
 SWIGINTERN int iCamera_scfGetVersion(){ return scfInterfaceTraits<iCamera>::GetVersion(); }
+SWIGINTERN char const *iCamera_scfGetName(){ return scfInterfaceTraits<iCamera>::GetName(); }
 SWIGINTERN void delete_iCamera(iCamera *self){ if (self) self->DecRef (); }
 SWIGINTERN int iCameraPosition_scfGetVersion(){ return scfInterfaceTraits<iCameraPosition>::GetVersion(); }
+SWIGINTERN char const *iCameraPosition_scfGetName(){ return scfInterfaceTraits<iCameraPosition>::GetName(); }
 SWIGINTERN void delete_iCameraPosition(iCameraPosition *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTextureWrapper_scfGetVersion(){ return scfInterfaceTraits<iTextureWrapper>::GetVersion(); }
+SWIGINTERN char const *iTextureWrapper_scfGetName(){ return scfInterfaceTraits<iTextureWrapper>::GetName(); }
 SWIGINTERN void delete_iTextureWrapper(iTextureWrapper *self){ if (self) self->DecRef (); }
 SWIGINTERN int iTextureList_scfGetVersion(){ return scfInterfaceTraits<iTextureList>::GetVersion(); }
+SWIGINTERN char const *iTextureList_scfGetName(){ return scfInterfaceTraits<iTextureList>::GetName(); }
 SWIGINTERN void delete_iTextureList(iTextureList *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMaterialWrapper_scfGetVersion(){ return scfInterfaceTraits<iMaterialWrapper>::GetVersion(); }
+SWIGINTERN char const *iMaterialWrapper_scfGetName(){ return scfInterfaceTraits<iMaterialWrapper>::GetName(); }
 SWIGINTERN void delete_iMaterialWrapper(iMaterialWrapper *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMaterialEngine_scfGetVersion(){ return scfInterfaceTraits<iMaterialEngine>::GetVersion(); }
+SWIGINTERN char const *iMaterialEngine_scfGetName(){ return scfInterfaceTraits<iMaterialEngine>::GetName(); }
 SWIGINTERN void delete_iMaterialEngine(iMaterialEngine *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSceneNodeArray_scfGetVersion(){ return scfInterfaceTraits<iSceneNodeArray>::GetVersion(); }
+SWIGINTERN char const *iSceneNodeArray_scfGetName(){ return scfInterfaceTraits<iSceneNodeArray>::GetName(); }
 SWIGINTERN void delete_iSceneNodeArray(iSceneNodeArray *self){ if (self) self->DecRef (); }
 SWIGINTERN int iSceneNode_scfGetVersion(){ return scfInterfaceTraits<iSceneNode>::GetVersion(); }
+SWIGINTERN char const *iSceneNode_scfGetName(){ return scfInterfaceTraits<iSceneNode>::GetName(); }
 SWIGINTERN void delete_iSceneNode(iSceneNode *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMeshWrapper_scfGetVersion(){ return scfInterfaceTraits<iMeshWrapper>::GetVersion(); }
+SWIGINTERN char const *iMeshWrapper_scfGetName(){ return scfInterfaceTraits<iMeshWrapper>::GetName(); }
 SWIGINTERN void delete_iMeshWrapper(iMeshWrapper *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMeshFactoryWrapper_scfGetVersion(){ return scfInterfaceTraits<iMeshFactoryWrapper>::GetVersion(); }
+SWIGINTERN char const *iMeshFactoryWrapper_scfGetName(){ return scfInterfaceTraits<iMeshFactoryWrapper>::GetName(); }
 SWIGINTERN void delete_iMeshFactoryWrapper(iMeshFactoryWrapper *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMeshWrapperIterator_scfGetVersion(){ return scfInterfaceTraits<iMeshWrapperIterator>::GetVersion(); }
+SWIGINTERN char const *iMeshWrapperIterator_scfGetName(){ return scfInterfaceTraits<iMeshWrapperIterator>::GetName(); }
 SWIGINTERN void delete_iMeshWrapperIterator(iMeshWrapperIterator *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMovableListener_scfGetVersion(){ return scfInterfaceTraits<iMovableListener>::GetVersion(); }
+SWIGINTERN char const *iMovableListener_scfGetName(){ return scfInterfaceTraits<iMovableListener>::GetName(); }
 SWIGINTERN void delete_iMovableListener(iMovableListener *self){ if (self) self->DecRef (); }
 SWIGINTERN int iMovable_scfGetVersion(){ return scfInterfaceTraits<iMovable>::GetVersion(); }
+SWIGINTERN char const *iMovable_scfGetName(){ return scfInterfaceTraits<iMovable>::GetName(); }
 SWIGINTERN void delete_iMovable(iMovable *self){ if (self) self->DecRef (); }
 SWIGINTERN int iVisibilityCuller_scfGetVersion(){ return scfInterfaceTraits<iVisibilityCuller>::GetVersion(); }
+SWIGINTERN char const *iVisibilityCuller_scfGetName(){ return scfInterfaceTraits<iVisibilityCuller>::GetName(); }
 SWIGINTERN void delete_iVisibilityCuller(iVisibilityCuller *self){ if (self) self->DecRef (); }
 SWIGINTERN int iPortal_scfGetVersion(){ return scfInterfaceTraits<iPortal>::GetVersion(); }
+SWIGINTERN char const *iPortal_scfGetName(){ return scfInterfaceTraits<iPortal>::GetName(); }
 SWIGINTERN void delete_iPortal(iPortal *self){ if (self) self->DecRef (); }
 SWIGINTERN int iPortalContainer_scfGetVersion(){ return scfInterfaceTraits<iPortalContainer>::GetVersion(); }
+SWIGINTERN char const *iPortalContainer_scfGetName(){ return scfInterfaceTraits<iPortalContainer>::GetName(); }
 SWIGINTERN void delete_iPortalContainer(iPortalContainer *self){ if (self) self->DecRef (); }
 SWIGINTERN int iRenderLoop_scfGetVersion(){ return scfInterfaceTraits<iRenderLoop>::GetVersion(); }
+SWIGINTERN char const *iRenderLoop_scfGetName(){ return scfInterfaceTraits<iRenderLoop>::GetName(); }
 SWIGINTERN void delete_iRenderLoop(iRenderLoop *self){ if (self) self->DecRef (); }
 SWIGINTERN int iRenderLoopManager_scfGetVersion(){ return scfInterfaceTraits<iRenderLoopManager>::GetVersion(); }
+SWIGINTERN char const *iRenderLoopManager_scfGetName(){ return scfInterfaceTraits<iRenderLoopManager>::GetName(); }
 SWIGINTERN void delete_iRenderLoopManager(iRenderLoopManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iRenderManager_scfGetVersion(){ return scfInterfaceTraits<iRenderManager>::GetVersion(); }
+SWIGINTERN char const *iRenderManager_scfGetName(){ return scfInterfaceTraits<iRenderManager>::GetName(); }
 SWIGINTERN void delete_iRenderManager(iRenderManager *self){ if (self) self->DecRef (); }
 SWIGINTERN int iRenderManagerTargets_scfGetVersion(){ return scfInterfaceTraits<iRenderManagerTargets>::GetVersion(); }
+SWIGINTERN char const *iRenderManagerTargets_scfGetName(){ return scfInterfaceTraits<iRenderManagerTargets>::GetName(); }
 SWIGINTERN void delete_iRenderManagerTargets(iRenderManagerTargets *self){ if (self) self->DecRef (); }
 SWIGINTERN int iRenderManagerPostEffects_scfGetVersion(){ return scfInterfaceTraits<iRenderManagerPostEffects>::GetVersion(); }
+SWIGINTERN char const *iRenderManagerPostEffects_scfGetName(){ return scfInterfaceTraits<iRenderManagerPostEffects>::GetName(); }
 SWIGINTERN void delete_iRenderManagerPostEffects(iRenderManagerPostEffects *self){ if (self) self->DecRef (); }
 SWIGINTERN int iCollection_scfGetVersion(){ return scfInterfaceTraits<iCollection>::GetVersion(); }
+SWIGINTERN char const *iCollection_scfGetName(){ return scfInterfaceTraits<iCollection>::GetName(); }
 SWIGINTERN void delete_iCollection(iCollection *self){ if (self) self->DecRef (); }
 SWIGINTERN int iCollectionArray_scfGetVersion(){ return scfInterfaceTraits<iCollectionArray>::GetVersion(); }
+SWIGINTERN char const *iCollectionArray_scfGetName(){ return scfInterfaceTraits<iCollectionArray>::GetName(); }
 SWIGINTERN void delete_iCollectionArray(iCollectionArray *self){ if (self) self->DecRef (); }
 #ifdef __cplusplus
 extern "C" {
@@ -12610,6 +12811,24 @@ XS(_wrap_iBase_scfGetVersion) {
 }
 
 
+XS(_wrap_iBase_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iBase_scfGetName();");
+    }
+    result = (char *)iBase_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSCF_RegisterClasses__SWIG_0) {
   {
     iSCF *arg1 = (iSCF *) 0 ;
@@ -14782,6 +15001,24 @@ XS(_wrap_iSCF_scfGetVersion) {
 }
 
 
+XS(_wrap_iSCF_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSCF_scfGetName();");
+    }
+    result = (char *)iSCF_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSCF) {
   {
     iSCF *arg1 = (iSCF *) 0 ;
@@ -14987,6 +15224,24 @@ XS(_wrap_iFactory_scfGetVersion) {
     }
     result = (int)iFactory_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iFactory_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iFactory_scfGetName();");
+    }
+    result = (char *)iFactory_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -16887,6 +17142,24 @@ XS(_wrap_iDebugHelper_scfGetVersion) {
 }
 
 
+XS(_wrap_iDebugHelper_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDebugHelper_scfGetName();");
+    }
+    result = (char *)iDebugHelper_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iDebugHelper) {
   {
     iDebugHelper *arg1 = (iDebugHelper *) 0 ;
@@ -18220,6 +18493,24 @@ XS(_wrap_iCommandLineParser_scfGetVersion) {
     }
     result = (int)iCommandLineParser_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iCommandLineParser_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iCommandLineParser_scfGetName();");
+    }
+    result = (char *)iCommandLineParser_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -23340,6 +23631,24 @@ XS(_wrap_iStringSet_scfGetVersion) {
 }
 
 
+XS(_wrap_iStringSet_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iStringSet_scfGetName();");
+    }
+    result = (char *)iStringSet_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iStringSet) {
   {
     iStringSet *arg1 = (iStringSet *) 0 ;
@@ -24956,6 +25265,24 @@ XS(_wrap_iString_scfGetVersion) {
     }
     result = (int)iString_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iString_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iString_scfGetName();");
+    }
+    result = (char *)iString_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -29667,6 +29994,24 @@ XS(_wrap_iReporterListener_scfGetVersion) {
 }
 
 
+XS(_wrap_iReporterListener_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iReporterListener_scfGetName();");
+    }
+    result = (char *)iReporterListener_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iReporterListener) {
   {
     iReporterListener *arg1 = (iReporterListener *) 0 ;
@@ -29844,6 +30189,24 @@ XS(_wrap_iReporterIterator_scfGetVersion) {
     }
     result = (int)iReporterIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iReporterIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iReporterIterator_scfGetName();");
+    }
+    result = (char *)iReporterIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -30527,6 +30890,24 @@ XS(_wrap_iReporter_scfGetVersion) {
 }
 
 
+XS(_wrap_iReporter_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iReporter_scfGetName();");
+    }
+    result = (char *)iReporter_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iReporter) {
   {
     iReporter *arg1 = (iReporter *) 0 ;
@@ -30702,6 +31083,24 @@ XS(_wrap_iComponent_scfGetVersion) {
     }
     result = (int)iComponent_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iComponent_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iComponent_scfGetName();");
+    }
+    result = (char *)iComponent_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -31455,6 +31854,24 @@ XS(_wrap_iCacheManager_scfGetVersion) {
     }
     result = (int)iCacheManager_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iCacheManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iCacheManager_scfGetName();");
+    }
+    result = (char *)iCacheManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -32764,6 +33181,24 @@ XS(_wrap_iFile_scfGetVersion) {
     }
     result = (int)iFile_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iFile_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iFile_scfGetName();");
+    }
+    result = (char *)iFile_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -34944,6 +35379,24 @@ XS(_wrap_iVFS_scfGetVersion) {
 }
 
 
+XS(_wrap_iVFS_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iVFS_scfGetName();");
+    }
+    result = (char *)iVFS_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iVFS) {
   {
     iVFS *arg1 = (iVFS *) 0 ;
@@ -35771,6 +36224,24 @@ XS(_wrap_iObject_scfGetVersion) {
 }
 
 
+XS(_wrap_iObject_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iObject_scfGetName();");
+    }
+    result = (char *)iObject_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iObject) {
   {
     iObject *arg1 = (iObject *) 0 ;
@@ -35959,6 +36430,24 @@ XS(_wrap_iObjectIterator_scfGetVersion) {
     }
     result = (int)iObjectIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iObjectIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iObjectIterator_scfGetName();");
+    }
+    result = (char *)iObjectIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -36658,6 +37147,24 @@ XS(_wrap_iObjectRegistry_scfGetVersion) {
 }
 
 
+XS(_wrap_iObjectRegistry_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iObjectRegistry_scfGetName();");
+    }
+    result = (char *)iObjectRegistry_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iObjectRegistry) {
   {
     iObjectRegistry *arg1 = (iObjectRegistry *) 0 ;
@@ -37114,6 +37621,24 @@ XS(_wrap_iVirtualClock_scfGetVersion) {
 }
 
 
+XS(_wrap_iVirtualClock_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iVirtualClock_scfGetName();");
+    }
+    result = (char *)iVirtualClock_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iVirtualClock) {
   {
     iVirtualClock *arg1 = (iVirtualClock *) 0 ;
@@ -37235,6 +37760,24 @@ XS(_wrap_iEventAttributeIterator_scfGetVersion) {
     }
     result = (int)iEventAttributeIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEventAttributeIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iEventAttributeIterator_scfGetName();");
+    }
+    result = (char *)iEventAttributeIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -41497,6 +42040,24 @@ XS(_wrap_iEvent_scfGetVersion) {
 }
 
 
+XS(_wrap_iEvent_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iEvent_scfGetName();");
+    }
+    result = (char *)iEvent_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iEvent) {
   {
     iEvent *arg1 = (iEvent *) 0 ;
@@ -41648,6 +42209,24 @@ XS(_wrap_iEventPlug_scfGetVersion) {
     }
     result = (int)iEventPlug_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEventPlug_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iEventPlug_scfGetName();");
+    }
+    result = (char *)iEventPlug_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -42410,6 +42989,24 @@ XS(_wrap_iEventOutlet_scfGetVersion) {
     }
     result = (int)iEventOutlet_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEventOutlet_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iEventOutlet_scfGetName();");
+    }
+    result = (char *)iEventOutlet_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -48708,6 +49305,24 @@ XS(_wrap_iEventQueue_scfGetVersion) {
 }
 
 
+XS(_wrap_iEventQueue_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iEventQueue_scfGetName();");
+    }
+    result = (char *)iEventQueue_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iEventQueue) {
   {
     iEventQueue *arg1 = (iEventQueue *) 0 ;
@@ -48981,6 +49596,24 @@ XS(_wrap_iEventNameRegistry_scfGetVersion) {
     }
     result = (int)iEventNameRegistry_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iEventNameRegistry_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iEventNameRegistry_scfGetName();");
+    }
+    result = (char *)iEventNameRegistry_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -51200,6 +51833,24 @@ XS(_wrap_iEventHandler_scfGetVersion) {
 }
 
 
+XS(_wrap_iEventHandler_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iEventHandler_scfGetName();");
+    }
+    result = (char *)iEventHandler_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iEventHandler) {
   {
     iEventHandler *arg1 = (iEventHandler *) 0 ;
@@ -51294,6 +51945,24 @@ XS(_wrap_iPluginIterator_scfGetVersion) {
     }
     result = (int)iPluginIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iPluginIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iPluginIterator_scfGetName();");
+    }
+    result = (char *)iPluginIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -53004,6 +53673,24 @@ XS(_wrap_iPluginManager_scfGetVersion) {
     }
     result = (int)iPluginManager_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iPluginManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iPluginManager_scfGetName();");
+    }
+    result = (char *)iPluginManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -55845,6 +56532,24 @@ XS(_wrap_iPath_scfGetVersion) {
 }
 
 
+XS(_wrap_iPath_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iPath_scfGetName();");
+    }
+    result = (char *)iPath_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iPath) {
   {
     iPath *arg1 = (iPath *) 0 ;
@@ -56370,6 +57075,24 @@ XS(_wrap_iTriangleMesh_scfGetVersion) {
     }
     result = (int)iTriangleMesh_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTriangleMesh_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTriangleMesh_scfGetName();");
+    }
+    result = (char *)iTriangleMesh_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -57453,6 +58176,24 @@ XS(_wrap_iKeyboardDriver_scfGetVersion) {
     }
     result = (int)iKeyboardDriver_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iKeyboardDriver_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iKeyboardDriver_scfGetName();");
+    }
+    result = (char *)iKeyboardDriver_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -58721,6 +59462,24 @@ XS(_wrap_iMouseDriver_scfGetVersion) {
 }
 
 
+XS(_wrap_iMouseDriver_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMouseDriver_scfGetName();");
+    }
+    result = (char *)iMouseDriver_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMouseDriver) {
   {
     iMouseDriver *arg1 = (iMouseDriver *) 0 ;
@@ -59146,6 +59905,24 @@ XS(_wrap_iJoystickDriver_scfGetVersion) {
     }
     result = (int)iJoystickDriver_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iJoystickDriver_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iJoystickDriver_scfGetName();");
+    }
+    result = (char *)iJoystickDriver_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -61395,6 +62172,24 @@ XS(_wrap_iConfigFile_scfGetVersion) {
 }
 
 
+XS(_wrap_iConfigFile_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iConfigFile_scfGetName();");
+    }
+    result = (char *)iConfigFile_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iConfigFile) {
   {
     iConfigFile *arg1 = (iConfigFile *) 0 ;
@@ -61890,6 +62685,24 @@ XS(_wrap_iConfigIterator_scfGetVersion) {
     }
     result = (int)iConfigIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iConfigIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iConfigIterator_scfGetName();");
+    }
+    result = (char *)iConfigIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -62857,6 +63670,24 @@ XS(_wrap_iConfigManager_scfGetVersion) {
 }
 
 
+XS(_wrap_iConfigManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iConfigManager_scfGetName();");
+    }
+    result = (char *)iConfigManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iConfigManager) {
   {
     iConfigManager *arg1 = (iConfigManager *) 0 ;
@@ -63653,6 +64484,24 @@ XS(_wrap_iStringArray_scfGetVersion) {
 }
 
 
+XS(_wrap_iStringArray_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iStringArray_scfGetName();");
+    }
+    result = (char *)iStringArray_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iStringArray) {
   {
     iStringArray *arg1 = (iStringArray *) 0 ;
@@ -63759,6 +64608,24 @@ XS(_wrap_iDocumentAttributeIterator_scfGetVersion) {
     }
     result = (int)iDocumentAttributeIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDocumentAttributeIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDocumentAttributeIterator_scfGetName();");
+    }
+    result = (char *)iDocumentAttributeIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -64101,6 +64968,24 @@ XS(_wrap_iDocumentAttribute_scfGetVersion) {
 }
 
 
+XS(_wrap_iDocumentAttribute_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDocumentAttribute_scfGetName();");
+    }
+    result = (char *)iDocumentAttribute_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iDocumentAttribute) {
   {
     iDocumentAttribute *arg1 = (iDocumentAttribute *) 0 ;
@@ -64263,6 +65148,24 @@ XS(_wrap_iDocumentNodeIterator_scfGetVersion) {
     }
     result = (int)iDocumentNodeIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDocumentNodeIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDocumentNodeIterator_scfGetName();");
+    }
+    result = (char *)iDocumentNodeIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -66243,6 +67146,24 @@ XS(_wrap_iDocumentNode_scfGetVersion) {
 }
 
 
+XS(_wrap_iDocumentNode_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDocumentNode_scfGetName();");
+    }
+    result = (char *)iDocumentNode_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iDocumentNode) {
   {
     iDocumentNode *arg1 = (iDocumentNode *) 0 ;
@@ -67375,6 +68296,24 @@ XS(_wrap_iDocument_scfGetVersion) {
 }
 
 
+XS(_wrap_iDocument_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDocument_scfGetName();");
+    }
+    result = (char *)iDocument_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iDocument) {
   {
     iDocument *arg1 = (iDocument *) 0 ;
@@ -67453,6 +68392,24 @@ XS(_wrap_iDocumentSystem_scfGetVersion) {
     }
     result = (int)iDocumentSystem_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDocumentSystem_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDocumentSystem_scfGetName();");
+    }
+    result = (char *)iDocumentSystem_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -70883,6 +71840,24 @@ XS(_wrap_iDataBuffer_scfGetVersion) {
     }
     result = (int)iDataBuffer_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDataBuffer_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDataBuffer_scfGetName();");
+    }
+    result = (char *)iDataBuffer_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -77616,6 +78591,24 @@ XS(_wrap_iMissingLoaderData_scfGetVersion) {
     }
     result = (int)iMissingLoaderData_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMissingLoaderData_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMissingLoaderData_scfGetName();");
+    }
+    result = (char *)iMissingLoaderData_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -118577,6 +119570,24 @@ XS(_wrap_iLoader_scfGetVersion) {
 }
 
 
+XS(_wrap_iLoader_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iLoader_scfGetName();");
+    }
+    result = (char *)iLoader_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iLoader) {
   {
     iLoader *arg1 = (iLoader *) 0 ;
@@ -118723,6 +119734,24 @@ XS(_wrap_iLoaderPlugin_scfGetVersion) {
     }
     result = (int)iLoaderPlugin_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLoaderPlugin_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iLoaderPlugin_scfGetName();");
+    }
+    result = (char *)iLoaderPlugin_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -119109,6 +120138,24 @@ XS(_wrap_iBinaryLoaderPlugin_scfGetVersion) {
     }
     result = (int)iBinaryLoaderPlugin_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iBinaryLoaderPlugin_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iBinaryLoaderPlugin_scfGetName();");
+    }
+    result = (char *)iBinaryLoaderPlugin_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -120014,6 +121061,24 @@ XS(_wrap_iSndSysData_scfGetVersion) {
     }
     result = (int)iSndSysData_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysData_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysData_scfGetName();");
+    }
+    result = (char *)iSndSysData_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -121143,6 +122208,24 @@ XS(_wrap_iSndSysSoftwareFilter3D_scfGetVersion) {
 }
 
 
+XS(_wrap_iSndSysSoftwareFilter3D_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysSoftwareFilter3D_scfGetName();");
+    }
+    result = (char *)iSndSysSoftwareFilter3D_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSndSysSoftwareFilter3D) {
   {
     iSndSysSoftwareFilter3D *arg1 = (iSndSysSoftwareFilter3D *) 0 ;
@@ -121600,6 +122683,24 @@ XS(_wrap_iSndSysListener_scfGetVersion) {
     }
     result = (int)iSndSysListener_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysListener_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysListener_scfGetName();");
+    }
+    result = (char *)iSndSysListener_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -122079,6 +123180,24 @@ XS(_wrap_iSndSysLoader_scfGetVersion) {
 }
 
 
+XS(_wrap_iSndSysLoader_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysLoader_scfGetName();");
+    }
+    result = (char *)iSndSysLoader_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSndSysLoader) {
   {
     iSndSysLoader *arg1 = (iSndSysLoader *) 0 ;
@@ -122210,6 +123329,24 @@ XS(_wrap_iSndSysWrapper_scfGetVersion) {
     }
     result = (int)iSndSysWrapper_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysWrapper_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysWrapper_scfGetName();");
+    }
+    result = (char *)iSndSysWrapper_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -122588,6 +123725,24 @@ XS(_wrap_iSndSysManager_scfGetVersion) {
 }
 
 
+XS(_wrap_iSndSysManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysManager_scfGetName();");
+    }
+    result = (char *)iSndSysManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSndSysManager) {
   {
     iSndSysManager *arg1 = (iSndSysManager *) 0 ;
@@ -122759,6 +123914,24 @@ XS(_wrap_iSndSysSource_scfGetVersion) {
     }
     result = (int)iSndSysSource_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysSource_scfGetName();");
+    }
+    result = (char *)iSndSysSource_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -123228,6 +124401,24 @@ XS(_wrap_iSndSysSource3D_scfGetVersion) {
     }
     result = (int)iSndSysSource3D_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSource3D_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysSource3D_scfGetName();");
+    }
+    result = (char *)iSndSysSource3D_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -125123,6 +126314,24 @@ XS(_wrap_iSndSysStream_scfGetVersion) {
 }
 
 
+XS(_wrap_iSndSysStream_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysStream_scfGetName();");
+    }
+    result = (char *)iSndSysStream_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSndSysStream) {
   {
     iSndSysStream *arg1 = (iSndSysStream *) 0 ;
@@ -125680,6 +126889,24 @@ XS(_wrap_iSndSysRenderer_scfGetVersion) {
 }
 
 
+XS(_wrap_iSndSysRenderer_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysRenderer_scfGetName();");
+    }
+    result = (char *)iSndSysRenderer_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSndSysRenderer) {
   {
     iSndSysRenderer *arg1 = (iSndSysRenderer *) 0 ;
@@ -126228,6 +127455,24 @@ XS(_wrap_iSndSysSoftwareDriver_scfGetVersion) {
     }
     result = (int)iSndSysSoftwareDriver_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysSoftwareDriver_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSndSysSoftwareDriver_scfGetName();");
+    }
+    result = (char *)iSndSysSoftwareDriver_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -127635,6 +128880,24 @@ XS(_wrap_iDecalTemplate_scfGetVersion) {
     }
     result = (int)iDecalTemplate_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDecalTemplate_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDecalTemplate_scfGetName();");
+    }
+    result = (char *)iDecalTemplate_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -129690,6 +130953,24 @@ XS(_wrap_iDecalManager_scfGetVersion) {
 }
 
 
+XS(_wrap_iDecalManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDecalManager_scfGetName();");
+    }
+    result = (char *)iDecalManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iDecalManager) {
   {
     iDecalManager *arg1 = (iDecalManager *) 0 ;
@@ -131072,6 +132353,24 @@ XS(_wrap_iConsoleOutput_scfGetVersion) {
 }
 
 
+XS(_wrap_iConsoleOutput_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iConsoleOutput_scfGetName();");
+    }
+    result = (char *)iConsoleOutput_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iConsoleOutput) {
   {
     iConsoleOutput *arg1 = (iConsoleOutput *) 0 ;
@@ -131148,6 +132447,24 @@ XS(_wrap_iConsoleExecCallback_scfGetVersion) {
     }
     result = (int)iConsoleExecCallback_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iConsoleExecCallback_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iConsoleExecCallback_scfGetName();");
+    }
+    result = (char *)iConsoleExecCallback_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -131632,6 +132949,24 @@ XS(_wrap_iConsoleInput_scfGetVersion) {
     }
     result = (int)iConsoleInput_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iConsoleInput_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iConsoleInput_scfGetName();");
+    }
+    result = (char *)iConsoleInput_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -133004,6 +134339,24 @@ XS(_wrap_iStandardReporterListener_scfGetVersion) {
 }
 
 
+XS(_wrap_iStandardReporterListener_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iStandardReporterListener_scfGetName();");
+    }
+    result = (char *)iStandardReporterListener_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iStandardReporterListener) {
   {
     iStandardReporterListener *arg1 = (iStandardReporterListener *) 0 ;
@@ -134234,6 +135587,24 @@ XS(_wrap_iView_scfGetVersion) {
     }
     result = (int)iView_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iView_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iView_scfGetName();");
+    }
+    result = (char *)iView_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -136932,6 +138303,24 @@ XS(_wrap_iBugPlug_scfGetVersion) {
 }
 
 
+XS(_wrap_iBugPlug_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iBugPlug_scfGetName();");
+    }
+    result = (char *)iBugPlug_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iBugPlug) {
   {
     iBugPlug *arg1 = (iBugPlug *) 0 ;
@@ -137714,6 +139103,24 @@ XS(_wrap_iCollider_scfGetVersion) {
     }
     result = (int)iCollider_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iCollider_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iCollider_scfGetName();");
+    }
+    result = (char *)iCollider_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -138510,6 +139917,24 @@ XS(_wrap_iCollideSystem_scfGetVersion) {
     }
     result = (int)iCollideSystem_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iCollideSystem_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iCollideSystem_scfGetName();");
+    }
+    result = (char *)iCollideSystem_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -140124,6 +141549,24 @@ XS(_wrap_iDynamics_scfGetVersion) {
     }
     result = (int)iDynamics_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iDynamics_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDynamics_scfGetName();");
+    }
+    result = (char *)iDynamics_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -143346,6 +144789,24 @@ XS(_wrap_iDynamicSystem_scfGetVersion) {
 }
 
 
+XS(_wrap_iDynamicSystem_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iDynamicSystem_scfGetName();");
+    }
+    result = (char *)iDynamicSystem_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iDynamicSystem) {
   {
     iDynamicSystem *arg1 = (iDynamicSystem *) 0 ;
@@ -143994,6 +145455,24 @@ XS(_wrap_iBodyGroup_scfGetVersion) {
     }
     result = (int)iBodyGroup_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iBodyGroup_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iBodyGroup_scfGetName();");
+    }
+    result = (char *)iBodyGroup_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -152644,6 +154123,24 @@ XS(_wrap_iJoint_scfGetVersion) {
 }
 
 
+XS(_wrap_iJoint_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iJoint_scfGetName();");
+    }
+    result = (char *)iJoint_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iJoint) {
   {
     iJoint *arg1 = (iJoint *) 0 ;
@@ -153535,6 +155032,24 @@ XS(_wrap_iODEDynamicState_scfGetVersion) {
     }
     result = (int)iODEDynamicState_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iODEDynamicState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iODEDynamicState_scfGetName();");
+    }
+    result = (char *)iODEDynamicState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -155308,6 +156823,24 @@ XS(_wrap_iODEDynamicSystemState_scfGetVersion) {
 }
 
 
+XS(_wrap_iODEDynamicSystemState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iODEDynamicSystemState_scfGetName();");
+    }
+    result = (char *)iODEDynamicSystemState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iODEDynamicSystemState) {
   {
     iODEDynamicSystemState *arg1 = (iODEDynamicSystemState *) 0 ;
@@ -156122,6 +157655,24 @@ XS(_wrap_iODEJointState_scfGetVersion) {
     }
     result = (int)iODEJointState_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iODEJointState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iODEJointState_scfGetName();");
+    }
+    result = (char *)iODEJointState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -157474,6 +159025,24 @@ XS(_wrap_iODESliderJoint_scfGetVersion) {
 }
 
 
+XS(_wrap_iODESliderJoint_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iODESliderJoint_scfGetName();");
+    }
+    result = (char *)iODESliderJoint_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iODESliderJoint) {
   {
     iODESliderJoint *arg1 = (iODESliderJoint *) 0 ;
@@ -157795,6 +159364,24 @@ XS(_wrap_iODEUniversalJoint_scfGetVersion) {
     }
     result = (int)iODEUniversalJoint_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iODEUniversalJoint_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iODEUniversalJoint_scfGetName();");
+    }
+    result = (char *)iODEUniversalJoint_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -158454,6 +160041,24 @@ XS(_wrap_iODEAMotorJoint_scfGetVersion) {
 }
 
 
+XS(_wrap_iODEAMotorJoint_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iODEAMotorJoint_scfGetName();");
+    }
+    result = (char *)iODEAMotorJoint_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iODEAMotorJoint) {
   {
     iODEAMotorJoint *arg1 = (iODEAMotorJoint *) 0 ;
@@ -158843,6 +160448,24 @@ XS(_wrap_iODEHinge2Joint_scfGetVersion) {
 }
 
 
+XS(_wrap_iODEHinge2Joint_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iODEHinge2Joint_scfGetName();");
+    }
+    result = (char *)iODEHinge2Joint_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iODEHinge2Joint) {
   {
     iODEHinge2Joint *arg1 = (iODEHinge2Joint *) 0 ;
@@ -159129,6 +160752,24 @@ XS(_wrap_iODEHingeJoint_scfGetVersion) {
     }
     result = (int)iODEHingeJoint_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iODEHingeJoint_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iODEHingeJoint_scfGetName();");
+    }
+    result = (char *)iODEHingeJoint_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -159495,6 +161136,24 @@ XS(_wrap_iODEBallJoint_scfGetVersion) {
     }
     result = (int)iODEBallJoint_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iODEBallJoint_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iODEBallJoint_scfGetName();");
+    }
+    result = (char *)iODEBallJoint_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -164926,6 +166585,24 @@ XS(_wrap_iEngineSequenceManager_scfGetVersion) {
 }
 
 
+XS(_wrap_iEngineSequenceManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iEngineSequenceManager_scfGetName();");
+    }
+    result = (char *)iEngineSequenceManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iEngineSequenceManager) {
   {
     iEngineSequenceManager *arg1 = (iEngineSequenceManager *) 0 ;
@@ -165204,6 +166881,24 @@ XS(_wrap_iMovieRecorder_scfGetVersion) {
     }
     result = (int)iMovieRecorder_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMovieRecorder_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMovieRecorder_scfGetName();");
+    }
+    result = (char *)iMovieRecorder_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -165633,6 +167328,24 @@ XS(_wrap_iMapNode_scfGetVersion) {
 }
 
 
+XS(_wrap_iMapNode_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMapNode_scfGetName();");
+    }
+    result = (char *)iMapNode_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMapNode) {
   {
     iMapNode *arg1 = (iMapNode *) 0 ;
@@ -165752,6 +167465,24 @@ XS(_wrap_iSequenceOperation_scfGetVersion) {
 }
 
 
+XS(_wrap_iSequenceOperation_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSequenceOperation_scfGetName();");
+    }
+    result = (char *)iSequenceOperation_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSequenceOperation) {
   {
     iSequenceOperation *arg1 = (iSequenceOperation *) 0 ;
@@ -165838,6 +167569,24 @@ XS(_wrap_iSequenceCondition_scfGetVersion) {
     }
     result = (int)iSequenceCondition_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSequenceCondition_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSequenceCondition_scfGetName();");
+    }
+    result = (char *)iSequenceCondition_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -167943,6 +169692,24 @@ XS(_wrap_iSequence_scfGetVersion) {
 }
 
 
+XS(_wrap_iSequence_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSequence_scfGetName();");
+    }
+    result = (char *)iSequence_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSequence) {
   {
     iSequence *arg1 = (iSequence *) 0 ;
@@ -168674,6 +170441,24 @@ XS(_wrap_iSequenceManager_scfGetVersion) {
 }
 
 
+XS(_wrap_iSequenceManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSequenceManager_scfGetName();");
+    }
+    result = (char *)iSequenceManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSequenceManager) {
   {
     iSequenceManager *arg1 = (iSequenceManager *) 0 ;
@@ -168797,6 +170582,24 @@ XS(_wrap_iImageModifier_scfGetVersion) {
 }
 
 
+XS(_wrap_iImageModifier_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iImageModifier_scfGetName();");
+    }
+    result = (char *)iImageModifier_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iImageModifier) {
   {
     iImageModifier *arg1 = (iImageModifier *) 0 ;
@@ -168835,6 +170638,24 @@ XS(_wrap_iBlobImage_scfGetVersion) {
     }
     result = (int)iBlobImage_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iBlobImage_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iBlobImage_scfGetName();");
+    }
+    result = (char *)iBlobImage_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -169738,6 +171559,24 @@ XS(_wrap_iMovingObject_scfGetVersion) {
 }
 
 
+XS(_wrap_iMovingObject_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMovingObject_scfGetName();");
+    }
+    result = (char *)iMovingObject_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMovingObject) {
   {
     iMovingObject *arg1 = (iMovingObject *) 0 ;
@@ -170383,6 +172222,24 @@ XS(_wrap_iGeom_scfGetVersion) {
     }
     result = (int)iGeom_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGeom_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iGeom_scfGetName();");
+    }
+    result = (char *)iGeom_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -171924,6 +173781,24 @@ XS(_wrap_iBlob_scfGetVersion) {
 }
 
 
+XS(_wrap_iBlob_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iBlob_scfGetName();");
+    }
+    result = (char *)iBlob_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iBlob) {
   {
     iBlob *arg1 = (iBlob *) 0 ;
@@ -172445,6 +174320,24 @@ XS(_wrap_iBlobViewPort_scfGetVersion) {
 }
 
 
+XS(_wrap_iBlobViewPort_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iBlobViewPort_scfGetName();");
+    }
+    result = (char *)iBlobViewPort_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iBlobViewPort) {
   {
     iBlobViewPort *arg1 = (iBlobViewPort *) 0 ;
@@ -172847,7 +174740,7 @@ XS(_wrap_iBlobManager_MapTexture) {
     dXSARGS;
     
     if ((items < 7) || (items > 7)) {
-      SWIG_croak("Usage: iBlobManager_MapTexture(self,big,small,x,y,w,h);");
+      SWIG_croak("Usage: iBlobManager_MapTexture(self,bigtxt,smalltxt,x,y,w,h);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iBlobManager, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -173824,6 +175717,24 @@ XS(_wrap_iBlobManager_scfGetVersion) {
     }
     result = (int)iBlobManager_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iBlobManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iBlobManager_scfGetName();");
+    }
+    result = (char *)iBlobManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -175739,6 +177650,24 @@ XS(_wrap_iScriptObject_scfGetVersion) {
 }
 
 
+XS(_wrap_iScriptObject_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iScriptObject_scfGetName();");
+    }
+    result = (char *)iScriptObject_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iScriptObject) {
   {
     iScriptObject *arg1 = (iScriptObject *) 0 ;
@@ -177617,6 +179546,24 @@ XS(_wrap_iScript_scfGetVersion) {
 }
 
 
+XS(_wrap_iScript_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iScript_scfGetName();");
+    }
+    result = (char *)iScript_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iScript) {
   {
     iScript *arg1 = (iScript *) 0 ;
@@ -178717,6 +180664,24 @@ XS(_wrap_iSimpleFormerState_scfGetVersion) {
 }
 
 
+XS(_wrap_iSimpleFormerState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSimpleFormerState_scfGetName();");
+    }
+    result = (char *)iSimpleFormerState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSimpleFormerState) {
   {
     iSimpleFormerState *arg1 = (iSimpleFormerState *) 0 ;
@@ -179380,6 +181345,24 @@ XS(_wrap_iTerraFormer_scfGetVersion) {
 }
 
 
+XS(_wrap_iTerraFormer_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerraFormer_scfGetName();");
+    }
+    result = (char *)iTerraFormer_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTerraFormer) {
   {
     iTerraFormer *arg1 = (iTerraFormer *) 0 ;
@@ -179763,6 +181746,24 @@ XS(_wrap_iTerraSampler_scfGetVersion) {
 }
 
 
+XS(_wrap_iTerraSampler_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerraSampler_scfGetName();");
+    }
+    result = (char *)iTerraSampler_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTerraSampler) {
   {
     iTerraSampler *arg1 = (iTerraSampler *) 0 ;
@@ -179840,6 +181841,24 @@ XS(_wrap_iTranslator_scfGetVersion) {
     }
     result = (int)iTranslator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTranslator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTranslator_scfGetName();");
+    }
+    result = (char *)iTranslator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -181175,6 +183194,24 @@ XS(_wrap_iImage_scfGetVersion) {
     }
     result = (int)iImage_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iImage_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iImage_scfGetName();");
+    }
+    result = (char *)iImage_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -183371,6 +185408,24 @@ XS(_wrap_iImageIO_scfGetVersion) {
 }
 
 
+XS(_wrap_iImageIO_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iImageIO_scfGetName();");
+    }
+    result = (char *)iImageIO_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iImageIO) {
   {
     iImageIO *arg1 = (iImageIO *) 0 ;
@@ -183621,6 +185676,24 @@ XS(_wrap_iAnimatedImage_scfGetVersion) {
 }
 
 
+XS(_wrap_iAnimatedImage_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iAnimatedImage_scfGetName();");
+    }
+    result = (char *)iAnimatedImage_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iAnimatedImage) {
   {
     iAnimatedImage *arg1 = (iAnimatedImage *) 0 ;
@@ -183752,6 +185825,24 @@ XS(_wrap_iProcTexture_scfGetVersion) {
     }
     result = (int)iProcTexture_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iProcTexture_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iProcTexture_scfGetName();");
+    }
+    result = (char *)iProcTexture_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -185955,6 +188046,24 @@ XS(_wrap_iShaderVarStringSet_scfGetVersion) {
     }
     result = (int)iShaderVarStringSet_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderVarStringSet_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iShaderVarStringSet_scfGetName();");
+    }
+    result = (char *)iShaderVarStringSet_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -199422,6 +201531,24 @@ XS(_wrap_iGraphics2D_scfGetVersion) {
 }
 
 
+XS(_wrap_iGraphics2D_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iGraphics2D_scfGetName();");
+    }
+    result = (char *)iGraphics2D_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iGraphics2D) {
   {
     iGraphics2D *arg1 = (iGraphics2D *) 0 ;
@@ -206170,6 +208297,24 @@ XS(_wrap_iGraphics3D_scfGetVersion) {
 }
 
 
+XS(_wrap_iGraphics3D_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iGraphics3D_scfGetName();");
+    }
+    result = (char *)iGraphics3D_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iGraphics3D) {
   {
     iGraphics3D *arg1 = (iGraphics3D *) 0 ;
@@ -211031,6 +213176,24 @@ XS(_wrap_iFont_scfGetVersion) {
 }
 
 
+XS(_wrap_iFont_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iFont_scfGetName();");
+    }
+    result = (char *)iFont_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iFont) {
   {
     iFont *arg1 = (iFont *) 0 ;
@@ -211334,6 +213497,24 @@ XS(_wrap_iFontServer_scfGetVersion) {
     }
     result = (int)iFontServer_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iFontServer_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iFontServer_scfGetName();");
+    }
+    result = (char *)iFontServer_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -211689,6 +213870,24 @@ XS(_wrap_iHalo_scfGetVersion) {
     }
     result = (int)iHalo_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iHalo_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iHalo_scfGetName();");
+    }
+    result = (char *)iHalo_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -212868,6 +215067,24 @@ XS(_wrap_iShaderVariableContext_scfGetVersion) {
     }
     result = (int)iShaderVariableContext_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShaderVariableContext_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iShaderVariableContext_scfGetName();");
+    }
+    result = (char *)iShaderVariableContext_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -214283,6 +216500,24 @@ XS(_wrap_iShaderManager_scfGetVersion) {
 }
 
 
+XS(_wrap_iShaderManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iShaderManager_scfGetName();");
+    }
+    result = (char *)iShaderManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iShaderManager) {
   {
     iShaderManager *arg1 = (iShaderManager *) 0 ;
@@ -215483,6 +217718,24 @@ XS(_wrap_iShader_scfGetVersion) {
     }
     result = (int)iShader_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iShader_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iShader_scfGetName();");
+    }
+    result = (char *)iShader_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -221196,6 +223449,24 @@ XS(_wrap_iTextureHandle_scfGetVersion) {
 }
 
 
+XS(_wrap_iTextureHandle_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTextureHandle_scfGetName();");
+    }
+    result = (char *)iTextureHandle_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTextureHandle) {
   {
     iTextureHandle *arg1 = (iTextureHandle *) 0 ;
@@ -222314,6 +224585,24 @@ XS(_wrap_iTextureManager_scfGetVersion) {
 }
 
 
+XS(_wrap_iTextureManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTextureManager_scfGetName();");
+    }
+    result = (char *)iTextureManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTextureManager) {
   {
     iTextureManager *arg1 = (iTextureManager *) 0 ;
@@ -222665,6 +224954,24 @@ XS(_wrap_iMaterial_scfGetVersion) {
     }
     result = (int)iMaterial_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMaterial_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMaterial_scfGetName();");
+    }
+    result = (char *)iMaterial_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -280265,6 +282572,24 @@ XS(_wrap_iObjectModelListener_scfGetVersion) {
 }
 
 
+XS(_wrap_iObjectModelListener_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iObjectModelListener_scfGetName();");
+    }
+    result = (char *)iObjectModelListener_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iObjectModelListener) {
   {
     iObjectModelListener *arg1 = (iObjectModelListener *) 0 ;
@@ -280372,6 +282697,24 @@ XS(_wrap_iTriangleMeshIterator_scfGetVersion) {
     }
     result = (int)iTriangleMeshIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTriangleMeshIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTriangleMeshIterator_scfGetName();");
+    }
+    result = (char *)iTriangleMeshIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -280915,6 +283258,24 @@ XS(_wrap_iObjectModel_scfGetVersion) {
     }
     result = (int)iObjectModel_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iObjectModel_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iObjectModel_scfGetName();");
+    }
+    result = (char *)iObjectModel_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -282788,6 +285149,24 @@ XS(_wrap_iGeneralMeshState_scfGetVersion) {
     }
     result = (int)iGeneralMeshState_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGeneralMeshState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iGeneralMeshState_scfGetName();");
+    }
+    result = (char *)iGeneralMeshState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -284932,6 +287311,24 @@ XS(_wrap_iGeneralFactoryState_scfGetVersion) {
 }
 
 
+XS(_wrap_iGeneralFactoryState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iGeneralFactoryState_scfGetName();");
+    }
+    result = (char *)iGeneralFactoryState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iGeneralFactoryState) {
   {
     iGeneralFactoryState *arg1 = (iGeneralFactoryState *) 0 ;
@@ -286437,6 +288834,24 @@ XS(_wrap_iSkeletonBone_scfGetVersion) {
     }
     result = (int)iSkeletonBone_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonBone_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSkeletonBone_scfGetName();");
+    }
+    result = (char *)iSkeletonBone_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -289245,6 +291660,24 @@ XS(_wrap_iSkeleton_scfGetVersion) {
 }
 
 
+XS(_wrap_iSkeleton_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSkeleton_scfGetName();");
+    }
+    result = (char *)iSkeleton_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSkeleton) {
   {
     iSkeleton *arg1 = (iSkeleton *) 0 ;
@@ -289609,6 +292042,24 @@ XS(_wrap_iSkeletonSocket_scfGetVersion) {
     }
     result = (int)iSkeletonSocket_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonSocket_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSkeletonSocket_scfGetName();");
+    }
+    result = (char *)iSkeletonSocket_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -290799,6 +293250,24 @@ XS(_wrap_iSkeletonBoneRagdollInfo_scfGetVersion) {
 }
 
 
+XS(_wrap_iSkeletonBoneRagdollInfo_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSkeletonBoneRagdollInfo_scfGetName();");
+    }
+    result = (char *)iSkeletonBoneRagdollInfo_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSkeletonBoneRagdollInfo) {
   {
     iSkeletonBoneRagdollInfo *arg1 = (iSkeletonBoneRagdollInfo *) 0 ;
@@ -291319,6 +293788,24 @@ XS(_wrap_iSkeletonBoneFactory_scfGetVersion) {
 }
 
 
+XS(_wrap_iSkeletonBoneFactory_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSkeletonBoneFactory_scfGetName();");
+    }
+    result = (char *)iSkeletonBoneFactory_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSkeletonBoneFactory) {
   {
     iSkeletonBoneFactory *arg1 = (iSkeletonBoneFactory *) 0 ;
@@ -291590,6 +294077,24 @@ XS(_wrap_iSkeletonSocketFactory_scfGetVersion) {
     }
     result = (int)iSkeletonSocketFactory_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSkeletonSocketFactory_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSkeletonSocketFactory_scfGetName();");
+    }
+    result = (char *)iSkeletonSocketFactory_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -292254,6 +294759,24 @@ XS(_wrap_iSkeletonFactory_scfGetVersion) {
 }
 
 
+XS(_wrap_iSkeletonFactory_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSkeletonFactory_scfGetName();");
+    }
+    result = (char *)iSkeletonFactory_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSkeletonFactory) {
   {
     iSkeletonFactory *arg1 = (iSkeletonFactory *) 0 ;
@@ -292767,6 +295290,24 @@ XS(_wrap_iSkeletonGraveyard_scfGetVersion) {
 }
 
 
+XS(_wrap_iSkeletonGraveyard_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSkeletonGraveyard_scfGetName();");
+    }
+    result = (char *)iSkeletonGraveyard_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSkeletonGraveyard) {
   {
     iSkeletonGraveyard *arg1 = (iSkeletonGraveyard *) 0 ;
@@ -293001,6 +295542,24 @@ XS(_wrap_iGenMeshSkeletonControlState_scfGetVersion) {
     }
     result = (int)iGenMeshSkeletonControlState_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGenMeshSkeletonControlState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iGenMeshSkeletonControlState_scfGetName();");
+    }
+    result = (char *)iGenMeshSkeletonControlState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -300257,6 +302816,24 @@ XS(_wrap_iSprite2DState_scfGetVersion) {
 }
 
 
+XS(_wrap_iSprite2DState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSprite2DState_scfGetName();");
+    }
+    result = (char *)iSprite2DState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSprite2DState) {
   {
     iSprite2DState *arg1 = (iSprite2DState *) 0 ;
@@ -304702,6 +307279,24 @@ XS(_wrap_iSprite3DState_scfGetVersion) {
     }
     result = (int)iSprite3DState_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSprite3DState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSprite3DState_scfGetName();");
+    }
+    result = (char *)iSprite3DState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -310722,6 +313317,24 @@ XS(_wrap_iSpriteCal3DState_scfGetVersion) {
 }
 
 
+XS(_wrap_iSpriteCal3DState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSpriteCal3DState_scfGetName();");
+    }
+    result = (char *)iSpriteCal3DState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSpriteCal3DState) {
   {
     iSpriteCal3DState *arg1 = (iSpriteCal3DState *) 0 ;
@@ -310760,6 +313373,24 @@ XS(_wrap_iMaterialArray_scfGetVersion) {
     }
     result = (int)iMaterialArray_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMaterialArray_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMaterialArray_scfGetName();");
+    }
+    result = (char *)iMaterialArray_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -311842,6 +314473,24 @@ XS(_wrap_iMeshObject_scfGetVersion) {
 }
 
 
+XS(_wrap_iMeshObject_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMeshObject_scfGetName();");
+    }
+    result = (char *)iMeshObject_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMeshObject) {
   {
     iMeshObject *arg1 = (iMeshObject *) 0 ;
@@ -312318,6 +314967,24 @@ XS(_wrap_iMeshObjectFactory_scfGetVersion) {
 }
 
 
+XS(_wrap_iMeshObjectFactory_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMeshObjectFactory_scfGetName();");
+    }
+    result = (char *)iMeshObjectFactory_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMeshObjectFactory) {
   {
     iMeshObjectFactory *arg1 = (iMeshObjectFactory *) 0 ;
@@ -312396,6 +315063,24 @@ XS(_wrap_iMeshObjectType_scfGetVersion) {
     }
     result = (int)iMeshObjectType_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshObjectType_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMeshObjectType_scfGetName();");
+    }
+    result = (char *)iMeshObjectType_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -315079,6 +317764,24 @@ XS(_wrap_iTerrainObjectState_scfGetVersion) {
 }
 
 
+XS(_wrap_iTerrainObjectState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainObjectState_scfGetName();");
+    }
+    result = (char *)iTerrainObjectState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTerrainObjectState) {
   {
     iTerrainObjectState *arg1 = (iTerrainObjectState *) 0 ;
@@ -315331,6 +318034,24 @@ XS(_wrap_iTerrainFactoryState_scfGetVersion) {
     }
     result = (int)iTerrainFactoryState_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryState_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainFactoryState_scfGetName();");
+    }
+    result = (char *)iTerrainFactoryState_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -316549,6 +319270,24 @@ XS(_wrap_iTerrainCellCollisionProperties_scfGetVersion) {
 }
 
 
+XS(_wrap_iTerrainCellCollisionProperties_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainCellCollisionProperties_scfGetName();");
+    }
+    result = (char *)iTerrainCellCollisionProperties_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTerrainCellCollisionProperties) {
   {
     iTerrainCellCollisionProperties *arg1 = (iTerrainCellCollisionProperties *) 0 ;
@@ -316964,6 +319703,24 @@ XS(_wrap_iTerrainCellRenderProperties_scfGetVersion) {
     }
     result = (int)iTerrainCellRenderProperties_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellRenderProperties_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainCellRenderProperties_scfGetName();");
+    }
+    result = (char *)iTerrainCellRenderProperties_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -317827,6 +320584,24 @@ XS(_wrap_iTerrainCellFeederProperties_scfGetVersion) {
 }
 
 
+XS(_wrap_iTerrainCellFeederProperties_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainCellFeederProperties_scfGetName();");
+    }
+    result = (char *)iTerrainCellFeederProperties_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTerrainCellFeederProperties) {
   {
     iTerrainCellFeederProperties *arg1 = (iTerrainCellFeederProperties *) 0 ;
@@ -318030,6 +320805,24 @@ XS(_wrap_iTerrainDataFeeder_scfGetVersion) {
     }
     result = (int)iTerrainDataFeeder_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainDataFeeder_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainDataFeeder_scfGetName();");
+    }
+    result = (char *)iTerrainDataFeeder_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -319113,6 +321906,24 @@ XS(_wrap_iTerrainCollider_scfGetVersion) {
 }
 
 
+XS(_wrap_iTerrainCollider_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainCollider_scfGetName();");
+    }
+    result = (char *)iTerrainCollider_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTerrainCollider) {
   {
     iTerrainCollider *arg1 = (iTerrainCollider *) 0 ;
@@ -319749,6 +322560,24 @@ XS(_wrap_iTerrainRenderer_scfGetVersion) {
 }
 
 
+XS(_wrap_iTerrainRenderer_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainRenderer_scfGetName();");
+    }
+    result = (char *)iTerrainRenderer_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTerrainRenderer) {
   {
     iTerrainRenderer *arg1 = (iTerrainRenderer *) 0 ;
@@ -319837,6 +322666,24 @@ XS(_wrap_iTerrainCellHeightDataCallback_scfGetVersion) {
     }
     result = (int)iTerrainCellHeightDataCallback_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellHeightDataCallback_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainCellHeightDataCallback_scfGetName();");
+    }
+    result = (char *)iTerrainCellHeightDataCallback_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -319993,6 +322840,24 @@ XS(_wrap_iTerrainCellLoadCallback_scfGetVersion) {
     }
     result = (int)iTerrainCellLoadCallback_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainCellLoadCallback_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainCellLoadCallback_scfGetName();");
+    }
+    result = (char *)iTerrainCellLoadCallback_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -321994,6 +324859,24 @@ XS(_wrap_iTerrainSystem_scfGetVersion) {
     }
     result = (int)iTerrainSystem_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainSystem_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainSystem_scfGetName();");
+    }
+    result = (char *)iTerrainSystem_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -324674,6 +327557,24 @@ XS(_wrap_iTerrainCell_scfGetVersion) {
 }
 
 
+XS(_wrap_iTerrainCell_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainCell_scfGetName();");
+    }
+    result = (char *)iTerrainCell_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTerrainCell) {
   {
     iTerrainCell *arg1 = (iTerrainCell *) 0 ;
@@ -325524,6 +328425,24 @@ XS(_wrap_iTerrainFactoryCell_scfGetVersion) {
     }
     result = (int)iTerrainFactoryCell_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactoryCell_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainFactoryCell_scfGetName();");
+    }
+    result = (char *)iTerrainFactoryCell_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -326434,6 +329353,24 @@ XS(_wrap_iTerrainFactory_scfGetVersion) {
     }
     result = (int)iTerrainFactory_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iTerrainFactory_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTerrainFactory_scfGetName();");
+    }
+    result = (char *)iTerrainFactory_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -328324,6 +331261,24 @@ XS(_wrap_iParticleEmitter_scfGetVersion) {
 }
 
 
+XS(_wrap_iParticleEmitter_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleEmitter_scfGetName();");
+    }
+    result = (char *)iParticleEmitter_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iParticleEmitter) {
   {
     iParticleEmitter *arg1 = (iParticleEmitter *) 0 ;
@@ -328472,6 +331427,24 @@ XS(_wrap_iParticleEffector_scfGetVersion) {
     }
     result = (int)iParticleEffector_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleEffector_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleEffector_scfGetName();");
+    }
+    result = (char *)iParticleEffector_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -329407,6 +332380,24 @@ XS(_wrap_iParticleSystemBase_scfGetVersion) {
 }
 
 
+XS(_wrap_iParticleSystemBase_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleSystemBase_scfGetName();");
+    }
+    result = (char *)iParticleSystemBase_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iParticleSystemBase) {
   {
     iParticleSystemBase *arg1 = (iParticleSystemBase *) 0 ;
@@ -329510,6 +332501,24 @@ XS(_wrap_iParticleSystemFactory_scfGetVersion) {
     }
     result = (int)iParticleSystemFactory_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleSystemFactory_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleSystemFactory_scfGetName();");
+    }
+    result = (char *)iParticleSystemFactory_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -329734,6 +332743,24 @@ XS(_wrap_iParticleSystem_scfGetVersion) {
     }
     result = (int)iParticleSystem_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleSystem_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleSystem_scfGetName();");
+    }
+    result = (char *)iParticleSystem_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -330093,6 +333120,24 @@ XS(_wrap_iParticleBuiltinEmitterBase_scfGetVersion) {
 }
 
 
+XS(_wrap_iParticleBuiltinEmitterBase_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEmitterBase_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEmitterBase_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iParticleBuiltinEmitterBase) {
   {
     iParticleBuiltinEmitterBase *arg1 = (iParticleBuiltinEmitterBase *) 0 ;
@@ -330196,6 +333241,24 @@ XS(_wrap_iParticleBuiltinEmitterSphere_scfGetVersion) {
     }
     result = (int)iParticleBuiltinEmitterSphere_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEmitterSphere_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEmitterSphere_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEmitterSphere_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -330384,6 +333447,24 @@ XS(_wrap_iParticleBuiltinEmitterCone_scfGetVersion) {
 }
 
 
+XS(_wrap_iParticleBuiltinEmitterCone_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEmitterCone_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEmitterCone_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iParticleBuiltinEmitterCone) {
   {
     iParticleBuiltinEmitterCone *arg1 = (iParticleBuiltinEmitterCone *) 0 ;
@@ -330493,6 +333574,24 @@ XS(_wrap_iParticleBuiltinEmitterBox_scfGetVersion) {
     }
     result = (int)iParticleBuiltinEmitterBox_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEmitterBox_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEmitterBox_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEmitterBox_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -330674,6 +333773,24 @@ XS(_wrap_iParticleBuiltinEmitterCylinder_scfGetVersion) {
     }
     result = (int)iParticleBuiltinEmitterCylinder_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEmitterCylinder_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEmitterCylinder_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEmitterCylinder_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -330879,6 +333996,24 @@ XS(_wrap_iParticleBuiltinEmitterFactory_scfGetVersion) {
     }
     result = (int)iParticleBuiltinEmitterFactory_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEmitterFactory_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEmitterFactory_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEmitterFactory_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -331137,6 +334272,24 @@ XS(_wrap_iParticleBuiltinEffectorForce_scfGetVersion) {
     }
     result = (int)iParticleBuiltinEffectorForce_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorForce_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorForce_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEffectorForce_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -331664,6 +334817,24 @@ XS(_wrap_iParticleBuiltinEffectorLinColor_scfGetVersion) {
     }
     result = (int)iParticleBuiltinEffectorLinColor_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorLinColor_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinColor_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEffectorLinColor_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -333132,6 +336303,24 @@ XS(_wrap_iParticleBuiltinEffectorLinear_scfGetVersion) {
 }
 
 
+XS(_wrap_iParticleBuiltinEffectorLinear_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorLinear_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEffectorLinear_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iParticleBuiltinEffectorLinear) {
   {
     iParticleBuiltinEffectorLinear *arg1 = (iParticleBuiltinEffectorLinear *) 0 ;
@@ -333438,6 +336627,24 @@ XS(_wrap_iParticleBuiltinEffectorFactory_scfGetVersion) {
     }
     result = (int)iParticleBuiltinEffectorFactory_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iParticleBuiltinEffectorFactory_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iParticleBuiltinEffectorFactory_scfGetName();");
+    }
+    result = (char *)iParticleBuiltinEffectorFactory_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -335124,6 +338331,24 @@ XS(_wrap_iLight_scfGetVersion) {
 }
 
 
+XS(_wrap_iLight_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iLight_scfGetName();");
+    }
+    result = (char *)iLight_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iLight) {
   {
     iLight *arg1 = (iLight *) 0 ;
@@ -335573,6 +338798,24 @@ XS(_wrap_iLightList_scfGetVersion) {
 }
 
 
+XS(_wrap_iLightList_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iLightList_scfGetName();");
+    }
+    result = (char *)iLightList_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iLightList) {
   {
     iLightList *arg1 = (iLightList *) 0 ;
@@ -335722,6 +338965,24 @@ XS(_wrap_iLightIterator_scfGetVersion) {
     }
     result = (int)iLightIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iLightIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iLightIterator_scfGetName();");
+    }
+    result = (char *)iLightIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -340466,6 +343727,24 @@ XS(_wrap_iSector_scfGetVersion) {
 }
 
 
+XS(_wrap_iSector_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSector_scfGetName();");
+    }
+    result = (char *)iSector_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSector) {
   {
     iSector *arg1 = (iSector *) 0 ;
@@ -340876,6 +344155,24 @@ XS(_wrap_iSectorList_scfGetVersion) {
 }
 
 
+XS(_wrap_iSectorList_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSectorList_scfGetName();");
+    }
+    result = (char *)iSectorList_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSectorList) {
   {
     iSectorList *arg1 = (iSectorList *) 0 ;
@@ -341028,6 +344325,24 @@ XS(_wrap_iSectorIterator_scfGetVersion) {
     }
     result = (int)iSectorIterator_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSectorIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSectorIterator_scfGetName();");
+    }
+    result = (char *)iSectorIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -353479,6 +356794,24 @@ XS(_wrap_iEngine_scfGetVersion) {
 }
 
 
+XS(_wrap_iEngine_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iEngine_scfGetName();");
+    }
+    result = (char *)iEngine_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iEngine) {
   {
     iEngine *arg1 = (iEngine *) 0 ;
@@ -356089,6 +359422,24 @@ XS(_wrap_iCamera_scfGetVersion) {
 }
 
 
+XS(_wrap_iCamera_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iCamera_scfGetName();");
+    }
+    result = (char *)iCamera_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iCamera) {
   {
     iCamera *arg1 = (iCamera *) 0 ;
@@ -357212,6 +360563,24 @@ XS(_wrap_iCameraPosition_scfGetVersion) {
     }
     result = (int)iCameraPosition_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iCameraPosition_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iCameraPosition_scfGetName();");
+    }
+    result = (char *)iCameraPosition_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -358469,6 +361838,24 @@ XS(_wrap_iTextureWrapper_scfGetVersion) {
 }
 
 
+XS(_wrap_iTextureWrapper_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTextureWrapper_scfGetName();");
+    }
+    result = (char *)iTextureWrapper_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTextureWrapper) {
   {
     iTextureWrapper *arg1 = (iTextureWrapper *) 0 ;
@@ -359215,6 +362602,24 @@ XS(_wrap_iTextureList_scfGetVersion) {
 }
 
 
+XS(_wrap_iTextureList_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iTextureList_scfGetName();");
+    }
+    result = (char *)iTextureList_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iTextureList) {
   {
     iTextureList *arg1 = (iTextureList *) 0 ;
@@ -359401,6 +362806,24 @@ XS(_wrap_iMaterialWrapper_scfGetVersion) {
     }
     result = (int)iMaterialWrapper_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMaterialWrapper_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMaterialWrapper_scfGetName();");
+    }
+    result = (char *)iMaterialWrapper_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -359642,6 +363065,24 @@ XS(_wrap_iMaterialEngine_scfGetVersion) {
     }
     result = (int)iMaterialEngine_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMaterialEngine_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMaterialEngine_scfGetName();");
+    }
+    result = (char *)iMaterialEngine_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -360466,6 +363907,24 @@ XS(_wrap_iSceneNodeArray_scfGetVersion) {
 }
 
 
+XS(_wrap_iSceneNodeArray_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSceneNodeArray_scfGetName();");
+    }
+    result = (char *)iSceneNodeArray_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSceneNodeArray) {
   {
     iSceneNodeArray *arg1 = (iSceneNodeArray *) 0 ;
@@ -360752,6 +364211,24 @@ XS(_wrap_iSceneNode_scfGetVersion) {
     }
     result = (int)iSceneNode_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSceneNode_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iSceneNode_scfGetName();");
+    }
+    result = (char *)iSceneNode_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -364068,6 +367545,24 @@ XS(_wrap_iMeshWrapper_scfGetVersion) {
 }
 
 
+XS(_wrap_iMeshWrapper_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMeshWrapper_scfGetName();");
+    }
+    result = (char *)iMeshWrapper_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMeshWrapper) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
@@ -365463,6 +368958,24 @@ XS(_wrap_iMeshFactoryWrapper_scfGetVersion) {
 }
 
 
+XS(_wrap_iMeshFactoryWrapper_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMeshFactoryWrapper_scfGetName();");
+    }
+    result = (char *)iMeshFactoryWrapper_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMeshFactoryWrapper) {
   {
     iMeshFactoryWrapper *arg1 = (iMeshFactoryWrapper *) 0 ;
@@ -366485,6 +369998,24 @@ XS(_wrap_iMeshWrapperIterator_scfGetVersion) {
 }
 
 
+XS(_wrap_iMeshWrapperIterator_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMeshWrapperIterator_scfGetName();");
+    }
+    result = (char *)iMeshWrapperIterator_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iMeshWrapperIterator) {
   {
     iMeshWrapperIterator *arg1 = (iMeshWrapperIterator *) 0 ;
@@ -366597,6 +370128,24 @@ XS(_wrap_iMovableListener_scfGetVersion) {
     }
     result = (int)iMovableListener_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMovableListener_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMovableListener_scfGetName();");
+    }
+    result = (char *)iMovableListener_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -367619,6 +371168,24 @@ XS(_wrap_iMovable_scfGetVersion) {
     }
     result = (int)iMovable_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMovable_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iMovable_scfGetName();");
+    }
+    result = (char *)iMovable_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -369423,6 +372990,24 @@ XS(_wrap_iVisibilityCuller_scfGetVersion) {
     }
     result = (int)iVisibilityCuller_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iVisibilityCuller_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iVisibilityCuller_scfGetName();");
+    }
+    result = (char *)iVisibilityCuller_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -371812,6 +375397,24 @@ XS(_wrap_iPortal_scfGetVersion) {
 }
 
 
+XS(_wrap_iPortal_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iPortal_scfGetName();");
+    }
+    result = (char *)iPortal_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iPortal) {
   {
     iPortal *arg1 = (iPortal *) 0 ;
@@ -372171,6 +375774,24 @@ XS(_wrap_iPortalContainer_scfGetVersion) {
     }
     result = (int)iPortalContainer_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iPortalContainer_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iPortalContainer_scfGetName();");
+    }
+    result = (char *)iPortalContainer_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -372634,6 +376255,24 @@ XS(_wrap_iRenderLoop_scfGetVersion) {
     }
     result = (int)iRenderLoop_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iRenderLoop_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iRenderLoop_scfGetName();");
+    }
+    result = (char *)iRenderLoop_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -373242,6 +376881,24 @@ XS(_wrap_iRenderLoopManager_scfGetVersion) {
 }
 
 
+XS(_wrap_iRenderLoopManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iRenderLoopManager_scfGetName();");
+    }
+    result = (char *)iRenderLoopManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iRenderLoopManager) {
   {
     iRenderLoopManager *arg1 = (iRenderLoopManager *) 0 ;
@@ -373356,6 +377013,24 @@ XS(_wrap_iRenderManager_scfGetVersion) {
     }
     result = (int)iRenderManager_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iRenderManager_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iRenderManager_scfGetName();");
+    }
+    result = (char *)iRenderManager_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -373959,6 +377634,24 @@ XS(_wrap_iRenderManagerTargets_scfGetVersion) {
 }
 
 
+XS(_wrap_iRenderManagerTargets_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iRenderManagerTargets_scfGetName();");
+    }
+    result = (char *)iRenderManagerTargets_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iRenderManagerTargets) {
   {
     iRenderManagerTargets *arg1 = (iRenderManagerTargets *) 0 ;
@@ -374101,6 +377794,24 @@ XS(_wrap_iRenderManagerPostEffects_scfGetVersion) {
     }
     result = (int)iRenderManagerPostEffects_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iRenderManagerPostEffects_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iRenderManagerPostEffects_scfGetName();");
+    }
+    result = (char *)iRenderManagerPostEffects_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -375039,6 +378750,24 @@ XS(_wrap_iCollection_scfGetVersion) {
 }
 
 
+XS(_wrap_iCollection_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iCollection_scfGetName();");
+    }
+    result = (char *)iCollection_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iCollection) {
   {
     iCollection *arg1 = (iCollection *) 0 ;
@@ -375077,6 +378806,24 @@ XS(_wrap_iCollectionArray_scfGetVersion) {
     }
     result = (int)iCollectionArray_scfGetVersion();
     ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1(static_cast< int >(result)); argvi++ ;
+    XSRETURN(argvi);
+  fail:
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iCollectionArray_scfGetName) {
+  {
+    int argvi = 0;
+    char *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 0) || (items > 0)) {
+      SWIG_croak("Usage: iCollectionArray_scfGetName();");
+    }
+    result = (char *)iCollectionArray_scfGetName();
+    ST(argvi) = SWIG_FromCharPtr((const char *)result); argvi++ ;
     XSRETURN(argvi);
   fail:
     SWIG_croak_null();
@@ -410218,6 +413965,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iBase_GetInterfaceMetadata", _wrap_iBase_GetInterfaceMetadata},
 {"cspacec::iBase_QueryInterface", _wrap_iBase_QueryInterface},
 {"cspacec::iBase_scfGetVersion", _wrap_iBase_scfGetVersion},
+{"cspacec::iBase_scfGetName", _wrap_iBase_scfGetName},
 {"cspacec::iSCF_RegisterClasses", _wrap_iSCF_RegisterClasses},
 {"cspacec::iSCF_ClassRegistered", _wrap_iSCF_ClassRegistered},
 {"cspacec::iSCF_CreateInstance", _wrap_iSCF_CreateInstance},
@@ -410235,6 +413983,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSCF_ScanPluginsPath", _wrap_iSCF_ScanPluginsPath},
 {"cspacec::iSCF_RegisterPlugin", _wrap_iSCF_RegisterPlugin},
 {"cspacec::iSCF_scfGetVersion", _wrap_iSCF_scfGetVersion},
+{"cspacec::iSCF_scfGetName", _wrap_iSCF_scfGetName},
 {"cspacec::delete_iSCF", _wrap_delete_iSCF},
 {"cspacec::iFactory_CreateInstance", _wrap_iFactory_CreateInstance},
 {"cspacec::iFactory_TryUnload", _wrap_iFactory_TryUnload},
@@ -410243,6 +413992,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iFactory_QueryClassID", _wrap_iFactory_QueryClassID},
 {"cspacec::iFactory_QueryModuleName", _wrap_iFactory_QueryModuleName},
 {"cspacec::iFactory_scfGetVersion", _wrap_iFactory_scfGetVersion},
+{"cspacec::iFactory_scfGetName", _wrap_iFactory_scfGetName},
 {"cspacec::delete_iFactory", _wrap_delete_iFactory},
 {"cspacec::scfRegisterStaticClass", _wrap_scfRegisterStaticClass},
 {"cspacec::scfRegisterStaticClasses", _wrap_scfRegisterStaticClasses},
@@ -410277,6 +414027,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDebugHelper_Dump", _wrap_iDebugHelper_Dump},
 {"cspacec::iDebugHelper_DebugCommand", _wrap_iDebugHelper_DebugCommand},
 {"cspacec::iDebugHelper_scfGetVersion", _wrap_iDebugHelper_scfGetVersion},
+{"cspacec::iDebugHelper_scfGetName", _wrap_iDebugHelper_scfGetName},
 {"cspacec::delete_iDebugHelper", _wrap_delete_iDebugHelper},
 {"cspacec::iCommandLineParser_Initialize", _wrap_iCommandLineParser_Initialize},
 {"cspacec::iCommandLineParser_Reset", _wrap_iCommandLineParser_Reset},
@@ -410292,6 +414043,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iCommandLineParser_GetOptionName", _wrap_iCommandLineParser_GetOptionName},
 {"cspacec::iCommandLineParser_GetOption", _wrap_iCommandLineParser_GetOption},
 {"cspacec::iCommandLineParser_scfGetVersion", _wrap_iCommandLineParser_scfGetVersion},
+{"cspacec::iCommandLineParser_scfGetName", _wrap_iCommandLineParser_scfGetName},
 {"cspacec::delete_iCommandLineParser", _wrap_delete_iCommandLineParser},
 {"cspacec::csColor_red_set", _wrap_csColor_red_set},
 {"cspacec::csColor_red_get", _wrap_csColor_red_get},
@@ -410356,6 +414108,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralStringSetBase_IsEmpty", _wrap_iGeneralStringSetBase_IsEmpty},
 {"cspacec::delete_iGeneralStringSetBase", _wrap_delete_iGeneralStringSetBase},
 {"cspacec::iStringSet_scfGetVersion", _wrap_iStringSet_scfGetVersion},
+{"cspacec::iStringSet_scfGetName", _wrap_iStringSet_scfGetName},
 {"cspacec::delete_iStringSet", _wrap_delete_iStringSet},
 {"cspacec::new_csStringIDSet", _wrap_new_csStringIDSet},
 {"cspacec::csStringIDSet_Add", _wrap_csStringIDSet_Add},
@@ -410379,6 +414132,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iString_StartsWith", _wrap_iString_StartsWith},
 {"cspacec::iString___ne__", _wrap_iString___ne__},
 {"cspacec::iString_scfGetVersion", _wrap_iString_scfGetVersion},
+{"cspacec::iString_scfGetName", _wrap_iString_scfGetName},
 {"cspacec::delete_iString", _wrap_delete_iString},
 {"cspacec::new_csStringParent", _wrap_new_csStringParent},
 {"cspacec::delete_csStringParent", _wrap_delete_csStringParent},
@@ -410468,6 +414222,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iReporterListener_Report", _wrap_iReporterListener_Report},
 {"cspacec::iReporterListener_ReportWait", _wrap_iReporterListener_ReportWait},
 {"cspacec::iReporterListener_scfGetVersion", _wrap_iReporterListener_scfGetVersion},
+{"cspacec::iReporterListener_scfGetName", _wrap_iReporterListener_scfGetName},
 {"cspacec::delete_iReporterListener", _wrap_delete_iReporterListener},
 {"cspacec::iReporterIterator_HasNext", _wrap_iReporterIterator_HasNext},
 {"cspacec::iReporterIterator_Next", _wrap_iReporterIterator_Next},
@@ -410475,6 +414230,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iReporterIterator_GetMessageId", _wrap_iReporterIterator_GetMessageId},
 {"cspacec::iReporterIterator_GetMessageDescription", _wrap_iReporterIterator_GetMessageDescription},
 {"cspacec::iReporterIterator_scfGetVersion", _wrap_iReporterIterator_scfGetVersion},
+{"cspacec::iReporterIterator_scfGetName", _wrap_iReporterIterator_scfGetName},
 {"cspacec::delete_iReporterIterator", _wrap_delete_iReporterIterator},
 {"cspacec::iReporter_Report", _wrap_iReporter_Report},
 {"cspacec::iReporter_Clear", _wrap_iReporter_Clear},
@@ -410488,12 +414244,14 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iReporter_ReportBug", _wrap_iReporter_ReportBug},
 {"cspacec::iReporter_ReportDebug", _wrap_iReporter_ReportDebug},
 {"cspacec::iReporter_scfGetVersion", _wrap_iReporter_scfGetVersion},
+{"cspacec::iReporter_scfGetName", _wrap_iReporter_scfGetName},
 {"cspacec::delete_iReporter", _wrap_delete_iReporter},
 {"cspacec::csReporterHelper_Report", _wrap_csReporterHelper_Report},
 {"cspacec::new_csReporterHelper", _wrap_new_csReporterHelper},
 {"cspacec::delete_csReporterHelper", _wrap_delete_csReporterHelper},
 {"cspacec::iComponent_Initialize", _wrap_iComponent_Initialize},
 {"cspacec::iComponent_scfGetVersion", _wrap_iComponent_scfGetVersion},
+{"cspacec::iComponent_scfGetName", _wrap_iComponent_scfGetName},
 {"cspacec::delete_iComponent", _wrap_delete_iComponent},
 {"cspacec::iCacheManager_SetReadOnly", _wrap_iCacheManager_SetReadOnly},
 {"cspacec::iCacheManager_IsReadOnly", _wrap_iCacheManager_IsReadOnly},
@@ -410506,6 +414264,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iCacheManager_ClearCache", _wrap_iCacheManager_ClearCache},
 {"cspacec::iCacheManager_Flush", _wrap_iCacheManager_Flush},
 {"cspacec::iCacheManager_scfGetVersion", _wrap_iCacheManager_scfGetVersion},
+{"cspacec::iCacheManager_scfGetName", _wrap_iCacheManager_scfGetName},
 {"cspacec::delete_iCacheManager", _wrap_delete_iCacheManager},
 {"cspacec::csFileTime_sec_set", _wrap_csFileTime_sec_set},
 {"cspacec::csFileTime_sec_get", _wrap_csFileTime_sec_get},
@@ -410533,6 +414292,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iFile_GetAllData", _wrap_iFile_GetAllData},
 {"cspacec::iFile_GetPartialView", _wrap_iFile_GetPartialView},
 {"cspacec::iFile_scfGetVersion", _wrap_iFile_scfGetVersion},
+{"cspacec::iFile_scfGetName", _wrap_iFile_scfGetName},
 {"cspacec::delete_iFile", _wrap_delete_iFile},
 {"cspacec::iVFS_ChDir", _wrap_iVFS_ChDir},
 {"cspacec::iVFS_GetCwd", _wrap_iVFS_GetCwd},
@@ -410560,6 +414320,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iVFS_GetMounts", _wrap_iVFS_GetMounts},
 {"cspacec::iVFS_GetRealMountPaths", _wrap_iVFS_GetRealMountPaths},
 {"cspacec::iVFS_scfGetVersion", _wrap_iVFS_scfGetVersion},
+{"cspacec::iVFS_scfGetName", _wrap_iVFS_scfGetName},
 {"cspacec::delete_iVFS", _wrap_delete_iVFS},
 {"cspacec::iObjectNameChangeListener_NameChanged", _wrap_iObjectNameChangeListener_NameChanged},
 {"cspacec::delete_iObjectNameChangeListener", _wrap_delete_iObjectNameChangeListener},
@@ -410579,6 +414340,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iObject_RemoveNameChangeListener", _wrap_iObject_RemoveNameChangeListener},
 {"cspacec::iObject_GetChild", _wrap_iObject_GetChild},
 {"cspacec::iObject_scfGetVersion", _wrap_iObject_scfGetVersion},
+{"cspacec::iObject_scfGetName", _wrap_iObject_scfGetName},
 {"cspacec::delete_iObject", _wrap_delete_iObject},
 {"cspacec::iObjectIterator_Next", _wrap_iObjectIterator_Next},
 {"cspacec::iObjectIterator_Reset", _wrap_iObjectIterator_Reset},
@@ -410586,12 +414348,14 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iObjectIterator_HasNext", _wrap_iObjectIterator_HasNext},
 {"cspacec::iObjectIterator_FindName", _wrap_iObjectIterator_FindName},
 {"cspacec::iObjectIterator_scfGetVersion", _wrap_iObjectIterator_scfGetVersion},
+{"cspacec::iObjectIterator_scfGetName", _wrap_iObjectIterator_scfGetName},
 {"cspacec::delete_iObjectIterator", _wrap_delete_iObjectIterator},
 {"cspacec::iObjectRegistry_Clear", _wrap_iObjectRegistry_Clear},
 {"cspacec::iObjectRegistry_Register", _wrap_iObjectRegistry_Register},
 {"cspacec::iObjectRegistry_Unregister", _wrap_iObjectRegistry_Unregister},
 {"cspacec::iObjectRegistry_Get", _wrap_iObjectRegistry_Get},
 {"cspacec::iObjectRegistry_scfGetVersion", _wrap_iObjectRegistry_scfGetVersion},
+{"cspacec::iObjectRegistry_scfGetName", _wrap_iObjectRegistry_scfGetName},
 {"cspacec::delete_iObjectRegistry", _wrap_delete_iObjectRegistry},
 {"cspacec::iObjectRegistryIterator_Reset", _wrap_iObjectRegistryIterator_Reset},
 {"cspacec::iObjectRegistryIterator_GetCurrentTag", _wrap_iObjectRegistryIterator_GetCurrentTag},
@@ -410608,11 +414372,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iVirtualClock_GetElapsedSeconds", _wrap_iVirtualClock_GetElapsedSeconds},
 {"cspacec::iVirtualClock_GetCurrentMicroTicks", _wrap_iVirtualClock_GetCurrentMicroTicks},
 {"cspacec::iVirtualClock_scfGetVersion", _wrap_iVirtualClock_scfGetVersion},
+{"cspacec::iVirtualClock_scfGetName", _wrap_iVirtualClock_scfGetName},
 {"cspacec::delete_iVirtualClock", _wrap_delete_iVirtualClock},
 {"cspacec::iEventAttributeIterator_HasNext", _wrap_iEventAttributeIterator_HasNext},
 {"cspacec::iEventAttributeIterator_Next", _wrap_iEventAttributeIterator_Next},
 {"cspacec::iEventAttributeIterator_Reset", _wrap_iEventAttributeIterator_Reset},
 {"cspacec::iEventAttributeIterator_scfGetVersion", _wrap_iEventAttributeIterator_scfGetVersion},
+{"cspacec::iEventAttributeIterator_scfGetName", _wrap_iEventAttributeIterator_scfGetName},
 {"cspacec::delete_iEventAttributeIterator", _wrap_delete_iEventAttributeIterator},
 {"cspacec::csKeyEventData_eventType_set", _wrap_csKeyEventData_eventType_set},
 {"cspacec::csKeyEventData_eventType_get", _wrap_csKeyEventData_eventType_get},
@@ -410699,11 +414465,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEvent_Joystick_get", _wrap_iEvent_Joystick_get},
 {"cspacec::iEvent_Command_get", _wrap_iEvent_Command_get},
 {"cspacec::iEvent_scfGetVersion", _wrap_iEvent_scfGetVersion},
+{"cspacec::iEvent_scfGetName", _wrap_iEvent_scfGetName},
 {"cspacec::delete_iEvent", _wrap_delete_iEvent},
 {"cspacec::iEventPlug_GetPotentiallyConflictingEvents", _wrap_iEventPlug_GetPotentiallyConflictingEvents},
 {"cspacec::iEventPlug_QueryEventPriority", _wrap_iEventPlug_QueryEventPriority},
 {"cspacec::iEventPlug_EnableEvents", _wrap_iEventPlug_EnableEvents},
 {"cspacec::iEventPlug_scfGetVersion", _wrap_iEventPlug_scfGetVersion},
+{"cspacec::iEventPlug_scfGetName", _wrap_iEventPlug_scfGetName},
 {"cspacec::delete_iEventPlug", _wrap_delete_iEventPlug},
 {"cspacec::iEventOutlet_CreateEvent", _wrap_iEventOutlet_CreateEvent},
 {"cspacec::iEventOutlet_Post", _wrap_iEventOutlet_Post},
@@ -410713,6 +414481,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEventOutlet_Broadcast", _wrap_iEventOutlet_Broadcast},
 {"cspacec::iEventOutlet_ImmediateBroadcast", _wrap_iEventOutlet_ImmediateBroadcast},
 {"cspacec::iEventOutlet_scfGetVersion", _wrap_iEventOutlet_scfGetVersion},
+{"cspacec::iEventOutlet_scfGetName", _wrap_iEventOutlet_scfGetName},
 {"cspacec::delete_iEventOutlet", _wrap_delete_iEventOutlet},
 {"cspacec::iEventCord_Insert", _wrap_iEventCord_Insert},
 {"cspacec::iEventCord_Remove", _wrap_iEventCord_Remove},
@@ -410788,6 +414557,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEventQueue_IsEmpty", _wrap_iEventQueue_IsEmpty},
 {"cspacec::iEventQueue_RemoveAllListeners", _wrap_iEventQueue_RemoveAllListeners},
 {"cspacec::iEventQueue_scfGetVersion", _wrap_iEventQueue_scfGetVersion},
+{"cspacec::iEventQueue_scfGetName", _wrap_iEventQueue_scfGetName},
 {"cspacec::delete_iEventQueue", _wrap_delete_iEventQueue},
 {"cspacec::iEventNameRegistry_GetID", _wrap_iEventNameRegistry_GetID},
 {"cspacec::iEventNameRegistry_GetString", _wrap_iEventNameRegistry_GetString},
@@ -410795,6 +414565,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEventNameRegistry_IsImmediateChildOf", _wrap_iEventNameRegistry_IsImmediateChildOf},
 {"cspacec::iEventNameRegistry_IsKindOf", _wrap_iEventNameRegistry_IsKindOf},
 {"cspacec::iEventNameRegistry_scfGetVersion", _wrap_iEventNameRegistry_scfGetVersion},
+{"cspacec::iEventNameRegistry_scfGetName", _wrap_iEventNameRegistry_scfGetName},
 {"cspacec::delete_iEventNameRegistry", _wrap_delete_iEventNameRegistry},
 {"cspacec::delete_csEventNameRegistry", _wrap_delete_csEventNameRegistry},
 {"cspacec::csEventNameRegistry_GetString", _wrap_csEventNameRegistry_GetString},
@@ -410816,10 +414587,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEventHandler_InstancePrec", _wrap_iEventHandler_InstancePrec},
 {"cspacec::iEventHandler_InstanceSucc", _wrap_iEventHandler_InstanceSucc},
 {"cspacec::iEventHandler_scfGetVersion", _wrap_iEventHandler_scfGetVersion},
+{"cspacec::iEventHandler_scfGetName", _wrap_iEventHandler_scfGetName},
 {"cspacec::delete_iEventHandler", _wrap_delete_iEventHandler},
 {"cspacec::iPluginIterator_HasNext", _wrap_iPluginIterator_HasNext},
 {"cspacec::iPluginIterator_Next", _wrap_iPluginIterator_Next},
 {"cspacec::iPluginIterator_scfGetVersion", _wrap_iPluginIterator_scfGetVersion},
+{"cspacec::iPluginIterator_scfGetName", _wrap_iPluginIterator_scfGetName},
 {"cspacec::delete_iPluginIterator", _wrap_delete_iPluginIterator},
 {"cspacec::iPluginManager_LoadPluginInstance", _wrap_iPluginManager_LoadPluginInstance},
 {"cspacec::iPluginManager_LoadPluginAlways", _wrap_iPluginManager_LoadPluginAlways},
@@ -410840,6 +414613,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iPluginManager_QueryTagPluginInstance", _wrap_iPluginManager_QueryTagPluginInstance},
 {"cspacec::iPluginManager_LoadPlugin", _wrap_iPluginManager_LoadPlugin},
 {"cspacec::iPluginManager_scfGetVersion", _wrap_iPluginManager_scfGetVersion},
+{"cspacec::iPluginManager_scfGetName", _wrap_iPluginManager_scfGetName},
 {"cspacec::delete_iPluginManager", _wrap_delete_iPluginManager},
 {"cspacec::csLoadPluginAlways", _wrap_csLoadPluginAlways},
 {"cspacec::scfObject_IncRef", _wrap_scfObject_IncRef},
@@ -410900,6 +414674,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iPath_GetInterpolatedForward", _wrap_iPath_GetInterpolatedForward},
 {"cspacec::iPath_QueryObject", _wrap_iPath_QueryObject},
 {"cspacec::iPath_scfGetVersion", _wrap_iPath_scfGetVersion},
+{"cspacec::iPath_scfGetName", _wrap_iPath_scfGetName},
 {"cspacec::delete_iPath", _wrap_delete_iPath},
 {"cspacec::scfPath_IncRef", _wrap_scfPath_IncRef},
 {"cspacec::scfPath_DecRef", _wrap_scfPath_DecRef},
@@ -410917,6 +414692,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTriangleMesh_GetVertexByIndex", _wrap_iTriangleMesh_GetVertexByIndex},
 {"cspacec::iTriangleMesh_GetTriangleByIndex", _wrap_iTriangleMesh_GetTriangleByIndex},
 {"cspacec::iTriangleMesh_scfGetVersion", _wrap_iTriangleMesh_scfGetVersion},
+{"cspacec::iTriangleMesh_scfGetName", _wrap_iTriangleMesh_scfGetName},
 {"cspacec::delete_iTriangleMesh", _wrap_delete_iTriangleMesh},
 {"cspacec::iKeyComposer_HandleKey", _wrap_iKeyComposer_HandleKey},
 {"cspacec::iKeyComposer_ResetState", _wrap_iKeyComposer_ResetState},
@@ -410929,6 +414705,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iKeyboardDriver_GetModifiersState", _wrap_iKeyboardDriver_GetModifiersState},
 {"cspacec::iKeyboardDriver_GetKeyState", _wrap_iKeyboardDriver_GetKeyState},
 {"cspacec::iKeyboardDriver_scfGetVersion", _wrap_iKeyboardDriver_scfGetVersion},
+{"cspacec::iKeyboardDriver_scfGetName", _wrap_iKeyboardDriver_scfGetName},
 {"cspacec::delete_iKeyboardDriver", _wrap_delete_iKeyboardDriver},
 {"cspacec::iMouseDriver_SetDoubleClickTime", _wrap_iMouseDriver_SetDoubleClickTime},
 {"cspacec::iMouseDriver_Reset", _wrap_iMouseDriver_Reset},
@@ -410939,6 +414716,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMouseDriver_DoButton", _wrap_iMouseDriver_DoButton},
 {"cspacec::iMouseDriver_DoMotion", _wrap_iMouseDriver_DoMotion},
 {"cspacec::iMouseDriver_scfGetVersion", _wrap_iMouseDriver_scfGetVersion},
+{"cspacec::iMouseDriver_scfGetName", _wrap_iMouseDriver_scfGetName},
 {"cspacec::delete_iMouseDriver", _wrap_delete_iMouseDriver},
 {"cspacec::iJoystickDriver_Reset", _wrap_iJoystickDriver_Reset},
 {"cspacec::iJoystickDriver_GetLast", _wrap_iJoystickDriver_GetLast},
@@ -410946,6 +414724,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iJoystickDriver_DoButton", _wrap_iJoystickDriver_DoButton},
 {"cspacec::iJoystickDriver_DoMotion", _wrap_iJoystickDriver_DoMotion},
 {"cspacec::iJoystickDriver_scfGetVersion", _wrap_iJoystickDriver_scfGetVersion},
+{"cspacec::iJoystickDriver_scfGetName", _wrap_iJoystickDriver_scfGetName},
 {"cspacec::delete_iJoystickDriver", _wrap_delete_iJoystickDriver},
 {"cspacec::iConfigFile_GetFileName", _wrap_iConfigFile_GetFileName},
 {"cspacec::iConfigFile_GetVFS", _wrap_iConfigFile_GetVFS},
@@ -410972,6 +414751,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iConfigFile_GetEOFComment", _wrap_iConfigFile_GetEOFComment},
 {"cspacec::iConfigFile_SetEOFComment", _wrap_iConfigFile_SetEOFComment},
 {"cspacec::iConfigFile_scfGetVersion", _wrap_iConfigFile_scfGetVersion},
+{"cspacec::iConfigFile_scfGetName", _wrap_iConfigFile_scfGetName},
 {"cspacec::delete_iConfigFile", _wrap_delete_iConfigFile},
 {"cspacec::iConfigIterator_GetConfigFile", _wrap_iConfigIterator_GetConfigFile},
 {"cspacec::iConfigIterator_GetSubsection", _wrap_iConfigIterator_GetSubsection},
@@ -410986,6 +414766,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iConfigIterator_GetTuple", _wrap_iConfigIterator_GetTuple},
 {"cspacec::iConfigIterator_GetComment", _wrap_iConfigIterator_GetComment},
 {"cspacec::iConfigIterator_scfGetVersion", _wrap_iConfigIterator_scfGetVersion},
+{"cspacec::iConfigIterator_scfGetName", _wrap_iConfigIterator_scfGetName},
 {"cspacec::delete_iConfigIterator", _wrap_delete_iConfigIterator},
 {"cspacec::iConfigManager_AddDomain", _wrap_iConfigManager_AddDomain},
 {"cspacec::iConfigManager_RemoveDomain", _wrap_iConfigManager_RemoveDomain},
@@ -410998,6 +414779,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iConfigManager_GetDynamicDomainPriority", _wrap_iConfigManager_GetDynamicDomainPriority},
 {"cspacec::iConfigManager_FlushRemoved", _wrap_iConfigManager_FlushRemoved},
 {"cspacec::iConfigManager_scfGetVersion", _wrap_iConfigManager_scfGetVersion},
+{"cspacec::iConfigManager_scfGetName", _wrap_iConfigManager_scfGetName},
 {"cspacec::delete_iConfigManager", _wrap_delete_iConfigManager},
 {"cspacec::iStringArray_GetSize", _wrap_iStringArray_GetSize},
 {"cspacec::iStringArray_Push", _wrap_iStringArray_Push},
@@ -411014,10 +414796,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iStringArray_IsEmpty", _wrap_iStringArray_IsEmpty},
 {"cspacec::iStringArray_Put", _wrap_iStringArray_Put},
 {"cspacec::iStringArray_scfGetVersion", _wrap_iStringArray_scfGetVersion},
+{"cspacec::iStringArray_scfGetName", _wrap_iStringArray_scfGetName},
 {"cspacec::delete_iStringArray", _wrap_delete_iStringArray},
 {"cspacec::iDocumentAttributeIterator_HasNext", _wrap_iDocumentAttributeIterator_HasNext},
 {"cspacec::iDocumentAttributeIterator_Next", _wrap_iDocumentAttributeIterator_Next},
 {"cspacec::iDocumentAttributeIterator_scfGetVersion", _wrap_iDocumentAttributeIterator_scfGetVersion},
+{"cspacec::iDocumentAttributeIterator_scfGetName", _wrap_iDocumentAttributeIterator_scfGetName},
 {"cspacec::delete_iDocumentAttributeIterator", _wrap_delete_iDocumentAttributeIterator},
 {"cspacec::iDocumentAttribute_GetName", _wrap_iDocumentAttribute_GetName},
 {"cspacec::iDocumentAttribute_GetValue", _wrap_iDocumentAttribute_GetValue},
@@ -411029,12 +414813,14 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDocumentAttribute_SetValueAsInt", _wrap_iDocumentAttribute_SetValueAsInt},
 {"cspacec::iDocumentAttribute_SetValueAsFloat", _wrap_iDocumentAttribute_SetValueAsFloat},
 {"cspacec::iDocumentAttribute_scfGetVersion", _wrap_iDocumentAttribute_scfGetVersion},
+{"cspacec::iDocumentAttribute_scfGetName", _wrap_iDocumentAttribute_scfGetName},
 {"cspacec::delete_iDocumentAttribute", _wrap_delete_iDocumentAttribute},
 {"cspacec::iDocumentNodeIterator_HasNext", _wrap_iDocumentNodeIterator_HasNext},
 {"cspacec::iDocumentNodeIterator_Next", _wrap_iDocumentNodeIterator_Next},
 {"cspacec::iDocumentNodeIterator_GetNextPosition", _wrap_iDocumentNodeIterator_GetNextPosition},
 {"cspacec::iDocumentNodeIterator_GetEndPosition", _wrap_iDocumentNodeIterator_GetEndPosition},
 {"cspacec::iDocumentNodeIterator_scfGetVersion", _wrap_iDocumentNodeIterator_scfGetVersion},
+{"cspacec::iDocumentNodeIterator_scfGetName", _wrap_iDocumentNodeIterator_scfGetName},
 {"cspacec::delete_iDocumentNodeIterator", _wrap_delete_iDocumentNodeIterator},
 {"cspacec::iDocumentNode_GetType", _wrap_iDocumentNode_GetType},
 {"cspacec::iDocumentNode_Equals", _wrap_iDocumentNode_Equals},
@@ -411063,6 +414849,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDocumentNode_SetAttributeAsInt", _wrap_iDocumentNode_SetAttributeAsInt},
 {"cspacec::iDocumentNode_SetAttributeAsFloat", _wrap_iDocumentNode_SetAttributeAsFloat},
 {"cspacec::iDocumentNode_scfGetVersion", _wrap_iDocumentNode_scfGetVersion},
+{"cspacec::iDocumentNode_scfGetName", _wrap_iDocumentNode_scfGetName},
 {"cspacec::delete_iDocumentNode", _wrap_delete_iDocumentNode},
 {"cspacec::iDocument_Clear", _wrap_iDocument_Clear},
 {"cspacec::iDocument_CreateRoot", _wrap_iDocument_CreateRoot},
@@ -411071,9 +414858,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDocument_Changeable", _wrap_iDocument_Changeable},
 {"cspacec::iDocument_Write", _wrap_iDocument_Write},
 {"cspacec::iDocument_scfGetVersion", _wrap_iDocument_scfGetVersion},
+{"cspacec::iDocument_scfGetName", _wrap_iDocument_scfGetName},
 {"cspacec::delete_iDocument", _wrap_delete_iDocument},
 {"cspacec::iDocumentSystem_CreateDocument", _wrap_iDocumentSystem_CreateDocument},
 {"cspacec::iDocumentSystem_scfGetVersion", _wrap_iDocumentSystem_scfGetVersion},
+{"cspacec::iDocumentSystem_scfGetName", _wrap_iDocumentSystem_scfGetName},
 {"cspacec::delete_iDocumentSystem", _wrap_delete_iDocumentSystem},
 {"cspacec::scfConfigFile_IncRef", _wrap_scfConfigFile_IncRef},
 {"cspacec::scfConfigFile_DecRef", _wrap_scfConfigFile_DecRef},
@@ -411122,6 +414911,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDataBuffer___ref__", _wrap_iDataBuffer___ref__},
 {"cspacec::iDataBuffer_GetUint8", _wrap_iDataBuffer_GetUint8},
 {"cspacec::iDataBuffer_scfGetVersion", _wrap_iDataBuffer_scfGetVersion},
+{"cspacec::iDataBuffer_scfGetName", _wrap_iDataBuffer_scfGetName},
 {"cspacec::delete_iDataBuffer", _wrap_delete_iDataBuffer},
 {"cspacec::CSKEY_SHIFT_NUM", _wrap_CSKEY_SHIFT_NUM},
 {"cspacec::CSKEY_CTRL_NUM", _wrap_CSKEY_CTRL_NUM},
@@ -411252,6 +415042,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMissingLoaderData_MissingSector", _wrap_iMissingLoaderData_MissingSector},
 {"cspacec::iMissingLoaderData_MissingLight", _wrap_iMissingLoaderData_MissingLight},
 {"cspacec::iMissingLoaderData_scfGetVersion", _wrap_iMissingLoaderData_scfGetVersion},
+{"cspacec::iMissingLoaderData_scfGetName", _wrap_iMissingLoaderData_scfGetName},
 {"cspacec::delete_iMissingLoaderData", _wrap_delete_iMissingLoaderData},
 {"cspacec::csLoadResult_success_set", _wrap_csLoadResult_success_set},
 {"cspacec::csLoadResult_success_get", _wrap_csLoadResult_success_get},
@@ -411356,14 +415147,17 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iLoader_LoadLibrary", _wrap_iLoader_LoadLibrary},
 {"cspacec::iLoader_Load", _wrap_iLoader_Load},
 {"cspacec::iLoader_scfGetVersion", _wrap_iLoader_scfGetVersion},
+{"cspacec::iLoader_scfGetName", _wrap_iLoader_scfGetName},
 {"cspacec::delete_iLoader", _wrap_delete_iLoader},
 {"cspacec::iLoaderPlugin_Parse", _wrap_iLoaderPlugin_Parse},
 {"cspacec::iLoaderPlugin_IsThreadSafe", _wrap_iLoaderPlugin_IsThreadSafe},
 {"cspacec::iLoaderPlugin_scfGetVersion", _wrap_iLoaderPlugin_scfGetVersion},
+{"cspacec::iLoaderPlugin_scfGetName", _wrap_iLoaderPlugin_scfGetName},
 {"cspacec::delete_iLoaderPlugin", _wrap_delete_iLoaderPlugin},
 {"cspacec::iBinaryLoaderPlugin_Parse", _wrap_iBinaryLoaderPlugin_Parse},
 {"cspacec::iBinaryLoaderPlugin_IsThreadSafe", _wrap_iBinaryLoaderPlugin_IsThreadSafe},
 {"cspacec::iBinaryLoaderPlugin_scfGetVersion", _wrap_iBinaryLoaderPlugin_scfGetVersion},
+{"cspacec::iBinaryLoaderPlugin_scfGetName", _wrap_iBinaryLoaderPlugin_scfGetName},
 {"cspacec::delete_iBinaryLoaderPlugin", _wrap_delete_iBinaryLoaderPlugin},
 {"cspacec::iSaver_SaveMapFile", _wrap_iSaver_SaveMapFile},
 {"cspacec::iSaver_SaveAllCollections", _wrap_iSaver_SaveAllCollections},
@@ -411379,6 +415173,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysData_SetDescription", _wrap_iSndSysData_SetDescription},
 {"cspacec::iSndSysData_GetDescription", _wrap_iSndSysData_GetDescription},
 {"cspacec::iSndSysData_scfGetVersion", _wrap_iSndSysData_scfGetVersion},
+{"cspacec::iSndSysData_scfGetName", _wrap_iSndSysData_scfGetName},
 {"cspacec::delete_iSndSysData", _wrap_delete_iSndSysData},
 {"cspacec::iSndSysSoftwareFilter3DProperties_clean_buffer_set", _wrap_iSndSysSoftwareFilter3DProperties_clean_buffer_set},
 {"cspacec::iSndSysSoftwareFilter3DProperties_clean_buffer_get", _wrap_iSndSysSoftwareFilter3DProperties_clean_buffer_get},
@@ -411407,6 +415202,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysSoftwareFilter3D_GetSubFilter", _wrap_iSndSysSoftwareFilter3D_GetSubFilter},
 {"cspacec::iSndSysSoftwareFilter3D_GetPtr", _wrap_iSndSysSoftwareFilter3D_GetPtr},
 {"cspacec::iSndSysSoftwareFilter3D_scfGetVersion", _wrap_iSndSysSoftwareFilter3D_scfGetVersion},
+{"cspacec::iSndSysSoftwareFilter3D_scfGetName", _wrap_iSndSysSoftwareFilter3D_scfGetName},
 {"cspacec::delete_iSndSysSoftwareFilter3D", _wrap_delete_iSndSysSoftwareFilter3D},
 {"cspacec::iSndSysSoftwareOutputFilter_FormatNotify", _wrap_iSndSysSoftwareOutputFilter_FormatNotify},
 {"cspacec::iSndSysSoftwareOutputFilter_DeliverData", _wrap_iSndSysSoftwareOutputFilter_DeliverData},
@@ -411420,6 +415216,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysListener_GetDistanceFactor", _wrap_iSndSysListener_GetDistanceFactor},
 {"cspacec::iSndSysListener_GetRollOffFactor", _wrap_iSndSysListener_GetRollOffFactor},
 {"cspacec::iSndSysListener_scfGetVersion", _wrap_iSndSysListener_scfGetVersion},
+{"cspacec::iSndSysListener_scfGetName", _wrap_iSndSysListener_scfGetName},
 {"cspacec::delete_iSndSysListener", _wrap_delete_iSndSysListener},
 {"cspacec::iSndSysListenerDoppler_SetVelocity", _wrap_iSndSysListenerDoppler_SetVelocity},
 {"cspacec::iSndSysListenerDoppler_SetDopplerFactor", _wrap_iSndSysListenerDoppler_SetDopplerFactor},
@@ -411430,11 +415227,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_iSndSysListenerDoppler", _wrap_delete_iSndSysListenerDoppler},
 {"cspacec::iSndSysLoader_LoadSound", _wrap_iSndSysLoader_LoadSound},
 {"cspacec::iSndSysLoader_scfGetVersion", _wrap_iSndSysLoader_scfGetVersion},
+{"cspacec::iSndSysLoader_scfGetName", _wrap_iSndSysLoader_scfGetName},
 {"cspacec::delete_iSndSysLoader", _wrap_delete_iSndSysLoader},
 {"cspacec::iSndSysWrapper_QueryObject", _wrap_iSndSysWrapper_QueryObject},
 {"cspacec::iSndSysWrapper_GetData", _wrap_iSndSysWrapper_GetData},
 {"cspacec::iSndSysWrapper_SetData", _wrap_iSndSysWrapper_SetData},
 {"cspacec::iSndSysWrapper_scfGetVersion", _wrap_iSndSysWrapper_scfGetVersion},
+{"cspacec::iSndSysWrapper_scfGetName", _wrap_iSndSysWrapper_scfGetName},
 {"cspacec::delete_iSndSysWrapper", _wrap_delete_iSndSysWrapper},
 {"cspacec::iSndSysManager_CreateSound", _wrap_iSndSysManager_CreateSound},
 {"cspacec::iSndSysManager_RemoveSound", _wrap_iSndSysManager_RemoveSound},
@@ -411443,12 +415242,14 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysManager_GetSound", _wrap_iSndSysManager_GetSound},
 {"cspacec::iSndSysManager_FindSoundByName", _wrap_iSndSysManager_FindSoundByName},
 {"cspacec::iSndSysManager_scfGetVersion", _wrap_iSndSysManager_scfGetVersion},
+{"cspacec::iSndSysManager_scfGetName", _wrap_iSndSysManager_scfGetName},
 {"cspacec::delete_iSndSysManager", _wrap_delete_iSndSysManager},
 {"cspacec::iSndSysSource_SetVolume", _wrap_iSndSysSource_SetVolume},
 {"cspacec::iSndSysSource_GetVolume", _wrap_iSndSysSource_GetVolume},
 {"cspacec::iSndSysSource_GetStream", _wrap_iSndSysSource_GetStream},
 {"cspacec::iSndSysSource_GetPtr", _wrap_iSndSysSource_GetPtr},
 {"cspacec::iSndSysSource_scfGetVersion", _wrap_iSndSysSource_scfGetVersion},
+{"cspacec::iSndSysSource_scfGetName", _wrap_iSndSysSource_scfGetName},
 {"cspacec::delete_iSndSysSource", _wrap_delete_iSndSysSource},
 {"cspacec::iSndSysSourceSoftware_MergeIntoBuffer", _wrap_iSndSysSourceSoftware_MergeIntoBuffer},
 {"cspacec::iSndSysSourceSoftware_ProcessOutputFilters", _wrap_iSndSysSourceSoftware_ProcessOutputFilters},
@@ -411463,6 +415264,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysSource3D_GetMinimumDistance", _wrap_iSndSysSource3D_GetMinimumDistance},
 {"cspacec::iSndSysSource3D_GetMaximumDistance", _wrap_iSndSysSource3D_GetMaximumDistance},
 {"cspacec::iSndSysSource3D_scfGetVersion", _wrap_iSndSysSource3D_scfGetVersion},
+{"cspacec::iSndSysSource3D_scfGetName", _wrap_iSndSysSource3D_scfGetName},
 {"cspacec::delete_iSndSysSource3D", _wrap_delete_iSndSysSource3D},
 {"cspacec::iSndSysSource3DDirectionalSimple_SetDirection", _wrap_iSndSysSource3DDirectionalSimple_SetDirection},
 {"cspacec::iSndSysSource3DDirectionalSimple_GetDirection", _wrap_iSndSysSource3DDirectionalSimple_GetDirection},
@@ -411521,6 +415323,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysStream_SetLoopBoundaries", _wrap_iSndSysStream_SetLoopBoundaries},
 {"cspacec::iSndSysStream_PendingSeek", _wrap_iSndSysStream_PendingSeek},
 {"cspacec::iSndSysStream_scfGetVersion", _wrap_iSndSysStream_scfGetVersion},
+{"cspacec::iSndSysStream_scfGetName", _wrap_iSndSysStream_scfGetName},
 {"cspacec::delete_iSndSysStream", _wrap_delete_iSndSysStream},
 {"cspacec::iSndSysStreamCallback_StreamLoopNotification", _wrap_iSndSysStreamCallback_StreamLoopNotification},
 {"cspacec::iSndSysStreamCallback_StreamPauseNotification", _wrap_iSndSysStreamCallback_StreamPauseNotification},
@@ -411537,6 +415340,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysRenderer_RegisterCallback", _wrap_iSndSysRenderer_RegisterCallback},
 {"cspacec::iSndSysRenderer_UnregisterCallback", _wrap_iSndSysRenderer_UnregisterCallback},
 {"cspacec::iSndSysRenderer_scfGetVersion", _wrap_iSndSysRenderer_scfGetVersion},
+{"cspacec::iSndSysRenderer_scfGetName", _wrap_iSndSysRenderer_scfGetName},
 {"cspacec::delete_iSndSysRenderer", _wrap_delete_iSndSysRenderer},
 {"cspacec::iSndSysRendererCallback_StreamAddNotification", _wrap_iSndSysRendererCallback_StreamAddNotification},
 {"cspacec::iSndSysRendererCallback_StreamRemoveNotification", _wrap_iSndSysRendererCallback_StreamRemoveNotification},
@@ -411554,6 +415358,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysSoftwareDriver_StartThread", _wrap_iSndSysSoftwareDriver_StartThread},
 {"cspacec::iSndSysSoftwareDriver_StopThread", _wrap_iSndSysSoftwareDriver_StopThread},
 {"cspacec::iSndSysSoftwareDriver_scfGetVersion", _wrap_iSndSysSoftwareDriver_scfGetVersion},
+{"cspacec::iSndSysSoftwareDriver_scfGetName", _wrap_iSndSysSoftwareDriver_scfGetName},
 {"cspacec::delete_iSndSysSoftwareDriver", _wrap_delete_iSndSysSoftwareDriver},
 {"cspacec::new_iDecal", _wrap_new_iDecal},
 {"cspacec::delete_iDecal", _wrap_delete_iDecal},
@@ -411593,6 +415398,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDecalTemplate_SetClipping", _wrap_iDecalTemplate_SetClipping},
 {"cspacec::iDecalTemplate_HasClipping", _wrap_iDecalTemplate_HasClipping},
 {"cspacec::iDecalTemplate_scfGetVersion", _wrap_iDecalTemplate_scfGetVersion},
+{"cspacec::iDecalTemplate_scfGetName", _wrap_iDecalTemplate_scfGetName},
 {"cspacec::delete_iDecalTemplate", _wrap_delete_iDecalTemplate},
 {"cspacec::delete_iDecalAnimationControl", _wrap_delete_iDecalAnimationControl},
 {"cspacec::iDecalAnimationControl_UpdateDecal", _wrap_iDecalAnimationControl_UpdateDecal},
@@ -411605,6 +415411,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDecalManager_GetDecal", _wrap_iDecalManager_GetDecal},
 {"cspacec::iDecalManager_CreateDecal", _wrap_iDecalManager_CreateDecal},
 {"cspacec::iDecalManager_scfGetVersion", _wrap_iDecalManager_scfGetVersion},
+{"cspacec::iDecalManager_scfGetName", _wrap_iDecalManager_scfGetName},
 {"cspacec::delete_iDecalManager", _wrap_delete_iDecalManager},
 {"cspacec::iConsoleWatcher_ConsoleVisibilityChanged", _wrap_iConsoleWatcher_ConsoleVisibilityChanged},
 {"cspacec::delete_iConsoleWatcher", _wrap_delete_iConsoleWatcher},
@@ -411630,9 +415437,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iConsoleOutput_RegisterWatcher", _wrap_iConsoleOutput_RegisterWatcher},
 {"cspacec::iConsoleOutput_PerformExtension", _wrap_iConsoleOutput_PerformExtension},
 {"cspacec::iConsoleOutput_scfGetVersion", _wrap_iConsoleOutput_scfGetVersion},
+{"cspacec::iConsoleOutput_scfGetName", _wrap_iConsoleOutput_scfGetName},
 {"cspacec::delete_iConsoleOutput", _wrap_delete_iConsoleOutput},
 {"cspacec::iConsoleExecCallback_Execute", _wrap_iConsoleExecCallback_Execute},
 {"cspacec::iConsoleExecCallback_scfGetVersion", _wrap_iConsoleExecCallback_scfGetVersion},
+{"cspacec::iConsoleExecCallback_scfGetName", _wrap_iConsoleExecCallback_scfGetName},
 {"cspacec::delete_iConsoleExecCallback", _wrap_delete_iConsoleExecCallback},
 {"cspacec::iConsoleInput_Bind", _wrap_iConsoleInput_Bind},
 {"cspacec::iConsoleInput_SetExecuteCallback", _wrap_iConsoleInput_SetExecuteCallback},
@@ -411645,6 +415454,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iConsoleInput_SetPrompt", _wrap_iConsoleInput_SetPrompt},
 {"cspacec::iConsoleInput_HandleEvent", _wrap_iConsoleInput_HandleEvent},
 {"cspacec::iConsoleInput_scfGetVersion", _wrap_iConsoleInput_scfGetVersion},
+{"cspacec::iConsoleInput_scfGetName", _wrap_iConsoleInput_scfGetName},
 {"cspacec::delete_iConsoleInput", _wrap_delete_iConsoleInput},
 {"cspacec::iStandardReporterListener_SetOutputConsole", _wrap_iStandardReporterListener_SetOutputConsole},
 {"cspacec::iStandardReporterListener_SetNativeWindowManager", _wrap_iStandardReporterListener_SetNativeWindowManager},
@@ -411668,6 +415478,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iStandardReporterListener_ShowMessageID", _wrap_iStandardReporterListener_ShowMessageID},
 {"cspacec::iStandardReporterListener_GetDebugFile", _wrap_iStandardReporterListener_GetDebugFile},
 {"cspacec::iStandardReporterListener_scfGetVersion", _wrap_iStandardReporterListener_scfGetVersion},
+{"cspacec::iStandardReporterListener_scfGetName", _wrap_iStandardReporterListener_scfGetName},
 {"cspacec::delete_iStandardReporterListener", _wrap_delete_iStandardReporterListener},
 {"cspacec::iView_GetEngine", _wrap_iView_GetEngine},
 {"cspacec::iView_SetEngine", _wrap_iView_SetEngine},
@@ -411695,6 +415506,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iView_NormalizedToScreen", _wrap_iView_NormalizedToScreen},
 {"cspacec::iView_ScreenToNormalized", _wrap_iView_ScreenToNormalized},
 {"cspacec::iView_scfGetVersion", _wrap_iView_scfGetVersion},
+{"cspacec::iView_scfGetName", _wrap_iView_scfGetName},
 {"cspacec::delete_iView", _wrap_delete_iView},
 {"cspacec::iBugPlugRenderObject_Render", _wrap_iBugPlugRenderObject_Render},
 {"cspacec::delete_iBugPlugRenderObject", _wrap_delete_iBugPlugRenderObject},
@@ -411723,6 +415535,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iBugPlug_RemoveCounter", _wrap_iBugPlug_RemoveCounter},
 {"cspacec::iBugPlug_ExecCommand", _wrap_iBugPlug_ExecCommand},
 {"cspacec::iBugPlug_scfGetVersion", _wrap_iBugPlug_scfGetVersion},
+{"cspacec::iBugPlug_scfGetName", _wrap_iBugPlug_scfGetName},
 {"cspacec::delete_iBugPlug", _wrap_delete_iBugPlug},
 {"cspacec::csCollisionPair_a1_set", _wrap_csCollisionPair_a1_set},
 {"cspacec::csCollisionPair_a1_get", _wrap_csCollisionPair_a1_get},
@@ -411749,6 +415562,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_csIntersectingTriangle", _wrap_delete_csIntersectingTriangle},
 {"cspacec::iCollider_GetColliderType", _wrap_iCollider_GetColliderType},
 {"cspacec::iCollider_scfGetVersion", _wrap_iCollider_scfGetVersion},
+{"cspacec::iCollider_scfGetName", _wrap_iCollider_scfGetName},
 {"cspacec::delete_iCollider", _wrap_delete_iCollider},
 {"cspacec::iCollideSystem_GetTriangleDataID", _wrap_iCollideSystem_GetTriangleDataID},
 {"cspacec::iCollideSystem_GetBaseDataID", _wrap_iCollideSystem_GetBaseDataID},
@@ -411764,6 +415578,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iCollideSystem_GetOneHitOnly", _wrap_iCollideSystem_GetOneHitOnly},
 {"cspacec::iCollideSystem_GetCollisionPairByIndex", _wrap_iCollideSystem_GetCollisionPairByIndex},
 {"cspacec::iCollideSystem_scfGetVersion", _wrap_iCollideSystem_scfGetVersion},
+{"cspacec::iCollideSystem_scfGetName", _wrap_iCollideSystem_scfGetName},
 {"cspacec::delete_iCollideSystem", _wrap_delete_iCollideSystem},
 {"cspacec::csCollisionPairArrayReadOnly_GetSize", _wrap_csCollisionPairArrayReadOnly_GetSize},
 {"cspacec::csCollisionPairArrayReadOnly_Get", _wrap_csCollisionPairArrayReadOnly_Get},
@@ -411800,6 +415615,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDynamics_AddStepCallback", _wrap_iDynamics_AddStepCallback},
 {"cspacec::iDynamics_RemoveStepCallback", _wrap_iDynamics_RemoveStepCallback},
 {"cspacec::iDynamics_scfGetVersion", _wrap_iDynamics_scfGetVersion},
+{"cspacec::iDynamics_scfGetName", _wrap_iDynamics_scfGetName},
 {"cspacec::delete_iDynamics", _wrap_delete_iDynamics},
 {"cspacec::iDynamicSystem_QueryObject", _wrap_iDynamicSystem_QueryObject},
 {"cspacec::iDynamicSystem_SetGravity", _wrap_iDynamicSystem_SetGravity},
@@ -411838,6 +415654,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iDynamicSystem_AddBody", _wrap_iDynamicSystem_AddBody},
 {"cspacec::iDynamicSystem_AddJoint", _wrap_iDynamicSystem_AddJoint},
 {"cspacec::iDynamicSystem_scfGetVersion", _wrap_iDynamicSystem_scfGetVersion},
+{"cspacec::iDynamicSystem_scfGetName", _wrap_iDynamicSystem_scfGetName},
 {"cspacec::delete_iDynamicSystem", _wrap_delete_iDynamicSystem},
 {"cspacec::iDynamicsMoveCallback_Execute", _wrap_iDynamicsMoveCallback_Execute},
 {"cspacec::delete_iDynamicsMoveCallback", _wrap_delete_iDynamicsMoveCallback},
@@ -411847,6 +415664,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iBodyGroup_RemoveBody", _wrap_iBodyGroup_RemoveBody},
 {"cspacec::iBodyGroup_BodyInGroup", _wrap_iBodyGroup_BodyInGroup},
 {"cspacec::iBodyGroup_scfGetVersion", _wrap_iBodyGroup_scfGetVersion},
+{"cspacec::iBodyGroup_scfGetName", _wrap_iBodyGroup_scfGetName},
 {"cspacec::delete_iBodyGroup", _wrap_delete_iBodyGroup},
 {"cspacec::iRigidBody_QueryObject", _wrap_iRigidBody_QueryObject},
 {"cspacec::iRigidBody_MakeStatic", _wrap_iRigidBody_MakeStatic},
@@ -411969,6 +415787,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iJoint_GetAngularConstraintAxis", _wrap_iJoint_GetAngularConstraintAxis},
 {"cspacec::iJoint_RebuildJoint", _wrap_iJoint_RebuildJoint},
 {"cspacec::iJoint_scfGetVersion", _wrap_iJoint_scfGetVersion},
+{"cspacec::iJoint_scfGetName", _wrap_iJoint_scfGetName},
 {"cspacec::delete_iJoint", _wrap_delete_iJoint},
 {"cspacec::iODEFrameUpdateCallback_Execute", _wrap_iODEFrameUpdateCallback_Execute},
 {"cspacec::delete_iODEFrameUpdateCallback", _wrap_delete_iODEFrameUpdateCallback},
@@ -411997,6 +415816,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEDynamicState_EnableFastObjects", _wrap_iODEDynamicState_EnableFastObjects},
 {"cspacec::iODEDynamicState_FastObjectsEnabled", _wrap_iODEDynamicState_FastObjectsEnabled},
 {"cspacec::iODEDynamicState_scfGetVersion", _wrap_iODEDynamicState_scfGetVersion},
+{"cspacec::iODEDynamicState_scfGetName", _wrap_iODEDynamicState_scfGetName},
 {"cspacec::delete_iODEDynamicState", _wrap_delete_iODEDynamicState},
 {"cspacec::iODEDynamicSystemState_SetERP", _wrap_iODEDynamicSystemState_SetERP},
 {"cspacec::iODEDynamicSystemState_ERP", _wrap_iODEDynamicSystemState_ERP},
@@ -412037,6 +415857,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEDynamicSystemState_EnableOldInertia", _wrap_iODEDynamicSystemState_EnableOldInertia},
 {"cspacec::iODEDynamicSystemState_IsOldInertiaEnabled", _wrap_iODEDynamicSystemState_IsOldInertiaEnabled},
 {"cspacec::iODEDynamicSystemState_scfGetVersion", _wrap_iODEDynamicSystemState_scfGetVersion},
+{"cspacec::iODEDynamicSystemState_scfGetName", _wrap_iODEDynamicSystemState_scfGetName},
 {"cspacec::delete_iODEDynamicSystemState", _wrap_delete_iODEDynamicSystemState},
 {"cspacec::iODEJointState_GetType", _wrap_iODEJointState_GetType},
 {"cspacec::iODEJointState_SetLoStop", _wrap_iODEJointState_SetLoStop},
@@ -412062,6 +415883,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEJointState_GetSuspensionERP", _wrap_iODEJointState_GetSuspensionERP},
 {"cspacec::iODEJointState_GetSuspensionCFM", _wrap_iODEJointState_GetSuspensionCFM},
 {"cspacec::iODEJointState_scfGetVersion", _wrap_iODEJointState_scfGetVersion},
+{"cspacec::iODEJointState_scfGetName", _wrap_iODEJointState_scfGetName},
 {"cspacec::delete_iODEJointState", _wrap_delete_iODEJointState},
 {"cspacec::iODEGeneralJointState_SetLoStop", _wrap_iODEGeneralJointState_SetLoStop},
 {"cspacec::iODEGeneralJointState_SetHiStop", _wrap_iODEGeneralJointState_SetHiStop},
@@ -412097,6 +415919,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODESliderJoint_GetSliderPosition", _wrap_iODESliderJoint_GetSliderPosition},
 {"cspacec::iODESliderJoint_GetSliderPositionRate", _wrap_iODESliderJoint_GetSliderPositionRate},
 {"cspacec::iODESliderJoint_scfGetVersion", _wrap_iODESliderJoint_scfGetVersion},
+{"cspacec::iODESliderJoint_scfGetName", _wrap_iODESliderJoint_scfGetName},
 {"cspacec::delete_iODESliderJoint", _wrap_delete_iODESliderJoint},
 {"cspacec::iODEUniversalJoint_SetUniversalAnchor", _wrap_iODEUniversalJoint_SetUniversalAnchor},
 {"cspacec::iODEUniversalJoint_SetUniversalAxis1", _wrap_iODEUniversalJoint_SetUniversalAxis1},
@@ -412106,6 +415929,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEUniversalJoint_GetUniversalAxis1", _wrap_iODEUniversalJoint_GetUniversalAxis1},
 {"cspacec::iODEUniversalJoint_GetUniversalAxis2", _wrap_iODEUniversalJoint_GetUniversalAxis2},
 {"cspacec::iODEUniversalJoint_scfGetVersion", _wrap_iODEUniversalJoint_scfGetVersion},
+{"cspacec::iODEUniversalJoint_scfGetName", _wrap_iODEUniversalJoint_scfGetName},
 {"cspacec::delete_iODEUniversalJoint", _wrap_delete_iODEUniversalJoint},
 {"cspacec::iODEAMotorJoint_SetAMotorMode", _wrap_iODEAMotorJoint_SetAMotorMode},
 {"cspacec::iODEAMotorJoint_GetAMotorMode", _wrap_iODEAMotorJoint_GetAMotorMode},
@@ -412118,6 +415942,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEAMotorJoint_GetAMotorAngle", _wrap_iODEAMotorJoint_GetAMotorAngle},
 {"cspacec::iODEAMotorJoint_GetAMotorAngleRate", _wrap_iODEAMotorJoint_GetAMotorAngleRate},
 {"cspacec::iODEAMotorJoint_scfGetVersion", _wrap_iODEAMotorJoint_scfGetVersion},
+{"cspacec::iODEAMotorJoint_scfGetName", _wrap_iODEAMotorJoint_scfGetName},
 {"cspacec::delete_iODEAMotorJoint", _wrap_delete_iODEAMotorJoint},
 {"cspacec::iODEHinge2Joint_SetHingeAnchor", _wrap_iODEHinge2Joint_SetHingeAnchor},
 {"cspacec::iODEHinge2Joint_SetHingeAxis1", _wrap_iODEHinge2Joint_SetHingeAxis1},
@@ -412131,6 +415956,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEHinge2Joint_GetHingeAngleRate2", _wrap_iODEHinge2Joint_GetHingeAngleRate2},
 {"cspacec::iODEHinge2Joint_GetAnchorError", _wrap_iODEHinge2Joint_GetAnchorError},
 {"cspacec::iODEHinge2Joint_scfGetVersion", _wrap_iODEHinge2Joint_scfGetVersion},
+{"cspacec::iODEHinge2Joint_scfGetName", _wrap_iODEHinge2Joint_scfGetName},
 {"cspacec::delete_iODEHinge2Joint", _wrap_delete_iODEHinge2Joint},
 {"cspacec::iODEHingeJoint_SetHingeAnchor", _wrap_iODEHingeJoint_SetHingeAnchor},
 {"cspacec::iODEHingeJoint_SetHingeAxis", _wrap_iODEHingeJoint_SetHingeAxis},
@@ -412141,6 +415967,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEHingeJoint_GetHingeAngleRate", _wrap_iODEHingeJoint_GetHingeAngleRate},
 {"cspacec::iODEHingeJoint_GetAnchorError", _wrap_iODEHingeJoint_GetAnchorError},
 {"cspacec::iODEHingeJoint_scfGetVersion", _wrap_iODEHingeJoint_scfGetVersion},
+{"cspacec::iODEHingeJoint_scfGetName", _wrap_iODEHingeJoint_scfGetName},
 {"cspacec::delete_iODEHingeJoint", _wrap_delete_iODEHingeJoint},
 {"cspacec::iODEBallJoint_SetBallAnchor", _wrap_iODEBallJoint_SetBallAnchor},
 {"cspacec::iODEBallJoint_GetBallAnchor1", _wrap_iODEBallJoint_GetBallAnchor1},
@@ -412153,6 +415980,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iODEBallJoint_GetFeedbackForce2", _wrap_iODEBallJoint_GetFeedbackForce2},
 {"cspacec::iODEBallJoint_GetFeedbackTorque2", _wrap_iODEBallJoint_GetFeedbackTorque2},
 {"cspacec::iODEBallJoint_scfGetVersion", _wrap_iODEBallJoint_scfGetVersion},
+{"cspacec::iODEBallJoint_scfGetName", _wrap_iODEBallJoint_scfGetName},
 {"cspacec::delete_iODEBallJoint", _wrap_delete_iODEBallJoint},
 {"cspacec::iParameterESM_GetValue", _wrap_iParameterESM_GetValue},
 {"cspacec::iParameterESM_IsConstant", _wrap_iParameterESM_IsConstant},
@@ -412226,6 +416054,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEngineSequenceManager_FireTimedOperation", _wrap_iEngineSequenceManager_FireTimedOperation},
 {"cspacec::iEngineSequenceManager_DestroyTimedOperations", _wrap_iEngineSequenceManager_DestroyTimedOperations},
 {"cspacec::iEngineSequenceManager_scfGetVersion", _wrap_iEngineSequenceManager_scfGetVersion},
+{"cspacec::iEngineSequenceManager_scfGetName", _wrap_iEngineSequenceManager_scfGetName},
 {"cspacec::delete_iEngineSequenceManager", _wrap_delete_iEngineSequenceManager},
 {"cspacec::iMovieRecorder_Start", _wrap_iMovieRecorder_Start},
 {"cspacec::iMovieRecorder_Stop", _wrap_iMovieRecorder_Stop},
@@ -412236,6 +416065,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMovieRecorder_SetRecordingFile", _wrap_iMovieRecorder_SetRecordingFile},
 {"cspacec::iMovieRecorder_SetFilenameFormat", _wrap_iMovieRecorder_SetFilenameFormat},
 {"cspacec::iMovieRecorder_scfGetVersion", _wrap_iMovieRecorder_scfGetVersion},
+{"cspacec::iMovieRecorder_scfGetName", _wrap_iMovieRecorder_scfGetName},
 {"cspacec::delete_iMovieRecorder", _wrap_delete_iMovieRecorder},
 {"cspacec::iMapNode_QueryObject", _wrap_iMapNode_QueryObject},
 {"cspacec::iMapNode_SetPosition", _wrap_iMapNode_SetPosition},
@@ -412249,13 +416079,16 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMapNode_SetSector", _wrap_iMapNode_SetSector},
 {"cspacec::iMapNode_GetSector", _wrap_iMapNode_GetSector},
 {"cspacec::iMapNode_scfGetVersion", _wrap_iMapNode_scfGetVersion},
+{"cspacec::iMapNode_scfGetName", _wrap_iMapNode_scfGetName},
 {"cspacec::delete_iMapNode", _wrap_delete_iMapNode},
 {"cspacec::iSequenceOperation_Do", _wrap_iSequenceOperation_Do},
 {"cspacec::iSequenceOperation_CleanupSequences", _wrap_iSequenceOperation_CleanupSequences},
 {"cspacec::iSequenceOperation_scfGetVersion", _wrap_iSequenceOperation_scfGetVersion},
+{"cspacec::iSequenceOperation_scfGetName", _wrap_iSequenceOperation_scfGetName},
 {"cspacec::delete_iSequenceOperation", _wrap_delete_iSequenceOperation},
 {"cspacec::iSequenceCondition_Condition", _wrap_iSequenceCondition_Condition},
 {"cspacec::iSequenceCondition_scfGetVersion", _wrap_iSequenceCondition_scfGetVersion},
+{"cspacec::iSequenceCondition_scfGetName", _wrap_iSequenceCondition_scfGetName},
 {"cspacec::delete_iSequenceCondition", _wrap_delete_iSequenceCondition},
 {"cspacec::csSequenceOp_next_set", _wrap_csSequenceOp_next_set},
 {"cspacec::csSequenceOp_next_get", _wrap_csSequenceOp_next_get},
@@ -412279,6 +416112,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSequence_Clear", _wrap_iSequence_Clear},
 {"cspacec::iSequence_IsEmpty", _wrap_iSequence_IsEmpty},
 {"cspacec::iSequence_scfGetVersion", _wrap_iSequence_scfGetVersion},
+{"cspacec::iSequence_scfGetName", _wrap_iSequence_scfGetName},
 {"cspacec::delete_iSequence", _wrap_delete_iSequence},
 {"cspacec::iSequenceManager_Clear", _wrap_iSequenceManager_Clear},
 {"cspacec::iSequenceManager_IsEmpty", _wrap_iSequenceManager_IsEmpty},
@@ -412293,12 +416127,15 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSequenceManager_DestroySequenceOperations", _wrap_iSequenceManager_DestroySequenceOperations},
 {"cspacec::iSequenceManager_GetUniqueID", _wrap_iSequenceManager_GetUniqueID},
 {"cspacec::iSequenceManager_scfGetVersion", _wrap_iSequenceManager_scfGetVersion},
+{"cspacec::iSequenceManager_scfGetName", _wrap_iSequenceManager_scfGetName},
 {"cspacec::delete_iSequenceManager", _wrap_delete_iSequenceManager},
 {"cspacec::iImageModifier_GetName", _wrap_iImageModifier_GetName},
 {"cspacec::iImageModifier_Modify", _wrap_iImageModifier_Modify},
 {"cspacec::iImageModifier_scfGetVersion", _wrap_iImageModifier_scfGetVersion},
+{"cspacec::iImageModifier_scfGetName", _wrap_iImageModifier_scfGetName},
 {"cspacec::delete_iImageModifier", _wrap_delete_iImageModifier},
 {"cspacec::iBlobImage_scfGetVersion", _wrap_iBlobImage_scfGetVersion},
+{"cspacec::iBlobImage_scfGetName", _wrap_iBlobImage_scfGetName},
 {"cspacec::delete_iBlobImage", _wrap_delete_iBlobImage},
 {"cspacec::iMovingObject_SetViewPort", _wrap_iMovingObject_SetViewPort},
 {"cspacec::iMovingObject_GetViewPort", _wrap_iMovingObject_GetViewPort},
@@ -412325,6 +416162,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMovingObject_SetPathMover", _wrap_iMovingObject_SetPathMover},
 {"cspacec::iMovingObject_AddPathSegment", _wrap_iMovingObject_AddPathSegment},
 {"cspacec::iMovingObject_scfGetVersion", _wrap_iMovingObject_scfGetVersion},
+{"cspacec::iMovingObject_scfGetName", _wrap_iMovingObject_scfGetName},
 {"cspacec::delete_iMovingObject", _wrap_delete_iMovingObject},
 {"cspacec::iGeom_Box", _wrap_iGeom_Box},
 {"cspacec::iGeom_Line", _wrap_iGeom_Line},
@@ -412338,6 +416176,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeom_GetGeomWidth", _wrap_iGeom_GetGeomWidth},
 {"cspacec::iGeom_GetGeomHeight", _wrap_iGeom_GetGeomHeight},
 {"cspacec::iGeom_scfGetVersion", _wrap_iGeom_scfGetVersion},
+{"cspacec::iGeom_scfGetName", _wrap_iGeom_scfGetName},
 {"cspacec::delete_iGeom", _wrap_delete_iGeom},
 {"cspacec::iBlob_AddImage", _wrap_iBlob_AddImage},
 {"cspacec::iBlob_RemoveSecondaryImages", _wrap_iBlob_RemoveSecondaryImages},
@@ -412350,6 +416189,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iBlob_PlayAnimation", _wrap_iBlob_PlayAnimation},
 {"cspacec::iBlob_StopAnimations", _wrap_iBlob_StopAnimations},
 {"cspacec::iBlob_scfGetVersion", _wrap_iBlob_scfGetVersion},
+{"cspacec::iBlob_scfGetName", _wrap_iBlob_scfGetName},
 {"cspacec::delete_iBlob", _wrap_delete_iBlob},
 {"cspacec::iBlobViewPort_SetScrollSpeed", _wrap_iBlobViewPort_SetScrollSpeed},
 {"cspacec::iBlobViewPort_GetScrollSpeed", _wrap_iBlobViewPort_GetScrollSpeed},
@@ -412361,6 +416201,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iBlobViewPort_ClearModifier", _wrap_iBlobViewPort_ClearModifier},
 {"cspacec::iBlobViewPort_SetModifier", _wrap_iBlobViewPort_SetModifier},
 {"cspacec::iBlobViewPort_scfGetVersion", _wrap_iBlobViewPort_scfGetVersion},
+{"cspacec::iBlobViewPort_scfGetName", _wrap_iBlobViewPort_scfGetName},
 {"cspacec::delete_iBlobViewPort", _wrap_delete_iBlobViewPort},
 {"cspacec::iBlobManager_Update", _wrap_iBlobManager_Update},
 {"cspacec::iBlobManager_GetGrayScaleImageModifier", _wrap_iBlobManager_GetGrayScaleImageModifier},
@@ -412382,6 +416223,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iBlobManager_MovingObjectToFront", _wrap_iBlobManager_MovingObjectToFront},
 {"cspacec::iBlobManager_CheckCollision", _wrap_iBlobManager_CheckCollision},
 {"cspacec::iBlobManager_scfGetVersion", _wrap_iBlobManager_scfGetVersion},
+{"cspacec::iBlobManager_scfGetName", _wrap_iBlobManager_scfGetName},
 {"cspacec::delete_iBlobManager", _wrap_delete_iBlobManager},
 {"cspacec::iScriptValue_GetScript", _wrap_iScriptValue_GetScript},
 {"cspacec::iScriptValue_GetTypes", _wrap_iScriptValue_GetTypes},
@@ -412404,6 +416246,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iScriptObject_Get", _wrap_iScriptObject_Get},
 {"cspacec::iScriptObject_GetTruth", _wrap_iScriptObject_GetTruth},
 {"cspacec::iScriptObject_scfGetVersion", _wrap_iScriptObject_scfGetVersion},
+{"cspacec::iScriptObject_scfGetName", _wrap_iScriptObject_scfGetName},
 {"cspacec::delete_iScriptObject", _wrap_delete_iScriptObject},
 {"cspacec::iScript_RunText", _wrap_iScript_RunText},
 {"cspacec::iScript_LoadModule", _wrap_iScript_LoadModule},
@@ -412417,6 +416260,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iScript_Retrieve", _wrap_iScript_Retrieve},
 {"cspacec::iScript_GetTruth", _wrap_iScript_GetTruth},
 {"cspacec::iScript_scfGetVersion", _wrap_iScript_scfGetVersion},
+{"cspacec::iScript_scfGetName", _wrap_iScript_scfGetName},
 {"cspacec::delete_iScript", _wrap_delete_iScript},
 {"cspacec::iSimpleFormerState_SetHeightmap", _wrap_iSimpleFormerState_SetHeightmap},
 {"cspacec::iSimpleFormerState_SetScale", _wrap_iSimpleFormerState_SetScale},
@@ -412426,6 +416270,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSimpleFormerState_GetFloatMap", _wrap_iSimpleFormerState_GetFloatMap},
 {"cspacec::iSimpleFormerState_SetMaterialScale", _wrap_iSimpleFormerState_SetMaterialScale},
 {"cspacec::iSimpleFormerState_scfGetVersion", _wrap_iSimpleFormerState_scfGetVersion},
+{"cspacec::iSimpleFormerState_scfGetName", _wrap_iSimpleFormerState_scfGetName},
 {"cspacec::delete_iSimpleFormerState", _wrap_delete_iSimpleFormerState},
 {"cspacec::iTerraFormer_GetSampler", _wrap_iTerraFormer_GetSampler},
 {"cspacec::iTerraFormer_GetIntegerMapSize", _wrap_iTerraFormer_GetIntegerMapSize},
@@ -412435,6 +416280,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerraFormer_SampleInteger", _wrap_iTerraFormer_SampleInteger},
 {"cspacec::iTerraFormer_QueryObject", _wrap_iTerraFormer_QueryObject},
 {"cspacec::iTerraFormer_scfGetVersion", _wrap_iTerraFormer_scfGetVersion},
+{"cspacec::iTerraFormer_scfGetName", _wrap_iTerraFormer_scfGetName},
 {"cspacec::delete_iTerraFormer", _wrap_delete_iTerraFormer},
 {"cspacec::iTerraSampler_SampleFloat", _wrap_iTerraSampler_SampleFloat},
 {"cspacec::iTerraSampler_SampleVector2", _wrap_iTerraSampler_SampleVector2},
@@ -412446,9 +416292,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerraSampler_GetVersion", _wrap_iTerraSampler_GetVersion},
 {"cspacec::iTerraSampler_Cleanup", _wrap_iTerraSampler_Cleanup},
 {"cspacec::iTerraSampler_scfGetVersion", _wrap_iTerraSampler_scfGetVersion},
+{"cspacec::iTerraSampler_scfGetName", _wrap_iTerraSampler_scfGetName},
 {"cspacec::delete_iTerraSampler", _wrap_delete_iTerraSampler},
 {"cspacec::iTranslator_GetMsg", _wrap_iTranslator_GetMsg},
 {"cspacec::iTranslator_scfGetVersion", _wrap_iTranslator_scfGetVersion},
+{"cspacec::iTranslator_scfGetName", _wrap_iTranslator_scfGetName},
 {"cspacec::delete_iTranslator", _wrap_delete_iTranslator},
 {"cspacec::iShaderVarStringSetBase_Request", _wrap_iShaderVarStringSetBase_Request},
 {"cspacec::iShaderVarStringSetBase_Contains", _wrap_iShaderVarStringSetBase_Contains},
@@ -412479,6 +416327,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iImage_GetCookedImageFormat", _wrap_iImage_GetCookedImageFormat},
 {"cspacec::iImage_GetCookedImageData", _wrap_iImage_GetCookedImageData},
 {"cspacec::iImage_scfGetVersion", _wrap_iImage_scfGetVersion},
+{"cspacec::iImage_scfGetName", _wrap_iImage_scfGetName},
 {"cspacec::delete_iImage", _wrap_delete_iImage},
 {"cspacec::delete_csImageIOFileFormatDescriptions", _wrap_delete_csImageIOFileFormatDescriptions},
 {"cspacec::new_csImageIOFileFormatDescriptions", _wrap_new_csImageIOFileFormatDescriptions},
@@ -412513,15 +416362,18 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iImageIO_Load", _wrap_iImageIO_Load},
 {"cspacec::iImageIO_Save", _wrap_iImageIO_Save},
 {"cspacec::iImageIO_scfGetVersion", _wrap_iImageIO_scfGetVersion},
+{"cspacec::iImageIO_scfGetName", _wrap_iImageIO_scfGetName},
 {"cspacec::delete_iImageIO", _wrap_delete_iImageIO},
 {"cspacec::iAnimatedImage_Animate", _wrap_iAnimatedImage_Animate},
 {"cspacec::iAnimatedImage_IsAnimated", _wrap_iAnimatedImage_IsAnimated},
 {"cspacec::iAnimatedImage_scfGetVersion", _wrap_iAnimatedImage_scfGetVersion},
+{"cspacec::iAnimatedImage_scfGetName", _wrap_iAnimatedImage_scfGetName},
 {"cspacec::delete_iAnimatedImage", _wrap_delete_iAnimatedImage},
 {"cspacec::iProcTexture_GetAlwaysAnimate", _wrap_iProcTexture_GetAlwaysAnimate},
 {"cspacec::iProcTexture_SetAlwaysAnimate", _wrap_iProcTexture_SetAlwaysAnimate},
 {"cspacec::iProcTexture_GetFactory", _wrap_iProcTexture_GetFactory},
 {"cspacec::iProcTexture_scfGetVersion", _wrap_iProcTexture_scfGetVersion},
+{"cspacec::iProcTexture_scfGetName", _wrap_iProcTexture_scfGetName},
 {"cspacec::delete_iProcTexture", _wrap_delete_iProcTexture},
 {"cspacec::csRGBcolor_red_set", _wrap_csRGBcolor_red_set},
 {"cspacec::csRGBcolor_red_get", _wrap_csRGBcolor_red_get},
@@ -412558,6 +416410,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csRGBpixel_SafeAdd", _wrap_csRGBpixel_SafeAdd},
 {"cspacec::delete_csRGBpixel", _wrap_delete_csRGBpixel},
 {"cspacec::iShaderVarStringSet_scfGetVersion", _wrap_iShaderVarStringSet_scfGetVersion},
+{"cspacec::iShaderVarStringSet_scfGetName", _wrap_iShaderVarStringSet_scfGetName},
 {"cspacec::delete_iShaderVarStringSet", _wrap_delete_iShaderVarStringSet},
 {"cspacec::iShaderVariableAccessor_PreGetValue", _wrap_iShaderVariableAccessor_PreGetValue},
 {"cspacec::delete_iShaderVariableAccessor", _wrap_delete_iShaderVariableAccessor},
@@ -412725,6 +416578,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics2D_GetHWVendor", _wrap_iGraphics2D_GetHWVendor},
 {"cspacec::iGraphics2D_DrawLineProjected", _wrap_iGraphics2D_DrawLineProjected},
 {"cspacec::iGraphics2D_scfGetVersion", _wrap_iGraphics2D_scfGetVersion},
+{"cspacec::iGraphics2D_scfGetName", _wrap_iGraphics2D_scfGetName},
 {"cspacec::delete_iGraphics2D", _wrap_delete_iGraphics2D},
 {"cspacec::csAlphaMode_autoAlphaMode_set", _wrap_csAlphaMode_autoAlphaMode_set},
 {"cspacec::csAlphaMode_autoAlphaMode_get", _wrap_csAlphaMode_autoAlphaMode_get},
@@ -412859,6 +416713,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics3D_SetTessellation", _wrap_iGraphics3D_SetTessellation},
 {"cspacec::iGraphics3D_GetTessellation", _wrap_iGraphics3D_GetTessellation},
 {"cspacec::iGraphics3D_scfGetVersion", _wrap_iGraphics3D_scfGetVersion},
+{"cspacec::iGraphics3D_scfGetName", _wrap_iGraphics3D_scfGetName},
 {"cspacec::delete_iGraphics3D", _wrap_delete_iGraphics3D},
 {"cspacec::iNativeWindowManager_Alert", _wrap_iNativeWindowManager_Alert},
 {"cspacec::delete_iNativeWindowManager", _wrap_delete_iNativeWindowManager},
@@ -412990,11 +416845,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iFont_GetUnderlinePosition", _wrap_iFont_GetUnderlinePosition},
 {"cspacec::iFont_GetUnderlineThickness", _wrap_iFont_GetUnderlineThickness},
 {"cspacec::iFont_scfGetVersion", _wrap_iFont_scfGetVersion},
+{"cspacec::iFont_scfGetName", _wrap_iFont_scfGetName},
 {"cspacec::delete_iFont", _wrap_delete_iFont},
 {"cspacec::iFontServer_LoadFont", _wrap_iFontServer_LoadFont},
 {"cspacec::iFontServer_SetWarnOnError", _wrap_iFontServer_SetWarnOnError},
 {"cspacec::iFontServer_GetWarnOnError", _wrap_iFontServer_GetWarnOnError},
 {"cspacec::iFontServer_scfGetVersion", _wrap_iFontServer_scfGetVersion},
+{"cspacec::iFontServer_scfGetName", _wrap_iFontServer_scfGetName},
 {"cspacec::delete_iFontServer", _wrap_delete_iFontServer},
 {"cspacec::iHalo_GetWidth", _wrap_iHalo_GetWidth},
 {"cspacec::iHalo_GetHeight", _wrap_iHalo_GetHeight},
@@ -413002,6 +416859,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iHalo_GetColor", _wrap_iHalo_GetColor},
 {"cspacec::iHalo_Draw", _wrap_iHalo_Draw},
 {"cspacec::iHalo_scfGetVersion", _wrap_iHalo_scfGetVersion},
+{"cspacec::iHalo_scfGetName", _wrap_iHalo_scfGetName},
 {"cspacec::delete_iHalo", _wrap_delete_iHalo},
 {"cspacec::new_csShaderVariableStack", _wrap_new_csShaderVariableStack},
 {"cspacec::delete_csShaderVariableStack", _wrap_delete_csShaderVariableStack},
@@ -413023,6 +416881,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iShaderVariableContext_Clear", _wrap_iShaderVariableContext_Clear},
 {"cspacec::iShaderVariableContext_RemoveVariable", _wrap_iShaderVariableContext_RemoveVariable},
 {"cspacec::iShaderVariableContext_scfGetVersion", _wrap_iShaderVariableContext_scfGetVersion},
+{"cspacec::iShaderVariableContext_scfGetName", _wrap_iShaderVariableContext_scfGetName},
 {"cspacec::delete_iShaderVariableContext", _wrap_delete_iShaderVariableContext},
 {"cspacec::iShaderManager_RegisterShader", _wrap_iShaderManager_RegisterShader},
 {"cspacec::iShaderManager_UnregisterShader", _wrap_iShaderManager_UnregisterShader},
@@ -413046,6 +416905,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iShaderManager_RemoveSubShaderCache", _wrap_iShaderManager_RemoveSubShaderCache},
 {"cspacec::iShaderManager_RemoveAllSubShaderCaches", _wrap_iShaderManager_RemoveAllSubShaderCaches},
 {"cspacec::iShaderManager_scfGetVersion", _wrap_iShaderManager_scfGetVersion},
+{"cspacec::iShaderManager_scfGetName", _wrap_iShaderManager_scfGetName},
 {"cspacec::delete_iShaderManager", _wrap_delete_iShaderManager},
 {"cspacec::csShaderMetadata_description_set", _wrap_csShaderMetadata_description_set},
 {"cspacec::csShaderMetadata_description_get", _wrap_csShaderMetadata_description_get},
@@ -413073,6 +416933,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iShader_GetTechniqueMetadata", _wrap_iShader_GetTechniqueMetadata},
 {"cspacec::iShader_ForceTechnique", _wrap_iShader_ForceTechnique},
 {"cspacec::iShader_scfGetVersion", _wrap_iShader_scfGetVersion},
+{"cspacec::iShader_scfGetName", _wrap_iShader_scfGetName},
 {"cspacec::delete_iShader", _wrap_delete_iShader},
 {"cspacec::iShaderCompiler_GetName", _wrap_iShaderCompiler_GetName},
 {"cspacec::iShaderCompiler_CompileShader", _wrap_iShaderCompiler_CompileShader},
@@ -413141,12 +417002,14 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTextureHandle_GetMipmapLimits", _wrap_iTextureHandle_GetMipmapLimits},
 {"cspacec::iTextureHandle_Readback", _wrap_iTextureHandle_Readback},
 {"cspacec::iTextureHandle_scfGetVersion", _wrap_iTextureHandle_scfGetVersion},
+{"cspacec::iTextureHandle_scfGetName", _wrap_iTextureHandle_scfGetName},
 {"cspacec::delete_iTextureHandle", _wrap_delete_iTextureHandle},
 {"cspacec::iTextureManager_RegisterTexture", _wrap_iTextureManager_RegisterTexture},
 {"cspacec::iTextureManager_GetTextureFormat", _wrap_iTextureManager_GetTextureFormat},
 {"cspacec::iTextureManager_GetMaxTextureSize", _wrap_iTextureManager_GetMaxTextureSize},
 {"cspacec::iTextureManager_CreateTexture", _wrap_iTextureManager_CreateTexture},
 {"cspacec::iTextureManager_scfGetVersion", _wrap_iTextureManager_scfGetVersion},
+{"cspacec::iTextureManager_scfGetName", _wrap_iTextureManager_scfGetName},
 {"cspacec::delete_iTextureManager", _wrap_delete_iTextureManager},
 {"cspacec::iMaterial_SetShader", _wrap_iMaterial_SetShader},
 {"cspacec::iMaterial_GetShader", _wrap_iMaterial_GetShader},
@@ -413154,6 +417017,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMaterial_GetTexture", _wrap_iMaterial_GetTexture},
 {"cspacec::iMaterial_GetFirstShader", _wrap_iMaterial_GetFirstShader},
 {"cspacec::iMaterial_scfGetVersion", _wrap_iMaterial_scfGetVersion},
+{"cspacec::iMaterial_scfGetName", _wrap_iMaterial_scfGetName},
 {"cspacec::delete_iMaterial", _wrap_delete_iMaterial},
 {"cspacec::CS_FX_SETALPHA", _wrap_CS_FX_SETALPHA},
 {"cspacec::CS_FX_SETALPHA_INT", _wrap_CS_FX_SETALPHA_INT},
@@ -414033,10 +417897,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_csTriangleMeshTools", _wrap_delete_csTriangleMeshTools},
 {"cspacec::iObjectModelListener_ObjectModelChanged", _wrap_iObjectModelListener_ObjectModelChanged},
 {"cspacec::iObjectModelListener_scfGetVersion", _wrap_iObjectModelListener_scfGetVersion},
+{"cspacec::iObjectModelListener_scfGetName", _wrap_iObjectModelListener_scfGetName},
 {"cspacec::delete_iObjectModelListener", _wrap_delete_iObjectModelListener},
 {"cspacec::iTriangleMeshIterator_HasNext", _wrap_iTriangleMeshIterator_HasNext},
 {"cspacec::iTriangleMeshIterator_Next", _wrap_iTriangleMeshIterator_Next},
 {"cspacec::iTriangleMeshIterator_scfGetVersion", _wrap_iTriangleMeshIterator_scfGetVersion},
+{"cspacec::iTriangleMeshIterator_scfGetName", _wrap_iTriangleMeshIterator_scfGetName},
 {"cspacec::delete_iTriangleMeshIterator", _wrap_delete_iTriangleMeshIterator},
 {"cspacec::iObjectModel_GetShapeNumber", _wrap_iObjectModel_GetShapeNumber},
 {"cspacec::iObjectModel_GetTriangleData", _wrap_iObjectModel_GetTriangleData},
@@ -414052,6 +417918,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iObjectModel_AddListener", _wrap_iObjectModel_AddListener},
 {"cspacec::iObjectModel_RemoveListener", _wrap_iObjectModel_RemoveListener},
 {"cspacec::iObjectModel_scfGetVersion", _wrap_iObjectModel_scfGetVersion},
+{"cspacec::iObjectModel_scfGetName", _wrap_iObjectModel_scfGetName},
 {"cspacec::delete_iObjectModel", _wrap_delete_iObjectModel},
 {"cspacec::iGeneralFactorySubMesh_ClearSlidingWindows", _wrap_iGeneralFactorySubMesh_ClearSlidingWindows},
 {"cspacec::iGeneralFactorySubMesh_GetSlidingWindowSize", _wrap_iGeneralFactorySubMesh_GetSlidingWindowSize},
@@ -414094,6 +417961,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralMeshState_FindSubMesh", _wrap_iGeneralMeshState_FindSubMesh},
 {"cspacec::iGeneralMeshState_ForceProgLODLevel", _wrap_iGeneralMeshState_ForceProgLODLevel},
 {"cspacec::iGeneralMeshState_scfGetVersion", _wrap_iGeneralMeshState_scfGetVersion},
+{"cspacec::iGeneralMeshState_scfGetName", _wrap_iGeneralMeshState_scfGetName},
 {"cspacec::delete_iGeneralMeshState", _wrap_delete_iGeneralMeshState},
 {"cspacec::iGeneralFactoryState_SetColor", _wrap_iGeneralFactoryState_SetColor},
 {"cspacec::iGeneralFactoryState_GetColor", _wrap_iGeneralFactoryState_GetColor},
@@ -414131,6 +417999,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGeneralFactoryState_GetTriangleByIndex", _wrap_iGeneralFactoryState_GetTriangleByIndex},
 {"cspacec::iGeneralFactoryState_GetColorByIndex", _wrap_iGeneralFactoryState_GetColorByIndex},
 {"cspacec::iGeneralFactoryState_scfGetVersion", _wrap_iGeneralFactoryState_scfGetVersion},
+{"cspacec::iGeneralFactoryState_scfGetName", _wrap_iGeneralFactoryState_scfGetName},
 {"cspacec::delete_iGeneralFactoryState", _wrap_delete_iGeneralFactoryState},
 {"cspacec::iGenMeshAnimationControl_AnimatesVertices", _wrap_iGenMeshAnimationControl_AnimatesVertices},
 {"cspacec::iGenMeshAnimationControl_AnimatesTexels", _wrap_iGenMeshAnimationControl_AnimatesTexels},
@@ -414171,6 +418040,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonBone_SetTransformMode", _wrap_iSkeletonBone_SetTransformMode},
 {"cspacec::iSkeletonBone_GetTransformMode", _wrap_iSkeletonBone_GetTransformMode},
 {"cspacec::iSkeletonBone_scfGetVersion", _wrap_iSkeletonBone_scfGetVersion},
+{"cspacec::iSkeletonBone_scfGetName", _wrap_iSkeletonBone_scfGetName},
 {"cspacec::delete_iSkeletonBone", _wrap_delete_iSkeletonBone},
 {"cspacec::iSkeletonBoneUpdateCallback_UpdateTransform", _wrap_iSkeletonBoneUpdateCallback_UpdateTransform},
 {"cspacec::delete_iSkeletonBoneUpdateCallback", _wrap_delete_iSkeletonBoneUpdateCallback},
@@ -414239,6 +418109,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeleton_UpdateAnimation", _wrap_iSkeleton_UpdateAnimation},
 {"cspacec::iSkeleton_UpdateBones", _wrap_iSkeleton_UpdateBones},
 {"cspacec::iSkeleton_scfGetVersion", _wrap_iSkeleton_scfGetVersion},
+{"cspacec::iSkeleton_scfGetName", _wrap_iSkeleton_scfGetName},
 {"cspacec::delete_iSkeleton", _wrap_delete_iSkeleton},
 {"cspacec::iSkeletonSocket_GetName", _wrap_iSkeletonSocket_GetName},
 {"cspacec::iSkeletonSocket_SetName", _wrap_iSkeletonSocket_SetName},
@@ -414251,6 +418122,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonSocket_GetSceneNode", _wrap_iSkeletonSocket_GetSceneNode},
 {"cspacec::iSkeletonSocket_GetFactory", _wrap_iSkeletonSocket_GetFactory},
 {"cspacec::iSkeletonSocket_scfGetVersion", _wrap_iSkeletonSocket_scfGetVersion},
+{"cspacec::iSkeletonSocket_scfGetName", _wrap_iSkeletonSocket_scfGetName},
 {"cspacec::delete_iSkeletonSocket", _wrap_delete_iSkeletonSocket},
 {"cspacec::iSkeletonBoneRagdollInfo_SetEnabled", _wrap_iSkeletonBoneRagdollInfo_SetEnabled},
 {"cspacec::iSkeletonBoneRagdollInfo_GetEnabled", _wrap_iSkeletonBoneRagdollInfo_GetEnabled},
@@ -414287,6 +418159,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonBoneRagdollInfo_SetJointMaxTransContraints", _wrap_iSkeletonBoneRagdollInfo_SetJointMaxTransContraints},
 {"cspacec::iSkeletonBoneRagdollInfo_GetJointMaxTransContraints", _wrap_iSkeletonBoneRagdollInfo_GetJointMaxTransContraints},
 {"cspacec::iSkeletonBoneRagdollInfo_scfGetVersion", _wrap_iSkeletonBoneRagdollInfo_scfGetVersion},
+{"cspacec::iSkeletonBoneRagdollInfo_scfGetName", _wrap_iSkeletonBoneRagdollInfo_scfGetName},
 {"cspacec::delete_iSkeletonBoneRagdollInfo", _wrap_delete_iSkeletonBoneRagdollInfo},
 {"cspacec::iSkeletonBoneFactory_GetName", _wrap_iSkeletonBoneFactory_GetName},
 {"cspacec::iSkeletonBoneFactory_SetName", _wrap_iSkeletonBoneFactory_SetName},
@@ -414303,6 +418176,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonBoneFactory_GetSkinBox", _wrap_iSkeletonBoneFactory_GetSkinBox},
 {"cspacec::iSkeletonBoneFactory_GetRagdollInfo", _wrap_iSkeletonBoneFactory_GetRagdollInfo},
 {"cspacec::iSkeletonBoneFactory_scfGetVersion", _wrap_iSkeletonBoneFactory_scfGetVersion},
+{"cspacec::iSkeletonBoneFactory_scfGetName", _wrap_iSkeletonBoneFactory_scfGetName},
 {"cspacec::delete_iSkeletonBoneFactory", _wrap_delete_iSkeletonBoneFactory},
 {"cspacec::iSkeletonSocketFactory_GetName", _wrap_iSkeletonSocketFactory_GetName},
 {"cspacec::iSkeletonSocketFactory_SetName", _wrap_iSkeletonSocketFactory_SetName},
@@ -414312,6 +418186,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonSocketFactory_SetBone", _wrap_iSkeletonSocketFactory_SetBone},
 {"cspacec::iSkeletonSocketFactory_GetBone", _wrap_iSkeletonSocketFactory_GetBone},
 {"cspacec::iSkeletonSocketFactory_scfGetVersion", _wrap_iSkeletonSocketFactory_scfGetVersion},
+{"cspacec::iSkeletonSocketFactory_scfGetName", _wrap_iSkeletonSocketFactory_scfGetName},
 {"cspacec::delete_iSkeletonSocketFactory", _wrap_delete_iSkeletonSocketFactory},
 {"cspacec::iSkeletonFactory_GetName", _wrap_iSkeletonFactory_GetName},
 {"cspacec::iSkeletonFactory_SetName", _wrap_iSkeletonFactory_SetName},
@@ -414331,6 +418206,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonFactory_RemoveSocket", _wrap_iSkeletonFactory_RemoveSocket},
 {"cspacec::iSkeletonFactory_GetSocketsCount", _wrap_iSkeletonFactory_GetSocketsCount},
 {"cspacec::iSkeletonFactory_scfGetVersion", _wrap_iSkeletonFactory_scfGetVersion},
+{"cspacec::iSkeletonFactory_scfGetName", _wrap_iSkeletonFactory_scfGetName},
 {"cspacec::delete_iSkeletonFactory", _wrap_delete_iSkeletonFactory},
 {"cspacec::iSkeletonGraveyard_GetFactoriesCount", _wrap_iSkeletonGraveyard_GetFactoriesCount},
 {"cspacec::iSkeletonGraveyard_CreateFactory", _wrap_iSkeletonGraveyard_CreateFactory},
@@ -414342,6 +418218,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSkeletonGraveyard_AddSkeleton", _wrap_iSkeletonGraveyard_AddSkeleton},
 {"cspacec::iSkeletonGraveyard_RemoveSkeleton", _wrap_iSkeletonGraveyard_RemoveSkeleton},
 {"cspacec::iSkeletonGraveyard_scfGetVersion", _wrap_iSkeletonGraveyard_scfGetVersion},
+{"cspacec::iSkeletonGraveyard_scfGetName", _wrap_iSkeletonGraveyard_scfGetName},
 {"cspacec::delete_iSkeletonGraveyard", _wrap_delete_iSkeletonGraveyard},
 {"cspacec::iGenMeshSkeletonControlState_GetAnimatedVertices", _wrap_iGenMeshSkeletonControlState_GetAnimatedVertices},
 {"cspacec::iGenMeshSkeletonControlState_GetAnimatedVerticesCount", _wrap_iGenMeshSkeletonControlState_GetAnimatedVerticesCount},
@@ -414351,6 +418228,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGenMeshSkeletonControlState_GetAnimatedVertNormalsCount", _wrap_iGenMeshSkeletonControlState_GetAnimatedVertNormalsCount},
 {"cspacec::iGenMeshSkeletonControlState_GetSkeleton", _wrap_iGenMeshSkeletonControlState_GetSkeleton},
 {"cspacec::iGenMeshSkeletonControlState_scfGetVersion", _wrap_iGenMeshSkeletonControlState_scfGetVersion},
+{"cspacec::iGenMeshSkeletonControlState_scfGetName", _wrap_iGenMeshSkeletonControlState_scfGetName},
 {"cspacec::delete_iGenMeshSkeletonControlState", _wrap_delete_iGenMeshSkeletonControlState},
 {"cspacec::AnimatedMeshBoneInfluence_bone_set", _wrap_AnimatedMeshBoneInfluence_bone_set},
 {"cspacec::AnimatedMeshBoneInfluence_bone_get", _wrap_AnimatedMeshBoneInfluence_bone_get},
@@ -414529,6 +418407,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSprite2DState_GetVertexByIndex", _wrap_iSprite2DState_GetVertexByIndex},
 {"cspacec::iSprite2DState_GetVertexCount", _wrap_iSprite2DState_GetVertexCount},
 {"cspacec::iSprite2DState_scfGetVersion", _wrap_iSprite2DState_scfGetVersion},
+{"cspacec::iSprite2DState_scfGetName", _wrap_iSprite2DState_scfGetName},
 {"cspacec::delete_iSprite2DState", _wrap_delete_iSprite2DState},
 {"cspacec::iSpriteFrame_SetName", _wrap_iSpriteFrame_SetName},
 {"cspacec::iSpriteFrame_GetName", _wrap_iSpriteFrame_GetName},
@@ -414620,6 +418499,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSprite3DState_IsLodEnabled", _wrap_iSprite3DState_IsLodEnabled},
 {"cspacec::iSprite3DState_FindSocket", _wrap_iSprite3DState_FindSocket},
 {"cspacec::iSprite3DState_scfGetVersion", _wrap_iSprite3DState_scfGetVersion},
+{"cspacec::iSprite3DState_scfGetName", _wrap_iSprite3DState_scfGetName},
 {"cspacec::delete_iSprite3DState", _wrap_delete_iSprite3DState},
 {"cspacec::iSpriteCal3DSocket_SetSubmeshIndex", _wrap_iSpriteCal3DSocket_SetSubmeshIndex},
 {"cspacec::iSpriteCal3DSocket_GetSubmeshIndex", _wrap_iSpriteCal3DSocket_GetSubmeshIndex},
@@ -414709,8 +418589,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSpriteCal3DState_GetSkeleton", _wrap_iSpriteCal3DState_GetSkeleton},
 {"cspacec::iSpriteCal3DState_GetCal3DModel", _wrap_iSpriteCal3DState_GetCal3DModel},
 {"cspacec::iSpriteCal3DState_scfGetVersion", _wrap_iSpriteCal3DState_scfGetVersion},
+{"cspacec::iSpriteCal3DState_scfGetName", _wrap_iSpriteCal3DState_scfGetName},
 {"cspacec::delete_iSpriteCal3DState", _wrap_delete_iSpriteCal3DState},
 {"cspacec::iMaterialArray_scfGetVersion", _wrap_iMaterialArray_scfGetVersion},
+{"cspacec::iMaterialArray_scfGetName", _wrap_iMaterialArray_scfGetName},
 {"cspacec::delete_iMaterialArray", _wrap_delete_iMaterialArray},
 {"cspacec::iMeshObjectDrawCallback_BeforeDrawing", _wrap_iMeshObjectDrawCallback_BeforeDrawing},
 {"cspacec::delete_iMeshObjectDrawCallback", _wrap_delete_iMeshObjectDrawCallback},
@@ -414737,6 +418619,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshObject_PositionChild", _wrap_iMeshObject_PositionChild},
 {"cspacec::iMeshObject_BuildDecal", _wrap_iMeshObject_BuildDecal},
 {"cspacec::iMeshObject_scfGetVersion", _wrap_iMeshObject_scfGetVersion},
+{"cspacec::iMeshObject_scfGetName", _wrap_iMeshObject_scfGetName},
 {"cspacec::delete_iMeshObject", _wrap_delete_iMeshObject},
 {"cspacec::iMeshObjectFactory_GetFlags", _wrap_iMeshObjectFactory_GetFlags},
 {"cspacec::iMeshObjectFactory_NewInstance", _wrap_iMeshObjectFactory_NewInstance},
@@ -414752,9 +418635,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshObjectFactory_SetMixMode", _wrap_iMeshObjectFactory_SetMixMode},
 {"cspacec::iMeshObjectFactory_GetMixMode", _wrap_iMeshObjectFactory_GetMixMode},
 {"cspacec::iMeshObjectFactory_scfGetVersion", _wrap_iMeshObjectFactory_scfGetVersion},
+{"cspacec::iMeshObjectFactory_scfGetName", _wrap_iMeshObjectFactory_scfGetName},
 {"cspacec::delete_iMeshObjectFactory", _wrap_delete_iMeshObjectFactory},
 {"cspacec::iMeshObjectType_NewFactory", _wrap_iMeshObjectType_NewFactory},
 {"cspacec::iMeshObjectType_scfGetVersion", _wrap_iMeshObjectType_scfGetVersion},
+{"cspacec::iMeshObjectType_scfGetName", _wrap_iMeshObjectType_scfGetName},
 {"cspacec::delete_iMeshObjectType", _wrap_delete_iMeshObjectType},
 {"cspacec::delete_csCharArrayArray", _wrap_delete_csCharArrayArray},
 {"cspacec::new_csCharArrayArray", _wrap_new_csCharArrayArray},
@@ -414799,6 +418684,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainObjectState_SetLeftNeighbor", _wrap_iTerrainObjectState_SetLeftNeighbor},
 {"cspacec::iTerrainObjectState_SetBottomNeighbor", _wrap_iTerrainObjectState_SetBottomNeighbor},
 {"cspacec::iTerrainObjectState_scfGetVersion", _wrap_iTerrainObjectState_scfGetVersion},
+{"cspacec::iTerrainObjectState_scfGetName", _wrap_iTerrainObjectState_scfGetName},
 {"cspacec::delete_iTerrainObjectState", _wrap_delete_iTerrainObjectState},
 {"cspacec::iTerrainFactoryState_SetTerraFormer", _wrap_iTerrainFactoryState_SetTerraFormer},
 {"cspacec::iTerrainFactoryState_GetTerraFormer", _wrap_iTerrainFactoryState_GetTerraFormer},
@@ -414807,6 +418693,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainFactoryState_SaveState", _wrap_iTerrainFactoryState_SaveState},
 {"cspacec::iTerrainFactoryState_RestoreState", _wrap_iTerrainFactoryState_RestoreState},
 {"cspacec::iTerrainFactoryState_scfGetVersion", _wrap_iTerrainFactoryState_scfGetVersion},
+{"cspacec::iTerrainFactoryState_scfGetName", _wrap_iTerrainFactoryState_scfGetName},
 {"cspacec::delete_iTerrainFactoryState", _wrap_delete_iTerrainFactoryState},
 {"cspacec::csLockedHeightData_data_set", _wrap_csLockedHeightData_data_set},
 {"cspacec::csLockedHeightData_data_get", _wrap_csLockedHeightData_data_get},
@@ -414840,6 +418727,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCellCollisionProperties_GetParameterName", _wrap_iTerrainCellCollisionProperties_GetParameterName},
 {"cspacec::iTerrainCellCollisionProperties_GetParameterValue", _wrap_iTerrainCellCollisionProperties_GetParameterValue},
 {"cspacec::iTerrainCellCollisionProperties_scfGetVersion", _wrap_iTerrainCellCollisionProperties_scfGetVersion},
+{"cspacec::iTerrainCellCollisionProperties_scfGetName", _wrap_iTerrainCellCollisionProperties_scfGetName},
 {"cspacec::delete_iTerrainCellCollisionProperties", _wrap_delete_iTerrainCellCollisionProperties},
 {"cspacec::iTerrainCellRenderProperties_GetVisible", _wrap_iTerrainCellRenderProperties_GetVisible},
 {"cspacec::iTerrainCellRenderProperties_SetVisible", _wrap_iTerrainCellRenderProperties_SetVisible},
@@ -414849,6 +418737,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCellRenderProperties_GetParameterName", _wrap_iTerrainCellRenderProperties_GetParameterName},
 {"cspacec::iTerrainCellRenderProperties_GetParameterValue", _wrap_iTerrainCellRenderProperties_GetParameterValue},
 {"cspacec::iTerrainCellRenderProperties_scfGetVersion", _wrap_iTerrainCellRenderProperties_scfGetVersion},
+{"cspacec::iTerrainCellRenderProperties_scfGetName", _wrap_iTerrainCellRenderProperties_scfGetName},
 {"cspacec::delete_iTerrainCellRenderProperties", _wrap_delete_iTerrainCellRenderProperties},
 {"cspacec::iTerrainCellFeederProperties_SetHeightmapSource", _wrap_iTerrainCellFeederProperties_SetHeightmapSource},
 {"cspacec::iTerrainCellFeederProperties_SetNormalMapSource", _wrap_iTerrainCellFeederProperties_SetNormalMapSource},
@@ -414866,12 +418755,14 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCellFeederProperties_SetHeightmapSmooth", _wrap_iTerrainCellFeederProperties_SetHeightmapSmooth},
 {"cspacec::iTerrainCellFeederProperties_GetHeightmapSmooth", _wrap_iTerrainCellFeederProperties_GetHeightmapSmooth},
 {"cspacec::iTerrainCellFeederProperties_scfGetVersion", _wrap_iTerrainCellFeederProperties_scfGetVersion},
+{"cspacec::iTerrainCellFeederProperties_scfGetName", _wrap_iTerrainCellFeederProperties_scfGetName},
 {"cspacec::delete_iTerrainCellFeederProperties", _wrap_delete_iTerrainCellFeederProperties},
 {"cspacec::iTerrainDataFeeder_CreateProperties", _wrap_iTerrainDataFeeder_CreateProperties},
 {"cspacec::iTerrainDataFeeder_PreLoad", _wrap_iTerrainDataFeeder_PreLoad},
 {"cspacec::iTerrainDataFeeder_Load", _wrap_iTerrainDataFeeder_Load},
 {"cspacec::iTerrainDataFeeder_SetParameter", _wrap_iTerrainDataFeeder_SetParameter},
 {"cspacec::iTerrainDataFeeder_scfGetVersion", _wrap_iTerrainDataFeeder_scfGetVersion},
+{"cspacec::iTerrainDataFeeder_scfGetName", _wrap_iTerrainDataFeeder_scfGetName},
 {"cspacec::delete_iTerrainDataFeeder", _wrap_delete_iTerrainDataFeeder},
 {"cspacec::csTerrainColliderCollideSegmentResult_hit_set", _wrap_csTerrainColliderCollideSegmentResult_hit_set},
 {"cspacec::csTerrainColliderCollideSegmentResult_hit_get", _wrap_csTerrainColliderCollideSegmentResult_hit_get},
@@ -414890,6 +418781,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCollider_CollideTriangles", _wrap_iTerrainCollider_CollideTriangles},
 {"cspacec::iTerrainCollider_Collide", _wrap_iTerrainCollider_Collide},
 {"cspacec::iTerrainCollider_scfGetVersion", _wrap_iTerrainCollider_scfGetVersion},
+{"cspacec::iTerrainCollider_scfGetName", _wrap_iTerrainCollider_scfGetName},
 {"cspacec::delete_iTerrainCollider", _wrap_delete_iTerrainCollider},
 {"cspacec::iTerrainRenderer_CreateProperties", _wrap_iTerrainRenderer_CreateProperties},
 {"cspacec::iTerrainRenderer_ConnectTerrain", _wrap_iTerrainRenderer_ConnectTerrain},
@@ -414899,14 +418791,17 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainRenderer_OnMaterialMaskUpdate", _wrap_iTerrainRenderer_OnMaterialMaskUpdate},
 {"cspacec::iTerrainRenderer_OnAlphaMapUpdate", _wrap_iTerrainRenderer_OnAlphaMapUpdate},
 {"cspacec::iTerrainRenderer_scfGetVersion", _wrap_iTerrainRenderer_scfGetVersion},
+{"cspacec::iTerrainRenderer_scfGetName", _wrap_iTerrainRenderer_scfGetName},
 {"cspacec::delete_iTerrainRenderer", _wrap_delete_iTerrainRenderer},
 {"cspacec::iTerrainCellHeightDataCallback_OnHeightUpdate", _wrap_iTerrainCellHeightDataCallback_OnHeightUpdate},
 {"cspacec::iTerrainCellHeightDataCallback_scfGetVersion", _wrap_iTerrainCellHeightDataCallback_scfGetVersion},
+{"cspacec::iTerrainCellHeightDataCallback_scfGetName", _wrap_iTerrainCellHeightDataCallback_scfGetName},
 {"cspacec::delete_iTerrainCellHeightDataCallback", _wrap_delete_iTerrainCellHeightDataCallback},
 {"cspacec::iTerrainCellLoadCallback_OnCellLoad", _wrap_iTerrainCellLoadCallback_OnCellLoad},
 {"cspacec::iTerrainCellLoadCallback_OnCellPreLoad", _wrap_iTerrainCellLoadCallback_OnCellPreLoad},
 {"cspacec::iTerrainCellLoadCallback_OnCellUnload", _wrap_iTerrainCellLoadCallback_OnCellUnload},
 {"cspacec::iTerrainCellLoadCallback_scfGetVersion", _wrap_iTerrainCellLoadCallback_scfGetVersion},
+{"cspacec::iTerrainCellLoadCallback_scfGetName", _wrap_iTerrainCellLoadCallback_scfGetName},
 {"cspacec::delete_iTerrainCellLoadCallback", _wrap_delete_iTerrainCellLoadCallback},
 {"cspacec::iTerrainSystem_GetCell", _wrap_iTerrainSystem_GetCell},
 {"cspacec::iTerrainSystem_GetCellCount", _wrap_iTerrainSystem_GetCellCount},
@@ -414934,6 +418829,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainSystem_AddCell", _wrap_iTerrainSystem_AddCell},
 {"cspacec::iTerrainSystem_RemoveCell", _wrap_iTerrainSystem_RemoveCell},
 {"cspacec::iTerrainSystem_scfGetVersion", _wrap_iTerrainSystem_scfGetVersion},
+{"cspacec::iTerrainSystem_scfGetName", _wrap_iTerrainSystem_scfGetName},
 {"cspacec::delete_iTerrainSystem", _wrap_delete_iTerrainSystem},
 {"cspacec::iTerrainCell_GetLoadState", _wrap_iTerrainCell_GetLoadState},
 {"cspacec::iTerrainCell_SetLoadState", _wrap_iTerrainCell_SetLoadState},
@@ -414983,6 +418879,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainCell_GetTangentData", _wrap_iTerrainCell_GetTangentData},
 {"cspacec::iTerrainCell_GetBitangentData", _wrap_iTerrainCell_GetBitangentData},
 {"cspacec::iTerrainCell_scfGetVersion", _wrap_iTerrainCell_scfGetVersion},
+{"cspacec::iTerrainCell_scfGetName", _wrap_iTerrainCell_scfGetName},
 {"cspacec::delete_iTerrainCell", _wrap_delete_iTerrainCell},
 {"cspacec::iTerrainFactoryCell_GetRenderProperties", _wrap_iTerrainFactoryCell_GetRenderProperties},
 {"cspacec::iTerrainFactoryCell_GetCollisionProperties", _wrap_iTerrainFactoryCell_GetCollisionProperties},
@@ -415010,6 +418907,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainFactoryCell_SetSplatBaseMaterial", _wrap_iTerrainFactoryCell_SetSplatBaseMaterial},
 {"cspacec::iTerrainFactoryCell_GetSplatBaseMaterial", _wrap_iTerrainFactoryCell_GetSplatBaseMaterial},
 {"cspacec::iTerrainFactoryCell_scfGetVersion", _wrap_iTerrainFactoryCell_scfGetVersion},
+{"cspacec::iTerrainFactoryCell_scfGetName", _wrap_iTerrainFactoryCell_scfGetName},
 {"cspacec::delete_iTerrainFactoryCell", _wrap_delete_iTerrainFactoryCell},
 {"cspacec::iTerrainFactory_SetRenderer", _wrap_iTerrainFactory_SetRenderer},
 {"cspacec::iTerrainFactory_SetCollider", _wrap_iTerrainFactory_SetCollider},
@@ -415027,6 +418925,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTerrainFactory_GetCell", _wrap_iTerrainFactory_GetCell},
 {"cspacec::iTerrainFactory_RemoveCell", _wrap_iTerrainFactory_RemoveCell},
 {"cspacec::iTerrainFactory_scfGetVersion", _wrap_iTerrainFactory_scfGetVersion},
+{"cspacec::iTerrainFactory_scfGetName", _wrap_iTerrainFactory_scfGetName},
 {"cspacec::delete_iTerrainFactory", _wrap_delete_iTerrainFactory},
 {"cspacec::csParticle_position_set", _wrap_csParticle_position_set},
 {"cspacec::csParticle_position_get", _wrap_csParticle_position_get},
@@ -415076,10 +418975,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleEmitter_ParticlesToEmit", _wrap_iParticleEmitter_ParticlesToEmit},
 {"cspacec::iParticleEmitter_EmitParticles", _wrap_iParticleEmitter_EmitParticles},
 {"cspacec::iParticleEmitter_scfGetVersion", _wrap_iParticleEmitter_scfGetVersion},
+{"cspacec::iParticleEmitter_scfGetName", _wrap_iParticleEmitter_scfGetName},
 {"cspacec::delete_iParticleEmitter", _wrap_delete_iParticleEmitter},
 {"cspacec::iParticleEffector_Clone", _wrap_iParticleEffector_Clone},
 {"cspacec::iParticleEffector_EffectParticles", _wrap_iParticleEffector_EffectParticles},
 {"cspacec::iParticleEffector_scfGetVersion", _wrap_iParticleEffector_scfGetVersion},
+{"cspacec::iParticleEffector_scfGetName", _wrap_iParticleEffector_scfGetName},
 {"cspacec::delete_iParticleEffector", _wrap_delete_iParticleEffector},
 {"cspacec::iParticleSystemBase_SetParticleRenderOrientation", _wrap_iParticleSystemBase_SetParticleRenderOrientation},
 {"cspacec::iParticleSystemBase_GetParticleRenderOrientation", _wrap_iParticleSystemBase_GetParticleRenderOrientation},
@@ -415108,10 +419009,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleSystemBase_RemoveEffector", _wrap_iParticleSystemBase_RemoveEffector},
 {"cspacec::iParticleSystemBase_GetEffectorCount", _wrap_iParticleSystemBase_GetEffectorCount},
 {"cspacec::iParticleSystemBase_scfGetVersion", _wrap_iParticleSystemBase_scfGetVersion},
+{"cspacec::iParticleSystemBase_scfGetName", _wrap_iParticleSystemBase_scfGetName},
 {"cspacec::delete_iParticleSystemBase", _wrap_delete_iParticleSystemBase},
 {"cspacec::iParticleSystemFactory_SetDeepCreation", _wrap_iParticleSystemFactory_SetDeepCreation},
 {"cspacec::iParticleSystemFactory_GetDeepCreation", _wrap_iParticleSystemFactory_GetDeepCreation},
 {"cspacec::iParticleSystemFactory_scfGetVersion", _wrap_iParticleSystemFactory_scfGetVersion},
+{"cspacec::iParticleSystemFactory_scfGetName", _wrap_iParticleSystemFactory_scfGetName},
 {"cspacec::delete_iParticleSystemFactory", _wrap_delete_iParticleSystemFactory},
 {"cspacec::iParticleSystem_GetParticleCount", _wrap_iParticleSystem_GetParticleCount},
 {"cspacec::iParticleSystem_GetParticle", _wrap_iParticleSystem_GetParticle},
@@ -415119,6 +419022,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleSystem_LockForExternalControl", _wrap_iParticleSystem_LockForExternalControl},
 {"cspacec::iParticleSystem_Advance", _wrap_iParticleSystem_Advance},
 {"cspacec::iParticleSystem_scfGetVersion", _wrap_iParticleSystem_scfGetVersion},
+{"cspacec::iParticleSystem_scfGetName", _wrap_iParticleSystem_scfGetName},
 {"cspacec::delete_iParticleSystem", _wrap_delete_iParticleSystem},
 {"cspacec::iParticleBuiltinEmitterBase_SetPosition", _wrap_iParticleBuiltinEmitterBase_SetPosition},
 {"cspacec::iParticleBuiltinEmitterBase_GetPosition", _wrap_iParticleBuiltinEmitterBase_GetPosition},
@@ -415129,32 +419033,38 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleBuiltinEmitterBase_SetInitialVelocity", _wrap_iParticleBuiltinEmitterBase_SetInitialVelocity},
 {"cspacec::iParticleBuiltinEmitterBase_GetInitialVelocity", _wrap_iParticleBuiltinEmitterBase_GetInitialVelocity},
 {"cspacec::iParticleBuiltinEmitterBase_scfGetVersion", _wrap_iParticleBuiltinEmitterBase_scfGetVersion},
+{"cspacec::iParticleBuiltinEmitterBase_scfGetName", _wrap_iParticleBuiltinEmitterBase_scfGetName},
 {"cspacec::delete_iParticleBuiltinEmitterBase", _wrap_delete_iParticleBuiltinEmitterBase},
 {"cspacec::iParticleBuiltinEmitterSphere_SetRadius", _wrap_iParticleBuiltinEmitterSphere_SetRadius},
 {"cspacec::iParticleBuiltinEmitterSphere_GetRadius", _wrap_iParticleBuiltinEmitterSphere_GetRadius},
 {"cspacec::iParticleBuiltinEmitterSphere_scfGetVersion", _wrap_iParticleBuiltinEmitterSphere_scfGetVersion},
+{"cspacec::iParticleBuiltinEmitterSphere_scfGetName", _wrap_iParticleBuiltinEmitterSphere_scfGetName},
 {"cspacec::delete_iParticleBuiltinEmitterSphere", _wrap_delete_iParticleBuiltinEmitterSphere},
 {"cspacec::iParticleBuiltinEmitterCone_SetExtent", _wrap_iParticleBuiltinEmitterCone_SetExtent},
 {"cspacec::iParticleBuiltinEmitterCone_GetExtent", _wrap_iParticleBuiltinEmitterCone_GetExtent},
 {"cspacec::iParticleBuiltinEmitterCone_SetConeAngle", _wrap_iParticleBuiltinEmitterCone_SetConeAngle},
 {"cspacec::iParticleBuiltinEmitterCone_GetConeAngle", _wrap_iParticleBuiltinEmitterCone_GetConeAngle},
 {"cspacec::iParticleBuiltinEmitterCone_scfGetVersion", _wrap_iParticleBuiltinEmitterCone_scfGetVersion},
+{"cspacec::iParticleBuiltinEmitterCone_scfGetName", _wrap_iParticleBuiltinEmitterCone_scfGetName},
 {"cspacec::delete_iParticleBuiltinEmitterCone", _wrap_delete_iParticleBuiltinEmitterCone},
 {"cspacec::iParticleBuiltinEmitterBox_SetBox", _wrap_iParticleBuiltinEmitterBox_SetBox},
 {"cspacec::iParticleBuiltinEmitterBox_GetBox", _wrap_iParticleBuiltinEmitterBox_GetBox},
 {"cspacec::iParticleBuiltinEmitterBox_scfGetVersion", _wrap_iParticleBuiltinEmitterBox_scfGetVersion},
+{"cspacec::iParticleBuiltinEmitterBox_scfGetName", _wrap_iParticleBuiltinEmitterBox_scfGetName},
 {"cspacec::delete_iParticleBuiltinEmitterBox", _wrap_delete_iParticleBuiltinEmitterBox},
 {"cspacec::iParticleBuiltinEmitterCylinder_SetRadius", _wrap_iParticleBuiltinEmitterCylinder_SetRadius},
 {"cspacec::iParticleBuiltinEmitterCylinder_GetRadius", _wrap_iParticleBuiltinEmitterCylinder_GetRadius},
 {"cspacec::iParticleBuiltinEmitterCylinder_SetExtent", _wrap_iParticleBuiltinEmitterCylinder_SetExtent},
 {"cspacec::iParticleBuiltinEmitterCylinder_GetExtent", _wrap_iParticleBuiltinEmitterCylinder_GetExtent},
 {"cspacec::iParticleBuiltinEmitterCylinder_scfGetVersion", _wrap_iParticleBuiltinEmitterCylinder_scfGetVersion},
+{"cspacec::iParticleBuiltinEmitterCylinder_scfGetName", _wrap_iParticleBuiltinEmitterCylinder_scfGetName},
 {"cspacec::delete_iParticleBuiltinEmitterCylinder", _wrap_delete_iParticleBuiltinEmitterCylinder},
 {"cspacec::iParticleBuiltinEmitterFactory_CreateSphere", _wrap_iParticleBuiltinEmitterFactory_CreateSphere},
 {"cspacec::iParticleBuiltinEmitterFactory_CreateCone", _wrap_iParticleBuiltinEmitterFactory_CreateCone},
 {"cspacec::iParticleBuiltinEmitterFactory_CreateBox", _wrap_iParticleBuiltinEmitterFactory_CreateBox},
 {"cspacec::iParticleBuiltinEmitterFactory_CreateCylinder", _wrap_iParticleBuiltinEmitterFactory_CreateCylinder},
 {"cspacec::iParticleBuiltinEmitterFactory_scfGetVersion", _wrap_iParticleBuiltinEmitterFactory_scfGetVersion},
+{"cspacec::iParticleBuiltinEmitterFactory_scfGetName", _wrap_iParticleBuiltinEmitterFactory_scfGetName},
 {"cspacec::delete_iParticleBuiltinEmitterFactory", _wrap_delete_iParticleBuiltinEmitterFactory},
 {"cspacec::iParticleBuiltinEffectorForce_SetAcceleration", _wrap_iParticleBuiltinEffectorForce_SetAcceleration},
 {"cspacec::iParticleBuiltinEffectorForce_GetAcceleration", _wrap_iParticleBuiltinEffectorForce_GetAcceleration},
@@ -415163,6 +419073,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleBuiltinEffectorForce_SetRandomAcceleration", _wrap_iParticleBuiltinEffectorForce_SetRandomAcceleration},
 {"cspacec::iParticleBuiltinEffectorForce_GetRandomAcceleration", _wrap_iParticleBuiltinEffectorForce_GetRandomAcceleration},
 {"cspacec::iParticleBuiltinEffectorForce_scfGetVersion", _wrap_iParticleBuiltinEffectorForce_scfGetVersion},
+{"cspacec::iParticleBuiltinEffectorForce_scfGetName", _wrap_iParticleBuiltinEffectorForce_scfGetName},
 {"cspacec::delete_iParticleBuiltinEffectorForce", _wrap_delete_iParticleBuiltinEffectorForce},
 {"cspacec::iParticleBuiltinEffectorLinColor_AddColor", _wrap_iParticleBuiltinEffectorLinColor_AddColor},
 {"cspacec::iParticleBuiltinEffectorLinColor_RemoveColor", _wrap_iParticleBuiltinEffectorLinColor_RemoveColor},
@@ -415173,6 +419084,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleBuiltinEffectorLinColor_GetEndTTL", _wrap_iParticleBuiltinEffectorLinColor_GetEndTTL},
 {"cspacec::iParticleBuiltinEffectorLinColor_GetColorCount", _wrap_iParticleBuiltinEffectorLinColor_GetColorCount},
 {"cspacec::iParticleBuiltinEffectorLinColor_scfGetVersion", _wrap_iParticleBuiltinEffectorLinColor_scfGetVersion},
+{"cspacec::iParticleBuiltinEffectorLinColor_scfGetName", _wrap_iParticleBuiltinEffectorLinColor_scfGetName},
 {"cspacec::delete_iParticleBuiltinEffectorLinColor", _wrap_delete_iParticleBuiltinEffectorLinColor},
 {"cspacec::iParticleBuiltinEffectorVelocityField_SetType", _wrap_iParticleBuiltinEffectorVelocityField_SetType},
 {"cspacec::iParticleBuiltinEffectorVelocityField_GetType", _wrap_iParticleBuiltinEffectorVelocityField_GetType},
@@ -415211,6 +419123,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleBuiltinEffectorLinear_GetEndTTL", _wrap_iParticleBuiltinEffectorLinear_GetEndTTL},
 {"cspacec::iParticleBuiltinEffectorLinear_GetParameterSetCount", _wrap_iParticleBuiltinEffectorLinear_GetParameterSetCount},
 {"cspacec::iParticleBuiltinEffectorLinear_scfGetVersion", _wrap_iParticleBuiltinEffectorLinear_scfGetVersion},
+{"cspacec::iParticleBuiltinEffectorLinear_scfGetName", _wrap_iParticleBuiltinEffectorLinear_scfGetName},
 {"cspacec::delete_iParticleBuiltinEffectorLinear", _wrap_delete_iParticleBuiltinEffectorLinear},
 {"cspacec::iParticleBuiltinEffectorLight_SetInitialCutoffDistance", _wrap_iParticleBuiltinEffectorLight_SetInitialCutoffDistance},
 {"cspacec::iParticleBuiltinEffectorLight_GetInitialCutoffDistance", _wrap_iParticleBuiltinEffectorLight_GetInitialCutoffDistance},
@@ -415221,6 +419134,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iParticleBuiltinEffectorFactory_CreateLinear", _wrap_iParticleBuiltinEffectorFactory_CreateLinear},
 {"cspacec::iParticleBuiltinEffectorFactory_CreateLight", _wrap_iParticleBuiltinEffectorFactory_CreateLight},
 {"cspacec::iParticleBuiltinEffectorFactory_scfGetVersion", _wrap_iParticleBuiltinEffectorFactory_scfGetVersion},
+{"cspacec::iParticleBuiltinEffectorFactory_scfGetName", _wrap_iParticleBuiltinEffectorFactory_scfGetName},
 {"cspacec::delete_iParticleBuiltinEffectorFactory", _wrap_delete_iParticleBuiltinEffectorFactory},
 {"cspacec::iLightCallback_OnColorChange", _wrap_iLightCallback_OnColorChange},
 {"cspacec::iLightCallback_OnPositionChange", _wrap_iLightCallback_OnPositionChange},
@@ -415269,6 +419183,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iLight_GetLocalBBox", _wrap_iLight_GetLocalBBox},
 {"cspacec::iLight_GetWorldBBox", _wrap_iLight_GetWorldBBox},
 {"cspacec::iLight_scfGetVersion", _wrap_iLight_scfGetVersion},
+{"cspacec::iLight_scfGetName", _wrap_iLight_scfGetName},
 {"cspacec::delete_iLight", _wrap_delete_iLight},
 {"cspacec::iLightList_GetCount", _wrap_iLightList_GetCount},
 {"cspacec::iLightList_Get", _wrap_iLightList_Get},
@@ -415279,12 +419194,14 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iLightList_FindByName", _wrap_iLightList_FindByName},
 {"cspacec::iLightList_FindByID", _wrap_iLightList_FindByID},
 {"cspacec::iLightList_scfGetVersion", _wrap_iLightList_scfGetVersion},
+{"cspacec::iLightList_scfGetName", _wrap_iLightList_scfGetName},
 {"cspacec::delete_iLightList", _wrap_delete_iLightList},
 {"cspacec::iLightIterator_HasNext", _wrap_iLightIterator_HasNext},
 {"cspacec::iLightIterator_Next", _wrap_iLightIterator_Next},
 {"cspacec::iLightIterator_GetLastSector", _wrap_iLightIterator_GetLastSector},
 {"cspacec::iLightIterator_Reset", _wrap_iLightIterator_Reset},
 {"cspacec::iLightIterator_scfGetVersion", _wrap_iLightIterator_scfGetVersion},
+{"cspacec::iLightIterator_scfGetName", _wrap_iLightIterator_scfGetName},
 {"cspacec::delete_iLightIterator", _wrap_delete_iLightIterator},
 {"cspacec::csFog_density_set", _wrap_csFog_density_set},
 {"cspacec::csFog_density_get", _wrap_csFog_density_get},
@@ -415377,6 +419294,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSector_CallSectorCallbacks", _wrap_iSector_CallSectorCallbacks},
 {"cspacec::iSector_GetVisibleRenderMeshes", _wrap_iSector_GetVisibleRenderMeshes},
 {"cspacec::iSector_scfGetVersion", _wrap_iSector_scfGetVersion},
+{"cspacec::iSector_scfGetName", _wrap_iSector_scfGetName},
 {"cspacec::delete_iSector", _wrap_delete_iSector},
 {"cspacec::iSectorList_GetCount", _wrap_iSectorList_GetCount},
 {"cspacec::iSectorList_Get", _wrap_iSectorList_Get},
@@ -415386,12 +419304,14 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSectorList_Find", _wrap_iSectorList_Find},
 {"cspacec::iSectorList_FindByName", _wrap_iSectorList_FindByName},
 {"cspacec::iSectorList_scfGetVersion", _wrap_iSectorList_scfGetVersion},
+{"cspacec::iSectorList_scfGetName", _wrap_iSectorList_scfGetName},
 {"cspacec::delete_iSectorList", _wrap_delete_iSectorList},
 {"cspacec::iSectorIterator_HasNext", _wrap_iSectorIterator_HasNext},
 {"cspacec::iSectorIterator_Next", _wrap_iSectorIterator_Next},
 {"cspacec::iSectorIterator_GetLastPosition", _wrap_iSectorIterator_GetLastPosition},
 {"cspacec::iSectorIterator_Reset", _wrap_iSectorIterator_Reset},
 {"cspacec::iSectorIterator_scfGetVersion", _wrap_iSectorIterator_scfGetVersion},
+{"cspacec::iSectorIterator_scfGetName", _wrap_iSectorIterator_scfGetName},
 {"cspacec::delete_iSectorIterator", _wrap_delete_iSectorIterator},
 {"cspacec::iEngineFrameCallback_StartFrame", _wrap_iEngineFrameCallback_StartFrame},
 {"cspacec::delete_iEngineFrameCallback", _wrap_delete_iEngineFrameCallback},
@@ -415515,6 +419435,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iEngine_GetDefaultNearClipDistance", _wrap_iEngine_GetDefaultNearClipDistance},
 {"cspacec::iEngine_SetDefaultNearClipDistance", _wrap_iEngine_SetDefaultNearClipDistance},
 {"cspacec::iEngine_scfGetVersion", _wrap_iEngine_scfGetVersion},
+{"cspacec::iEngine_scfGetName", _wrap_iEngine_scfGetName},
 {"cspacec::delete_iEngine", _wrap_delete_iEngine},
 {"cspacec::iLODControl_SetLOD", _wrap_iLODControl_SetLOD},
 {"cspacec::iLODControl_GetLOD", _wrap_iLODControl_GetLOD},
@@ -415565,6 +419486,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iCamera_SetViewportSize", _wrap_iCamera_SetViewportSize},
 {"cspacec::iCamera_GetInvProjectionMatrix", _wrap_iCamera_GetInvProjectionMatrix},
 {"cspacec::iCamera_scfGetVersion", _wrap_iCamera_scfGetVersion},
+{"cspacec::iCamera_scfGetName", _wrap_iCamera_scfGetName},
 {"cspacec::delete_iCamera", _wrap_delete_iCamera},
 {"cspacec::iPerspectiveCamera_GetCamera", _wrap_iPerspectiveCamera_GetCamera},
 {"cspacec::iPerspectiveCamera_GetFOV", _wrap_iPerspectiveCamera_GetFOV},
@@ -415598,6 +419520,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iCameraPosition_GetFarPlane", _wrap_iCameraPosition_GetFarPlane},
 {"cspacec::iCameraPosition_Save", _wrap_iCameraPosition_Save},
 {"cspacec::iCameraPosition_scfGetVersion", _wrap_iCameraPosition_scfGetVersion},
+{"cspacec::iCameraPosition_scfGetName", _wrap_iCameraPosition_scfGetName},
 {"cspacec::delete_iCameraPosition", _wrap_delete_iCameraPosition},
 {"cspacec::iCameraPositionList_NewCameraPosition", _wrap_iCameraPositionList_NewCameraPosition},
 {"cspacec::iCameraPositionList_CreateCameraPosition", _wrap_iCameraPositionList_CreateCameraPosition},
@@ -415631,6 +419554,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTextureWrapper_SetTextureClass", _wrap_iTextureWrapper_SetTextureClass},
 {"cspacec::iTextureWrapper_GetTextureClass", _wrap_iTextureWrapper_GetTextureClass},
 {"cspacec::iTextureWrapper_scfGetVersion", _wrap_iTextureWrapper_scfGetVersion},
+{"cspacec::iTextureWrapper_scfGetName", _wrap_iTextureWrapper_scfGetName},
 {"cspacec::delete_iTextureWrapper", _wrap_delete_iTextureWrapper},
 {"cspacec::iTextureList_NewTexture", _wrap_iTextureList_NewTexture},
 {"cspacec::iTextureList_CreateTexture", _wrap_iTextureList_CreateTexture},
@@ -415642,6 +419566,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iTextureList_Find", _wrap_iTextureList_Find},
 {"cspacec::iTextureList_FindByName", _wrap_iTextureList_FindByName},
 {"cspacec::iTextureList_scfGetVersion", _wrap_iTextureList_scfGetVersion},
+{"cspacec::iTextureList_scfGetName", _wrap_iTextureList_scfGetName},
 {"cspacec::delete_iTextureList", _wrap_delete_iTextureList},
 {"cspacec::iMaterialWrapper_QueryObject", _wrap_iMaterialWrapper_QueryObject},
 {"cspacec::iMaterialWrapper_SetMaterial", _wrap_iMaterialWrapper_SetMaterial},
@@ -415649,11 +419574,13 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMaterialWrapper_Visit", _wrap_iMaterialWrapper_Visit},
 {"cspacec::iMaterialWrapper_IsVisitRequired", _wrap_iMaterialWrapper_IsVisitRequired},
 {"cspacec::iMaterialWrapper_scfGetVersion", _wrap_iMaterialWrapper_scfGetVersion},
+{"cspacec::iMaterialWrapper_scfGetName", _wrap_iMaterialWrapper_scfGetName},
 {"cspacec::delete_iMaterialWrapper", _wrap_delete_iMaterialWrapper},
 {"cspacec::iMaterialEngine_GetTextureWrapper", _wrap_iMaterialEngine_GetTextureWrapper},
 {"cspacec::iMaterialEngine_Visit", _wrap_iMaterialEngine_Visit},
 {"cspacec::iMaterialEngine_IsVisitRequired", _wrap_iMaterialEngine_IsVisitRequired},
 {"cspacec::iMaterialEngine_scfGetVersion", _wrap_iMaterialEngine_scfGetVersion},
+{"cspacec::iMaterialEngine_scfGetName", _wrap_iMaterialEngine_scfGetName},
 {"cspacec::delete_iMaterialEngine", _wrap_delete_iMaterialEngine},
 {"cspacec::iMaterialList_NewMaterial", _wrap_iMaterialList_NewMaterial},
 {"cspacec::iMaterialList_CreateMaterial", _wrap_iMaterialList_CreateMaterial},
@@ -415674,6 +419601,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSceneNodeArrayReadOnly_GetAll", _wrap_iSceneNodeArrayReadOnly_GetAll},
 {"cspacec::delete_iSceneNodeArrayReadOnly", _wrap_delete_iSceneNodeArrayReadOnly},
 {"cspacec::iSceneNodeArray_scfGetVersion", _wrap_iSceneNodeArray_scfGetVersion},
+{"cspacec::iSceneNodeArray_scfGetName", _wrap_iSceneNodeArray_scfGetName},
 {"cspacec::delete_iSceneNodeArray", _wrap_delete_iSceneNodeArray},
 {"cspacec::iSceneNode_GetMovable", _wrap_iSceneNode_GetMovable},
 {"cspacec::iSceneNode_QueryMesh", _wrap_iSceneNode_QueryMesh},
@@ -415684,6 +419612,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSceneNode_GetChildren", _wrap_iSceneNode_GetChildren},
 {"cspacec::iSceneNode_GetChildrenArray", _wrap_iSceneNode_GetChildrenArray},
 {"cspacec::iSceneNode_scfGetVersion", _wrap_iSceneNode_scfGetVersion},
+{"cspacec::iSceneNode_scfGetName", _wrap_iSceneNode_scfGetName},
 {"cspacec::delete_iSceneNode", _wrap_delete_iSceneNode},
 {"cspacec::iMeshDrawCallback_BeforeDrawing", _wrap_iMeshDrawCallback_BeforeDrawing},
 {"cspacec::delete_iMeshDrawCallback", _wrap_delete_iMeshDrawCallback},
@@ -415764,6 +419693,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshWrapper_AddInstance", _wrap_iMeshWrapper_AddInstance},
 {"cspacec::iMeshWrapper_RemoveInstance", _wrap_iMeshWrapper_RemoveInstance},
 {"cspacec::iMeshWrapper_scfGetVersion", _wrap_iMeshWrapper_scfGetVersion},
+{"cspacec::iMeshWrapper_scfGetName", _wrap_iMeshWrapper_scfGetName},
 {"cspacec::delete_iMeshWrapper", _wrap_delete_iMeshWrapper},
 {"cspacec::iMeshFactoryWrapper_QueryObject", _wrap_iMeshFactoryWrapper_QueryObject},
 {"cspacec::iMeshFactoryWrapper_GetMeshObjectFactory", _wrap_iMeshFactoryWrapper_GetMeshObjectFactory},
@@ -415798,6 +419728,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshFactoryWrapper_GetExtraRenderMeshCount", _wrap_iMeshFactoryWrapper_GetExtraRenderMeshCount},
 {"cspacec::iMeshFactoryWrapper_RemoveExtraRenderMesh", _wrap_iMeshFactoryWrapper_RemoveExtraRenderMesh},
 {"cspacec::iMeshFactoryWrapper_scfGetVersion", _wrap_iMeshFactoryWrapper_scfGetVersion},
+{"cspacec::iMeshFactoryWrapper_scfGetName", _wrap_iMeshFactoryWrapper_scfGetName},
 {"cspacec::delete_iMeshFactoryWrapper", _wrap_delete_iMeshFactoryWrapper},
 {"cspacec::iMeshList_GetCount", _wrap_iMeshList_GetCount},
 {"cspacec::iMeshList_Get", _wrap_iMeshList_Get},
@@ -415823,10 +419754,12 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshWrapperIterator_Reset", _wrap_iMeshWrapperIterator_Reset},
 {"cspacec::iMeshWrapperIterator_HasNext", _wrap_iMeshWrapperIterator_HasNext},
 {"cspacec::iMeshWrapperIterator_scfGetVersion", _wrap_iMeshWrapperIterator_scfGetVersion},
+{"cspacec::iMeshWrapperIterator_scfGetName", _wrap_iMeshWrapperIterator_scfGetName},
 {"cspacec::delete_iMeshWrapperIterator", _wrap_delete_iMeshWrapperIterator},
 {"cspacec::iMovableListener_MovableChanged", _wrap_iMovableListener_MovableChanged},
 {"cspacec::iMovableListener_MovableDestroyed", _wrap_iMovableListener_MovableDestroyed},
 {"cspacec::iMovableListener_scfGetVersion", _wrap_iMovableListener_scfGetVersion},
+{"cspacec::iMovableListener_scfGetName", _wrap_iMovableListener_scfGetName},
 {"cspacec::delete_iMovableListener", _wrap_delete_iMovableListener},
 {"cspacec::iMovable_GetSceneNode", _wrap_iMovable_GetSceneNode},
 {"cspacec::iMovable_SetSector", _wrap_iMovable_SetSector},
@@ -415851,6 +419784,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMovable_SetFullTransform", _wrap_iMovable_SetFullTransform},
 {"cspacec::iMovable_SetFullPosition", _wrap_iMovable_SetFullPosition},
 {"cspacec::iMovable_scfGetVersion", _wrap_iMovable_scfGetVersion},
+{"cspacec::iMovable_scfGetName", _wrap_iMovable_scfGetName},
 {"cspacec::delete_iMovable", _wrap_delete_iMovable},
 {"cspacec::iVisibilityObjectIterator_HasNext", _wrap_iVisibilityObjectIterator_HasNext},
 {"cspacec::iVisibilityObjectIterator_Next", _wrap_iVisibilityObjectIterator_Next},
@@ -415872,6 +419806,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iVisibilityCuller_BeginPrecacheCulling", _wrap_iVisibilityCuller_BeginPrecacheCulling},
 {"cspacec::iVisibilityCuller_EndPrecacheCulling", _wrap_iVisibilityCuller_EndPrecacheCulling},
 {"cspacec::iVisibilityCuller_scfGetVersion", _wrap_iVisibilityCuller_scfGetVersion},
+{"cspacec::iVisibilityCuller_scfGetName", _wrap_iVisibilityCuller_scfGetName},
 {"cspacec::delete_iVisibilityCuller", _wrap_delete_iVisibilityCuller},
 {"cspacec::iVisibilityObject_GetMovable", _wrap_iVisibilityObject_GetMovable},
 {"cspacec::iVisibilityObject_GetMeshWrapper", _wrap_iVisibilityObject_GetMeshWrapper},
@@ -415922,6 +419857,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iPortal_GetMaterial", _wrap_iPortal_GetMaterial},
 {"cspacec::iPortal_SetMaterial", _wrap_iPortal_SetMaterial},
 {"cspacec::iPortal_scfGetVersion", _wrap_iPortal_scfGetVersion},
+{"cspacec::iPortal_scfGetName", _wrap_iPortal_scfGetName},
 {"cspacec::delete_iPortal", _wrap_delete_iPortal},
 {"cspacec::iPortalContainer_GetPortalCount", _wrap_iPortalContainer_GetPortalCount},
 {"cspacec::iPortalContainer_GetPortal", _wrap_iPortalContainer_GetPortal},
@@ -415931,6 +419867,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iPortalContainer_ComputeScreenPolygons", _wrap_iPortalContainer_ComputeScreenPolygons},
 {"cspacec::iPortalContainer_GetTotalVertexCount", _wrap_iPortalContainer_GetTotalVertexCount},
 {"cspacec::iPortalContainer_scfGetVersion", _wrap_iPortalContainer_scfGetVersion},
+{"cspacec::iPortalContainer_scfGetName", _wrap_iPortalContainer_scfGetName},
 {"cspacec::delete_iPortalContainer", _wrap_delete_iPortalContainer},
 {"cspacec::iRenderStepContainer_AddStep", _wrap_iRenderStepContainer_AddStep},
 {"cspacec::iRenderStepContainer_DeleteStep", _wrap_iRenderStepContainer_DeleteStep},
@@ -415940,6 +419877,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::delete_iRenderStepContainer", _wrap_delete_iRenderStepContainer},
 {"cspacec::iRenderLoop_Draw", _wrap_iRenderLoop_Draw},
 {"cspacec::iRenderLoop_scfGetVersion", _wrap_iRenderLoop_scfGetVersion},
+{"cspacec::iRenderLoop_scfGetName", _wrap_iRenderLoop_scfGetName},
 {"cspacec::delete_iRenderLoop", _wrap_delete_iRenderLoop},
 {"cspacec::iRenderLoopManager_Create", _wrap_iRenderLoopManager_Create},
 {"cspacec::iRenderLoopManager_Register", _wrap_iRenderLoopManager_Register},
@@ -415949,20 +419887,24 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iRenderLoopManager_Load", _wrap_iRenderLoopManager_Load},
 {"cspacec::iRenderLoopManager_UnregisterAll", _wrap_iRenderLoopManager_UnregisterAll},
 {"cspacec::iRenderLoopManager_scfGetVersion", _wrap_iRenderLoopManager_scfGetVersion},
+{"cspacec::iRenderLoopManager_scfGetName", _wrap_iRenderLoopManager_scfGetName},
 {"cspacec::delete_iRenderLoopManager", _wrap_delete_iRenderLoopManager},
 {"cspacec::iRenderManager_RenderView", _wrap_iRenderManager_RenderView},
 {"cspacec::iRenderManager_PrecacheView", _wrap_iRenderManager_PrecacheView},
 {"cspacec::iRenderManager_scfGetVersion", _wrap_iRenderManager_scfGetVersion},
+{"cspacec::iRenderManager_scfGetName", _wrap_iRenderManager_scfGetName},
 {"cspacec::delete_iRenderManager", _wrap_delete_iRenderManager},
 {"cspacec::iRenderManagerTargets_RegisterRenderTarget", _wrap_iRenderManagerTargets_RegisterRenderTarget},
 {"cspacec::iRenderManagerTargets_UnregisterRenderTarget", _wrap_iRenderManagerTargets_UnregisterRenderTarget},
 {"cspacec::iRenderManagerTargets_MarkAsUsed", _wrap_iRenderManagerTargets_MarkAsUsed},
 {"cspacec::iRenderManagerTargets_scfGetVersion", _wrap_iRenderManagerTargets_scfGetVersion},
+{"cspacec::iRenderManagerTargets_scfGetName", _wrap_iRenderManagerTargets_scfGetName},
 {"cspacec::delete_iRenderManagerTargets", _wrap_delete_iRenderManagerTargets},
 {"cspacec::iRenderManagerPostEffects_ClearLayers", _wrap_iRenderManagerPostEffects_ClearLayers},
 {"cspacec::iRenderManagerPostEffects_AddLayersFromDocument", _wrap_iRenderManagerPostEffects_AddLayersFromDocument},
 {"cspacec::iRenderManagerPostEffects_AddLayersFromFile", _wrap_iRenderManagerPostEffects_AddLayersFromFile},
 {"cspacec::iRenderManagerPostEffects_scfGetVersion", _wrap_iRenderManagerPostEffects_scfGetVersion},
+{"cspacec::iRenderManagerPostEffects_scfGetName", _wrap_iRenderManagerPostEffects_scfGetName},
 {"cspacec::delete_iRenderManagerPostEffects", _wrap_delete_iRenderManagerPostEffects},
 {"cspacec::iRenderManagerVisCull_GetVisCuller", _wrap_iRenderManagerVisCull_GetVisCuller},
 {"cspacec::delete_iRenderManagerVisCull", _wrap_delete_iRenderManagerVisCull},
@@ -415987,8 +419929,10 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iCollection_FindShader", _wrap_iCollection_FindShader},
 {"cspacec::iCollection_FindCameraPosition", _wrap_iCollection_FindCameraPosition},
 {"cspacec::iCollection_scfGetVersion", _wrap_iCollection_scfGetVersion},
+{"cspacec::iCollection_scfGetName", _wrap_iCollection_scfGetName},
 {"cspacec::delete_iCollection", _wrap_delete_iCollection},
 {"cspacec::iCollectionArray_scfGetVersion", _wrap_iCollectionArray_scfGetVersion},
+{"cspacec::iCollectionArray_scfGetName", _wrap_iCollectionArray_scfGetName},
 {"cspacec::delete_iCollectionArray", _wrap_delete_iCollectionArray},
 {"cspacec::new_scfFakecsColliderWrapper", _wrap_new_scfFakecsColliderWrapper},
 {"cspacec::delete_scfFakecsColliderWrapper", _wrap_delete_scfFakecsColliderWrapper},
