@@ -201513,6 +201513,82 @@ XS(_wrap_iGraphics2D_DrawLineProjected) {
 }
 
 
+XS(_wrap_iGraphics2D_DrawBoxProjected) {
+  {
+    iGraphics2D *arg1 = (iGraphics2D *) 0 ;
+    csBox3 *arg2 = 0 ;
+    csTransform *arg3 = 0 ;
+    CS::Math::Matrix4 *arg4 = 0 ;
+    int arg5 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iGraphics2D_DrawBoxProjected(self,box,object2camera,projection,color);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_DrawBoxProjected" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics2D * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csBox3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics2D_DrawBoxProjected" "', argument " "2"" of type '" "csBox3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_DrawBoxProjected" "', argument " "2"" of type '" "csBox3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csBox3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csTransform,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics2D_DrawBoxProjected" "', argument " "3"" of type '" "csTransform const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_DrawBoxProjected" "', argument " "3"" of type '" "csTransform const &""'"); 
+    }
+    arg3 = reinterpret_cast< csTransform * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_CS__Math__Matrix4,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iGraphics2D_DrawBoxProjected" "', argument " "4"" of type '" "CS::Math::Matrix4 const &""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iGraphics2D_DrawBoxProjected" "', argument " "4"" of type '" "CS::Math::Matrix4 const &""'"); 
+    }
+    arg4 = reinterpret_cast< CS::Math::Matrix4 * >(argp4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iGraphics2D_DrawBoxProjected" "', argument " "5"" of type '" "int""'");
+    } 
+    arg5 = static_cast< int >(val5);
+    (arg1)->DrawBoxProjected((csBox3 const &)*arg2,(csTransform const &)*arg3,(CS::Math::Matrix4 const &)*arg4,arg5);
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iGraphics2D_scfGetVersion) {
   {
     int argvi = 0;
@@ -409378,14 +409454,14 @@ static void *_p_iTerrainCollisionPairArrayTo_p_iArrayReadOnlyT_csCollisionPair_t
 static void *_p_iTerrainCollisionPairArrayTo_p_iArrayChangeAllT_csCollisionPair_t(void *x, int *SWIGUNUSEDPARM(newmemory)) {
     return (void *)((iArrayChangeAll< csCollisionPair > *)  ((iTerrainCollisionPairArray *) x));
 }
-static void *_p_csOrthoTransformTo_p_csReversibleTransform(void *x, int *SWIGUNUSEDPARM(newmemory)) {
-    return (void *)((csReversibleTransform *)  ((csOrthoTransform *) x));
-}
 static void *_p_csReversibleTransformTo_p_csTransform(void *x, int *SWIGUNUSEDPARM(newmemory)) {
     return (void *)((csTransform *)  ((csReversibleTransform *) x));
 }
 static void *_p_csOrthoTransformTo_p_csTransform(void *x, int *SWIGUNUSEDPARM(newmemory)) {
     return (void *)((csTransform *) (csReversibleTransform *) ((csOrthoTransform *) x));
+}
+static void *_p_csOrthoTransformTo_p_csReversibleTransform(void *x, int *SWIGUNUSEDPARM(newmemory)) {
+    return (void *)((csReversibleTransform *)  ((csOrthoTransform *) x));
 }
 static void *_p_p_csOrthoTransformTo_p_p_csReversibleTransform(void *x, int *SWIGUNUSEDPARM(newmemory)) {
     return (void *)((csReversibleTransform **)  ((csOrthoTransform **) x));
@@ -416577,6 +416653,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics2D_GetHWGLVersion", _wrap_iGraphics2D_GetHWGLVersion},
 {"cspacec::iGraphics2D_GetHWVendor", _wrap_iGraphics2D_GetHWVendor},
 {"cspacec::iGraphics2D_DrawLineProjected", _wrap_iGraphics2D_DrawLineProjected},
+{"cspacec::iGraphics2D_DrawBoxProjected", _wrap_iGraphics2D_DrawBoxProjected},
 {"cspacec::iGraphics2D_scfGetVersion", _wrap_iGraphics2D_scfGetVersion},
 {"cspacec::iGraphics2D_scfGetName", _wrap_iGraphics2D_scfGetName},
 {"cspacec::delete_iGraphics2D", _wrap_delete_iGraphics2D},
