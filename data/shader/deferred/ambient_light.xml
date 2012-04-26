@@ -19,27 +19,33 @@
   Software Foundation, Inc., 675 Mass Ave, Cambridge, MA 02139, USA.
 -->
 <shader compiler="shaderweaver" name="deferred_ambient_light">
-  <alias name="use_buffer" file="/shader-snippets/deferred/output_depth.xml" />
-  <alias name="ambient_modulate" file="/shader-snippets/deferred/ambient-one.xml" />
-  <alias name="lighting" file="/shader-snippets/lighting/lighting-none.xml" />
+  <alias name="use_buffer" file="/shader-snippets/deferred/use_gbuffer.xml" />
 
   <technique priority="300">
     <pass>
+      <!-- Makes sure no blending occures. -->
+      <mixmode>
+        <blendop src="one" dst="zero" />
+        <alphatest>disable</alphatest>
+      </mixmode>
+
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glsl" />
 
-      <mixmode><add /></mixmode>
-
-      <snippet id="shared" file="/shader-snippets/lighting/lighting_default_deferred-shared.xml" />
+      <snippet id="shared" file="/shader-snippets/deferred/ambient.xml" />
     </pass>
   </technique>
 
   <technique priority="200">
     <pass>
+      <!-- Makes sure no blending occures. -->
+      <mixmode>
+        <blendop src="one" dst="zero" />
+        <alphatest>disable</alphatest>
+      </mixmode>
+
       <combiner plugin="crystalspace.graphics3d.shader.combiner.glcg" />
 
-      <mixmode><add /></mixmode>
-
-      <snippet id="shared" file="/shader-snippets/lighting/lighting_default_deferred-shared.xml" />
+      <snippet id="shared" file="/shader-snippets/deferred/ambient.xml" />
     </pass>
   </technique>
 </shader>
