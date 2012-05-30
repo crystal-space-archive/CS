@@ -121894,6 +121894,54 @@ XS(_wrap_iSaver_SaveCameraPosition) {
 }
 
 
+XS(_wrap_iSaver_SaveLightFactories) {
+  {
+    iSaver *arg1 = (iSaver *) 0 ;
+    iCollection *arg2 = (iCollection *) 0 ;
+    iDocumentNode *arg3 = (iDocumentNode *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 3) || (items > 3)) {
+      SWIG_croak("Usage: iSaver_SaveLightFactories(self,collection,parent);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSaver, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSaver_SaveLightFactories" "', argument " "1"" of type '" "iSaver *""'"); 
+    }
+    arg1 = reinterpret_cast< iSaver * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iCollection, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSaver_SaveLightFactories" "', argument " "2"" of type '" "iCollection *""'"); 
+    }
+    arg2 = reinterpret_cast< iCollection * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_iDocumentNode, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iSaver_SaveLightFactories" "', argument " "3"" of type '" "iDocumentNode *""'"); 
+    }
+    arg3 = reinterpret_cast< iDocumentNode * >(argp3);
+    result = (bool)(arg1)->SaveLightFactories(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSaver) {
   {
     iSaver *arg1 = (iSaver *) 0 ;
@@ -417921,6 +417969,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSaver_SaveCollection", _wrap_iSaver_SaveCollection},
 {"cspacec::iSaver_SavePortal", _wrap_iSaver_SavePortal},
 {"cspacec::iSaver_SaveCameraPosition", _wrap_iSaver_SaveCameraPosition},
+{"cspacec::iSaver_SaveLightFactories", _wrap_iSaver_SaveLightFactories},
 {"cspacec::delete_iSaver", _wrap_delete_iSaver},
 {"cspacec::iSndSysData_GetFormat", _wrap_iSndSysData_GetFormat},
 {"cspacec::iSndSysData_GetFrameCount", _wrap_iSndSysData_GetFrameCount},
