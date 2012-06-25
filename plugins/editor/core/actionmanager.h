@@ -1,5 +1,6 @@
 /*
     Copyright (C) 2007 by Seth Yastrov
+    Copyright (C) 2011 by Jelle Hellemans
 
     This library is free software; you can redistribute it and/or
     modify it under the terms of the GNU Library General Public
@@ -19,14 +20,15 @@
 #ifndef __ACTIONMANAGER_H__
 #define __ACTIONMANAGER_H__
 
-#include "ieditor/actionmanager.h"
-
-#include <csutil/refarr.h>
+#include "csutil/refarr.h"
+#include "ieditor/action.h"
 
 struct iObjectRegistry;
 
-namespace CS {
-namespace EditorApp {
+using namespace CS::EditorApp;
+
+CS_PLUGIN_NAMESPACE_BEGIN (CSEditor)
+{
 
 class ActionManager : public scfImplementation1<ActionManager, iActionManager>
 {
@@ -55,7 +57,7 @@ private:
 
 };
 
-} // namespace EditorApp
-} // namespace CS
+}
+CS_PLUGIN_NAMESPACE_END (CSEditor)
 
 #endif
