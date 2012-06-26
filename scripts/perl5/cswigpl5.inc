@@ -13570,6 +13570,57 @@ XS(_wrap_iSCF_GetPluginMetadata) {
 }
 
 
+XS(_wrap_iSCF_GetPluginMetadataNode) {
+  {
+    iSCF *arg1 = (iSCF *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    SwigValueWrapper< csRef< iDocumentNode > > result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSCF_GetPluginMetadataNode(self,iClassID);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSCF, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSCF_GetPluginMetadataNode" "', argument " "1"" of type '" "iSCF *""'"); 
+    }
+    arg1 = reinterpret_cast< iSCF * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSCF_GetPluginMetadataNode" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (arg1)->GetPluginMetadataNode((char const *)arg2);
+    {
+      csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iDocumentNode*) rf, SWIGTYPE_p_iDocumentNode, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSCF_UnloadUnusedModules) {
   {
     iSCF *arg1 = (iSCF *) 0 ;
@@ -416805,6 +416856,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSCF_GetClassDescription", _wrap_iSCF_GetClassDescription},
 {"cspacec::iSCF_GetClassDependencies", _wrap_iSCF_GetClassDependencies},
 {"cspacec::iSCF_GetPluginMetadata", _wrap_iSCF_GetPluginMetadata},
+{"cspacec::iSCF_GetPluginMetadataNode", _wrap_iSCF_GetPluginMetadataNode},
 {"cspacec::iSCF_UnloadUnusedModules", _wrap_iSCF_UnloadUnusedModules},
 {"cspacec::iSCF_RegisterClass", _wrap_iSCF_RegisterClass},
 {"cspacec::iSCF_RegisterFactoryFunc", _wrap_iSCF_RegisterFactoryFunc},
