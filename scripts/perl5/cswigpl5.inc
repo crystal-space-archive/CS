@@ -13570,6 +13570,57 @@ XS(_wrap_iSCF_GetPluginMetadata) {
 }
 
 
+XS(_wrap_iSCF_GetPluginMetadataNode) {
+  {
+    iSCF *arg1 = (iSCF *) 0 ;
+    char *arg2 = (char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    char *buf2 = 0 ;
+    int alloc2 = 0 ;
+    int argvi = 0;
+    SwigValueWrapper< csRef< iDocumentNode > > result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSCF_GetPluginMetadataNode(self,iClassID);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSCF, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSCF_GetPluginMetadataNode" "', argument " "1"" of type '" "iSCF *""'"); 
+    }
+    arg1 = reinterpret_cast< iSCF * >(argp1);
+    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSCF_GetPluginMetadataNode" "', argument " "2"" of type '" "char const *""'");
+    }
+    arg2 = reinterpret_cast< char * >(buf2);
+    result = (arg1)->GetPluginMetadataNode((char const *)arg2);
+    {
+      csRef<iDocumentNode> rf ((csRef<iDocumentNode>&)result); /* explicit cast */
+      ST(argvi) = sv_newmortal ();
+      if (rf.IsValid ())
+      {
+        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
+        // reference to the object and should therefore DecRef it when its finished
+        SWIG_MakePtr (ST(argvi), (iDocumentNode*) rf, SWIGTYPE_p_iDocumentNode, SWIG_SHADOW | SWIG_OWNER);
+        rf->IncRef ();
+      }
+      else SvSetSV (ST(argvi), & PL_sv_undef);
+      argvi++;
+    }
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    XSRETURN(argvi);
+  fail:
+    
+    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSCF_UnloadUnusedModules) {
   {
     iSCF *arg1 = (iSCF *) 0 ;
@@ -299568,6 +299619,44 @@ XS(_wrap_iAnimatedMeshSubMeshFactory_GetZBufMode) {
 }
 
 
+XS(_wrap_iAnimatedMeshSubMeshFactory_GetShaderVariableContext) {
+  {
+    CS::Mesh::iAnimatedMeshSubMeshFactory *arg1 = (CS::Mesh::iAnimatedMeshSubMeshFactory *) 0 ;
+    size_t arg2 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    size_t val2 ;
+    int ecode2 = 0 ;
+    int argvi = 0;
+    iShaderVariableContext *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iAnimatedMeshSubMeshFactory_GetShaderVariableContext(self,buffer);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_CS__Mesh__iAnimatedMeshSubMeshFactory, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iAnimatedMeshSubMeshFactory_GetShaderVariableContext" "', argument " "1"" of type '" "CS::Mesh::iAnimatedMeshSubMeshFactory const *""'"); 
+    }
+    arg1 = reinterpret_cast< CS::Mesh::iAnimatedMeshSubMeshFactory * >(argp1);
+    ecode2 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(1), &val2);
+    if (!SWIG_IsOK(ecode2)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode2), "in method '" "iAnimatedMeshSubMeshFactory_GetShaderVariableContext" "', argument " "2"" of type '" "size_t""'");
+    } 
+    arg2 = static_cast< size_t >(val2);
+    result = (iShaderVariableContext *)((CS::Mesh::iAnimatedMeshSubMeshFactory const *)arg1)->GetShaderVariableContext(arg2);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iShaderVariableContext, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iAnimatedMesh_SetSkeleton) {
   {
     CS::Mesh::iAnimatedMesh *arg1 = (CS::Mesh::iAnimatedMesh *) 0 ;
@@ -416767,6 +416856,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSCF_GetClassDescription", _wrap_iSCF_GetClassDescription},
 {"cspacec::iSCF_GetClassDependencies", _wrap_iSCF_GetClassDependencies},
 {"cspacec::iSCF_GetPluginMetadata", _wrap_iSCF_GetPluginMetadata},
+{"cspacec::iSCF_GetPluginMetadataNode", _wrap_iSCF_GetPluginMetadataNode},
 {"cspacec::iSCF_UnloadUnusedModules", _wrap_iSCF_UnloadUnusedModules},
 {"cspacec::iSCF_RegisterClass", _wrap_iSCF_RegisterClass},
 {"cspacec::iSCF_RegisterFactoryFunc", _wrap_iSCF_RegisterFactoryFunc},
@@ -421112,6 +421202,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iAnimatedMeshSubMeshFactory_GetRenderPriority", _wrap_iAnimatedMeshSubMeshFactory_GetRenderPriority},
 {"cspacec::iAnimatedMeshSubMeshFactory_SetZBufMode", _wrap_iAnimatedMeshSubMeshFactory_SetZBufMode},
 {"cspacec::iAnimatedMeshSubMeshFactory_GetZBufMode", _wrap_iAnimatedMeshSubMeshFactory_GetZBufMode},
+{"cspacec::iAnimatedMeshSubMeshFactory_GetShaderVariableContext", _wrap_iAnimatedMeshSubMeshFactory_GetShaderVariableContext},
 {"cspacec::iAnimatedMesh_SetSkeleton", _wrap_iAnimatedMesh_SetSkeleton},
 {"cspacec::iAnimatedMesh_GetSkeleton", _wrap_iAnimatedMesh_GetSkeleton},
 {"cspacec::iAnimatedMesh_GetSubMesh", _wrap_iAnimatedMesh_GetSubMesh},
