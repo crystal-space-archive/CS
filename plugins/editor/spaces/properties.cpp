@@ -1,5 +1,5 @@
 /*
-    Copyright (C) 2007 by Seth Yastrov
+    Copyright (C) 2011 by Jelle Hellemans
 
     This library is free software; you can redistribute it and/or
     modify it under the terms of the GNU Library General Public
@@ -25,17 +25,17 @@
 
 #include <wx/wx.h>
 
-CS_PLUGIN_NAMESPACE_BEGIN(CSEditor)
+CS_PLUGIN_NAMESPACE_BEGIN (CSEditor)
 {
 
-BEGIN_EVENT_TABLE(PropertiesSpace::Space, wxPanel)
-  EVT_SIZE(PropertiesSpace::Space::OnSize)
-END_EVENT_TABLE()
+BEGIN_EVENT_TABLE (PropertiesSpace::Space, wxPanel)
+  EVT_SIZE (PropertiesSpace::Space::OnSize)
+END_EVENT_TABLE ()
 
 SCF_IMPLEMENT_FACTORY (PropertiesSpace)
 
 PropertiesSpace::PropertiesSpace (iBase* parent)
- : scfImplementationType (this, parent), object_reg(0)
+ : scfImplementationType (this, parent), object_reg (0)
 {  
 }
 
@@ -44,15 +44,15 @@ bool PropertiesSpace::Initialize (iObjectRegistry* obj_reg, iEditor* editor, iSp
   object_reg = obj_reg;
   factory = fact;
 
-  window = new PropertiesSpace::Space (this, parent, -1, wxPoint(0,0), wxSize(-1,-1));
-  //window->SetBackgroundColour(*wxRED);
+  window = new PropertiesSpace::Space (this, parent, -1, wxPoint (0,0), wxSize (-1,-1));
+  //window->SetBackgroundColour (*wxRED);
   
   return true;
 }
 
-PropertiesSpace::~PropertiesSpace()
+PropertiesSpace::~PropertiesSpace ()
 {
-  window->Destroy();
+  window->Destroy ();
 }
 
 wxWindow* PropertiesSpace::GetwxWindow ()
@@ -66,11 +66,11 @@ void PropertiesSpace::Update ()
 
 void PropertiesSpace::OnSize (wxSizeEvent& event)
 {
-  //window->SetSize (event.GetSize());
-  window->Layout();
-  event.Skip();
+  window->SetSize (event.GetSize ());
+  window->Layout ();
+  event.Skip ();
 }
 
 }
-CS_PLUGIN_NAMESPACE_END(CSEditor)
+CS_PLUGIN_NAMESPACE_END (CSEditor)
 
