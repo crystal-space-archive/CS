@@ -180074,69 +180074,6 @@ XS(_wrap_iScript_Remove) {
 }
 
 
-XS(_wrap_iScript_NewObject) {
-  {
-    iScript *arg1 = (iScript *) 0 ;
-    char *arg2 = (char *) 0 ;
-    char *arg3 = (char *) 0 ;
-    void *arg4 = 0 ;
-    void *argp1 = 0 ;
-    int res1 = 0 ;
-    int res2 ;
-    char *buf2 = 0 ;
-    int alloc2 = 0 ;
-    int res3 ;
-    char *buf3 = 0 ;
-    int alloc3 = 0 ;
-    int argvi = 0;
-    SwigValueWrapper< csRef< iScriptObject > > result;
-    dXSARGS;
-    
-    if (items < 3) {
-      SWIG_croak("Usage: iScript_NewObject(self,type,ctorFormat,...);");
-    }
-    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iScript, 0 |  0 );
-    if (!SWIG_IsOK(res1)) {
-      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iScript_NewObject" "', argument " "1"" of type '" "iScript *""'"); 
-    }
-    arg1 = reinterpret_cast< iScript * >(argp1);
-    res2 = SWIG_AsCharPtrAndSize(ST(1), &buf2, NULL, &alloc2);
-    if (!SWIG_IsOK(res2)) {
-      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iScript_NewObject" "', argument " "2"" of type '" "char const *""'");
-    }
-    arg2 = reinterpret_cast< char * >(buf2);
-    res3 = SWIG_AsCharPtrAndSize(ST(2), &buf3, NULL, &alloc3);
-    if (!SWIG_IsOK(res3)) {
-      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iScript_NewObject" "', argument " "3"" of type '" "char const *""'");
-    }
-    arg3 = reinterpret_cast< char * >(buf3);
-    result = (arg1)->NewObject((char const *)arg2,(char const *)arg3,arg4);
-    {
-      csRef<iScriptObject> rf ((csRef<iScriptObject>&)result); /* explicit cast */
-      ST(argvi) = sv_newmortal ();
-      if (rf.IsValid ())
-      {
-        // SWIG_SHADOW | SWIG_OWNER tells Swig that it is taking ownership of a
-        // reference to the object and should therefore DecRef it when its finished
-        SWIG_MakePtr (ST(argvi), (iScriptObject*) rf, SWIGTYPE_p_iScriptObject, SWIG_SHADOW | SWIG_OWNER);
-        rf->IncRef ();
-      }
-      else SvSetSV (ST(argvi), & PL_sv_undef);
-      argvi++;
-    }
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-    XSRETURN(argvi);
-  fail:
-    
-    if (alloc2 == SWIG_NEWOBJ) delete[] buf2;
-    if (alloc3 == SWIG_NEWOBJ) delete[] buf3;
-    SWIG_croak_null();
-  }
-}
-
-
 XS(_wrap_iScript_Retrieve__SWIG_1) {
   {
     iScript *arg1 = (iScript *) 0 ;
@@ -419151,7 +419088,6 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iScript_New", _wrap_iScript_New},
 {"cspacec::iScript_Store", _wrap_iScript_Store},
 {"cspacec::iScript_Remove", _wrap_iScript_Remove},
-{"cspacec::iScript_NewObject", _wrap_iScript_NewObject},
 {"cspacec::iScript_Retrieve", _wrap_iScript_Retrieve},
 {"cspacec::iScript_GetTruth", _wrap_iScript_GetTruth},
 {"cspacec::iScript_scfGetVersion", _wrap_iScript_scfGetVersion},
