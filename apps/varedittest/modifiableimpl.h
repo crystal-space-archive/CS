@@ -1,6 +1,9 @@
 #ifndef MODIFIABLE_IMPL_H
 #define MODIFIABLE_IMPL_H
 
+/// Creates a variable-id pair (not used yet)
+#define MODIFIABLE(type, name) type name; csStringID id_##name
+
 // Stuff needed for the test iModifiable dude
 #include "iutil/modifiable.h"
 
@@ -18,28 +21,41 @@ public:
       type(type)
   { }
 
-  ~csBasicModifiableParameter() { }
+  ~csBasicModifiableParameter() 
+  {
+    delete constraint;
+    delete[] name;
+    delete[] description;
+  }
 
-  csStringID GetID() const {
+  csStringID GetID() const
+  {
     return id;
   }
 
-  const char* GetName() const {
+  const char* GetName() const
+  {
     return name;
   }
 
-  const char* GetDescription() const {
+  const char* GetDescription() const
+  {
     return description;
   }
 
-  csVariantType GetType() const {
+  csVariantType GetType() const 
+  {
     return type;
+  }
+
+  void SetConstraint(iModifiableConstraint* constraint)
+  {
+    this->constraint = constraint;
   }
 
   const iModifiableConstraint* GetConstraint() const 
   {
-    // Constraints not yet implemented
-    return 0;
+    return constraint;
   }
 
 private:
@@ -47,6 +63,7 @@ private:
   const char* description;
   csStringID id;
   csVariantType type;
+  iModifiableConstraint* constraint;
 };
 
 

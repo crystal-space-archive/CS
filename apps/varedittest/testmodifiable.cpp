@@ -109,6 +109,7 @@ bool csTestModifiable :: SetParameterValue(csStringID id, const csVariant& value
   eq->GetEventOutlet()->Broadcast(event->GetName());
 
   if(id == id_name) {
+    // should we implement constraints here?
     name = value.GetString();
     return true;
   } else if(id == id_job) {
