@@ -30,10 +30,12 @@
 /*.txt
 /*.zip
 /3ds2lev
+/Images
 /Jamconfig
 /Jamconfig.msvcgen
 /Jamfile
 /Makefile
+/Shaders
 /asndtest
 /autom4te.cache
 /avatartest
@@ -68,6 +70,7 @@
 /g2dtest
 /genmeshify
 /gfxtest
+/gliConfig.ini
 /glsltest
 /hairtest
 /heightmapgen
