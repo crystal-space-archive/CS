@@ -14,17 +14,16 @@
     <shadertype>depthwrite</shadertype>
   </layer>
   <layer>
-    <defaultshader name="fill_gbuffer" file="/shader/deferred/fill_gbuffer.xml" />
-    <shadertype>gbuffer fill</shadertype>
-    <!-- Tells the shader ambient should be taken into account -
-    this should only happen on the first pass -->
-    <shadervar name="pass do_ambient" type="integer">1</shadervar>
+    <defaultshader name="deferred_fill" file="/shader/deferred/lighting/fill_buffer.xml" />
+    <!-- special shader type that is ignored by deferred renderer for forward shaded objects -->
+    <shadertype>deferred fill</shadertype>
     <!-- Draw layer, even if no lights are present -->
     <ambient />
   </layer>
   <layer>
-    <defaultshader name="deferred_output" file="/shader/deferred/output.xml" />
-    <shadertype>gbuffer use</shadertype>
+    <defaultshader name="deferred_use" file="/shader/deferred/lighting/use_buffer.xml" />
+    <!-- special shader type that is ignored by deferred renderer for forward shaded objects -->
+    <shadertype>deferred use</shadertype>
     <!-- Tells the shader ambient should be taken into account -
     this should only happen on the first pass -->
     <shadervar name="pass do_ambient" type="integer">1</shadervar>
