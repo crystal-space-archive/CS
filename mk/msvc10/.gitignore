@@ -246,4 +246,7 @@
 /*.user
 /*.opensdf
 /*.suo
+/DebugWithDlls
+/ipch
+/*.sdf
 
