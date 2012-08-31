@@ -313562,6 +313562,34 @@ XS(_wrap_iSpriteCal3DFactoryState_AbsoluteRescaleFactory) {
 }
 
 
+XS(_wrap_iSpriteCal3DFactoryState_GetScaleFactor) {
+  {
+    iSpriteCal3DFactoryState *arg1 = (iSpriteCal3DFactoryState *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    float result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSpriteCal3DFactoryState_GetScaleFactor(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSpriteCal3DFactoryState, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSpriteCal3DFactoryState_GetScaleFactor" "', argument " "1"" of type '" "iSpriteCal3DFactoryState *""'"); 
+    }
+    arg1 = reinterpret_cast< iSpriteCal3DFactoryState * >(argp1);
+    result = (float)(arg1)->GetScaleFactor();
+    ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1(static_cast< float >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iSpriteCal3DFactoryState) {
   {
     iSpriteCal3DFactoryState *arg1 = (iSpriteCal3DFactoryState *) 0 ;
@@ -423701,6 +423729,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSpriteCal3DFactoryState_RegisterAnimCallback", _wrap_iSpriteCal3DFactoryState_RegisterAnimCallback},
 {"cspacec::iSpriteCal3DFactoryState_RemoveAnimCallback", _wrap_iSpriteCal3DFactoryState_RemoveAnimCallback},
 {"cspacec::iSpriteCal3DFactoryState_AbsoluteRescaleFactory", _wrap_iSpriteCal3DFactoryState_AbsoluteRescaleFactory},
+{"cspacec::iSpriteCal3DFactoryState_GetScaleFactor", _wrap_iSpriteCal3DFactoryState_GetScaleFactor},
 {"cspacec::delete_iSpriteCal3DFactoryState", _wrap_delete_iSpriteCal3DFactoryState},
 {"cspacec::iAnimTimeUpdateHandler_UpdatePosition", _wrap_iAnimTimeUpdateHandler_UpdatePosition},
 {"cspacec::delete_iAnimTimeUpdateHandler", _wrap_delete_iAnimTimeUpdateHandler},
