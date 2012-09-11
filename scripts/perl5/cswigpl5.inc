@@ -252396,6 +252396,89 @@ XS(_wrap_csIntersect3_SegmentTriangle) {
 }
 
 
+XS(_wrap_csIntersect3_SegmentTriangleBF) {
+  {
+    csSegment3 *arg1 = 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    csVector3 *arg4 = 0 ;
+    csVector3 *arg5 = 0 ;
+    void *argp1 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
+    void *argp5 = 0 ;
+    int res5 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: csIntersect3_SegmentTriangleBF(seg,tr1,tr2,tr3,isect);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1, SWIGTYPE_p_csSegment3,  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "1"" of type '" "csSegment3 const &""'"); 
+    }
+    if (!argp1) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "1"" of type '" "csSegment3 const &""'"); 
+    }
+    arg1 = reinterpret_cast< csSegment3 * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "4"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "4"" of type '" "csVector3 const &""'"); 
+    }
+    arg4 = reinterpret_cast< csVector3 * >(argp4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "5"" of type '" "csVector3 &""'"); 
+    }
+    if (!argp5) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csIntersect3_SegmentTriangleBF" "', argument " "5"" of type '" "csVector3 &""'"); 
+    }
+    arg5 = reinterpret_cast< csVector3 * >(argp5);
+    result = (bool)csIntersect3::SegmentTriangleBF((csSegment3 const &)*arg1,(csVector3 const &)*arg2,(csVector3 const &)*arg3,(csVector3 const &)*arg4,*arg5);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csIntersect3_SegmentPolygon) {
   {
     csSegment3 *arg1 = 0 ;
@@ -317059,6 +317142,7 @@ XS(_wrap_iMeshObject_HitBeamObject) {
     float *arg5 = (float *) 0 ;
     int *arg6 = (int *) 0 ;
     iMaterialWrapper **arg7 = (iMaterialWrapper **) 0 ;
+    bool arg8 = (bool) false ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
@@ -317073,14 +317157,16 @@ XS(_wrap_iMeshObject_HitBeamObject) {
     int res6 = SWIG_TMPOBJ ;
     void *argp7 = 0 ;
     int res7 = 0 ;
+    bool val8 ;
+    int ecode8 = 0 ;
     int argvi = 0;
     bool result;
     dXSARGS;
     
     arg5 = &temp5;
     arg6 = &temp6;
-    if ((items < 4) || (items > 5)) {
-      SWIG_croak("Usage: iMeshObject_HitBeamObject(self,start,end,isect,material);");
+    if ((items < 4) || (items > 6)) {
+      SWIG_croak("Usage: iMeshObject_HitBeamObject(self,start,end,isect,material,bf);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshObject, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -317118,7 +317204,14 @@ XS(_wrap_iMeshObject_HitBeamObject) {
       }
       arg7 = reinterpret_cast< iMaterialWrapper ** >(argp7);
     }
-    result = (bool)(arg1)->HitBeamObject((csVector3 const &)*arg2,(csVector3 const &)*arg3,*arg4,arg5,arg6,arg7);
+    if (items > 5) {
+      ecode8 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(5), &val8);
+      if (!SWIG_IsOK(ecode8)) {
+        SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iMeshObject_HitBeamObject" "', argument " "8"" of type '" "bool""'");
+      } 
+      arg8 = static_cast< bool >(val8);
+    }
+    result = (bool)(arg1)->HitBeamObject((csVector3 const &)*arg2,(csVector3 const &)*arg3,*arg4,arg5,arg6,arg7,arg8);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     if (SWIG_IsTmpObj(res5)) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1((*arg5)); argvi++  ;
@@ -317139,8 +317232,10 @@ XS(_wrap_iMeshObject_HitBeamObject) {
     
     
     
+    
     XSRETURN(argvi);
   fail:
+    
     
     
     
@@ -346057,7 +346152,71 @@ XS(_wrap_iSector_GetVisibilityCuller) {
 }
 
 
-XS(_wrap_iSector_HitBeamPortals) {
+XS(_wrap_iSector_HitBeamPortals__SWIG_0) {
+  {
+    iSector *arg1 = (iSector *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    bool arg4 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
+    int argvi = 0;
+    csSectorHitBeamResult result;
+    dXSARGS;
+    
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iSector_HitBeamPortals(self,start,end,bf);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSector_HitBeamPortals" "', argument " "1"" of type '" "iSector *""'"); 
+    }
+    arg1 = reinterpret_cast< iSector * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSector_HitBeamPortals" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSector_HitBeamPortals" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iSector_HitBeamPortals" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSector_HitBeamPortals" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iSector_HitBeamPortals" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    result = (arg1)->HitBeamPortals((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4);
+    ST(argvi) = SWIG_NewPointerObj((new csSectorHitBeamResult(static_cast< const csSectorHitBeamResult& >(result))), SWIGTYPE_p_csSectorHitBeamResult, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSector_HitBeamPortals__SWIG_1) {
   {
     iSector *arg1 = (iSector *) 0 ;
     csVector3 *arg2 = 0 ;
@@ -346111,7 +346270,189 @@ XS(_wrap_iSector_HitBeamPortals) {
 }
 
 
+XS(_wrap_iSector_HitBeamPortals) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 3) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iSector, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 4) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iSector, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSector_HitBeamPortals__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSector_HitBeamPortals__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iSector_HitBeamPortals'");
+  XSRETURN(0);
+}
+
+
 XS(_wrap_iSector_HitBeam__SWIG_0) {
+  {
+    iSector *arg1 = (iSector *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    bool arg4 ;
+    bool arg5 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    csSectorHitBeamResult result;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iSector_HitBeam(self,start,end,accurate,bf);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSector_HitBeam" "', argument " "1"" of type '" "iSector *""'"); 
+    }
+    arg1 = reinterpret_cast< iSector * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSector_HitBeam" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSector_HitBeam" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iSector_HitBeam" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iSector_HitBeam" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iSector_HitBeam" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iSector_HitBeam" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    result = (arg1)->HitBeam((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4,arg5);
+    ST(argvi) = SWIG_NewPointerObj((new csSectorHitBeamResult(static_cast< const csSectorHitBeamResult& >(result))), SWIGTYPE_p_csSectorHitBeamResult, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSector_HitBeam__SWIG_1) {
   {
     iSector *arg1 = (iSector *) 0 ;
     csVector3 *arg2 = 0 ;
@@ -346175,7 +346516,7 @@ XS(_wrap_iSector_HitBeam__SWIG_0) {
 }
 
 
-XS(_wrap_iSector_HitBeam__SWIG_1) {
+XS(_wrap_iSector_HitBeam__SWIG_2) {
   {
     iSector *arg1 = (iSector *) 0 ;
     csVector3 *arg2 = 0 ;
@@ -346323,11 +346664,72 @@ XS(_wrap_iSector_HitBeam) {
     }
   check_2:
     
+    if (items == 5) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iSector, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSector_HitBeam__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSector_HitBeam__SWIG_2); return;
     case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSector_HitBeam__SWIG_1); return;
+    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iSector_HitBeam__SWIG_0); return;
     }
   }
@@ -370080,6 +370482,7 @@ XS(_wrap_iMeshWrapper_HitBeamObject) {
     csVector3 *arg2 = 0 ;
     csVector3 *arg3 = 0 ;
     bool arg4 = (bool) false ;
+    bool arg5 = (bool) false ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
@@ -370088,12 +370491,14 @@ XS(_wrap_iMeshWrapper_HitBeamObject) {
     int res3 = 0 ;
     bool val4 ;
     int ecode4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
     int argvi = 0;
     csHitBeamResult result;
     dXSARGS;
     
-    if ((items < 3) || (items > 4)) {
-      SWIG_croak("Usage: iMeshWrapper_HitBeamObject(self,start,end,do_material);");
+    if ((items < 3) || (items > 5)) {
+      SWIG_croak("Usage: iMeshWrapper_HitBeamObject(self,start,end,do_material,bf);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -370123,8 +370528,16 @@ XS(_wrap_iMeshWrapper_HitBeamObject) {
       } 
       arg4 = static_cast< bool >(val4);
     }
-    result = (arg1)->HitBeamObject((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4);
+    if (items > 4) {
+      ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+      if (!SWIG_IsOK(ecode5)) {
+        SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iMeshWrapper_HitBeamObject" "', argument " "5"" of type '" "bool""'");
+      } 
+      arg5 = static_cast< bool >(val5);
+    }
+    result = (arg1)->HitBeamObject((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4,arg5);
     ST(argvi) = SWIG_NewPointerObj((new csHitBeamResult(static_cast< const csHitBeamResult& >(result))), SWIGTYPE_p_csHitBeamResult, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
     
     
     
@@ -370135,12 +370548,87 @@ XS(_wrap_iMeshWrapper_HitBeamObject) {
     
     
     
+    
     SWIG_croak_null();
   }
 }
 
 
 XS(_wrap_iMeshWrapper_HitBeam__SWIG_0) {
+  {
+    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
+    csVector3 *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    bool arg4 ;
+    bool arg5 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    bool val4 ;
+    int ecode4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    csHitBeamResult result;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iMeshWrapper_HitBeam(self,start,end,do_material,bf);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_HitBeam" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_HitBeam" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_HitBeam" "', argument " "2"" of type '" "csVector3 const &""'"); 
+    }
+    arg2 = reinterpret_cast< csVector3 * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iMeshWrapper_HitBeam" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iMeshWrapper_HitBeam" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    ecode4 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iMeshWrapper_HitBeam" "', argument " "4"" of type '" "bool""'");
+    } 
+    arg4 = static_cast< bool >(val4);
+    ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iMeshWrapper_HitBeam" "', argument " "5"" of type '" "bool""'");
+    } 
+    arg5 = static_cast< bool >(val5);
+    result = (arg1)->HitBeam((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4,arg5);
+    ST(argvi) = SWIG_NewPointerObj((new csHitBeamResult(static_cast< const csHitBeamResult& >(result))), SWIGTYPE_p_csHitBeamResult, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshWrapper_HitBeam__SWIG_1) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
     csVector3 *arg2 = 0 ;
@@ -370204,7 +370692,7 @@ XS(_wrap_iMeshWrapper_HitBeam__SWIG_0) {
 }
 
 
-XS(_wrap_iMeshWrapper_HitBeam__SWIG_1) {
+XS(_wrap_iMeshWrapper_HitBeam__SWIG_2) {
   {
     iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
     csVector3 *arg2 = 0 ;
@@ -370352,11 +370840,72 @@ XS(_wrap_iMeshWrapper_HitBeam) {
     }
   check_2:
     
+    if (items == 5) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iMeshWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(3), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iMeshWrapper_HitBeam__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iMeshWrapper_HitBeam__SWIG_2); return;
     case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iMeshWrapper_HitBeam__SWIG_1); return;
+    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iMeshWrapper_HitBeam__SWIG_0); return;
     }
   }
@@ -377157,6 +377706,7 @@ XS(_wrap_iVisibilityCuller_IntersectSegment__SWIG_0) {
     csVector3 *arg2 = 0 ;
     csVector3 *arg3 = 0 ;
     bool arg4 = (bool) false ;
+    bool arg5 = (bool) false ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
@@ -377165,12 +377715,14 @@ XS(_wrap_iVisibilityCuller_IntersectSegment__SWIG_0) {
     int res3 = 0 ;
     bool val4 ;
     int ecode4 = 0 ;
+    bool val5 ;
+    int ecode5 = 0 ;
     int argvi = 0;
     SwigValueWrapper< csPtr< iVisibilityObjectIterator > > result;
     dXSARGS;
     
-    if ((items < 3) || (items > 4)) {
-      SWIG_croak("Usage: iVisibilityCuller_IntersectSegment(self,start,end,accurate);");
+    if ((items < 3) || (items > 5)) {
+      SWIG_croak("Usage: iVisibilityCuller_IntersectSegment(self,start,end,accurate,bf);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVisibilityCuller, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -377200,14 +377752,23 @@ XS(_wrap_iVisibilityCuller_IntersectSegment__SWIG_0) {
       } 
       arg4 = static_cast< bool >(val4);
     }
-    result = (arg1)->IntersectSegment((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4);
+    if (items > 4) {
+      ecode5 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+      if (!SWIG_IsOK(ecode5)) {
+        SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iVisibilityCuller_IntersectSegment" "', argument " "5"" of type '" "bool""'");
+      } 
+      arg5 = static_cast< bool >(val5);
+    }
+    result = (arg1)->IntersectSegment((csVector3 const &)*arg2,(csVector3 const &)*arg3,arg4,arg5);
     ST(argvi) = SWIG_NewPointerObj((new csPtr< iVisibilityObjectIterator >(static_cast< const csPtr< iVisibilityObjectIterator >& >(result))), SWIGTYPE_p_csPtrT_iVisibilityObjectIterator_t, SWIG_POINTER_OWN | 0); argvi++ ;
+    
     
     
     
     
     XSRETURN(argvi);
   fail:
+    
     
     
     
@@ -377227,6 +377788,7 @@ XS(_wrap_iVisibilityCuller_IntersectSegment__SWIG_1) {
     iMeshWrapper **arg6 = (iMeshWrapper **) 0 ;
     int *arg7 = (int *) 0 ;
     bool arg8 = (bool) true ;
+    bool arg9 = (bool) false ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
@@ -377243,13 +377805,15 @@ XS(_wrap_iVisibilityCuller_IntersectSegment__SWIG_1) {
     int res7 = 0 ;
     bool val8 ;
     int ecode8 = 0 ;
+    bool val9 ;
+    int ecode9 = 0 ;
     int argvi = 0;
     bool result;
     dXSARGS;
     
     arg5 = &temp5;
-    if ((items < 4) || (items > 7)) {
-      SWIG_croak("Usage: iVisibilityCuller_IntersectSegment(self,start,end,isect,p_mesh,poly_idx,accurate);");
+    if ((items < 4) || (items > 8)) {
+      SWIG_croak("Usage: iVisibilityCuller_IntersectSegment(self,start,end,isect,p_mesh,poly_idx,accurate,bf);");
     }
     res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iVisibilityCuller, 0 |  0 );
     if (!SWIG_IsOK(res1)) {
@@ -377301,7 +377865,14 @@ XS(_wrap_iVisibilityCuller_IntersectSegment__SWIG_1) {
       } 
       arg8 = static_cast< bool >(val8);
     }
-    result = (bool)(arg1)->IntersectSegment((csVector3 const &)*arg2,(csVector3 const &)*arg3,*arg4,arg5,arg6,arg7,arg8);
+    if (items > 7) {
+      ecode9 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), &val9);
+      if (!SWIG_IsOK(ecode9)) {
+        SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "iVisibilityCuller_IntersectSegment" "', argument " "9"" of type '" "bool""'");
+      } 
+      arg9 = static_cast< bool >(val9);
+    }
+    result = (bool)(arg1)->IntersectSegment((csVector3 const &)*arg2,(csVector3 const &)*arg3,*arg4,arg5,arg6,arg7,arg8,arg9);
     ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     if (SWIG_IsTmpObj(res5)) {
       if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_float  SWIG_PERL_CALL_ARGS_1((*arg5)); argvi++  ;
@@ -377317,8 +377888,10 @@ XS(_wrap_iVisibilityCuller_IntersectSegment__SWIG_1) {
     
     
     
+    
     XSRETURN(argvi);
   fail:
+    
     
     
     
@@ -377338,7 +377911,7 @@ XS(_wrap_iVisibilityCuller_IntersectSegment) {
   {
     unsigned long _index = 0;
     SWIG_TypeRank _rank = 0; 
-    if ((items >= 3) && (items <= 4)) {
+    if ((items >= 3) && (items <= 5)) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -377381,6 +377954,18 @@ XS(_wrap_iVisibilityCuller_IntersectSegment) {
         _ranki += _v*_pi;
         _rankm += _pi;
         _pi *= SWIG_MAXCASTRANK;
+        if (items > 4) {
+          {
+            {
+              int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(4), NULL);
+              _v = SWIG_CheckState(res);
+            }
+          }
+          if (!_v) goto check_1;
+          _ranki += _v*_pi;
+          _rankm += _pi;
+          _pi *= SWIG_MAXCASTRANK;
+        }
       }
       if (!_index || (_ranki < _rank)) {
         _rank = _ranki; _index = 1;
@@ -377389,7 +377974,7 @@ XS(_wrap_iVisibilityCuller_IntersectSegment) {
     }
   check_1:
     
-    if ((items >= 4) && (items <= 7)) {
+    if ((items >= 4) && (items <= 8)) {
       SWIG_TypeRank _ranki = 0;
       SWIG_TypeRank _rankm = 0;
       SWIG_TypeRank _pi = 1;
@@ -377461,6 +378046,18 @@ XS(_wrap_iVisibilityCuller_IntersectSegment) {
             _ranki += _v*_pi;
             _rankm += _pi;
             _pi *= SWIG_MAXCASTRANK;
+            if (items > 7) {
+              {
+                {
+                  int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(7), NULL);
+                  _v = SWIG_CheckState(res);
+                }
+              }
+              if (!_v) goto check_2;
+              _ranki += _v*_pi;
+              _rankm += _pi;
+              _pi *= SWIG_MAXCASTRANK;
+            }
           }
         }
       }
@@ -379603,6 +380200,118 @@ XS(_wrap_iPortal_HitBeamPortals__SWIG_0) {
     csVector3 *arg5 = 0 ;
     int *arg6 = (int *) 0 ;
     iSector **arg7 = (iSector **) 0 ;
+    bool arg8 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 ;
+    int res2 = 0 ;
+    void *argp3 ;
+    int res3 = 0 ;
+    void *argp4 ;
+    int res4 = 0 ;
+    void *argp5 = 0 ;
+    int res5 = 0 ;
+    int temp6 ;
+    int res6 = SWIG_TMPOBJ ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    bool val8 ;
+    int ecode8 = 0 ;
+    int argvi = 0;
+    iMeshWrapper *result = 0 ;
+    dXSARGS;
+    
+    arg6 = &temp6;
+    if ((items < 7) || (items > 7)) {
+      SWIG_croak("Usage: iPortal_HitBeamPortals(self,t,start,end,isect,final_sector,bf);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iPortal, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iPortal_HitBeamPortals" "', argument " "1"" of type '" "iPortal *""'"); 
+    }
+    arg1 = reinterpret_cast< iPortal * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_csReversibleTransform,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iPortal_HitBeamPortals" "', argument " "2"" of type '" "csReversibleTransform const &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iPortal_HitBeamPortals" "', argument " "2"" of type '" "csReversibleTransform const &""'"); 
+    }
+    arg2 = reinterpret_cast< csReversibleTransform * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iPortal_HitBeamPortals" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iPortal_HitBeamPortals" "', argument " "3"" of type '" "csVector3 const &""'"); 
+    }
+    arg3 = reinterpret_cast< csVector3 * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iPortal_HitBeamPortals" "', argument " "4"" of type '" "csVector3 const &""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iPortal_HitBeamPortals" "', argument " "4"" of type '" "csVector3 const &""'"); 
+    }
+    arg4 = reinterpret_cast< csVector3 * >(argp4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_csVector3,  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iPortal_HitBeamPortals" "', argument " "5"" of type '" "csVector3 &""'"); 
+    }
+    if (!argp5) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iPortal_HitBeamPortals" "', argument " "5"" of type '" "csVector3 &""'"); 
+    }
+    arg5 = reinterpret_cast< csVector3 * >(argp5);
+    res7 = SWIG_ConvertPtr(ST(5), &argp7,SWIGTYPE_p_p_iSector, 0 |  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iPortal_HitBeamPortals" "', argument " "7"" of type '" "iSector **""'"); 
+    }
+    arg7 = reinterpret_cast< iSector ** >(argp7);
+    ecode8 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iPortal_HitBeamPortals" "', argument " "8"" of type '" "bool""'");
+    } 
+    arg8 = static_cast< bool >(val8);
+    result = (iMeshWrapper *)(arg1)->HitBeamPortals((csReversibleTransform const &)*arg2,(csVector3 const &)*arg3,(csVector3 const &)*arg4,*arg5,arg6,arg7,arg8);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iMeshWrapper, 0 | SWIG_SHADOW); argvi++ ;
+    if (SWIG_IsTmpObj(res6)) {
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_From_int  SWIG_PERL_CALL_ARGS_1((*arg6)); argvi++  ;
+    } else {
+      int new_flags = SWIG_IsNewObj(res6) ? (SWIG_POINTER_OWN | 0) : 0;
+      if (argvi >= items) EXTEND(sp,1);  ST(argvi) = SWIG_NewPointerObj((void*)(arg6), SWIGTYPE_p_int, new_flags); argvi++  ;
+    }
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iPortal_HitBeamPortals__SWIG_1) {
+  {
+    iPortal *arg1 = (iPortal *) 0 ;
+    csReversibleTransform *arg2 = 0 ;
+    csVector3 *arg3 = 0 ;
+    csVector3 *arg4 = 0 ;
+    csVector3 *arg5 = 0 ;
+    int *arg6 = (int *) 0 ;
+    iSector **arg7 = (iSector **) 0 ;
     void *argp1 = 0 ;
     int res1 = 0 ;
     void *argp2 ;
@@ -379696,7 +380405,7 @@ XS(_wrap_iPortal_HitBeamPortals__SWIG_0) {
 }
 
 
-XS(_wrap_iPortal_HitBeamPortals__SWIG_1) {
+XS(_wrap_iPortal_HitBeamPortals__SWIG_2) {
   {
     iPortal *arg1 = (iPortal *) 0 ;
     csReversibleTransform *arg2 = 0 ;
@@ -379917,11 +380626,89 @@ XS(_wrap_iPortal_HitBeamPortals) {
     }
   check_2:
     
+    if (items == 7) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iPortal, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_csReversibleTransform, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(2), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(3), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(4), &vptr, SWIGTYPE_p_csVector3, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(5), &vptr, SWIGTYPE_p_p_iSector, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        {
+          int res = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(6), NULL);
+          _v = SWIG_CheckState(res);
+        }
+      }
+      if (!_v) goto check_3;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 3;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_3:
+    
   dispatch:
     switch(_index) {
     case 1:
-      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iPortal_HitBeamPortals__SWIG_1); return;
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iPortal_HitBeamPortals__SWIG_2); return;
     case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iPortal_HitBeamPortals__SWIG_1); return;
+    case 3:
       ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iPortal_HitBeamPortals__SWIG_0); return;
     }
   }
@@ -422572,6 +423359,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csIntersect3_PlanePolygon", _wrap_csIntersect3_PlanePolygon},
 {"cspacec::csIntersect3_SegmentFrustum", _wrap_csIntersect3_SegmentFrustum},
 {"cspacec::csIntersect3_SegmentTriangle", _wrap_csIntersect3_SegmentTriangle},
+{"cspacec::csIntersect3_SegmentTriangleBF", _wrap_csIntersect3_SegmentTriangleBF},
 {"cspacec::csIntersect3_SegmentPolygon", _wrap_csIntersect3_SegmentPolygon},
 {"cspacec::csIntersect3_SegmentPlanes", _wrap_csIntersect3_SegmentPlanes},
 {"cspacec::csIntersect3_SegmentPlane", _wrap_csIntersect3_SegmentPlane},
