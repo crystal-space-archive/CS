@@ -39,5 +39,6 @@
 #include "ivideo/shader/xmlshader.h"
 #include "ivideo/texture.h"
 #include "ivideo/txtmgr.h"
+#include "ivideo/videodecode.h"
 #endif /* __IVIDEO_H__ */
 
