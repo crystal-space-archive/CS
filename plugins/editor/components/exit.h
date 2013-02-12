@@ -23,6 +23,7 @@
 #include "csutil/scf_implementation.h"
 #include "ieditor/editor.h"
 #include "ieditor/menu.h"
+#include "ieditor/space.h"
 #include "iutil/comp.h"
 #include "ivaria/reporter.h"
 
@@ -30,7 +31,7 @@
 
 using namespace CS::EditorApp;
 
-CS_PLUGIN_NAMESPACE_BEGIN(CSEditor)
+CS_PLUGIN_NAMESPACE_BEGIN (CSEditor)
 {
 
 class Exit
@@ -63,6 +64,6 @@ private:
 };
 
 }
-CS_PLUGIN_NAMESPACE_END(CSEditor)
+CS_PLUGIN_NAMESPACE_END (CSEditor)
 
 #endif // __COMPONENTS_EXIT_H__
