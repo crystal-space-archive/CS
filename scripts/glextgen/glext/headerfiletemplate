@@ -30,11 +30,11 @@
  */
 
 /**\file
- * GL extensions manager
+ * %Tech% extensions manager
  */
 
-#ifndef __CS_GLEXTENSIONMANAGER_H__
-#define __CS_GLEXTENSIONMANAGER_H__
+#ifndef __CS_%Tech%EXTENSIONMANAGER_H__
+#define __CS_%Tech%EXTENSIONMANAGER_H__
 
 /**********************************************************************
  * Begin system-specific stuff.
@@ -207,16 +207,19 @@ typedef uint64 GLuint64;
         Report (msgExtInitFail, exttype, CS::Quote::Single (ext));	\
       }
 
-/// Struct containing all GL extension functions.
-struct csGLExtensionFunctions
+namespace CS
+{
+
+/// Struct containing all %Tech% extension functions.
+struct %Tech%ExtensionFunctions
 {
 public:
 %Functions%
 // end of functions
 };
 
-/// Struct containing all GL extension test flags.
-struct csGLExtensionFlags
+/// Struct containing all %Tech% extension test flags.
+struct %Tech%ExtensionFlags
 {
 public:
 %ExtFlagsDetected%
@@ -225,11 +228,11 @@ protected:
 };
 
 /**
- * GL extensions manager. Checks for the presence of specific GL extensions
+ * %Tech% extensions manager. Checks for the presence of specific GL extensions
  * and fetches all function pointers if present.
  */
-struct csGLExtensionManager : public csGLExtensionFunctions,
-			      public csGLExtensionFlags
+struct %Tech%ExtensionManager : public %Tech%ExtensionFunctions,
+			      public %Tech%ExtensionFlags
 {
 private:
   iObjectRegistry* object_reg;
@@ -318,7 +321,7 @@ private:
 public:
   void Initialize (iObjectRegistry* object_reg, iGraphics2D* g2d)
   {
-    csGLExtensionManager::object_reg = object_reg;
+    this->object_reg = object_reg;
     gl = csRef<iOpenGLInterface> (scfQueryInterface<iOpenGLInterface> (g2d));
     // Low priority so canvas/renderer cfgs may override the settings
     config.AddConfig (object_reg, "/config/glext.cfg", true,
@@ -349,12 +352,12 @@ public:
     extstrGLX = 0;
 #endif
 
-    memset ((csGLExtensionFunctions*)this, 0, 
-      sizeof (csGLExtensionFunctions));
-    memset ((csGLExtensionFlags*)this, 0, sizeof (csGLExtensionFlags));
+    memset ((%Tech%ExtensionFunctions*)this, 0, 
+      sizeof (%Tech%ExtensionFunctions));
+    memset ((%Tech%ExtensionFlags*)this, 0, sizeof (%Tech%ExtensionFlags));
   }
   
-  csGLExtensionManager () : object_reg (0), gl (0), doVerbose (false),
+  %Tech%ExtensionManager () : object_reg (0), gl (0), doVerbose (false),
     defaultUse (true)
   {
     msgExtRetrieveFail = "Failed to retrieve %%s";
@@ -376,5 +379,9 @@ public:
 #undef EXTMGR_FUNC_INIT
 #undef EXTMGR_REPORT_INIT_RESULT
 
-#endif // __CS_GLEXTENSIONMANAGER_H__
+} // namespace CS
+
+%Footer%
+
+#endif // __CS_%Tech%EXTENSIONMANAGER_H__
 
