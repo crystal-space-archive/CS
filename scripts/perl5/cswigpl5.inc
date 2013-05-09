@@ -342221,6 +342221,33 @@ XS(_wrap_iLight_GetWorldBBox) {
 }
 
 
+XS(_wrap_iLight_OnSetPosition) {
+  {
+    iLight *arg1 = (iLight *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iLight_OnSetPosition(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iLight, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iLight_OnSetPosition" "', argument " "1"" of type '" "iLight *""'"); 
+    }
+    arg1 = reinterpret_cast< iLight * >(argp1);
+    (arg1)->OnSetPosition();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iLight_scfGetVersion) {
   {
     int argvi = 0;
@@ -349061,6 +349088,44 @@ XS(_wrap_iSector_GetVisibleRenderMeshes) {
     
     
     
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSector_PrepareMovable) {
+  {
+    iSector *arg1 = (iSector *) 0 ;
+    iMovable *arg2 = (iMovable *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSector_PrepareMovable(self,movable);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSector, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSector_PrepareMovable" "', argument " "1"" of type '" "iSector *""'"); 
+    }
+    arg1 = reinterpret_cast< iSector * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iMovable, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSector_PrepareMovable" "', argument " "2"" of type '" "iMovable *""'"); 
+    }
+    arg2 = reinterpret_cast< iMovable * >(argp2);
+    result = (bool)(arg1)->PrepareMovable(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
     
     
     SWIG_croak_null();
@@ -373278,6 +373343,141 @@ XS(_wrap_iMeshWrapper_RemoveInstance) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iMeshWrapper_RemoveFromSectors__SWIG_0) {
+  {
+    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
+    iSector *arg2 = (iSector *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iMeshWrapper_RemoveFromSectors(self,sector);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_RemoveFromSectors" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iSector, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iMeshWrapper_RemoveFromSectors" "', argument " "2"" of type '" "iSector *""'"); 
+    }
+    arg2 = reinterpret_cast< iSector * >(argp2);
+    (arg1)->RemoveFromSectors(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshWrapper_RemoveFromSectors__SWIG_1) {
+  {
+    iMeshWrapper *arg1 = (iMeshWrapper *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iMeshWrapper_RemoveFromSectors(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iMeshWrapper, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iMeshWrapper_RemoveFromSectors" "', argument " "1"" of type '" "iMeshWrapper *""'"); 
+    }
+    arg1 = reinterpret_cast< iMeshWrapper * >(argp1);
+    (arg1)->RemoveFromSectors();
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iMeshWrapper_RemoveFromSectors) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iMeshWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iMeshWrapper, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_iSector, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iMeshWrapper_RemoveFromSectors__SWIG_1); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iMeshWrapper_RemoveFromSectors__SWIG_0); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iMeshWrapper_RemoveFromSectors'");
+  XSRETURN(0);
 }
 
 
@@ -425666,6 +425866,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iLight_GetSVContext", _wrap_iLight_GetSVContext},
 {"cspacec::iLight_GetLocalBBox", _wrap_iLight_GetLocalBBox},
 {"cspacec::iLight_GetWorldBBox", _wrap_iLight_GetWorldBBox},
+{"cspacec::iLight_OnSetPosition", _wrap_iLight_OnSetPosition},
 {"cspacec::iLight_scfGetVersion", _wrap_iLight_scfGetVersion},
 {"cspacec::iLight_scfGetName", _wrap_iLight_scfGetName},
 {"cspacec::delete_iLight", _wrap_delete_iLight},
@@ -425807,6 +426008,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSector_PrecacheDraw", _wrap_iSector_PrecacheDraw},
 {"cspacec::iSector_CallSectorCallbacks", _wrap_iSector_CallSectorCallbacks},
 {"cspacec::iSector_GetVisibleRenderMeshes", _wrap_iSector_GetVisibleRenderMeshes},
+{"cspacec::iSector_PrepareMovable", _wrap_iSector_PrepareMovable},
 {"cspacec::iSector_scfGetVersion", _wrap_iSector_scfGetVersion},
 {"cspacec::iSector_scfGetName", _wrap_iSector_scfGetName},
 {"cspacec::delete_iSector", _wrap_delete_iSector},
@@ -426207,6 +426409,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iMeshWrapper_RemoveExtraRenderMesh", _wrap_iMeshWrapper_RemoveExtraRenderMesh},
 {"cspacec::iMeshWrapper_AddInstance", _wrap_iMeshWrapper_AddInstance},
 {"cspacec::iMeshWrapper_RemoveInstance", _wrap_iMeshWrapper_RemoveInstance},
+{"cspacec::iMeshWrapper_RemoveFromSectors", _wrap_iMeshWrapper_RemoveFromSectors},
 {"cspacec::iMeshWrapper_scfGetVersion", _wrap_iMeshWrapper_scfGetVersion},
 {"cspacec::iMeshWrapper_scfGetName", _wrap_iMeshWrapper_scfGetName},
 {"cspacec::delete_iMeshWrapper", _wrap_delete_iMeshWrapper},
