@@ -216824,6 +216824,63 @@ XS(_wrap_iGraphics3D_OQIsVisible) {
 }
 
 
+XS(_wrap_iGraphics3D_OQVisibleQueries) {
+  {
+    iGraphics3D *arg1 = (iGraphics3D *) 0 ;
+    unsigned int *arg2 = (unsigned int *) 0 ;
+    bool *arg3 = (bool *) 0 ;
+    int arg4 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 4) || (items > 4)) {
+      SWIG_croak("Usage: iGraphics3D_OQVisibleQueries(self,queries,results,num_queries);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics3D_OQVisibleQueries" "', argument " "1"" of type '" "iGraphics3D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics3D * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_int, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics3D_OQVisibleQueries" "', argument " "2"" of type '" "unsigned int *""'"); 
+    }
+    arg2 = reinterpret_cast< unsigned int * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3,SWIGTYPE_p_bool, 0 |  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iGraphics3D_OQVisibleQueries" "', argument " "3"" of type '" "bool *""'"); 
+    }
+    arg3 = reinterpret_cast< bool * >(argp3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iGraphics3D_OQVisibleQueries" "', argument " "4"" of type '" "int""'");
+    } 
+    arg4 = static_cast< int >(val4);
+    (arg1)->OQVisibleQueries(arg2,arg3,arg4);
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iGraphics3D_OQBeginQuery) {
   {
     iGraphics3D *arg1 = (iGraphics3D *) 0 ;
@@ -383870,6 +383927,7 @@ XS(_wrap_iVisibilityCuller_RenderViscull) {
     void *argp3 = 0 ;
     int res3 = 0 ;
     int argvi = 0;
+    bool result;
     dXSARGS;
     
     if ((items < 3) || (items > 3)) {
@@ -383890,8 +383948,8 @@ XS(_wrap_iVisibilityCuller_RenderViscull) {
       SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iVisibilityCuller_RenderViscull" "', argument " "3"" of type '" "iShaderVariableContext *""'"); 
     }
     arg3 = reinterpret_cast< iShaderVariableContext * >(argp3);
-    (arg1)->RenderViscull(arg2,arg3);
-    
+    result = (bool)(arg1)->RenderViscull(arg2,arg3);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
     
     
     
@@ -427311,6 +427369,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iGraphics3D_OQDelQueries", _wrap_iGraphics3D_OQDelQueries},
 {"cspacec::iGraphics3D_OQueryFinished", _wrap_iGraphics3D_OQueryFinished},
 {"cspacec::iGraphics3D_OQIsVisible", _wrap_iGraphics3D_OQIsVisible},
+{"cspacec::iGraphics3D_OQVisibleQueries", _wrap_iGraphics3D_OQVisibleQueries},
 {"cspacec::iGraphics3D_OQBeginQuery", _wrap_iGraphics3D_OQBeginQuery},
 {"cspacec::iGraphics3D_OQEndQuery", _wrap_iGraphics3D_OQEndQuery},
 {"cspacec::iGraphics3D_DrawMeshBasic", _wrap_iGraphics3D_DrawMeshBasic},
