@@ -134984,6 +134984,135 @@ XS(_wrap_iSndSysRenderer_UnregisterCallback) {
 }
 
 
+XS(_wrap_iSndSysRenderer_IsLoopback) {
+  {
+    iSndSysRenderer *arg1 = (iSndSysRenderer *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iSndSysRenderer_IsLoopback(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysRenderer, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysRenderer_IsLoopback" "', argument " "1"" of type '" "iSndSysRenderer *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysRenderer * >(argp1);
+    result = (bool)(arg1)->IsLoopback();
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysRenderer_GetLoopbackFormat) {
+  {
+    iSndSysRenderer *arg1 = (iSndSysRenderer *) 0 ;
+    csSndSysSoundFormat *arg2 = (csSndSysSoundFormat *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iSndSysRenderer_GetLoopbackFormat(self,pFormat);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysRenderer, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysRenderer_GetLoopbackFormat" "', argument " "1"" of type '" "iSndSysRenderer *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysRenderer * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csSndSysSoundFormat, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysRenderer_GetLoopbackFormat" "', argument " "2"" of type '" "csSndSysSoundFormat *""'"); 
+    }
+    arg2 = reinterpret_cast< csSndSysSoundFormat * >(argp2);
+    (arg1)->GetLoopbackFormat(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iSndSysRenderer_FillDriverBuffer) {
+  {
+    iSndSysRenderer *arg1 = (iSndSysRenderer *) 0 ;
+    void *arg2 = (void *) 0 ;
+    size_t arg3 ;
+    void *arg4 = (void *) 0 ;
+    size_t arg5 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int res2 ;
+    size_t val3 ;
+    int ecode3 = 0 ;
+    int res4 ;
+    size_t val5 ;
+    int ecode5 = 0 ;
+    int argvi = 0;
+    size_t result;
+    dXSARGS;
+    
+    if ((items < 5) || (items > 5)) {
+      SWIG_croak("Usage: iSndSysRenderer_FillDriverBuffer(self,buf1,buf1_len,buf2,buf2_len);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iSndSysRenderer, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iSndSysRenderer_FillDriverBuffer" "', argument " "1"" of type '" "iSndSysRenderer *""'"); 
+    }
+    arg1 = reinterpret_cast< iSndSysRenderer * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1),SWIG_as_voidptrptr(&arg2), 0, 0);
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iSndSysRenderer_FillDriverBuffer" "', argument " "2"" of type '" "void *""'"); 
+    }
+    ecode3 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iSndSysRenderer_FillDriverBuffer" "', argument " "3"" of type '" "size_t""'");
+    } 
+    arg3 = static_cast< size_t >(val3);
+    res4 = SWIG_ConvertPtr(ST(3),SWIG_as_voidptrptr(&arg4), 0, 0);
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iSndSysRenderer_FillDriverBuffer" "', argument " "4"" of type '" "void *""'"); 
+    }
+    ecode5 = SWIG_AsVal_size_t SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iSndSysRenderer_FillDriverBuffer" "', argument " "5"" of type '" "size_t""'");
+    } 
+    arg5 = static_cast< size_t >(val5);
+    result = (arg1)->FillDriverBuffer(arg2,arg3,arg4,arg5);
+    ST(argvi) = SWIG_From_size_t  SWIG_PERL_CALL_ARGS_1(static_cast< size_t >(result)); argvi++ ;
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_iSndSysRenderer_scfGetVersion) {
   {
     int argvi = 0;
@@ -209132,7 +209261,7 @@ XS(_wrap_iGraphics2D_PerformExtension) {
 }
 
 
-XS(_wrap_iGraphics2D_ScreenShot) {
+XS(_wrap_iGraphics2D_ScreenShot__SWIG_0) {
   {
     iGraphics2D *arg1 = (iGraphics2D *) 0 ;
     void *argp1 = 0 ;
@@ -209169,6 +209298,115 @@ XS(_wrap_iGraphics2D_ScreenShot) {
     
     SWIG_croak_null();
   }
+}
+
+
+XS(_wrap_iGraphics2D_ScreenShot__SWIG_1) {
+  {
+    iGraphics2D *arg1 = (iGraphics2D *) 0 ;
+    unsigned char *arg2 = (unsigned char *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    bool result;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iGraphics2D_ScreenShot(self,buffer);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iGraphics2D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iGraphics2D_ScreenShot" "', argument " "1"" of type '" "iGraphics2D *""'"); 
+    }
+    arg1 = reinterpret_cast< iGraphics2D * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_unsigned_char, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iGraphics2D_ScreenShot" "', argument " "2"" of type '" "unsigned char *""'"); 
+    }
+    arg2 = reinterpret_cast< unsigned char * >(argp2);
+    result = (bool)(arg1)->ScreenShot(arg2);
+    ST(argvi) = SWIG_From_bool  SWIG_PERL_CALL_ARGS_1(static_cast< bool >(result)); argvi++ ;
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iGraphics2D_ScreenShot) {
+  dXSARGS;
+  
+  {
+    unsigned long _index = 0;
+    SWIG_TypeRank _rank = 0; 
+    if (items == 1) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics2D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_1;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 1;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_1:
+    
+    if (items == 2) {
+      SWIG_TypeRank _ranki = 0;
+      SWIG_TypeRank _rankm = 0;
+      SWIG_TypeRank _pi = 1;
+      int _v = 0;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(0), &vptr, SWIGTYPE_p_iGraphics2D, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      {
+        void *vptr = 0;
+        int res = SWIG_ConvertPtr(ST(1), &vptr, SWIGTYPE_p_unsigned_char, 0);
+        _v = SWIG_CheckState(res);
+      }
+      if (!_v) goto check_2;
+      _ranki += _v*_pi;
+      _rankm += _pi;
+      _pi *= SWIG_MAXCASTRANK;
+      if (!_index || (_ranki < _rank)) {
+        _rank = _ranki; _index = 2;
+        if (_rank == _rankm) goto dispatch;
+      }
+    }
+  check_2:
+    
+  dispatch:
+    switch(_index) {
+    case 1:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics2D_ScreenShot__SWIG_0); return;
+    case 2:
+      ++PL_markstack_ptr; SWIG_CALLXS(_wrap_iGraphics2D_ScreenShot__SWIG_1); return;
+    }
+  }
+  
+  croak("No matching function for overloaded 'iGraphics2D_ScreenShot'");
+  XSRETURN(0);
 }
 
 
@@ -425992,6 +426230,9 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iSndSysRenderer_GetListener", _wrap_iSndSysRenderer_GetListener},
 {"cspacec::iSndSysRenderer_RegisterCallback", _wrap_iSndSysRenderer_RegisterCallback},
 {"cspacec::iSndSysRenderer_UnregisterCallback", _wrap_iSndSysRenderer_UnregisterCallback},
+{"cspacec::iSndSysRenderer_IsLoopback", _wrap_iSndSysRenderer_IsLoopback},
+{"cspacec::iSndSysRenderer_GetLoopbackFormat", _wrap_iSndSysRenderer_GetLoopbackFormat},
+{"cspacec::iSndSysRenderer_FillDriverBuffer", _wrap_iSndSysRenderer_FillDriverBuffer},
 {"cspacec::iSndSysRenderer_scfGetVersion", _wrap_iSndSysRenderer_scfGetVersion},
 {"cspacec::iSndSysRenderer_scfGetName", _wrap_iSndSysRenderer_scfGetName},
 {"cspacec::delete_iSndSysRenderer", _wrap_delete_iSndSysRenderer},
