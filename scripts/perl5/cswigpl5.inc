@@ -56163,6 +56163,34 @@ XS(_wrap_iClipper2D_GetClipperType) {
 }
 
 
+XS(_wrap_iClipper2D_GetBoundingBox) {
+  {
+    iClipper2D *arg1 = (iClipper2D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csBox2 result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iClipper2D_GetBoundingBox(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iClipper2D, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iClipper2D_GetBoundingBox" "', argument " "1"" of type '" "iClipper2D const *""'"); 
+    }
+    arg1 = reinterpret_cast< iClipper2D * >(argp1);
+    result = ((iClipper2D const *)arg1)->GetBoundingBox();
+    ST(argvi) = SWIG_NewPointerObj((new csBox2(static_cast< const csBox2& >(result))), SWIGTYPE_p_csBox2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_delete_iClipper2D) {
   {
     iClipper2D *arg1 = (iClipper2D *) 0 ;
@@ -143936,6 +143964,407 @@ XS(_wrap_iView_InvProject) {
     XSRETURN(argvi);
   fail:
     
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iView_SetBackgroundColor) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    csColor4 *arg2 = (csColor4 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iView_SetBackgroundColor(self,color);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_SetBackgroundColor" "', argument " "1"" of type '" "iView *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csColor4, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iView_SetBackgroundColor" "', argument " "2"" of type '" "csColor4 *""'"); 
+    }
+    arg2 = reinterpret_cast< csColor4 * >(argp2);
+    (arg1)->SetBackgroundColor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iView_GetBackgroundColor) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csColor4 *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: iView_GetBackgroundColor(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_GetBackgroundColor" "', argument " "1"" of type '" "iView const *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    result = (csColor4 *)((iView const *)arg1)->GetBackgroundColor();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColor4, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iView_SetBackgroundTexture) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    iTextureHandle *arg2 = (iTextureHandle *) 0 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
+    int arg6 ;
+    int arg7 ;
+    int arg8 ;
+    int arg9 ;
+    int arg10 ;
+    uint8 arg11 ;
+    bool arg12 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    int val6 ;
+    int ecode6 = 0 ;
+    int val7 ;
+    int ecode7 = 0 ;
+    int val8 ;
+    int ecode8 = 0 ;
+    int val9 ;
+    int ecode9 = 0 ;
+    int val10 ;
+    int ecode10 = 0 ;
+    void *argp11 ;
+    int res11 = 0 ;
+    bool val12 ;
+    int ecode12 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 12) || (items > 12)) {
+      SWIG_croak("Usage: iView_SetBackgroundTexture(self,texture,sx,sy,sw,sh,tx,ty,tw,th,alpha,tiled);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_SetBackgroundTexture" "', argument " "1"" of type '" "iView *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iView_SetBackgroundTexture" "', argument " "2"" of type '" "iTextureHandle *""'"); 
+    }
+    arg2 = reinterpret_cast< iTextureHandle * >(argp2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "iView_SetBackgroundTexture" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "iView_SetBackgroundTexture" "', argument " "4"" of type '" "int""'");
+    } 
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "iView_SetBackgroundTexture" "', argument " "5"" of type '" "int""'");
+    } 
+    arg5 = static_cast< int >(val5);
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "iView_SetBackgroundTexture" "', argument " "6"" of type '" "int""'");
+    } 
+    arg6 = static_cast< int >(val6);
+    ecode7 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
+    if (!SWIG_IsOK(ecode7)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "iView_SetBackgroundTexture" "', argument " "7"" of type '" "int""'");
+    } 
+    arg7 = static_cast< int >(val7);
+    ecode8 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "iView_SetBackgroundTexture" "', argument " "8"" of type '" "int""'");
+    } 
+    arg8 = static_cast< int >(val8);
+    ecode9 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    if (!SWIG_IsOK(ecode9)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "iView_SetBackgroundTexture" "', argument " "9"" of type '" "int""'");
+    } 
+    arg9 = static_cast< int >(val9);
+    ecode10 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "iView_SetBackgroundTexture" "', argument " "10"" of type '" "int""'");
+    } 
+    arg10 = static_cast< int >(val10);
+    {
+      res11 = SWIG_ConvertPtr(ST(10), &argp11, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res11)) {
+        SWIG_exception_fail(SWIG_ArgError(res11), "in method '" "iView_SetBackgroundTexture" "', argument " "11"" of type '" "uint8""'"); 
+      }  
+      if (!argp11) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_SetBackgroundTexture" "', argument " "11"" of type '" "uint8""'");
+      } else {
+        arg11 = *(reinterpret_cast< uint8 * >(argp11));
+      }
+    }
+    ecode12 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(11), &val12);
+    if (!SWIG_IsOK(ecode12)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode12), "in method '" "iView_SetBackgroundTexture" "', argument " "12"" of type '" "bool""'");
+    } 
+    arg12 = static_cast< bool >(val12);
+    (arg1)->SetBackgroundTexture(arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9,arg10,arg11,arg12);
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iView_GetBackgroundTexture) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    int *arg2 = 0 ;
+    int *arg3 = 0 ;
+    int *arg4 = 0 ;
+    int *arg5 = 0 ;
+    int *arg6 = 0 ;
+    int *arg7 = 0 ;
+    int *arg8 = 0 ;
+    int *arg9 = 0 ;
+    uint8 *arg10 = 0 ;
+    bool *arg11 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    void *argp5 = 0 ;
+    int res5 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    void *argp8 = 0 ;
+    int res8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    void *argp10 = 0 ;
+    int res10 = 0 ;
+    void *argp11 = 0 ;
+    int res11 = 0 ;
+    int argvi = 0;
+    iTextureHandle *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 11) || (items > 11)) {
+      SWIG_croak("Usage: iView_GetBackgroundTexture(self,sx,sy,sw,sh,tx,ty,tw,th,alpha,tiled);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_GetBackgroundTexture" "', argument " "1"" of type '" "iView const *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iView_GetBackgroundTexture" "', argument " "2"" of type '" "int &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "2"" of type '" "int &""'"); 
+    }
+    arg2 = reinterpret_cast< int * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "iView_GetBackgroundTexture" "', argument " "3"" of type '" "int &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "3"" of type '" "int &""'"); 
+    }
+    arg3 = reinterpret_cast< int * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "iView_GetBackgroundTexture" "', argument " "4"" of type '" "int &""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "4"" of type '" "int &""'"); 
+    }
+    arg4 = reinterpret_cast< int * >(argp4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "iView_GetBackgroundTexture" "', argument " "5"" of type '" "int &""'"); 
+    }
+    if (!argp5) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "5"" of type '" "int &""'"); 
+    }
+    arg5 = reinterpret_cast< int * >(argp5);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "iView_GetBackgroundTexture" "', argument " "6"" of type '" "int &""'"); 
+    }
+    if (!argp6) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "6"" of type '" "int &""'"); 
+    }
+    arg6 = reinterpret_cast< int * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "iView_GetBackgroundTexture" "', argument " "7"" of type '" "int &""'"); 
+    }
+    if (!argp7) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "7"" of type '" "int &""'"); 
+    }
+    arg7 = reinterpret_cast< int * >(argp7);
+    res8 = SWIG_ConvertPtr(ST(7), &argp8, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "iView_GetBackgroundTexture" "', argument " "8"" of type '" "int &""'"); 
+    }
+    if (!argp8) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "8"" of type '" "int &""'"); 
+    }
+    arg8 = reinterpret_cast< int * >(argp8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res9)) {
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "iView_GetBackgroundTexture" "', argument " "9"" of type '" "int &""'"); 
+    }
+    if (!argp9) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "9"" of type '" "int &""'"); 
+    }
+    arg9 = reinterpret_cast< int * >(argp9);
+    res10 = SWIG_ConvertPtr(ST(9), &argp10, SWIGTYPE_p_uint8_t,  0 );
+    if (!SWIG_IsOK(res10)) {
+      SWIG_exception_fail(SWIG_ArgError(res10), "in method '" "iView_GetBackgroundTexture" "', argument " "10"" of type '" "uint8 &""'"); 
+    }
+    if (!argp10) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "10"" of type '" "uint8 &""'"); 
+    }
+    arg10 = reinterpret_cast< uint8 * >(argp10);
+    res11 = SWIG_ConvertPtr(ST(10), &argp11, SWIGTYPE_p_bool,  0 );
+    if (!SWIG_IsOK(res11)) {
+      SWIG_exception_fail(SWIG_ArgError(res11), "in method '" "iView_GetBackgroundTexture" "', argument " "11"" of type '" "bool &""'"); 
+    }
+    if (!argp11) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "iView_GetBackgroundTexture" "', argument " "11"" of type '" "bool &""'"); 
+    }
+    arg11 = reinterpret_cast< bool * >(argp11);
+    result = (iTextureHandle *)((iView const *)arg1)->GetBackgroundTexture(*arg2,*arg3,*arg4,*arg5,*arg6,*arg7,*arg8,*arg9,*arg10,*arg11);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTextureHandle, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_iView_DrawBackground) {
+  {
+    iView *arg1 = (iView *) 0 ;
+    iGraphics3D *arg2 = (iGraphics3D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: iView_DrawBackground(self,g3d);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_iView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "iView_DrawBackground" "', argument " "1"" of type '" "iView *""'"); 
+    }
+    arg1 = reinterpret_cast< iView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "iView_DrawBackground" "', argument " "2"" of type '" "iGraphics3D *""'"); 
+    }
+    arg2 = reinterpret_cast< iGraphics3D * >(argp2);
+    (arg1)->DrawBackground(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
     
     
     SWIG_croak_null();
@@ -272616,6 +273045,34 @@ XS(_wrap_csBox2_SetSize) {
 }
 
 
+XS(_wrap_csBox2_GetSize) {
+  {
+    csBox2 *arg1 = (csBox2 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csVector2 result;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csBox2_GetSize(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csBox2, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csBox2_GetSize" "', argument " "1"" of type '" "csBox2 const *""'"); 
+    }
+    arg1 = reinterpret_cast< csBox2 * >(argp1);
+    result = ((csBox2 const *)arg1)->GetSize();
+    ST(argvi) = SWIG_NewPointerObj((new csVector2(static_cast< const csVector2& >(result))), SWIGTYPE_p_csVector2, SWIG_POINTER_OWN | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csBox2_GetEdgeInfo) {
   {
     csBox2 *arg1 = (csBox2 *) 0 ;
@@ -396493,6 +396950,407 @@ XS(_wrap_csView_InvProject) {
 }
 
 
+XS(_wrap_csView_SetBackgroundColor) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    csColor4 *arg2 = (csColor4 *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csView_SetBackgroundColor(self,color);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_SetBackgroundColor" "', argument " "1"" of type '" "csView *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_csColor4, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csView_SetBackgroundColor" "', argument " "2"" of type '" "csColor4 *""'"); 
+    }
+    arg2 = reinterpret_cast< csColor4 * >(argp2);
+    (arg1)->SetBackgroundColor(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csView_GetBackgroundColor) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    int argvi = 0;
+    csColor4 *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 1) || (items > 1)) {
+      SWIG_croak("Usage: csView_GetBackgroundColor(self);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_GetBackgroundColor" "', argument " "1"" of type '" "csView const *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    result = (csColor4 *)((csView const *)arg1)->GetBackgroundColor();
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_csColor4, 0 | SWIG_SHADOW); argvi++ ;
+    
+    XSRETURN(argvi);
+  fail:
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csView_SetBackgroundTexture) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    iTextureHandle *arg2 = (iTextureHandle *) 0 ;
+    int arg3 ;
+    int arg4 ;
+    int arg5 ;
+    int arg6 ;
+    int arg7 ;
+    int arg8 ;
+    int arg9 ;
+    int arg10 ;
+    uint8 arg11 ;
+    bool arg12 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int val3 ;
+    int ecode3 = 0 ;
+    int val4 ;
+    int ecode4 = 0 ;
+    int val5 ;
+    int ecode5 = 0 ;
+    int val6 ;
+    int ecode6 = 0 ;
+    int val7 ;
+    int ecode7 = 0 ;
+    int val8 ;
+    int ecode8 = 0 ;
+    int val9 ;
+    int ecode9 = 0 ;
+    int val10 ;
+    int ecode10 = 0 ;
+    void *argp11 ;
+    int res11 = 0 ;
+    bool val12 ;
+    int ecode12 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 12) || (items > 12)) {
+      SWIG_croak("Usage: csView_SetBackgroundTexture(self,texture,sx,sy,sw,sh,tx,ty,tw,th,alpha,tiled);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_SetBackgroundTexture" "', argument " "1"" of type '" "csView *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iTextureHandle, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csView_SetBackgroundTexture" "', argument " "2"" of type '" "iTextureHandle *""'"); 
+    }
+    arg2 = reinterpret_cast< iTextureHandle * >(argp2);
+    ecode3 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(2), &val3);
+    if (!SWIG_IsOK(ecode3)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode3), "in method '" "csView_SetBackgroundTexture" "', argument " "3"" of type '" "int""'");
+    } 
+    arg3 = static_cast< int >(val3);
+    ecode4 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(3), &val4);
+    if (!SWIG_IsOK(ecode4)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode4), "in method '" "csView_SetBackgroundTexture" "', argument " "4"" of type '" "int""'");
+    } 
+    arg4 = static_cast< int >(val4);
+    ecode5 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(4), &val5);
+    if (!SWIG_IsOK(ecode5)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode5), "in method '" "csView_SetBackgroundTexture" "', argument " "5"" of type '" "int""'");
+    } 
+    arg5 = static_cast< int >(val5);
+    ecode6 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(5), &val6);
+    if (!SWIG_IsOK(ecode6)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode6), "in method '" "csView_SetBackgroundTexture" "', argument " "6"" of type '" "int""'");
+    } 
+    arg6 = static_cast< int >(val6);
+    ecode7 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(6), &val7);
+    if (!SWIG_IsOK(ecode7)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode7), "in method '" "csView_SetBackgroundTexture" "', argument " "7"" of type '" "int""'");
+    } 
+    arg7 = static_cast< int >(val7);
+    ecode8 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(7), &val8);
+    if (!SWIG_IsOK(ecode8)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode8), "in method '" "csView_SetBackgroundTexture" "', argument " "8"" of type '" "int""'");
+    } 
+    arg8 = static_cast< int >(val8);
+    ecode9 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(8), &val9);
+    if (!SWIG_IsOK(ecode9)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode9), "in method '" "csView_SetBackgroundTexture" "', argument " "9"" of type '" "int""'");
+    } 
+    arg9 = static_cast< int >(val9);
+    ecode10 = SWIG_AsVal_int SWIG_PERL_CALL_ARGS_2(ST(9), &val10);
+    if (!SWIG_IsOK(ecode10)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode10), "in method '" "csView_SetBackgroundTexture" "', argument " "10"" of type '" "int""'");
+    } 
+    arg10 = static_cast< int >(val10);
+    {
+      res11 = SWIG_ConvertPtr(ST(10), &argp11, SWIGTYPE_p_uint8_t,  0 );
+      if (!SWIG_IsOK(res11)) {
+        SWIG_exception_fail(SWIG_ArgError(res11), "in method '" "csView_SetBackgroundTexture" "', argument " "11"" of type '" "uint8""'"); 
+      }  
+      if (!argp11) {
+        SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_SetBackgroundTexture" "', argument " "11"" of type '" "uint8""'");
+      } else {
+        arg11 = *(reinterpret_cast< uint8 * >(argp11));
+      }
+    }
+    ecode12 = SWIG_AsVal_bool SWIG_PERL_CALL_ARGS_2(ST(11), &val12);
+    if (!SWIG_IsOK(ecode12)) {
+      SWIG_exception_fail(SWIG_ArgError(ecode12), "in method '" "csView_SetBackgroundTexture" "', argument " "12"" of type '" "bool""'");
+    } 
+    arg12 = static_cast< bool >(val12);
+    (arg1)->SetBackgroundTexture(arg2,arg3,arg4,arg5,arg6,arg7,arg8,arg9,arg10,arg11,arg12);
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csView_GetBackgroundTexture) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    int *arg2 = 0 ;
+    int *arg3 = 0 ;
+    int *arg4 = 0 ;
+    int *arg5 = 0 ;
+    int *arg6 = 0 ;
+    int *arg7 = 0 ;
+    int *arg8 = 0 ;
+    int *arg9 = 0 ;
+    uint8 *arg10 = 0 ;
+    bool *arg11 = 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    void *argp3 = 0 ;
+    int res3 = 0 ;
+    void *argp4 = 0 ;
+    int res4 = 0 ;
+    void *argp5 = 0 ;
+    int res5 = 0 ;
+    void *argp6 = 0 ;
+    int res6 = 0 ;
+    void *argp7 = 0 ;
+    int res7 = 0 ;
+    void *argp8 = 0 ;
+    int res8 = 0 ;
+    void *argp9 = 0 ;
+    int res9 = 0 ;
+    void *argp10 = 0 ;
+    int res10 = 0 ;
+    void *argp11 = 0 ;
+    int res11 = 0 ;
+    int argvi = 0;
+    iTextureHandle *result = 0 ;
+    dXSARGS;
+    
+    if ((items < 11) || (items > 11)) {
+      SWIG_croak("Usage: csView_GetBackgroundTexture(self,sx,sy,sw,sh,tx,ty,tw,th,alpha,tiled);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_GetBackgroundTexture" "', argument " "1"" of type '" "csView const *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csView_GetBackgroundTexture" "', argument " "2"" of type '" "int &""'"); 
+    }
+    if (!argp2) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "2"" of type '" "int &""'"); 
+    }
+    arg2 = reinterpret_cast< int * >(argp2);
+    res3 = SWIG_ConvertPtr(ST(2), &argp3, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res3)) {
+      SWIG_exception_fail(SWIG_ArgError(res3), "in method '" "csView_GetBackgroundTexture" "', argument " "3"" of type '" "int &""'"); 
+    }
+    if (!argp3) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "3"" of type '" "int &""'"); 
+    }
+    arg3 = reinterpret_cast< int * >(argp3);
+    res4 = SWIG_ConvertPtr(ST(3), &argp4, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res4)) {
+      SWIG_exception_fail(SWIG_ArgError(res4), "in method '" "csView_GetBackgroundTexture" "', argument " "4"" of type '" "int &""'"); 
+    }
+    if (!argp4) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "4"" of type '" "int &""'"); 
+    }
+    arg4 = reinterpret_cast< int * >(argp4);
+    res5 = SWIG_ConvertPtr(ST(4), &argp5, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res5)) {
+      SWIG_exception_fail(SWIG_ArgError(res5), "in method '" "csView_GetBackgroundTexture" "', argument " "5"" of type '" "int &""'"); 
+    }
+    if (!argp5) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "5"" of type '" "int &""'"); 
+    }
+    arg5 = reinterpret_cast< int * >(argp5);
+    res6 = SWIG_ConvertPtr(ST(5), &argp6, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res6)) {
+      SWIG_exception_fail(SWIG_ArgError(res6), "in method '" "csView_GetBackgroundTexture" "', argument " "6"" of type '" "int &""'"); 
+    }
+    if (!argp6) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "6"" of type '" "int &""'"); 
+    }
+    arg6 = reinterpret_cast< int * >(argp6);
+    res7 = SWIG_ConvertPtr(ST(6), &argp7, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res7)) {
+      SWIG_exception_fail(SWIG_ArgError(res7), "in method '" "csView_GetBackgroundTexture" "', argument " "7"" of type '" "int &""'"); 
+    }
+    if (!argp7) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "7"" of type '" "int &""'"); 
+    }
+    arg7 = reinterpret_cast< int * >(argp7);
+    res8 = SWIG_ConvertPtr(ST(7), &argp8, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res8)) {
+      SWIG_exception_fail(SWIG_ArgError(res8), "in method '" "csView_GetBackgroundTexture" "', argument " "8"" of type '" "int &""'"); 
+    }
+    if (!argp8) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "8"" of type '" "int &""'"); 
+    }
+    arg8 = reinterpret_cast< int * >(argp8);
+    res9 = SWIG_ConvertPtr(ST(8), &argp9, SWIGTYPE_p_int,  0 );
+    if (!SWIG_IsOK(res9)) {
+      SWIG_exception_fail(SWIG_ArgError(res9), "in method '" "csView_GetBackgroundTexture" "', argument " "9"" of type '" "int &""'"); 
+    }
+    if (!argp9) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "9"" of type '" "int &""'"); 
+    }
+    arg9 = reinterpret_cast< int * >(argp9);
+    res10 = SWIG_ConvertPtr(ST(9), &argp10, SWIGTYPE_p_uint8_t,  0 );
+    if (!SWIG_IsOK(res10)) {
+      SWIG_exception_fail(SWIG_ArgError(res10), "in method '" "csView_GetBackgroundTexture" "', argument " "10"" of type '" "uint8 &""'"); 
+    }
+    if (!argp10) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "10"" of type '" "uint8 &""'"); 
+    }
+    arg10 = reinterpret_cast< uint8 * >(argp10);
+    res11 = SWIG_ConvertPtr(ST(10), &argp11, SWIGTYPE_p_bool,  0 );
+    if (!SWIG_IsOK(res11)) {
+      SWIG_exception_fail(SWIG_ArgError(res11), "in method '" "csView_GetBackgroundTexture" "', argument " "11"" of type '" "bool &""'"); 
+    }
+    if (!argp11) {
+      SWIG_exception_fail(SWIG_ValueError, "invalid null reference " "in method '" "csView_GetBackgroundTexture" "', argument " "11"" of type '" "bool &""'"); 
+    }
+    arg11 = reinterpret_cast< bool * >(argp11);
+    result = (iTextureHandle *)((csView const *)arg1)->GetBackgroundTexture(*arg2,*arg3,*arg4,*arg5,*arg6,*arg7,*arg8,*arg9,*arg10,*arg11);
+    ST(argvi) = SWIG_NewPointerObj(SWIG_as_voidptr(result), SWIGTYPE_p_iTextureHandle, 0 | SWIG_SHADOW); argvi++ ;
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
+XS(_wrap_csView_DrawBackground) {
+  {
+    csView *arg1 = (csView *) 0 ;
+    iGraphics3D *arg2 = (iGraphics3D *) 0 ;
+    void *argp1 = 0 ;
+    int res1 = 0 ;
+    void *argp2 = 0 ;
+    int res2 = 0 ;
+    int argvi = 0;
+    dXSARGS;
+    
+    if ((items < 2) || (items > 2)) {
+      SWIG_croak("Usage: csView_DrawBackground(self,g3d);");
+    }
+    res1 = SWIG_ConvertPtr(ST(0), &argp1,SWIGTYPE_p_csView, 0 |  0 );
+    if (!SWIG_IsOK(res1)) {
+      SWIG_exception_fail(SWIG_ArgError(res1), "in method '" "csView_DrawBackground" "', argument " "1"" of type '" "csView *""'"); 
+    }
+    arg1 = reinterpret_cast< csView * >(argp1);
+    res2 = SWIG_ConvertPtr(ST(1), &argp2,SWIGTYPE_p_iGraphics3D, 0 |  0 );
+    if (!SWIG_IsOK(res2)) {
+      SWIG_exception_fail(SWIG_ArgError(res2), "in method '" "csView_DrawBackground" "', argument " "2"" of type '" "iGraphics3D *""'"); 
+    }
+    arg2 = reinterpret_cast< iGraphics3D * >(argp2);
+    (arg1)->DrawBackground(arg2);
+    
+    
+    
+    XSRETURN(argvi);
+  fail:
+    
+    
+    SWIG_croak_null();
+  }
+}
+
+
 XS(_wrap_csfxInterference) {
   {
     iGraphics2D *arg1 = (iGraphics2D *) 0 ;
@@ -428378,6 +429236,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iClipper2D_GetVertexCount", _wrap_iClipper2D_GetVertexCount},
 {"cspacec::iClipper2D_GetClipPoly", _wrap_iClipper2D_GetClipPoly},
 {"cspacec::iClipper2D_GetClipperType", _wrap_iClipper2D_GetClipperType},
+{"cspacec::iClipper2D_GetBoundingBox", _wrap_iClipper2D_GetBoundingBox},
 {"cspacec::delete_iClipper2D", _wrap_delete_iClipper2D},
 {"cspacec::iPath_Length", _wrap_iPath_Length},
 {"cspacec::iPath_CalculateAtTime", _wrap_iPath_CalculateAtTime},
@@ -429315,6 +430174,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::iView_ScreenToNormalized", _wrap_iView_ScreenToNormalized},
 {"cspacec::iView_Project", _wrap_iView_Project},
 {"cspacec::iView_InvProject", _wrap_iView_InvProject},
+{"cspacec::iView_SetBackgroundColor", _wrap_iView_SetBackgroundColor},
+{"cspacec::iView_GetBackgroundColor", _wrap_iView_GetBackgroundColor},
+{"cspacec::iView_SetBackgroundTexture", _wrap_iView_SetBackgroundTexture},
+{"cspacec::iView_GetBackgroundTexture", _wrap_iView_GetBackgroundTexture},
+{"cspacec::iView_DrawBackground", _wrap_iView_DrawBackground},
 {"cspacec::iView_scfGetVersion", _wrap_iView_scfGetVersion},
 {"cspacec::iView_scfGetName", _wrap_iView_scfGetName},
 {"cspacec::delete_iView", _wrap_delete_iView},
@@ -431426,6 +432290,7 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csBox2_GetCenter", _wrap_csBox2_GetCenter},
 {"cspacec::csBox2_SetCenter", _wrap_csBox2_SetCenter},
 {"cspacec::csBox2_SetSize", _wrap_csBox2_SetSize},
+{"cspacec::csBox2_GetSize", _wrap_csBox2_GetSize},
 {"cspacec::csBox2_GetEdgeInfo", _wrap_csBox2_GetEdgeInfo},
 {"cspacec::csBox2_GetEdge", _wrap_csBox2_GetEdge},
 {"cspacec::csBox2_Intersect", _wrap_csBox2_Intersect},
@@ -433886,6 +434751,11 @@ static swig_command_info swig_commands[] = {
 {"cspacec::csView_ScreenToNormalized", _wrap_csView_ScreenToNormalized},
 {"cspacec::csView_Project", _wrap_csView_Project},
 {"cspacec::csView_InvProject", _wrap_csView_InvProject},
+{"cspacec::csView_SetBackgroundColor", _wrap_csView_SetBackgroundColor},
+{"cspacec::csView_GetBackgroundColor", _wrap_csView_GetBackgroundColor},
+{"cspacec::csView_SetBackgroundTexture", _wrap_csView_SetBackgroundTexture},
+{"cspacec::csView_GetBackgroundTexture", _wrap_csView_GetBackgroundTexture},
+{"cspacec::csView_DrawBackground", _wrap_csView_DrawBackground},
 {"cspacec::csfxInterference", _wrap_csfxInterference},
 {"cspacec::csfxFadeOut", _wrap_csfxFadeOut},
 {"cspacec::csfxFadeTo", _wrap_csfxFadeTo},
