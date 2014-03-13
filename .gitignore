@@ -85,6 +85,7 @@
 /md22spr
 /md32spr
 /mdl2spr
+/networkeventservertest
 /optimisedata
 /out
 /partconv
@@ -95,6 +96,7 @@
 /phystut
 /phystut2
 /picview
+/posteffectdemo
 /pycscegui.py
 /pysimp
 /python.cex
@@ -112,6 +114,7 @@
 /simpvs
 /smoketest
 /sndtest
+/sockettest
 /startme
 /tessellationtest
 /threadtest
@@ -120,6 +123,7 @@
 /unittest
 /videotest
 /viewmesh
+/virtualscreentest
 /vsh
 /walktest
 /waterdemo
