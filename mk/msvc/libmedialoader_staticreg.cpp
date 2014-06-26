@@ -22,9 +22,9 @@ static char const metainfo_medialoader[] =
 "  <scf>"
 "    <classes>"
 "      <class>"
-"        <name>crystalspace.videodecode.loader</name>\","
-"        <implementation>csVplLoader</implementation>\","
-"        <description>Generic Media Loader</description>\","
+"        <name>crystalspace.videodecode.loader</name>"
+"        <implementation>csVplLoader</implementation>"
+"        <description>Generic Media Loader</description>"
 "      </class>"
 "    </classes>"
 "  </scf>"
@@ -33,7 +33,7 @@ static char const metainfo_medialoader[] =
   #ifndef csVplLoader_FACTORY_REGISTER_DEFINED 
   #define csVplLoader_FACTORY_REGISTER_DEFINED 
     SCF_DEFINE_FACTORY_FUNC_REGISTRATION(csVplLoader) 
-  #endif",
+  #endif
 
 class medialoader
 {
@@ -41,7 +41,7 @@ SCF_REGISTER_STATIC_LIBRARY(medialoader,metainfo_medialoader)
   #ifndef csVplLoader_FACTORY_REGISTERED 
   #define csVplLoader_FACTORY_REGISTERED 
     csVplLoader_StaticInit csVplLoader_static_init__; 
-  #endif",
+  #endif
 public:
  medialoader();
 };
